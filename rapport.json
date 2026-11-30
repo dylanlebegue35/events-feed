@@ -1,13 +1,15 @@
 {
-  "genere": "2026-11-30T22:24:10",
+  "genere": "2026-11-30T22:40:37",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
-      "page_caracteres": 15348,
-      "ia_a_trouve": 40,
-      "gardes": 40,
+      "page_caracteres": 15397,
+      "ia_a_trouve": 39,
+      "gardes": 39,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -44,14 +46,12 @@
       "ia_a_trouve": 26,
       "gardes": 26,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40773,
+      "page_caracteres": 40767,
       "ia_a_trouve": 120,
       "gardes": 120,
       "ecartes": 0,
@@ -68,12 +68,10 @@
     },
     {
       "source": "Province de Liège",
-      "ok": true,
-      "page_caracteres": 14638,
-      "ia_a_trouve": 6,
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://www.provincedeliege.be",
       "gardes": 6,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "ecartes": 0
     },
     {
       "source": "Stavelot",
@@ -91,8 +89,6 @@
       "ia_a_trouve": 2,
       "gardes": 0,
       "ecartes": 2,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -125,11 +121,13 @@
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 6496,
-      "ia_a_trouve": 3,
-      "gardes": 3,
+      "page_caracteres": 74,
+      "ia_a_trouve": 0,
+      "gardes": 0,
       "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "Opéra Royal de Wallonie",
@@ -183,8 +181,6 @@
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -203,8 +199,6 @@
       "ia_a_trouve": 26,
       "gardes": 26,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -250,7 +244,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 2,
+      "pages_lues": 1,
       "pages_lues_par_ia": 25
     },
     {
@@ -264,19 +258,14 @@
       "appliquees": 47
     },
     {
-      "source": "Restaurants OpenStreetMap",
-      "ok": false,
-      "erreur": "villes gardées du passage précédent : Anvers, Gand, Louvain, Bruges, Hasselt, Bruxelles, Namur, Mons, Charleroi, Louvain-la-Neuve, Verviers"
-    },
-    {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
-      "lues": 132,
-      "lectures_du_mois": 1492,
+      "lues": 115,
+      "lectures_du_mois": 1607,
       "plafond": 2000,
-      "notes_publiees": 2230,
-      "retires": 107,
+      "notes_publiees": 2325,
+      "retires": 49,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -294,35 +283,35 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 3853
+      "a_lire": 3708
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 150,
-      "cartes": 1105,
-      "reservations": 137
+      "cartes": 1158,
+      "reservations": 141
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 32
+      "fusionnes": 19
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2315,
-      "total": 2318,
-      "copiees_dans_posters": 3,
-      "grandes_versions": 68,
+      "avec_photo": 2311,
+      "total": 2314,
+      "copiees_dans_posters": 0,
+      "grandes_versions": 67,
       "photos_du_lieu": 57,
       "copies_effacees": 0,
       "pages_relues": 0,
-      "secondes": 2
+      "secondes": 0
     }
   ],
-  "avec_image": 2315,
-  "total": 2318,
+  "avec_image": 2311,
+  "total": 2314,
   "photos": {
     "sans_photo": 3,
     "raisons": {
@@ -355,19 +344,19 @@
       }
     ]
   },
-  "minutes": 16.3,
+  "minutes": 15.7,
   "durees": {
-    "Spa-Francorchamps": 7,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 122,
-    "Agendas WordPress": 2,
+    "Pages web (IA)": 110,
+    "Agendas WordPress": 1,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 28,
-    "Doublons": 1,
-    "Pages des billetteries": 95,
-    "Lieux": 719,
-    "Photos des événements": 2
+    "Ticketmaster": 23,
+    "Doublons": 0,
+    "Pages des billetteries": 108,
+    "Lieux": 695,
+    "Photos des événements": 0
   }
 }
