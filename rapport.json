@@ -1,12 +1,12 @@
 {
-  "genere": "2026-11-28T22:33:03",
+  "genere": "2026-11-30T16:54:43",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
-      "page_caracteres": 15809,
-      "ia_a_trouve": 39,
-      "gardes": 39,
+      "page_caracteres": 15392,
+      "ia_a_trouve": 35,
+      "gardes": 35,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -15,11 +15,13 @@
     {
       "source": "Les Ardentes (Liège)",
       "ok": true,
-      "page_caracteres": 7939,
+      "page_caracteres": 7735,
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "Tourisme Spa",
@@ -33,16 +35,18 @@
     {
       "source": "VisitHuy",
       "ok": true,
-      "page_caracteres": 6016,
+      "page_caracteres": 6063,
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 50460,
+      "page_caracteres": 51393,
       "ia_a_trouve": 26,
       "gardes": 26,
       "ecartes": 0,
@@ -53,18 +57,20 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40734,
+      "page_caracteres": 40767,
       "ia_a_trouve": 120,
       "gardes": 120,
       "ecartes": 0,
+      "morceaux": 3,
+      "reponses_coupees": 1,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7421,
-      "ia_a_trouve": 3,
-      "gardes": 3,
+      "page_caracteres": 7355,
+      "ia_a_trouve": 2,
+      "gardes": 2,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -73,25 +79,18 @@
     {
       "source": "Province de Liège",
       "ok": true,
-      "page_caracteres": 14639,
+      "page_caracteres": 14638,
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Stavelot",
       "ok": true,
-      "page_caracteres": 35405,
-      "ia_a_trouve": 1,
-      "gardes": 1,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Pays de Herve",
-      "ok": true,
-      "page_caracteres": 13337,
+      "page_caracteres": 37239,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
@@ -100,9 +99,20 @@
       "extrait_reponse_ia": ""
     },
     {
+      "source": "Pays de Herve",
+      "ok": true,
+      "page_caracteres": 13338,
+      "ia_a_trouve": 3,
+      "gardes": 0,
+      "ecartes": 3,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
+    },
+    {
       "source": "Ville de Huy",
       "ok": true,
-      "page_caracteres": 5782,
+      "page_caracteres": 5887,
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
@@ -113,25 +123,29 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 11324,
+      "page_caracteres": 11838,
       "ia_a_trouve": 10,
-      "gardes": 9,
-      "ecartes": 1,
+      "gardes": 8,
+      "ecartes": 2,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Village de Noël (Liège)",
       "ok": true,
-      "page_caracteres": 17525,
-      "ia_a_trouve": 43,
-      "gardes": 43,
+      "page_caracteres": 17024,
+      "ia_a_trouve": 41,
+      "gardes": 41,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 6401,
+      "page_caracteres": 6496,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
@@ -146,33 +160,41 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Rockerill (Charleroi)",
       "ok": true,
-      "page_caracteres": 9541,
-      "ia_a_trouve": 7,
-      "gardes": 7,
+      "page_caracteres": 8147,
+      "ia_a_trouve": 5,
+      "gardes": 5,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Fuse (Bruxelles)",
       "ok": true,
-      "page_caracteres": 7627,
+      "page_caracteres": 12273,
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Madame Moustache (Bruxelles)",
       "ok": true,
-      "page_caracteres": 46421,
-      "ia_a_trouve": 15,
-      "gardes": 14,
-      "ecartes": 1,
+      "page_caracteres": 44421,
+      "ia_a_trouve": 11,
+      "gardes": 11,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -180,14 +202,14 @@
       "ok": true,
       "page_caracteres": 3784,
       "ia_a_trouve": 11,
-      "gardes": 10,
-      "ecartes": 1,
+      "gardes": 9,
+      "ecartes": 2,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6629,
+      "page_caracteres": 6634,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
@@ -198,18 +220,20 @@
     {
       "source": "Botanique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 3986,
+      "page_caracteres": 4022,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Trix (Anvers)",
       "ok": true,
-      "page_caracteres": 10679,
-      "ia_a_trouve": 27,
-      "gardes": 27,
+      "page_caracteres": 10446,
+      "ia_a_trouve": 26,
+      "gardes": 26,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -218,19 +242,23 @@
     {
       "source": "Het Depot (Louvain)",
       "ok": true,
-      "page_caracteres": 9090,
-      "ia_a_trouve": 16,
-      "gardes": 16,
+      "page_caracteres": 8983,
+      "ia_a_trouve": 17,
+      "gardes": 17,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Mars – Mons arts de la scène",
       "ok": true,
-      "page_caracteres": 12401,
-      "ia_a_trouve": 11,
-      "gardes": 11,
+      "page_caracteres": 12801,
+      "ia_a_trouve": 9,
+      "gardes": 9,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -248,17 +276,17 @@
       "source": "Facebook (service tiers)",
       "ok": true,
       "etat": "pas encore l'heure",
-      "gardes": 126
+      "gardes": 111
     },
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 61
+      "fusionnes": 56
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 9,
+      "pages_lues": 19,
       "pages_lues_par_ia": 25
     },
     {
@@ -269,21 +297,21 @@
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 21
+      "appliquees": 18
     },
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Charleroi, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers, Gand, Louvain, Bruges, Hasselt"
+      "erreur": "villes gardées du passage précédent : Bruxelles, Mons, Charleroi, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers, Gand, Louvain, Bruges, Hasselt"
     },
     {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
       "lues": 150,
-      "lectures_du_mois": 1060,
+      "lectures_du_mois": 1210,
       "plafond": 2000,
-      "notes_publiees": 1813,
+      "notes_publiees": 1962,
       "retires": 91,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
@@ -302,16 +330,149 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 4286
+      "a_lire": 4134
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 150,
-      "cartes": 951,
-      "reservations": 113
+      "cartes": 1019,
+      "reservations": 124
+    },
+    {
+      "source": "Photos des événements",
+      "ok": true,
+      "avec_photo": 2302,
+      "total": 2316,
+      "copiees_dans_posters": 66,
+      "grandes_versions": 71,
+      "photos_du_lieu": 53,
+      "copies_effacees": 0,
+      "pages_relues": 7,
+      "secondes": 51
     }
   ],
-  "avec_image": 2631,
-  "total": 2689
+  "avec_image": 2302,
+  "total": 2316,
+  "photos": {
+    "sans_photo": 14,
+    "raisons": {
+      "aucune image": 13,
+      "adresse cassée (404)": 1
+    },
+    "liste": [
+      {
+        "id": "web-visithuy-l-invention-cach-e-2026-05-25",
+        "titre": "L'invention cachée",
+        "lieu": "Huy",
+        "ville": "Huy",
+        "source": "VisitHuy",
+        "raison": "aucune image"
+      },
+      {
+        "id": "web-visithuy-chasses-et-battues-2026-10-07",
+        "titre": "Chasses et battues",
+        "lieu": "Huy",
+        "ville": "Huy",
+        "source": "VisitHuy",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1056149420808292",
+        "titre": "Formation : Les stéréotypes de genre en question",
+        "lieu": "Rue Saint-Laurent 79, 4000 Liège, Belgique",
+        "ville": "Liège",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "web-province-de-li-ge-jeudisant-c-phal-es-dans-l-ombre-du-quotidien-2026-12-03",
+        "titre": "JeudiSanté : « Céphalées : dans l'ombre du quotidien. »",
+        "lieu": "Espace Tremplin à Dison",
+        "ville": "Dison",
+        "source": "Province de Liège",
+        "raison": "adresse cassée (404)"
+      },
+      {
+        "id": "fbx-3286169331592000",
+        "titre": "𝐒𝐄𝐀𝐑𝐀̆ 𝐅𝐄𝐒𝐓𝐈𝐕𝐀̆ 𝐃𝐄 𝐒𝐅𝐀̂𝐑𝐒̦𝐈𝐓 𝐃𝐄 𝐀𝐍 𝐋𝐀 𝐀𝐑𝐓𝐇𝐈𝐒",
+        "lieu": "Rue de Flandre 33 Vlaamsesteenweg, 1000 Brussels, Belgium",
+        "ville": "Bruxelles",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fb-1874866193552679",
+        "titre": "soirée festive solidaires",
+        "lieu": "rue des Français 48 dampremy",
+        "ville": "Charleroi",
+        "source": "Facebook (événement public)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1141426298603208",
+        "titre": "🎁 Sinterklaas komt naar de zaterdagmarkt in Deurne!",
+        "lieu": "Wim Saerensplein, 2100 Antwerpen, België",
+        "ville": "Anvers",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1092629787113349",
+        "titre": "'t Es aal de faat van de moin...",
+        "lieu": "Vrijheidsstraat Aalst - Zaal Floereminne",
+        "ville": "Alost",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "web-visithuy-leurs-regards-25-000-km-travers-l-eurasie-2026-12-10",
+        "titre": "Leurs regards, 25 000 km à travers l'Eurasie",
+        "lieu": "Huy",
+        "ville": "Huy",
+        "source": "VisitHuy",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2126892194620967",
+        "titre": "La lumière à tous les étages - La forêt - Exposition de Noël",
+        "lieu": "Place preud'homme, 4500 Huy, Belgium",
+        "ville": "Huy",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fb-1340998487969870",
+        "titre": "Vente de nos boules de Noël au marché de Noël de l'institut sainte ursule de Nam",
+        "lieu": "Namur, Belgique",
+        "ville": "Namur",
+        "source": "Facebook (événement public)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1713013329783321",
+        "titre": "Soirée de Noël de l'école Sainte-Élisabeth",
+        "lieu": "Espace culturel de Nethen",
+        "ville": "Grez-Doiceau",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-4765544343672901",
+        "titre": "Live @ De Ton!! We present... TANIA ZINGT!",
+        "lieu": "abdijstraat 85, Antwerpen, België",
+        "ville": "Anvers",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fb-28372787912381115",
+        "titre": "CONCERT CROONER",
+        "lieu": "Namur",
+        "ville": "Namur",
+        "source": "Facebook (événement public)",
+        "raison": "aucune image"
+      }
+    ]
+  }
 }
