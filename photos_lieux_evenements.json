@@ -1,0 +1,130 @@
+{
+ "_aide": "Vraies photos de LIEUX pour les événements qui n'ont pas d'affiche (demande de Dylan du 30/11/2026 : chaque événement a une photo). build_events.py les utilise à chaque passage, après avoir cherché l'affiche de l'événement. Une règle vise les événements d'une source (« source ») et/ou d'un lieu (« lieu » : expression sur le nom du lieu ; « ville » en plus si besoin) ; avec source ET lieu, il faut les deux. Plusieurs photos : chaque événement en garde toujours une, la même. Seulement des photos du lieu exact, relues à l'œil sur une planche, copiées dans posters/ (Wikimedia Commons : auteur et licence dans « credit », affichés sur la fiche). Jamais une photo de catégorie ni d'un autre lieu.",
+ "lieux": [
+  {
+   "nom": "Village de Noël de Liège",
+   "source": "Village de Noël (Liège)",
+   "lieu": "cath[ée]drale",
+   "photos": [
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-patinoire.jpg",
+     "credit": "J.-E. Minh-Duy Poirrier, CC BY-SA 2.0",
+     "quoi": "la patinoire de la place de la Cathédrale"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-1.jpg",
+     "credit": "Sally V, CC BY-SA 4.0",
+     "quoi": "grande roue et chalets, 2019"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-2.jpg",
+     "credit": "chris friese, CC BY 2.0",
+     "quoi": "chalets sous la neige"
+    }
+   ]
+  },
+  {
+   "nom": "Village de Noël de Liège",
+   "source": "Village de Noël (Liège)",
+   "photos": [
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-1.jpg",
+     "credit": "Sally V, CC BY-SA 4.0",
+     "quoi": "grande roue et chalets, 2019"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-2.jpg",
+     "credit": "chris friese, CC BY 2.0",
+     "quoi": "chalets sous la neige"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-3.jpg",
+     "credit": "chris friese, CC BY 2.0",
+     "quoi": "chalet et grande roue"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-4.jpg",
+     "credit": "chris friese, CC BY 2.0",
+     "quoi": "le Perron et les chalets"
+    }
+   ]
+  },
+  {
+   "nom": "Stade de Sclessin",
+   "lieu": "dufrasne|sclessin",
+   "photos": [
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-stade-sclessin-1.jpg",
+     "credit": "Vberger, domaine public",
+     "quoi": "les tribunes un soir de match"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-stade-sclessin-2.jpg",
+     "credit": "Zergori, CC BY-SA 4.0",
+     "quoi": "le stade vu de l'extérieur"
+    }
+   ]
+  },
+  {
+   "nom": "Tour & Taxis",
+   "lieu": "tour\\s*(et|&|and|en)\\s*taxis|thurn",
+   "photos": [
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-tour-taxis-1.jpg",
+     "credit": "Davidh820, CC BY-SA 4.0",
+     "quoi": "l'Entrepôt royal, dehors"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-tour-taxis-2.jpg",
+     "credit": "Trougnouf, CC BY 4.0",
+     "quoi": "l'Entrepôt royal, dedans"
+    }
+   ]
+  },
+  {
+   "nom": "Cloître des Carmes, Wavre",
+   "lieu": "clo[îi]tre|carmes",
+   "ville": "Wavre",
+   "photos": [
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-cloitre-wavre-1.jpg",
+     "credit": "EmDee, CC BY-SA 3.0",
+     "quoi": "la galerie du cloître"
+    }
+   ]
+  },
+  {
+   "nom": "Château de Wégimont",
+   "lieu": "w[ée]gimont",
+   "photos": [
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-chateau-wegimont-1.jpg",
+     "credit": "Alessia Tavcar, CC BY-SA 3.0",
+     "quoi": "le château et le parc"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-chateau-wegimont-2.jpg",
+     "credit": "Les Meloures, CC BY-SA 3.0",
+     "quoi": "le château, vue d'ensemble"
+    }
+   ]
+  },
+  {
+   "nom": "Musée de la Vie wallonne",
+   "lieu": "vie wallonne",
+   "ville": "Liège",
+   "photos": [
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-vie-wallonne-1.jpg",
+     "credit": "Kleon3, CC BY-SA 4.0",
+     "quoi": "la cour des Mineurs"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-vie-wallonne-2.jpg",
+     "credit": "Kleon3, CC BY-SA 4.0",
+     "quoi": "la cour des Mineurs sous verrière"
+    }
+   ]
+  }
+ ]
+}

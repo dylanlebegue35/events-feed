@@ -2553,6 +2553,598 @@ def ticketmaster():
     return list(found.values())
 
 
+# ============================================================ une vraie photo pour chaque événement (30/11/2026)
+# Dylan, 30/11/2026 : « certains événements n'ont même pas de photo. C'est grave. Sans photo, ça illustre rien du tout. »
+# À chaque passage, pour chaque événement, dans cet ordre :
+#   1. sa propre affiche, vérifiée comme l'app la verra : vraie image JPEG, PNG ou WebP, grand côté de 500 px au moins
+#      (en dessous, RemoteImage.swift la refuse et montre la carte Vivyo). Une miniature ou une adresse cassée est
+#      remplacée par la grande version du même fichier (même serveur), ou par l'image de la page de l'événement ;
+#   2. sinon, une vraie photo DU LIEU où il se passe : choisie et relue à l'œil (photos_lieux_evenements.json), ou celle
+#      du même lieu dans places.json (même nom exact, à moins de 300 m). Jamais une photo de catégorie ni d'un autre lieu ;
+#   3. sinon, la carte Vivyo : l'événement est listé dans rapport.json (« photos » → « sans_photo ») pour qu'on lui trouve
+#      une photo à la main.
+# Les images des autres sites sont copiées dans posters/ (taille d'origine, jamais agrandies) : elles ne cassent plus
+# quand le site les retire ou change d'adresse.
+PHOTOS_CACHE_FILE = HERE / "images_verifiees.json"
+PHOTOS_LIEUX_FILE = HERE / "photos_lieux_evenements.json"
+RAW_ROOT = "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/"
+LOCAL_IMG = re.compile(r"(?:posters|photos_lieux)/[A-Za-z0-9][A-Za-z0-9._-]{0,150}\.(?:jpe?g|png|webp)", re.I)
+IMG_MIN_COTE = 500                  # RemoteImage.swift : grand côté sous 500 px → carte Vivyo
+IMG_MAX_COTE, IMG_MAX_PIXELS = 12_000, 40_000_000      # ImageGarde (RemoteImage.swift)
+IMG_MAX_OCTETS = 8_000_000          # l'app refuse au-delà de 15 Mo ; la plus lourde des affiches du 30/11 fait 4,2 Mo
+PHOTOS_TOTAL = 800_000_000          # copies posters/ext-… : 800 Mo au plus en tout (~95 Mo le 30/11), le dépôt ne grossit pas sans fin
+PHOTOS_ATTENTE_JOURS = 3            # une image extérieure jamais vérifiable (site « indisponible » pour le robot) : publiée 3 jours au plus
+IMG_EXT = {"jpeg": ".jpg", "png": ".png", "webp": ".webp"}
+PHOTOS_COPIES = 700                 # images extérieures copiées au plus par passage (le premier en copie ~550, ensuite quelques dizaines)
+PHOTOS_ESSAIS = 200                 # grandes versions essayées au plus par passage
+PHOTOS_PAGES = 150                  # pages d'événements relues au plus par passage pour trouver la grande version
+PHOTOS_SECONDES = 300               # 5 min au plus pour toute l'étape (le robot a 40 min en tout)
+PHOTOS_FIN_ROBOT = 32 * 60          # robot lancé depuis plus de 32 min : plus aucun téléchargement (le passage serait coupé à 40 min
+                                    # et rien ne serait publié ; les 29 et 30/11, trois passages ont été coupés avant cette étape)
+PHOTOS_OCTETS = 300_000_000         # 300 Mo copiés au plus par passage (le premier en copie ~95) : une source piégée qui annonce
+                                    # des milliers d'images énormes ne peut pas faire exploser la taille du dépôt
+DEBUT_ROBOT = time.time()           # chargé au démarrage du robot
+PHOTOS_GARDE_JOURS = 21             # une copie qu'aucun événement n'utilise plus depuis 3 semaines est effacée
+_SOF = {0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF}
+
+
+def image_dims(b):
+    """(format, largeur, hauteur) lus dans l'en-tête d'une image JPEG, PNG ou WebP ; (None, 0, 0) pour tout le reste
+    (page HTML, SVG, GIF, fichier abîmé). Sans bibliothèque : le robot n'installe rien."""
+    if b[:8] == b"\x89PNG\r\n\x1a\n" and b[12:16] == b"IHDR" and len(b) >= 24:
+        return "png", int.from_bytes(b[16:20], "big"), int.from_bytes(b[20:24], "big")
+    if b[:4] == b"RIFF" and b[8:12] == b"WEBP" and len(b) >= 30:
+        kind = b[12:16]
+        if kind == b"VP8 " and b[23:26] == b"\x9d\x01\x2a":
+            return "webp", int.from_bytes(b[26:28], "little") & 0x3FFF, int.from_bytes(b[28:30], "little") & 0x3FFF
+        if kind == b"VP8L" and b[20] == 0x2F:
+            v = int.from_bytes(b[21:25], "little")
+            return "webp", (v & 0x3FFF) + 1, ((v >> 14) & 0x3FFF) + 1
+        if kind == b"VP8X":
+            return "webp", int.from_bytes(b[24:27], "little") + 1, int.from_bytes(b[27:30], "little") + 1
+        return None, 0, 0
+    if b[:3] == b"\xff\xd8\xff":
+        i = 2
+        while i + 8 < len(b):               # on saute d'un bloc à l'autre jusqu'à celui qui donne la taille
+            if b[i] != 0xFF:
+                break                       # fichier abîmé
+            while i < len(b) and b[i] == 0xFF:
+                i += 1
+            if i + 7 >= len(b):
+                break
+            m = b[i]
+            if m == 0x01 or 0xD0 <= m <= 0xD8:
+                i += 1
+                continue
+            if m in _SOF:
+                return "jpeg", int.from_bytes(b[i + 6:i + 8], "big"), int.from_bytes(b[i + 4:i + 6], "big")
+            n = int.from_bytes(b[i + 1:i + 3], "big")
+            if m == 0xD9 or n < 2:
+                break
+            i += 1 + n
+    return None, 0, 0
+
+
+def image_valable(b, taille=None):
+    """Ce que l'app fera de ces octets : (True, (format, largeur, hauteur)) si elle les affiche, sinon (False, raison).
+    taille : poids du fichier entier, quand b n'en est que le début."""
+    if (taille or len(b)) > IMG_MAX_OCTETS:
+        return False, "image trop lourde"
+    fmt, w, h = image_dims(b)
+    if fmt is None or not w or not h:
+        return False, "pas une image JPEG, PNG ou WebP"
+    if w > IMG_MAX_COTE or h > IMG_MAX_COTE or w * h > IMG_MAX_PIXELS:
+        return False, "image démesurée"
+    if max(w, h) < IMG_MIN_COTE:
+        return False, f"trop petite ({w}×{h})"
+    return True, (fmt, w, h)
+
+
+def _fichier_local(url):
+    """Fichier du dépôt (posters/ ou photos_lieux/) derrière une adresse raw.githubusercontent.com, sinon None."""
+    if not isinstance(url, str) or not url.startswith(RAW_ROOT):
+        return None
+    rest = url[len(RAW_ROOT):]
+    return HERE / rest if LOCAL_IMG.fullmatch(rest) else None
+
+
+def _adresse_https(url):
+    """Adresse d'image publiable : https seulement (l'iPhone refuse le reste), nom de domaine normal, pas d'identifiant."""
+    if not isinstance(url, str) or len(url) > 2000:
+        return None
+    url = url.strip()
+    if url.startswith("http://"):
+        url = "https://" + url[7:]
+    # le nom de domaine finit par des lettres (« .be ») : jamais une adresse IP, même déguisée (« 0x7f.1 », revue du 30/11)
+    return url if re.match(r"https://[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)*\.[a-z]{2,63}(:443)?/[^\s\"'<>\\]*$", url, re.I) else None
+
+
+def _hote_public(url):
+    """Le nom de domaine pointe-t-il vers Internet (et pas vers la machine du robot ou son réseau interne) ?"""
+    import ipaddress, socket
+    from urllib.parse import urlsplit
+    try:
+        infos = socket.getaddrinfo(urlsplit(url).hostname, 443, proto=socket.IPPROTO_TCP)
+        ips = {ipaddress.ip_address(i[4][0].split("%")[0]) for i in infos}
+    except (OSError, ValueError, UnicodeError):
+        return False
+    return bool(ips) and all(ip.is_global for ip in ips)
+
+
+def _telecharger(url, limite=None, protos="=https"):
+    """(code HTTP, octets) d'une image en https (redirections en https seulement), coupée au-delà de IMG_MAX_OCTETS :
+    une page piégée ne peut ni remplir la mémoire du robot ni le faire attendre plus de 15 s. -g : curl ne développe
+    jamais « [1-999999] » ou « {a,b} » d'une adresse en milliers de requêtes (revue du 30/11)."""
+    limite = limite or IMG_MAX_OCTETS
+    if not _hote_public(url):
+        return "hôte refusé", b""
+    try:
+        p = subprocess.Popen(["curl", "-sLg", "--proto", protos, "--proto-redir", protos, "--max-redirs", "3",
+                              "--connect-timeout", "5", "--max-time", "15", "--max-filesize", str(limite),
+                              "-A", "Mozilla/5.0 (compatible; VivyoBot/1.0; +https://vivyo.app)",
+                              "-w", "%{stderr}%{http_code}", "--", url],
+                             stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+        body = p.stdout.read(limite + 1)
+        if len(body) > limite:
+            p.kill()
+            p.communicate()
+            return "trop lourde", b""
+        _, err = p.communicate(timeout=30)
+        if p.returncode == 63:
+            return "trop lourde", b""
+        if p.returncode != 0:
+            return "000", b""                        # coupé (délai, connexion) : jamais un morceau d'image
+        return err.decode("ascii", "ignore").strip()[-3:], body
+    except Exception:
+        return "000", b""
+
+
+def _nom_copie(url):
+    return "ext-" + hashlib.sha1(url.encode("utf-8")).hexdigest()[:20]
+
+
+def _copie_existante(url):
+    """La copie déjà faite d'une image extérieure (posters/ext-<empreinte>.jpg|png|webp), ou None."""
+    base = _nom_copie(url)
+    for ext in (".jpg", ".png", ".webp"):
+        if (POSTERS / (base + ext)).exists():
+            return POSTERS / (base + ext)
+    return None
+
+
+def _lire_local(path):
+    """(True, dims) ou (False, raison) pour un fichier du dépôt, comme l'app le verra."""
+    try:
+        taille = path.stat().st_size
+        if taille > IMG_MAX_OCTETS:
+            return False, "image trop lourde"
+        with open(path, "rb") as f:
+            debut = f.read(1 << 20)                  # la taille est dans l'en-tête : 1 Mo suffit presque toujours
+        ok, d = image_valable(debut, taille)
+        if not ok and taille > len(debut):
+            ok, d = image_valable(path.read_bytes())
+        return ok, d
+    except OSError:
+        return False, "fichier absent"
+
+
+class _Photos:
+    """État d'un passage : cache des vérifications, budget de temps et de téléchargements."""
+
+    def __init__(self):
+        try:
+            self.cache = json.loads(PHOTOS_CACHE_FILE.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            self.cache = {}
+        for k in ("echecs", "pages", "vues", "attente"):
+            if not isinstance(self.cache.get(k), dict):
+                self.cache[k] = {}
+        self.t0 = time.time()
+        self.essais = self.pages_lues = self.copiees = self.octets = 0
+        self.total = sum(f.stat().st_size for f in POSTERS.glob("ext-*")) if POSTERS.exists() else 0
+
+    def temps_ok(self):
+        now = time.time()
+        return now - self.t0 < PHOTOS_SECONDES and now - DEBUT_ROBOT < PHOTOS_FIN_ROBOT and self.octets < PHOTOS_OCTETS
+
+    def _echec_recent(self, url):
+        e = self.cache["echecs"].get(url)
+        try:
+            return e and (TODAY - date.fromisoformat(e["t"])).days < 3      # une adresse en échec est réessayée après 3 jours
+        except (KeyError, TypeError, ValueError):
+            return False
+
+    def verifier(self, url, telecharger=True):
+        """Adresse à publier pour cette image : (adresse, (format, l, h), "") si l'app l'affichera (copiée dans posters/
+        si elle vient d'un autre site), (adresse, None, "pas vérifiée") si on ne peut pas savoir cette fois-ci (site
+        momentanément indisponible, temps écoulé), (None, None, raison) si elle est cassée, trop petite, ou pas une image."""
+        if isinstance(url, str) and url.startswith(RAW_ROOT):
+            path = _fichier_local(url)
+            if path is None:
+                return None, None, "adresse refusée"
+            ok, d = _lire_local(path)
+            return (url, d, "") if ok else (None, None, d)
+        url = _adresse_https(url)
+        if url is None:
+            return None, None, "adresse refusée (https seulement)"
+        if "fbcdn.net" in url or FB_FAKE_IMG.search(url):
+            return None, None, "adresse Facebook qui expire"
+        copie = _copie_existante(url)
+        if copie:
+            ok, d = _lire_local(copie)
+            if ok:
+                self.cache["vues"][copie.name] = TODAY.isoformat()
+                return RAW_BASE + copie.name, d, ""
+            copie.unlink(missing_ok=True)
+        if self._echec_recent(url):
+            return None, None, self.cache["echecs"][url].get("raison", "échec")
+        if not telecharger or self.essais >= PHOTOS_ESSAIS or not self.temps_ok():
+            return self._pas_verifiee(url)
+        self.essais += 1
+        code, body = _telecharger(url)
+        return self._ranger(url, code, body)
+
+    def _pas_verifiee(self, url):
+        """Image qu'on n'a pas pu vérifier cette fois (site lent, temps du passage écoulé) : gardée telle quelle et
+        réessayée au passage suivant, mais pas plus de 3 jours (un site qui ne répond jamais au robot et sert autre
+        chose aux iPhone n'est pas publié à vie)."""
+        premier = self.cache["attente"].setdefault(url, TODAY.isoformat())
+        try:
+            trop_vieux = (TODAY - date.fromisoformat(premier)).days >= PHOTOS_ATTENTE_JOURS
+        except ValueError:
+            trop_vieux = True
+        return (None, None, "jamais vérifiable") if trop_vieux else (url, None, "pas vérifiée")
+
+    def _ranger(self, url, code, body):
+        if code == "000" or code == "429" or code.startswith("5"):
+            return self._pas_verifiee(url)              # site lent ou momentanément indisponible : on réessaie au passage suivant
+        if code != "200":
+            raison = {"trop lourde": "image trop lourde", "hôte refusé": "adresse hors d'Internet"}.get(code, f"adresse cassée ({code})")
+            self.cache["echecs"][url] = {"t": TODAY.isoformat(), "raison": raison}
+            return None, None, raison
+        ok, d = image_valable(body)
+        if not ok:
+            self.cache["echecs"][url] = {"t": TODAY.isoformat(), "raison": d}
+            return None, None, d
+        if self.octets + len(body) > PHOTOS_OCTETS or self.total + len(body) > PHOTOS_TOTAL:
+            return self._pas_verifiee(url)              # plafond du passage ou du dépôt atteint : copiée plus tard
+        POSTERS.mkdir(exist_ok=True)
+        name = _nom_copie(url) + IMG_EXT[d[0]]
+        (POSTERS / name).write_bytes(body)           # les octets d'origine : ni agrandie, ni recompressée
+        self.octets += len(body)
+        self.total += len(body)
+        self.cache["vues"][name] = TODAY.isoformat()
+        self.cache["echecs"].pop(url, None)
+        self.cache["attente"].pop(url, None)
+        self.copiees += 1
+        return RAW_BASE + name, d, ""
+
+    def telecharger_en_avance(self, urls):
+        """Télécharge en parallèle (8 à la fois) les images extérieures pas encore copiées : le premier passage en a ~550."""
+        from concurrent.futures import ThreadPoolExecutor
+        todo = []
+        for u in dict.fromkeys(_adresse_https(u) for u in urls):
+            if u and not u.startswith(RAW_ROOT) and "fbcdn.net" not in u and not FB_FAKE_IMG.search(u) \
+                    and not _copie_existante(u) and not self._echec_recent(u):
+                todo.append(u)
+        todo = todo[:PHOTOS_COPIES]
+
+        def one(u):
+            return u, (_telecharger(u) if self.temps_ok() else ("000", b""))
+        with ThreadPoolExecutor(8) as ex:
+            for u, (code, body) in ex.map(one, todo):
+                self._ranger(u, code, body)
+
+    def enregistrer(self):
+        limite = (TODAY - timedelta(days=30)).isoformat()
+        self.cache["echecs"] = {u: v for u, v in self.cache["echecs"].items() if isinstance(v, dict) and str(v.get("t")) >= limite}
+        self.cache["pages"] = {u: v for u, v in self.cache["pages"].items() if isinstance(v, dict) and str(v.get("t")) >= limite}
+        self.cache["attente"] = {u: t for u, t in self.cache["attente"].items() if isinstance(t, str) and t >= limite}
+        self.cache["_aide"] = ("Cache de build_events.py (photos des événements) : adresses en échec (réessayées après 3 jours), "
+                               "grandes versions trouvées sur les pages (relues après 7 jours), dernier jour d'utilisation de "
+                               "chaque copie posters/ext-… (effacée après 21 jours sans événement). Peut être vidé sans risque.")
+        PHOTOS_CACHE_FILE.write_text(json.dumps(self.cache, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+
+
+def _identite(url):
+    """Le nom propre d'un fichier image, sans taille ni extension (« 2b9fb4e0e3… », « naaiclub », « a0aqf00000w4pemyau »),
+    pour reconnaître le même fichier en plus grand ailleurs ; None s'il est trop court ou trop banal."""
+    name = (url or "").split("?")[0].split("#")[0].rstrip("/").rsplit("/", 1)[-1]
+    stem = re.sub(r"\.(jpe?g|png|webp|gif)$", "", name, flags=re.I).lower()
+    while True:
+        s = re.sub(r"[-_](\d{2,4}x\d{2,4}|\d{3,4}|scaled|quadrant\(t\)|thumb(nail)?|small|medium|large|mini)$", "", stem)
+        if s == stem:
+            break
+        stem = s
+    if len(stem) < 8 or re.fullmatch(r"(og[-_]?image|image|photo|img|default|thumbnail|visuel|affiche|header|banner|share|logo)\b.{0,10}", stem):
+        return None
+    return stem
+
+
+def _grandes_versions(url):
+    """La grande version probable d'une miniature, sur le même serveur et pour le même fichier : WordPress
+    (photo-300x200.jpg → photo.jpg), dossier « Thumbs » (Rockerill), styles Drupal (Het Depot, Province de Liège),
+    tailles Plone (@@images/image-430-… → @@images/image, Ville de Huy)."""
+    base = (url or "").split("?")[0]
+    out = []
+    for pat, rep in ((r"-\d{2,4}x\d{2,4}(\.(?:jpe?g|png|webp))$", r"\1"),
+                     (r"/(?:Thumbs|thumbs|thumbnails?)/", "/"),
+                     (r"/styles/[A-Za-z0-9_]+/public/", "/"),
+                     (r"/@@images/image(?:-\d+-[0-9a-f]{16,}\.(?:jpe?g|png|webp)|/(?:preview|thumb|mini|large))$", "/@@images/image")):
+        new = re.sub(pat, rep, base, flags=re.I)
+        if new != base:
+            out.append(new)
+    return out
+
+
+IMG_SUR_PAGE = re.compile(r'''(?:src|data-src|data-lazy-src|href|content|srcset)=["']([^"'<>]{1,6000})["']''', re.I)
+
+
+def _images_meme_fichier(page, base, ident):
+    """Adresses d'images de la page qui portent le même nom de fichier (même identité) que la miniature."""
+    from urllib.parse import urljoin
+    out = []
+    for val in IMG_SUR_PAGE.findall(page[:1_500_000]):
+        for part in val.split(","):
+            u = part.strip().split(" ")[0]
+            if re.search(r"\.(?:jpe?g|png|webp)(?:\?|$)", u, re.I) and _identite(u) == ident:
+                out.append(urljoin(base, html.unescape(u)))
+    return list(dict.fromkeys(out))[:12]
+
+
+def _logo_spip(page, base):
+    """Sites SPIP (le Marni…) : la miniature (local/cache-gd2/…) n'a pas de grande version à la même adresse, mais la
+    page de l'événement montre son « logo » dans un lien vers l'original (IMG/logo/…, 1 280 px). Le premier de la page
+    est celui de l'événement (en-tête) ; ceux des autres spectacles viennent plus bas."""
+    from urllib.parse import urljoin
+    head = page[:300_000]                            # l'en-tête est au début de la page
+    k = head.find("spip_logo")
+    if k < 0:
+        return []
+    # sans expression qui revient en arrière (revue du 30/11 : 22 s sur une page piégée) : le dernier « <a » avant le logo,
+    # à 1 500 caractères au plus, sans « </a> » entre les deux, et son lien vers IMG/
+    avant = head[max(0, k - 1500):k]
+    a = avant.lower().rfind("<a ")
+    if a < 0 or "</a" in avant[a:].lower() or ">" not in avant[a:]:
+        return []
+    m = re.match(r'<a\s[^>]{0,300}?href=["\']([^"\'<>]{1,800})["\']', avant[a:], re.I)
+    if not m or not re.search(r"(?:^|/)IMG/[^?#]{1,300}\.(?:jpe?g|png|webp)(?:\?\d{1,20})?$", m.group(1), re.I):
+        return []
+    return [urljoin(base, html.unescape(m.group(1)))]
+
+
+def _lire_page(link):
+    """Page d'un événement, en http(s) seulement, 3 Mo au plus (jamais un fichier de la machine du robot, ni une page sans fin)."""
+    code, body = _telecharger(link, limite=3_000_000, protos="=http,https")
+    return body.decode("utf-8", "ignore") if code == "200" else ""
+
+
+def _og_generiques(events):
+    """Images de partage communes à plusieurs événements sans rapport : l'image par défaut du site (Trix, la billetterie
+    du Het Depot, VisitHuy), jamais l'affiche d'un événement."""
+    titres = {}
+    for e in events:
+        for link in (e.get("url"), e.get("page_url")):
+            if link:
+                titres.setdefault(link, e.get("title") or "")
+    par_og = {}
+    for link, info in _pages_info.items():
+        og = info.get("og") if isinstance(info, dict) else None
+        if og:
+            par_og.setdefault(og, set()).add(link)
+    out = set()
+    for og, links in par_og.items():
+        if len(links) >= 3:
+            out.add(og)
+        elif len(links) == 2:
+            a, b = (_plain_tokens(titres.get(l, "")) for l in links)
+            if not (a and b and (a & b)):
+                out.add(og)
+    return out
+
+
+def _refus_images():
+    """images_refusees.json : adresses, morceaux d'adresse et titres dont l'image est toujours hors sujet."""
+    try:
+        cfg = json.loads(REFUSED_IMAGES_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return set(), [], []
+    titres = []
+    for t in cfg.get("titre_sans_image", []):
+        try:
+            titres.append(re.compile(t, re.I))
+        except (re.error, TypeError):
+            pass
+    return ({u for u in cfg.get("adresses", []) if isinstance(u, str)},
+            [p for p in cfg.get("adresse_contient", []) if isinstance(p, str) and len(p) >= 12], titres)
+
+
+def _affiche_en_grand(e, ph, generiques, refusees, morceaux):
+    """La propre affiche de l'événement, en assez grand pour l'app : grande version du même fichier, image de sa page,
+    ou même fichier en plus grand sur sa page. (adresse, dims) ou (None, None)."""
+    cur = e.get("image") or ""
+    memes = set(_grandes_versions(cur)) if cur else set()      # le même fichier en grand : sûr, même s'il s'appelle « …logo… »
+    cands = list(memes)
+    links = [l for l in dict.fromkeys((e.get("url"), e.get("page_url")))
+             if l and _site_host(l) and not SKIP_PAGES.match(l) and not _is_home(l)]
+    for link in links:
+        og = (_pages_info.get(link) or {}).get("og")
+        if og and og not in generiques:
+            cands += [og] + _grandes_versions(og)
+    ident, spip = _identite(cur), "/local/cache-" in cur
+    if ident or spip:
+        for link in links:
+            key = f"{link}|{ident or 'spip'}"
+            got = ph.cache["pages"].get(key)
+            try:
+                fresh = isinstance(got, dict) and (TODAY - date.fromisoformat(got.get("t", ""))).days < 7
+            except ValueError:
+                fresh = False
+            if not fresh and ph.pages_lues < PHOTOS_PAGES and ph.temps_ok():
+                ph.pages_lues += 1
+                try:
+                    page = _lire_page(link)
+                    got = {"t": TODAY.isoformat(), "images": _images_meme_fichier(page, link, ident) if ident else [],
+                           "logo": _logo_spip(page, link) if spip and _site_host(link) == _site_host(cur) else []}
+                except Exception:
+                    got = {"t": TODAY.isoformat(), "images": [], "logo": []}
+                ph.cache["pages"][key] = got
+            if isinstance(got, dict):
+                cands += [u for u in got.get("images", []) if isinstance(u, str)]
+                logos = [u for u in got.get("logo", []) if isinstance(u, str)]
+                memes.update(logos)                   # le logo SPIP de l'article, rangé dans IMG/logo/ : c'est son affiche
+                cands += logos
+    best = None
+    for c in dict.fromkeys(cands):
+        if c == cur or c in refusees or any(p in c for p in morceaux) or (c not in memes and BAD_IMG.search(c)):
+            continue
+        url, d, _ = ph.verifier(c)
+        if url and d and (best is None or max(d[1:]) > max(best[1][1:])):
+            best = (url, d)
+    return best or (None, None)
+
+
+VENUE_RUE = re.compile(r"^\s*(\d|rue\b|place\b|pl\.|avenue\b|av\.|boulevard\b|bd\b|chauss[ée]e\b|quai\b|chemin\b|route\b|square\b|parvis\b|"
+                       r"esplanade\b|impasse\b|all[ée]e\b|[a-z]*straat\b|[a-z]*plein\b|[a-z]*laan\b|[a-z]*steenweg\b|[a-z]*weg\b)", re.I)
+VENUE_MOTS_VIDES = {"le", "la", "les", "de", "du", "des", "d", "l", "et", "the", "of", "and", "a", "au", "aux", "en", "het", "van", "den", "der",
+                    "belgique", "belgium", "belgie", "belgien", "liege", "bruxelles", "brussel", "brussels"}
+
+
+def _mots_du_lieu(nom, ville=""):
+    mots = set(re.findall(r"[a-z0-9]+", _plain(nom)))
+    return frozenset(mots - VENUE_MOTS_VIDES - set(re.findall(r"[a-z0-9]+", _plain(ville))))
+
+
+def _index_lieux():
+    """Les lieux de places.json qui ont une photo, rangés par les mots exacts de leur nom."""
+    try:
+        lieux = json.loads((HERE / "places.json").read_text(encoding="utf-8"))["places"]
+    except (OSError, ValueError, KeyError, TypeError):
+        return {}
+    index = {}
+    for p in lieux:
+        if not isinstance(p, dict) or not _adresse_https(p.get("image")) or p.get("lat") is None or p.get("lon") is None:
+            continue
+        mots = _mots_du_lieu(p.get("name") or "", p.get("city") or "")
+        if any(len(m) >= 4 and m not in GENERIC_WORDS for m in mots):
+            index.setdefault(mots, []).append(p)
+    return index
+
+
+def _photos_lieux_choisies():
+    """Règles de photos_lieux_evenements.json : photos de lieux choisies et relues à l'œil, copiées dans le dépôt."""
+    try:
+        cfg = json.loads(PHOTOS_LIEUX_FILE.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return []
+    except (OSError, ValueError) as ex:
+        REPORT.append({"source": "Photos des lieux (événements)", "ok": False, "erreur": str(ex)[:120]})
+        return []
+    regles = []
+    for r in cfg.get("lieux", []) if isinstance(cfg, dict) else []:
+        if not isinstance(r, dict):
+            continue
+        photos = [p for p in r.get("photos", []) if isinstance(p, dict) and _fichier_local(p.get("image"))]
+        try:
+            lieu = re.compile(r["lieu"], re.I) if isinstance(r.get("lieu"), str) else None
+        except re.error:
+            continue
+        if photos and (lieu or isinstance(r.get("source"), str)):
+            regles.append({"nom": str(r.get("nom") or "")[:60], "source": r.get("source"), "lieu": lieu,
+                           "ville": r.get("ville"), "photos": photos})
+    return regles
+
+
+def _photo_du_lieu(e, regles, index, ph):
+    """Une vraie photo du lieu de l'événement : (adresse, crédit) ou (None, None)."""
+    venue, city = e.get("venue") or "", e.get("city") or ""
+    for r in regles:
+        if (not r["source"] or e.get("source") == r["source"]) and (not r["lieu"] or r["lieu"].search(venue[:300])) \
+                and (not r["ville"] or _plain(r["ville"]) == _plain(city)):
+            # plusieurs photos du même lieu : chaque événement garde toujours la même (d'un passage à l'autre)
+            k = int(hashlib.sha1(e["id"].encode("utf-8")).hexdigest(), 16)
+            for i in range(len(r["photos"])):
+                p = r["photos"][(k + i) % len(r["photos"])]
+                url, d, _ = ph.verifier(p["image"])
+                if url and d:
+                    credit = str(p.get("credit") or "").strip()
+                    return url, (f"{r['nom']} · {credit}" if credit else r["nom"])[:120]
+    if not venue or VENUE_RUE.match(venue):
+        return None, None                           # une rue ou une adresse n'est pas un lieu : pas de photo « du coin »
+    mots = _mots_du_lieu(venue, city)
+    for p in index.get(mots, []):
+        try:
+            if _km([e["lat"], e["lon"]], [float(p["lat"]), float(p["lon"])]) > 0.3:
+                continue
+        except (KeyError, TypeError, ValueError):
+            continue
+        url = _adresse_https(p.get("image"))
+        if url and (BAD_IMG.search(url) or re.search(r"default|logo|placeholder", url, re.I)):
+            continue                                # l'image par défaut du site du lieu (og-default.jpg…) n'est pas une photo
+        if url and url.startswith(RAW_ROOT):
+            url = ph.verifier(url)[0]
+        # sinon : la photo de sa fiche, servie par son site ou par Google (via le Worker), relue avec les lieux. Pas de copie
+        # (les photos Google ne doivent pas être recopiées ailleurs).
+        if url:
+            credit = str(p.get("image_credit") or "").strip()
+            nom = str(p.get("name") or "").strip()
+            return url, (f"{nom} · {credit}" if credit else nom)[:120]
+    return None, None
+
+
+def photo_pour_chaque_evenement(events):
+    """Chaque événement repart avec une photo que l'app affichera vraiment (voir l'en-tête de cette partie)."""
+    ph = _Photos()
+    generiques = _og_generiques(events)
+    refusees, morceaux, titres_refuses = _refus_images()
+    regles, index = _photos_lieux_choisies(), _index_lieux()
+    ph.telecharger_en_avance(e.get("image") for e in events if e.get("image"))
+    raisons, sans, grandes, lieux = {}, [], 0, 0
+    for e in events:
+        e.pop("image_lieu", None)
+        cur = e.get("image")
+        url, d, why = ph.verifier(cur, telecharger=False) if cur else (None, None, "aucune image")
+        if url:
+            e["image"] = url                    # copie dans posters/ (ou l'adresse d'origine, pas encore vérifiée)
+            continue
+        # « be•at Premium »… : l'image de la page est toujours hors sujet (le salon Mastercard) → directement la photo du lieu
+        refuse = any(t.search(e.get("title") or "") for t in titres_refuses)
+        big = None if refuse else _affiche_en_grand(e, ph, generiques, refusees, morceaux)[0]
+        if big:
+            e["image"] = big
+            e.pop("image_credit", None)
+            grandes += 1
+            continue
+        url, credit = _photo_du_lieu(e, regles, index, ph)
+        if url:
+            e["image"], e["image_credit"], e["image_lieu"] = url, credit, True
+            lieux += 1
+            continue
+        e["image"] = None
+        e.pop("image_credit", None)
+        raisons[why] = raisons.get(why, 0) + 1
+        sans.append({"id": e["id"], "titre": e["title"][:80], "lieu": (e.get("venue") or "")[:60], "ville": e.get("city") or "",
+                     "source": e.get("source") or "", "raison": why})
+    # copies d'images extérieures qu'aucun événement n'utilise plus depuis 3 semaines : effacées (le dépôt ne grossit pas sans fin)
+    utilisees = {(e.get("image") or "")[len(RAW_BASE):] for e in events if (e.get("image") or "").startswith(RAW_BASE)}
+    for name in utilisees:
+        if name.startswith("ext-"):
+            ph.cache["vues"][name] = TODAY.isoformat()
+    limite, effacees = (TODAY - timedelta(days=PHOTOS_GARDE_JOURS)).isoformat(), 0
+    for f in POSTERS.glob("ext-*") if POSTERS.exists() else []:
+        if f.name not in utilisees and ph.cache["vues"].get(f.name, "") < limite:
+            f.unlink(missing_ok=True)
+            ph.cache["vues"].pop(f.name, None)
+            effacees += 1
+    ph.cache["vues"] = {k: v for k, v in ph.cache["vues"].items() if (POSTERS / k).exists()}
+    ph.enregistrer()
+    REPORT.append({"source": "Photos des événements", "ok": True, "avec_photo": sum(1 for e in events if e.get("image")),
+                   "total": len(events), "copiees_dans_posters": ph.copiees, "grandes_versions": grandes,
+                   "photos_du_lieu": lieux, "copies_effacees": effacees, "pages_relues": ph.pages_lues,
+                   "secondes": round(time.time() - ph.t0)})
+    return {"sans_photo": len(sans), "raisons": raisons, "liste": sans[:200]}
+
+
 SPONSORS_FILE = HERE / "sponsors.json"
 
 
@@ -2655,8 +3247,9 @@ def main():
     uniq = merge_duplicates(uniq)
     try:
         old = {e["id"]: e for e in json.loads(OUT.read_text())["events"]
-               if e.get("image") and not FB_FAKE_IMG.search(e["image"]) and "wikimedia.org" not in e["image"]}
-        for e in uniq:                  # on ne reprend que les vraies affiches : les photos libres sont revérifiées
+               if e.get("image") and not FB_FAKE_IMG.search(e["image"]) and "wikimedia.org" not in e["image"]
+               and not e.get("image_lieu")}
+        for e in uniq:                  # on ne reprend que les vraies affiches : les photos des lieux sont rechoisies à chaque passage
             prev = old.get(e["id"])
             if not e.get("image") and prev:
                 e["image"] = prev["image"]
@@ -2673,19 +3266,25 @@ def main():
                 e["image"] = RAW_BASE + name
                 break
     enrich_from_pages(uniq, limit=300)              # prix, description, photo, heure ; ~0,5 s par page, gardé 14 jours
-    # Sans image de l'événement lui-même : rien (l'app montre la photo vérifiée de la catégorie). Plus de photo Wikimedia
-    # « du lieu » pour un événement (17/11/2026, demande de Dylan) : le lieu est souvent une rue ou la ville, et la photo
-    # trouvée n'avait rien à voir (une chapelle pour un souper de foot, Bruxelles… au Canada, un coucou pour Forest National).
-    # Une mauvaise image est pire qu'une image de catégorie. venue_photo reste utilisé pour les lieux (fiches vérifiées).
+    # Pas de recherche Wikimedia automatique « du lieu » pour un événement (17/11/2026) : le lieu est souvent une rue ou la
+    # ville, et la photo trouvée n'avait rien à voir (une chapelle pour un souper de foot, Bruxelles… au Canada). Depuis le
+    # 30/11, un événement sans affiche prend la photo de SON lieu, choisie à l'œil ou celle de sa fiche dans places.json
+    # (photo_pour_chaque_evenement, plus bas). venue_photo reste utilisé pour les lieux (fiches vérifiées).
     drop_refused_images(uniq)
     apply_chosen_images(uniq)                       # après le tri : une image choisie à la main passe avant tout
     try:
         build_places()
     except Exception as ex:
         print(f"Lieux : ÉCHEC ({ex}), on garde la liste précédente", file=sys.stderr)
+    try:                                            # après les lieux : places.json est à jour
+        photos = photo_pour_chaque_evenement(uniq)
+    except Exception as ex:                         # une erreur ici ne doit jamais bloquer la mise à jour des événements
+        print(f"Photos des événements : ÉCHEC ({ex})", file=sys.stderr)
+        REPORT.append({"source": "Photos des événements", "ok": False, "erreur": str(ex)[:300]})
+        photos = None
     (HERE / "rapport.json").write_text(json.dumps(
         {"genere": datetime.now().isoformat(timespec="seconds"), "sources": REPORT,
-         "avec_image": sum(1 for e in uniq if e.get("image")), "total": len(uniq)},
+         "avec_image": sum(1 for e in uniq if e.get("image")), "total": len(uniq), "photos": photos},
         ensure_ascii=False, indent=2), encoding="utf-8")
     # fallback_images.json (photos de catégorie) est choisi et vérifié à l'œil : le robot n'y touche plus
     apply_sponsors(uniq)
