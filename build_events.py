@@ -2530,10 +2530,15 @@ def ticketmaster():
                 title = it["name"].strip()
                 # « Westlife 25 | be•at Premium Comfort Experience » : un forfait VIP du même concert, pas un autre spectacle.
                 # On garde le nom du concert (la fusion des doublons le réunit à la vraie fiche quand elle existe).
-                title = re.split(r"\s*\|\s*(?=be.at\b|premium\b|vip\b|hospitality\b)", title, maxsplit=1, flags=re.I)[0].strip()
+                parts = re.split(r"\s*\|\s*(?=be.at\b|premium\b|vip\b|hospitality\b)", title, maxsplit=1, flags=re.I)
+                title, forfait = parts[0].strip(), len(parts) > 1
                 base = title.split(" - ")[0].strip()
-                if not img:                                  # pas de photo pour l'événement : celle de l'artiste (même API officielle)
-                    att = sorted(((it.get("_embedded") or {}).get("attractions") or [{}])[0].get("images") or [], key=lambda i: i.get("width") or 0)
+                # pas de photo pour l'événement, ou un forfait VIP (sa photo est celle du salon « Mastercard Lounge », la même
+                # pour tous les concerts : relecture du 30/11) → la photo de l'artiste (même API officielle), ou rien
+                if not img or forfait:
+                    atts = [a for a in (it.get("_embedded") or {}).get("attractions") or [] if isinstance(a, dict)] or [{}]
+                    artiste = next((a for a in atts if _plain_tokens(a.get("name") or "") & _plain_tokens(base)), atts[0])
+                    att = sorted(artiste.get("images") or [], key=lambda i: i.get("width") or 0)
                     att_big = [i for i in att if (i.get("width") or 0) >= 640]
                     img = (next((i for i in att_big if i.get("ratio") == "16_9"), None) or (att_big[0] if att_big else None) or (att[-1] if att else {})).get("url")
                 k = (re.sub(r"\W+", "", base.lower()), (venue.get("name") or "").lower())
@@ -2884,6 +2889,27 @@ def _grandes_versions(url):
     return out
 
 
+# l'image par défaut d'un site, montrée quand on partage n'importe laquelle de ses pages (relecture du 30/11 : « facebook.jpg »
+# du Live Café, « og-image » de Trix et Recyclart, « Facebook-cover » du Reflektor, « facebook_cta » du Forum)
+IMG_PAR_DEFAUT = re.compile(r"/(?:[^/?#]*[-_])?(?:facebook|share|sharing|social|default|og[-_]?image|logo|placeholder|fallback)"
+                            r"(?:[-_.][^/?#]*)?\.(?:jpe?g|png|webp)(?:\?|$)", re.I)
+OG_META = (r'<meta[^>]{1,1500}property=["\']og:image["\'][^>]{0,1500}content=["\']([^"\']{1,1000})',
+           r'<meta[^>]{1,1500}content=["\']([^"\']{1,1000})["\'][^>]{0,1500}property=["\']og:image["\']',
+           r'<meta[^>]{1,1500}name=["\']twitter:image["\'][^>]{0,1500}content=["\']([^"\']{1,1000})')
+
+
+def _image_de_partage(page, base):
+    """L'image de partage (og:image) que la page de l'événement déclare elle-même, sinon None. Jamais « la première
+    image de la page » : elle peut être l'affiche d'un autre événement (leçon des pages Facebook du 25/11)."""
+    from urllib.parse import urljoin
+    head = page[:300_000]
+    for pat in OG_META:
+        m = re.search(pat, head, re.I)
+        if m:
+            return urljoin(base, html.unescape(m.group(1)))
+    return None
+
+
 IMG_SUR_PAGE = re.compile(r'''(?:src|data-src|data-lazy-src|href|content|srcset)=["']([^"'<>]{1,6000})["']''', re.I)
 
 
@@ -2926,9 +2952,30 @@ def _lire_page(link):
     return body.decode("utf-8", "ignore") if code == "200" else ""
 
 
+MOTS_BANALS = {"concert", "live", "soiree", "party", "spectacle", "show", "present", "presente", "festival", "expo", "exposition",
+               "avec", "pour", "sur", "van", "het", "een", "met", "feat", "tour", "night", "extra", "date", "edition"}
+
+
+def _mots_titre(t):
+    return {w for w in _plain_tokens(t) if len(w) >= 3 and not w.isdigit() and w not in MOTS_BANALS}
+
+
+def _titre_de_l_adresse(link):
+    """« …/concert/the-jazz-room-un-voyage-au-coeur/ » → « the jazz room un voyage au coeur » ; rien si l'adresse n'a pas
+    de nom de page lisible (« …/newwebskin?event=46 »)."""
+    from urllib.parse import urlsplit
+    try:
+        seg = [s for s in urlsplit(link).path.split("/") if s][-1]
+    except (ValueError, IndexError):
+        return ""
+    mots = re.findall(r"[a-zA-Z]{2,}", seg)
+    return " ".join(mots) if len(mots) >= 2 else ""
+
+
 def _og_generiques(events):
     """Images de partage communes à plusieurs événements sans rapport : l'image par défaut du site (Trix, la billetterie
-    du Het Depot, VisitHuy), jamais l'affiche d'un événement."""
+    du Het Depot, VisitHuy), jamais l'affiche d'un événement. Le visuel d'une série (« The Jazz Room » du Reflektor, le
+    même sur ses 3 dates) reste une vraie affiche : les titres ont un mot en commun (relecture du 30/11)."""
     titres = {}
     for e in events:
         for link in (e.get("url"), e.get("page_url")):
@@ -2941,12 +2988,12 @@ def _og_generiques(events):
             par_og.setdefault(og, set()).add(link)
     out = set()
     for og, links in par_og.items():
-        if len(links) >= 3:
-            out.add(og)
-        elif len(links) == 2:
-            a, b = (_plain_tokens(titres.get(l, "")) for l in links)
-            if not (a and b and (a & b)):
-                out.add(og)
+        if len(links) < 2:
+            continue
+        # le titre de l'événement, sinon le nom de la page ; une page sans titre lisible compte comme « sans rapport »
+        mots = [_mots_titre(titres.get(l) or _titre_de_l_adresse(l)) for l in links]
+        if not set.intersection(*mots):
+            out.add(og)                  # événements sans rapport (ou inconnus, par prudence) : l'image du site
     return out
 
 
@@ -2976,7 +3023,25 @@ def _affiche_en_grand(e, ph, generiques, refusees, morceaux):
              if l and _site_host(l) and not SKIP_PAGES.match(l) and not _is_home(l)]
     for link in links:
         og = (_pages_info.get(link) or {}).get("og")
-        if og and og not in generiques:
+        if not og:
+            # page pas encore lue par le robot (souvent la 2e page d'un événement, lue seulement quand il n'avait pas
+            # d'image) : on lit son image de partage, une fois par semaine au plus
+            key = f"{link}|og"
+            got = ph.cache["pages"].get(key)
+            try:
+                fresh = isinstance(got, dict) and (TODAY - date.fromisoformat(got.get("t", ""))).days < 7
+            except ValueError:
+                fresh = False
+            if not fresh and ph.pages_lues < PHOTOS_PAGES and ph.temps_ok():
+                ph.pages_lues += 1
+                try:
+                    found = reflektor_poster(link) or _image_de_partage(_lire_page(link), link)
+                except Exception:
+                    found = None
+                got = {"t": TODAY.isoformat(), "images": [found] if isinstance(found, str) else []}
+                ph.cache["pages"][key] = got
+            og = next(iter(got.get("images") or []), None) if isinstance(got, dict) else None
+        if isinstance(og, str) and og not in generiques and not IMG_PAR_DEFAUT.search(og):
             cands += [og] + _grandes_versions(og)
     ident, spip = _identite(cur), "/local/cache-" in cur
     if ident or spip:

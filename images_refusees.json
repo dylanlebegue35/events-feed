@@ -1,7 +1,16 @@
 {
-  "_aide": "Images d'événements relues à l'œil et refusées : l'app montre alors la photo vérifiée de la catégorie. adresses = adresse exacte ; adresse_contient = morceau d'adresse (8 caractères au moins) ; titre_sans_image = expressions (titres) dont l'image est toujours hors sujet. Relecture complète du 17/11/2026 : 1 093 images vues, 3 problèmes.",
+  "_aide": "Images d'événements relues à l'œil et refusées : le robot cherche alors une autre affiche ou une vraie photo du lieu (depuis le 30/11). adresses = adresse exacte ; adresse_contient = morceau d'adresse (8 caractères au moins) ; titre_sans_image = expressions (titres) dont l'image est toujours hors sujet. Relecture complète du 17/11/2026 : 1 093 images vues, 3 problèmes. Relecture du 30/11/2026 (2 139 images vues) : photos des salons VIP de Ticketmaster (Mastercard Lounge, Lotto Lounge, Legacy Lounge) à la place de l'artiste, logo du Live Café, couverture Facebook blanche (Skarbone 14).",
   "adresses": [
-    "https://www.leforum.be/visuel/SlideFront/GERRA510.jpg"
+    "https://www.leforum.be/visuel/SlideFront/GERRA510.jpg",
+    "https://s1.ticketm.net/dam/a/3a7/7e23851b-9b2b-47a7-8ae9-11ddcc1813a7_RETINA_PORTRAIT_16_9.jpg",
+    "https://s1.ticketm.net/dam/a/37b/7cf458ca-6be9-44ae-be46-303c4d85437b_RETINA_PORTRAIT_16_9.jpg",
+    "https://s1.ticketm.net/dam/c/060/c5c08e7a-9912-456c-a060-2758be94e060_105881_RETINA_PORTRAIT_16_9.jpg",
+    "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0fdb5d1a72ca1f6a7417.jpg",
+    "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-af92953c47a32f3e0958.jpg",
+    "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d86a62e6e43248398c92.jpg",
+    "https://www.livecafe.be/assets/frontend/images/facebook.jpg?v=104",
+    "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a565b8e9092f0b25af06.jpg",
+    "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-977235471546198.jpg"
   ],
   "adresse_contient": [
     "visithuy.be/site/Images/boire-manger"
