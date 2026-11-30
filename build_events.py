@@ -1260,7 +1260,7 @@ def restos_cartes(lieux, max_reads=150):
         memo = memo if isinstance(memo, dict) else {}
     except Exception:
         memo = {}
-    reads, today, debut = 0, date.today(), time.time()
+    reads, today, debut, relus_c = 0, date.today(), time.time(), 0
     for p in sorted(lieux, key=lambda x: x.get("quality") is None):      # les mieux notés d'abord
         site = p.get("website")
         if p.get("kind") != "restaurant" or not site or not own_site(p.get("name"), site):
@@ -1273,10 +1273,15 @@ def restos_cartes(lieux, max_reads=150):
         if m and m.get("s") not in (None, site):      # le site du resto a changé (OSM est modifiable par tous) : on relit
             age = 999
         # 4 min au plus (revue du 23/11) : 150 sites morts à 12 s chacun prendraient 30 des 40 minutes du robot
-        # 30/11/2026 : on relit aussi une fois les restos lus avant qu'on note leur cuisine (« c ») : 150 par passage au plus
-        if (age > 30 or (m is not None and "c" not in m)) and reads < max_reads and time.time() - debut < 240 \
+        # 30/11/2026 : on relit aussi une fois les restos lus avant qu'on note leur cuisine (« c ») ; sobre, pour ne pas
+        # rapprocher le robot de ses 40 minutes : 40 sites et 90 s au plus par passage pour ce rattrapage
+        rattrapage = age <= 30 and m is not None and "c" not in m
+        if rattrapage and (relus_c >= 40 or time.time() - debut > 90):
+            rattrapage = False
+        if (age > 30 or rattrapage) and reads < max_reads and time.time() - debut < 240 \
                 and not temps_ecoule():
             reads += 1
+            relus_c += rattrapage
             try:
                 _DERNIERE_PAGE.clear()
                 carte, resa = _carte_et_resa(site)
