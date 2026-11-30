@@ -18,6 +18,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from page_text import fetch, to_text
+from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons   # 30/11/2026 : libellés des restos, doublons
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "events.json"
@@ -512,19 +513,7 @@ RESTO_CITIES = {"Liège": (50.6412, 5.5718, 6.5),       # ville : (lat, lon, ray
                 "Huy": (50.5182, 5.2394, 1.5), "Arlon": (49.6833, 5.8167, 1.5), "Tournai": (50.6056, 3.3889, 2.0),
                 "Anvers": (51.2194, 4.4025, 3.5), "Gand": (51.0543, 3.7174, 3.0), "Louvain": (50.8798, 4.7005, 2.5),
                 "Bruges": (51.2093, 3.2247, 2.5), "Hasselt": (50.9307, 5.3378, 2.0)}
-CUISINES = {
-    "italian": "Restaurant italien", "pizza": "Pizzeria", "pasta": "Restaurant italien", "french": "Restaurant français",
-    "regional": "Cuisine belge", "belgian": "Cuisine belge", "local": "Cuisine belge", "brasserie": "Brasserie",
-    "friture": "Friterie", "chinese": "Restaurant chinois", "asian": "Restaurant asiatique", "japanese": "Restaurant japonais",
-    "sushi": "Sushi", "ramen": "Ramen", "thai": "Restaurant thaï", "vietnamese": "Restaurant vietnamien",
-    "korean": "Restaurant coréen", "indian": "Restaurant indien", "lebanese": "Restaurant libanais",
-    "syrian": "Restaurant syrien", "turkish": "Restaurant turc", "greek": "Restaurant grec", "moroccan": "Restaurant marocain",
-    "couscous": "Restaurant marocain", "african": "Restaurant africain", "mexican": "Restaurant mexicain",
-    "spanish": "Restaurant espagnol", "tapas": "Tapas", "portuguese": "Restaurant portugais", "mediterranean": "Cuisine méditerranéenne",
-    "burger": "Burgers", "steak_house": "Grill", "grill": "Grill", "meat": "Grill", "seafood": "Poissons et fruits de mer",
-    "fish": "Poissons et fruits de mer", "vegan": "Restaurant végétarien", "vegetarian": "Restaurant végétarien",
-    "international": "Cuisine du monde", "fusion": "Cuisine fusion", "afghan": "Restaurant afghan",
-}
+# CUISINES (tag « cuisine » d'OpenStreetMap -> libellé) : dans regles_lieux.py depuis le 30/11/2026
 # cantines d'école, d'hôpital ou d'université (pas « Cantine sans patron » ni « Le Réfectoire », de vrais restos de Liège)
 RESTO_SKIP = re.compile(r"\b(poker|school|internat|caf[ée]t[ée]ria|maison de repos|h[ôo]pital|clinique|"
                         r"restaurant (scolaire|d'entreprise|universitaire)|resto u)\b", re.I)
@@ -592,7 +581,7 @@ def restos_osm(prev=()):
                 continue
             seen.add(key)
             cuisines = [c.strip() for c in (t.get("cuisine") or "").split(";") if c.strip()]
-            label = next((CUISINES[c] for c in cuisines if c in CUISINES), "Restaurant")
+            label = libelle_resto(cuisines, name)     # tag « cuisine », sinon le nom (« Pizzeria Napoli ») ; regles_lieux.py
             site = (t.get("website") or t.get("contact:website") or "").strip() or None
             if site and not re.match(r"https?://", site, re.I):
                 site = "https://" + site
@@ -1185,7 +1174,13 @@ def _page_resto(site):
                         "-A", "Mozilla/5.0 (compatible; StudioAppsBot/1.0; +events-feed)", "--", site], capture_output=True)
     if r.returncode != 0:
         raise RuntimeError(f"curl {r.returncode}")
-    return r.stdout[:3_000_000].decode("utf-8", errors="ignore")
+    page = r.stdout[:3_000_000].decode("utf-8", errors="ignore")
+    _DERNIERE_PAGE.clear()
+    _DERNIERE_PAGE[site] = page[:200_000]       # son titre et sa description disent souvent la cuisine (restos_cartes)
+    return page
+
+
+_DERNIERE_PAGE = {}
 
 
 def _carte_et_resa(site):
@@ -1231,19 +1226,24 @@ def restos_cartes(lieux, max_reads=150):
         if m and m.get("s") not in (None, site):      # le site du resto a changé (OSM est modifiable par tous) : on relit
             age = 999
         # 4 min au plus (revue du 23/11) : 150 sites morts à 12 s chacun prendraient 30 des 40 minutes du robot
-        if age > 30 and reads < max_reads and time.time() - debut < 240:
+        # 30/11/2026 : on relit aussi une fois les restos lus avant qu'on note leur cuisine (« c ») : 150 par passage au plus
+        if (age > 30 or (m is not None and "c" not in m)) and reads < max_reads and time.time() - debut < 240:
             reads += 1
             try:
+                _DERNIERE_PAGE.clear()
                 carte, resa = _carte_et_resa(site)
-                m = {"t": today.isoformat(), "s": site, "menu": carte, "booking": resa}
+                m = {"t": today.isoformat(), "s": site, "menu": carte, "booking": resa,
+                     "c": cuisine_du_site(_DERNIERE_PAGE.get(site))}
             except Exception:
                 m = {"t": today.isoformat(), "s": site, "menu": (m or {}).get("menu") if age < 999 else None,
-                     "booking": (m or {}).get("booking") if age < 999 else None}
+                     "booking": (m or {}).get("booking") if age < 999 else None, "c": (m or {}).get("c") if age < 999 else None}
             memo[p["id"]] = m
         elif age == 999 and m:                         # site changé mais pas relu ce passage-ci : on ne garde pas l'ancien
             m = None
         if m:
             p["menu"], p["booking"] = m.get("menu"), m.get("booking")
+            if isinstance(m.get("c"), str):
+                p["_cuisine_site"] = m["c"]           # utilisé par build_places si le nom ne dit rien
     RESTOS_CARTES.write_text(json.dumps(memo, ensure_ascii=False, indent=1), encoding="utf-8")
     REPORT.append({"source": "Restos : cartes et réservations", "ok": True, "sites_lus": reads,
                    "cartes": sum(1 for p in lieux if p.get("menu")), "reservations": sum(1 for p in lieux if p.get("booking"))})
@@ -1439,6 +1439,21 @@ def build_places():
                 p["image"], p["image_credit"] = got
     if not restos_published():          # rubrique Restos : seulement avec l'app v1.1 (google_places.json, restaurants.publier)
         lieux = [p for p in lieux if p.get("kind") != "restaurant"]
+    # 30/11/2026 : un libellé précis pour les restos « Restaurant » (le nom, sinon ce que dit leur site), comme sur TheFork
+    for p in lieux:
+        if p.get("kind") == "restaurant":
+            label = libelle_resto((), p.get("name"), p.get("kind_label"))
+            if label == "Restaurant" and isinstance(p.get("_cuisine_site"), str):
+                label = p["_cuisine_site"]
+            p["kind_label"] = label
+    # même site web, à moins de 150 m, même famille de lieux = un seul lieu (Contes de Salme / Goûts et Merveilles, Vielsalm)
+    lieux, fusions = fusionner_doublons(lieux, own_site)
+    if fusions and fusions[0][2].startswith("garde-fou"):
+        REPORT.append({"source": "Lieux en double (même site, moins de 150 m)", "ok": False, "erreur": fusions[0][2]})
+        fusions = []
+    if fusions:
+        print(f"Lieux en double fusionnés : {len(fusions)} (" + " ; ".join(f"{a} ← {b}" for a, b, _ in fusions[:8]) + " …)")
+    REPORT.append({"source": "Lieux en double (même site, moins de 150 m)", "ok": True, "fusionnes": len(fusions)})
     seen = set()
     lieux = [q for q in (_safe_place(p) for p in lieux) if q and not (q["id"] in seen or seen.add(q["id"]))]
     texte = places_texte(lieux)

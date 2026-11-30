@@ -20,7 +20,7 @@ import subprocess
 import sys
 import time
 import unicodedata
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote, unquote
 
@@ -96,11 +96,95 @@ OSM_KINDS = {
     ("sport", "skiing"): ("ski", "Ski & luge"),
     ("natural", "cave_entrance"): ("cave", "Grottes à visiter"),
     ("sport", "footgolf"): ("minigolf", "Footgolf"),
+    # 30/11/2026, Dylan : « tu mets ta loc ou une ville (Namur…) et boum, t'as les bowlings, les padels, les tennis en
+    # location, le billard, l'arcade, le kayak… autour ». Ce qu'il cherche quand il est « touriste à Namur ».
+    ("sport", "9pin"): ("bowling", "Bowling"),
+    ("sport", "snooker"): ("billiards", "Billard"),
+    ("rental", "sup"): ("kayak", "Stand-up paddle"),
+    ("rental", "stand_up_paddleboard"): ("kayak", "Stand-up paddle"),
+    ("sport", "stand_up_paddleboarding"): ("kayak", "Stand-up paddle"),
+    ("sport", "tennis"): ("tennis", "Tennis"),
+    ("leisure", "swimming_pool"): ("swimming", "Piscine"),
+    ("sport", "swimming"): ("swimming", "Piscine"),
+    ("leisure", "golf_course"): ("golf", "Golf"),
+    ("golf", "driving_range"): ("golf", "Practice de golf"),
+    ("sport", "golf"): ("golf", "Golf"),
+    ("leisure", "horse_riding"): ("horse", "Équitation"),
+    ("sport", "equestrian"): ("horse", "Équitation"),
+    ("sport", "squash"): ("squash", "Squash"),
+    ("sport", "badminton"): ("squash", "Badminton"),
+    ("sport", "boules"): ("petanque", "Pétanque"),
+    ("sport", "petanque"): ("petanque", "Pétanque"),
+    ("amenity", "bicycle_rental"): ("bike", "Location de vélos"),
+    ("service:bicycle:rental", "yes"): ("bike", "Location de vélos"),
+    ("rental", "bicycle"): ("bike", "Location de vélos"),
+    ("rental", "mtb"): ("bike", "Location de VTT"),
+    ("rental", "ebike"): ("bike", "Location de vélos"),
 }
+# Cafés et bars qui sont en fait un bowling ou une salle de billard (« Taverne-bowling du Plateau », « Snooker Time ») :
+# OpenStreetMap ne leur met souvent pas le tag du sport. Reconnus par leur nom.
+NAME_KINDS = [(re.compile(r"bowling", re.I), ("bowling", "Bowling")),
+              (re.compile(r"snooker|billard|biljart|\bpool ?(hall|house|bar)\b", re.I), ("billiards", "Billard"))]
+NAME_KIND_AMENITIES = ("bar", "pub", "cafe", "restaurant")
 # Ces activités-là sont cherchées en UNE fois dans toute la Belgique (pas seulement à 12 km des grandes villes), puis
 # rangées dans la grande ville la plus proche (à 12 km au plus) ou, sinon, dans la commune la plus proche (communes.json).
 ACT_KINDS = {"bowling", "escape", "karting", "laser", "trampoline", "climbing", "padel", "icerink", "billiards", "arcade",
-             "minigolf", "waterpark", "park", "zoo", "sky", "paintball", "axe", "adventure", "kayak", "wake", "ski", "cave"}
+             "minigolf", "waterpark", "park", "zoo", "sky", "paintball", "axe", "adventure", "kayak", "wake", "ski", "cave",
+             # 30/11/2026 : nouveaux types (l'app les connaît à partir de la version qui suit la 1.4.1 : TYPES-POUR-APP.md)
+             "tennis", "swimming", "golf", "horse", "squash", "petanque", "bike"}
+# Location de terrains (tennis, padel, squash) : un club peut être réservé à ses membres. On garde un club quand son site
+# montre qu'on peut réserver sans être membre (Playtomic, « réserver un terrain », « niet-leden »…) ; sinon, il est écarté.
+LOCATION = re.compile(r"playtomic|matchi\.(se|com)|padelmates|"
+                      r"location (de|des|d'un) (terrains?|courts?|pistes?)|lou(er|ez) (un|des|nos|votre) (terrain|court|piste)|"
+                      r"terrains? (de \w+ )?[àa] louer|courts? [àa] louer|"
+                      r"(terrein|terreinen|baan|banen|veld|court)s? (te )?huren|huur (een|je|uw) (terrein|baan|veld|court)|"
+                      r"verhuur van (terreinen|banen|velden)|"
+                      r"non[- ]membres?|sans (être|etre) membre|niet[- ]leden|zonder lidmaatschap|gastspeler|"
+                      r"ouvert [àa] tous|accessible [àa] tous|open voor iedereen|open to everyone|non-members", re.I)
+# Location de vélos : dit clairement sur le site (un magasin de vélos ne loue pas toujours)
+VELO_LOC = re.compile(r"location (de |d')?(v[ée]los?|vtt|e-?bikes?)|lou(er|ez) (un|des|votre) (v[ée]lo|vtt)|v[ée]los? [àa] louer|"
+                      r"fietsverhuur|fiets(en)? (te )?huren|huur (een|je|uw) fiets|e-?bike ?verhuur|verhuur van fietsen|"
+                      r"bike rental|rent a bike|bikes? for rent|fahrradverleih|fahrrad mieten", re.I)
+# Équitation : seulement les centres où l'on peut venir faire une balade ou une initiation (pas les pensions pour chevaux,
+# les élevages ni les clubs) : le site doit le dire.
+BALADE = re.compile(r"balades?\b|promenades?\b|randonn[ée]es?\b|initiation|bapt[êe]me|"
+                    r"buitenrit|bosrit|strandrit|wandelrit|proefles|tocht(en)? te paard|paardrijtocht|"
+                    r"trail ?ride|horse ?ride|ausritt|wanderritt", re.I)
+HORSE_SKIP = re.compile(r"\bstal\b|stallen|stables?\b|stud\b|pension|fokkerij|[ée]levage|sellerie|th[ée]rap|coaching|"
+                        r"pon(e)?y|ruitersclub|rijvereniging|landelijke|paardensport|horse ?shop|veterin|dressage|hippo|"
+                        r"mar[ée]chal|hoefsmid|transport", re.I)
+# piscines : celles d'un camping, d'un hôtel ou d'un parc de vacances sont pour leurs clients
+POOL_NAME = re.compile(r"piscine|zwembad|schwimm|\bbad\b|bad$|baden|bains|aqua|nautique|natation|\bpool\b|bassin|"
+                       r"sportoase|lago|calypso|olympi", re.I)
+POOL_SKIP = re.compile(r"sunclass|center ?parcs|sunparks|landal|roompot|vakantie|camping|domaine de|resort|holiday|"
+                       r"village de vacances|\bfit\b|coach|aquagym|b[ée]b[ée]s? nageurs|zwemschool|swim ?school|instructie|"
+                       r"instituut|college|kollege|campus|universit|[ée]ducation physique|natura ?2000|"
+                       r"zwemclub|swim(ming)? club|club de natation|cercle de natation|natation club|beluga|dauphins?\b|"
+                       r"petit mousse|petit bleu|jonge dolfijnen", re.I)
+# un bassin d'un complexe (« Koud buitenbad », « Overdekt zwembad ») : le complexe, lui, a son vrai nom
+POOL_GENERIC = re.compile(r"^(koud|verwarmd|overdekt|openlucht|klein|groot|petit|grand)?\s*(buitenbad|binnenbad|zwembad|piscine|"
+                          r"bassin|instructiebad|recreatiebad|peuterbad|pierebad|kinderbad|pataugeoire)$", re.I)
+# baignade dans un lac ou un étang (en été) : ce n'est pas une piscine
+BAIGNADE = re.compile(r"baignade|zwemvijver|zwemzone|zwemplas|\bplas\b|\blac\b|meer\b|[ée]tangs?\b|vijver|plage", re.I)
+# vélos en libre-service (Villo!, Blue-bike…) : une borne, pas une sortie ; points vélo des gares, bibliothèques de vélos
+BIKE_NETWORK = re.compile(r"villo|velo antwerpen|^velo$|blue-?bike|donkey|hoppin|hoppy|li ?bia ?v[ée]lo|libiavelo|swapfiets|"
+                          r"mobit|urbee|billy|pony|dott|lime|bolt|cambio|remorquable|fietsambassade|nextbike|mobiel|de lijn", re.I)
+BIKE_SKIP = re.compile(r"fietspunt|fietsbieb|fietsdepot|herstelpunt|fietsenstalling|parking|stalling|op wielekes|"
+                       r"student|uhasselt|fietsatelier|decathlon|outlet|"
+                       r"h[ôo]tel|\bb ?& ?b\b|g[îi]te|chambres? d'h[ôo]tes?|vakantie|camping|appartement|apartment|logies|guest ?house", re.I)
+# golf : les clubs royaux et les cercles sont pour leurs membres
+GOLF_SKIP = re.compile(r"royal|koninklijk|cercle|\bparcours\b|^parcours|members|championship course|executive course|"
+                       r"^course\b|pitch (&|and) putt course", re.I)
+# tennis et padel : ni un magasin, une école, ni un club privé (David Lloyd, Aspria)…
+COURT_SKIP = re.compile(r"academy|acad[ée]mie|kids|enfants?|cordage|bespan|shop|winkel|magasin|david lloyd|aspria", re.I)
+# … ni un stade, un circuit, un club de foot ou d'aviron qui a des courts à côté, sauf si son nom dit padel ou tennis
+# (« Padelclub Circuit Zolder », « Racing Wetteren Tennis & Padel » sont de vrais clubs)
+COURT_OTHER = re.compile(r"rugby|football|voetbal|\bkfc\b|\bfc\b|athl[ée]ti|circuit|racing|v[ée]lodrome|stadion|stadium|"
+                         r"nautique|aviron|rowing|roeiclub|yacht", re.I)
+# fermé pour de bon (le nom le dit), ou nom vide
+FERME = re.compile(r"\((gesloten|ferm[ée]e?|closed|geschlossen)\)|d[ée]finitivement ferm|definitief gesloten|permanently closed", re.I)
+# un terrain de club numéroté (« Court 1 », « Terrain 3 », « Baan 2 ») n'est pas un lieu
+PITCH_NUMBER = re.compile(r"^\s*(court|terrain|baan|veld|piste|padel|tennis|squash|pitch|field)\s*(n°|nr\.?|#)?\s*\w{0,2}\d+\w?\s*$", re.I)
 # un club (membres seulement) n'est pas une sortie : kayak, ski nautique, paintball
 CLUB_NAME = re.compile(r"\bclub\b|royal|cercle|vereniging|\bkcc?\b|\bvzw\b|\basbl\b|kano|kajak ?club|kayak ?club|ski ?club|"
                        r"school|ecole|organisatie", re.I)
@@ -117,7 +201,8 @@ BAR_KINDS = {("amenity", "bar"): ("bar", "Bar"), ("amenity", "pub"): ("bar", "Ba
 IN_TOWN = {"museum", "theatre"}  # ces types-là : seulement « en ville » ; les autres : jusqu'à ACT_KM
 # sans site web : souvent privé, fermé ou minuscule
 NEEDS_SITE = {"padel", "sauna", "zoo", "park", "billiards", "club", "cinema", "concert", "theatre", "karaoke",
-              "sky", "paintball", "axe", "adventure", "kayak", "wake", "ski", "cave"}
+              "sky", "paintball", "axe", "adventure", "kayak", "wake", "ski", "cave",
+              "tennis", "golf", "horse", "squash", "petanque", "bike"}     # piscines : voir POOL_NAME
 # s'applique au texte « à plat » (sans accents ni caractères invisibles, voir _flat) : « Str<invisible>ip » ne passe pas
 SKIP_NAME = re.compile(r"casino|poker|paris sportifs|loto|prive|private|ecole|school|schule|lycee|athenee|institut|"
                        r"\bhotel\b(?! de ville)|fitness|basic.fit|kinesith|\bkine\b|thermes? de|(?<![a-z])sex|massage|"
@@ -210,33 +295,156 @@ def osm_city(name, lat, lon, town_km):
     raise RuntimeError(f"OpenStreetMap indisponible pour {name} ({last})")
 
 
+# les types d'avant le 30/11/2026 : leur requête reste la même (elle passe bien) ; les nouveaux sont demandés à part
+TYPES_25_11 = {"bowling", "escape", "karting", "laser", "trampoline", "climbing", "padel", "icerink", "billiards", "arcade",
+               "minigolf", "waterpark", "park", "zoo", "sky", "paintball", "axe", "adventure", "kayak", "wake", "ski", "cave"}
+
+
 def osm_belgium():
-    """Les activités entre potes de toute la Belgique, en une requête (une par jour au plus, gardée en cache)."""
+    """Les activités entre potes de toute la Belgique (une fois par jour au plus, gardées en cache). Quatre requêtes
+    légères plutôt qu'une lourde (le 30/11, la requête unique dépassait les 10 minutes des serveurs) ; si une seule
+    échoue sur les 3 serveurs, rien n'est rendu (erreur) : une liste à moitié vide ne doit jamais remplacer la bonne."""
     key = "osm|Belgique|activites"
     if key in _cache and _cache[key].get("day") == datetime.now().strftime("%Y-%m-%d"):
         return _cache[key]["elements"]
-    # « sport=karting;10pin » : une valeur peut en contenir plusieurs, séparées par « ; »
-    stmts = "".join(f'nwr(area.be)["{k}"~"(^|;){v}(;|$)"]' + ('["tourism"]' if kind == "cave" else "") + ";"
-                    for (k, v), (kind, _) in OSM_KINDS.items() if kind in ACT_KINDS)      # grottes : seulement celles qu'on visite
-    q = '[out:json][timeout:600];area["ISO3166-1"="BE"][admin_level=2]->.be;(' + stmts + ");out tags center;"
-    last = None
-    for url in OVERPASS:
-        try:
-            data = curl_json(url, q, tries=2, timeout=660)
-            if "elements" in data and data["elements"] and not data.get("remark"):
-                _cache[key] = {"day": datetime.now().strftime("%Y-%m-%d"), "elements": data["elements"]}
-                save_cache()
-                return data["elements"]
-            last = data.get("remark")
-        except Exception as ex:
-            last = ex
-        time.sleep(30)
-    raise RuntimeError(f"OpenStreetMap indisponible pour la Belgique ({last})")
+
+    def stmts(kinds):
+        # « sport=karting;10pin » : une valeur peut en contenir plusieurs, séparées par « ; ». Seulement les lieux qui ont un
+        # nom (sans nom, ce n'est pas une sortie ; et il y a des milliers de piscines de jardin dans OpenStreetMap)
+        return "".join(f'nwr(area.be)["{k}"~"(^|;){v}(;|$)"]["name"]' + ('["tourism"]' if kind == "cave" else "") + ";"
+                       for (k, v), (kind, _) in OSM_KINDS.items() if kind in kinds)    # grottes : seulement celles qu'on visite
+    parts = [
+        ("activités", stmts(TYPES_25_11)),
+        ("nouvelles activités", stmts(ACT_KINDS - TYPES_25_11)),
+        # les terrains de padel et de tennis n'ont souvent pas de nom ; le centre sportif qui les entoure, si. On demande
+        # les deux, avec leur emprise (« bb »), pour savoir quels centres ont des terrains (voir _terrains)
+        ("terrains de padel et de tennis", 'way(area.be)["leisure"="pitch"]["sport"~"(^|;)(padel|tennis)(;|$)"];'
+                                           'nwr(area.be)["leisure"~"^(sports_centre|sports_hall)$"]["name"];'
+                                           'nwr(area.be)["club"~"^(sport|tennis|padel)$"]["name"];'),
+        ("cafés-bowlings et billards", 'nwr(area.be)["amenity"~"^(bar|pub|cafe|restaurant)$"]["name"~"bowling|snooker|billard|biljart|pool",i];'),
+    ]
+    els, vus = [], set()
+    for nom, st in parts:
+        q = '[out:json][timeout:600];area["ISO3166-1"="BE"][admin_level=2]->.be;(' + st + ");out tags bb;"
+        data, last = None, None
+        for url in OVERPASS:
+            try:
+                d = curl_json(url, q, tries=2, timeout=660)
+                if "elements" in d and d["elements"] and not d.get("remark"):
+                    data = d
+                    break
+                last = d.get("remark") or "réponse vide"
+            except Exception as ex:
+                last = ex
+            time.sleep(30)
+        if data is None:
+            raise RuntimeError(f"OpenStreetMap indisponible pour la Belgique ({nom} : {last})")
+        print(f"  Belgique, {nom} : {len(data['elements'])} éléments")
+        for e in data["elements"]:
+            if (e.get("type"), e.get("id")) not in vus:
+                vus.add((e.get("type"), e.get("id")))
+                els.append(e)
+    _cache[key] = {"day": datetime.now().strftime("%Y-%m-%d"), "elements": els}
+    save_cache()
+    return els
 
 
 def _tag(t, k, v):
     """La valeur du tag k contient v (« sport=karting;10pin » contient « karting »)."""
     return v in [x.strip() for x in str(t.get(k) or "").split(";")]
+
+
+def _centre(el):
+    """Le point d'un lieu : un nœud a lat/lon ; un chemin ou une relation, son centre (« center ») ou le milieu de son emprise."""
+    if el.get("lat") is not None and el.get("lon") is not None:
+        return el["lat"], el["lon"]
+    c = el.get("center") or {}
+    if c.get("lat") is not None and c.get("lon") is not None:
+        return c["lat"], c["lon"]
+    b = el.get("bounds") or {}
+    try:
+        return (float(b["minlat"]) + float(b["maxlat"])) / 2, (float(b["minlon"]) + float(b["maxlon"])) / 2
+    except (KeyError, TypeError, ValueError):
+        return None, None
+
+
+def _terrains(els):
+    """Les centres sportifs nommés qui ont, dans leur emprise, des terrains de padel ou de tennis sans nom :
+    {"way/123": {"padel", "tennis"}}. Le plus petit centre qui contient le terrain l'emporte (un club dans un grand parc)."""
+    def emprise(e):
+        b = e.get("bounds") or {}
+        try:
+            return float(b["minlat"]), float(b["minlon"]), float(b["maxlat"]), float(b["maxlon"])
+        except (KeyError, TypeError, ValueError):
+            return None
+    centres = []
+    for e in els:
+        t = e.get("tags", {})
+        if t.get("name") and (t.get("leisure") in ("sports_centre", "sports_hall") or t.get("club") in ("sport", "tennis", "padel")):
+            b = emprise(e)
+            propres = {x.strip() for x in str(t.get("sport") or "").split(";") if x.strip()}
+            if propres and not propres & {"tennis", "padel", "multi", "squash", "badminton", "racquet", "table_tennis"}:
+                continue             # un club de foot, un circuit, un stade : ses courts voisins ne font pas de lui un tennis
+            if b and (b[2] - b[0]) < 0.01 and (b[3] - b[1]) < 0.015:         # plus d'1 km de large : pas un club
+                centres.append(((b[2] - b[0]) * (b[3] - b[1]), b, f"{e.get('type')}/{e.get('id')}"))
+    centres.sort()
+    grille = {}
+    for c in centres:                                                     # rangés par carreau de 0,05° pour aller vite
+        b = c[1]
+        for i in range(int(b[0] * 20), int(b[2] * 20) + 1):
+            for j in range(int(b[1] * 20), int(b[3] * 20) + 1):
+                grille.setdefault((i, j), []).append(c)
+    out = {}
+    for p in els:
+        t = p.get("tags", {})
+        if t.get("leisure") != "pitch" or t.get("name"):
+            continue
+        sports = {s for s in ("padel", "tennis") if _tag(t, "sport", s)}
+        la, lo = _centre(p)
+        if not sports or la is None:
+            continue
+        dedans = [c for c in grille.get((int(la * 20), int(lo * 20)), []) if c[1][0] <= la <= c[1][2] and c[1][1] <= lo <= c[1][3]]
+        if dedans:
+            out.setdefault(min(dedans)[2], set()).update(sports)
+    return out
+
+
+def _sans_scripts(page, limite=400_000):
+    """La page sans ses scripts ni ses styles, en un seul passage (une expression « <script.*?</script> » mettait des heures
+    sur une page piégée pleine de « <script » jamais fermés : revue de sécurité du 30/11/2026)."""
+    page = page[:limite]
+    low = page.lower()
+    morceaux, pos = [], 0
+    for m in re.finditer(r"<(script|style|noscript)\b", low):
+        if m.start() < pos:
+            continue
+        morceaux.append(page[pos:m.start()])
+        fin = low.find("</" + m.group(1), m.end())
+        fin = low.find(">", fin) if fin >= 0 else -1
+        pos = len(page) if fin < 0 else fin + 1
+    morceaux.append(page[pos:])
+    return " ".join(morceaux)
+
+
+def _site_dit(site):
+    """Ce que dit la page d'accueil du site officiel : {"location": on peut réserver un terrain sans être membre,
+    "balade": on peut venir faire une balade ou une initiation à cheval, "velo": on y loue des vélos}. Lu une fois, gardé en cache."""
+    if re.match(r"https://(www\.)?playtomic\.(com|io)/clubs?/", site):
+        return {"location": True, "balade": False, "velo": False}   # page de réservation Playtomic : ouverte à tous
+    key = "dit|" + site
+    vu = _cache.get(key)
+    if isinstance(vu, dict) and str(vu.get("jour", "")) >= (datetime.now().date() - timedelta(days=30)).isoformat():
+        return vu                    # relu tous les 30 jours : un club peut ouvrir (ou fermer) ses terrains
+    flags = {"location": False, "balade": False, "velo": False}
+    if not LOCAL_HOST.match(site):
+        r = subprocess.run(["curl", "-sL", "--max-time", "15", "--max-redirs", "3", "--proto", "=http,https", "--proto-redir",
+                            "=http,https", "--max-filesize", "3000000", "-A", "Mozilla/5.0 (Vivyo)", "--", site], capture_output=True)
+        # le texte et les liens (un bouton « Réserver » mène souvent à Playtomic), sans les scripts ni les styles
+        page = _sans_scripts(r.stdout.decode("utf-8", "ignore"))
+        flags = {"location": bool(LOCATION.search(page)), "balade": bool(BALADE.search(page)), "velo": bool(VELO_LOC.search(page))}
+    flags["jour"] = datetime.now().date().isoformat()
+    _cache[key] = flags
+    return flags
 
 
 _COMMUNES = None
@@ -268,10 +476,113 @@ def _same_place(a, b, km):
     return bool(short) and (x == y or (len(short) >= 5 and len(short) >= 0.5 * len(long_) and short in long_))
 
 
+def _meme_activite(a, b):
+    """Deux fiches d'une même activité : même nom (sans accents ni ponctuation) ou même site (hors réseaux sociaux)."""
+    nom = lambda x: re.sub(r"[^a-z0-9]", "", _flat(x.get("name")))
+    if nom(a) and nom(a) == nom(b):
+        return True
+    from regles_lieux import PLATEFORMES, _site
+    def page(x):                     # même domaine ET même page (deux salles sur le site de la commune : deux lieux)
+        h, chemin = _site(x.get("website"))
+        return (h, chemin) if h and not PLATEFORMES.search(h) and not re.search(r"sport\.vlaanderen|wallonie\.be", h) else None
+    return page(a) is not None and page(a) == page(b)
+
+
 def osm_address(t):
     street = " ".join(x for x in (t.get("addr:street"), t.get("addr:housenumber")) if x)
     town = " ".join(x for x in (t.get("addr:postcode"), t.get("addr:city")) if x)
     return ", ".join(x for x in (street, town) if x) or None
+
+
+# un club (tennis, padel, squash, badminton, pétanque) : « Tennis Club », « TC », « Royal… », « Badmintonclub », « PC »
+CLUB_COURT = re.compile(TENNIS_CLUB.pattern + r"|\bclub\b|\bk?tcp?\b|\bcercle\b|vereniging|\bk?bc\b|\bpc\b|"
+                        r"petanqueclub|squashclub|badmintonclub|\bvzw\b|\basbl\b", re.I)
+
+
+NEW_KINDS = {"tennis", "swimming", "golf", "horse", "squash", "petanque", "bike"}
+
+
+def regles_activite(kind, t, nm, texts, club_txt, site, site_brut=None):
+    """Règles des activités ajoutées le 30/11/2026 (tennis, piscines, golf, équitation, squash, pétanque, vélos, paddle) et
+    du padel. Renvoie le type (éventuellement avec un libellé plus précis) ou None si le lieu n'est pas une sortie ouverte à tous.
+    Le site officiel n'est lu (une fois, gardé en cache) que pour un club de tennis/padel/squash ou un centre équestre.
+    « site » : le site du lieu s'il est sûr (le seul qu'on lit), sinon None ; « site_brut » : le site d'OSM tel quel."""
+    site_brut = site_brut if site_brut is not None else site
+    k0 = kind[0]
+    flat = _flat(texts)
+    sports = [x.strip() for x in str(t.get("sport") or "").split(";") if x.strip()]
+    if len(nm.strip()) < 3 or FERME.search(flat):
+        return None                  # « I », « Openluchtzwembad (gesloten) »
+    if k0 in NEW_KINDS | {"padel", "billiards"} and re.search(r"h[ôo]tel(?! de ville)", flat):
+        return None                  # « Pentahotel » : le billard ou la piscine d'un hôtel est pour ses clients
+    nom_dit = re.search(r"padel|tennis", _flat(nm))
+    if (k0 in NEW_KINDS - {"bike"} or (k0 == "padel" and not nom_dit)) and (t.get("shop") or t.get("craft") or t.get("office")):
+        return None                  # un magasin (cordage de raquettes, articles de sport, sellerie…) n'est pas une sortie
+    if k0 in ("tennis", "padel", "squash", "petanque") and PITCH_NUMBER.search(nm):
+        return None                  # « Court 1 », « Terrain 3 » : un terrain d'un club, pas un lieu
+    if k0 in ("tennis", "padel", "squash"):
+        if COURT_SKIP.search(flat) or (not nom_dit and (COURT_OTHER.search(flat) or t.get("leisure") in (
+                "stadium", "recreation_ground", "park", "track", "golf_course"))):
+            return None              # stade, circuit, club de foot, académie, magasin : pas une location de terrain
+        if k0 == "squash" and not re.search(r"squash|badminton", flat) and len(sports) > 3:
+            return None              # salle omnisports de la commune (basket, volley, badminton…) : pas une sortie
+        if k0 == "tennis" and len(sports) > 4 and "tennis" not in flat:
+            return None              # grand complexe (football, athlétisme…) qui a aussi des courts
+        # padel : même règle qu'avant le 30/11 (« Padel Club » est ouvert à tous ; « Tennis Club », « Royal… » non)
+        if (TENNIS_CLUB.search(club_txt) if k0 == "padel" else CLUB_COURT.search(flat)):
+            # un club : gardé seulement si son site montre qu'on peut réserver sans être membre (Playtomic…)
+            if not site or not _site_dit(site).get("location"):
+                return None
+        if k0 == "squash" and "squash" not in sports and "squash" not in flat:
+            return ("squash", "Badminton")
+        if k0 == "squash" and ("badminton" in sports or "badminton" in flat):
+            return ("squash", "Squash & badminton")
+    if k0 == "swimming":
+        if not (POOL_NAME.search(flat) or BAIGNADE.search(flat) or sports == ["swimming"]) or POOL_SKIP.search(flat) \
+                or t.get("tourism") or POOL_GENERIC.match(nm.strip()):
+            return None              # piscine d'un camping, d'un hôtel ou d'un parc de vacances, club, école de natation…
+        if t.get("access") == "customers" and not site_brut and t.get("leisure") == "swimming_pool":
+            return None
+        if (not t.get("leisure") or t.get("access") == "permit" or t.get("swimming_pool") in ("plunge", "hot_tub", "wading")
+                or re.search(r"fitness|aquagym", _flat(str(t.get("description") or "")))):
+            return None              # un bâtiment sans plus, une piscine d'université (sur autorisation), un bassin d'hôtel
+        if t.get("leisure") == "swimming_area" or (BAIGNADE.search(flat) and not POOL_NAME.search(flat)):
+            return ("swimming", "Baignade en plein air")
+    if k0 == "golf":
+        if GOLF_SKIP.search(flat) or t.get("access") in ("private", "members"):
+            return None              # golf royal ou cercle : pour ses membres ; « Parcours … » : un parcours d'un golf déjà listé
+        if t.get("golf") == "driving_range" or re.search(r"\bpractice\b|driving range", flat):
+            return ("golf", "Practice de golf")
+        if re.search(r"boerengolf|golf ?box|indoor ?golf|simulat", flat):
+            return ("golf", "Golf insolite")
+    if k0 == "horse":
+        if HORSE_SKIP.search(flat + " " + _flat(site_brut or "")):
+            return None              # pension, élevage, sellerie, club…
+        if not site or not _site_dit(site).get("balade"):
+            return None              # on doit pouvoir y venir pour une balade ou une initiation
+        return ("horse", "Équitation & balades")
+    if k0 == "petanque":
+        if not (t.get("indoor") == "yes" or t.get("leisure") == "sports_hall" or "building" in t
+                or re.search(r"boulodrome|petanquehal|halle|indoor|couvert", flat)):
+            return None              # seulement la pétanque couverte (un terrain dehors n'est pas une sortie)
+        if CLUB_COURT.search(flat):
+            return None
+        return ("petanque", "Pétanque couverte")
+    if k0 == "bike":
+        reseau = _flat(" ".join(str(t.get(x) or "") for x in ("network", "brand", "operator", "name")))
+        if (t.get("bicycle_rental") in ("docking_station", "dropoff_point", "key_dispensing_machine")
+                or BIKE_NETWORK.search(reseau) or BIKE_SKIP.search(flat + " " + _flat(site_brut or ""))):
+            return None              # borne Villo!, Blue-bike, point vélo d'une gare, hôtel, magasin à la chaîne : pas une sortie
+        if t.get("amenity") != "bicycle_rental" and not re.search(r"verhuur|rental|location|huur|rent\b|louer", flat + " " + _flat(site or "")):
+            if not site or not _site_dit(site).get("velo"):
+                return None          # un magasin de vélos : seulement si son site dit qu'il en loue
+        if _tag(t, "rental", "mtb") or re.search(r"\bvtt\b|\bmtb\b|mountain ?bike", flat):
+            return ("bike", "Location de VTT")
+    if k0 == "kayak" and (re.search(r"\bsup\b|stand.?up|paddle", flat) or _tag(t, "rental", "sup")):
+        return ("kayak", "Stand-up paddle")
+    if k0 == "bowling" and _tag(t, "sport", "9pin") and not _tag(t, "sport", "10pin") and "bowling" not in flat:
+        return ("bowling", "Jeu de quilles")      # les cafés à quilles de Gaume (Karaquillos, La Fraternelle…)
+    return kind
 
 
 def osm_places():
@@ -301,14 +612,21 @@ def osm_places():
         if a_lire:
             # sans ses lieux de ville, une ville perdrait ses bars, musées et clubs dans l'app : on n'écrit rien
             raise RuntimeError("OpenStreetMap n'a pas répondu pour " + ", ".join(c[0] for c in a_lire) + " : rien n'est écrit, à relancer")
+    terrains = _terrains(belgique)               # centres sportifs nommés qui ont des terrains de padel ou de tennis
+    try:
+        trouves = json.loads(REVIEW_FILE.read_text()).get("sites_trouves", {}) if REVIEW_FILE.exists() else {}
+        trouves = {k: u for k, u in trouves.items() if isinstance(k, str) and isinstance(u, str) and re.match(r"https://[^\s\"<>]+$", u)}
+    except Exception:
+        trouves = {}
     for name, lat, lon, town_km in CITIES + [("Belgique", None, None, 0)]:
         els = belgique if name == "Belgique" else osm_city(name, lat, lon, town_km)    # déjà en cache
         n = 0
         for el in els:
             t = el.get("tags", {})
             nm = (t.get("name:fr") or t.get("name") or "").strip()
-            plat = el.get("lat") or el.get("center", {}).get("lat")
-            plon = el.get("lon") or el.get("center", {}).get("lon")
+            plat, plon = _centre(el)
+            if name == "Belgique" and f"{el.get('type')}/{el.get('id')}" in terrains:
+                t = dict(t, sport=";".join(x for x in [t.get("sport")] + sorted(terrains[f"{el.get('type')}/{el.get('id')}"]) if x))
             # les noms seulement : une description (« pour enfants et adultes ») ferait sauter Walibi
             texts = " | ".join(str(t.get(f) or "") for f in ("name", "name:fr", "name:nl", "name:en", "alt_name", "brand"))
             if not nm or plat is None or SKIP_NAME.search(_flat(texts)) or t.get("access") in ("private", "no", "members"):
@@ -317,6 +635,8 @@ def osm_places():
                 continue             # alphabet mélangé (lettres déguisées) ou lieu pour adultes
             kind = next((OSM_KINDS[(k, v)] for (k, v) in OSM_KINDS if (_tag(t, k, v) if OSM_KINDS[(k, v)][0] in ACT_KINDS
                                                                         else t.get(k) == v)), None)
+            if not kind and name == "Belgique" and t.get("amenity") in NAME_KIND_AMENITIES:
+                kind = next((k for rx, k in NAME_KINDS if rx.search(nm)), None)      # « Taverne-bowling du Plateau »
             if not kind and name in BAR_CITIES:
                 kind = next((BAR_KINDS[(k, v)] for (k, v) in BAR_KINDS if t.get(k) == v), None)
             if not kind or (name == "Belgique") != (kind[0] in ACT_KINDS):
@@ -330,8 +650,20 @@ def osm_places():
                 continue             # club réservé aux membres
             # padel : on ne lit que le nom (« Tero Padel Club Louise » est ouvert à tous, même hébergé par un « Royal Tennis Club »)
             club_txt = _flat(t.get("name") or "") if kind[0] == "padel" and "padel" in _flat(t.get("name") or "") else _flat(texts)
-            if kind[0] in ("padel", "billiards", "bowling", "climbing") and TENNIS_CLUB.search(club_txt):
-                continue             # club de tennis, de billard ou de bowling : pour ses membres
+            if kind[0] in ("billiards", "bowling", "climbing") and TENNIS_CLUB.search(club_txt):
+                continue             # club de billard, de bowling ou d'escalade : pour ses membres
+            site = t.get("website") or t.get("contact:website") or t.get("url")
+            if site and not site.startswith("http"):
+                site = "https://" + site
+            # site officiel ou page de réservation trouvés à la main quand OpenStreetMap n'en a pas (lieux_villes_revue.json)
+            site = site or trouves.get(f"osm-{el['type']}-{el['id']}")
+            # on ne croit ce que dit un site que s'il est celui du lieu (son domaine ressemble à son nom), une page de
+            # réservation Playtomic ou un site relu à la main : n'importe qui peut écrire n'importe quel site dans OSM
+            sur = bool(site) and (site in trouves.values() or own_site(nm, site)
+                                  or bool(re.match(r"https://(www\.)?playtomic\.(com|io)/clubs?/", site)))
+            kind = regles_activite(kind, t, nm, texts, club_txt, site if sur else None, site)
+            if not kind:
+                continue             # club réservé aux membres, piscine d'hôtel, borne Villo!, pension pour chevaux… (30/11/2026)
             bets = KIDS_OR_BETS.search(_flat(texts)) if name == "Belgique" else None
             if bets and not (bets.group(0) == "circus" and kind[0] == "bowling"):
                 continue             # ferme pour enfants, plaine de jeux, salle de jeux d'argent (un « Circus Bowling » reste un bowling)
@@ -344,11 +676,9 @@ def osm_places():
                 continue             # un rocher n'est pas une sortie en ville : seulement les salles
             if kind[0] == "sauna" and t.get("amenity") == "public_bath" and t.get("bath:type") not in (None, "thermal", "hammam", "onsen"):
                 continue
-            site = t.get("website") or t.get("contact:website") or t.get("url")
-            if site and not site.startswith("http"):
-                site = "https://" + site
-            if kind[0] in NEEDS_SITE and not site:
-                continue
+            if kind[0] in NEEDS_SITE and not site and not (kind[0] == "padel" and "padel" in _flat(nm)
+                                                            and not TENNIS_CLUB.search(_flat(nm))):
+                continue             # (une salle « … Padel … » qui n'est pas un club de membres passe sans site : 30/11)
             city, _ = nearest_city(plat, plon, max_km=ACT_KM + 1)
             if name == "Belgique" and not city:
                 city = nearest_commune(plat, plon) or t.get("addr:city")
@@ -653,7 +983,9 @@ def main():
             continue             # déjà choisi à la main (lieux_choisis.json), avec sa vraie photo et son texte
         dup = next((x for x in lieux.values() if x["kind"] == p["kind"] and (
             _same_place(x["name"], p["name"], _km([x["lat"], x["lon"]], [p["lat"], p["lon"]])) if p["kind"] == "bar"
-            else _km([x["lat"], x["lon"]], [p["lat"], p["lon"]]) < 0.15)), None)
+            else _km([x["lat"], x["lon"]], [p["lat"], p["lon"]]) < 0.15
+            # 30/11 : le même club noté deux fois (le club et ses courts, deux entrées d'un parc) à moins d'1 km
+            or (p["kind"] in ACT_KINDS and _km([x["lat"], x["lon"]], [p["lat"], p["lon"]]) < 1.0 and _meme_activite(x, p)))), None)
         if dup:
             dup["address"] = dup["address"] or p["address"]
             dup["hours"] = dup["hours"] or p["hours"]

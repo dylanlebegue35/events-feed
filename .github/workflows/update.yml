@@ -8,6 +8,7 @@ on:
     branches: [main]        # seulement sur main : une branche d'essai ou un tag ne lance pas le robot (ni ses secrets, ni Apify)
     paths:
       - "build_events.py"
+      - "regles_lieux.py"          # règles des lieux (libellés des restos, doublons), lues par build_events.py
       - "build_sorties.py"
       - "page_text.py"
       - "sources.json"
