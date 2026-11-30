@@ -1,5 +1,5 @@
 {
-  "genere": "2026-11-30T20:25:37",
+  "genere": "2026-11-30T22:24:10",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -8,8 +8,6 @@
       "ia_a_trouve": 40,
       "gardes": 40,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -43,8 +41,8 @@
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
       "page_caracteres": 49585,
-      "ia_a_trouve": 27,
-      "gardes": 27,
+      "ia_a_trouve": 26,
+      "gardes": 26,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -53,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40777,
+      "page_caracteres": 40773,
       "ia_a_trouve": 120,
       "gardes": 120,
       "ecartes": 0,
@@ -140,8 +138,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -183,7 +179,7 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6733,
+      "page_caracteres": 6758,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
@@ -198,17 +194,17 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Trix (Anvers)",
       "ok": true,
-      "page_caracteres": 10446,
+      "page_caracteres": 10440,
       "ia_a_trouve": 26,
       "gardes": 26,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -227,8 +223,6 @@
       "ia_a_trouve": 9,
       "gardes": 9,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -256,7 +250,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 10,
+      "pages_lues": 2,
       "pages_lues_par_ia": 25
     },
     {
@@ -272,17 +266,17 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Louvain-la-Neuve, Huy, Arlon, Tournai, Anvers, Gand, Louvain, Bruges, Hasselt, Bruxelles, Namur, Mons, Charleroi"
+      "erreur": "villes gardées du passage précédent : Anvers, Gand, Louvain, Bruges, Hasselt, Bruxelles, Namur, Mons, Charleroi, Louvain-la-Neuve, Verviers"
     },
     {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
-      "lues": 149,
-      "lectures_du_mois": 1360,
+      "lues": 132,
+      "lectures_du_mois": 1492,
       "plafond": 2000,
-      "notes_publiees": 2111,
-      "retires": 91,
+      "notes_publiees": 2230,
+      "retires": 107,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -300,26 +294,31 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 3985
+      "a_lire": 3853
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 150,
-      "cartes": 1107,
-      "reservations": 134
+      "cartes": 1105,
+      "reservations": 137
+    },
+    {
+      "source": "Lieux en double (même site, moins de 150 m)",
+      "ok": true,
+      "fusionnes": 32
     },
     {
       "source": "Photos des événements",
       "ok": true,
       "avec_photo": 2315,
       "total": 2318,
-      "copiees_dans_posters": 8,
-      "grandes_versions": 67,
+      "copiees_dans_posters": 3,
+      "grandes_versions": 68,
       "photos_du_lieu": 57,
       "copies_effacees": 0,
-      "pages_relues": 9,
-      "secondes": 13
+      "pages_relues": 0,
+      "secondes": 2
     }
   ],
   "avec_image": 2315,
@@ -355,5 +354,20 @@
         "raison": "aucune image"
       }
     ]
+  },
+  "minutes": 16.3,
+  "durees": {
+    "Spa-Francorchamps": 7,
+    "Manuel": 0,
+    "Pages web (IA)": 122,
+    "Agendas WordPress": 2,
+    "Dépôt": 0,
+    "Propositions de l'app": 0,
+    "Facebook (service tiers)": 0,
+    "Ticketmaster": 28,
+    "Doublons": 1,
+    "Pages des billetteries": 95,
+    "Lieux": 719,
+    "Photos des événements": 2
   }
 }
