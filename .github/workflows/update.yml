@@ -47,7 +47,9 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
           GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}
-        run: python3 build_events.py
+        # -u : chaque ligne arrive tout de suite dans le journal. Sans ça, Python les gardait en mémoire et un passage
+        # coupé à 40 min (27 au 30/11) ne montrait rien. Le robot s'arrête de lui-même vers 30 min (FIN_ROBOT).
+        run: python3 -u build_events.py
       - name: Fabriquer les pages « Que faire à … ce week-end ? » de vivyo.app/sorties
         continue-on-error: true   # une erreur ici ne doit jamais bloquer la mise à jour des événements
         run: python3 build_sorties.py

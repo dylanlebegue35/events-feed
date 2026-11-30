@@ -35,6 +35,36 @@ CATEGORY_HELP = ("concert=concerts · festival=festivals de musique ou d'arts ·
 TODAY = date.today()
 REPORT = []   # une ligne par source : combien d'événements, ou quelle erreur
 
+# ============================================================ temps du robot (30/11/2026)
+# GitHub coupe le passage net à 40 min (update.yml) et un passage coupé n'enregistre RIEN : ni events.json, ni ce qu'il a
+# déjà lu (pages relues par l'IA, notes Google payées, restos…). Le passage suivant refait donc le même travail en plus du
+# sien, et il est coupé à son tour : du 27 au 30/11, 8 passages sur 11 ont fini ainsi (rapports : 19 à 22 sources à relire
+# par l'IA après une série de coupures, contre 5 à 10 d'habitude). Chaque limite d'étape (5 min, 10 min…) tenait seule,
+# mais leur somme dépassait 40 min les jours où l'IA ou OpenStreetMap rament. Chaque étape lente regarde donc aussi l'heure
+# du robot : passé la limite, elle s'arrête et garde sa lecture précédente ; events.json est toujours écrit et enregistré.
+DEBUT_ROBOT = time.time()           # chargé au démarrage du robot
+FIN_SOURCES = 18 * 60               # plus de nouvelle lecture des sources (pages, IA, Facebook) après 18 min : les lieux et les photos gardent leur part
+FIN_ROBOT = 30 * 60                 # plus aucun travail lent après 30 min : il reste 10 min pour écrire et enregistrer
+
+
+def temps_ecoule(limite=None):
+    """Vrai quand le robot tourne depuis plus de « limite » secondes (FIN_ROBOT par défaut)."""
+    return time.time() - DEBUT_ROBOT > (FIN_ROBOT if limite is None else limite)
+
+
+DUREES = {}   # secondes de chaque étape : dans le journal du passage et dans rapport.json (« durees »), pour voir ce qui rame
+
+
+def note_duree(nom, debut):
+    DUREES[nom] = round(time.time() - debut)
+    print(f"[{(time.time() - DEBUT_ROBOT) / 60:.1f} min] {nom} : {DUREES[nom]} s", flush=True)
+
+
+def delai_max(plafond):
+    """Délai à donner à un appel réseau : « plafond » secondes, mais jamais au-delà de FIN_ROBOT (5 s au moins)."""
+    reste = FIN_ROBOT - (time.time() - DEBUT_ROBOT)
+    return str(int(max(5, min(plafond, reste))))
+
 
 def clean(s):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
@@ -188,6 +218,8 @@ def call_claude(prompt, images=None):
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
         raise RuntimeError("ANTHROPIC_API_KEY absente")
+    if temps_ecoule():                    # l'appelant garde sa lecture précédente ; la page sera relue au passage suivant
+        raise RuntimeError("temps du robot écoulé : lecture remise au passage suivant")
     content = [{"type": "image", "source": {"type": "base64", "media_type": mt,
                                              "data": base64.b64encode(data).decode()}}
                for mt, data in (images or [])] + [{"type": "text", "text": prompt}]
@@ -195,7 +227,7 @@ def call_claude(prompt, images=None):
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
         json.dump(body, f)
         path = f.name
-    r = subprocess.run(["curl", "-s", "--max-time", "240", "https://api.anthropic.com/v1/messages",
+    r = subprocess.run(["curl", "-s", "--max-time", delai_max(240), "https://api.anthropic.com/v1/messages",
                         "-H", f"x-api-key: {key}", "-H", "anthropic-version: 2023-06-01",
                         "-H", "content-type: application/json", "-d", f"@{path}"], capture_output=True)
     os.unlink(path)
@@ -260,6 +292,8 @@ def read_page(s, text):
     parts = split_page(text, s["chunk_chars"]) if s.get("chunk_chars") else [text]
     raw, answers, seen, cut = [], [], set(), 0
     for part in parts:
+        if temps_ecoule(FIN_SOURCES):     # page en plusieurs morceaux (Le Forum : 3) : pas de morceau de plus après 18 min,
+            raise RuntimeError("temps du robot écoulé")   # la dernière lecture complète reste valable (pages)
         answer = call_claude(PROMPT.format(
             today=TODAY.isoformat(), name=s["name"], url=s["url"], city=s.get("city", ""),
             cats=", ".join(CATEGORIES), cat_help=CATEGORY_HELP, page=part))
@@ -320,6 +354,8 @@ def pages():
         if not s.get("enabled", True):
             continue
         try:
+            if temps_ecoule(FIN_SOURCES):     # la dernière lecture de la page est reprise (ci-dessous) ; relue au passage suivant
+                raise RuntimeError("temps du robot écoulé")
             text = to_text(fetch(s["url"]), s["url"])
             basis, lines, read_info = text, None, {}
             if s.get("ignore_lines"):             # bandeau tiré au hasard à chaque ouverture : ce n'est pas un changement de la page
@@ -464,7 +500,9 @@ def places(radius=50000):
     query = f"[out:json][timeout:60];({body});out tags center;"
     data = None
     for url in OVERPASS:
-        r = subprocess.run(["curl", "-s", "--max-time", "90", "-A", "StudioAppsBot/1.0 (events-feed)",
+        if temps_ecoule():                  # build_places reprend alors la liste précédente
+            raise RuntimeError("temps du robot écoulé")
+        r = subprocess.run(["curl", "-s", "--max-time", delai_max(90), "-A", "StudioAppsBot/1.0 (events-feed)",
                             "-H", "Accept: application/json", url, "--data-urlencode", "data=" + query],
                            capture_output=True)
         try:
@@ -539,7 +577,8 @@ def restos_osm(prev=()):
     autres = sorted(autres[tour:] + autres[:tour], key=lambda c: deja.get(c, 0) > 0)
     for city in ["Liège"] + autres:
         lat0, lon0, km = RESTO_CITIES[city]
-        if time.time() - debut > 300 and city != "Liège":      # 5 min au plus (le robot entier a 40 min) : la suite au passage suivant
+        # 5 min au plus (Liège passe toujours, sauf si le robot entier n'a plus le temps) : la suite au passage suivant
+        if (time.time() - debut > 300 and city != "Liège") or temps_ecoule():
             failed.append(city)
             out += [dict(p, image=None, image_credit=None) if _google_ok(p.get("image")) else dict(p)
                     for p in prev if p.get("kind") == "restaurant" and p.get("city") == city and str(p.get("id", "")).startswith("osm-")]
@@ -547,9 +586,9 @@ def restos_osm(prev=()):
         query = (f'[out:json][timeout:90];(nwr(around:{int(km * 1000)},{lat0},{lon0})["amenity"="restaurant"];);out tags center;')
         data = None
         for url in OVERPASS:
-            if city != "Liège" and time.time() - debut > 300:   # le budget compte aussi entre deux serveurs (revue du 23/11)
+            if (city != "Liège" and time.time() - debut > 300) or temps_ecoule():   # le budget compte aussi entre deux serveurs (revue du 23/11)
                 break
-            r = subprocess.run(["curl", "-s", "--max-time", "120", "-A", "StudioAppsBot/1.0 (events-feed)",
+            r = subprocess.run(["curl", "-s", "--max-time", delai_max(120), "-A", "StudioAppsBot/1.0 (events-feed)",
                                 "-H", "Accept: application/json", url, "--data-urlencode", "data=" + query], capture_output=True)
             try:
                 data = json.loads(r.stdout)
@@ -613,6 +652,8 @@ def in_belgium(lat, lon):
     À 50 km de Liège, OpenStreetMap donne aussi Maastricht et Aix-la-Chapelle : Belgique d'abord."""
     key = f"pays|{lat:.3f},{lon:.3f}"
     if key not in _geo:
+        if temps_ecoule():
+            return False            # plus le temps de demander : pas publié cette fois (Maastricht ?), demandé au passage suivant
         time.sleep(1.1)  # Nominatim : 1 requête par seconde maximum
         r = subprocess.run(["curl", "-s", "--max-time", "20", "-A", "StudioAppsBot/1.0 (events-feed)",
                             f"https://nominatim.openstreetmap.org/reverse?format=json&zoom=3&lat={lat}&lon={lon}"],
@@ -681,6 +722,8 @@ def _google_top(key, proxy, cfg, kind, label, word, pages=3, quiet=False):
     fields = ("places.id,places.displayName,places.formattedAddress,places.location,places.rating,places.userRatingCount,"
               "places.businessStatus,places.primaryTypeDisplayName,places.websiteUri,places.photos,nextPageToken")
     for c in cfg["cities"]:
+        if temps_ecoule():          # liste à moitié lue : on lève, la liste de la semaine précédente reste en place
+            raise RuntimeError("temps du robot écoulé")
         dlat, dlon = c["radius_m"] / 111000, c["radius_m"] / (111000 * 0.64)
         found, seen = [], set()
         for gtype in cfg.get("types", [kind]):
@@ -780,7 +823,9 @@ def google_places(lieux):
     store = json.loads(GOOGLE_STORE.read_text()) if GOOGLE_STORE.exists() else {"last_run": None, "bars": [], "photos": {}}
     last = store.get("last_run")
     due = not last or (datetime.now() - datetime.fromisoformat(last)) >= timedelta(days=cfg.get("min_days_between_runs", 7))
-    if cfg.get("enabled") and key and due:
+    # il faut ~10 min (communes : 8) : robot en retard, la lecture de la semaine attend le passage suivant (last_run
+    # n'est pas touché). Si le temps manque quand même en route, les bars de la semaine précédente restent (_google_top).
+    if cfg.get("enabled") and key and due and not temps_ecoule(FIN_ROBOT - 10 * 60):
         proxy = cfg["photo_proxy"]
         # noté tout de suite : si Google tombe en panne au milieu, on ne recommence pas 4 fois par jour (la facture)
         store["last_run"] = datetime.now().isoformat(timespec="seconds")
@@ -827,6 +872,8 @@ def google_places(lieux):
             lot = jamais[:budget - len(relire)] + relire          # une part réservée à la relecture des plus anciennes
             lot += [p for p in anciens if p not in lot][:budget - len(lot)]
             for n, p in enumerate(lot):
+                if temps_ecoule():                                  # la suite au passage suivant (déjà payé : gardé)
+                    break
                 if n and n % 20 == 0:                               # sauvegarde en route : rien n'est payé deux fois
                     store["photos"] = photos
                     GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -1045,7 +1092,7 @@ def google_notes(lieux):
     elif key and lot:
         debut = time.time()
         for i, p in enumerate(lot[:int(cfg.get("par_passage", 150))]):
-            if time.time() - debut > float(cfg.get("max_minutes", 5)) * 60:
+            if time.time() - debut > float(cfg.get("max_minutes", 5)) * 60 or temps_ecoule():
                 erreur = "temps écoulé, reprise au prochain passage"
                 break
             if store["details_mois"] >= plafond:
@@ -1227,7 +1274,8 @@ def restos_cartes(lieux, max_reads=150):
             age = 999
         # 4 min au plus (revue du 23/11) : 150 sites morts à 12 s chacun prendraient 30 des 40 minutes du robot
         # 30/11/2026 : on relit aussi une fois les restos lus avant qu'on note leur cuisine (« c ») : 150 par passage au plus
-        if (age > 30 or (m is not None and "c" not in m)) and reads < max_reads and time.time() - debut < 240:
+        if (age > 30 or (m is not None and "c" not in m)) and reads < max_reads and time.time() - debut < 240 \
+                and not temps_ecoule():
             reads += 1
             try:
                 _DERNIERE_PAGE.clear()
@@ -1426,7 +1474,8 @@ def build_places():
             p["image"] = old[p["id"]]["image"]
             continue
         # "photo_site": false = l'image du site est un logo ou du texte (vu à l'œil) : on ne la reprend pas
-        if p.get("website") and p.get("photo_site") is not False and own_site(p["name"], p["website"]) and site_reads < 80:
+        if p.get("website") and p.get("photo_site") is not False and own_site(p["name"], p["website"]) and site_reads < 80 \
+                and not temps_ecoule():
             site_reads += 1          # plafond : des centaines de faux lieux ne doivent pas faire tourner le robot pendant des heures
             try:
                 img = best_image(fetch(p["website"], timeout=15), p["website"])
@@ -1490,6 +1539,9 @@ def inbox():
     files = sorted(p for p in INBOX.iterdir()
                    if p.is_file() and not p.name.startswith(".") and (p.suffix.lower() in IMG_TYPES or p.suffix.lower() == ".txt"))
     for p in files:
+        if temps_ecoule(FIN_SOURCES):       # les fichiers restent dans inbox/ : lus au passage suivant
+            REPORT.append({"source": "Dépôt", "ok": False, "erreur": "temps du robot écoulé, fichiers lus au passage suivant"})
+            break
         try:
             images, page = None, ""
             if p.suffix.lower() in IMG_TYPES:
@@ -1742,6 +1794,8 @@ def fb_classify(events):
         return events
     verdict = {}
     for i in range(0, len(todo), 40):
+        if temps_ecoule(FIN_SOURCES):       # pas triés cette fois : ils le seront au passage suivant
+            break
         batch = todo[i:i + 40]
         lines = "\n".join(json.dumps({"id": e["id"], "titre": e["title"], "lieu": e["venue"], "ville": e["city"],
                                        "texte": e["summary"][:160]}, ensure_ascii=False) for e in batch)
@@ -1771,7 +1825,7 @@ def fb_extension_posters(cfg, store, token):
     "posters_budget_usd" : plafond total, jamais dépassé. "posters_chunks_per_run" : nombre de lots de "posters_per_run"
     demandés l'un après l'autre à chaque passage (un gros lot unique dépasserait le délai de 290 s)."""
     for _ in range(max(1, int(cfg.get("posters_chunks_per_run", 1)))):
-        if not _fb_posters_chunk(cfg, store, token):
+        if temps_ecoule(FIN_SOURCES) or not _fb_posters_chunk(cfg, store, token):
             break
 
 
@@ -1858,7 +1912,17 @@ def facebook():
     known, new_ids = {e["id"] for e in store["events"]}, set()
     queries = (cfg.get("queries") or [f"{k} {c}".strip() for c in cities for k in (cfg.get("keywords") or [""])]) + extra if due else fresh
     spent_cap = cfg.get("max_cost_usd_per_query", 0.30)
+    # relevé coupé au passage précédent faute de temps : les recherches déjà faites (payées) ne sont pas refaites
+    deja = {q for q in store.get("cycle_fait") or [] if isinstance(q, str)} if due else set()
+    queries = [q for q in queries if q not in deja]
+    faites, coupe = [], False
     for q in queries:
+        if temps_ecoule(FIN_SOURCES):       # robot en retard : la suite du relevé au passage suivant
+            coupe = True
+            REPORT.append({"source": "Facebook (service tiers)", "ok": False,
+                           "erreur": f"temps du robot écoulé : {len(queries) - len(faites)} recherches remises au passage suivant"})
+            break
+        faites.append(q)
         try:
             payload = {"searchQueries": [q], "maxEvents": cfg.get("max_events_per_query", 40)}
             r = subprocess.run(
@@ -1884,9 +1948,12 @@ def facebook():
     store["events"] = tidy(store["events"])
     for i in new_ids - {e["id"] for e in store["events"]}:      # écarté par le tri : on ne garde pas son affiche
         (POSTERS / f"{i}.jpg").unlink(missing_ok=True)
-    store["extra_done"] = sorted(set(store.get("extra_done", [])) | {q for q in queries if q in extra})
-    if due:
+    store["extra_done"] = sorted(set(store.get("extra_done", [])) | {q for q in faites if q in extra})
+    if due and coupe:
+        store["cycle_fait"] = sorted(deja | set(faites))
+    elif due:
         store["last_run"] = datetime.now().isoformat(timespec="seconds")
+        store.pop("cycle_fait", None)
     FB_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
     return store["events"]
 
@@ -1992,7 +2059,7 @@ def commons_images(query, n=8, min_w=900, require=None, generic=False):
                 _desc[x[0]] = x[2]
         return [tuple(x[:2]) for x in _img_cache[key]]
     global _lookup_spent
-    if _lookup_spent >= IMAGE_LOOKUP_SECONDS:
+    if _lookup_spent >= IMAGE_LOOKUP_SECONDS or temps_ecoule():
         return []                                    # temps du passage épuisé : on réessaiera au prochain
     started = time.time()
     try:
@@ -2336,7 +2403,7 @@ def enrich_from_pages(events, limit=300, ai_limit=25):
         # est relue une fois (sans perdre ce que l'IA y avait déjà lu).
         stale = bool(info) and not info.get("og") and info.get("v") != 2
         if not info or stale or (date.today() - date.fromisoformat(info["t"])).days > 14:
-            if fetched >= limit or time.time() - t0 > 600:
+            if fetched >= limit or time.time() - t0 > 600 or temps_ecoule(FIN_SOURCES):
                 continue
             fetched += 1
             try:
@@ -2367,7 +2434,9 @@ def enrich_from_pages(events, limit=300, ai_limit=25):
         # toujours pas de prix : l'IA lit la page (une seule fois par événement)
         key = f"{e['title']}|{e['start'][:10]}"
         ai = info.setdefault("ai", {})
-        if use_ai and key not in ai and asked < ai_limit and e.get("price_from") is None and not e.get("free"):
+        # l'heure est regardée AVANT l'appel : une réponse ratée est notée {} et cet événement ne serait plus jamais relu
+        if use_ai and key not in ai and asked < ai_limit and e.get("price_from") is None and not e.get("free") \
+                and not temps_ecoule(FIN_SOURCES):
             try:
                 page = page or fetch(link, timeout=15)
                 asked += 1
@@ -2393,7 +2462,8 @@ def enrich_from_pages(events, limit=300, ai_limit=25):
         other = e.get("page_url") if link == e.get("url") else None
         if not e.get("image") and other and other != link and not SKIP_PAGES.match(other):
             o = _pages_info.get(other)
-            if (not o or (not o.get("og") and o.get("v") != 2) or (date.today() - date.fromisoformat(o["t"])).days > 14) and fetched < limit and time.time() - t0 < 600:
+            if (not o or (not o.get("og") and o.get("v") != 2) or (date.today() - date.fromisoformat(o["t"])).days > 14) and fetched < limit and time.time() - t0 < 600 \
+                    and not temps_ecoule(FIN_SOURCES):
                 fetched += 1
                 try:
                     p2 = fetch(other, timeout=15)
@@ -2410,7 +2480,8 @@ def enrich_from_pages(events, limit=300, ai_limit=25):
             # et un site du Reflektor lent pouvait bloquer le robot. Affiche trouvée : 14 jours ; rien trouvé : 3 jours.
             cle = f"reflektor:{e['start'][:10]}:{e['title'][:100]}"
             r = _pages_info.get(cle)
-            if (not r or (date.today() - date.fromisoformat(r["t"])).days > (14 if r.get("og") else 3)) and fetched < limit and time.time() - t0 < 600:
+            if (not r or (date.today() - date.fromisoformat(r["t"])).days > (14 if r.get("og") else 3)) and fetched < limit and time.time() - t0 < 600 \
+                    and not temps_ecoule(FIN_SOURCES):
                 fetched += 1
                 poster = reflektor_by_title(e["title"], e["start"][:10])
                 r = {"t": date.today().isoformat(), "v": 2, "ld": [], "ai": {}, "og": poster if poster and is_image(poster) else None}
@@ -2510,10 +2581,13 @@ def ticketmaster():
         raise RuntimeError("TICKETMASTER_KEY absente")
     found, errors, answered = {}, [], 0
     for city, lat, lon in TM_HUBS:
+        if temps_ecoule():                  # jamais atteint en temps normal (20 requêtes, ~10 s)
+            errors.append("temps du robot écoulé")
+            break
         for seg in TM_SEGMENTS:
             url = ("https://app.ticketmaster.com/discovery/v2/events.json?apikey=" + quote(key) +
                    f"&latlong={lat},{lon}&radius=60&unit=km&countryCode=BE&size=100&sort=date,asc&locale=*&classificationName={quote(seg)}")  # Belgique seulement : le rayon déborde sur la France, le Luxembourg, etc.
-            raw = subprocess.run(["curl", "-s", "--max-time", "30", url], capture_output=True, text=True).stdout
+            raw = subprocess.run(["curl", "-s", "--max-time", delai_max(30), url], capture_output=True, text=True).stdout
             time.sleep(0.4)
             try:
                 data = json.loads(raw)
@@ -2610,7 +2684,7 @@ PHOTOS_FIN_ROBOT = 32 * 60          # robot lancé depuis plus de 32 min : plus 
                                     # et rien ne serait publié ; les 29 et 30/11, trois passages ont été coupés avant cette étape)
 PHOTOS_OCTETS = 300_000_000         # 300 Mo copiés au plus par passage (le premier en copie ~95) : une source piégée qui annonce
                                     # des milliers d'images énormes ne peut pas faire exploser la taille du dépôt
-DEBUT_ROBOT = time.time()           # chargé au démarrage du robot
+                                    # (DEBUT_ROBOT : en haut du fichier, avec FIN_SOURCES et FIN_ROBOT)
 PHOTOS_GARDE_JOURS = 21             # une copie qu'aucun événement n'utilise plus depuis 3 semaines est effacée
 _SOF = {0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF}
 
@@ -3319,12 +3393,15 @@ def apply_sponsors(events):
 def main():
     events = []
     for name, fn in [("Spa-Francorchamps", spa), ("Manuel", manual), ("Pages web (IA)", pages), ("Agendas WordPress", wordpress_agendas), ("Dépôt", inbox), ("Propositions de l'app", submissions), ("Facebook (service tiers)", facebook), ("Ticketmaster", ticketmaster)]:
+        t = time.time()
         try:
             got = fn()
             print(f"{name}: {len(got)} événements")
             events += got
         except Exception as ex:
             print(f"{name}: ÉCHEC ({ex})", file=sys.stderr)
+        note_duree(name, t)
+    t = time.time()
     seen, uniq = set(), []
     for e in sorted(events, key=lambda x: x["start"]):
         k = (re.sub(r"\W+", "", e["title"].lower()), e["start"][:10])
@@ -3332,6 +3409,7 @@ def main():
             seen.add(k)
             uniq.append(e)
     uniq = merge_duplicates(uniq)
+    note_duree("Doublons", t)
     try:
         old = {e["id"]: e for e in json.loads(OUT.read_text())["events"]
                if e.get("image") and not FB_FAKE_IMG.search(e["image"]) and "wikimedia.org" not in e["image"]
@@ -3352,26 +3430,33 @@ def main():
             if (POSTERS / name).exists():
                 e["image"] = RAW_BASE + name
                 break
+    t = time.time()
     enrich_from_pages(uniq, limit=300)              # prix, description, photo, heure ; ~0,5 s par page, gardé 14 jours
+    note_duree("Pages des billetteries", t)
     # Pas de recherche Wikimedia automatique « du lieu » pour un événement (17/11/2026) : le lieu est souvent une rue ou la
     # ville, et la photo trouvée n'avait rien à voir (une chapelle pour un souper de foot, Bruxelles… au Canada). Depuis le
     # 30/11, un événement sans affiche prend la photo de SON lieu, choisie à l'œil ou celle de sa fiche dans places.json
     # (photo_pour_chaque_evenement, plus bas). venue_photo reste utilisé pour les lieux (fiches vérifiées).
     drop_refused_images(uniq)
     apply_chosen_images(uniq)                       # après le tri : une image choisie à la main passe avant tout
+    t = time.time()
     try:
         build_places()
     except Exception as ex:
         print(f"Lieux : ÉCHEC ({ex}), on garde la liste précédente", file=sys.stderr)
+    note_duree("Lieux", t)
+    t = time.time()
     try:                                            # après les lieux : places.json est à jour
         photos = photo_pour_chaque_evenement(uniq)
     except Exception as ex:                         # une erreur ici ne doit jamais bloquer la mise à jour des événements
         print(f"Photos des événements : ÉCHEC ({ex})", file=sys.stderr)
         REPORT.append({"source": "Photos des événements", "ok": False, "erreur": str(ex)[:300]})
         photos = None
+    note_duree("Photos des événements", t)
     (HERE / "rapport.json").write_text(json.dumps(
         {"genere": datetime.now().isoformat(timespec="seconds"), "sources": REPORT,
-         "avec_image": sum(1 for e in uniq if e.get("image")), "total": len(uniq), "photos": photos},
+         "avec_image": sum(1 for e in uniq if e.get("image")), "total": len(uniq), "photos": photos,
+         "minutes": round((time.time() - DEBUT_ROBOT) / 60, 1), "durees": DUREES},
         ensure_ascii=False, indent=2), encoding="utf-8")
     # fallback_images.json (photos de catégorie) est choisi et vérifié à l'œil : le robot n'y touche plus
     apply_sponsors(uniq)
