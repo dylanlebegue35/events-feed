@@ -817,6 +817,55 @@ def _google_communes(key, proxy, cfg, store):
                    "communes_connues": len(memo), "lieux": sum(len(v.get("lieux", [])) for v in memo.values() if isinstance(v, dict))})
 
 
+ACTIVITES_KINDS = {"sky", "paintball", "axe", "adventure", "kayak", "wake", "ski", "cave", "bowling", "karting", "escape", "laser",
+                   "arcade", "billiards", "minigolf", "padel", "climbing", "trampoline", "icerink", "waterpark", "park", "zoo",
+                   "swimming", "tennis", "golf", "horse", "squash", "petanque", "bike", "sauna"}
+
+
+def _ordre_photos_google(p):
+    """Qui reçoit sa photo Google en premier : Liège, puis les bars et sorties du soir, les activités « À faire autour »,
+    les musées et salles, et les restos en dernier."""
+    rang = {"bar": 0, "club": 1, "brunch": 2, "brewery": 3, "concert": 4, "karaoke": 5,
+            "museum": 7, "theatre": 7, "cinema": 7, "sight": 7, "restaurant": 8}
+    k = p.get("kind")
+    return (p.get("city") != "Liège", 6 if k in ACTIVITES_KINDS else rang.get(k, 9))
+
+
+def _google_chercher_photos(key, proxy, lot, photos, store):
+    """Cherche sur Google la photo de chaque lieu du lot (même nom, à moins de 150 m) et la garde dans google_store.json.
+    S'arrête quand le temps du robot manque (la suite au passage suivant). Renvoie le nombre de lieux cherchés."""
+    fields = "places.id,places.displayName,places.location,places.businessStatus,places.photos"
+    today = datetime.now().date()
+    n = 0
+    for n, p in enumerate(lot):
+        if temps_ecoule():                                  # la suite au passage suivant (déjà payé : gardé)
+            break
+        if n and n % 20 == 0:                               # sauvegarde en route : rien n'est payé deux fois
+            store["photos"] = photos
+            GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+        data = _google_search(key, {"textQuery": f"{p['name']}, {p.get('address') or p.get('city') or ''}", "languageCode": "fr",
+                                    "regionCode": "BE", "pageSize": 1,
+                                    "locationBias": {"circle": {"center": {"latitude": p["lat"], "longitude": p["lon"]}, "radius": 300}}},
+                              fields)
+        g = (data.get("places") or [None])[0]
+        loc = (g or {}).get("location") or {}
+        if (not g or loc.get("latitude") is None or _km([p["lat"], p["lon"]], [loc["latitude"], loc["longitude"]]) > 0.15
+                or not _meme_nom(p["name"], ((g.get("displayName") or {}).get("text")) or "")):
+            # pas sûr que ce soit le même lieu (trop loin, autre nom) : on ne prend rien ; une photo déjà trouvée
+            # n'est pas effacée par une seule réponse ratée
+            old = photos.get(p["id"]) or {"image": None, "image_credit": None, "closed": False}
+            photos[p["id"]] = dict(old, seen=today.isoformat())
+            continue
+        img, credit = _google_photo(g, proxy)
+        photos[p["id"]] = {"image": img, "image_credit": credit, "closed": g.get("businessStatus") == "CLOSED_PERMANENTLY",
+                           "seen": today.isoformat()}
+    else:
+        n = len(lot)
+    store["photos"] = photos
+    GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+    return n
+
+
 def google_places(lieux):
     key = os.environ.get("GOOGLE_PLACES_KEY")
     cfg = json.loads(GOOGLE_CONFIG.read_text()) if GOOGLE_CONFIG.exists() else {}
@@ -847,16 +896,13 @@ def google_places(lieux):
             # 2) une photo pour les lieux qui n'en ont pas (et les lieux fermés pour de bon). D'abord ceux jamais cherchés,
             #    les bars de Liège en tête ; puis on relit les plus anciens (une référence de photo Google peut expirer).
             #    Les photos déjà trouvées sont gardées d'une semaine à l'autre.
-            fields = "places.id,places.displayName,places.location,places.businessStatus,places.photos"
             sans = [p for p in lieux if not p.get("image")]
             tous = {p["id"] for p in lieux}
             today = datetime.now().date()
             # mémoire : gardée pour tout lieu encore publié (ou vu il y a moins de 90 jours : OSM peut répondre à moitié)
             photos = {k: v for k, v in store.get("photos", {}).items() if isinstance(v, dict)
                       and (k in tous or str(v.get("seen", "")) >= (today - timedelta(days=90)).isoformat())}
-            rang = {"bar": 0, "club": 1, "brunch": 2, "brewery": 3, "concert": 4, "karaoke": 5, "restaurant": 6}
-            jamais = sorted((p for p in sans if p["id"] not in photos),
-                            key=lambda p: (p.get("city") != "Liège", rang.get(p.get("kind"), 9)))
+            jamais = sorted((p for p in sans if p["id"] not in photos), key=_ordre_photos_google)
             # les restos (445 rien qu'à Liège) : au plus N par passage, pour que les autres lieux avancent aussi
             cap_r, n_r, garde = int((cfg.get("restaurants") or {}).get("max_photo_lookups") or 60), 0, []
             for p in jamais:
@@ -871,28 +917,7 @@ def google_places(lieux):
             relire = [p for p in anciens if str(photos[p["id"]].get("seen", "")) < (today - timedelta(days=21)).isoformat()][:30]
             lot = jamais[:budget - len(relire)] + relire          # une part réservée à la relecture des plus anciennes
             lot += [p for p in anciens if p not in lot][:budget - len(lot)]
-            for n, p in enumerate(lot):
-                if temps_ecoule():                                  # la suite au passage suivant (déjà payé : gardé)
-                    break
-                if n and n % 20 == 0:                               # sauvegarde en route : rien n'est payé deux fois
-                    store["photos"] = photos
-                    GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
-                data = _google_search(key, {"textQuery": f"{p['name']}, {p.get('address') or p.get('city') or ''}", "languageCode": "fr",
-                                            "regionCode": "BE", "pageSize": 1,
-                                            "locationBias": {"circle": {"center": {"latitude": p["lat"], "longitude": p["lon"]}, "radius": 300}}},
-                                      fields)
-                g = (data.get("places") or [None])[0]
-                loc = (g or {}).get("location") or {}
-                if (not g or loc.get("latitude") is None or _km([p["lat"], p["lon"]], [loc["latitude"], loc["longitude"]]) > 0.15
-                        or not _meme_nom(p["name"], ((g.get("displayName") or {}).get("text")) or "")):
-                    # pas sûr que ce soit le même lieu (trop loin, autre nom) : on ne prend rien ; une photo déjà trouvée
-                    # n'est pas effacée par une seule réponse ratée
-                    old = photos.get(p["id"]) or {"image": None, "image_credit": None, "closed": False}
-                    photos[p["id"]] = dict(old, seen=today.isoformat())
-                    continue
-                img, credit = _google_photo(g, proxy)
-                photos[p["id"]] = {"image": img, "image_credit": credit, "closed": g.get("businessStatus") == "CLOSED_PERMANENTLY",
-                                   "seen": today.isoformat()}
+            _google_chercher_photos(key, proxy, lot, photos, store)
             store["photos"] = photos
             REPORT.append({"source": "Google : photos des lieux", "ok": True, "trouvees": sum(1 for x in photos.values() if x.get("image"))})
             GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -901,6 +926,21 @@ def google_places(lieux):
             if "photos" in locals():                       # garder ce qui a déjà été payé
                 store["photos"] = photos
                 GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+    # 3) rattrapage (1/12/2026, Dylan : « dans les activités autour de moi, il n'y a pas d'image ») : entre deux lectures de
+    #    la semaine, chaque passage cherche aussi la photo de N lieux jamais cherchés (activités d'abord ; jamais les restos,
+    #    qui gardent leur rythme). ~1 000 lieux à chercher une seule fois, puis plus rien : dans le gratuit de Google.
+    elif (cfg.get("enabled") and key and isinstance(cfg.get("photos_par_passage"), int) and cfg["photos_par_passage"] > 0
+          and not temps_ecoule(FIN_ROBOT - 5 * 60)):
+        try:
+            photos = store.get("photos") if isinstance(store.get("photos"), dict) else {}
+            jamais = sorted((p for p in lieux if not p.get("image") and p["id"] not in photos and p.get("kind") != "restaurant"),
+                            key=_ordre_photos_google)
+            lot = jamais[:min(cfg["photos_par_passage"], 400)]
+            if lot:
+                n = _google_chercher_photos(key, cfg["photo_proxy"], lot, photos, store)
+                REPORT.append({"source": "Google : photos des lieux (rattrapage)", "ok": True, "cherches": n, "restent": len(jamais) - n})
+        except Exception as ex:
+            REPORT.append({"source": "Google : photos (rattrapage)", "ok": False, "erreur": str(ex).replace(key, "***")[:300]})
     # appliquer la dernière lecture de Google (même entre deux passages)
     out = []
     try:
