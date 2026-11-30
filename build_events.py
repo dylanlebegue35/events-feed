@@ -1314,6 +1314,16 @@ def _safe_place(p):
     return q
 
 
+def places_texte(lieux, generated=None):
+    """Le texte de places.json : sans espaces de mise en page ni champs vides (null), une ligne par lieu.
+    40 % plus léger (5,8 → 3,5 Mo le 30/11/2026) : les apps ne lisent pas un fichier de plus de 8 Mo.
+    Les apps (iPhone, toutes versions, et Android) lisent un champ absent exactement comme un champ « null ».
+    « partner » (vrai ou faux) reste toujours écrit. Une ligne par lieu : les changements restent lisibles sur GitHub."""
+    generated = generated or datetime.now().isoformat(timespec="seconds")
+    lignes = [json.dumps({k: v for k, v in q.items() if v is not None}, ensure_ascii=False, separators=(",", ":")) for q in lieux]
+    return '{"generated":' + json.dumps(generated) + ',"places":[\n' + ",\n".join(lignes) + "\n]}\n"
+
+
 def build_places():
     """Lieux sans date (« Quand tu veux » dans l'app) : ceux choisis à la main d'abord (bars, partenaires),
     puis ceux trouvés sur OpenStreetMap. Écrit places.json."""
@@ -1431,10 +1441,7 @@ def build_places():
         lieux = [p for p in lieux if p.get("kind") != "restaurant"]
     seen = set()
     lieux = [q for q in (_safe_place(p) for p in lieux) if q and not (q["id"] in seen or seen.add(q["id"]))]
-    doc = {"generated": datetime.now().isoformat(timespec="seconds"), "places": lieux}
-    texte = json.dumps(doc, ensure_ascii=False, indent=1)
-    if len(texte.encode("utf-8")) > 6_000_000:          # sans les espaces, c'est environ 25 % de moins
-        texte = json.dumps(doc, ensure_ascii=False, separators=(",", ":"))
+    texte = places_texte(lieux)
     # l'app ne lit pas un fichier de plus de 8 Mo (BundledEvents.swift) : la liste serait vide pour tout le monde.
     # Au-delà de 7 Mo (des milliers de faux lieux sur OSM ?), on garde la liste précédente (revue du 23/11)
     if len(texte.encode("utf-8")) > 7_000_000:
