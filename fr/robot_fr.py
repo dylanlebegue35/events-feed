@@ -130,6 +130,20 @@ def ville_la_plus_proche(lat, lon, vs):
     return None
 
 
+def villes_dans_le_rayon(lat, lon, vs):
+    """Toutes les villes dont le rayon couvre ce point : comme OpenAgenda (cherché ville par ville), un concert entre Paris et
+    Noisy-le-Grand va dans les deux fichiers (1/12, étape 2 : avant, seulement dans la ville la plus proche)."""
+    return [v for v in vs if km(lat, lon, v["lat"], v["lon"]) <= v.get("rayon_evenements_km", 15)]
+
+
+def ranger(e, vs, par_ville):
+    """Range une copie de l'événement dans chaque ville proche ; nombre de villes."""
+    vv = villes_dans_le_rayon(e["lat"], e["lon"], vs)
+    for v in vv:
+        par_ville[v["slug"]].append({**e, "_images": list(e.get("_images") or [])})
+    return len(vv)
+
+
 # ============================================================ ce qui n'est pas une sortie
 # Emploi, démarches, santé, cultes, réunions, en ligne… : visible dans OpenAgenda (France Travail publie 54 « événements »
 # autour de Lille le 1/12), mais personne n'ouvre Vivyo pour ça.
@@ -173,8 +187,39 @@ AGENDAS_EXCLUS = re.compile(r"france travail|p[ôo]le emploi|mission locale|cap 
                             r"dioc[eè]se|paroisse", re.I)
 
 
+# Relecture des 90 villes de l'étape 2 (1/12) : orientation, métiers, industrie, numérique d'aide, séminaires, marchés
+# de tous les jours, réunions… Les marchés de Noël, de créateurs, nocturnes ou gourmands restent des sorties.
+PAS_UNE_SORTIE_2 = re.compile(
+    r"nuit de l'orientation|pour l'orientation|d[ée]couverte des m[ée]tiers|m[ée]tiers de l'industrie|semaine de l'industrie|"
+    r"industry tour|journ[ée]e industrie|visite (d'|de l')?entreprise|visite de l'usine|acad[ée]mie industrielle|"
+    r"espace m[ée]tiers|hub des m[ée]tiers|table m[ée]tiers?|forum (mobilit|entreprises)|salon des formations|"
+    r"salon (du lyc[ée]en|de l'[ée]tudiant)|portes ouvertes (de l'|du |des )?(efea|[ée]cole|lyc[ée]e|coll[èe]ge|cfa|ifsi|campus|universit|p[ôo]le formation)|"
+    r"remise des dipl[ôo]mes|visite [ée]cole|nos fili[èe]res|\buimm\b|p[ôo]le formation|permanence emploi|d[ée]couvrez vos potentiels|"
+    r"ateliers? business|rencontre avec un professionnel|caf[ée] des partenaires|afterwork inter|entreprendre en duo|"
+    r"en entreprise\b|organisez un [ée]v[ée]nement|coworking|innovation talks|fabrique d'innovation|keynote|"
+    r"s[ée]minaire|colloque national|journ[ée]e d'[ée]tude|journ[ée]e annuelle|journ[ée]es m[ée]dicales|workshop multidisciplinaire|"
+    r"plateformes? de recherche|donn[ée]es de recherche|spatialisation|[ée]valuer les valeurs|assises de|"
+    r"rencontres? techniques?|journ[ée]es diversification|\bsival\b|r[ée]seau compost|station d'[ée]puration|place des comp[ée]tences|"
+    r"assembl[ée]e g[ée]n[ée]rale|rencontre (mensuelle|annuelle) des|r[ée]union de quartiers?|\[?coordination\b|parlement (normand|europ)|"
+    r"semaine d'information|stand d'infos?|marquage (de |des )?v[ée]los?|welcome desk|"
+    r"aide informatique|initiation au num[ée]rique|rdv num[ée]rique|autour du num[ée]rique|visa num[ée]rique|"
+    r"ateliers? num[ée]riques? (adultes|d'initiation)|premiers pas en informatique|d[ée]buter avec un ordinateur|"
+    r"sos (paperasse|smartphone)|d[ée]clics ?:|rendez-vous num[ée]riques|accompagnement aux r[ée]visions|wikip[ée]dia|"
+    r"cybers[ée]curit[ée]|cybersecurity|attaque cyber|\btoeic\b|\bvae\b|validation des acquis|"
+    r"appel [àa] (collecte|b[ée]n[ée]voles)|collecte (num[ée]rique|de v[êe]tements)|don de sang|premiers secours|"
+    r"pr[ée]vention jeunes|lieu d'accueil enfants?-parents?|accueil de loisirs|centre de loisirs|tri-troc|"
+    r"guid'asso|pour les associations|meubl[ée]s de tourisme|offre march[ée]|expertises? avec un commissaire|"
+    r"r[ée]novation de patrimoine|ap[ée]ro-r[ée]no|balades? thermiques?|mode de chauffage|mieux vivre avec|soin de mes pieds|"
+    r"c[ée]r[ée]monie patriotique|comm[ée]moration|\bG ?I$|"
+    r"^march[ée]s?$|^march[ée] bio$|^march[ée] (-|place\b)(?!.*(no[ëe]l|cr[ée]ateur|artisan|nocturne|gourmand))|"
+    r"march[ée]s hebdomadaires|^\d+ - march[ée]s|march[ée] dominical|march[ée] de fruits et l[ée]gumes|"
+    r"^(?!.*(no[ëe]l|cr[ée]ateur|artisan|nocturne|gourmand)).*march[ée].*\b(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)s? et (le )?(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)|"
+    r"^(?!.*(no[ëe]l|cr[ée]ateur|artisan|nocturne|gourmand)).*march[ée].*tous les (lundis|mardis|mercredis|jeudis|vendredis|samedis|dimanches)",
+    re.I)
+
+
 def pas_une_sortie(titre, agenda="", mots=()):
-    return bool(PAS_UNE_SORTIE.search(titre or "") or AGENDAS_EXCLUS.search(agenda or "")
+    return bool(PAS_UNE_SORTIE.search(titre or "") or PAS_UNE_SORTIE_2.search(titre or "") or AGENDAS_EXCLUS.search(agenda or "")
                 or any(PAS_UNE_SORTIE.search(m) for m in mots if re.search(r"emploi|recrut|travail", m, re.I)))
 
 
@@ -316,7 +361,8 @@ def openagenda(ville, maintenant, horizon):
             continue                  # reporté, complet, annulé, ou seulement en ligne
         mots = [texte(m, 60) for m in (x.get("keywords_fr") or []) if isinstance(m, str)][:20]
         agenda = texte(x.get("originagenda_title"), 120)
-        if pas_une_sortie(titre, agenda, mots):
+        # « Fêtes de fin d'année » du Loiret : chaque exposant d'un marché publié comme un « événement » (1/12)
+        if pas_une_sortie(titre, agenda, mots) or re.search(r"offres des artisans et producteurs", str(x.get("description_fr") or ""), re.I):
             ecartes += 1
             continue
         seances = []
@@ -446,8 +492,9 @@ def que_faire_a_paris(maintenant, horizon):
 # ============================================================ 2 bis. DATAtourisme (offices de tourisme, Licence Ouverte)
 # L'export quotidien complet (JSON-LD, ~100 Mo compressé) publié sur data.gouv.fr par data.cquest.org. Le fichier simple
 # (CSV) n'a ni image ni heure : on lit donc le complet, objet par objet, sans tout charger en mémoire.
-# Seulement les événements qui ont une vraie image (pas une photo de banque d'images) : sans image, un marché
-# hebdomadaire ou une messe n'apporte rien (et la règle n° 1 de Dylan est une photo pour chaque événement).
+# Les images de banques d'images sont écartées. Depuis le 1/12 (étape 2), un événement sans image est gardé aussi :
+# il prend la photo de son lieu, sinon la carte Vivyo (règle de Dylan) ; sans lui, les villes moyennes restaient vides
+# (Toulon 13 événements, Sète 1). Les marchés hebdomadaires, messes et démarches restent écartés (pas_une_sortie).
 DT_URL = "https://data.cquest.org/datatourisme/evenements.json.gz"
 DT_FICHIER = Path(tempfile.gettempdir()) / "vivyo_datatourisme_evenements.json.gz"
 # photos de banques d'images (règle de Dylan : jamais de photo « stock »). Canva n'en fait pas partie : c'est souvent
@@ -569,8 +616,7 @@ def datatourisme(vs, maintenant, horizon):
                     if u.startswith(("https://", "http://")):
                         images.append((u, texte(credit, 100) or None))
         if not images:
-            sans_image += 1
-            continue
+            sans_image += 1                    # gardé : photo du lieu, sinon carte Vivyo
         cat = next((c for t, c in DT_TYPES if re.search(r"(^|[\s:#])" + t + r"\b", types)), None) or categorie(titre, (), desc)
         adr = _trouve(o.get("isLocatedAt"), "schema:address")
         rues = [texte(x, 120) for a in adr for x in _liste(a.get("schema:streetAddress") if isinstance(a, dict) else None)]
@@ -589,10 +635,12 @@ def datatourisme(vs, maintenant, horizon):
                 pass
         gratuit = True if "kb:Free" in json.dumps(o.get("schema:offers") or {}) or prix == 0 else None
         debut, fin, dates = q
+        if not heure and not dates:
+            dates = "Heure non précisée (voir l'office de tourisme)"   # sinon l'app affiche un « 10:00 » inventé
         out.append({
             "id": "dt-" + ident, "title": titre, "category": cat, "venue": lieu or commune, "city": commune,
             "lat": lat, "lon": lon, "start": debut.isoformat(), "end": fin.isoformat(),
-            "_images": [u for u, _ in images][:2], "image": None, "image_credit": images[0][1],
+            "_images": [u for u, _ in images][:2], "image": None, "image_credit": images[0][1] if images else None,
             "url": site, "page_url": None, "summary": desc or f"{titre} à {commune}.",
             "price_from": None if gratuit else prix, "free": gratuit, "hours": dates, "audience": [], "tags": [],
             "source": "DATAtourisme (offices de tourisme)",
@@ -946,26 +994,26 @@ def main(choix=()):
         except Exception as ex:
             echecs[v["slug"]].add("OpenAgenda")
             note(f"OpenAgenda {v['nom']}", ok=False, erreur=str(ex)[:200])
-    # 2) Que faire à Paris
-    if "paris" in par_ville:
+    # 2) Que faire à Paris (Paris et les villes voisines : Versailles, Noisy-le-Grand, Sarcelles…)
+    autour_de_paris = [v["slug"] for v in a_faire if km(v["lat"], v["lon"], 48.8566, 2.3522) <= 35]
+    if autour_de_paris:
         t = time.time()
         try:
             evs, ecartes = que_faire_a_paris(maintenant, horizon)
-            paris = next(v for v in a_faire if v["slug"] == "paris")
-            evs = [e for e in evs if km(e["lat"], e["lon"], paris["lat"], paris["lon"]) <= paris.get("rayon_evenements_km", 15)]
-            par_ville["paris"] += evs
+            evs = [e for e in evs if ranger(e, a_faire, par_ville)]
             note("Que faire à Paris", evenements=len(evs), pas_des_sorties=ecartes, secondes=round(time.time() - t))
         except Exception as ex:
-            echecs["paris"].add("Que faire à Paris")
+            for s_ in autour_de_paris:
+                echecs[s_].add("Que faire à Paris")
             note("Que faire à Paris", ok=False, erreur=str(ex)[:200])
-    # 2 bis) DATAtourisme (rangé dans la ville la plus proche)
+    # 2 bis) DATAtourisme (rangé dans chaque ville proche)
     if not ecoule(FIN_SOURCES):
         t = time.time()
         try:
             evs, ecartes, sans_image = datatourisme(a_faire, maintenant, horizon)
             for e in evs:
-                par_ville[ville_la_plus_proche(e["lat"], e["lon"], a_faire)["slug"]].append(e)
-            note("DATAtourisme", evenements=len(evs), pas_des_sorties=ecartes, sans_image=sans_image, secondes=round(time.time() - t))
+                ranger(e, a_faire, par_ville)
+            note("DATAtourisme", evenements=len(evs), pas_des_sorties=ecartes, dont_sans_affiche=sans_image, secondes=round(time.time() - t))
         except Exception as ex:
             for s_ in echecs:
                 echecs[s_].add("DATAtourisme")
@@ -973,16 +1021,13 @@ def main(choix=()):
     else:
         for s_ in echecs:
             echecs[s_].add("DATAtourisme")
-    # 3) Ticketmaster (rangé dans la ville la plus proche)
+    # 3) Ticketmaster (rangé dans chaque ville proche)
     t = time.time()
     try:
         evs, erreurs = ticketmaster_fr(a_faire, maintenant, horizon)
         n = 0
         for e in evs:
-            v = ville_la_plus_proche(e["lat"], e["lon"], a_faire)
-            if v:
-                par_ville[v["slug"]].append(e)
-                n += 1
+            n += bool(ranger(e, a_faire, par_ville))
         note("Ticketmaster", evenements=n, refus=len(erreurs), secondes=round(time.time() - t))
     except Exception as ex:
         for s in echecs:

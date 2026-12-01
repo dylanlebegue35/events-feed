@@ -444,7 +444,10 @@ def main(choix=()):
     trouves = {k: u for k, u in (revue.get("sites_trouves") or {}).items()
                if isinstance(k, str) and isinstance(u, str) and re.match(r"https://[^\s\"<>]+$", u)}
     precedent = json.loads(OUT.read_text())["lieux"] if OUT.exists() else []
-    lieux = {p["id"]: p for p in precedent if p.get("_ville") not in {v["slug"] for v in vs}}   # les autres villes restent
+    # un lieu peut compter pour deux villes proches (une activité entre Nice et Antibes) : il est rangé par « ville|id »,
+    # pour que la deuxième ville ne le retire pas de la première (1/12, étape 2)
+    cle = lambda p: f"{p['_ville']}|{p['id']}"
+    lieux = {cle(p): p for p in precedent if p.get("_ville") not in {v["slug"] for v in vs}}   # les autres villes restent
     resume = {}
     for v in vs:
         t0 = time.time()
@@ -453,7 +456,7 @@ def main(choix=()):
             els_restos, els_bars, els_autres, els_visites = osm_ville(v)
         except Exception as ex:
             print(f"  ! {v['nom']} : {ex} (la ville garde ses lieux précédents)", file=sys.stderr)
-            lieux.update({p["id"]: p for p in precedent if p.get("_ville") == v["slug"]})
+            lieux.update({cle(p): p for p in precedent if p.get("_ville") == v["slug"]})
             continue
         terrains = blv._terrains(els_autres)
         ville = {}
@@ -502,7 +505,9 @@ def main(choix=()):
             q = x.pop("_wikidata", None)
             if q and wd_imgs.get(q):
                 x["_images"] = wd_imgs[q]
-        lieux.update(ville)
+        for x in ville.values():
+            x["_ville"] = v["slug"]
+        lieux.update({cle(x): x for x in ville.values()})
         resume[v["slug"]] = {"osm": n_osm, "restos": len(rs), "wikidata": len(wd), "secondes": round(time.time() - t0)}
         print(f"  {resume[v['slug']]}", flush=True)
         time.sleep(3)
@@ -511,19 +516,25 @@ def main(choix=()):
     communes(list(lieux.values()))
 
     # revue à l'œil : exclus, photos refusées, photo Commons ou du site choisie à la main
-    for k in revue.get("exclus", []):
-        lieux.pop(k, None)
+    exclus = set(revue.get("exclus", []))
+    for k in [k for k, x in lieux.items() if x["id"] in exclus]:
+        lieux.pop(k)
     refusees = set(revue.get("photo_refusee", []))
-    for k, f in (revue.get("photo_choisie") or {}).items():
-        if k in lieux and isinstance(f, str) and f.startswith("http://commons.wikimedia.org/wiki/Special:FilePath/"):
-            lieux[k]["_images"] = [f] + [u for u in lieux[k].get("_images", []) if u != f]
+    choisies = revue.get("photo_choisie") or {}
+    for x in lieux.values():
+        f = choisies.get(x["id"])
+        if isinstance(f, str) and f.startswith("http://commons.wikimedia.org/wiki/Special:FilePath/"):
+            x["_images"] = [f] + [u for u in x.get("_images", []) if u != f]
     site_choisi = {k: u for k, u in (revue.get("photo_site") or {}).items()
                    if isinstance(k, str) and isinstance(u, str) and re.match(r"https://[^\s\"<>]+$", u) and not blv.LOCAL_HOST.match(u)}
 
     # photos : Commons d'abord (les deux premières images Wikidata), puis le site officiel (pas pour les bars et les restos)
     fichiers = [u for x in lieux.values() for u in x.get("_images", [])[:2]]
     meta = blv.commons_meta(fichiers)
-    a_lire = []
+    a_lire, deja_lus = [], set()
+    par_id = {}
+    for x in lieux.values():
+        par_id.setdefault(x["id"], []).append(x)
     for x in lieux.values():
         if x["id"] in site_choisi:
             x["image"], x["image_credit"] = site_choisi[x["id"]], None
@@ -531,12 +542,15 @@ def main(choix=()):
         if x["id"] in refusees:
             x["image"] = None
             continue
+        if not x.get("image") and x.get("photo_proposee"):          # photo trouvée avant, en attente de relecture
+            x["image"], x["image_credit"] = x["photo_proposee"], x.get("credit_propose")
         for u in x.get("_images", [])[:2]:
             m = meta.get(u)
             if m:
                 x["image"], x["image_credit"] = m["url"], m["credit"]
                 break
-        if not x.get("image") and x.get("website") and x["kind"] not in ("restaurant", "bar"):
+        if not x.get("image") and x.get("website") and x["kind"] not in ("restaurant", "bar") and x["id"] not in deja_lus:
+            deja_lus.add(x["id"])                  # le même lieu dans deux villes : son site n'est lu qu'une fois
             a_lire.append(x)
     print(f"Photos des sites officiels : {len(a_lire)} sites à lire…", flush=True)
 
@@ -548,7 +562,9 @@ def main(choix=()):
     with ThreadPoolExecutor(max_workers=12) as pool:
         for k, (pid, img) in enumerate(pool.map(lire, a_lire)):
             if img and pid not in refusees:
-                lieux[pid]["image"] = img
+                for x in par_id.get(pid, []):
+                    if not x.get("image"):
+                        x["image"] = img
             if k % 200 == 199:
                 blv.save_cache()
                 print(f"  {k + 1} sites lus", flush=True)
@@ -565,6 +581,22 @@ def main(choix=()):
         if x.get("image") and not verdicts.get(x["image"], {}).get("ok"):
             x["image"], x["image_credit"] = None, None
     print(f"Photos vérifiées : {sum(1 for v in verdicts.values() if v.get('ok'))} bonnes sur {len(verdicts)}", flush=True)
+
+    # porte de relecture (1/12, étape 2) : une photo n'est publiée que si elle a été relue à l'œil (fr/lieux_revue.json,
+    # « photo_relue » : id → adresse). Les autres attendent la planche (fr/cache/photos_a_relire.json), sans être perdues.
+    relues = {k: u for k, u in (revue.get("photo_relue") or {}).items() if isinstance(u, str)}
+    a_relire, vus_relire = [], set()
+    for x in lieux.values():
+        x.pop("photo_proposee", None)
+        x.pop("credit_propose", None)
+        if x.get("image") and relues.get(x["id"]) != x["image"] and site_choisi.get(x["id"]) != x["image"]:
+            x["photo_proposee"], x["credit_propose"] = x["image"], x.get("image_credit")
+            x["image"], x["image_credit"] = None, None
+            if x["id"] not in vus_relire:
+                vus_relire.add(x["id"])
+                a_relire.append({k: x.get(k) for k in ("id", "_ville", "kind", "name", "photo_proposee", "credit_propose", "website")})
+    (FR / "cache" / "photos_a_relire.json").write_text(json.dumps(a_relire, ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"{len(a_relire)} photos de lieux en attente de relecture (fr/cache/photos_a_relire.json)", flush=True)
 
     # contrôle final, plafonds, ordre ; clubs, karaokés et saunas seulement après relecture à la main
     sortie, en_attente = [], []
