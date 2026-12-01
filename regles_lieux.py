@@ -332,3 +332,29 @@ def fusionner_doublons(lieux, own_site=lambda name, url: False):
     if len(fusions) > max(80, len(lieux) // 50):
         return lieux, [("", "", f"garde-fou : {len(fusions)} fusions demandées, aucune faite")]
     return [p for k, p in enumerate(lieux) if k not in retires], fusions
+
+
+# ------------------------------------------------------------------ 3. lieux ajoutés à la main (lieux_choisis.json)
+
+def remplace_par_choisi(p, chosen, bar_km=0.3):
+    """La fiche p (OpenStreetMap ou guide d'une ville) est-elle remplacée par un lieu choisi à la main ?
+    - un coup de cœur « vivyo-… » (quelques-uns, relus un par un) : même type à moins de 300 m (bars : bar_km) ;
+    - un lieu « ajout-… » (des centaines, 1/12/2026) : seulement les fiches qu'il nomme dans « remplace ». En ville, deux escape
+      games sont souvent à 70 m l'un de l'autre : une simple distance en ferait disparaître un vrai."""
+    pid = p.get("id")
+    try:
+        lat, lon = float(p["lat"]), float(p["lon"])
+    except (KeyError, TypeError, ValueError):
+        return False
+    for c in chosen:
+        if str(c.get("id", "")).startswith("ajout-"):
+            if pid in (c.get("remplace") or []):
+                return True
+            continue
+        try:
+            d = _km((lat, lon), (float(c["lat"]), float(c["lon"])))
+        except (KeyError, TypeError, ValueError):
+            continue
+        if p.get("kind") == c.get("kind") and d < (bar_km if p.get("kind") == "bar" else 0.3):
+            return True
+    return False

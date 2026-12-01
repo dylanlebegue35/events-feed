@@ -18,7 +18,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from page_text import fetch, to_text
-from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons   # 30/11/2026 : libellés des restos, doublons
+from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons, remplace_par_choisi   # 30/11/2026 : libellés des restos, doublons
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "events.json"
@@ -1463,9 +1463,9 @@ def build_places():
              if v.get("lat") is not None and v.get("lon") is not None]
     osm = [p for p in osm if not any(str(p.get("name", "")).lower() == n and _km([p["lat"], p["lon"]], [la, lo]) < 0.3
                                      for n, la, lo in named)]
-    # un lieu choisi remplace le même lieu trouvé sur OpenStreetMap (même type, à moins de 300 m)
-    lieux = chosen + [p for p in osm if not any(p["kind"] == c["kind"] and _km([p["lat"], p["lon"]], [c["lat"], c["lon"]]) < 0.3
-                                                for c in chosen)]
+    # un lieu choisi remplace le même lieu trouvé sur OpenStreetMap (coup de cœur : même type à moins de 300 m ;
+    # lieu « ajout-… » : seulement les fiches qu'il nomme dans « remplace », voir regles_lieux.py)
+    lieux = chosen + [p for p in osm if not remplace_par_choisi(p, chosen)]
     known = {p["id"] for p in lieux}
     for v in villes:
         if v.get("id") in known or v.get("lat") is None or v.get("lon") is None:
@@ -1474,8 +1474,7 @@ def build_places():
             continue          # liens douteux : on n'affiche pas
         # même lieu qu'un lieu choisi à la main : même type à moins de 300 m (bars : même point, 10 m, car ils se suivent dans
         # une rue ; build_lieux_villes.py a déjà retiré les bars de même nom)
-        if any(v["kind"] == p["kind"] and _km([v["lat"], v["lon"]], [p["lat"], p["lon"]]) < (0.01 if v["kind"] == "bar" else 0.3)
-               for p in chosen):
+        if remplace_par_choisi(v, chosen, bar_km=0.01):
             continue
         lieux.append(v)
         known.add(v["id"])
