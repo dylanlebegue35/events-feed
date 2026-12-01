@@ -23,3 +23,15 @@ for v in json.loads((FR / "villes.json").read_text())["villes"]:
     lignes.append(f"| {v['nom']} | " + " | ".join(f"{x:,}".replace(",", " ") for x in n) + f" | {date.today().strftime('%d/%m/%Y')} |")
 lignes.append("| **Total** | " + " | ".join(f"**{x:,}**".replace(",", " ") for x in tot) + " | |")
 print("\n".join(lignes))
+
+# étape 4 : le reste de la France, département par département (événements seulement)
+deps = json.loads((FR / "departements.json").read_text())["departements"] if (FR / "departements.json").exists() else []
+if deps:
+    print("\n| Département | Événements | dont avec photo |\n|---|---|---|")
+    te = tp = 0
+    for d in deps:
+        f = FR / "departements" / d["code"] / "events.json"
+        ev = json.loads(f.read_text())["events"] if f.exists() else []
+        te, tp = te + len(ev), tp + sum(1 for e in ev if e.get("image"))
+        print(f"| {d['code']} {d['nom']} | {len(ev):,} | {sum(1 for e in ev if e.get('image')):,} |".replace(",", " "))
+    print(f"| **Total ({len(deps)} départements)** | **{te:,}** | **{tp:,}** |".replace(",", " "))

@@ -44,6 +44,7 @@ FIN_SOURCES = 12 * 60          # plus de nouvelle lecture des sources après 12 
 FIN_IMAGES = 22 * 60           # plus de vérification d'image après 22 min
 HORIZON_JOURS = 60             # les événements des 60 prochains jours (comme le relevé Facebook belge)
 MAX_PAR_VILLE = 4000           # garde-fou : une source piégée ne gonfle pas le fichier de l'app
+MAX_PAR_AGENDA = 600            # un même agenda OpenAgenda, au plus, dans un fichier
 MAX_OCTETS_VILLE = 6_000_000   # l'app ne lit pas plus de 8 Mo (BundledEvents.swift) : marge
 IMAGES_PAR_PASSAGE = 8000      # vérifications d'images au plus par passage (le premier en fait ~5 000, les suivants quelques centaines)
 CATEGORIES = set(be.CATEGORIES)
@@ -55,6 +56,8 @@ def ecoule(limite):
 
 
 def note(source, **kw):
+    if "erreur" in kw:            # le rapport est public : pas d'adresse signée ni de texte arbitraire d'une source
+        kw["erreur"] = re.sub(r"[^\w\s:().,'/=+-]", " ", URL_SIGNEE.sub(" [adresse retirée] ", str(kw["erreur"])))[:200]
     RAPPORT["sources"].append(dict(source=source, **kw))
     print(f"[{(time.time() - DEBUT) / 60:.1f} min] {source} : " + ", ".join(f"{k}={v}" for k, v in kw.items()), flush=True)
 
@@ -104,7 +107,7 @@ def curl_json(url, timeout=120, tries=2, headers=()):
         try:
             return json.loads(r.stdout)
         except Exception as ex:
-            last = f"réponse illisible ({r.stdout[:120]!r})"
+            last = f"réponse illisible ({len(r.stdout)} octets, curl {r.returncode})"   # jamais le contenu (publié)
             time.sleep(5 * (k + 1))
     raise RuntimeError(last)
 
@@ -588,7 +591,15 @@ def _dt_objets(path):
     import gzip
     buf = None
     with gzip.open(path, "rt", encoding="utf-8") as f:
-        for ligne in f:
+        while True:
+            ligne = f.readline(1_000_000)           # jamais une ligne entière de taille inconnue en mémoire
+            if not ligne:
+                return
+            if not ligne.endswith("\n"):            # ligne géante (fichier abîmé ou piégé) : sautée, avec son objet
+                while ligne and not ligne.endswith("\n"):
+                    ligne = f.readline(1_000_000)
+                buf = ["{"] if buf is not None else None
+                continue
             s = ligne.rstrip("\n")
             if buf is None:
                 if s.endswith('"@graph": [{'):
@@ -597,7 +608,9 @@ def _dt_objets(path):
             if s == "    },{" or s.startswith("    }]"):
                 buf.append("}")
                 try:
-                    yield json.loads("\n".join(buf))
+                    o = json.loads("\n".join(buf))
+                    if _profondeur(o) <= 40:        # un objet imbriqué à l'infini ferait planter la lecture récursive
+                        yield o
                 except Exception:
                     pass
                 buf = ["{"]
@@ -607,6 +620,21 @@ def _dt_objets(path):
                 buf.append(s)
                 if len(buf) > 20000:            # ~ 1 Mo : un événement fait quelques centaines de lignes
                     buf = ["{"]                 # objet géant (fichier abîmé ou piégé) : sauté jusqu'au suivant
+
+
+def _profondeur(o):
+    """Profondeur d'imbrication d'un objet JSON (sans récursion)."""
+    pile, prof = [(o, 1)], 0
+    while pile:
+        x, d = pile.pop()
+        prof = max(prof, d)
+        if d > 60:
+            return d
+        if isinstance(x, dict):
+            pile += [(v, d + 1) for v in x.values()]
+        elif isinstance(x, list):
+            pile += [(v, d + 1) for v in x]
+    return prof
 
 
 def _trouve(o, cle, acc=None):
@@ -646,7 +674,9 @@ def datatourisme(vs, maintenant, horizon):
     if r.returncode != 0 or not DT_FICHIER.exists() or DT_FICHIER.stat().st_size < 10_000_000:
         raise RuntimeError(f"téléchargement impossible (curl {r.returncode})")
     out, ecartes, sans_image = [], 0, 0
-    for o in _dt_objets(DT_FICHIER):
+    for n_obj, o in enumerate(_dt_objets(DT_FICHIER)):
+        if n_obj % 2000 == 0 and ecoule(FIN_SOURCES + 5 * 60):
+            raise RuntimeError("temps écoulé en lisant DATAtourisme")   # le passage précédent est gardé
         try:
             lat = float(_val(_trouve(o.get("isLocatedAt"), "schema:latitude")[0]))
             lon = float(_val(_trouve(o.get("isLocatedAt"), "schema:longitude")[0]))
@@ -704,7 +734,7 @@ def datatourisme(vs, maintenant, horizon):
         lieu = next((r_ for r_ in rues if r_ and not re.match(r"^\d|^(rue|avenue|bd|boulevard|place|chemin|route|quai|allée|impasse)\b", r_, re.I)), None)
         site = next((str(h) for h in _trouve(o.get("hasContact"), "foaf:homepage") if str(h).startswith("https://")), None)
         if site and not any(be.own_site(nom, site) for nom in (titre, lieu, commune) if nom) and not re.match(
-                r"https://([a-z0-9-]+\.)*([a-z0-9-]*(tourisme|tourism|mairie|ville|metropole|agglo)[a-z0-9-]*\.[a-z]{2,6}|[a-z0-9-]+\.gouv\.fr)/", site, re.I):
+                r"https://([a-z0-9-]+\.)*([a-z0-9-]*(tourisme|tourism|mairie|ville|metropole|agglo)[a-z0-9-]*\.fr|[a-z0-9-]+\.gouv\.fr)/", site, re.I):
             site = None              # un lien vers n'importe quel autre site n'est pas publié
         prix = None
         for m in _trouve(o.get("schema:offers"), "schema:minPrice") + _trouve(o.get("schema:offers"), "schema:price"):
@@ -919,6 +949,8 @@ def verifier_image(url):
     return v
 
 
+# « raw.githubusercontent.com/…/events-feed/main/fr/../../autre/depot/x.png » passerait la liste ci-dessous : refusé
+CHEMIN_PIEGE = re.compile(r"/\.\.?(/|$)|%2e|%2f|//|\\\\", re.I)
 HOTES_IMAGES = re.compile(r"^https://([a-z0-9-]+\.)*(img\.openagenda\.com|cdn\.openagenda\.com|cibul\.s3\.amazonaws\.com|"
                           r"cdn\.paris\.fr|static\.apidae-tourisme\.com|[a-z0-9-]+\.media\.tourinsoft\.eu|"
                           r"opendata\.tourisme-alsace\.info|opendata\.sitlor\.fr|[a-z0-9-]+\.decibelles-data\.media|"
@@ -953,6 +985,7 @@ def choisir_images(evenements, refusees):
         if BANQUE_IMAGES.search(e.get("image_credit") or "") or (sans_affiche and sans_affiche.search(plat(e["title"]))):
             e["_images"] = []        # photo de banque d'images : jamais (la photo du lieu ou la carte Vivyo à la place)
         cands = [u for u in e["_images"] if be._adresse_https(u) and HOTES_IMAGES.match(be._adresse_https(u))
+                 and not CHEMIN_PIEGE.search(be._adresse_https(u).split("://", 1)[1])
                  and u not in generiques and cle_image(u) not in refusees
                  and not IMG_PAR_DEFAUT.search(u) and not be.FB_FAKE_IMG.search(u)]
         e["_cands"] = [be._adresse_https(u) for u in cands]
@@ -1013,8 +1046,11 @@ def photos_des_lieux(evenements, lieux):
 
 
 # ============================================================ dernier contrôle (comme _safe_place pour les lieux)
-LIEN_OU_NUMERO = re.compile(r"https?:\S*|www\.\S+|\S+@\S+\.\w+|\+?\d[\d .\-/]{8,}\d", re.I)
-LIEN_NU = re.compile(r"\b[a-z0-9-]{2,}\.(?:com|fr|be|net|org|io|ly|me|gl|eu|app|xyz|info|shop|site|online|link|gg|to)(?:/\S*)?\b", re.I)
+LIEN_OU_NUMERO = re.compile(r"https?:\S*|www\.\S+|\S+@\S+\.\w+|\+?\d[\d .\-/·•_]{8,}\d", re.I)
+LIEN_NU = re.compile(r"\b[a-z0-9-]{2,}\.(?:com|fr|be|net|org|io|ly|me|gl|eu|app|xyz|info|shop|site|online|link|gg|to|top|cc|co|"
+                     r"click|ru|cn|su|tv|biz|live|store|fun|club|vip|win|bet|ws|pw|icu|sbs|cfd|lol|buzz|mobi)(?:/\S*)?\b", re.I)
+# revue de sécurité du 1/12 (étape 4) : contact par messagerie ou pseudo, typique des arnaques
+CONTACT = re.compile(r"whats ?app|telegram|t\.me/|snapchat|\bsnap ?:|(?<![\w.])@[a-z0-9_.]{3,}", re.I)
 
 
 def propre(e):
@@ -1036,13 +1072,24 @@ def propre(e):
         if e.get(f) is not None:
             e[f] = texte(e[f], n) or None
     large = lambda t: unicodedata.normalize("NFKC", t or "")          # « ｈｔｔｐｓ » pleine largeur = « https »
-    if LIEN_OU_NUMERO.search(large(e["title"])) or LIEN_NU.search(large(e["title"])):
+    if LIEN_OU_NUMERO.search(large(e["title"])) or LIEN_NU.search(large(e["title"])) or CONTACT.search(large(e["title"])):
         return None                  # « Gagnez un iPhone : appelez le 06… » : pas un événement, une arnaque
-    for f in ("venue", "city"):
-        if e.get(f) and (LIEN_OU_NUMERO.search(large(e[f])) or LIEN_NU.search(large(e[f]))):
+    piege = lambda t: LIEN_OU_NUMERO.search(large(t)) or LIEN_NU.search(large(t)) or CONTACT.search(large(t))
+    for f in ("venue", "city", "hours"):
+        if e.get(f) and piege(e[f]):
             e[f] = None
+    # crédit photo : « @photographe » ou « studio.com » est une vraie signature d'auteur ; un numéro, un lien, une messagerie
+    # ou un domaine « .top/.ru… » ne l'est pas
+    c_ = large(e.get("image_credit"))
+    if c_ and (LIEN_OU_NUMERO.search(c_) or re.search(r"whats ?app|telegram|t\.me/|snapchat", c_, re.I)
+               or any(m.group(0).rsplit(".", 1)[-1].split("/")[0].lower() not in ("com", "fr", "org", "net", "be", "eu")
+                      for m in LIEN_NU.finditer(c_))):
+        e["image_credit"] = None
+    # « source » montre le nom de l'agenda (libre sur OpenAgenda) : piégé, on ne garde que le nom de la source
+    if e.get("source") and piege(str(e["source"])):
+        e["source"] = str(e["source"]).split(" (")[0][:40]
     if e.get("summary"):
-        e["summary"] = LIEN_NU.sub("", LIEN_OU_NUMERO.sub("", large(e["summary"]))).strip(" .,;:-") or None
+        e["summary"] = re.sub(r"\s{2,}", " ", CONTACT.sub("", LIEN_NU.sub("", LIEN_OU_NUMERO.sub("", large(e["summary"]))))).strip(" .,;:-") or None
     e["city"] = e.get("city") or ""
     e["venue"] = e.get("venue") or e["city"]
     if e.get("price_from") is not None and not (0 <= e["price_from"] <= 2000):
@@ -1061,12 +1108,28 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant):
         if garde:
             note(f"{src} {nom} (passage précédent gardé)", evenements=len(garde))
     vus, uniq = set(), []
-    for e in sorted(evs, key=lambda x: (x["start"], x["id"])):
+    # à titre et jour égaux, la fiche gardée est celle de la source la plus fiable (Ticketmaster, Que faire à Paris,
+    # offices de tourisme), jamais celle d'un agenda OpenAgenda ouvert à tous (revue de sécurité du 1/12, étape 4)
+    rang = lambda x: next((k for k, src in enumerate(("Ticketmaster", "Que faire à Paris", "DATAtourisme"))
+                           if str(x.get("source", "")).startswith(src)), 3)
+    for e in sorted(evs, key=lambda x: (x["start"][:10], rang(x), x["start"], x["id"])):
         k = (re.sub(r"\W+", "", plat(e["title"])), e["start"][:10])
         if k not in vus:
             vus.add(k)
             uniq.append(e)
+    uniq.sort(key=lambda x: (x["start"], x["id"]))
     uniq = be.merge_duplicates(uniq)
+    # n'importe qui peut ouvrir un agenda OpenAgenda : un seul agenda ne peut pas remplir tout un fichier et en chasser les
+    # autres événements (revue de sécurité du 1/12, étape 4 ; le plus gros agenda réel, Shotgun à Paris, en a 289)
+    par_agenda, garde = {}, []
+    for e in uniq:
+        src = str(e.get("source", ""))
+        if src.startswith("OpenAgenda"):
+            par_agenda[src] = par_agenda.get(src, 0) + 1
+            if par_agenda[src] > MAX_PAR_AGENDA:
+                continue
+        garde.append(e)
+    uniq = garde
     n_lieu = photos_des_lieux(uniq, lieux)
     ids, propres = set(), []
     for e in uniq:
@@ -1077,8 +1140,13 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant):
     propres = propres[:MAX_PAR_VILLE]
     texte_fichier = json.dumps({"generated": datetime.now(PARIS_TZ).replace(tzinfo=None).isoformat(timespec="seconds"),
                                 "events": propres}, ensure_ascii=False, indent=1)
+    while len(texte_fichier.encode("utf-8")) > MAX_OCTETS_VILLE and len(propres) > 50:
+        # trop gros (inondation d'une source ?) : on garde les dates les plus proches plutôt que de figer la zone
+        note(f"{nom} : fichier trop gros, raccourci", ok=False, octets=len(texte_fichier.encode("utf-8")), evenements=len(propres))
+        propres = propres[:int(len(propres) * 0.8)]
+        texte_fichier = json.dumps({"generated": datetime.now(PARIS_TZ).replace(tzinfo=None).isoformat(timespec="seconds"),
+                                    "events": propres}, ensure_ascii=False, indent=1)
     if len(texte_fichier.encode("utf-8")) > MAX_OCTETS_VILLE:
-        note(f"{nom} : fichier trop gros", ok=False, octets=len(texte_fichier.encode("utf-8")))
         return None
     if precedent and len(propres) < 0.4 * len(precedent) and not echecs_zone:
         # chute brutale sans panne visible : on garde le fichier d'avant et on le signale (à regarder à la main)
