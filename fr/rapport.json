@@ -10,79 +10,80 @@
    "source": "OpenAgenda Paris",
    "evenements": 1004,
    "pas_des_sorties": 121,
-   "secondes": 1
+   "secondes": 3
   },
   {
    "source": "OpenAgenda Marseille",
    "evenements": 149,
    "pas_des_sorties": 79,
-   "secondes": 0
+   "secondes": 1
   },
   {
    "source": "OpenAgenda Lyon",
    "evenements": 92,
    "pas_des_sorties": 70,
-   "secondes": 0
+   "secondes": 1
   },
   {
    "source": "OpenAgenda Toulouse",
-   "evenements": 430,
+   "evenements": 429,
    "pas_des_sorties": 46,
-   "secondes": 0
+   "secondes": 1
   },
   {
    "source": "OpenAgenda Nice",
    "evenements": 24,
-   "pas_des_sorties": 27,
-   "secondes": 0
+   "pas_des_sorties": 25,
+   "secondes": 1
   },
   {
    "source": "OpenAgenda Nantes",
-   "evenements": 724,
+   "evenements": 726,
    "pas_des_sorties": 93,
-   "secondes": 0
+   "secondes": 1
   },
   {
    "source": "OpenAgenda Montpellier",
    "evenements": 30,
    "pas_des_sorties": 39,
-   "secondes": 0
+   "secondes": 1
   },
   {
    "source": "OpenAgenda Strasbourg",
    "evenements": 48,
    "pas_des_sorties": 9,
-   "secondes": 0
+   "secondes": 1
   },
   {
    "source": "OpenAgenda Bordeaux",
    "evenements": 581,
    "pas_des_sorties": 84,
-   "secondes": 0
+   "secondes": 1
   },
   {
    "source": "Que faire à Paris",
    "evenements": 2184,
    "pas_des_sorties": 321,
-   "secondes": 1
+   "secondes": 2
   },
   {
    "source": "DATAtourisme",
    "evenements": 208,
    "pas_des_sorties": 21,
    "sans_image": 331,
-   "secondes": 18
+   "secondes": 14
   },
   {
    "source": "Ticketmaster",
-   "ok": false,
-   "erreur": "TICKETMASTER_KEY absente (normal sur le Mac : la clé ne vit que dans GitHub)"
+   "evenements": 1538,
+   "refus": 0,
+   "secondes": 43
   }
  ],
  "villes": {
   "lille": {
-   "evenements": 459,
-   "avec_photo": 409,
+   "evenements": 564,
+   "avec_photo": 514,
    "photo_du_lieu": 1,
    "sans_photo": 50,
    "lieux": 1097,
@@ -90,25 +91,25 @@
     "OpenAgenda": 459,
     "Que faire à Paris": 0,
     "DATAtourisme": 0,
-    "Ticketmaster": 0
+    "Ticketmaster": 105
    }
   },
   "paris": {
-   "evenements": 3027,
-   "avec_photo": 2721,
+   "evenements": 3544,
+   "avec_photo": 3238,
    "photo_du_lieu": 5,
    "sans_photo": 306,
    "lieux": 12752,
    "sources": {
-    "OpenAgenda": 954,
-    "Que faire à Paris": 2073,
+    "OpenAgenda": 953,
+    "Que faire à Paris": 2072,
     "DATAtourisme": 0,
-    "Ticketmaster": 0
+    "Ticketmaster": 519
    }
   },
   "marseille": {
-   "evenements": 244,
-   "avec_photo": 190,
+   "evenements": 323,
+   "avec_photo": 269,
    "photo_du_lieu": 0,
    "sans_photo": 54,
    "lieux": 1325,
@@ -116,12 +117,12 @@
     "OpenAgenda": 141,
     "Que faire à Paris": 0,
     "DATAtourisme": 103,
-    "Ticketmaster": 0
+    "Ticketmaster": 79
    }
   },
   "lyon": {
-   "evenements": 91,
-   "avec_photo": 80,
+   "evenements": 205,
+   "avec_photo": 194,
    "photo_du_lieu": 0,
    "sans_photo": 11,
    "lieux": 2494,
@@ -129,25 +130,25 @@
     "OpenAgenda": 91,
     "Que faire à Paris": 0,
     "DATAtourisme": 0,
-    "Ticketmaster": 0
+    "Ticketmaster": 114
    }
   },
   "toulouse": {
-   "evenements": 431,
-   "avec_photo": 339,
+   "evenements": 571,
+   "avec_photo": 479,
    "photo_du_lieu": 0,
    "sans_photo": 92,
    "lieux": 1184,
    "sources": {
-    "OpenAgenda": 404,
+    "OpenAgenda": 403,
     "Que faire à Paris": 0,
     "DATAtourisme": 27,
-    "Ticketmaster": 0
+    "Ticketmaster": 141
    }
   },
   "nice": {
-   "evenements": 23,
-   "avec_photo": 16,
+   "evenements": 57,
+   "avec_photo": 50,
    "photo_du_lieu": 0,
    "sans_photo": 7,
    "lieux": 1023,
@@ -155,25 +156,25 @@
     "OpenAgenda": 23,
     "Que faire à Paris": 0,
     "DATAtourisme": 0,
-    "Ticketmaster": 0
+    "Ticketmaster": 34
    }
   },
   "nantes": {
-   "evenements": 669,
-   "avec_photo": 600,
+   "evenements": 771,
+   "avec_photo": 703,
    "photo_du_lieu": 0,
-   "sans_photo": 69,
+   "sans_photo": 68,
    "lieux": 910,
    "sources": {
-    "OpenAgenda": 669,
+    "OpenAgenda": 670,
     "Que faire à Paris": 0,
     "DATAtourisme": 0,
-    "Ticketmaster": 0
+    "Ticketmaster": 101
    }
   },
   "montpellier": {
-   "evenements": 36,
-   "avec_photo": 22,
+   "evenements": 92,
+   "avec_photo": 78,
    "photo_du_lieu": 0,
    "sans_photo": 14,
    "lieux": 903,
@@ -181,12 +182,12 @@
     "OpenAgenda": 28,
     "Que faire à Paris": 0,
     "DATAtourisme": 8,
-    "Ticketmaster": 0
+    "Ticketmaster": 56
    }
   },
   "strasbourg": {
-   "evenements": 83,
-   "avec_photo": 70,
+   "evenements": 138,
+   "avec_photo": 125,
    "photo_du_lieu": 0,
    "sans_photo": 13,
    "lieux": 939,
@@ -194,12 +195,12 @@
     "OpenAgenda": 46,
     "Que faire à Paris": 0,
     "DATAtourisme": 37,
-    "Ticketmaster": 0
+    "Ticketmaster": 55
    }
   },
   "bordeaux": {
-   "evenements": 549,
-   "avec_photo": 445,
+   "evenements": 672,
+   "avec_photo": 568,
    "photo_du_lieu": 3,
    "sans_photo": 104,
    "lieux": 1255,
@@ -207,16 +208,16 @@
     "OpenAgenda": 517,
     "Que faire à Paris": 0,
     "DATAtourisme": 32,
-    "Ticketmaster": 0
+    "Ticketmaster": 123
    }
   }
  },
  "images": {
-  "verifiees_ce_passage": 0,
-  "generiques_ecartees": 7,
-  "avec_affiche": 5245,
-  "total": 5996
+  "verifiees_ce_passage": 199,
+  "generiques_ecartees": 45,
+  "avec_affiche": 6784,
+  "total": 7535
  },
- "genere": "2026-12-01T02:48:25",
- "minutes": 0.4
+ "genere": "2026-12-01T09:41:11",
+ "minutes": 1.3
 }
