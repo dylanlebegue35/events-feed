@@ -2,7 +2,10 @@ name: Mise à jour des événements
 
 on:
   schedule:
-    - cron: "0 4,10,16,22 * * *"   # quatre fois par jour : les propositions acceptées arrivent dans l'app en quelques heures
+    # quatre fois par jour : les propositions acceptées arrivent dans l'app en quelques heures.
+    # À 37 et pas à l'heure pile (2/12/2026) : GitHub saute les tâches programmées à l'heure pile quand il est chargé
+    # (22 passages lancés sur ~48 du 20/11 au 1/12, jusqu'à 2 h de retard)
+    - cron: "37 4,10,16,22 * * *"
   workflow_dispatch:        # bouton « Run workflow » pour le lancer à la main
   push:                     # se relance tout seul quand le code du robot change
     branches: [main]        # seulement sur main : une branche d'essai ou un tag ne lance pas le robot (ni ses secrets, ni Apify)
