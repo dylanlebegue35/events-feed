@@ -283,7 +283,11 @@ PAS_UNE_SORTIE_3 = re.compile(
     r"prenons l'[âa]ge du bon c[ôo]t[ée]|autonomie num[ée]rique|s'orienter vers|maladie d'alzheimer|pr[ée]pare ton job|"
     r"testeurs de jeux|collecte de papiers|communication non violente|boutures faciles|vision board|matin[ée]e des pros|"
     r"cantine associative|papotages et tri|^march[ée] hebdomadaire$|^march[ée] traditionnel|"
-    r"^(?!.*no[ëe]l)march[ée] (de |d'|du ).+ - (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)",
+    r"^(?!.*no[ëe]l)march[ée] (de |d'|du ).+ - (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)|"
+    # relecture du 2/12 (après le premier passage avec Ticketmaster sur 100 villes) : options Ticketmaster vendues à part
+    # (« PARKING », « PACKAGE VIP / MEET&GREET… »), orientation et emploi (ERIP, Épide), centres de loisirs (ALSH)…
+    r"^parking\b|^package\b|\berip\b|\b[ée]pide\b|lettre de motivation|information collective|exploration des m[ée]tiers|"
+    r"mes comp[ée]tences|d[ée]velopp?ement des comp[ée]tences|\balsh\b|votre avis compte|^info[- ]droits$|s[ée]ance coiffure",
     re.I)
 
 
