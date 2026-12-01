@@ -1,0 +1,1062 @@
+#!/usr/bin/env python3
+"""Robot France de Vivyo (1/12/2026) : les événements des villes françaises de fr/villes.json.
+
+Écrit SEULEMENT dans le dossier fr/ : jamais events.json, places.json ni aucun fichier de la Belgique.
+Il tourne dans son propre passage GitHub (.github/workflows/update-fr.yml), à part du passage belge.
+
+Sources (toutes gratuites, sans compte) :
+  1. OpenAgenda (jeu de données public d'Opendatasoft, Licence Ouverte) : agendas des villes, salles, médiathèques…
+  2. Que faire à Paris (open data de la Ville de Paris, ODbL) : l'agenda officiel de Paris
+  3. Ticketmaster (même clé gratuite que la Belgique, secret TICKETMASTER_KEY ; sans clé, cette source est sautée)
+
+Pour chaque ville : fr/villes/<ville>/events.json, au même format que events.json (l'app le lit déjà),
+plus fr/index.json (les villes et leurs fichiers) et fr/rapport.json (ce qu'a fait le passage).
+Photos (règle n° 1 de Dylan) : la propre affiche de l'événement, vérifiée comme l'app la verra (vraie image, 500 px au
+moins) ; sinon la vraie photo de son lieu (même nom, moins de 300 m, dans les lieux relus de la ville) ; sinon la carte Vivyo.
+
+Usage : python3 fr/robot_fr.py            (toutes les villes)
+        python3 fr/robot_fr.py lille paris (seulement ces villes ; les autres gardent leur fichier)
+"""
+import hashlib, html, json, os, re, subprocess, sys, tempfile, time, unicodedata
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta
+from pathlib import Path
+from urllib.parse import quote, urlencode
+from zoneinfo import ZoneInfo
+
+FR = Path(__file__).resolve().parent            # …/events-feed/fr
+RACINE = FR.parent
+sys.path.insert(0, str(RACINE))
+import build_events as be                         # noqa: E402  (fonctions sans effet de bord : images, doublons, Ticketmaster)
+
+VILLES_FILE = FR / "villes.json"
+INDEX_FILE = FR / "index.json"
+RAPPORT_FILE = FR / "rapport.json"
+CACHE_IMAGES = FR / "cache" / "images.json"
+REFUS_FILE = FR / "images_refusees.json"
+RAW_FR = "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/"
+PARIS_TZ = ZoneInfo("Europe/Paris")
+UA = "VivyoBot/1.0 (+https://vivyo.app)"
+
+DEBUT = time.time()
+FIN_SOURCES = 12 * 60          # plus de nouvelle lecture des sources après 12 min
+FIN_IMAGES = 22 * 60           # plus de vérification d'image après 22 min
+HORIZON_JOURS = 60             # les événements des 60 prochains jours (comme le relevé Facebook belge)
+MAX_PAR_VILLE = 4000           # garde-fou : une source piégée ne gonfle pas le fichier de l'app
+MAX_OCTETS_VILLE = 6_000_000   # l'app ne lit pas plus de 8 Mo (BundledEvents.swift) : marge
+IMAGES_PAR_PASSAGE = 8000      # vérifications d'images au plus par passage (le premier en fait ~5 000, les suivants quelques centaines)
+CATEGORIES = set(be.CATEGORIES)
+RAPPORT = {"sources": [], "villes": {}, "images": {}}
+
+
+def ecoule(limite):
+    return time.time() - DEBUT > limite
+
+
+def note(source, **kw):
+    RAPPORT["sources"].append(dict(source=source, **kw))
+    print(f"[{(time.time() - DEBUT) / 60:.1f} min] {source} : " + ", ".join(f"{k}={v}" for k, v in kw.items()), flush=True)
+
+
+def plat(s):
+    """Texte comparable : sans accents, minuscules."""
+    t = unicodedata.normalize("NFKD", str(s or ""))
+    return "".join(c for c in t if unicodedata.category(c) not in ("Mn", "Cf", "Cc")).casefold()
+
+
+def texte(s, n=600):
+    """Texte propre (sans HTML, sans caractères invisibles), coupé à n caractères au mot près."""
+    s = html.unescape(re.sub(r"<[^>]+>", " ", str(s or "")))
+    s = "".join(" " if unicodedata.category(c) in ("Cc", "Zl", "Zp") else "" if unicodedata.category(c) == "Cf" else c for c in s)
+    s = re.sub(r"\s+", " ", s).strip()
+    if len(s) > n:
+        s = s[:n].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+    return s
+
+
+def lire_json(path, defaut):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except Exception:
+        return defaut
+
+
+def ecrire_json(path, data, indent=1, trie=False):
+    path = Path(path)
+    if FR not in path.resolve().parents:
+        raise ValueError(f"le robot France n'écrit que dans fr/ ({path})")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=indent, sort_keys=trie), encoding="utf-8")
+    tmp.replace(path)
+
+
+def curl_json(url, timeout=120, tries=2, headers=()):
+    """Réponse JSON d'une adresse https (curl, comme le robot belge : rien à installer)."""
+    last = None
+    for k in range(tries):
+        cmd = ["curl", "-sg", "--compressed", "--proto", "=https", "--proto-redir", "=https", "--max-time", str(timeout),
+               "--max-filesize", "150000000", "-A", UA]
+        for h in headers:
+            cmd += ["-H", h]
+        r = subprocess.run(cmd + ["--", url], capture_output=True)
+        try:
+            return json.loads(r.stdout)
+        except Exception as ex:
+            last = f"réponse illisible ({r.stdout[:120]!r})"
+            time.sleep(5 * (k + 1))
+    raise RuntimeError(last)
+
+
+def km(a_lat, a_lon, b_lat, b_lon):
+    return be._km([a_lat, a_lon], [b_lat, b_lon])
+
+
+# ============================================================ villes
+def villes():
+    out = []
+    for v in lire_json(VILLES_FILE, {}).get("villes", []):
+        if re.fullmatch(r"[a-z0-9-]{2,40}", str(v.get("slug", ""))) and isinstance(v.get("lat"), (int, float)) \
+                and isinstance(v.get("lon"), (int, float)) and v.get("nom"):
+            out.append(v)
+    return out
+
+
+def ville_la_plus_proche(lat, lon, vs):
+    """La ville dont le centre est le plus proche, si l'événement est dans son rayon ; sinon None."""
+    best = min(vs, key=lambda v: km(lat, lon, v["lat"], v["lon"]), default=None)
+    if best and km(lat, lon, best["lat"], best["lon"]) <= best.get("rayon_evenements_km", 15):
+        return best
+    return None
+
+
+# ============================================================ ce qui n'est pas une sortie
+# Emploi, démarches, santé, cultes, réunions, en ligne… : visible dans OpenAgenda (France Travail publie 54 « événements »
+# autour de Lille le 1/12), mais personne n'ouvre Vivyo pour ça.
+PAS_UNE_SORTIE = re.compile(
+    r"france travail|p[ôo]le emploi|recrutement|recrute\b|job ?dating|jobdating|forum (de l')?emploi|salon (de l')?emploi|"
+    r"\bcv\b|candidature|entretien d'embauche|aides? [àa] l'emploi|demandeurs? d'emploi|cr[ée]ation d'entreprise|"
+    r"cr[ée]er (son|votre) entreprise|reconversion|alternance|apprentissage\b|insertion professionnelle|webinaire|webinar|"
+    r"don du sang|collecte de sang|vaccination|d[ée]pistage|permanence|consultation juridique|conseil municipal|"
+    r"conseil communautaire|r[ée]union (publique|d'information)|enqu[êe]te publique|concertation|"
+    r"\bmesse\b|c[ée]l[ée]bration eucharistique|eucharistie|v[êe]pres|catéchisme|catechisme|culte\b|adoration|"
+    r"groupe de parole|aidants?\b|alcooliques anonymes|atelier m[ée]moire|cours de fran[çc]ais langue|\bfle\b|"
+    r"inscriptions? (aux|pour les|scolaires)|portes ouvertes (du|de l'|d'un) (lyc[ée]e|coll[eè]ge|[ée]cole|cfa|universit)|"
+    r"fermeture (exceptionnelle|annuelle)|ferm[ée] au public|annul[ée]e?s?\b|report[ée]e?\b|complet\b|"
+    r"cercle de parole|d[ée]marches administratives|d[ée]claration de (travaux|revenus|imp[ôo]ts)|propri[ée]taires? bailleurs?|"
+    r"imp[ôo]ts?\b|surendettement|mutuelle|retraite\b|professeurs en entreprise|rencontres? entreprises|networking|"
+    r"petit[- ]d[ée]jeuner (des|d'|de l')entrepr|chefs? d'entreprise|cours d'(anglais|espagnol|allemand|italien|arabe|"
+    r"chinois|n[ée]erlandais|portugais|russe|japonais|langue)|cours de langue|initiation [àa] la langue|"
+    # relecture des planches du 1/12 : ce qui n'est pas une sortie pour le public de Vivyo
+    r"s[ée]niors?\b|a[îi]n[ée]s\b|aide num[ée]rique|colis de no[ëe]l|distribution (du|de|des) colis|\bsoldes\b|photovolta|"
+    r"projet solaire|adaptation du logement|balade thermique|r[ée]novation [ée]nerg|opportunit[ée]s de financement|"
+    r"financement (europ|de projet)|m[ée]tiers de l'industrie|(explorez les|d[ée]couverte des|forum des|mondial des) m[ée]tiers|"
+    r"paris sports? (proximit[ée]|familles?|dimanches?)|paris sportives|consultation des livres|ateliers? [ée]ducatifs?|"
+    r"paris emploi|points? emploi|bien vieillir|avenir professionnel|r[ée]fl[ée]chir [àa] mon avenir|arr[êe]t de travail|"
+    r"secteur de l'industrie|s'orienter|orientation professionnelle|e-commerce|boutique en ligne|\bpme\b|\btpe\b|vos donn[ée]es|"
+    r"accompagnement scolaire|aide aux devoirs|soutien scolaire|[ée]crivain public|cycle (de )?\d+ cours|"
+    r"effectivit[ée] des droits|pr[ée]sentation des m[ée]tiers|m[ée]tiers et (des )?emplois|que choisir|siemens|adopt ai|"
+    r"entrepreneurs?\b|\bmdph\b|stablecoin|cryptomonnaie|cellule d'entraide|ateliers? (de )?conversation|"
+    r"s'informer sur|salon de l'orientation|secours populaire|d[ée]posez (des|vos) |parentalit[ée]|[êe]tre parent|parents expatri|devenez b[ée]n[ée]vole|b[ée]n[ée]volat|d[ée]stockage|ventes? priv[ée]es?|estimation gratuite|d[ée]velopper (son|votre) entreprise|futurs? (p[èe]res|parents|mamans)|"
+    r"gestion et administration|gagnez des places|jeu[- ]concours|salons? de l'[ée]tudiant|concours et pr[ée]pas|parcoursup|post-bac|"
+    r"remportez des (places|billets)|juridique|pour l'emploi|projet d'entreprise|couveuse|stage (de )?math[ée]matiques|"
+    r"coll[ée]giens|finance pour|aide informatique|sos cyber|faire une recherche sur|^formation\s*:|fran[çc]ais langue [ée]trang|dsden|cycle de \d+ stages|"
+    r"^agenda (de|des|du) |^programme |^guide des |concept-store|soutien num[ée]rique|cours d'informatique|services en ligne|"
+    r"acc[èe]s au droit|^[àa] d[ée]terminer$|formation civique|service civique|salon professionnel|licence professionnelle|"
+    r"intervention qualit|l'industrie\b|french tech|tr[ée]sorerie|vers l'emploi|retour [àa] l'emploi|probl[èe]mes d'ordinateur|coup de pouce num[ée]rique|formation aux associations|conseils? d'achat|caf[ée] des parents|\bcaue\b|"
+    r"semaine th[ée]matique des m[ée]tiers|m[ée]tiers de la tech|[ée]picerie solidaire|point information|forum de l'accueil|"
+    r"modes? de garde|son logement|s[ée]ances? hebdomadaires?|police municipale|pr[ée]vention des chutes|"
+    r"s'installer en agriculture|atelier d'informatique|locataires|paniers de l[ée]gumes|recherche d'emploi|rencontres de quartier|"
+    r"charte des bonnes pratiques|habitat participatif|foire aux questions|pr[ée]vention routi[èe]re|parents en action|appel [àa] projets|vinitech|d[ée]chets verts|broyage|atelier informatique|agricaf[ée]s|formation pro|forindustrie|financer mon projet|devenir entrepreneur|studyrama|terminales|arnaques|recherche exposants|portes ouvertes solidaire|don de plasma|distribution de (composteurs|broyat)|accompagnement [àa] l'emploi|rencontre ton m[ée]tier|r[ée]duisez vos factures|eco-gestes|salons et forums|logiciel libre|r[ée]paration v[ée]lo",
+    re.I)
+AGENDAS_EXCLUS = re.compile(r"france travail|p[ôo]le emploi|mission locale|cap emploi|apec\b|pr[ée]fecture|"
+                            r"dioc[eè]se|paroisse", re.I)
+
+
+def pas_une_sortie(titre, agenda="", mots=()):
+    return bool(PAS_UNE_SORTIE.search(titre or "") or AGENDAS_EXCLUS.search(agenda or "")
+                or any(PAS_UNE_SORTIE.search(m) for m in mots if re.search(r"emploi|recrut|travail", m, re.I)))
+
+
+# ============================================================ catégories
+# Même liste que la Belgique (build_events.CATEGORIES, lue par l'app). Ordre : du plus précis au plus vague.
+REGLES_CATEGORIE = [
+    ("flea", r"brocante|vide[- ]?greniers?|braderie|puces\b|bourse aux (jouets|v[êe]tements|livres)|vide[- ]?dressing|troc"),
+    ("fair", r"march[ée] de no[ëe]l|village de no[ëe]l|f[êe]te foraine|foire\b|kermesse|ducasse|march[ée] artisanal|"
+             r"march[ée] de cr[ée]ateurs|f[êe]te de (la|quartier|village)|illuminations|f[êe]te des lumi[èe]res|carnaval|d[ée]fil[ée]"),
+    ("motorsport", r"rallye|moto ?cross|karting|course auto|grand prix|circuit automobile|salon de l'auto"),
+    ("festival", r"\bfestival\b|\bfest\b"),
+    ("cinema", r"cin[ée]ma|cin[ée]-|\bfilm|projection|court[- ]m[ée]trage|documentaire|avant-premi[èe]re|[ée]crans?\b"),
+    ("concert", r"concert|\blive\b|r[ée]cital|chorale|chœur|choeur|orchestre|symphon|philharmon|jazz|\brap\b|hip[- ]?hop|"
+                r"\brock\b|\bpop\b|m[ée]tal|reggae|chanson|musique (classique|de chambre)|quatuor|trio\b|piano|gospel|"
+                r"spectacle musical|showcase|fanfare|\bscène ouverte|open mic"),
+    ("theatre", r"th[ée][âa]tre|spectacle|humour|humoriste|stand[- ]?up|one[- ]?(wo)?man|com[ée]die|danse|ballet|cirque|"
+                r"op[ée]ra|marionnettes?|clown|magie|magicien|impro|cabaret|mime|conte musical"),
+    ("party", r"soir[ée]e|clubbing|\bdj\b|techno|\bhouse\b|[ée]lectro|\brave\b|afterwork|\bbal\b|guinguette|"
+              r"karaok[ée]|blind ?test|\bparty\b|nuit (blanche|[ée]lectro|du)|dancefloor|apéro"),
+    ("expo", r"exposition|\bexpo\b|vernissage|galerie|biennale|r[ée]trospective|accrochage|art contemporain|photographies?"),
+    ("outdoor", r"randonn[ée]e|balade|promenade|sortie nature|nature\b|marche (nordique|d[ée]couverte)|jardin|for[êe]t|"
+                r"observation des (oiseaux|[ée]toiles)|v[ée]lo\b|cueillette"),
+    ("geek", r"jeux? vid[ée]o|gaming|e-?sport|jeux? de soci[ée]t[ée]|ludoth[èe]que|escape|manga|\bbd\b|bande dessin[ée]e|"
+             r"cosplay|geek|jeu de r[ôo]le|lan party|r[ée]alit[ée] virtuelle"),
+    ("food", r"d[ée]gustation|gastronom|food|cuisine|\bvins?\b|œnolog|oenolog|bi[èe]res?\b|brunch|repas|banquet|"
+             r"march[ée] gourmand|chocolat|fromage|street ?food|cours de cuisine"),
+    ("sport", r"\bmatch\b|tournoi|course\b|\btrail\b|marathon|semi-marathon|\bfoot|basket|handball|rugby|volley|tennis|"
+              r"natation|patinoire|escalade|yoga|fitness|zumba|boxe|judo|\bsport"),
+    ("wellness", r"m[ée]ditation|bien-[êe]tre|sophrologie|relaxation|qi ?gong|tai[- ]chi|r[ée]flexologie|sant[ée]"),
+    ("workshop", r"atelier|stage\b|\bcours\b|initiation|masterclass|formation|tuto|diy|fabrique|couture|tricot|dessin"),
+    ("talks", r"conf[ée]rence|rencontre|d[ée]bat|table ronde|caf[ée][- ]philo|lecture|dédicace|d[ée]dicace|salon\b|"
+              r"colloque|s[ée]minaire|t[ée]moignage|club de lecture|causerie"),
+    ("culture", r"visite|patrimoine|mus[ée]e|histoire|monument|ch[âa]teau|architecture|biblioth[èe]que|m[ée]diath[èe]que"),
+]
+REGLES_CATEGORIE = [(c, re.compile(rx, re.I)) for c, rx in REGLES_CATEGORIE]
+ENFANTS = re.compile(r"jeune public|enfants?\b|famille|en famille|d[èe]s \d+ ans|[àa] partir de [1-9] ans|\b[0-9]-[0-9]{1,2} ans|"
+                     r"b[ée]b[ée]s?|tout-petits|heure du conte|contes? pour|marmots|kids", re.I)
+
+
+def categorie(titre, mots=(), description="", age_max=None):
+    """Une des catégories de l'app : d'abord d'après le titre, sinon les mots-clés, sinon le début de la description."""
+    if isinstance(age_max, int) and age_max <= 12:
+        return "family"
+    enfants = ENFANTS.search((titre or "") + " " + " ".join(mots or ()))
+    vague = None
+    for txt in (titre or "", " ; ".join(mots or ()), (description or "")[:300]):
+        for cat, rx in REGLES_CATEGORIE:
+            if rx.search(txt):
+                if cat in ("theatre", "workshop", "culture", "cinema") and enfants:
+                    return "family"
+                if cat == "culture":         # « visite », « musée » : on regarde si le reste dit mieux (« exposition »…)
+                    vague = vague or cat
+                    break
+                return cat
+    return "family" if enfants else (vague or "culture")
+
+
+# ============================================================ dates
+def heure_locale(s):
+    """« 2026-12-03T19:00:00+01:00 » → datetime de Paris sans fuseau (le format d'events.json)."""
+    d = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+    return (d.astimezone(PARIS_TZ) if d.tzinfo else d).replace(tzinfo=None, microsecond=0)
+
+
+def heure_murale(s):
+    """Que faire à Paris : l'heure écrite est la bonne, son fuseau est faux en hiver (« 15:00+02:00 » en décembre) :
+    on garde l'heure telle qu'écrite."""
+    return datetime.fromisoformat(str(s)[:19])
+
+
+JOURS = ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."]
+MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+
+
+def resume_dates(seances):
+    """Quelques dates : « Aussi les sam. 5 et ven. 12 déc. » (dans « hours », comme « Chaque dimanche matin » en Belgique)."""
+    jours = sorted({d.date() for d, _ in seances})
+    if len(jours) <= 1 or len(jours) > 6:
+        return None
+    morceaux = [f"{JOURS[j.weekday()]} {j.day}" + (f" {MOIS[j.month - 1]}" if k == len(jours) - 1 or jours[k + 1].month != j.month else "")
+                for k, j in enumerate(jours)]
+    return f"{len(jours)} dates : " + ", ".join(morceaux[:-1]) + " et " + morceaux[-1]
+
+
+def choisir_seances(seances, maintenant, horizon):
+    """(début, fin, texte des dates) à partir des séances (début, fin) ; None si rien d'ici l'horizon."""
+    a_venir = sorted((d, f or d) for d, f in seances if (f or d) >= maintenant)
+    if not a_venir or a_venir[0][0] > horizon:
+        return None
+    debut = a_venir[0][0]
+    fin = max(f for _, f in a_venir)
+    # séance déjà commencée (expo du jour) : on garde son heure de début, l'app affiche « jusqu'au … »
+    return debut, fin, resume_dates(a_venir)
+
+
+# ============================================================ 1. OpenAgenda (Opendatasoft, sans clé)
+OA_URL = "https://public.opendatasoft.com/api/explore/v2.1/catalog/datasets/evenements-publics-openagenda/exports/json"
+OA_CHAMPS = ("uid,title_fr,description_fr,keywords_fr,conditions_fr,image,originalimage,imagecredits,timings,firstdate_begin,"
+             "lastdate_end,location_name,location_address,location_city,location_coordinates,location_countrycode,"
+             "location_website,canonicalurl,registration,status,attendancemode,age_min,age_max,originagenda_title")
+
+
+def _oa_id(x):
+    v = x if isinstance(x, (str, int)) else None
+    return str(v) if v is not None and re.fullmatch(r"[0-9]{1,12}", str(v)) else None
+
+
+def _jsonish(v):
+    if isinstance(v, (list, dict)) or v is None:
+        return v
+    try:
+        return json.loads(v)
+    except Exception:
+        return None
+
+
+def openagenda(ville, maintenant, horizon):
+    rayon = ville.get("rayon_evenements_km", 15)
+    where = (f"within_distance(location_coordinates, geom'POINT({ville['lon']} {ville['lat']})', {rayon}km) "
+             f"AND lastdate_end >= now() AND firstdate_begin <= now(days={HORIZON_JOURS}) AND location_countrycode = \"FR\"")
+    url = OA_URL + "?" + urlencode({"where": where, "select": OA_CHAMPS})
+    rows = curl_json(url, timeout=180)
+    if not isinstance(rows, list):
+        raise RuntimeError(f"réponse inattendue ({str(rows)[:120]})")
+    out, ecartes = [], 0
+    for x in rows:
+        uid = _oa_id(x.get("uid"))
+        titre = texte(x.get("title_fr"), 200)
+        c = x.get("location_coordinates") or {}
+        if not uid or not titre or not isinstance(c, dict):
+            continue
+        try:
+            lat, lon = float(c["lat"]), float(c["lon"])
+        except Exception:
+            continue
+        statut = (_jsonish(x.get("status")) or {}).get("id") if isinstance(_jsonish(x.get("status")), dict) else None
+        presence = (_jsonish(x.get("attendancemode")) or {}).get("id") if isinstance(_jsonish(x.get("attendancemode")), dict) else None
+        if statut in (4, 5, 6) or presence == 2:
+            continue                  # reporté, complet, annulé, ou seulement en ligne
+        mots = [texte(m, 60) for m in (x.get("keywords_fr") or []) if isinstance(m, str)][:20]
+        agenda = texte(x.get("originagenda_title"), 120)
+        if pas_une_sortie(titre, agenda, mots):
+            ecartes += 1
+            continue
+        seances = []
+        for t in _jsonish(x.get("timings")) or []:
+            try:
+                seances.append((heure_locale(t["begin"]), heure_locale(t["end"])))
+            except Exception:
+                continue
+        if not seances:
+            try:
+                seances = [(heure_locale(x["firstdate_begin"]), heure_locale(x["lastdate_end"]))]
+            except Exception:
+                continue
+        q = choisir_seances(seances, maintenant, horizon)
+        if not q:
+            continue
+        debut, fin, dates = q
+        cond = plat(x.get("conditions_fr"))
+        gratuit = True if re.search(r"gratuit|entree libre|acces libre|libre et gratuit", cond) else None
+        prix = None
+        m = re.search(r"(\d{1,3}(?:[.,]\d{1,2})?)\s*(?:€|euros?)", cond)
+        if m and not gratuit:
+            prix = float(m.group(1).replace(",", "."))
+        # n'importe qui peut ouvrir un agenda sur OpenAgenda et y mettre un lien « billetterie » vers un faux site : le bouton
+        # de l'app mène donc à la page de l'événement sur OpenAgenda (qui affiche la billetterie), jamais à un lien libre
+        page = x.get("canonicalurl") if re.match(r"https://openagenda\.com/[A-Za-z0-9_~./-]{1,300}$", str(x.get("canonicalurl") or "")) else None
+        lien = None
+        age_max = x.get("age_max") if isinstance(x.get("age_max"), int) else None
+        desc = texte(x.get("description_fr"), 500)
+        out.append({
+            "id": "oa-" + uid, "title": titre,
+            "category": categorie(titre, mots, desc, age_max),
+            "venue": texte(x.get("location_name"), 120) or texte(x.get("location_city"), 60) or ville["nom"],
+            "city": texte(x.get("location_city"), 60) or ville["nom"], "lat": lat, "lon": lon,
+            "start": debut.isoformat(), "end": fin.isoformat(),
+            # l'image « originale » (souvent 1 200 à 3 800 px) si elle passe dans l'app, sinon l'image « base » (700 px)
+            "_images": [u for u in (x.get("originalimage"), x.get("image")) if isinstance(u, str)],
+            "image": None, "image_credit": texte(x.get("imagecredits"), 100) or None,
+            "url": lien or page, "page_url": page,
+            "summary": desc or f"{titre} à {texte(x.get('location_city'), 60) or ville['nom']}.",
+            "price_from": prix, "free": gratuit, "hours": dates, "audience": [], "tags": [],
+            "source": "OpenAgenda" + (f" ({agenda})" if agenda else ""),
+        })
+    return out, ecartes
+
+
+# ============================================================ 2. Que faire à Paris (open data de la Ville de Paris)
+QFAP_URL = "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/que-faire-a-paris-/exports/json"
+QFAP_CAT = [("Enfants", "family"), ("Concert", "concert"), ("Spectacle musical", "concert"), ("Festival", "festival"),
+            ("Théâtre", "theatre"), ("Danse", "theatre"), ("Humour", "theatre"), ("Cirque", "theatre"), ("Expo", "expo"),
+            ("Art contemporain", "expo"), ("Photo", "expo"), ("Ecrans", "cinema"), ("Nuit", "party"), ("Gourmand", "food"),
+            ("Balade urbaine", "outdoor"), ("Nature", "outdoor"), ("Sport", "sport"), ("Atelier", "workshop"),
+            ("Conférence", "talks"), ("Littérature", "talks"), ("Salon", "talks"), ("Santé", "wellness"), ("BD", "geek")]
+
+
+QFAP_RUBRIQUE = re.compile(r"^(l'agenda|agenda|les [ée]v[èe]nements d|saison|programme|programmation|projections gratuites dans|"
+                           r"d[ée]couvrez les activit|que faire [àa] paris|o[ùu] faire|toutes les)|le calendrier|toute la programmation|"
+                           r"tout le programme", re.I)
+
+
+def que_faire_a_paris(maintenant, horizon):
+    where = f"date_end >= now() AND date_start <= now(days={HORIZON_JOURS})"
+    rows = curl_json(QFAP_URL + "?" + urlencode({"where": where}), timeout=180)
+    if not isinstance(rows, list):
+        raise RuntimeError(f"réponse inattendue ({str(rows)[:120]})")
+    out, ecartes = [], 0
+    for x in rows:
+        ident = str(x.get("id") or "")
+        titre = texte(x.get("title"), 200)
+        ll = x.get("lat_lon") or {}
+        if not re.fullmatch(r"[0-9]{1,12}", ident) or not titre or not isinstance(ll, dict):
+            continue
+        try:
+            lat, lon = float(ll["lat"]), float(ll["lon"])
+        except Exception:
+            continue
+        if (not texte(x.get("address_name")) and not x.get("occurrences")) or QFAP_RUBRIQUE.search(titre):
+            ecartes += 1             # article de la rubrique (« Où faire du foot gratuitement à Paris », « L'agenda du CRR ») :
+            continue                 # pas de lieu, ou une liste d'événements, pas un événement
+        titre = re.sub(r"^On a vu,? on a aim[ée]\s*[«\"]\s*(.+?)\s*[»\"]\s*,?\s*", r"\1 : ", titre).rstrip(" :") or titre
+        tags = [t.strip() for t in str(x.get("qfap_tags") or "").split(";") if t.strip()]
+        if pas_une_sortie(titre, "", tags) or "Solidarité" in tags and re.search(r"collecte|distribution|b[ée]n[ée]vol", titre, re.I):
+            ecartes += 1
+            continue
+        seances = []
+        for occ in str(x.get("occurrences") or "").split(";"):
+            if "_" in occ:
+                a, b = occ.split("_", 1)
+                try:
+                    seances.append((heure_murale(a), heure_murale(b)))
+                except Exception:
+                    pass
+        if not seances:
+            try:
+                seances = [(heure_murale(x["date_start"]), heure_murale(x["date_end"]))]
+            except Exception:
+                continue
+        q = choisir_seances(seances, maintenant, horizon)
+        if not q:
+            continue
+        debut, fin, dates = q
+        desc = texte(x.get("lead_text") or x.get("description"), 500)
+        cat = next((c for t, c in QFAP_CAT if t in tags), None)
+        if cat is None or (cat == "family" and "adultes" in str(x.get("audience") or "") and "enfants" not in str(x.get("audience") or "")):
+            cat = categorie(titre, [t for t in tags if t != "Enfants"], desc)
+        gratuit = True if str(x.get("price_type") or "").startswith("gratuit") else None
+        prix = None
+        m = re.search(r"(\d{1,3}(?:[.,]\d{1,2})?)\s*(?:€|euros?)", texte(x.get("price_detail"), 300))
+        if m and not gratuit:
+            prix = float(m.group(1).replace(",", "."))
+        page = x.get("url") if str(x.get("url") or "").startswith("https://www.paris.fr/") else None
+        lien = x.get("access_link") if str(x.get("access_link") or "").startswith("https://") else None
+        out.append({
+            "id": "qfap-" + ident, "title": titre, "category": cat,
+            "venue": texte(x.get("address_name"), 120) or texte(x.get("address_street"), 120) or "Paris",
+            "city": re.sub(r"^Paris( France| \d+)?$", "Paris", texte(x.get("address_city"), 60) or "Paris"),
+            "lat": lat, "lon": lon, "start": debut.isoformat(), "end": fin.isoformat(),
+            "_images": [u for u in (x.get("cover_url"),) if isinstance(u, str)],
+            "image": None, "image_credit": texte(x.get("cover_credit"), 100) or None,
+            "url": lien or page, "page_url": page, "summary": desc or f"{titre} à Paris.",
+            "price_from": prix, "free": gratuit, "hours": dates, "audience": [], "tags": [],
+            "source": "Que faire à Paris (Ville de Paris, ODbL)",
+        })
+    return out, ecartes
+
+
+# ============================================================ 2 bis. DATAtourisme (offices de tourisme, Licence Ouverte)
+# L'export quotidien complet (JSON-LD, ~100 Mo compressé) publié sur data.gouv.fr par data.cquest.org. Le fichier simple
+# (CSV) n'a ni image ni heure : on lit donc le complet, objet par objet, sans tout charger en mémoire.
+# Seulement les événements qui ont une vraie image (pas une photo de banque d'images) : sans image, un marché
+# hebdomadaire ou une messe n'apporte rien (et la règle n° 1 de Dylan est une photo pour chaque événement).
+DT_URL = "https://data.cquest.org/datatourisme/evenements.json.gz"
+DT_FICHIER = Path(tempfile.gettempdir()) / "vivyo_datatourisme_evenements.json.gz"
+# photos de banques d'images (règle de Dylan : jamais de photo « stock »). Canva n'en fait pas partie : c'est souvent
+# l'outil qui a servi à faire la vraie affiche ; ces visuels-là se jugent sur planche.
+BANQUE_IMAGES = re.compile(r"pixabay|unsplash|freepi[ck]|shutterstock|ado[bn]e ?stock|istock|getty|pexels|123rf|"
+                           r"depositphotos|dreamstime|fotolia|stock ?photo|\bstock\b|alamy|bigstock|envato|vecteezy|rawpixel", re.I)
+DT_TYPES = [("Festival", "festival"), ("ScreeningEvent", "cinema"), ("MusicEvent", "concert"), ("Concert", "concert"),
+            ("TheaterEvent", "theatre"), ("ShowEvent", "theatre"), ("DanceEvent", "theatre"), ("ComedyEvent", "theatre"),
+            ("ExhibitionEvent", "expo"), ("Exhibition", "expo"), ("SportsEvent", "sport"), ("SportsCompetition", "sport"),
+            ("GarageSale", "flea"), ("FleaMarket", "flea"), ("ChristmasMarket", "fair"), ("Carnival", "fair"),
+            ("FairOrShow", "fair"), ("ChildrensEvent", "family"), ("FoodEvent", "food"), ("Market", "food"),
+            ("WorkshopEvent", "workshop"), ("Course", "workshop"), ("Conference", "talks"), ("Visit", "culture")]
+
+
+def _dt_objets(path):
+    """Les événements du fichier JSON-LD, un par un (le fichier est indenté : un objet par bloc « },{ »)."""
+    import gzip
+    buf = None
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        for ligne in f:
+            s = ligne.rstrip("\n")
+            if buf is None:
+                if s.endswith('"@graph": [{'):
+                    buf = ["{"]
+                continue
+            if s == "    },{" or s.startswith("    }]"):
+                buf.append("}")
+                try:
+                    yield json.loads("\n".join(buf))
+                except Exception:
+                    pass
+                buf = ["{"]
+                if s.startswith("    }]"):
+                    return
+            else:
+                buf.append(s)
+                if len(buf) > 20000:            # ~ 1 Mo : un événement fait quelques centaines de lignes
+                    buf = ["{"]                 # objet géant (fichier abîmé ou piégé) : sauté jusqu'au suivant
+
+
+def _trouve(o, cle, acc=None):
+    acc = [] if acc is None else acc
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k == cle:
+                acc.append(v)
+            _trouve(v, cle, acc)
+    elif isinstance(o, list):
+        for x in o:
+            _trouve(x, cle, acc)
+    return acc
+
+
+def _val(v):
+    return v.get("@value") if isinstance(v, dict) else v
+
+
+def _liste(v):
+    return v if isinstance(v, list) else ([] if v is None else [v])
+
+
+def _fr(v):
+    for x in _liste(v):
+        if isinstance(x, dict) and x.get("@language", "fr") == "fr" and x.get("@value"):
+            return x["@value"]
+        if isinstance(x, str):
+            return x
+    return None
+
+
+def datatourisme(vs, maintenant, horizon):
+    r = subprocess.run(["curl", "-sfL", "--proto", "=https", "--proto-redir", "=https", "--max-redirs", "3", "--max-time", "300",
+                        "--max-filesize", "300000000",
+                        "-A", UA, "-o", str(DT_FICHIER), "--", DT_URL], capture_output=True)
+    if r.returncode != 0 or not DT_FICHIER.exists() or DT_FICHIER.stat().st_size < 10_000_000:
+        raise RuntimeError(f"téléchargement impossible (curl {r.returncode})")
+    out, ecartes, sans_image = [], 0, 0
+    for o in _dt_objets(DT_FICHIER):
+        try:
+            lat = float(_val(_trouve(o.get("isLocatedAt"), "schema:latitude")[0]))
+            lon = float(_val(_trouve(o.get("isLocatedAt"), "schema:longitude")[0]))
+        except Exception:
+            continue
+        ville = ville_la_plus_proche(lat, lon, vs)
+        if not ville:
+            continue
+        titre = texte(_fr(o.get("rdfs:label")), 200)
+        ident = str(o.get("@id") or "").rsplit("/", 1)[-1]
+        if not titre or not re.fullmatch(r"[0-9a-f-]{36}", ident):
+            continue
+        debuts = sorted(str(_val(x))[:10] for x in _liste(o.get("schema:startDate")))
+        fins = sorted(str(_val(x))[:10] for x in _liste(o.get("schema:endDate")))
+        heure = next((str(_val(h))[:5] for h in _trouve(o.get("isLocatedAt"), "schema:opens") if re.match(r"\d\d:\d\d", str(_val(h)))), None)
+        seances = []
+        for a, b in zip(debuts, fins or debuts):
+            try:
+                d = datetime.fromisoformat(a + "T" + (heure or "10:00") + ":00")
+                f = datetime.fromisoformat(b + "T23:00:00")
+                if (f - d).days <= 45:             # une « période » de 6 mois n'est pas un événement (horaires d'un lieu)
+                    seances.append((d, max(f, d)))
+            except Exception:
+                continue
+        q = choisir_seances(seances, maintenant, horizon)
+        if not q:
+            continue
+        types = " ".join(str(t) for t in _liste(o.get("@type")))
+        desc = texte(_fr(o.get("rdfs:comment")) or _fr(_trouve(o.get("owl:topObjectProperty"), "dc:description")), 500)
+        if pas_une_sortie(titre) or re.search(r"\bmarch[ée] (hebdomadaire|alimentaire|de produits|du (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche))", titre, re.I):
+            ecartes += 1
+            continue
+        images = []
+        for rep in _trouve(o, "hasMainRepresentation") + _trouve(o, "hasRepresentation"):
+            for r_ in _liste(rep):
+                credit = " ".join(str(c) for c in _trouve(r_, "credits"))
+                if BANQUE_IMAGES.search(credit):
+                    continue
+                for loc in _trouve(r_, "ebucore:locator"):
+                    u = str(_val(loc) or "")
+                    if u.startswith(("https://", "http://")):
+                        images.append((u, texte(credit, 100) or None))
+        if not images:
+            sans_image += 1
+            continue
+        cat = next((c for t, c in DT_TYPES if re.search(r"(^|[\s:#])" + t + r"\b", types)), None) or categorie(titre, (), desc)
+        adr = _trouve(o.get("isLocatedAt"), "schema:address")
+        rues = [texte(x, 120) for a in adr for x in _liste(a.get("schema:streetAddress") if isinstance(a, dict) else None)]
+        commune = next((texte(a.get("schema:addressLocality"), 60) for a in adr if isinstance(a, dict) and a.get("schema:addressLocality")), "")
+        commune = re.sub(r"\s+\d+(er|e|ème)? Arrondissement$", "", commune or ville["nom"], flags=re.I)
+        lieu = next((r_ for r_ in rues if r_ and not re.match(r"^\d|^(rue|avenue|bd|boulevard|place|chemin|route|quai|allée|impasse)\b", r_, re.I)), None)
+        site = next((str(h) for h in _trouve(o.get("hasContact"), "foaf:homepage") if str(h).startswith("https://")), None)
+        if site and not any(be.own_site(nom, site) for nom in (titre, lieu, commune) if nom) and not re.match(
+                r"https://([a-z0-9-]+\.)*([a-z0-9-]*(tourisme|tourism|mairie|ville|metropole|agglo)[a-z0-9-]*\.[a-z]{2,6}|[a-z0-9-]+\.gouv\.fr)/", site, re.I):
+            site = None              # un lien vers n'importe quel autre site n'est pas publié
+        prix = None
+        for m in _trouve(o.get("schema:offers"), "schema:minPrice") + _trouve(o.get("schema:offers"), "schema:price"):
+            try:
+                prix = float(_val(m)) if prix is None else min(prix, float(_val(m)))
+            except Exception:
+                pass
+        gratuit = True if "kb:Free" in json.dumps(o.get("schema:offers") or {}) or prix == 0 else None
+        debut, fin, dates = q
+        out.append({
+            "id": "dt-" + ident, "title": titre, "category": cat, "venue": lieu or commune, "city": commune,
+            "lat": lat, "lon": lon, "start": debut.isoformat(), "end": fin.isoformat(),
+            "_images": [u for u, _ in images][:2], "image": None, "image_credit": images[0][1],
+            "url": site, "page_url": None, "summary": desc or f"{titre} à {commune}.",
+            "price_from": None if gratuit else prix, "free": gratuit, "hours": dates, "audience": [], "tags": [],
+            "source": "DATAtourisme (offices de tourisme)",
+        })
+    return out, ecartes, sans_image
+
+
+# ============================================================ 3. Ticketmaster (clé gardée côté robot, jamais dans l'app)
+def ticketmaster_fr(vs, maintenant, horizon):
+    key = (os.environ.get("TICKETMASTER_KEY") or "").strip()
+    if not key:
+        raise RuntimeError("TICKETMASTER_KEY absente (normal sur le Mac : la clé ne vit que dans GitHub)")
+    found, erreurs, reponses = {}, [], 0
+    fin_iso = (maintenant + timedelta(days=HORIZON_JOURS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for v in vs:
+        if ecoule(FIN_SOURCES):
+            erreurs.append("temps écoulé")
+            break
+        for seg in be.TM_SEGMENTS:
+            for page in range(3):                    # Paris : plus de 200 événements par segment
+                url = ("https://app.ticketmaster.com/discovery/v2/events.json?apikey=" + quote(key) +
+                       f"&latlong={v['lat']},{v['lon']}&radius={int(v.get('rayon_evenements_km', 15))}&unit=km&countryCode=FR"
+                       f"&size=200&page={page}&sort=date,asc&locale=*&endDateTime={fin_iso}&classificationName={quote(seg)}")
+                raw = subprocess.run(["curl", "-s", "--max-time", "30", url], capture_output=True, text=True).stdout
+                time.sleep(0.25)                     # 5 requêtes par seconde au plus
+                try:
+                    data = json.loads(raw)
+                except Exception:
+                    erreurs.append("réponse illisible")
+                    break
+                faute = (data.get("fault") or {}).get("faultstring") or "; ".join(
+                    e.get("detail") or e.get("code") or "" for e in data.get("errors") or [])
+                if faute:
+                    erreurs.append(faute)
+                    break
+                reponses += 1
+                for it in (data.get("_embedded") or {}).get("events", []):
+                    ev = _tm_evenement(it, v, maintenant)
+                    if not ev:
+                        continue
+                    k = (re.sub(r"\W+", "", plat(ev["title"])), plat(ev["venue"]))
+                    if k in found:                   # même spectacle sur plusieurs dates : une fiche, « jusqu'au » la dernière
+                        first = found[k]
+                        if ev["start"] < first["start"]:
+                            ev["end"] = max(first["end"], ev["end"])
+                            found[k] = ev
+                        else:
+                            first["end"] = max(first["end"], ev["end"])
+                    else:
+                        found[k] = ev
+                pages = (data.get("page") or {}).get("totalPages") or 1
+                if page + 1 >= pages:
+                    break
+    if erreurs and not reponses:
+        raise RuntimeError("Ticketmaster refuse toutes les requêtes : " + " | ".join(sorted(set(erreurs)))[:300])
+    return list(found.values()), sorted(set(erreurs))
+
+
+def _tm_evenement(it, ville, maintenant):
+    try:
+        venue = it["_embedded"]["venues"][0]
+        la, lo = float(venue["location"]["latitude"]), float(venue["location"]["longitude"])
+        start = it["dates"]["start"].get("dateTime") or (it["dates"]["start"]["localDate"] + "T20:00:00Z")
+        sd = heure_locale(start)
+    except Exception:
+        return None
+    if sd < maintenant - timedelta(hours=6) or (it.get("dates", {}).get("status", {}).get("code") in ("cancelled", "postponed")):
+        return None
+    titre = texte(it.get("name"), 200)
+    parts = re.split(r"\s*\|\s*(?=be.at\b|premium\b|vip\b|hospitality\b|pack\b|forfait\b)", titre, maxsplit=1, flags=re.I)
+    titre, forfait = parts[0].strip(), len(parts) > 1
+    base = titre.split(" - ")[0].strip() or titre
+    if not base or pas_une_sortie(base):
+        return None
+    cl = (it.get("classifications") or [{}])[0]
+    imgs = [i for i in it.get("images") or [] if isinstance(i, dict)]
+    if forfait:
+        imgs = []                    # photo d'un salon VIP, la même pour tous les concerts (relecture belge du 30/11)
+    if not imgs:
+        atts = [a for a in (it.get("_embedded") or {}).get("attractions") or [] if isinstance(a, dict)] or [{}]
+        artiste = next((a for a in atts if be._plain_tokens(a.get("name") or "") & be._plain_tokens(base)), atts[0])
+        imgs = [i for i in artiste.get("images") or [] if isinstance(i, dict)]
+    imgs = sorted(imgs, key=lambda i: -(i.get("width") or 0))
+    images = [i["url"] for i in imgs if i.get("ratio") == "16_9" and (i.get("width") or 0) >= 640] + \
+             [i["url"] for i in imgs if (i.get("width") or 0) >= 640]
+    prix = [p["min"] for p in it.get("priceRanges") or [] if isinstance(p, dict) and isinstance(p.get("min"), (int, float))]
+    return {
+        "id": "tm-" + str(it.get("id", ""))[:60], "title": base,
+        "category": be._tm_category((cl.get("segment") or {}).get("name", ""), (cl.get("genre") or {}).get("name", "")),
+        "venue": texte(venue.get("name"), 120) or ville["nom"],
+        "city": texte((venue.get("city") or {}).get("name"), 60) or ville["nom"], "lat": la, "lon": lo,
+        "start": sd.isoformat(), "end": sd.isoformat(),
+        "_images": list(dict.fromkeys(u for u in images if isinstance(u, str)))[:3], "image": None, "image_credit": None,
+        "url": it.get("url") if re.match(r"https://(www\.)?(ticketmaster\.(fr|com|be|nl|de|co\.uk)|livenation\.fr)/", str(it.get("url") or "")) else None,
+        "page_url": None,
+        "summary": texte(it.get("info") or it.get("pleaseNote") or f"{base} à {ville['nom']}, {texte(venue.get('name'), 80)}.", 300),
+        "price_from": min(prix) if prix else None, "free": None, "hours": None, "audience": [], "tags": [],
+        "source": "Ticketmaster",
+    }
+
+
+# ============================================================ images (règle n° 1 de Dylan)
+# Adresse « signée » (clé, jeton, signature ou date d'expiration dans l'adresse : X-Amz-Signature, secret=, token=…) :
+# jamais gardée, ni dans un fichier ni en mémoire. Elle expire (la photo disparaîtrait de l'app) et GitHub refuse
+# d'enregistrer ce qui ressemble à une clé (envoi bloqué le 1/12 par la photo d'un théâtre et une image d'AssoConnect).
+URL_SIGNEE = re.compile(r"[?&;#](secret|token|access_?token|sig|signature|x-amz-[a-z-]+|awsaccesskeyid|api_?key|key|auth|"
+                        r"expires|policy|key-pair-id|credential|password|pwd)=", re.I)
+_cache_images = {u: v for u, v in lire_json(CACHE_IMAGES, {}).items() if not URL_SIGNEE.search(u)}
+
+
+def _ips_publiques(hote):
+    """Les adresses IP d'un nom de domaine, si TOUTES sont sur Internet (jamais la machine du robot ni son réseau)."""
+    import ipaddress, socket
+    try:
+        ips = [i[4][0].split("%")[0] for i in socket.getaddrinfo(hote, 443, proto=socket.IPPROTO_TCP)]
+        return ips if ips and all(ipaddress.ip_address(ip).is_global for ip in ips) else None
+    except (OSError, ValueError, UnicodeError):
+        return None
+
+
+def telecharger_sur(url, n, plage=False, timeout=20, sauts=3):
+    """(code HTTP, premiers octets, en-têtes) d'une adresse https, sans jamais atteindre le réseau interne :
+    chaque redirection est suivie à la main et revérifiée, l'adresse IP contrôlée est figée (--resolve) pour que le nom
+    de domaine ne puisse pas changer d'adresse entre le contrôle et la lecture, et « [1-999] » n'est jamais développé (-g).
+    Revue de sécurité du 1/12/2026 (deuxième avis)."""
+    from urllib.parse import urljoin, urlsplit
+    for _ in range(sauts + 1):
+        if isinstance(url, str) and re.match(r"https?://[^/?#]+$", url.strip()):
+            url = url.strip() + "/"          # « https://arkose.com » (redirection sans chemin)
+        url = be._adresse_https(url)
+        if not url or re.search(r"[\[\]{}]", url):
+            return "adresse refusée", b"", ""
+        hote = urlsplit(url).hostname
+        ips = _ips_publiques(hote)
+        if not ips:
+            return "hôte refusé", b"", ""
+        ip = ips[0] if ":" not in ips[0] else f"[{ips[0]}]"
+        with tempfile.NamedTemporaryFile() as h:
+            try:
+                p = subprocess.Popen(["curl", "-sg", "--proto", "=https", "--connect-timeout", "5", "--max-time", str(timeout),
+                                      "--resolve", f"{hote}:443:{ip}", "-D", h.name, "--compressed"]
+                                     + (["-r", f"0-{n - 1}"] if plage else [])
+                                     + ["-A", "Mozilla/5.0 (compatible; VivyoBot/1.0; +https://vivyo.app)", "--", url],
+                                     stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+                body = p.stdout.read(n)
+                p.kill()
+                p.communicate(timeout=30)
+                entetes = Path(h.name).read_text(errors="ignore")
+            except Exception:
+                return "000", b"", ""
+        statuts = re.findall(r"(?m)^HTTP/[0-9.]+\s+(\d{3})", entetes)
+        code = statuts[-1] if statuts else "000"
+        lieu = re.findall(r"(?im)^location:\s*(\S+)", entetes)
+        if code in ("301", "302", "303", "307", "308") and lieu:
+            url = urljoin(url, lieu[-1].strip())
+            continue
+        return code, body, entetes
+    return "trop de redirections", b"", ""
+
+
+def page_sure(url, n=3_000_000):
+    """Le texte d'une page web (site d'un lieu), lu sans risque pour le réseau interne ; "" si impossible."""
+    code, body, _ = telecharger_sur(url, n, timeout=15)
+    return body.decode("utf-8", "ignore") if code == "200" else ""
+
+
+def _entete(url, n=196_608):
+    """(code HTTP, premiers octets, taille totale ou None) d'une image en https, sans la télécharger en entier."""
+    code, body, entetes = telecharger_sur(url, n, plage=True)
+    total = None
+    m = re.findall(r"(?im)^content-range:\s*bytes\s+\d+-\d+/(\d+)", entetes)
+    if m:
+        total = int(m[-1])
+    else:
+        m = re.findall(r"(?im)^content-length:\s*(\d+)", entetes)
+        if m and code == "200":
+            total = int(m[-1])
+    return code, body, total
+
+
+def verifier_image(url):
+    """{"ok": bool, "w", "h", "raison", "jour"} : ce que l'app fera de cette image. Gardé 14 jours (refus : 3 jours)."""
+    if URL_SIGNEE.search(url):
+        return {"ok": False, "raison": "adresse signée", "jour": date.today().isoformat()}   # jamais mise en mémoire
+    v = _cache_images.get(url)
+    aujourd_hui = date.today().isoformat()
+    if isinstance(v, dict) and v.get("jour", "") >= (date.today() - timedelta(days=14 if v.get("ok") else 3)).isoformat():
+        return v
+    code, body, total = _entete(url)
+    if code not in ("200", "206") or not body:
+        v = {"ok": False, "raison": f"HTTP {code}", "jour": aujourd_hui}
+    else:
+        ok, d = be.image_valable(body, total)
+        v = {"ok": True, "w": d[1], "h": d[2], "jour": aujourd_hui} if ok else {"ok": False, "raison": d, "jour": aujourd_hui}
+    _cache_images[url] = v
+    return v
+
+
+HOTES_IMAGES = re.compile(r"^https://([a-z0-9-]+\.)*(img\.openagenda\.com|cdn\.openagenda\.com|cibul\.s3\.amazonaws\.com|"
+                          r"cdn\.paris\.fr|static\.apidae-tourisme\.com|[a-z0-9-]+\.media\.tourinsoft\.eu|"
+                          r"opendata\.tourisme-alsace\.info|opendata\.sitlor\.fr|[a-z0-9-]+\.decibelles-data\.media|"
+                          r"s1\.ticketm\.net|media\.ticketmaster\.[a-z.]+|upload\.wikimedia\.org|thumb\.wikimedia\.org)/|"
+                          r"^https://raw\.githubusercontent\.com/dylanlebegue35/events-feed/main/(fr|posters|photos_lieux)/", re.I)
+IMG_PAR_DEFAUT = re.compile(r"/(?:[^/?#]*[-_])?(?:default|placeholder|fallback|logo|og[-_]?image|share|sharing|social)"
+                            r"(?:[-_][^/?#]*)?\.(?:jpe?g|png|webp)", re.I)
+
+
+def _titres_sans_affiche():
+    """fr/images_refusees.json, « titres » : débuts de titres dont l'image n'est jamais la vraie affiche (relecture à l'œil)."""
+    t = lire_json(REFUS_FILE, {}).get("titres", []) if REFUS_FILE.exists() else []
+    t = [re.escape(plat(x)) for x in t if isinstance(x, str) and 2 < len(x) < 120]
+    return re.compile("^(" + "|".join(t) + ")") if t else None
+
+
+def cle_image(u):
+    """La même image sous ses différentes tailles (OpenAgenda : « .full.image. », « .base.image. ») : un refus vaut pour toutes."""
+    return re.sub(r"\.(full|base|thumb)\.image\.", ".image.", str(u or ""))
+
+
+def choisir_images(evenements, refusees):
+    """Pour chaque événement : sa propre affiche si l'app peut l'afficher (500 px au moins, vraie image, pas trop lourde).
+    Une image partagée par plusieurs événements différents (logo d'un agenda) n'est pas une affiche."""
+    usage = {}
+    for e in evenements:
+        for u in e["_images"][:1]:
+            usage.setdefault(u, set()).add(re.sub(r"\W+", "", plat(e["title"]))[:40])
+    generiques = {u for u, titres in usage.items() if len(titres) >= 3}
+    sans_affiche = _titres_sans_affiche()
+    for e in evenements:
+        if BANQUE_IMAGES.search(e.get("image_credit") or "") or (sans_affiche and sans_affiche.search(plat(e["title"]))):
+            e["_images"] = []        # photo de banque d'images : jamais (la photo du lieu ou la carte Vivyo à la place)
+        cands = [u for u in e["_images"] if be._adresse_https(u) and HOTES_IMAGES.match(be._adresse_https(u))
+                 and u not in generiques and cle_image(u) not in refusees
+                 and not IMG_PAR_DEFAUT.search(u) and not be.FB_FAKE_IMG.search(u)]
+        e["_cands"] = [be._adresse_https(u) for u in cands]
+    frais = lambda u: isinstance(_cache_images.get(u), dict) and _cache_images[u].get("jour", "") >= \
+        (date.today() - timedelta(days=14 if _cache_images[u].get("ok") else 3)).isoformat()
+    faites = 0
+    # tour 1 : la première image de chaque événement ; tour 2 : la suivante pour ceux dont la première ne passe pas
+    for tour in range(3):
+        lot = []
+        for e in evenements:
+            for u in e["_cands"]:
+                if not frais(u):
+                    lot.append(u)
+                    break
+                if _cache_images[u].get("ok"):
+                    break
+        lot = list(dict.fromkeys(lot))[:max(0, IMAGES_PAR_PASSAGE - faites)]
+        if not lot or ecoule(FIN_IMAGES):
+            break
+        with ThreadPoolExecutor(max_workers=12) as pool:
+            for _ in pool.map(lambda u: None if ecoule(FIN_IMAGES) else verifier_image(u), lot):
+                faites += 1
+    ok = 0
+    for e in evenements:
+        for u in e.pop("_cands"):
+            v = _cache_images.get(u)
+            if isinstance(v, dict) and v.get("ok"):
+                e["image"] = u
+                ok += 1
+                break
+        e.pop("_images", None)
+        if not e.get("image"):
+            e["image_credit"] = None
+    RAPPORT["images"] = {"verifiees_ce_passage": faites, "generiques_ecartees": len(generiques),
+                         "avec_affiche": ok, "total": len(evenements)}
+    return generiques
+
+
+def photos_des_lieux(evenements, lieux):
+    """Sans affiche : la vraie photo de son lieu (même nom, à moins de 300 m), relue dans les lieux de la ville.
+    Jamais pour une adresse de rue, jamais une photo de catégorie."""
+    index = {}
+    for p in lieux:
+        if p.get("image") and p.get("name"):
+            index.setdefault(re.sub(r"\W+", "", plat(p["name"])), []).append(p)
+    n = 0
+    for e in evenements:
+        if e.get("image") or be.VENUE_RUE.match(e.get("venue") or ""):
+            continue
+        for p in index.get(re.sub(r"\W+", "", plat(e.get("venue"))), []):
+            if km(e["lat"], e["lon"], p["lat"], p["lon"]) < 0.3:
+                e["image"], e["image_lieu"] = p["image"], True
+                credit = p.get("image_credit") or ""
+                e["image_credit"] = f"Photo : {p['name']}" + (f" · {credit}" if credit else "")
+                n += 1
+                break
+    return n
+
+
+# ============================================================ dernier contrôle (comme _safe_place pour les lieux)
+LIEN_OU_NUMERO = re.compile(r"https?:\S*|www\.\S+|\S+@\S+\.\w+|\+?\d[\d .\-/]{8,}\d", re.I)
+LIEN_NU = re.compile(r"\b[a-z0-9-]{2,}\.(?:com|fr|be|net|org|io|ly|me|gl|eu|app|xyz|info|shop|site|online|link|gg|to)(?:/\S*)?\b", re.I)
+
+
+def propre(e):
+    """Un événement mal formé ferait échouer la lecture de tout le fichier dans l'app : on le retire."""
+    try:
+        e["lat"], e["lon"] = float(e["lat"]), float(e["lon"])
+        datetime.fromisoformat(e["start"]), datetime.fromisoformat(e["end"])
+    except Exception:
+        return None
+    if not (41 <= e["lat"] <= 51.2 and -5.5 <= e["lon"] <= 9.7):
+        return None                  # hors de France métropolitaine
+    if not e.get("id") or len(e["id"]) > 120 or not e.get("title") or e.get("category") not in CATEGORIES:
+        return None
+    for f in ("url", "page_url", "image"):
+        v = e.get(f)
+        e[f] = v if isinstance(v, str) and v.startswith("https://") and len(v) < 1500 and not re.search(r'[\s"<>\\]', v) \
+            and not URL_SIGNEE.search(v) else None
+    for f, n in (("title", 200), ("venue", 120), ("city", 60), ("summary", 600), ("hours", 120), ("image_credit", 160)):
+        if e.get(f) is not None:
+            e[f] = texte(e[f], n) or None
+    large = lambda t: unicodedata.normalize("NFKC", t or "")          # « ｈｔｔｐｓ » pleine largeur = « https »
+    if LIEN_OU_NUMERO.search(large(e["title"])) or LIEN_NU.search(large(e["title"])):
+        return None                  # « Gagnez un iPhone : appelez le 06… » : pas un événement, une arnaque
+    for f in ("venue", "city"):
+        if e.get(f) and (LIEN_OU_NUMERO.search(large(e[f])) or LIEN_NU.search(large(e[f]))):
+            e[f] = None
+    if e.get("summary"):
+        e["summary"] = LIEN_NU.sub("", LIEN_OU_NUMERO.sub("", large(e["summary"]))).strip(" .,;:-") or None
+    e["city"] = e.get("city") or ""
+    e["venue"] = e.get("venue") or e["city"]
+    if e.get("price_from") is not None and not (0 <= e["price_from"] <= 2000):
+        e["price_from"] = None
+    return {k: v for k, v in e.items() if not k.startswith("_")}
+
+
+# ============================================================ assemblage
+def main(choix=()):
+    tout = villes()
+    a_faire = [v for v in tout if not choix or v["slug"] in choix]
+    maintenant = datetime.now(PARIS_TZ).replace(tzinfo=None, microsecond=0)
+    horizon = maintenant + timedelta(days=HORIZON_JOURS)
+    refus = lire_json(REFUS_FILE, {})
+    refusees = {cle_image(u) for u in refus.get("images", []) if isinstance(u, str)} if isinstance(refus, dict) else set()
+    par_ville = {v["slug"]: [] for v in a_faire}
+    echecs = {v["slug"]: set() for v in a_faire}
+
+    # 1) OpenAgenda, ville par ville
+    for v in a_faire:
+        if ecoule(FIN_SOURCES):
+            echecs[v["slug"]].add("OpenAgenda")
+            continue
+        t = time.time()
+        try:
+            evs, ecartes = openagenda(v, maintenant, horizon)
+            par_ville[v["slug"]] += evs
+            note(f"OpenAgenda {v['nom']}", evenements=len(evs), pas_des_sorties=ecartes, secondes=round(time.time() - t))
+        except Exception as ex:
+            echecs[v["slug"]].add("OpenAgenda")
+            note(f"OpenAgenda {v['nom']}", ok=False, erreur=str(ex)[:200])
+    # 2) Que faire à Paris
+    if "paris" in par_ville:
+        t = time.time()
+        try:
+            evs, ecartes = que_faire_a_paris(maintenant, horizon)
+            paris = next(v for v in a_faire if v["slug"] == "paris")
+            evs = [e for e in evs if km(e["lat"], e["lon"], paris["lat"], paris["lon"]) <= paris.get("rayon_evenements_km", 15)]
+            par_ville["paris"] += evs
+            note("Que faire à Paris", evenements=len(evs), pas_des_sorties=ecartes, secondes=round(time.time() - t))
+        except Exception as ex:
+            echecs["paris"].add("Que faire à Paris")
+            note("Que faire à Paris", ok=False, erreur=str(ex)[:200])
+    # 2 bis) DATAtourisme (rangé dans la ville la plus proche)
+    if not ecoule(FIN_SOURCES):
+        t = time.time()
+        try:
+            evs, ecartes, sans_image = datatourisme(a_faire, maintenant, horizon)
+            for e in evs:
+                par_ville[ville_la_plus_proche(e["lat"], e["lon"], a_faire)["slug"]].append(e)
+            note("DATAtourisme", evenements=len(evs), pas_des_sorties=ecartes, sans_image=sans_image, secondes=round(time.time() - t))
+        except Exception as ex:
+            for s_ in echecs:
+                echecs[s_].add("DATAtourisme")
+            note("DATAtourisme", ok=False, erreur=str(ex)[:200])
+    else:
+        for s_ in echecs:
+            echecs[s_].add("DATAtourisme")
+    # 3) Ticketmaster (rangé dans la ville la plus proche)
+    t = time.time()
+    try:
+        evs, erreurs = ticketmaster_fr(a_faire, maintenant, horizon)
+        n = 0
+        for e in evs:
+            v = ville_la_plus_proche(e["lat"], e["lon"], a_faire)
+            if v:
+                par_ville[v["slug"]].append(e)
+                n += 1
+        note("Ticketmaster", evenements=n, refus=len(erreurs), secondes=round(time.time() - t))
+    except Exception as ex:
+        for s in echecs:
+            echecs[s].add("Ticketmaster")
+        note("Ticketmaster", ok=False, erreur=str(ex)[:200])
+
+    # 4) doublons (même titre, même jour, même endroit), photos, contrôle, écriture
+    tous = [e for evs in par_ville.values() for e in evs]
+    choisir_images(tous, refusees)
+    ecrire_json(CACHE_IMAGES, {u: v for u, v in _cache_images.items()
+                               if isinstance(v, dict) and v.get("jour", "") >= (date.today() - timedelta(days=30)).isoformat()}, indent=0, trie=True)
+    index = lire_json(INDEX_FILE, {}).get("villes", []) if INDEX_FILE.exists() else []
+    index = {x.get("slug"): x for x in index if isinstance(x, dict)}
+    for v in a_faire:
+        s = v["slug"]
+        dossier = FR / "villes" / s
+        precedent = lire_json(dossier / "events.json", {}).get("events", [])
+        evs = par_ville[s]
+        # une source en panne : ses événements du passage précédent restent (s'ils ne sont pas passés)
+        for src in echecs[s]:
+            garde = [e for e in precedent if str(e.get("source", "")).startswith(src) and e.get("end", "") >= maintenant.isoformat()]
+            evs += garde
+            if garde:
+                note(f"{src} {v['nom']} (passage précédent gardé)", evenements=len(garde))
+        vus, uniq = set(), []
+        for e in sorted(evs, key=lambda x: (x["start"], x["id"])):
+            k = (re.sub(r"\W+", "", plat(e["title"])), e["start"][:10])
+            if k not in vus:
+                vus.add(k)
+                uniq.append(e)
+        uniq = be.merge_duplicates(uniq)
+        lieux = lire_json(dossier / "places.json", {}).get("places", [])
+        n_lieu = photos_des_lieux(uniq, lieux)
+        ids, propres = set(), []
+        for e in uniq:
+            q = propre(dict(e))
+            if q and q["id"] not in ids:
+                ids.add(q["id"])
+                propres.append(q)
+        propres = propres[:MAX_PAR_VILLE]
+        texte_fichier = json.dumps({"generated": datetime.now(PARIS_TZ).replace(tzinfo=None).isoformat(timespec="seconds"),
+                                    "events": propres}, ensure_ascii=False, indent=1)
+        if len(texte_fichier.encode("utf-8")) > MAX_OCTETS_VILLE:
+            note(f"{v['nom']} : fichier trop gros", ok=False, octets=len(texte_fichier.encode("utf-8")))
+            continue
+        if precedent and len(propres) < 0.4 * len(precedent) and not echecs[s]:
+            # chute brutale sans panne visible : on garde le fichier d'avant et on le signale (à regarder à la main)
+            note(f"{v['nom']} : chute brutale ({len(precedent)} → {len(propres)}), fichier précédent gardé", ok=False)
+            continue
+        if FR not in (dossier / "events.json").resolve().parents:
+            raise ValueError(f"le robot France n'écrit que dans fr/ ({dossier})")
+        dossier.mkdir(parents=True, exist_ok=True)
+        (dossier / "events.json").write_text(texte_fichier + "\n", encoding="utf-8")
+        avec = sum(1 for e in propres if e.get("image"))
+        RAPPORT["villes"][s] = {"evenements": len(propres), "avec_photo": avec, "photo_du_lieu": n_lieu,
+                                "sans_photo": len(propres) - avec, "lieux": len(lieux),
+                                "sources": {src: sum(1 for e in propres if e["source"].startswith(src))
+                                            for src in ("OpenAgenda", "Que faire à Paris", "DATAtourisme", "Ticketmaster")}}
+        index[s] = {"slug": s, "nom": v["nom"], "lat": v["lat"], "lon": v["lon"],
+                    "rayon_km": v.get("rayon_evenements_km", 15), "evenements": len(propres), "lieux": len(lieux),
+                    "events": RAW_FR + f"villes/{s}/events.json",
+                    "places": RAW_FR + f"villes/{s}/places.json" if lieux else None}
+    ordre = {v["slug"]: i for i, v in enumerate(tout)}
+    ecrire_json(INDEX_FILE, {"generated": datetime.now(PARIS_TZ).replace(tzinfo=None).isoformat(timespec="seconds"),
+                             "pays": "FR",
+                             "_aide": "Villes de France de Vivyo (pas encore ouvertes dans l'app : REPRISE/13-france.md). "
+                                      "Chaque ville a ses fichiers, au format de events.json et places.json.",
+                             "villes": sorted((x for x in index.values() if x.get("slug") in ordre), key=lambda x: ordre[x["slug"]])})
+    RAPPORT["genere"] = datetime.now(PARIS_TZ).replace(tzinfo=None).isoformat(timespec="seconds")
+    RAPPORT["minutes"] = round((time.time() - DEBUT) / 60, 1)
+    ecrire_json(RAPPORT_FILE, RAPPORT)
+    print(json.dumps(RAPPORT["villes"], ensure_ascii=False))
+    print(f"fini en {RAPPORT['minutes']} min")
+
+
+if __name__ == "__main__":
+    main(set(a for a in sys.argv[1:] if not a.startswith("-")))

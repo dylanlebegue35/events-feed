@@ -1,0 +1,15 @@
+{
+ "_aide": "Villes de France ouvertes dans Vivyo (1/12/2026, REPRISE/13-france.md). Une ligne = une ville : le robot France (fr/robot_fr.py) y range les événements à moins de « rayon_evenements_km » de son centre, et fr/lieux_fr.py ses lieux (bars, restos, musées « en ville » jusqu'à « rayon_ville_km » ; activités jusqu'à 12 km). « etape » : 1 = Lille + les 10 plus grandes villes, 2 = les 50, 3 = les 100.",
+ "villes": [
+  {"slug": "lille", "nom": "Lille", "lat": 50.6372, "lon": 3.0633, "rayon_ville_km": 4, "rayon_evenements_km": 15, "etape": 1},
+  {"slug": "paris", "nom": "Paris", "lat": 48.8566, "lon": 2.3522, "rayon_ville_km": 6, "rayon_evenements_km": 15, "etape": 1},
+  {"slug": "marseille", "nom": "Marseille", "lat": 43.2965, "lon": 5.3698, "rayon_ville_km": 5, "rayon_evenements_km": 15, "etape": 1},
+  {"slug": "lyon", "nom": "Lyon", "lat": 45.7640, "lon": 4.8357, "rayon_ville_km": 4.5, "rayon_evenements_km": 15, "etape": 1},
+  {"slug": "toulouse", "nom": "Toulouse", "lat": 43.6045, "lon": 1.4440, "rayon_ville_km": 4.5, "rayon_evenements_km": 15, "etape": 1},
+  {"slug": "nice", "nom": "Nice", "lat": 43.7009, "lon": 7.2683, "rayon_ville_km": 4, "rayon_evenements_km": 15, "etape": 1},
+  {"slug": "nantes", "nom": "Nantes", "lat": 47.2184, "lon": -1.5536, "rayon_ville_km": 4, "rayon_evenements_km": 15, "etape": 1},
+  {"slug": "montpellier", "nom": "Montpellier", "lat": 43.6108, "lon": 3.8767, "rayon_ville_km": 4, "rayon_evenements_km": 15, "etape": 1},
+  {"slug": "strasbourg", "nom": "Strasbourg", "lat": 48.5839, "lon": 7.7455, "rayon_ville_km": 4, "rayon_evenements_km": 15, "etape": 1},
+  {"slug": "bordeaux", "nom": "Bordeaux", "lat": 44.8412, "lon": -0.5800, "rayon_ville_km": 4, "rayon_evenements_km": 15, "etape": 1}
+ ]
+}

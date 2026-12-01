@@ -1,0 +1,62 @@
+name: France (événements, pas encore dans l'app)
+
+# Passage à part pour la France (1/12/2026, REPRISE/13-france.md dans studio-apps).
+# Il n'écrit et n'enregistre QUE le dossier fr/ : events.json, places.json et tous les fichiers de la Belgique
+# restent ceux du passage belge (update.yml), qui ne se relance pas quand fr/ change (ses « paths » ne le contiennent pas).
+on:
+  schedule:
+    - cron: "0 2 * * *"     # une fois par jour, 2 h UTC : jamais en même temps qu'un passage belge (4 h, 10 h, 16 h, 22 h)
+  workflow_dispatch:         # bouton « Run workflow »
+  push:
+    branches: [main]
+    paths:
+      - "fr/robot_fr.py"
+      - "fr/villes.json"
+      - "fr/images_refusees.json"
+
+permissions:
+  contents: write
+
+# sa propre file : un passage France n'attend jamais un passage belge, et ne le fait jamais attendre
+concurrency:
+  group: events-feed-fr
+  cancel-in-progress: false
+
+jobs:
+  france:
+    # seulement sur main : un passage lancé à la main sur une autre branche ne touche ni à la clé ni au dépôt
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35        # le robot France s'arrête de lui-même vers 25 min (FIN_IMAGES), il reste de quoi enregistrer
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          # revue de sécurité du 1/12/2026 : le jeton d'écriture n'est pas laissé dans la configuration git pendant que le
+          # robot lit des sources extérieures ; il n'est donné qu'à la dernière étape, pour enregistrer fr/
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Événements des villes de France
+        env:
+          TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}   # la seule clé utile ; sans elle, Ticketmaster est sauté
+        run: python3 -u fr/robot_fr.py
+      - name: Enregistrer (seulement fr/)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git config user.name "events-bot"
+          git config user.email "events-bot@users.noreply.github.com"
+          git add fr/
+          git diff --staged --quiet && exit 0
+          git commit -m "France : mise à jour automatique des événements (pas encore dans l'app)"
+          # un passage belge a pu enregistrer entre-temps : on reprend sa version (aucun fichier en commun) puis on réessaie
+          for essai in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            [ "$essai" = 3 ] && break
+            git pull --rebase origin main || { git rebase --abort; exit 1; }
+            sleep 5
+          done
+          exit 1
