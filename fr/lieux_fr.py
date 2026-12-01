@@ -67,6 +67,36 @@ def photo_du_site(nom, site):
     return img
 
 
+# site racheté par un casino, un site porno ou un vendeur de noms de domaine (1/12, étape 2 : 7 clubs sur 138, dont un
+# site porno vietnamien à la place d'une boîte de Bayonne ; ~300 restos sur 15 700). Mots entiers : « spécialiste » contient
+# « cialis », « Casino de Paris » est une salle, « sexy », « cours Sextius » et Pornic sont innocents. Le lieu reste, sans son lien ni la photo de son site.
+DETOURNE = re.compile(r"casinos?\b(?! (de|du|d'|barri[eè]re|th[ée][âa]tre)\b)|\bslots? (online|gacor|gratuit)|machines? à sous en ligne|"
+                      r"jackpot|poker (en ligne|online)|betting|bookmaker|\bporn(o|hub)?\b|pornograph|\bxxx\b|\bsex[eo]?\b|\bphim\b|\bescorts?\b|"
+                      r"\bviagra\b|\bcialis\b|domain (is )?(for sale|available)|domaine (est )?(à|a) vendre|buy this domain|"
+                      r"parked (domain|free|by)|domain (is )?parked|hostinger dns|dovendi|\bsedo\b|afternic|cryptomonnaie|"
+                      r"\btogel\b|\bgacor\b|\bjudi\b|\bsitus\b|chicken road|bonus sans d[ée]p[ôo]t", re.I)
+
+
+def site_detourne(nom, site):
+    """Vrai si la page d'accueil du site parle de casino, de porno ou de domaine à vendre (et pas le nom du lieu :
+    le Casino Barrière garde son site). Lue sans risque (robot_fr.page_sure), mémorisée 30 jours."""
+    cle = "detourne|" + site
+    vu = blv._cache.get(cle)
+    if isinstance(vu, dict) and str(vu.get("jour", "")) >= (datetime.now().date() - timedelta(days=30)).isoformat():
+        return bool(vu.get("oui"))
+    try:
+        page = robot_fr.page_sure(site) or ""
+    except Exception:
+        page = ""
+    t = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
+    d = re.search(r"<meta[^>]+name=[\"']description[\"'][^>]+content=[\"']([^\"']*)", page, re.I)
+    texte = " ".join(m.group(1) for m in (t, d) if m)[:2000]
+    dans_le_nom = {m.group(0).lower() for m in DETOURNE.finditer(nom or "")}
+    oui = any(m.group(0).lower() not in dans_le_nom for m in DETOURNE.finditer(texte))
+    blv._cache[cle] = {"oui": oui, "jour": datetime.now().date().isoformat()}
+    return oui
+
+
 blv._site_dit = _site_dit_sur        # les règles des activités (regles_activite) lisent les sites de cette façon-là
 
 VILLES_FILE = FR / "villes.json"
@@ -443,7 +473,10 @@ def main(choix=()):
     revue = json.loads(REVUE_FILE.read_text()) if REVUE_FILE.exists() else {}
     trouves = {k: u for k, u in (revue.get("sites_trouves") or {}).items()
                if isinstance(k, str) and isinstance(u, str) and re.match(r"https://[^\s\"<>]+$", u)}
-    precedent = json.loads(OUT.read_text())["lieux"] if OUT.exists() else []
+    ancien = json.loads(OUT.read_text()) if OUT.exists() else {}
+    # les clubs, karaokés et saunas pas encore relus sont gardés à part (« en_attente ») : sans ça, une relance sans
+    # ville (« aucune ») les perdait avant qu'on ait pu les accepter (1/12, étape 2)
+    precedent = ancien.get("lieux", []) + ancien.get("en_attente", [])
     # un lieu peut compter pour deux villes proches (une activité entre Nice et Antibes) : il est rangé par « ville|id »,
     # pour que la deuxième ville ne le retire pas de la première (1/12, étape 2)
     cle = lambda p: f"{p['_ville']}|{p['id']}"
@@ -570,6 +603,21 @@ def main(choix=()):
                 print(f"  {k + 1} sites lus", flush=True)
     blv.save_cache()
 
+    # sites rachetés (casino, porno, domaine à vendre) : le lien et la photo du site partent
+    noms = {}
+    for x in lieux.values():
+        if x.get("website"):
+            noms.setdefault(x["website"], x["name"])
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        detournes = {s for s, oui in zip(noms, pool.map(lambda s: site_detourne(noms[s], s), list(noms))) if oui}
+    blv.save_cache()
+    for x in lieux.values():
+        if x.get("website") in detournes:
+            x["website"] = None
+            if x.get("image") and not re.match(r"https://(upload|thumb)\.wikimedia\.org/", x["image"]):
+                x["image"], x["image_credit"] = None, None
+    print(f"Sites rachetés (casino, porno, domaine à vendre) : {len(detournes)} sur {len(noms)}, liens retirés", flush=True)
+
     # chaque photo est vérifiée comme l'app la verra (vraie image JPEG, PNG ou WebP, 500 px au moins) : même contrôle
     # et même mémoire que les affiches des événements (fr/robot_fr.py)
     import robot_fr
@@ -626,7 +674,9 @@ def main(choix=()):
     OUT.write_text(json.dumps({"generated": datetime.now().isoformat(timespec="seconds"),
                                "_aide": "Généré par fr/lieux_fr.py (OpenStreetMap + Wikidata + Commons). Ne pas modifier à la main : "
                                         "les relectures vont dans fr/lieux_revue.json.",
-                               "lieux": propres}, ensure_ascii=False, indent=0), encoding="utf-8")
+                               "lieux": propres,
+                               "en_attente": [{k: val for k, val in x.items() if not k.startswith("_") or k in ("_ville", "_review")}
+                                              for x in en_attente]}, ensure_ascii=False, indent=0), encoding="utf-8")
     # un fichier par ville, au format de places.json (be._safe_place : le même contrôle que la Belgique)
     for v in json.loads(VILLES_FILE.read_text())["villes"]:
         les = [p for p in propres if p.get("_ville") == v["slug"]]
