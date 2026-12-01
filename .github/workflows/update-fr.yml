@@ -13,6 +13,7 @@ on:
       - "fr/robot_fr.py"
       - "fr/villes.json"
       - "fr/images_refusees.json"
+      - "fr/departements.json"
 
 permissions:
   contents: write
