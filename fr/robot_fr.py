@@ -30,6 +30,7 @@ sys.path.insert(0, str(RACINE))
 import build_events as be                         # noqa: E402  (fonctions sans effet de bord : images, doublons, Ticketmaster)
 
 VILLES_FILE = FR / "villes.json"
+DEPARTEMENTS_FILE = FR / "departements.json"      # étape 4 : le reste de la France, département par département
 INDEX_FILE = FR / "index.json"
 RAPPORT_FILE = FR / "rapport.json"
 CACHE_IMAGES = FR / "cache" / "images.json"
@@ -46,7 +47,7 @@ MAX_PAR_VILLE = 4000           # garde-fou : une source piégée ne gonfle pas l
 MAX_OCTETS_VILLE = 6_000_000   # l'app ne lit pas plus de 8 Mo (BundledEvents.swift) : marge
 IMAGES_PAR_PASSAGE = 8000      # vérifications d'images au plus par passage (le premier en fait ~5 000, les suivants quelques centaines)
 CATEGORIES = set(be.CATEGORIES)
-RAPPORT = {"sources": [], "villes": {}, "images": {}}
+RAPPORT = {"sources": [], "villes": {}, "departements": {}, "images": {}}
 
 
 def ecoule(limite):
@@ -128,6 +129,30 @@ def ville_la_plus_proche(lat, lon, vs):
     if best and km(lat, lon, best["lat"], best["lon"]) <= best.get("rayon_evenements_km", 15):
         return best
     return None
+
+
+# toute la France métropolitaine (Corse comprise) : pour lire les sources nationales en une fois
+FRANCE = {"slug": "france", "nom": "", "lat": 46.6, "lon": 2.5, "rayon_evenements_km": 1100}
+CODE_DEP = re.compile(r"0[1-9]|[1-8]\d|9[0-5]|2[AB]")
+
+
+def departements():
+    """Les départements de métropole (fr/departements.json) : le « reste » de la France, hors des villes ouvertes."""
+    return [d for d in lire_json(DEPARTEMENTS_FILE, {}).get("departements", [])
+            if isinstance(d, dict) and CODE_DEP.fullmatch(str(d.get("code", ""))) and d.get("nom")]
+
+
+def code_departement(insee=None, cp=None):
+    """« 59 », « 2A »… depuis le code INSEE de la commune, sinon le code postal (Corse : 20000-20199 = 2A, sinon 2B)."""
+    s_ = str(insee or "").strip().upper()
+    if re.fullmatch(r"(2[AB]|\d{2})\d{3}", s_):
+        c = s_[:2]
+    else:
+        s_ = str(cp or "").strip()
+        if not re.fullmatch(r"\d{5}", s_):
+            return None
+        c = s_[:2] if s_[:2] != "20" else ("2A" if int(s_) < 20200 else "2B")
+    return c if CODE_DEP.fullmatch(c) else None
 
 
 def villes_dans_le_rayon(lat, lon, vs):
@@ -319,7 +344,8 @@ def choisir_seances(seances, maintenant, horizon):
 OA_URL = "https://public.opendatasoft.com/api/explore/v2.1/catalog/datasets/evenements-publics-openagenda/exports/json"
 OA_CHAMPS = ("uid,title_fr,description_fr,keywords_fr,conditions_fr,image,originalimage,imagecredits,timings,firstdate_begin,"
              "lastdate_end,location_name,location_address,location_city,location_coordinates,location_countrycode,"
-             "location_website,canonicalurl,registration,status,attendancemode,age_min,age_max,originagenda_title")
+             "location_website,canonicalurl,registration,status,attendancemode,age_min,age_max,originagenda_title,"
+             "location_insee,location_postalcode")
 
 
 def _oa_id(x):
@@ -337,9 +363,13 @@ def _jsonish(v):
 
 
 def openagenda(ville, maintenant, horizon):
-    rayon = ville.get("rayon_evenements_km", 15)
-    where = (f"within_distance(location_coordinates, geom'POINT({ville['lon']} {ville['lat']})', {rayon}km) "
-             f"AND lastdate_end >= now() AND firstdate_begin <= now(days={HORIZON_JOURS}) AND location_countrycode = \"FR\"")
+    """Une ville (rayon autour de son centre) ou, avec ville=None, toute la France en une requête (13 600 événements en
+    7 s le 1/12 : plus rapide que 100 requêtes ville par ville)."""
+    where = f"lastdate_end >= now() AND firstdate_begin <= now(days={HORIZON_JOURS}) AND location_countrycode = \"FR\""
+    if ville is not None:
+        where = (f"within_distance(location_coordinates, geom'POINT({ville['lon']} {ville['lat']})', "
+                 f"{ville.get('rayon_evenements_km', 15)}km) AND " + where)
+    ville = ville or FRANCE
     url = OA_URL + "?" + urlencode({"where": where, "select": OA_CHAMPS})
     rows = curl_json(url, timeout=180)
     if not isinstance(rows, list):
@@ -402,9 +432,11 @@ def openagenda(ville, maintenant, horizon):
             "_images": [u for u in (x.get("originalimage"), x.get("image")) if isinstance(u, str)],
             "image": None, "image_credit": texte(x.get("imagecredits"), 100) or None,
             "url": lien or page, "page_url": page,
-            "summary": desc or f"{titre} à {texte(x.get('location_city'), 60) or ville['nom']}.",
+            "summary": desc or (f"{titre} à {texte(x.get('location_city'), 60) or ville['nom']}."
+                                if texte(x.get('location_city'), 60) or ville['nom'] else titre),
             "price_from": prix, "free": gratuit, "hours": dates, "audience": [], "tags": [],
             "source": "OpenAgenda" + (f" ({agenda})" if agenda else ""),
+            "_dep": code_departement(x.get("location_insee"), x.get("location_postalcode")),
         })
     return out, ecartes
 
@@ -621,6 +653,7 @@ def datatourisme(vs, maintenant, horizon):
         adr = _trouve(o.get("isLocatedAt"), "schema:address")
         rues = [texte(x, 120) for a in adr for x in _liste(a.get("schema:streetAddress") if isinstance(a, dict) else None)]
         commune = next((texte(a.get("schema:addressLocality"), 60) for a in adr if isinstance(a, dict) and a.get("schema:addressLocality")), "")
+        cp = next((str(_val(a.get("schema:postalCode"))) for a in adr if isinstance(a, dict) and a.get("schema:postalCode")), None)
         commune = re.sub(r"\s+\d+(er|e|ème)? Arrondissement$", "", commune or ville["nom"], flags=re.I)
         lieu = next((r_ for r_ in rues if r_ and not re.match(r"^\d|^(rue|avenue|bd|boulevard|place|chemin|route|quai|allée|impasse)\b", r_, re.I)), None)
         site = next((str(h) for h in _trouve(o.get("hasContact"), "foaf:homepage") if str(h).startswith("https://")), None)
@@ -641,9 +674,10 @@ def datatourisme(vs, maintenant, horizon):
             "id": "dt-" + ident, "title": titre, "category": cat, "venue": lieu or commune, "city": commune,
             "lat": lat, "lon": lon, "start": debut.isoformat(), "end": fin.isoformat(),
             "_images": [u for u, _ in images][:2], "image": None, "image_credit": images[0][1] if images else None,
-            "url": site, "page_url": None, "summary": desc or f"{titre} à {commune}.",
+            "url": site, "page_url": None, "summary": desc or (f"{titre} à {commune}." if commune else titre),
             "price_from": None if gratuit else prix, "free": gratuit, "hours": dates, "audience": [], "tags": [],
             "source": "DATAtourisme (offices de tourisme)",
+            "_dep": code_departement(None, cp),
         })
     return out, ecartes, sans_image
 
@@ -971,135 +1005,164 @@ def propre(e):
 
 
 # ============================================================ assemblage
+def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant):
+    """Doublons, photos du lieu, contrôle et écriture du fichier d'une ville ou d'un département ; la liste écrite, ou None."""
+    precedent = lire_json(dossier / "events.json", {}).get("events", [])
+    # une source en panne : ses événements du passage précédent restent (s'ils ne sont pas passés)
+    for src in echecs_zone:
+        garde = [e for e in precedent if str(e.get("source", "")).startswith(src) and e.get("end", "") >= maintenant.isoformat()]
+        evs = evs + garde
+        if garde:
+            note(f"{src} {nom} (passage précédent gardé)", evenements=len(garde))
+    vus, uniq = set(), []
+    for e in sorted(evs, key=lambda x: (x["start"], x["id"])):
+        k = (re.sub(r"\W+", "", plat(e["title"])), e["start"][:10])
+        if k not in vus:
+            vus.add(k)
+            uniq.append(e)
+    uniq = be.merge_duplicates(uniq)
+    n_lieu = photos_des_lieux(uniq, lieux)
+    ids, propres = set(), []
+    for e in uniq:
+        q = propre(dict(e))
+        if q and q["id"] not in ids:
+            ids.add(q["id"])
+            propres.append(q)
+    propres = propres[:MAX_PAR_VILLE]
+    texte_fichier = json.dumps({"generated": datetime.now(PARIS_TZ).replace(tzinfo=None).isoformat(timespec="seconds"),
+                                "events": propres}, ensure_ascii=False, indent=1)
+    if len(texte_fichier.encode("utf-8")) > MAX_OCTETS_VILLE:
+        note(f"{nom} : fichier trop gros", ok=False, octets=len(texte_fichier.encode("utf-8")))
+        return None
+    if precedent and len(propres) < 0.4 * len(precedent) and not echecs_zone:
+        # chute brutale sans panne visible : on garde le fichier d'avant et on le signale (à regarder à la main)
+        note(f"{nom} : chute brutale ({len(precedent)} → {len(propres)}), fichier précédent gardé", ok=False)
+        return None
+    if FR not in (dossier / "events.json").resolve().parents:
+        raise ValueError(f"le robot France n'écrit que dans fr/ ({dossier})")
+    dossier.mkdir(parents=True, exist_ok=True)
+    (dossier / "events.json").write_text(texte_fichier + "\n", encoding="utf-8")
+    avec = sum(1 for e in propres if e.get("image"))
+    return propres, {"evenements": len(propres), "avec_photo": avec, "photo_du_lieu": n_lieu, "sans_photo": len(propres) - avec,
+                     "lieux": len(lieux), "sources": {src: sum(1 for e in propres if e["source"].startswith(src))
+                                                      for src in ("OpenAgenda", "Que faire à Paris", "DATAtourisme", "Ticketmaster")}}
+
+
 def main(choix=()):
     tout = villes()
     a_faire = [v for v in tout if not choix or v["slug"] in choix]
+    complet = not choix
     maintenant = datetime.now(PARIS_TZ).replace(tzinfo=None, microsecond=0)
     horizon = maintenant + timedelta(days=HORIZON_JOURS)
     refus = lire_json(REFUS_FILE, {})
     refusees = {cle_image(u) for u in refus.get("images", []) if isinstance(u, str)} if isinstance(refus, dict) else set()
     par_ville = {v["slug"]: [] for v in a_faire}
     echecs = {v["slug"]: set() for v in a_faire}
+    # étape 4 : ce qui n'est près d'aucune ville ouverte va dans le fichier de son département (seulement au passage complet)
+    deps = departements() if complet else []
+    par_dep = {d["code"]: [] for d in deps}
+    echecs_dep = {d["code"]: set() for d in deps}
 
-    # 1) OpenAgenda, ville par ville
-    for v in a_faire:
-        if ecoule(FIN_SOURCES):
-            echecs[v["slug"]].add("OpenAgenda")
-            continue
-        t = time.time()
-        try:
-            evs, ecartes = openagenda(v, maintenant, horizon)
-            par_ville[v["slug"]] += evs
-            note(f"OpenAgenda {v['nom']}", evenements=len(evs), pas_des_sorties=ecartes, secondes=round(time.time() - t))
-        except Exception as ex:
-            echecs[v["slug"]].add("OpenAgenda")
-            note(f"OpenAgenda {v['nom']}", ok=False, erreur=str(ex)[:200])
+    def ranger_tout(e):
+        """Dans chaque ville proche ; sinon (près d'aucune ville ouverte) dans son département. Nombre de fichiers."""
+        n = ranger(e, a_faire, par_ville)
+        if not villes_dans_le_rayon(e["lat"], e["lon"], tout) and e.get("_dep") in par_dep:
+            par_dep[e["_dep"]].append({**e, "_images": list(e.get("_images") or [])})
+            n += 1
+        return n
+
+    def panne(src, villes_touchees=None):
+        for s_ in (villes_touchees if villes_touchees is not None else echecs):
+            echecs[s_].add(src)
+        if villes_touchees is None:
+            for d in echecs_dep:
+                echecs_dep[d].add(src)
+
+    # 1) OpenAgenda, toute la France en une requête
+    t = time.time()
+    try:
+        evs, ecartes = openagenda(None, maintenant, horizon)
+        n = sum(1 for e in evs if ranger_tout(e))
+        note("OpenAgenda (France)", evenements=len(evs), ranges=n, pas_des_sorties=ecartes, secondes=round(time.time() - t))
+    except Exception as ex:
+        panne("OpenAgenda")
+        note("OpenAgenda (France)", ok=False, erreur=str(ex)[:200])
     # 2) Que faire à Paris (Paris et les villes voisines : Versailles, Noisy-le-Grand, Sarcelles…)
     autour_de_paris = [v["slug"] for v in a_faire if km(v["lat"], v["lon"], 48.8566, 2.3522) <= 35]
     if autour_de_paris:
         t = time.time()
         try:
             evs, ecartes = que_faire_a_paris(maintenant, horizon)
-            evs = [e for e in evs if ranger(e, a_faire, par_ville)]
+            evs = [e for e in evs if ranger_tout(e)]
             note("Que faire à Paris", evenements=len(evs), pas_des_sorties=ecartes, secondes=round(time.time() - t))
         except Exception as ex:
-            for s_ in autour_de_paris:
-                echecs[s_].add("Que faire à Paris")
+            panne("Que faire à Paris", autour_de_paris)
             note("Que faire à Paris", ok=False, erreur=str(ex)[:200])
-    # 2 bis) DATAtourisme (rangé dans chaque ville proche)
+    # 2 bis) DATAtourisme (toute la France : chaque ville proche, sinon le département)
     if not ecoule(FIN_SOURCES):
         t = time.time()
         try:
-            evs, ecartes, sans_image = datatourisme(a_faire, maintenant, horizon)
-            for e in evs:
-                ranger(e, a_faire, par_ville)
-            note("DATAtourisme", evenements=len(evs), pas_des_sorties=ecartes, dont_sans_affiche=sans_image, secondes=round(time.time() - t))
+            evs, ecartes, sans_image = datatourisme([FRANCE], maintenant, horizon)
+            n = sum(1 for e in evs if ranger_tout(e))
+            note("DATAtourisme", evenements=len(evs), ranges=n, pas_des_sorties=ecartes, dont_sans_affiche=sans_image,
+                 secondes=round(time.time() - t))
         except Exception as ex:
-            for s_ in echecs:
-                echecs[s_].add("DATAtourisme")
+            panne("DATAtourisme")
             note("DATAtourisme", ok=False, erreur=str(ex)[:200])
     else:
-        for s_ in echecs:
-            echecs[s_].add("DATAtourisme")
-    # 3) Ticketmaster (rangé dans chaque ville proche)
+        panne("DATAtourisme")
+    # 3) Ticketmaster (cherché ville par ville, rangé dans chaque ville proche)
     t = time.time()
     try:
         evs, erreurs = ticketmaster_fr(a_faire, maintenant, horizon)
-        n = 0
-        for e in evs:
-            n += bool(ranger(e, a_faire, par_ville))
+        n = sum(1 for e in evs if ranger(e, a_faire, par_ville))
         note("Ticketmaster", evenements=n, refus=len(erreurs), secondes=round(time.time() - t))
     except Exception as ex:
         for s in echecs:
             echecs[s].add("Ticketmaster")
         note("Ticketmaster", ok=False, erreur=str(ex)[:200])
 
-    # 4) doublons (même titre, même jour, même endroit), photos, contrôle, écriture
-    tous = [e for evs in par_ville.values() for e in evs]
+    # 4) photos (une seule passe pour tout), puis un fichier par ville et par département
+    tous = [e for evs in par_ville.values() for e in evs] + [e for evs in par_dep.values() for e in evs]
     choisir_images(tous, refusees)
     ecrire_json(CACHE_IMAGES, {u: v for u, v in _cache_images.items()
                                if isinstance(v, dict) and v.get("jour", "") >= (date.today() - timedelta(days=30)).isoformat()}, indent=0, trie=True)
-    index = lire_json(INDEX_FILE, {}).get("villes", []) if INDEX_FILE.exists() else []
-    index = {x.get("slug"): x for x in index if isinstance(x, dict)}
+    ancien = lire_json(INDEX_FILE, {}) if INDEX_FILE.exists() else {}
+    index = {x.get("slug"): x for x in ancien.get("villes", []) if isinstance(x, dict)}
+    index_dep = {x.get("code"): x for x in ancien.get("departements", []) if isinstance(x, dict)}
     for v in a_faire:
         s = v["slug"]
         dossier = FR / "villes" / s
-        precedent = lire_json(dossier / "events.json", {}).get("events", [])
-        evs = par_ville[s]
-        # une source en panne : ses événements du passage précédent restent (s'ils ne sont pas passés)
-        for src in echecs[s]:
-            garde = [e for e in precedent if str(e.get("source", "")).startswith(src) and e.get("end", "") >= maintenant.isoformat()]
-            evs += garde
-            if garde:
-                note(f"{src} {v['nom']} (passage précédent gardé)", evenements=len(garde))
-        vus, uniq = set(), []
-        for e in sorted(evs, key=lambda x: (x["start"], x["id"])):
-            k = (re.sub(r"\W+", "", plat(e["title"])), e["start"][:10])
-            if k not in vus:
-                vus.add(k)
-                uniq.append(e)
-        uniq = be.merge_duplicates(uniq)
         lieux = lire_json(dossier / "places.json", {}).get("places", [])
-        n_lieu = photos_des_lieux(uniq, lieux)
-        ids, propres = set(), []
-        for e in uniq:
-            q = propre(dict(e))
-            if q and q["id"] not in ids:
-                ids.add(q["id"])
-                propres.append(q)
-        propres = propres[:MAX_PAR_VILLE]
-        texte_fichier = json.dumps({"generated": datetime.now(PARIS_TZ).replace(tzinfo=None).isoformat(timespec="seconds"),
-                                    "events": propres}, ensure_ascii=False, indent=1)
-        if len(texte_fichier.encode("utf-8")) > MAX_OCTETS_VILLE:
-            note(f"{v['nom']} : fichier trop gros", ok=False, octets=len(texte_fichier.encode("utf-8")))
+        r = ecrire_zone(dossier, v["nom"], par_ville[s], echecs[s], lieux, maintenant)
+        if not r:
             continue
-        if precedent and len(propres) < 0.4 * len(precedent) and not echecs[s]:
-            # chute brutale sans panne visible : on garde le fichier d'avant et on le signale (à regarder à la main)
-            note(f"{v['nom']} : chute brutale ({len(precedent)} → {len(propres)}), fichier précédent gardé", ok=False)
-            continue
-        if FR not in (dossier / "events.json").resolve().parents:
-            raise ValueError(f"le robot France n'écrit que dans fr/ ({dossier})")
-        dossier.mkdir(parents=True, exist_ok=True)
-        (dossier / "events.json").write_text(texte_fichier + "\n", encoding="utf-8")
-        avec = sum(1 for e in propres if e.get("image"))
-        RAPPORT["villes"][s] = {"evenements": len(propres), "avec_photo": avec, "photo_du_lieu": n_lieu,
-                                "sans_photo": len(propres) - avec, "lieux": len(lieux),
-                                "sources": {src: sum(1 for e in propres if e["source"].startswith(src))
-                                            for src in ("OpenAgenda", "Que faire à Paris", "DATAtourisme", "Ticketmaster")}}
+        propres, RAPPORT["villes"][s] = r
         index[s] = {"slug": s, "nom": v["nom"], "lat": v["lat"], "lon": v["lon"],
                     "rayon_km": v.get("rayon_evenements_km", 15), "evenements": len(propres), "lieux": len(lieux),
                     "events": RAW_FR + f"villes/{s}/events.json",
                     "places": RAW_FR + f"villes/{s}/places.json" if lieux else None}
+    for d in deps:
+        c = d["code"]
+        dossier = FR / "departements" / c
+        r = ecrire_zone(dossier, d["nom"], par_dep[c], echecs_dep[c], [], maintenant)
+        if not r:
+            continue
+        propres, RAPPORT["departements"][c] = r
+        index_dep[c] = {"code": c, "nom": d["nom"], "lat": d.get("lat"), "lon": d.get("lon"), "evenements": len(propres),
+                        "events": RAW_FR + f"departements/{c}/events.json"}
     ordre = {v["slug"]: i for i, v in enumerate(tout)}
+    codes = [d["code"] for d in departements()]
     ecrire_json(INDEX_FILE, {"generated": datetime.now(PARIS_TZ).replace(tzinfo=None).isoformat(timespec="seconds"),
                              "pays": "FR",
-                             "_aide": "Villes de France de Vivyo (pas encore ouvertes dans l'app : REPRISE/13-france.md). "
-                                      "Chaque ville a ses fichiers, au format de events.json et places.json.",
-                             "villes": sorted((x for x in index.values() if x.get("slug") in ordre), key=lambda x: ordre[x["slug"]])})
+                             "_aide": "Villes et départements de France de Vivyo (pas encore ouverts dans l'app : REPRISE/13-france.md). "
+                                      "Chaque ville a ses fichiers, au format de events.json et places.json. Un département "
+                                      "contient les événements qui ne sont près d'aucune ville ouverte (à moins de son « rayon_km »).",
+                             "villes": sorted((x for x in index.values() if x.get("slug") in ordre), key=lambda x: ordre[x["slug"]]),
+                             "departements": [index_dep[c] for c in codes if c in index_dep]})
     RAPPORT["genere"] = datetime.now(PARIS_TZ).replace(tzinfo=None).isoformat(timespec="seconds")
     RAPPORT["minutes"] = round((time.time() - DEBUT) / 60, 1)
     ecrire_json(RAPPORT_FILE, RAPPORT)
-    print(json.dumps(RAPPORT["villes"], ensure_ascii=False))
     print(f"fini en {RAPPORT['minutes']} min")
 
 
