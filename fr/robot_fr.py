@@ -238,13 +238,55 @@ PAS_UNE_SORTIE_2 = re.compile(
     r"c[ée]r[ée]monie patriotique|comm[ée]moration|\bG ?I$|"
     r"^march[ée]s?$|^march[ée] bio$|^march[ée] (-|place\b)(?!.*(no[ëe]l|cr[ée]ateur|artisan|nocturne|gourmand))|"
     r"march[ée]s hebdomadaires|^\d+ - march[ée]s|march[ée] dominical|march[ée] de fruits et l[ée]gumes|"
+    r"^(?!.*(no[ëe]l|hiver|cr[ée]at|artisan|nocturne|gourmand|gourmet|f[êe]te|truffe|gras\b|terroir|pays\b|art))march[ée] ((traditionnel|de plein vent|des halles|bio)\b|(d'|de |du )[\w'-]+( [\w'-]+)?$)|"
     r"^(?!.*(no[ëe]l|cr[ée]ateur|artisan|nocturne|gourmand)).*march[ée].*\b(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)s? et (le )?(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)|"
     r"^(?!.*(no[ëe]l|cr[ée]ateur|artisan|nocturne|gourmand)).*march[ée].*tous les (lundis|mardis|mercredis|jeudis|vendredis|samedis|dimanches)",
     re.I)
 
 
+# Relecture des départements (étape 4, 1/12) : 5 455 affiches de toute la France, ~1 000 refusées. Ateliers numériques et
+# d'aide, orientation, réparation, portes ouvertes d'écoles et d'entreprises, réunions, cérémonies, marchés ordinaires…
+PAS_UNE_SORTIE_3 = re.compile(
+    r"intervention entreprise|prise en main d|rencontres? flash producteurs|rencontre scolaire|v[œo]e?ux (du maire|aux)|"
+    r"c[ée]r[ée]monie (des v[œo]e?ux|et repas|patriotique|d'hommage)|hommage aux morts|journ[ée]e (nationale )?d'hommage|"
+    r"quinzaine commerciale|caf[ée] (transmission|num[ée]rique|infos|partenaires|parents|des parents|m[ée]moire|r[ée]paration|papote|repair)|"
+    r"transmission reprise|r[ée]ussir sa transmission|rendez-vous de la transmission|pathologies (de la|des) maisons?|allaitement|"
+    r"jeu des commer[çc]ants|exploration des formations|choix professionnels|vente de viande|petit d[ée]jeuner num[ée]rique|"
+    r"coiffeuse itin[ée]rante|outils num[ée]riques|\bmon argent\b|vente directe|[êe]tre visible sur|cercle d'(hommes|femmes)|"
+    r"gestes qui sauvent|d[ée]fenses immunitaires|activit[ée]s physiques mod[ée]r[ée]es|aidance|\baidants?\b|assistants? de vie|"
+    r"parcours d'[ée]changes et de soutien|r[ée]union de sensibilisation|immersion industrielle|le plus gros pollueur|"
+    r"d[ée]ch[èe]terie|site de compostage|connaissance du territoire|trouve ton entreprise|mobilit[ée]s actives|"
+    r"distribution de \d+ arbres|id[ée]es,? des m[ée]tiers|comp[ée]tences (&|et) m[ée]tiers|m[ée]tiers de l'agricul|"
+    r"rdv du num[ée]rique|atelier formation (&|et) d[ée]veloppement|^mairie d|agence postale|actes mobiles|france services|"
+    r"conciliat(eur|ion) de justice|\badil\b|^biblioth[èe]que municipale$|ateliers? informatiques?|ateliers? num[ée]riques?|"
+    r"l'alimentation des tout.petits|d[ée]couvrir linux|temps de rencontre parents|l'appli qui|lieu d'accueil enfants|"
+    r"comment choisir|planning des (sessions|cours)|sophrologie|s'informer avant de se former|horaires d'ouverture|"
+    r"commerces ambulants|mem'hop|agenda des [ée]v[èe]nements|repair'? ?caf[ée]|r.?a.?pair caf[ée]|mission locale|"
+    r"ateliers d'orientation|agriculture lotoise|semaine th[ée]matique|d[ée]couverte du m[ée]tier|assistant(e)? dentaire|"
+    r"pension box|march[ée] (biologique|paysan|aux veaux|bi-hebdomadaire|bi-mensuel|du frais|aux produits de bouche|sous les [ée]toiles)|"
+    r"venez d[ée]couvrir la soci[ée]t[ée]|^emma[üu]s$|initiation gratuite et sans engagement|forum [ée]cophyto|"
+    r"projet d'installation|soir[ée]e d'information et d'[ée]change|une nouvelle science|yoga pr[ée]natal|portage de documents|"
+    r"faire appel au m[ée]c[ée]nat|collecte d'archives|ma[îi]triser l'ia|\blaep\b|la maison des 1000 premiers jours|"
+    r"g[ée]n[ée]rer une photographie|pr[ée]sentation des formations|caf'?[ée]changes?|foire mensuelle|formez[- ]vous au m[ée]tier|"
+    r"pratique num[ée]rique|seconde vie [àa] vos (anciens )?ordinateurs|boutique solidaire|friperie solidaire|ouverture de la boutique|"
+    r"r[ée]paration (du |de )?v[ée]lo|auto-r[ée]paration|ateliers? de co-r[ée]paration|cr[ée]er mon espace sant[ée]|"
+    r"engager sa compagnie|am[ée]nagement et plaidoyer|ouvre(nt)? (ses|leurs) portes|vente de jus|vente [àa] la ferme|"
+    r"locations? de v[ée]los|cap sur le num[ée]rique|atelier groupe de parents|exister sans s'excuser|rencontres professionnelles|"
+    r"femmes (&|et) industrie|comit[ée] animation|repas des a[îi]n[ée]s|visitez .* site de|stage de 3[èe]me|bootcamp financement|"
+    r"\bjpo\b|journ[ée]es? portes ouvertes|soir[ée]e portes ouvertes|portes ouvertes (au |du )?lyc[ée]e|^marche active$|"
+    r"lancement de la semaine|animations \+ de 60 ans|moment d'[ée]changes|guide au caf[ée]|rencontre-r[ée]gionale-recherche|"
+    r"agroforesterie, un levier|club nature ado|rendez-vous de la simplicit[ée]|salon de la cr[ée]ation d'entreprise|"
+    r"troph[ée]es de l'[ée]conomie|sensibilisation contre|forum sap|bricobus|bus de l'entrepreneuriat|ventes? de composteurs|"
+    r"prenons l'[âa]ge du bon c[ôo]t[ée]|autonomie num[ée]rique|s'orienter vers|maladie d'alzheimer|pr[ée]pare ton job|"
+    r"testeurs de jeux|collecte de papiers|communication non violente|boutures faciles|vision board|matin[ée]e des pros|"
+    r"cantine associative|papotages et tri|^march[ée] hebdomadaire$|^march[ée] traditionnel|"
+    r"^(?!.*no[ëe]l)march[ée] (de |d'|du ).+ - (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)",
+    re.I)
+
+
 def pas_une_sortie(titre, agenda="", mots=()):
-    return bool(PAS_UNE_SORTIE.search(titre or "") or PAS_UNE_SORTIE_2.search(titre or "") or AGENDAS_EXCLUS.search(agenda or "")
+    return bool(PAS_UNE_SORTIE.search(titre or "") or PAS_UNE_SORTIE_2.search(titre or "") or PAS_UNE_SORTIE_3.search(titre or "")
+                or AGENDAS_EXCLUS.search(agenda or "")
                 or any(PAS_UNE_SORTIE.search(m) for m in mots if re.search(r"emploi|recrut|travail", m, re.I)))
 
 
@@ -634,7 +676,11 @@ def datatourisme(vs, maintenant, horizon):
             continue
         types = " ".join(str(t) for t in _liste(o.get("@type")))
         desc = texte(_fr(o.get("rdfs:comment")) or _fr(_trouve(o.get("owl:topObjectProperty"), "dc:description")), 500)
-        if pas_une_sortie(titre) or re.search(r"\bmarch[ée] (hebdomadaire|alimentaire|de produits|du (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche))", titre, re.I):
+        # marché ordinaire (type « Market » des offices de tourisme : « Marché à Beynat », « Marché Uzerchois ») : pas une sortie ;
+        # les marchés de Noël, de créateurs, nocturnes, gourmands ou de producteurs de pays en restent une (relecture du 1/12)
+        marche_ordinaire = re.search(r"(^|[\s:#])Market\b", types) and not re.search(
+            r"no[ëe]l|cr[ée]ateur|artisan|nocturne|gourmand|producteurs de pays|truffe|foie gras|gras\b|f[êe]te|festi|brocante|puces", titre, re.I)
+        if pas_une_sortie(titre) or marche_ordinaire or re.search(r"\bmarch[ée] (hebdomadaire|alimentaire|de produits|du (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche))", titre, re.I):
             ecartes += 1
             continue
         images = []
