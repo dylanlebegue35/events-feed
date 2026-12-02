@@ -927,14 +927,14 @@ def google_places(lieux):
                 store["photos"] = photos
                 GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
     # 3) rattrapage (1/12/2026, Dylan : « dans les activités autour de moi, il n'y a pas d'image ») : entre deux lectures de
-    #    la semaine, chaque passage cherche aussi la photo de N lieux jamais cherchés (activités d'abord ; jamais les restos,
-    #    qui gardent leur rythme). ~1 000 lieux à chercher une seule fois, puis plus rien : dans le gratuit de Google.
+    #    la semaine, chaque passage cherche aussi la photo de N lieux jamais cherchés, Liège d'abord, activités avant restos.
+    #    Les restos aussi depuis le 2/12 (Dylan : « au 3e resto à Liège, il n'y a déjà plus d'image ») : ~4 800 lieux à
+    #    chercher une seule fois, puis plus rien (essai gratuit de Google jusqu'à mi-février, choix de Dylan).
     elif (cfg.get("enabled") and key and isinstance(cfg.get("photos_par_passage"), int) and cfg["photos_par_passage"] > 0
           and not temps_ecoule(FIN_ROBOT - 5 * 60)):
         try:
             photos = store.get("photos") if isinstance(store.get("photos"), dict) else {}
-            jamais = sorted((p for p in lieux if not p.get("image") and p["id"] not in photos and p.get("kind") != "restaurant"),
-                            key=_ordre_photos_google)
+            jamais = sorted((p for p in lieux if not p.get("image") and p["id"] not in photos), key=_ordre_photos_google)
             lot = jamais[:min(cfg["photos_par_passage"], 400)]
             if lot:
                 n = _google_chercher_photos(key, cfg["photo_proxy"], lot, photos, store)
