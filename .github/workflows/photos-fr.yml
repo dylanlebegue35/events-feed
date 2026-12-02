@@ -1,0 +1,61 @@
+name: France (photos Google des lieux, appels gratuits)
+
+# Photos des lieux de France (2/12/2026, REPRISE/13-france.md dans studio-apps) : fr/photos_google_fr.py cherche chaque lieu
+# sans photo sur Google avec seulement des appels « identifiants seulement », gratuits et sans limite chez Google.
+# La photo n'est téléchargée que par le Worker vivyo-inbox quand quelqu'un la regarde dans l'app (pas avant l'ouverture
+# de la France). N'écrit et n'enregistre QUE fr/cache/google_photos.json et fr/villes/<ville>/places.json.
+on:
+  schedule:
+    # 4 fois par jour, loin des passages belges (4 h 37, 10 h 37, 16 h 37, 22 h 37 UTC, ~40 min chacun) : les deux robots
+    # utilisent la même clé Google, et le quota par minute ne doit jamais manquer à la Belgique. GitHub retarde parfois un
+    # passage programmé jusqu'à une heure : même alors, on reste hors des fenêtres belges.
+    - cron: "13 1,7,13,19 * * *"
+  workflow_dispatch:         # bouton « Run workflow » (pendant une fenêtre belge, le module ne cherche rien)
+  # pas de déclencheur « push » : un envoi pendant un passage belge le ferait tourner en même temps que lui
+
+permissions:
+  contents: write
+
+# la même file que le passage France (update-fr.yml) : jamais les deux en même temps, et jamais d'attente pour la Belgique
+concurrency:
+  group: events-feed-fr
+  cancel-in-progress: false
+
+jobs:
+  photos:
+    # seulement sur main : un passage lancé à la main sur une autre branche ne touche ni à la clé ni au dépôt
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 65        # le module s'arrête de lui-même après 50 min (et toujours 5 min avant une fenêtre belge)
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          # le jeton d'écriture n'est pas laissé dans la configuration git pendant les appels à Google ; il n'est donné
+          # qu'à la dernière étape, pour enregistrer
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Photos Google des lieux (gratuites)
+        env:
+          GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}   # la même clé que le robot belge ; jamais écrite ni affichée
+        run: python3 -u fr/photos_google_fr.py
+      - name: Enregistrer (seulement les photos des lieux de France)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git config user.name "events-bot"
+          git config user.email "events-bot@users.noreply.github.com"
+          git add fr/cache/google_photos.json fr/villes/*/places.json
+          git diff --staged --quiet && exit 0
+          git commit -m "France : photos Google des lieux (appels gratuits, pas encore dans l'app)"
+          # un autre passage a pu enregistrer entre-temps : on reprend sa version (aucun fichier en commun) puis on réessaie
+          for essai in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            [ "$essai" = 3 ] && break
+            git pull --rebase origin main || { git rebase --abort; exit 1; }
+            sleep 5
+          done
+          exit 1

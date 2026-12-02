@@ -983,7 +983,9 @@ def choisir_images(evenements, refusees):
     for e in evenements:
         # Ticketmaster : toutes les images proposées, pas seulement la première (il met la même photo passe-partout, foule de
         # concert ou rideau rouge, en 2e ou 3e image de centaines d'artistes : 618 spectacles pour une seule, relecture du 2/12)
-        prises = e["_images"] if e.get("source") == "Ticketmaster" else e["_images"][:1]
+        # mais seulement ses images « de catégorie » (/dam/c/) : la vraie photo d'un artiste (/dam/a/) peut servir à ses
+        # 3 offres (concert, « PRESTATION … », forfait) sans être un passe-partout (Chelsea Wolfe, 2/12)
+        prises = e["_images"][:1] + ([u for u in e["_images"][1:] if "/dam/c/" in u] if e.get("source") == "Ticketmaster" else [])
         for u in dict.fromkeys(cle_image(be._adresse_https(x) or x) for x in prises):
             usage.setdefault(u, set()).add(re.sub(r"\W+", "", plat(e["title"]))[:40])
     generiques = {u for u, titres in usage.items() if len(titres) >= 3}

@@ -33,6 +33,7 @@ except Exception:
     blv._cache = {}
 blv.REVIEW_FILE = FR / "lieux_revue.json"      # (build_lieux_villes ne s'en sert que dans son main, jamais appelé ici)
 import robot_fr                      # noqa: E402  (lecture sûre des pages : page_sure, revue de sécurité du 1/12/2026)
+import photos_google_fr              # noqa: E402  (photos Google déjà trouvées sur GitHub, appels gratuits)
 
 
 def _site_dit_sur(site):
@@ -685,6 +686,8 @@ def main(choix=()):
         les, fusions = fusionner_doublons(les, be.own_site)
         if fusions and fusions[0][2].startswith("garde-fou"):
             les = [p for p in propres if p.get("_ville") == v["slug"]]
+        # photos Google trouvées sur GitHub (photos_google_fr.py) : seulement là où il n'y a pas de photo relue à l'œil
+        photos_google_fr.appliquer(les)
         # ordre : ceux qui ont une photo d'abord (l'app les montre avant les cartes Vivyo)
         les.sort(key=lambda p: (not p.get("image"),))
         vus, ok = set(), []
