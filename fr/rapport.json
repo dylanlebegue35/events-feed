@@ -2,55 +2,55 @@
  "sources": [
   {
    "source": "OpenAgenda (France)",
-   "evenements": 8531,
-   "ranges": 8507,
-   "pas_des_sorties": 3527,
-   "secondes": 31
+   "evenements": 8519,
+   "ranges": 8495,
+   "pas_des_sorties": 3526,
+   "secondes": 14
   },
   {
    "source": "Que faire à Paris",
-   "evenements": 2206,
+   "evenements": 2203,
    "pas_des_sorties": 344,
-   "secondes": 3
+   "secondes": 4
   },
   {
    "source": "DATAtourisme",
-   "evenements": 18597,
-   "ranges": 16346,
-   "pas_des_sorties": 1512,
-   "dont_sans_affiche": 11050,
-   "secondes": 48
+   "evenements": 18162,
+   "ranges": 15982,
+   "pas_des_sorties": 1489,
+   "dont_sans_affiche": 10790,
+   "secondes": 49
   },
   {
    "source": "Ticketmaster",
    "evenements": 3404,
    "refus": 0,
-   "secondes": 209
+   "secondes": 206
   }
  ],
  "villes": {
   "lille": {
-   "evenements": 567,
-   "avec_photo": 404,
+   "evenements": 560,
+   "avec_photo": 398,
    "photo_du_lieu": 33,
-   "sans_photo": 163,
+   "sans_photo": 162,
    "lieux": 1097,
    "sources": {
-    "OpenAgenda": 402,
+    "OpenAgenda": 396,
     "Que faire à Paris": 0,
-    "DATAtourisme": 28,
+    "DATAtourisme": 27,
     "Ticketmaster": 137
    }
   },
   "paris": {
-   "evenements": 3759,
-   "avec_photo": 2883,
+   "evenements": 3756,
+   "avec_photo": 2882,
    "photo_du_lieu": 101,
-   "sans_photo": 876,
+   "sans_photo": 874,
    "lieux": 12751,
    "sources": {
-    "OpenAgenda": 861,
-    "Que faire à Paris": 2114,
+    "OpenAgenda": 860,
+    "Que faire à Paris": 2112,
     "DATAtourisme": 6,
     "Ticketmaster": 778
    }
@@ -69,28 +69,28 @@
    }
   },
   "lyon": {
-   "evenements": 209,
-   "avec_photo": 99,
+   "evenements": 207,
+   "avec_photo": 98,
    "photo_du_lieu": 2,
-   "sans_photo": 110,
+   "sans_photo": 109,
    "lieux": 2494,
    "sources": {
-    "OpenAgenda": 83,
+    "OpenAgenda": 82,
     "Que faire à Paris": 0,
-    "DATAtourisme": 5,
+    "DATAtourisme": 4,
     "Ticketmaster": 121
    }
   },
   "toulouse": {
-   "evenements": 613,
-   "avec_photo": 351,
+   "evenements": 608,
+   "avec_photo": 349,
    "photo_du_lieu": 14,
-   "sans_photo": 262,
+   "sans_photo": 259,
    "lieux": 1184,
    "sources": {
-    "OpenAgenda": 367,
+    "OpenAgenda": 365,
     "Que faire à Paris": 0,
-    "DATAtourisme": 107,
+    "DATAtourisme": 104,
     "Ticketmaster": 139
    }
   },
@@ -121,15 +121,15 @@
    }
   },
   "montpellier": {
-   "evenements": 252,
+   "evenements": 251,
    "avec_photo": 31,
    "photo_du_lieu": 0,
-   "sans_photo": 221,
+   "sans_photo": 220,
    "lieux": 903,
    "sources": {
     "OpenAgenda": 27,
     "Que faire à Paris": 0,
-    "DATAtourisme": 168,
+    "DATAtourisme": 167,
     "Ticketmaster": 57
    }
   },
@@ -147,13 +147,13 @@
    }
   },
   "bordeaux": {
-   "evenements": 650,
-   "avec_photo": 434,
+   "evenements": 649,
+   "avec_photo": 433,
    "photo_du_lieu": 3,
    "sans_photo": 216,
    "lieux": 1255,
    "sources": {
-    "OpenAgenda": 474,
+    "OpenAgenda": 473,
     "Que faire à Paris": 0,
     "DATAtourisme": 30,
     "Ticketmaster": 146
@@ -186,15 +186,15 @@
    }
   },
   "reims": {
-   "evenements": 100,
+   "evenements": 99,
    "avec_photo": 26,
    "photo_du_lieu": 2,
-   "sans_photo": 74,
+   "sans_photo": 73,
    "lieux": 343,
    "sources": {
     "OpenAgenda": 26,
     "Que faire à Paris": 0,
-    "DATAtourisme": 48,
+    "DATAtourisme": 47,
     "Ticketmaster": 26
    }
   },
@@ -212,41 +212,41 @@
    }
   },
   "le-havre": {
-   "evenements": 134,
+   "evenements": 130,
    "avec_photo": 23,
    "photo_du_lieu": 0,
-   "sans_photo": 111,
+   "sans_photo": 107,
    "lieux": 333,
    "sources": {
     "OpenAgenda": 8,
     "Que faire à Paris": 0,
-    "DATAtourisme": 115,
+    "DATAtourisme": 111,
     "Ticketmaster": 11
    }
   },
   "dijon": {
-   "evenements": 97,
+   "evenements": 96,
    "avec_photo": 26,
    "photo_du_lieu": 0,
-   "sans_photo": 71,
+   "sans_photo": 70,
    "lieux": 498,
    "sources": {
     "OpenAgenda": 22,
     "Que faire à Paris": 0,
-    "DATAtourisme": 34,
+    "DATAtourisme": 33,
     "Ticketmaster": 41
    }
   },
   "angers": {
-   "evenements": 105,
+   "evenements": 104,
    "avec_photo": 13,
    "photo_du_lieu": 0,
-   "sans_photo": 92,
+   "sans_photo": 91,
    "lieux": 437,
    "sources": {
     "OpenAgenda": 18,
     "Que faire à Paris": 0,
-    "DATAtourisme": 67,
+    "DATAtourisme": 66,
     "Ticketmaster": 20
    }
   },
@@ -277,15 +277,15 @@
    }
   },
   "aix-en-provence": {
-   "evenements": 167,
-   "avec_photo": 119,
+   "evenements": 165,
+   "avec_photo": 117,
    "photo_du_lieu": 0,
    "sans_photo": 48,
    "lieux": 410,
    "sources": {
     "OpenAgenda": 18,
     "Que faire à Paris": 0,
-    "DATAtourisme": 111,
+    "DATAtourisme": 109,
     "Ticketmaster": 38
    }
   },
@@ -316,15 +316,15 @@
    }
   },
   "brest": {
-   "evenements": 178,
+   "evenements": 174,
    "avec_photo": 65,
    "photo_du_lieu": 0,
-   "sans_photo": 113,
+   "sans_photo": 109,
    "lieux": 375,
    "sources": {
     "OpenAgenda": 67,
     "Que faire à Paris": 0,
-    "DATAtourisme": 82,
+    "DATAtourisme": 78,
     "Ticketmaster": 29
    }
   },
@@ -368,54 +368,54 @@
    }
   },
   "limoges": {
-   "evenements": 122,
+   "evenements": 121,
    "avec_photo": 64,
    "photo_du_lieu": 0,
-   "sans_photo": 58,
+   "sans_photo": 57,
    "lieux": 328,
    "sources": {
     "OpenAgenda": 20,
     "Que faire à Paris": 0,
-    "DATAtourisme": 81,
+    "DATAtourisme": 80,
     "Ticketmaster": 21
    }
   },
   "metz": {
-   "evenements": 134,
-   "avec_photo": 28,
+   "evenements": 132,
+   "avec_photo": 26,
    "photo_du_lieu": 1,
    "sans_photo": 106,
    "lieux": 410,
    "sources": {
     "OpenAgenda": 9,
     "Que faire à Paris": 0,
-    "DATAtourisme": 98,
+    "DATAtourisme": 96,
     "Ticketmaster": 27
    }
   },
   "perpignan": {
-   "evenements": 142,
+   "evenements": 141,
    "avec_photo": 11,
    "photo_du_lieu": 0,
-   "sans_photo": 131,
+   "sans_photo": 130,
    "lieux": 318,
    "sources": {
-    "OpenAgenda": 19,
+    "OpenAgenda": 18,
     "Que faire à Paris": 0,
     "DATAtourisme": 94,
     "Ticketmaster": 29
    }
   },
   "besancon": {
-   "evenements": 85,
-   "avec_photo": 23,
+   "evenements": 84,
+   "avec_photo": 22,
    "photo_du_lieu": 1,
    "sans_photo": 62,
    "lieux": 248,
    "sources": {
     "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 39,
+    "DATAtourisme": 38,
     "Ticketmaster": 36
    }
   },
@@ -433,67 +433,67 @@
    }
   },
   "orleans": {
-   "evenements": 101,
-   "avec_photo": 70,
+   "evenements": 100,
+   "avec_photo": 69,
    "photo_du_lieu": 2,
    "sans_photo": 31,
    "lieux": 327,
    "sources": {
     "OpenAgenda": 69,
     "Que faire à Paris": 0,
-    "DATAtourisme": 15,
+    "DATAtourisme": 14,
     "Ticketmaster": 17
    }
   },
   "caen": {
-   "evenements": 197,
+   "evenements": 196,
    "avec_photo": 53,
    "photo_du_lieu": 1,
-   "sans_photo": 144,
+   "sans_photo": 143,
    "lieux": 459,
    "sources": {
     "OpenAgenda": 46,
     "Que faire à Paris": 0,
-    "DATAtourisme": 119,
+    "DATAtourisme": 118,
     "Ticketmaster": 32
    }
   },
   "mulhouse": {
-   "evenements": 116,
+   "evenements": 114,
    "avec_photo": 45,
    "photo_du_lieu": 0,
-   "sans_photo": 71,
+   "sans_photo": 69,
    "lieux": 213,
    "sources": {
     "OpenAgenda": 12,
     "Que faire à Paris": 0,
-    "DATAtourisme": 81,
+    "DATAtourisme": 79,
     "Ticketmaster": 23
    }
   },
   "nancy": {
-   "evenements": 130,
+   "evenements": 128,
    "avec_photo": 25,
    "photo_du_lieu": 5,
-   "sans_photo": 105,
+   "sans_photo": 103,
    "lieux": 472,
    "sources": {
     "OpenAgenda": 22,
     "Que faire à Paris": 0,
-    "DATAtourisme": 70,
+    "DATAtourisme": 68,
     "Ticketmaster": 38
    }
   },
   "avignon": {
-   "evenements": 120,
-   "avec_photo": 42,
+   "evenements": 119,
+   "avec_photo": 41,
    "photo_du_lieu": 1,
    "sans_photo": 78,
    "lieux": 409,
    "sources": {
     "OpenAgenda": 41,
     "Que faire à Paris": 0,
-    "DATAtourisme": 40,
+    "DATAtourisme": 39,
     "Ticketmaster": 39
    }
   },
@@ -524,54 +524,54 @@
    }
   },
   "versailles": {
-   "evenements": 719,
+   "evenements": 718,
    "avec_photo": 501,
    "photo_du_lieu": 1,
-   "sans_photo": 218,
+   "sans_photo": 217,
    "lieux": 512,
    "sources": {
     "OpenAgenda": 258,
     "Que faire à Paris": 324,
-    "DATAtourisme": 8,
+    "DATAtourisme": 7,
     "Ticketmaster": 129
    }
   },
   "beziers": {
-   "evenements": 225,
+   "evenements": 219,
    "avec_photo": 12,
    "photo_du_lieu": 0,
-   "sans_photo": 213,
+   "sans_photo": 207,
    "lieux": 145,
    "sources": {
     "OpenAgenda": 9,
     "Que faire à Paris": 0,
-    "DATAtourisme": 190,
+    "DATAtourisme": 184,
     "Ticketmaster": 26
    }
   },
   "pau": {
-   "evenements": 172,
-   "avec_photo": 101,
+   "evenements": 169,
+   "avec_photo": 100,
    "photo_du_lieu": 0,
-   "sans_photo": 71,
+   "sans_photo": 69,
    "lieux": 261,
    "sources": {
     "OpenAgenda": 16,
     "Que faire à Paris": 0,
-    "DATAtourisme": 127,
+    "DATAtourisme": 124,
     "Ticketmaster": 29
    }
   },
   "la-rochelle": {
-   "evenements": 140,
+   "evenements": 133,
    "avec_photo": 10,
    "photo_du_lieu": 1,
-   "sans_photo": 130,
+   "sans_photo": 123,
    "lieux": 375,
    "sources": {
     "OpenAgenda": 11,
     "Que faire à Paris": 0,
-    "DATAtourisme": 104,
+    "DATAtourisme": 97,
     "Ticketmaster": 25
    }
   },
@@ -615,27 +615,27 @@
    }
   },
   "saint-nazaire": {
-   "evenements": 124,
+   "evenements": 120,
    "avec_photo": 8,
    "photo_du_lieu": 0,
-   "sans_photo": 116,
+   "sans_photo": 112,
    "lieux": 168,
    "sources": {
     "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 104,
+    "DATAtourisme": 100,
     "Ticketmaster": 10
    }
   },
   "noisy-le-grand": {
-   "evenements": 1925,
-   "avec_photo": 1469,
+   "evenements": 1923,
+   "avec_photo": 1467,
    "photo_du_lieu": 4,
    "sans_photo": 456,
    "lieux": 445,
    "sources": {
-    "OpenAgenda": 477,
-    "Que faire à Paris": 1111,
+    "OpenAgenda": 476,
+    "Que faire à Paris": 1110,
     "DATAtourisme": 2,
     "Ticketmaster": 335
    }
@@ -667,15 +667,15 @@
    }
   },
   "colmar": {
-   "evenements": 216,
-   "avec_photo": 81,
+   "evenements": 214,
+   "avec_photo": 80,
    "photo_du_lieu": 0,
-   "sans_photo": 135,
+   "sans_photo": 134,
    "lieux": 201,
    "sources": {
     "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 189,
+    "DATAtourisme": 187,
     "Ticketmaster": 17
    }
   },
@@ -693,15 +693,15 @@
    }
   },
   "valence": {
-   "evenements": 140,
+   "evenements": 131,
    "avec_photo": 17,
    "photo_du_lieu": 0,
-   "sans_photo": 123,
+   "sans_photo": 114,
    "lieux": 192,
    "sources": {
     "OpenAgenda": 25,
     "Que faire à Paris": 0,
-    "DATAtourisme": 100,
+    "DATAtourisme": 91,
     "Ticketmaster": 15
    }
   },
@@ -719,15 +719,15 @@
    }
   },
   "bourges": {
-   "evenements": 56,
-   "avec_photo": 33,
+   "evenements": 55,
+   "avec_photo": 32,
    "photo_du_lieu": 0,
    "sans_photo": 23,
    "lieux": 150,
    "sources": {
     "OpenAgenda": 7,
     "Que faire à Paris": 0,
-    "DATAtourisme": 36,
+    "DATAtourisme": 35,
     "Ticketmaster": 13
    }
   },
@@ -745,15 +745,15 @@
    }
   },
   "troyes": {
-   "evenements": 100,
-   "avec_photo": 85,
+   "evenements": 95,
+   "avec_photo": 80,
    "photo_du_lieu": 7,
    "sans_photo": 15,
    "lieux": 174,
    "sources": {
     "OpenAgenda": 6,
     "Que faire à Paris": 0,
-    "DATAtourisme": 82,
+    "DATAtourisme": 77,
     "Ticketmaster": 12
    }
   },
@@ -771,15 +771,15 @@
    }
   },
   "niort": {
-   "evenements": 76,
-   "avec_photo": 52,
+   "evenements": 75,
+   "avec_photo": 51,
    "photo_du_lieu": 0,
    "sans_photo": 24,
    "lieux": 121,
    "sources": {
     "OpenAgenda": 11,
     "Que faire à Paris": 0,
-    "DATAtourisme": 50,
+    "DATAtourisme": 49,
     "Ticketmaster": 15
    }
   },
@@ -797,14 +797,14 @@
    }
   },
   "sarcelles": {
-   "evenements": 1663,
+   "evenements": 1661,
    "avec_photo": 1074,
    "photo_du_lieu": 3,
-   "sans_photo": 589,
+   "sans_photo": 587,
    "lieux": 286,
    "sources": {
-    "OpenAgenda": 387,
-    "Que faire à Paris": 735,
+    "OpenAgenda": 386,
+    "Que faire à Paris": 734,
     "DATAtourisme": 3,
     "Ticketmaster": 538
    }
@@ -888,41 +888,41 @@
    }
   },
   "la-roche-sur-yon": {
-   "evenements": 39,
+   "evenements": 38,
    "avec_photo": 4,
    "photo_du_lieu": 0,
-   "sans_photo": 35,
+   "sans_photo": 34,
    "lieux": 122,
    "sources": {
     "OpenAgenda": 9,
     "Que faire à Paris": 0,
-    "DATAtourisme": 17,
+    "DATAtourisme": 16,
     "Ticketmaster": 13
    }
   },
   "cholet": {
-   "evenements": 65,
+   "evenements": 63,
    "avec_photo": 1,
    "photo_du_lieu": 0,
-   "sans_photo": 64,
+   "sans_photo": 62,
    "lieux": 60,
    "sources": {
     "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 61,
+    "DATAtourisme": 59,
     "Ticketmaster": 0
    }
   },
   "bayonne": {
-   "evenements": 211,
-   "avec_photo": 134,
+   "evenements": 206,
+   "avec_photo": 130,
    "photo_du_lieu": 0,
-   "sans_photo": 77,
+   "sans_photo": 76,
    "lieux": 316,
    "sources": {
     "OpenAgenda": 12,
     "Que faire à Paris": 0,
-    "DATAtourisme": 159,
+    "DATAtourisme": 154,
     "Ticketmaster": 40
    }
   },
@@ -992,15 +992,15 @@
    }
   },
   "laval": {
-   "evenements": 50,
+   "evenements": 49,
    "avec_photo": 3,
    "photo_du_lieu": 0,
-   "sans_photo": 47,
+   "sans_photo": 46,
    "lieux": 137,
    "sources": {
     "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 34,
+    "DATAtourisme": 33,
     "Ticketmaster": 6
    }
   },
@@ -1018,15 +1018,15 @@
    }
   },
   "martigues": {
-   "evenements": 94,
-   "avec_photo": 65,
+   "evenements": 91,
+   "avec_photo": 63,
    "photo_du_lieu": 0,
-   "sans_photo": 29,
+   "sans_photo": 28,
    "lieux": 87,
    "sources": {
     "OpenAgenda": 15,
     "Que faire à Paris": 0,
-    "DATAtourisme": 68,
+    "DATAtourisme": 65,
     "Ticketmaster": 11
    }
   },
@@ -1044,15 +1044,15 @@
    }
   },
   "saint-malo": {
-   "evenements": 108,
+   "evenements": 107,
    "avec_photo": 4,
    "photo_du_lieu": 0,
-   "sans_photo": 104,
+   "sans_photo": 103,
    "lieux": 306,
    "sources": {
     "OpenAgenda": 7,
     "Que faire à Paris": 0,
-    "DATAtourisme": 92,
+    "DATAtourisme": 91,
     "Ticketmaster": 9
    }
   },
@@ -1070,15 +1070,15 @@
    }
   },
   "brive-la-gaillarde": {
-   "evenements": 80,
-   "avec_photo": 40,
+   "evenements": 79,
+   "avec_photo": 39,
    "photo_du_lieu": 0,
    "sans_photo": 40,
    "lieux": 89,
    "sources": {
     "OpenAgenda": 13,
     "Que faire à Paris": 0,
-    "DATAtourisme": 67,
+    "DATAtourisme": 66,
     "Ticketmaster": 0
    }
   },
@@ -1148,28 +1148,28 @@
    }
   },
   "charleville-mezieres": {
-   "evenements": 54,
+   "evenements": 53,
    "avec_photo": 4,
    "photo_du_lieu": 0,
-   "sans_photo": 50,
+   "sans_photo": 49,
    "lieux": 107,
    "sources": {
     "OpenAgenda": 25,
     "Que faire à Paris": 0,
-    "DATAtourisme": 29,
+    "DATAtourisme": 28,
     "Ticketmaster": 0
    }
   },
   "sete": {
-   "evenements": 88,
+   "evenements": 86,
    "avec_photo": 0,
    "photo_du_lieu": 0,
-   "sans_photo": 88,
+   "sans_photo": 86,
    "lieux": 197,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 87,
+    "DATAtourisme": 85,
     "Ticketmaster": 0
    }
   },
@@ -1187,41 +1187,41 @@
    }
   },
   "tarbes": {
-   "evenements": 72,
+   "evenements": 71,
    "avec_photo": 4,
    "photo_du_lieu": 0,
-   "sans_photo": 68,
+   "sans_photo": 67,
    "lieux": 115,
    "sources": {
     "OpenAgenda": 8,
     "Que faire à Paris": 0,
-    "DATAtourisme": 50,
+    "DATAtourisme": 49,
     "Ticketmaster": 14
    }
   },
   "saint-brieuc": {
-   "evenements": 60,
+   "evenements": 57,
    "avec_photo": 5,
    "photo_du_lieu": 0,
-   "sans_photo": 55,
+   "sans_photo": 52,
    "lieux": 148,
    "sources": {
     "OpenAgenda": 8,
     "Que faire à Paris": 0,
-    "DATAtourisme": 45,
+    "DATAtourisme": 42,
     "Ticketmaster": 7
    }
   },
   "istres": {
-   "evenements": 76,
-   "avec_photo": 45,
+   "evenements": 74,
+   "avec_photo": 43,
    "photo_du_lieu": 0,
    "sans_photo": 31,
    "lieux": 39,
    "sources": {
     "OpenAgenda": 17,
     "Que faire à Paris": 0,
-    "DATAtourisme": 45,
+    "DATAtourisme": 43,
     "Ticketmaster": 14
    }
   },
@@ -1265,15 +1265,15 @@
    }
   },
   "chateauroux": {
-   "evenements": 77,
-   "avec_photo": 54,
+   "evenements": 74,
+   "avec_photo": 51,
    "photo_du_lieu": 0,
    "sans_photo": 23,
    "lieux": 90,
    "sources": {
     "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 60,
+    "DATAtourisme": 57,
     "Ticketmaster": 13
    }
   },
@@ -1291,15 +1291,15 @@
    }
   },
   "thionville": {
-   "evenements": 109,
+   "evenements": 107,
    "avec_photo": 33,
    "photo_du_lieu": 0,
-   "sans_photo": 76,
+   "sans_photo": 74,
    "lieux": 94,
    "sources": {
     "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 75,
+    "DATAtourisme": 73,
     "Ticketmaster": 29
    }
   },
@@ -1332,41 +1332,41 @@
  },
  "departements": {
   "01": {
-   "evenements": 125,
+   "evenements": 122,
    "avec_photo": 9,
    "photo_du_lieu": 0,
-   "sans_photo": 116,
+   "sans_photo": 113,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 38,
     "Que faire à Paris": 0,
-    "DATAtourisme": 87,
+    "DATAtourisme": 84,
     "Ticketmaster": 0
    }
   },
   "02": {
-   "evenements": 93,
+   "evenements": 91,
    "avec_photo": 31,
    "photo_du_lieu": 0,
-   "sans_photo": 62,
+   "sans_photo": 60,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 57,
     "Que faire à Paris": 0,
-    "DATAtourisme": 36,
+    "DATAtourisme": 34,
     "Ticketmaster": 0
    }
   },
   "03": {
-   "evenements": 218,
+   "evenements": 212,
    "avec_photo": 1,
    "photo_du_lieu": 0,
-   "sans_photo": 217,
+   "sans_photo": 211,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 24,
     "Que faire à Paris": 0,
-    "DATAtourisme": 194,
+    "DATAtourisme": 188,
     "Ticketmaster": 0
    }
   },
@@ -1488,28 +1488,28 @@
    }
   },
   "13": {
-   "evenements": 162,
-   "avec_photo": 137,
+   "evenements": 160,
+   "avec_photo": 135,
    "photo_du_lieu": 0,
    "sans_photo": 25,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 9,
     "Que faire à Paris": 0,
-    "DATAtourisme": 153,
+    "DATAtourisme": 151,
     "Ticketmaster": 0
    }
   },
   "14": {
-   "evenements": 294,
+   "evenements": 291,
    "avec_photo": 67,
    "photo_du_lieu": 0,
-   "sans_photo": 227,
+   "sans_photo": 224,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 34,
     "Que faire à Paris": 0,
-    "DATAtourisme": 260,
+    "DATAtourisme": 257,
     "Ticketmaster": 0
    }
   },
@@ -1527,171 +1527,171 @@
    }
   },
   "16": {
-   "evenements": 230,
+   "evenements": 224,
    "avec_photo": 13,
    "photo_du_lieu": 0,
-   "sans_photo": 217,
+   "sans_photo": 211,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 39,
     "Que faire à Paris": 0,
-    "DATAtourisme": 191,
+    "DATAtourisme": 185,
     "Ticketmaster": 0
    }
   },
   "17": {
-   "evenements": 435,
+   "evenements": 424,
    "avec_photo": 3,
    "photo_du_lieu": 0,
-   "sans_photo": 432,
+   "sans_photo": 421,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 32,
     "Que faire à Paris": 0,
-    "DATAtourisme": 403,
+    "DATAtourisme": 392,
     "Ticketmaster": 0
    }
   },
   "18": {
-   "evenements": 124,
-   "avec_photo": 96,
+   "evenements": 123,
+   "avec_photo": 95,
    "photo_du_lieu": 0,
    "sans_photo": 28,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 16,
     "Que faire à Paris": 0,
-    "DATAtourisme": 108,
+    "DATAtourisme": 107,
     "Ticketmaster": 0
    }
   },
   "19": {
-   "evenements": 165,
-   "avec_photo": 116,
+   "evenements": 160,
+   "avec_photo": 112,
    "photo_du_lieu": 0,
-   "sans_photo": 49,
+   "sans_photo": 48,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 27,
     "Que faire à Paris": 0,
-    "DATAtourisme": 138,
+    "DATAtourisme": 133,
     "Ticketmaster": 0
    }
   },
   "21": {
-   "evenements": 122,
-   "avec_photo": 22,
+   "evenements": 117,
+   "avec_photo": 21,
    "photo_du_lieu": 0,
-   "sans_photo": 100,
+   "sans_photo": 96,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 19,
     "Que faire à Paris": 0,
-    "DATAtourisme": 103,
+    "DATAtourisme": 98,
     "Ticketmaster": 0
    }
   },
   "22": {
-   "evenements": 323,
+   "evenements": 315,
    "avec_photo": 2,
    "photo_du_lieu": 0,
-   "sans_photo": 321,
+   "sans_photo": 313,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 28,
     "Que faire à Paris": 0,
-    "DATAtourisme": 295,
+    "DATAtourisme": 287,
     "Ticketmaster": 0
    }
   },
   "23": {
-   "evenements": 168,
-   "avec_photo": 118,
+   "evenements": 166,
+   "avec_photo": 117,
    "photo_du_lieu": 0,
-   "sans_photo": 50,
+   "sans_photo": 49,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 29,
     "Que faire à Paris": 0,
-    "DATAtourisme": 139,
+    "DATAtourisme": 137,
     "Ticketmaster": 0
    }
   },
   "24": {
-   "evenements": 497,
-   "avec_photo": 349,
+   "evenements": 485,
+   "avec_photo": 339,
    "photo_du_lieu": 0,
-   "sans_photo": 148,
+   "sans_photo": 146,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 39,
     "Que faire à Paris": 0,
-    "DATAtourisme": 458,
+    "DATAtourisme": 446,
     "Ticketmaster": 0
    }
   },
   "25": {
-   "evenements": 167,
+   "evenements": 163,
    "avec_photo": 25,
    "photo_du_lieu": 0,
-   "sans_photo": 142,
+   "sans_photo": 138,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 19,
     "Que faire à Paris": 0,
-    "DATAtourisme": 148,
+    "DATAtourisme": 144,
     "Ticketmaster": 0
    }
   },
   "26": {
-   "evenements": 456,
+   "evenements": 447,
    "avec_photo": 11,
    "photo_du_lieu": 0,
-   "sans_photo": 445,
+   "sans_photo": 436,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 37,
     "Que faire à Paris": 0,
-    "DATAtourisme": 419,
+    "DATAtourisme": 410,
     "Ticketmaster": 0
    }
   },
   "27": {
-   "evenements": 106,
+   "evenements": 104,
    "avec_photo": 7,
    "photo_du_lieu": 0,
-   "sans_photo": 99,
+   "sans_photo": 97,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 30,
     "Que faire à Paris": 0,
-    "DATAtourisme": 76,
+    "DATAtourisme": 74,
     "Ticketmaster": 0
    }
   },
   "28": {
-   "evenements": 105,
-   "avec_photo": 74,
+   "evenements": 103,
+   "avec_photo": 72,
    "photo_du_lieu": 0,
    "sans_photo": 31,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 31,
     "Que faire à Paris": 0,
-    "DATAtourisme": 74,
+    "DATAtourisme": 72,
     "Ticketmaster": 0
    }
   },
   "29": {
-   "evenements": 467,
+   "evenements": 452,
    "avec_photo": 15,
    "photo_du_lieu": 0,
-   "sans_photo": 452,
+   "sans_photo": 437,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 35,
     "Que faire à Paris": 0,
-    "DATAtourisme": 432,
+    "DATAtourisme": 417,
     "Ticketmaster": 0
    }
   },
@@ -1735,80 +1735,80 @@
    }
   },
   "31": {
-   "evenements": 262,
+   "evenements": 260,
    "avec_photo": 166,
    "photo_du_lieu": 0,
-   "sans_photo": 96,
+   "sans_photo": 94,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 78,
     "Que faire à Paris": 0,
-    "DATAtourisme": 184,
+    "DATAtourisme": 182,
     "Ticketmaster": 0
    }
   },
   "32": {
-   "evenements": 77,
+   "evenements": 76,
    "avec_photo": 16,
    "photo_du_lieu": 0,
-   "sans_photo": 61,
+   "sans_photo": 60,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 53,
     "Que faire à Paris": 0,
-    "DATAtourisme": 24,
+    "DATAtourisme": 23,
     "Ticketmaster": 0
    }
   },
   "33": {
-   "evenements": 445,
-   "avec_photo": 323,
+   "evenements": 436,
+   "avec_photo": 316,
    "photo_du_lieu": 0,
-   "sans_photo": 122,
+   "sans_photo": 120,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 54,
     "Que faire à Paris": 0,
-    "DATAtourisme": 391,
+    "DATAtourisme": 382,
     "Ticketmaster": 0
    }
   },
   "34": {
-   "evenements": 311,
-   "avec_photo": 38,
+   "evenements": 302,
+   "avec_photo": 37,
    "photo_du_lieu": 0,
-   "sans_photo": 273,
+   "sans_photo": 265,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 26,
     "Que faire à Paris": 0,
-    "DATAtourisme": 285,
+    "DATAtourisme": 276,
     "Ticketmaster": 0
    }
   },
   "35": {
-   "evenements": 155,
+   "evenements": 152,
    "avec_photo": 4,
    "photo_du_lieu": 0,
-   "sans_photo": 151,
+   "sans_photo": 148,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 31,
     "Que faire à Paris": 0,
-    "DATAtourisme": 124,
+    "DATAtourisme": 121,
     "Ticketmaster": 0
    }
   },
   "36": {
-   "evenements": 135,
-   "avec_photo": 97,
+   "evenements": 132,
+   "avec_photo": 94,
    "photo_du_lieu": 0,
    "sans_photo": 38,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 24,
     "Que faire à Paris": 0,
-    "DATAtourisme": 111,
+    "DATAtourisme": 108,
     "Ticketmaster": 0
    }
   },
@@ -1826,54 +1826,54 @@
    }
   },
   "38": {
-   "evenements": 43,
+   "evenements": 42,
    "avec_photo": 9,
    "photo_du_lieu": 0,
-   "sans_photo": 34,
+   "sans_photo": 33,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 29,
     "Que faire à Paris": 0,
-    "DATAtourisme": 14,
+    "DATAtourisme": 13,
     "Ticketmaster": 0
    }
   },
   "39": {
-   "evenements": 207,
+   "evenements": 204,
    "avec_photo": 30,
    "photo_du_lieu": 0,
-   "sans_photo": 177,
+   "sans_photo": 174,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 26,
     "Que faire à Paris": 0,
-    "DATAtourisme": 181,
+    "DATAtourisme": 178,
     "Ticketmaster": 0
    }
   },
   "40": {
-   "evenements": 309,
-   "avec_photo": 226,
+   "evenements": 300,
+   "avec_photo": 217,
    "photo_du_lieu": 0,
    "sans_photo": 83,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 29,
     "Que faire à Paris": 0,
-    "DATAtourisme": 280,
+    "DATAtourisme": 271,
     "Ticketmaster": 0
    }
   },
   "41": {
-   "evenements": 52,
-   "avec_photo": 25,
+   "evenements": 50,
+   "avec_photo": 23,
    "photo_du_lieu": 0,
    "sans_photo": 27,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 22,
     "Que faire à Paris": 0,
-    "DATAtourisme": 30,
+    "DATAtourisme": 28,
     "Ticketmaster": 0
    }
   },
@@ -1891,106 +1891,106 @@
    }
   },
   "43": {
-   "evenements": 265,
+   "evenements": 259,
    "avec_photo": 5,
    "photo_du_lieu": 0,
-   "sans_photo": 260,
+   "sans_photo": 254,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 26,
     "Que faire à Paris": 0,
-    "DATAtourisme": 239,
+    "DATAtourisme": 233,
     "Ticketmaster": 0
    }
   },
   "44": {
-   "evenements": 420,
-   "avec_photo": 16,
+   "evenements": 406,
+   "avec_photo": 15,
    "photo_du_lieu": 0,
-   "sans_photo": 404,
+   "sans_photo": 391,
    "lieux": 0,
    "sources": {
-    "OpenAgenda": 30,
+    "OpenAgenda": 29,
     "Que faire à Paris": 0,
-    "DATAtourisme": 390,
+    "DATAtourisme": 377,
     "Ticketmaster": 0
    }
   },
   "45": {
-   "evenements": 292,
-   "avec_photo": 186,
+   "evenements": 290,
+   "avec_photo": 185,
    "photo_du_lieu": 0,
-   "sans_photo": 106,
+   "sans_photo": 105,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 165,
     "Que faire à Paris": 0,
-    "DATAtourisme": 127,
+    "DATAtourisme": 125,
     "Ticketmaster": 0
    }
   },
   "46": {
-   "evenements": 271,
-   "avec_photo": 170,
+   "evenements": 264,
+   "avec_photo": 165,
    "photo_du_lieu": 0,
-   "sans_photo": 101,
+   "sans_photo": 99,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 22,
     "Que faire à Paris": 0,
-    "DATAtourisme": 249,
+    "DATAtourisme": 242,
     "Ticketmaster": 0
    }
   },
   "47": {
-   "evenements": 240,
+   "evenements": 239,
    "avec_photo": 169,
    "photo_du_lieu": 0,
-   "sans_photo": 71,
+   "sans_photo": 70,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 35,
     "Que faire à Paris": 0,
-    "DATAtourisme": 205,
+    "DATAtourisme": 204,
     "Ticketmaster": 0
    }
   },
   "48": {
-   "evenements": 164,
-   "avec_photo": 89,
+   "evenements": 162,
+   "avec_photo": 88,
    "photo_du_lieu": 0,
-   "sans_photo": 75,
+   "sans_photo": 74,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 19,
     "Que faire à Paris": 0,
-    "DATAtourisme": 145,
+    "DATAtourisme": 143,
     "Ticketmaster": 0
    }
   },
   "49": {
-   "evenements": 224,
+   "evenements": 223,
    "avec_photo": 4,
    "photo_du_lieu": 0,
-   "sans_photo": 220,
+   "sans_photo": 219,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 30,
     "Que faire à Paris": 0,
-    "DATAtourisme": 194,
+    "DATAtourisme": 193,
     "Ticketmaster": 0
    }
   },
   "50": {
-   "evenements": 277,
-   "avec_photo": 190,
+   "evenements": 266,
+   "avec_photo": 184,
    "photo_du_lieu": 0,
-   "sans_photo": 87,
+   "sans_photo": 82,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 24,
     "Que faire à Paris": 0,
-    "DATAtourisme": 253,
+    "DATAtourisme": 242,
     "Ticketmaster": 0
    }
   },
@@ -2021,80 +2021,80 @@
    }
   },
   "53": {
-   "evenements": 162,
+   "evenements": 159,
    "avec_photo": 3,
    "photo_du_lieu": 0,
-   "sans_photo": 159,
+   "sans_photo": 156,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 20,
     "Que faire à Paris": 0,
-    "DATAtourisme": 142,
+    "DATAtourisme": 139,
     "Ticketmaster": 0
    }
   },
   "54": {
-   "evenements": 125,
-   "avec_photo": 40,
+   "evenements": 124,
+   "avec_photo": 39,
    "photo_du_lieu": 0,
    "sans_photo": 85,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 27,
     "Que faire à Paris": 0,
-    "DATAtourisme": 98,
+    "DATAtourisme": 97,
     "Ticketmaster": 0
    }
   },
   "55": {
-   "evenements": 103,
-   "avec_photo": 57,
+   "evenements": 101,
+   "avec_photo": 56,
    "photo_du_lieu": 0,
-   "sans_photo": 46,
+   "sans_photo": 45,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 35,
     "Que faire à Paris": 0,
-    "DATAtourisme": 68,
+    "DATAtourisme": 66,
     "Ticketmaster": 0
    }
   },
   "56": {
-   "evenements": 193,
+   "evenements": 192,
    "avec_photo": 8,
    "photo_du_lieu": 0,
-   "sans_photo": 185,
+   "sans_photo": 184,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 23,
     "Que faire à Paris": 0,
-    "DATAtourisme": 170,
+    "DATAtourisme": 169,
     "Ticketmaster": 0
    }
   },
   "57": {
-   "evenements": 185,
-   "avec_photo": 65,
+   "evenements": 183,
+   "avec_photo": 64,
    "photo_du_lieu": 0,
-   "sans_photo": 120,
+   "sans_photo": 119,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 41,
     "Que faire à Paris": 0,
-    "DATAtourisme": 144,
+    "DATAtourisme": 142,
     "Ticketmaster": 0
    }
   },
   "58": {
-   "evenements": 209,
-   "avec_photo": 80,
+   "evenements": 201,
+   "avec_photo": 75,
    "photo_du_lieu": 0,
-   "sans_photo": 129,
+   "sans_photo": 126,
    "lieux": 0,
    "sources": {
-    "OpenAgenda": 60,
+    "OpenAgenda": 59,
     "Que faire à Paris": 0,
-    "DATAtourisme": 149,
+    "DATAtourisme": 142,
     "Ticketmaster": 0
    }
   },
@@ -2125,15 +2125,15 @@
    }
   },
   "61": {
-   "evenements": 177,
+   "evenements": 176,
    "avec_photo": 6,
    "photo_du_lieu": 0,
-   "sans_photo": 171,
+   "sans_photo": 170,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 35,
     "Que faire à Paris": 0,
-    "DATAtourisme": 142,
+    "DATAtourisme": 141,
     "Ticketmaster": 0
    }
   },
@@ -2164,28 +2164,28 @@
    }
   },
   "64": {
-   "evenements": 346,
-   "avec_photo": 232,
+   "evenements": 335,
+   "avec_photo": 224,
    "photo_du_lieu": 0,
-   "sans_photo": 114,
+   "sans_photo": 111,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 22,
     "Que faire à Paris": 0,
-    "DATAtourisme": 324,
+    "DATAtourisme": 313,
     "Ticketmaster": 0
    }
   },
   "65": {
-   "evenements": 202,
+   "evenements": 196,
    "avec_photo": 2,
    "photo_du_lieu": 0,
-   "sans_photo": 200,
+   "sans_photo": 194,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 16,
     "Que faire à Paris": 0,
-    "DATAtourisme": 186,
+    "DATAtourisme": 180,
     "Ticketmaster": 0
    }
   },
@@ -2203,28 +2203,28 @@
    }
   },
   "67": {
-   "evenements": 544,
+   "evenements": 540,
    "avec_photo": 140,
    "photo_du_lieu": 0,
-   "sans_photo": 404,
+   "sans_photo": 400,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 33,
     "Que faire à Paris": 0,
-    "DATAtourisme": 511,
+    "DATAtourisme": 507,
     "Ticketmaster": 0
    }
   },
   "68": {
-   "evenements": 210,
-   "avec_photo": 82,
+   "evenements": 207,
+   "avec_photo": 80,
    "photo_du_lieu": 0,
-   "sans_photo": 128,
+   "sans_photo": 127,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 15,
     "Que faire à Paris": 0,
-    "DATAtourisme": 195,
+    "DATAtourisme": 192,
     "Ticketmaster": 0
    }
   },
@@ -2242,41 +2242,41 @@
    }
   },
   "70": {
-   "evenements": 100,
+   "evenements": 98,
    "avec_photo": 11,
    "photo_du_lieu": 0,
-   "sans_photo": 89,
+   "sans_photo": 87,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 18,
     "Que faire à Paris": 0,
-    "DATAtourisme": 82,
+    "DATAtourisme": 80,
     "Ticketmaster": 0
    }
   },
   "71": {
-   "evenements": 260,
+   "evenements": 256,
    "avec_photo": 27,
    "photo_du_lieu": 0,
-   "sans_photo": 233,
+   "sans_photo": 229,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 39,
     "Que faire à Paris": 0,
-    "DATAtourisme": 221,
+    "DATAtourisme": 217,
     "Ticketmaster": 0
    }
   },
   "72": {
-   "evenements": 154,
+   "evenements": 152,
    "avec_photo": 3,
    "photo_du_lieu": 0,
-   "sans_photo": 151,
+   "sans_photo": 149,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 21,
     "Que faire à Paris": 0,
-    "DATAtourisme": 133,
+    "DATAtourisme": 131,
     "Ticketmaster": 0
    }
   },
@@ -2294,15 +2294,15 @@
    }
   },
   "74": {
-   "evenements": 72,
+   "evenements": 71,
    "avec_photo": 21,
    "photo_du_lieu": 0,
-   "sans_photo": 51,
+   "sans_photo": 50,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 44,
     "Que faire à Paris": 0,
-    "DATAtourisme": 28,
+    "DATAtourisme": 27,
     "Ticketmaster": 0
    }
   },
@@ -2320,15 +2320,15 @@
    }
   },
   "76": {
-   "evenements": 248,
+   "evenements": 241,
    "avec_photo": 7,
    "photo_du_lieu": 0,
-   "sans_photo": 241,
+   "sans_photo": 234,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 21,
     "Que faire à Paris": 0,
-    "DATAtourisme": 227,
+    "DATAtourisme": 220,
     "Ticketmaster": 0
    }
   },
@@ -2359,28 +2359,28 @@
    }
   },
   "79": {
-   "evenements": 206,
-   "avec_photo": 151,
+   "evenements": 196,
+   "avec_photo": 147,
    "photo_du_lieu": 0,
-   "sans_photo": 55,
+   "sans_photo": 49,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 23,
     "Que faire à Paris": 0,
-    "DATAtourisme": 183,
+    "DATAtourisme": 173,
     "Ticketmaster": 0
    }
   },
   "80": {
-   "evenements": 87,
+   "evenements": 86,
    "avec_photo": 9,
    "photo_du_lieu": 0,
-   "sans_photo": 78,
+   "sans_photo": 77,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 37,
     "Que faire à Paris": 0,
-    "DATAtourisme": 50,
+    "DATAtourisme": 49,
     "Ticketmaster": 0
    }
   },
@@ -2411,80 +2411,80 @@
    }
   },
   "83": {
-   "evenements": 108,
+   "evenements": 107,
    "avec_photo": 45,
    "photo_du_lieu": 0,
-   "sans_photo": 63,
+   "sans_photo": 62,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 95,
     "Que faire à Paris": 0,
-    "DATAtourisme": 13,
+    "DATAtourisme": 12,
     "Ticketmaster": 0
    }
   },
   "84": {
-   "evenements": 52,
-   "avec_photo": 17,
+   "evenements": 50,
+   "avec_photo": 15,
    "photo_du_lieu": 0,
    "sans_photo": 35,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 20,
     "Que faire à Paris": 0,
-    "DATAtourisme": 32,
+    "DATAtourisme": 30,
     "Ticketmaster": 0
    }
   },
   "85": {
-   "evenements": 221,
+   "evenements": 220,
    "avec_photo": 5,
    "photo_du_lieu": 0,
-   "sans_photo": 216,
+   "sans_photo": 215,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 19,
     "Que faire à Paris": 0,
-    "DATAtourisme": 202,
+    "DATAtourisme": 201,
     "Ticketmaster": 0
    }
   },
   "86": {
-   "evenements": 143,
-   "avec_photo": 106,
+   "evenements": 137,
+   "avec_photo": 102,
    "photo_du_lieu": 0,
-   "sans_photo": 37,
+   "sans_photo": 35,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 19,
     "Que faire à Paris": 0,
-    "DATAtourisme": 124,
+    "DATAtourisme": 118,
     "Ticketmaster": 0
    }
   },
   "87": {
-   "evenements": 197,
-   "avec_photo": 74,
+   "evenements": 192,
+   "avec_photo": 73,
    "photo_du_lieu": 0,
-   "sans_photo": 123,
+   "sans_photo": 119,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 24,
     "Que faire à Paris": 0,
-    "DATAtourisme": 173,
+    "DATAtourisme": 168,
     "Ticketmaster": 0
    }
   },
   "88": {
-   "evenements": 187,
-   "avec_photo": 101,
+   "evenements": 185,
+   "avec_photo": 100,
    "photo_du_lieu": 0,
-   "sans_photo": 86,
+   "sans_photo": 85,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 45,
     "Que faire à Paris": 0,
-    "DATAtourisme": 142,
+    "DATAtourisme": 140,
     "Ticketmaster": 0
    }
   },
@@ -2581,11 +2581,11 @@
   }
  },
  "images": {
-  "verifiees_ce_passage": 170,
-  "generiques_ecartees": 127,
-  "avec_affiche": 16215,
-  "total": 35136
+  "verifiees_ce_passage": 0,
+  "generiques_ecartees": 125,
+  "avec_affiche": 16090,
+  "total": 34751
  },
- "genere": "2026-12-02T22:36:55",
- "minutes": 5.3
+ "genere": "2026-12-02T23:34:36",
+ "minutes": 4.8
 }
