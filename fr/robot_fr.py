@@ -981,7 +981,10 @@ def choisir_images(evenements, refusees):
     Une image partagée par plusieurs événements différents (logo d'un agenda) n'est pas une affiche."""
     usage = {}
     for e in evenements:
-        for u in e["_images"][:1]:
+        # Ticketmaster : toutes les images proposées, pas seulement la première (il met la même photo passe-partout, foule de
+        # concert ou rideau rouge, en 2e ou 3e image de centaines d'artistes : 618 spectacles pour une seule, relecture du 2/12)
+        prises = e["_images"] if e.get("source") == "Ticketmaster" else e["_images"][:1]
+        for u in dict.fromkeys(cle_image(be._adresse_https(x) or x) for x in prises):
             usage.setdefault(u, set()).add(re.sub(r"\W+", "", plat(e["title"]))[:40])
     generiques = {u for u, titres in usage.items() if len(titres) >= 3}
     sans_affiche = _titres_sans_affiche()
@@ -990,7 +993,8 @@ def choisir_images(evenements, refusees):
             e["_images"] = []        # photo de banque d'images : jamais (la photo du lieu ou la carte Vivyo à la place)
         cands = [u for u in e["_images"] if be._adresse_https(u) and HOTES_IMAGES.match(be._adresse_https(u))
                  and not CHEMIN_PIEGE.search(be._adresse_https(u).split("://", 1)[1])
-                 and u not in generiques and cle_image(u) not in refusees
+                 and cle_image(be._adresse_https(u)) not in generiques
+                 and cle_image(u) not in refusees and cle_image(be._adresse_https(u)) not in refusees  # refus noté en https
                  and not IMG_PAR_DEFAUT.search(u) and not be.FB_FAKE_IMG.search(u)]
         e["_cands"] = [be._adresse_https(u) for u in cands]
     frais = lambda u: isinstance(_cache_images.get(u), dict) and _cache_images[u].get("jour", "") >= \
