@@ -12,6 +12,8 @@ on:
     paths:
       - "build_events.py"
       - "regles_lieux.py"          # règles des lieux (libellés des restos, doublons), lues par build_events.py
+      - "fiches.py"                # fiches complètes (prix, horaires, billets, adresse), lues par build_events.py
+      - "fiches_facebook.json"     # ce que disent les pages Facebook (lu sur le Mac par fiches_facebook.py)
       - "build_sorties.py"
       - "page_text.py"
       - "sources.json"
