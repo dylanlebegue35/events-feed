@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-03T15:22:06",
+  "genere": "2026-12-03T22:03:07",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -17,9 +17,7 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Tourisme Spa",
@@ -42,7 +40,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 46312,
+      "page_caracteres": 43588,
       "ia_a_trouve": 21,
       "gardes": 21,
       "ecartes": 0,
@@ -53,21 +51,21 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41644,
-      "ia_a_trouve": 123,
-      "gardes": 123,
+      "page_caracteres": 41355,
+      "ia_a_trouve": 122,
+      "gardes": 122,
       "ecartes": 0,
-      "morceaux": 4,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7349,
+      "page_caracteres": 7372,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -156,10 +154,12 @@
     {
       "source": "Fuse (Bruxelles)",
       "ok": true,
-      "page_caracteres": 12064,
+      "page_caracteres": 12304,
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -183,25 +183,29 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6809,
+      "page_caracteres": 6738,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Botanique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 4008,
+      "page_caracteres": 4082,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Trix (Anvers)",
       "ok": true,
-      "page_caracteres": 10580,
+      "page_caracteres": 10424,
       "ia_a_trouve": 26,
       "gardes": 26,
       "ecartes": 0,
@@ -221,10 +225,12 @@
     {
       "source": "Mars – Mons arts de la scène",
       "ok": true,
-      "page_caracteres": 12828,
-      "ia_a_trouve": 10,
-      "gardes": 10,
+      "page_caracteres": 13321,
+      "ia_a_trouve": 13,
+      "gardes": 13,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -247,7 +253,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 60
+      "fusionnes": 58
     },
     {
       "source": "Fiches Facebook",
@@ -264,13 +270,13 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 7,
+      "pages_lues": 19,
       "pages_lues_par_ia": 25
     },
     {
       "source": "Images refusées à la relecture",
       "ok": true,
-      "retirees": 20
+      "retirees": 24
     },
     {
       "source": "Images choisies à la main",
@@ -280,23 +286,23 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Mons, Charleroi, Louvain-la-Neuve, Verviers, Arlon, Tournai, Anvers, Gand, Bruxelles"
+      "erreur": "villes gardées du passage précédent : Anvers, Louvain, Bruges, Hasselt, Charleroi, Louvain-la-Neuve, Verviers, Huy"
     },
     {
       "source": "Google : photos des lieux (rattrapage)",
       "ok": true,
       "cherches": 400,
-      "restent": 4056
+      "restent": 3354
     },
     {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
-      "lues": 122,
-      "lectures_du_mois": 1159,
+      "lues": 129,
+      "lectures_du_mois": 1288,
       "plafond": 2000,
-      "notes_publiees": 6222,
-      "retires": 140,
+      "notes_publiees": 6457,
+      "retires": 226,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -314,19 +320,19 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 4059
+      "a_lire": 3703
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 40,
-      "cartes": 2708,
-      "reservations": 311
+      "sites_lus": 41,
+      "cartes": 2706,
+      "reservations": 315
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": false,
-      "erreur": "garde-fou : 1742 fusions demandées, aucune faite"
+      "erreur": "garde-fou : 1731 fusions demandées, aucune faite"
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
@@ -336,25 +342,33 @@
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2261,
-      "total": 2264,
-      "copiees_dans_posters": 4,
-      "grandes_versions": 69,
+      "avec_photo": 2260,
+      "total": 2268,
+      "copiees_dans_posters": 15,
+      "grandes_versions": 68,
       "photos_du_lieu": 74,
       "copies_effacees": 0,
-      "pages_relues": 1,
-      "secondes": 2
+      "pages_relues": 5,
+      "secondes": 9
     }
   ],
-  "avec_image": 2261,
-  "total": 2264,
+  "avec_image": 2260,
+  "total": 2268,
   "photos": {
-    "sans_photo": 3,
+    "sans_photo": 8,
     "raisons": {
-      "trop petite (414×414)": 1,
-      "aucune image": 2
+      "aucune image": 7,
+      "trop petite (414×414)": 1
     },
     "liste": [
+      {
+        "id": "fbx-2515593035556860",
+        "titre": "Hans Cools - 'Zolang de voorraad strekt' - Gent (EXTRA SHOW)",
+        "lieu": "Capitole Gent",
+        "ville": "Gand",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
       {
         "id": "fb-4680016352232850",
         "titre": "Cours de Yoga à Louvain-la-Neuve",
@@ -362,6 +376,14 @@
         "ville": "Louvain-la-Neuve",
         "source": "Facebook (événement public)",
         "raison": "trop petite (414×414)"
+      },
+      {
+        "id": "fbx-1700409648310347",
+        "titre": "Marché de Noel",
+        "lieu": "Batta Huy",
+        "ville": "Huy",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
       },
       {
         "id": "fbx-4765544343672901",
@@ -372,37 +394,61 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-1206747152032125",
+        "titre": "De Kerstfabriek",
+        "lieu": "Dries 70, Sint-Niklaas, België",
+        "ville": "Saint-Nicolas",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1491945646181395",
+        "titre": "1e Goûter de Noël de l’Amicale 112 du Hainaut",
+        "lieu": "Havré",
+        "ville": "Mons",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "tm-Z698xZG2Z16eeAj_qe",
         "titre": "MORRISSEY",
         "lieu": "Vorst Nationaal/Forest National",
         "ville": "Forest (Brussels)",
         "source": "Ticketmaster",
         "raison": "aucune image"
+      },
+      {
+        "id": "fb-1856752628653821",
+        "titre": "Soirée fax x old rams",
+        "lieu": "Chez Fax Verviers",
+        "ville": "Verviers",
+        "source": "Facebook (événement public)",
+        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 2264,
-    "photo": 2261,
-    "debut": 2014,
-    "fin": 996,
-    "prix": 418,
-    "reservation": 1253,
-    "adresse": 2178
+    "total": 2268,
+    "photo": 2260,
+    "debut": 2018,
+    "fin": 1003,
+    "prix": 422,
+    "reservation": 1256,
+    "adresse": 2175
   },
-  "minutes": 16.9,
+  "minutes": 16.5,
   "durees": {
-    "Spa-Francorchamps": 5,
+    "Spa-Francorchamps": 8,
     "Manuel": 0,
-    "Pages web (IA)": 214,
+    "Pages web (IA)": 173,
     "Agendas WordPress": 1,
     "Dépôt": 0,
-    "Propositions de l'app": 1,
+    "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 27,
+    "Ticketmaster": 28,
     "Doublons": 1,
-    "Pages des billetteries": 103,
-    "Lieux": 660,
-    "Photos des événements": 2
+    "Pages des billetteries": 173,
+    "Lieux": 594,
+    "Photos des événements": 9
   }
 }
