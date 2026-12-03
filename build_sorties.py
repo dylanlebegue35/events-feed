@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Fabrique les pages « Que faire à <ville> ce week-end ? » de vivyo.app à partir de events.json.
 
-    python3 build_sorties.py                     # écrit sorties/<ville>.html, sorties/index.html et sorties/lieu/<slug>.html
+    python3 build_sorties.py                     # écrit sorties/<ville>.html, sorties/index.html, sorties/lieu/<slug>.html
+                                                 # et sorties/evenement/<id>.html (événements des lieux qui ont un slug)
     python3 build_sorties.py --maintenant 2026-11-13T18:00   # pour tester un autre moment
 
 Le robot lance ce script après build_events.py, 4 fois par jour. Le Worker vivyo-sorties sert
@@ -397,13 +398,17 @@ h3{font-size:19px;line-height:1.25;margin-top:3px;letter-spacing:-.01em}
 .note{color:var(--muted);font-size:14px;margin-top:28px}
 .hero{display:block;width:100%;height:clamp(220px,42vw,380px);object-fit:cover;border-radius:24px;background:var(--soft);margin-bottom:22px}
 .adresse{color:var(--muted);font-size:16px;margin-top:10px}
+.resume{font-size:18px;margin-top:18px}
+.boutons{margin-top:6px}
+.boutons .bouton{margin-right:8px}
+.bouton.secondaire{background:var(--soft);color:var(--ink)}
 footer{border-top:1px solid var(--line);max-width:860px;margin:0 auto;padding:22px 20px 40px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 18px}
 footer a{text-decoration:none}
 @media (max-width:520px){.vi{width:72px;height:72px}h3{font-size:17px}}
 """
 
 
-def page(titre, description, chemin, corps, ld, image=None):
+def page(titre, description, chemin, corps, ld, image=None, metas=""):
     url = SITE + chemin
     # bandeau de Safari : « Ouvrir » si Vivyo est installé (l'app reçoit cette adresse), sinon « Obtenir »
     banniere = f'<meta name="apple-itunes-app" content="app-id={APP_ID}, app-argument={e(url)}">'
@@ -424,7 +429,7 @@ def page(titre, description, chemin, corps, ld, image=None):
 <meta property="og:description" content="{e(description)}">
 <meta property="og:url" content="{e(url)}">
 <meta property="og:image" content="{e(image)}">
-{banniere}
+{banniere}{metas}
 <meta property="og:locale" content="fr_BE">
 <meta property="og:site_name" content="Vivyo">
 <script type="application/ld+json">{json_ld(ld)}</script>
@@ -667,6 +672,49 @@ def page_lieu(lieu, items, secours, valides, maintenant):
     return page(titre, description, f"/lieu/{lieu['slug']}", corps, ld, image=lieu["image"])
 
 
+ID_EVENEMENT = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,119}")
+
+
+def page_evenement(lieu, item, photo, maintenant):
+    """vivyo.app/evenement/<id> : l'adresse du QR code d'un événement (affiche, plexi). Le Worker lit les deux balises
+    vivyo-fin et vivyo-lieu : une fois l'événement passé, le QR renvoie vers les prochaines dates du lieu."""
+    ev = item["ev"]
+    nom, ville, slug = lieu["name"], lieu["city"], lieu["slug"]
+    cat = CATEGORIES.get(ev.get("category"), "Sortie")
+    quand = jour_long(item["debut"]).capitalize() + (f" · {heure(item['debut'])}" if item["heure_connue"] else "")
+    p = prix(ev)
+    fin = item["fin"] if item["fin"] > item["debut"] else (
+        item["debut"] + timedelta(hours=3) if item["heure_connue"] else item["debut"].replace(hour=23, minute=59))
+    image, credit = photo
+    image = image or lieu["image"]
+    hero = f'<img class="hero" src="{e(image)}" alt="" referrerpolicy="no-referrer">' if image else ""
+    lien = lien_sur(ev.get("url") or ev.get("page_url"))
+    boutons = (f'<a class="bouton" href="{e(lien)}" rel="nofollow noopener">Voir l\'événement ↗</a> ' if lien else "") + \
+              f'<a class="bouton secondaire" href="{SITE}/lieu/{e(slug)}">Toutes les dates chez {e(nom)}</a>'
+    titre = f"{ev['title'].strip()} · {nom}{', ' + ville if ville else ''} · Vivyo"
+    description = f"{ev['title'].strip()} chez {nom}, {quand.lower()}. Toutes les infos et les autres dates sur Vivyo."
+    corps = f"""<header class="top">
+{hero}
+<p class="kicker">{e(cat)} · {e(nom)}</p>
+<h1>{e(ev["title"].strip())}</h1>
+<p class="lead">{e(quand)}{" · " + e(p) if p else ""}</p>
+{f'<p class="adresse">{e(lieu["address"])}</p>' if lieu["address"] else ""}
+{f'<p class="credit">Photo : {e(credit)}</p>' if credit else ""}
+</header>
+<main>
+{f'<p class="resume">{e(ev["summary"])}</p>' if ev.get("summary") else ""}
+<p class="boutons">{boutons}</p>
+<section class="app-cta"><h2>Dis à tes potes que tu y vas.</h2>
+<p>Avec Vivyo, retrouve cette soirée, invite tes potes et reçois un rappel le jour J. Gratuit.</p>
+<a class="bouton" href="{APP_STORE}">Télécharger Vivyo sur l'App Store</a></section>
+<p class="note">Les infos viennent de {e(nom)} et de sources publiques. Les horaires et les prix peuvent changer : vérifie sur la page de l'événement avant de te déplacer.</p>
+</main>"""
+    ld = {"@context": "https://schema.org", **evenement_ld(item, ville or nom)}
+    metas = (f'\n<meta name="vivyo-fin" content="{fin.isoformat(timespec="minutes")}">'
+             f'\n<meta name="vivyo-lieu" content="{e(slug)}">')
+    return page(titre, description, f"/evenement/{ev['id']}", corps, ld, image=image, metas=metas)
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--maintenant", help="date et heure à simuler, ex. 2026-11-13T18:00")
@@ -716,6 +764,23 @@ def main():
             (pages_lieux / f"{lieu['slug']}.html").write_text(contenu, encoding="utf-8")
         except Exception as erreur:
             ratees.append(f"lieu {lieu['slug']} ({type(erreur).__name__}: {erreur})")
+    # une page par événement de ces lieux : vivyo.app/evenement/<id> (QR code d'une affiche ou d'un plexi)
+    pages_ev = dossier / "evenement"
+    pages_ev.mkdir(exist_ok=True)
+    n_ev = 0
+    for lieu in lieux:
+        items = du_lieu.get(lieu["slug"]) or []
+        for item, photo in zip(items, choisir_photos(items, secours, valides)):
+            ev_id = item["ev"].get("id") or ""
+            if not ID_EVENEMENT.fullmatch(ev_id):
+                continue
+            try:
+                (pages_ev / f"{ev_id}.html").write_text(page_evenement(lieu, item, photo, maintenant), encoding="utf-8")
+                n_ev += 1
+            except Exception as erreur:
+                ratees.append(f"événement {ev_id} ({type(erreur).__name__}: {erreur})")
+    if n_ev:
+        print(f"Pages événements : {n_ev}")
     # jamais d'effacement automatique : un QR code imprimé ne doit pas tomber sur « introuvable » à cause d'un
     # passage raté du robot. Pour retirer la page d'un lieu, effacer sorties/lieu/<slug>.html à la main.
     if du_lieu:
