@@ -324,9 +324,11 @@ def date_ld(item, cle):
     return d.date().isoformat() if not item["heure_connue"] else d.isoformat()
 
 
-def evenement_ld(item, ville_nom):
+def evenement_ld(item, ville_nom, lieu=None):
     ev = item["ev"]
-    lien = lien_sur(ev.get("url") or ev.get("page_url"))
+    # sur les pages d'un lieu partenaire, le même filtre que le bouton « Voir l'événement » (lien_du_lieu)
+    lien = (lien_du_lieu(lieu, ev.get("url")) or lien_du_lieu(lieu, ev.get("page_url"))) if lieu \
+        else lien_sur(ev.get("url") or ev.get("page_url"))
     d = {
         "@type": "Event",
         "name": ev["title"].strip(),
@@ -607,7 +609,7 @@ def lieux_avec_page(chemin=LIEUX):
     return lieux
 
 
-def carte_lieu(item, photo):
+def carte_lieu(item, photo, lieu=None):
     """Une ligne de la page d'un lieu : la date d'abord (le lieu, on le connaît déjà)."""
     ev = item["ev"]
     cat = CATEGORIES.get(ev.get("category"), "Sortie")
@@ -615,7 +617,7 @@ def carte_lieu(item, photo):
     if item["heure_connue"]:
         quand += f" · {heure(item['debut'])}"
     p = prix(ev)
-    lien = lien_sur(ev.get("url") or ev.get("page_url"))
+    lien = lien_du_lieu(lieu, ev.get("url")) or lien_du_lieu(lieu, ev.get("page_url"))
     image, credit = photo
     vignette = (f'<img class="vi" src="{e(image)}" alt="" width="88" height="88" loading="lazy" '
                 f'referrerpolicy="no-referrer">') if image else f'<span class="vi vide">{e(cat[:1])}</span>'
@@ -639,7 +641,7 @@ def page_lieu(lieu, items, secours, valides, maintenant):
     hero = (f'<img class="hero" src="{e(lieu["image"])}" alt="{e(nom)}" referrerpolicy="no-referrer">'
             if lieu["image"] else "")
     if items:
-        liste = f'<ul class="liste">{"".join(carte_lieu(i, ph) for i, ph in zip(items, photos))}</ul>'
+        liste = f'<ul class="liste">{"".join(carte_lieu(i, ph, lieu) for i, ph in zip(items, photos))}</ul>'
     else:
         liste = (f'<p class="vide-msg">Pas encore de date annoncée chez {e(nom)}. '
                  f'Reviens bientôt : cette page se met à jour toute seule.</p>')
@@ -667,12 +669,34 @@ def page_lieu(lieu, items, secours, valides, maintenant):
          **({"address": lieu["address"]} if lieu["address"] else {}),
          **({"image": lieu["image"]} if lieu["image"] else {})},
         {"@type": "ItemList", "name": f"À venir chez {nom}",
-         "itemListElement": [{"@type": "ListItem", "position": k + 1, "item": evenement_ld(i, ville or nom)}
+         "itemListElement": [{"@type": "ListItem", "position": k + 1, "item": evenement_ld(i, ville or nom, lieu)}
                              for k, i in enumerate(items)]}]}
     return page(titre, description, f"/lieu/{lieu['slug']}", corps, ld, image=lieu["image"])
 
 
 ID_EVENEMENT = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,119}")
+# Sur la page d'un lieu partenaire ou d'un de ses événements, le bouton « Voir l'événement » ne mène qu'au site du lieu,
+# à Facebook ou à une billetterie connue : un faux événement publié à l'adresse du lieu ne doit pas pouvoir afficher
+# un lien vers n'importe quel site sous le nom de Vivyo (deuxième avis du 3/12).
+HOTES_SURS = ("facebook.com", "eventbrite.be", "eventbrite.com", "eventbrite.fr", "weezevent.com", "billetweb.fr",
+              "shotgun.live", "ticketmaster.be", "ticketmaster.fr", "dice.fm", "yurplan.com", "helloasso.com", "ra.co",
+              "universe.com", "ticketswap.be", "ticketswap.com", "paylogic.com", "seetickets.com", "ticketlab.be")
+DUREE_MAX_EVENEMENT = timedelta(days=14)
+
+
+def _hote(url):
+    m = re.match(r"https?://([^/:?#]+)", url or "", re.I)
+    return m.group(1).lower().removeprefix("www.") if m else ""
+
+
+def lien_du_lieu(lieu, url):
+    url = lien_sur(url)
+    hote = _hote(url)
+    if not url or not hote:
+        return None
+    site = _hote((lieu or {}).get("website"))
+    surs = HOTES_SURS + ((site,) if site else ())
+    return url if any(hote == h or hote.endswith("." + h) for h in surs) else None
 
 
 def page_evenement(lieu, item, photo, maintenant):
@@ -685,10 +709,11 @@ def page_evenement(lieu, item, photo, maintenant):
     p = prix(ev)
     fin = item["fin"] if item["fin"] > item["debut"] else (
         item["debut"] + timedelta(hours=3) if item["heure_connue"] else item["debut"].replace(hour=23, minute=59))
+    fin = min(fin, item["debut"] + DUREE_MAX_EVENEMENT)       # jamais de page « éternelle » (fin en 2099)
     image, credit = photo
     image = image or lieu["image"]
     hero = f'<img class="hero" src="{e(image)}" alt="" referrerpolicy="no-referrer">' if image else ""
-    lien = lien_sur(ev.get("url") or ev.get("page_url"))
+    lien = lien_du_lieu(lieu, ev.get("url")) or lien_du_lieu(lieu, ev.get("page_url"))
     boutons = (f'<a class="bouton" href="{e(lien)}" rel="nofollow noopener">Voir l\'événement ↗</a> ' if lien else "") + \
               f'<a class="bouton secondaire" href="{SITE}/lieu/{e(slug)}">Toutes les dates chez {e(nom)}</a>'
     titre = f"{ev['title'].strip()} · {nom}{', ' + ville if ville else ''} · Vivyo"
@@ -709,7 +734,7 @@ def page_evenement(lieu, item, photo, maintenant):
 <a class="bouton" href="{APP_STORE}">Télécharger Vivyo sur l'App Store</a></section>
 <p class="note">Les infos viennent de {e(nom)} et de sources publiques. Les horaires et les prix peuvent changer : vérifie sur la page de l'événement avant de te déplacer.</p>
 </main>"""
-    ld = {"@context": "https://schema.org", **evenement_ld(item, ville or nom)}
+    ld = {"@context": "https://schema.org", **evenement_ld(item, ville or nom, lieu)}
     metas = (f'\n<meta name="vivyo-fin" content="{fin.isoformat(timespec="minutes")}">'
              f'\n<meta name="vivyo-lieu" content="{e(slug)}">')
     return page(titre, description, f"/evenement/{ev['id']}", corps, ld, image=image, metas=metas)
