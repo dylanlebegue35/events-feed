@@ -1,0 +1,9 @@
+{
+  "_lisez_moi": "Le combo Vivyo (app 1.7) : des duos écrits à la main. « de » = l'identifiant d'un lieu (places.json) ou d'un événement (events.json) ; « vers » = le lieu conseillé avec (places.json). titre 60 caractères, texte 200, offre 100 au plus. « partenaire »: true dès que le lieu paie : l'app affiche alors « Partenaire » (jamais de mise en avant payée sans le dire). « jusqu_au » (AAAA-MM-JJ, facultatif) : le combo disparaît après cette date. Chaque texte passe dans ton.py (80 au moins).",
+  "combos": [
+    {"de": "vivyo-river-padel-hamoir", "vers": "vivyo-river-brasserie-hamoir", "titre": "Après ton padel",
+     "texte": "Juste à côté, au bord de l'Ourthe : des planches à partager et un verre entre potes.", "partenaire": false},
+    {"de": "vivyo-river-brasserie-hamoir", "vers": "vivyo-river-padel-hamoir", "titre": "Avant ton verre",
+     "texte": "Un padel en salle à la même adresse : 4 terrains, même quand il pleut.", "partenaire": false}
+  ]
+}
