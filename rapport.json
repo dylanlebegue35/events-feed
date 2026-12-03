@@ -1,14 +1,14 @@
 {
-  "genere": "2026-12-03T00:59:31",
+  "genere": "2026-12-03T01:20:18",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
       "page_caracteres": 15416,
-      "ia_a_trouve": 35,
-      "gardes": 35,
+      "ia_a_trouve": 40,
+      "gardes": 40,
       "ecartes": 0,
-      "morceaux": 1,
+      "morceaux": 3,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
@@ -51,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40619,
+      "page_caracteres": 40627,
       "ia_a_trouve": 120,
       "gardes": 120,
       "ecartes": 0,
@@ -213,10 +213,12 @@
     {
       "source": "Mars – Mons arts de la scène",
       "ok": true,
-      "page_caracteres": 13056,
+      "page_caracteres": 12828,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -239,7 +241,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 58
+      "fusionnes": 59
     },
     {
       "source": "Fiches Facebook",
@@ -256,7 +258,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 4,
+      "pages_lues": 6,
       "pages_lues_par_ia": 25
     },
     {
@@ -272,23 +274,23 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers, Gand, Louvain, Bruges, Hasselt"
+      "erreur": "villes gardées du passage précédent : Namur, Charleroi, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers, Gand, Louvain, Bruges, Hasselt, Bruxelles"
     },
     {
       "source": "Google : photos des lieux (rattrapage)",
       "ok": true,
       "cherches": 400,
-      "restent": 7144
+      "restent": 6339
     },
     {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
-      "lues": 116,
-      "lectures_du_mois": 656,
+      "lues": 118,
+      "lectures_du_mois": 774,
       "plafond": 2000,
-      "notes_publiees": 5335,
-      "retires": 116,
+      "notes_publiees": 5540,
+      "retires": 112,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -306,19 +308,19 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 5415
+      "a_lire": 5118
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 130,
-      "cartes": 2561,
-      "reservations": 301
+      "sites_lus": 123,
+      "cartes": 2633,
+      "reservations": 303
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": false,
-      "erreur": "garde-fou : 1778 fusions demandées, aucune faite"
+      "erreur": "garde-fou : 1774 fusions demandées, aucune faite"
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
@@ -328,8 +330,8 @@
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2255,
-      "total": 2258,
+      "avec_photo": 2259,
+      "total": 2262,
       "copiees_dans_posters": 1,
       "grandes_versions": 63,
       "photos_du_lieu": 71,
@@ -338,8 +340,8 @@
       "secondes": 2
     }
   ],
-  "avec_image": 2255,
-  "total": 2258,
+  "avec_image": 2259,
+  "total": 2262,
   "photos": {
     "sans_photo": 3,
     "raisons": {
@@ -374,27 +376,27 @@
     ]
   },
   "fiches": {
-    "total": 2258,
-    "photo": 2255,
-    "debut": 2011,
-    "fin": 991,
-    "prix": 400,
-    "reservation": 1247,
-    "adresse": 2175
+    "total": 2262,
+    "photo": 2259,
+    "debut": 2014,
+    "fin": 995,
+    "prix": 404,
+    "reservation": 1251,
+    "adresse": 2179
   },
-  "minutes": 19.4,
+  "minutes": 20.2,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 7,
     "Manuel": 0,
-    "Pages web (IA)": 74,
+    "Pages web (IA)": 127,
     "Agendas WordPress": 1,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 25,
+    "Ticketmaster": 27,
     "Doublons": 0,
-    "Pages des billetteries": 96,
-    "Lieux": 957,
+    "Pages des billetteries": 92,
+    "Lieux": 955,
     "Photos des événements": 2
   }
 }
