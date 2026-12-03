@@ -210,5 +210,173 @@
   "avis_min_affiche": 5,
   "max_recherches_par_mois": 4000,
   "max_part_retiree": 0.25
+ },
+ "brunchs": {
+  "_aide": "3/12/2026, go de Dylan (« du choix partout, mais seulement des notes correctes ») : les brunchs et petits-déjeuners les mieux notés de chaque ville sur Google, en plus des coups de cœur choisis à la main. Une page de 20 résultats par type et par ville (pages : 1 à 3), une fois par semaine avec le reste : environ 44 recherches par semaine (≈ 7 $ par mois après l'essai gratuit de Google, rien avant). Un brunch déjà publié comme restaurant (même nom, même endroit) garde sa fiche. Les notes (bloc notes) retirent ensuite tout ce qui tombe sous 4,0. publier : false les cache sans rien effacer.",
+  "enabled": true,
+  "publier": true,
+  "types": [
+   "brunch_restaurant",
+   "breakfast_restaurant"
+  ],
+  "pages": 1,
+  "min_reviews": 60,
+  "min_rating": 4.3,
+  "cities": [
+   {
+    "name": "Liège",
+    "lat": 50.6412,
+    "lon": 5.5718,
+    "radius_m": 2500,
+    "top": 25
+   },
+   {
+    "name": "Bruxelles",
+    "lat": 50.8467,
+    "lon": 4.3525,
+    "radius_m": 3500,
+    "top": 40
+   },
+   {
+    "name": "Gand",
+    "lat": 51.0543,
+    "lon": 3.7174,
+    "radius_m": 2500,
+    "top": 25
+   },
+   {
+    "name": "Anvers",
+    "lat": 51.2194,
+    "lon": 4.4025,
+    "radius_m": 3000,
+    "top": 25
+   },
+   {
+    "name": "Namur",
+    "lat": 50.4652,
+    "lon": 4.8651,
+    "radius_m": 2000,
+    "top": 15
+   },
+   {
+    "name": "Mons",
+    "lat": 50.4542,
+    "lon": 3.9523,
+    "radius_m": 1800,
+    "top": 12
+   },
+   {
+    "name": "Louvain-la-Neuve",
+    "lat": 50.6681,
+    "lon": 4.6118,
+    "radius_m": 1800,
+    "top": 10
+   },
+   {
+    "name": "Louvain",
+    "lat": 50.8798,
+    "lon": 4.7005,
+    "radius_m": 2000,
+    "top": 15
+   },
+   {
+    "name": "Bruges",
+    "lat": 51.2093,
+    "lon": 3.2247,
+    "radius_m": 2000,
+    "top": 15
+   },
+   {
+    "name": "Charleroi",
+    "lat": 50.4108,
+    "lon": 4.4446,
+    "radius_m": 2000,
+    "top": 10
+   },
+   {
+    "name": "Hasselt",
+    "lat": 50.9307,
+    "lon": 5.3378,
+    "radius_m": 1800,
+    "top": 12
+   },
+   {
+    "name": "Courtrai",
+    "lat": 50.828,
+    "lon": 3.2649,
+    "radius_m": 1800,
+    "top": 10
+   },
+   {
+    "name": "Malines",
+    "lat": 51.0259,
+    "lon": 4.4776,
+    "radius_m": 1800,
+    "top": 12
+   },
+   {
+    "name": "Ostende",
+    "lat": 51.2154,
+    "lon": 2.9286,
+    "radius_m": 1800,
+    "top": 10
+   },
+   {
+    "name": "Tournai",
+    "lat": 50.6056,
+    "lon": 3.3889,
+    "radius_m": 1500,
+    "top": 8
+   },
+   {
+    "name": "Verviers",
+    "lat": 50.5891,
+    "lon": 5.8622,
+    "radius_m": 1500,
+    "top": 6
+   },
+   {
+    "name": "Wavre",
+    "lat": 50.7167,
+    "lon": 4.6,
+    "radius_m": 1500,
+    "top": 6
+   },
+   {
+    "name": "Waterloo",
+    "lat": 50.7147,
+    "lon": 4.3995,
+    "radius_m": 1500,
+    "top": 6
+   },
+   {
+    "name": "Genk",
+    "lat": 50.965,
+    "lon": 5.5008,
+    "radius_m": 1800,
+    "top": 6
+   },
+   {
+    "name": "Alost",
+    "lat": 50.9378,
+    "lon": 4.0403,
+    "radius_m": 1500,
+    "top": 6
+   },
+   {
+    "name": "Saint-Nicolas",
+    "lat": 51.165,
+    "lon": 4.1437,
+    "radius_m": 1500,
+    "top": 6
+   },
+   {
+    "name": "Arlon",
+    "lat": 49.6833,
+    "lon": 5.8167,
+    "radius_m": 1200,
+    "top": 5
+   }
+  ]
  }
 }

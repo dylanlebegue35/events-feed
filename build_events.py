@@ -738,14 +738,14 @@ def _google_top(key, proxy, cfg, kind, label, word, pages=3, quiet=False):
                     "regionCode": "BE", "pageSize": 20,
                     "locationRestriction": {"rectangle": {"low": {"latitude": c["lat"] - dlat, "longitude": c["lon"] - dlon},
                                                           "high": {"latitude": c["lat"] + dlat, "longitude": c["lon"] + dlon}}}}
-            for _ in range(pages):                  # 3 pages de 20 au plus (1 pour une petite commune)
+            for page in range(pages):               # 3 pages de 20 au plus (1 pour une petite commune)
                 data = _google_search(key, body, fields)
                 for g in data.get("places", []):
                     if g["id"] not in seen:
                         seen.add(g["id"])
                         found.append(g)
-                if not data.get("nextPageToken"):
-                    break
+                if page + 1 >= pages or not data.get("nextPageToken"):
+                    break                           # 3/12/2026 : plus d'attente de 2 s pour une page qu'on ne lira pas
                 body["pageToken"] = data["nextPageToken"]
                 time.sleep(2)
         m, prior = cfg.get("min_reviews", 100), 4.2
@@ -895,6 +895,25 @@ def google_places(lieux):
                     store["restaurants"] = _google_top(key, proxy, rcfg, "restaurant", "Restaurant", "restaurants")
                 except Exception as ex:
                     REPORT.append({"source": "Google : restaurants", "ok": False, "erreur": str(ex).replace(key, "***")[:300]})
+            # 3/12/2026 (go de Dylan) : les brunchs bien notés, ville par ville (bloc « brunchs »). Une page de 20 résultats par
+            # type et par ville au plus (3 pages au maximum, même si le réglage en demande plus) : le coût reste fixe.
+            bcfg = cfg.get("brunchs") if isinstance(cfg.get("brunchs"), dict) else {}
+            if bcfg.get("enabled") and bcfg.get("cities"):
+                try:                                # un souci côté brunchs ne doit priver ni les bars ni les restos
+                    pages_b = min(max(int(bcfg.get("pages", 1)), 1), 3)
+                    nouveaux = _google_top(key, proxy, bcfg, "brunch", "Brunch", "brunchs", pages=pages_b)
+                    anciens = store.get("brunchs") if isinstance(store.get("brunchs"), list) else []
+                    # Google en panne (429, 503, réponse vide) renvoie « 0 lieu » sans erreur : on garde la liste de la semaine
+                    # précédente plutôt que de tout effacer (elle disparaît d'elle-même après 30 jours, règle de Google)
+                    if anciens and len(nouveaux) < len(anciens) / 2:
+                        REPORT.append({"source": "Google : brunchs", "ok": False,
+                                       "erreur": f"{len(nouveaux)} brunchs au lieu de {len(anciens)} : liste précédente gardée"})
+                    else:
+                        store["brunchs"] = nouveaux
+                except Exception as ex:
+                    REPORT.append({"source": "Google : brunchs", "ok": False, "erreur": str(ex).replace(key, "***")[:300]})
+            else:
+                store.pop("brunchs", None)          # bloc coupé : rien de Google n'est gardé (règle des 30 jours)
             if isinstance(cfg.get("communes"), dict) and cfg["communes"].get("enabled"):
                 try:                                # toutes les communes, quelques-unes par passage
                     _google_communes(key, proxy, cfg, store)
@@ -978,13 +997,20 @@ def google_places(lieux):
                     if isinstance(b, dict) and b.get("id") not in vus:
                         vus.add(b.get("id"))
                         communes.append(b)
-    tops = [b for b in (store.get("bars") or []) + (store.get("restaurants") or []) + communes
-            if isinstance(b, dict) and b.get("kind") in ("bar", "restaurant") and _google_ok(b.get("image"))]
+    # brunchs (3/12/2026) : seulement quand c'est publié, et lus il y a moins de 30 jours (règle de Google)
+    brunchs = []
+    if (cfg.get("brunchs") or {}).get("publier") is True and isinstance(store.get("brunchs"), list):
+        brunchs = [b for b in store["brunchs"] if isinstance(b, dict) and b.get("kind") == "brunch"
+                   and str(b.get("note_vue", "")) >= frais]
+    tops = [b for b in (store.get("bars") or []) + (store.get("restaurants") or []) + communes + brunchs
+            if isinstance(b, dict) and b.get("kind") in ("bar", "restaurant", "brunch") and _google_ok(b.get("image"))]
     for b in tops:
         # un bar (ou un restaurant) déjà là garde sa fiche (et prend la photo s'il n'en a pas) ; le mieux noté remonte
-        # restos : dans une rue, ils se suivent tous les 10 m ; le même nom est exigé, sinon la photo irait chez le voisin
-        twin = next((p for p in out if p["kind"] == b["kind"] and _km([p["lat"], p["lon"]], [b["lat"], b["lon"]]) < 0.08
-                     and (b["kind"] != "restaurant" or _meme_nom(p.get("name", ""), b.get("name", ""))
+        # restos : dans une rue, ils se suivent tous les 10 m ; le même nom est exigé, sinon la photo irait chez le voisin.
+        # Un brunch déjà publié comme restaurant ou bar (même nom, même endroit) garde sa fiche : pas de doublon.
+        twin = next((p for p in out if (p["kind"] == b["kind"] or (b["kind"] == "brunch" and p["kind"] in ("restaurant", "bar")))
+                     and _km([p["lat"], p["lon"]], [b["lat"], b["lon"]]) < 0.08
+                     and (b["kind"] not in ("restaurant", "brunch") or _meme_nom(p.get("name", ""), b.get("name", ""))
                           or _meme_nom(b.get("name", ""), p.get("name", "")))), None)
         if twin:
             if not twin.get("image"):
