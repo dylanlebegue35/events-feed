@@ -1,5 +1,5 @@
 {
-  "_aide": "Images d'événements relues à l'œil et refusées : le robot cherche alors une autre affiche ou une vraie photo du lieu (depuis le 30/11). adresses = adresse exacte ; adresse_contient = morceau d'adresse (8 caractères au moins) ; titre_sans_image = expressions (titres) dont l'image est toujours hors sujet. Relecture complète du 17/11/2026 : 1 093 images vues, 3 problèmes. Relecture du 30/11/2026 (2 139 images vues) : photos des salons VIP de Ticketmaster (Mastercard Lounge, Lotto Lounge, Legacy Lounge) à la place de l'artiste, logo du Live Café, couverture Facebook blanche (Skarbone 14). Relecture du 3/12/2026 (755 images : les 7 prochains jours, les images partagées et les images étirées ou légères) : l'affiche de saison des Premières Scènes (un autre concert du 12/12) sur Didier Super et BEN plg ; la photo par défaut de Ticketmaster (« fallback ») n'est plus prise par le robot. Attention : quand la source ne donne plus d'image, le robot reprend celle du passage précédent, déjà copiée dans posters/ : il faut aussi refuser cette copie (posters/ext-…), sinon l'image refusée revient (3/12).",
+  "_aide": "Images d'événements relues à l'œil et refusées : le robot cherche alors une autre affiche ou une vraie photo du lieu (depuis le 30/11). adresses = adresse exacte ; adresse_contient = morceau d'adresse (8 caractères au moins) ; titre_sans_image = expressions (titres) dont l'image est toujours hors sujet. Relecture complète du 17/11/2026 : 1 093 images vues, 3 problèmes. Relecture du 30/11/2026 (2 139 images vues) : photos des salons VIP de Ticketmaster (Mastercard Lounge, Lotto Lounge, Legacy Lounge) à la place de l'artiste, logo du Live Café, couverture Facebook blanche (Skarbone 14). Relecture du 3/12/2026 (755 images : les 7 prochains jours, les images partagées et les images étirées ou légères) : l'affiche de saison des Premières Scènes (un autre concert du 12/12) sur Didier Super et BEN plg ; la photo par défaut de Ticketmaster (« fallback ») n'est plus prise par le robot. Attention : quand la source ne donne plus d'image, le robot reprend celle du passage précédent, déjà copiée dans posters/ : il faut aussi refuser cette copie (posters/ext-…), sinon l'image refusée revient (3/12). Relecture du 3/12 après-midi (1 558 images, tous les événements après le 10/12) : une capture de page web, un logo de magasin à la place d'un marché de Noël, trois captures d'écran de téléphone (l'affiche recadrée ferait moins de 500 px) : refusées.",
   "adresses": [
     "https://www.leforum.be/visuel/SlideFront/GERRA510.jpg",
     "https://s1.ticketm.net/dam/a/3a7/7e23851b-9b2b-47a7-8ae9-11ddcc1813a7_RETINA_PORTRAIT_16_9.jpg",
@@ -12,7 +12,12 @@
     "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a565b8e9092f0b25af06.jpg",
     "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-977235471546198.jpg",
     "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-418ec9ae6e4d3855e2a4.png",
-    "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-65363b08009260b105fb.jpg"
+    "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-65363b08009260b105fb.jpg",
+    "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-893c7012e696cb22b428.png",
+    "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1700409648310347.jpg",
+    "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1491945646181395.jpg",
+    "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1206747152032125.jpg",
+    "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fb-1856752628653821.jpg"
   ],
   "adresse_contient": [
     "visithuy.be/site/Images/boire-manger",
