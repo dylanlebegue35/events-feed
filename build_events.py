@@ -376,6 +376,11 @@ def pages():
                     raw = hit["raw"] = align_forum(raw, text)
             else:
                 raw, answer, read_info = read_page(s, text)
+                avant = len((hit or {}).get("raw") or [])
+                if read_info.get("reponses_coupees") and len(raw) < avant / 2:
+                    # 3/12/2026 : réponse de l'IA coupée → 0 concert au Reflektor au lieu de 39, gardé tel quel jusqu'à ce
+                    # que la page change. Une réponse coupée qui perd plus de la moitié de la liste ne remplace plus rien.
+                    raise RuntimeError(f"réponse de l'IA coupée : {len(raw)} événements au lieu de {avant}")
                 if s.get("align") == "forum":
                     raw = align_forum(raw, text)
                 cache[s["url"]] = {"hash": digest, "day": month, "raw": raw}
