@@ -1,16 +1,12 @@
 {
-  "genere": "2026-12-03T00:06:49",
+  "genere": "2026-12-03T00:39:34",
   "sources": [
     {
       "source": "Reflektor (Liège)",
-      "ok": true,
-      "page_caracteres": 15417,
-      "ia_a_trouve": 0,
-      "gardes": 0,
-      "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": ""
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : réponse de l'IA coupée : 0 événements au lieu de 39",
+      "gardes": 38,
+      "ecartes": 1
     },
     {
       "source": "Les Ardentes (Liège)",
@@ -46,14 +42,12 @@
       "ia_a_trouve": 21,
       "gardes": 21,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40624,
+      "page_caracteres": 40630,
       "ia_a_trouve": 120,
       "gardes": 120,
       "ecartes": 0,
@@ -93,8 +87,6 @@
       "ia_a_trouve": 2,
       "gardes": 0,
       "ecartes": 2,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -120,10 +112,8 @@
       "ok": true,
       "page_caracteres": 18635,
       "ia_a_trouve": 56,
-      "gardes": 56,
-      "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
+      "gardes": 55,
+      "ecartes": 1,
       "extrait_reponse_ia": ""
     },
     {
@@ -176,8 +166,8 @@
       "ok": true,
       "page_caracteres": 3784,
       "ia_a_trouve": 10,
-      "gardes": 9,
-      "ecartes": 1,
+      "gardes": 8,
+      "ecartes": 2,
       "extrait_reponse_ia": ""
     },
     {
@@ -187,17 +177,17 @@
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Botanique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 3847,
+      "page_caracteres": 3994,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -216,8 +206,6 @@
       "ia_a_trouve": 17,
       "gardes": 17,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -244,12 +232,12 @@
       "source": "Facebook (service tiers)",
       "ok": true,
       "etat": "pas encore l'heure",
-      "gardes": 135
+      "gardes": 132
     },
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 57
+      "fusionnes": 58
     },
     {
       "source": "Fiches Facebook",
@@ -266,136 +254,39 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 36,
+      "pages_lues": 11,
       "pages_lues_par_ia": 25
     },
     {
       "source": "Images refusées à la relecture",
       "ok": true,
-      "retirees": 20
+      "retirees": 21
     },
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 44
+      "appliquees": 43
     },
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers, Gand, Louvain, Bruges"
+      "erreur": "villes gardées du passage précédent : Namur, Mons, Charleroi, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers, Gand, Louvain, Bruges, Hasselt"
     },
     {
-      "source": "Google : bars de Liège",
+      "source": "Google : photos des lieux (rattrapage)",
       "ok": true,
-      "trouves": 84,
-      "gardes": 25
-    },
-    {
-      "source": "Google : bars de Bruxelles",
-      "ok": true,
-      "trouves": 140,
-      "gardes": 15
-    },
-    {
-      "source": "Google : bars de Namur",
-      "ok": true,
-      "trouves": 60,
-      "gardes": 10
-    },
-    {
-      "source": "Google : bars de Mons",
-      "ok": true,
-      "trouves": 54,
-      "gardes": 10
-    },
-    {
-      "source": "Google : bars de Louvain-la-Neuve",
-      "ok": true,
-      "trouves": 45,
-      "gardes": 10
-    },
-    {
-      "source": "Google : restaurants de Liège",
-      "ok": true,
-      "trouves": 60,
-      "gardes": 30
-    },
-    {
-      "source": "Google : restaurants de Bruxelles",
-      "ok": true,
-      "trouves": 60,
-      "gardes": 25
-    },
-    {
-      "source": "Google : restaurants de Namur",
-      "ok": true,
-      "trouves": 60,
-      "gardes": 15
-    },
-    {
-      "source": "Google : restaurants de Mons",
-      "ok": true,
-      "trouves": 60,
-      "gardes": 12
-    },
-    {
-      "source": "Google : restaurants de Louvain-la-Neuve",
-      "ok": true,
-      "trouves": 60,
-      "gardes": 10
-    },
-    {
-      "source": "Google : restaurants de Gand",
-      "ok": true,
-      "trouves": 60,
-      "gardes": 15
-    },
-    {
-      "source": "Google : restaurants de Anvers",
-      "ok": true,
-      "trouves": 60,
-      "gardes": 15
-    },
-    {
-      "source": "Google : restaurants de Bruges",
-      "ok": true,
-      "trouves": 60,
-      "gardes": 12
-    },
-    {
-      "source": "Google : restaurants de Charleroi",
-      "ok": true,
-      "trouves": 60,
-      "gardes": 10
-    },
-    {
-      "source": "Google : restaurants de Louvain",
-      "ok": true,
-      "trouves": 60,
-      "gardes": 10
-    },
-    {
-      "source": "Google : restos et bars des communes",
-      "ok": true,
-      "erreur": null,
-      "communes_lues": 145,
-      "communes_connues": 435,
-      "lieux": 2685
-    },
-    {
-      "source": "Google : photos des lieux",
-      "ok": true,
-      "trouvees": 1317
+      "cherches": 400,
+      "restent": 3785
     },
     {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
       "lues": 114,
-      "lectures_du_mois": 426,
+      "lectures_du_mois": 540,
       "plafond": 2000,
-      "notes_publiees": 3834,
-      "retires": 82,
+      "notes_publiees": 3936,
+      "retires": 84,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -413,31 +304,31 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 2959
+      "a_lire": 2804
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 126,
-      "cartes": 1442,
-      "reservations": 169
+      "sites_lus": 150,
+      "cartes": 1535,
+      "reservations": 176
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 30
+      "fusionnes": 29
     },
     {
       "source": "Photos des événements",
       "ok": true,
       "avec_photo": 2258,
       "total": 2261,
-      "copiees_dans_posters": 2,
+      "copiees_dans_posters": 1,
       "grandes_versions": 64,
-      "photos_du_lieu": 72,
+      "photos_du_lieu": 71,
       "copies_effacees": 0,
       "pages_relues": 0,
-      "secondes": 1
+      "secondes": 16
     }
   ],
   "avec_image": 2258,
@@ -478,25 +369,25 @@
   "fiches": {
     "total": 2261,
     "photo": 2258,
-    "debut": 2041,
-    "fin": 995,
+    "debut": 2010,
+    "fin": 991,
     "prix": 400,
-    "reservation": 1217,
-    "adresse": 2174
+    "reservation": 1250,
+    "adresse": 2178
   },
-  "minutes": 29.4,
+  "minutes": 17.7,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 216,
+    "Pages web (IA)": 102,
     "Agendas WordPress": 1,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 27,
+    "Ticketmaster": 25,
     "Doublons": 1,
-    "Pages des billetteries": 164,
-    "Lieux": 1347,
-    "Photos des événements": 1
+    "Pages des billetteries": 140,
+    "Lieux": 770,
+    "Photos des événements": 16
   }
 }
