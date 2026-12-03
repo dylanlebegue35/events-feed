@@ -1,5 +1,5 @@
 {
- "_aide": "Bars les mieux notés sur Google Maps, ville par ville, et photos Google pour les lieux qui n'en ont pas. Il faut le secret GitHub GOOGLE_PLACES_KEY (et le même dans le Worker Cloudflare vivyo-inbox pour les photos). top = nombre de bars gardés par ville ; min_reviews / min_rating = seuils de qualité. Une lecture par semaine : au plus 180 lieux sans photo (bars de Liège d'abord, puis on relit les plus anciens) et les bars les mieux notés des villes, soit environ 1 000 recherches par mois, dans le gratuit de Google. Les photos vues dans l'app passent par le Worker, plafonnées par GOOGLE_PHOTOS_PER_DAY (Cloudflare).",
+ "_aide": "Bars les mieux notés sur Google Maps, ville par ville, et photos Google pour les lieux qui n'en ont pas. Il faut le secret GitHub GOOGLE_PLACES_KEY (et le même dans le Worker Cloudflare vivyo-inbox pour les photos). top = nombre de bars gardés par ville ; min_reviews / min_rating = seuils de qualité. Une lecture par semaine : au plus 180 lieux sans photo (bars de Liège d'abord, puis on relit les plus anciens) et les bars les mieux notés des villes, soit environ 1 000 recherches par mois, dans le gratuit de Google. Les photos vues dans l'app passent par le Worker, plafonnées par GOOGLE_PHOTOS_PER_DAY (Cloudflare). 3/12/2026 : bars gardés à partir de 4,2 et 60 avis ; Gand, Anvers, Louvain, Bruges et Charleroi ajoutés (le bloc des communes les sautait, car ils sont dans le bloc des restaurants).",
  "enabled": true,
  "min_days_between_runs": 7,
  "photo_proxy": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo",
@@ -8,8 +8,8 @@
   "pub",
   "wine_bar"
  ],
- "min_reviews": 100,
- "min_rating": 4.3,
+ "min_reviews": 60,
+ "min_rating": 4.2,
  "max_photo_lookups": 180,
  "_aide_photos_par_passage": "1/12/2026 : entre deux lectures de la semaine, chaque passage cherche aussi la photo de ce nombre de lieux jamais cherchés (Liège d'abord, activités « À faire autour » avant les restos ; les restos aussi depuis le 2/12) : ~4 800 lieux une seule fois, puis plus rien. Un peu au-delà du gratuit de Google (5 000 recherches par mois) le premier mois : payé par le crédit d'essai (choix de Dylan du 2/12 : « on ouvre en grand pendant l'essai, puis on se ressaisit »). 400 par passage depuis le 2/12 au soir (Dylan : « accélère ») : le plus que le robot accepte ; à redescendre après l'essai.",
  "photos_par_passage": 400,
@@ -19,35 +19,70 @@
    "lat": 50.6412,
    "lon": 5.5718,
    "radius_m": 2500,
-   "top": 25
+   "top": 40
   },
   {
    "name": "Bruxelles",
    "lat": 50.8467,
    "lon": 4.3525,
    "radius_m": 3000,
-   "top": 15
+   "top": 60
   },
   {
    "name": "Namur",
    "lat": 50.4652,
    "lon": 4.8651,
    "radius_m": 1800,
-   "top": 10
+   "top": 25
   },
   {
    "name": "Mons",
    "lat": 50.4542,
    "lon": 3.9523,
    "radius_m": 1500,
-   "top": 10
+   "top": 25
   },
   {
    "name": "Louvain-la-Neuve",
    "lat": 50.6683,
    "lon": 4.6118,
    "radius_m": 1500,
-   "top": 10
+   "top": 20
+  },
+  {
+   "name": "Gand",
+   "lat": 51.0543,
+   "lon": 3.7174,
+   "radius_m": 2500,
+   "top": 50
+  },
+  {
+   "name": "Anvers",
+   "lat": 51.2194,
+   "lon": 4.4025,
+   "radius_m": 3000,
+   "top": 50
+  },
+  {
+   "name": "Louvain",
+   "lat": 50.8798,
+   "lon": 4.7005,
+   "radius_m": 2000,
+   "top": 40
+  },
+  {
+   "name": "Bruges",
+   "lat": 51.2093,
+   "lon": 3.2247,
+   "radius_m": 2000,
+   "top": 25
+  },
+  {
+   "name": "Charleroi",
+   "lat": 50.4108,
+   "lon": 4.4446,
+   "radius_m": 2000,
+   "top": 20
   }
  ],
  "restaurants": {
@@ -57,78 +92,78 @@
   "types": [
    "restaurant"
   ],
-  "min_reviews": 200,
-  "min_rating": 4.4,
+  "min_reviews": 100,
+  "min_rating": 4.3,
   "cities": [
    {
     "name": "Liège",
     "lat": 50.6412,
     "lon": 5.5718,
     "radius_m": 2500,
-    "top": 30
+    "top": 40
    },
    {
     "name": "Bruxelles",
     "lat": 50.8467,
     "lon": 4.3525,
     "radius_m": 3000,
-    "top": 25
+    "top": 60
    },
    {
     "name": "Namur",
     "lat": 50.4652,
     "lon": 4.8651,
     "radius_m": 1800,
-    "top": 15
+    "top": 30
    },
    {
     "name": "Mons",
     "lat": 50.4542,
     "lon": 3.9523,
     "radius_m": 1500,
-    "top": 12
+    "top": 25
    },
    {
     "name": "Louvain-la-Neuve",
     "lat": 50.6683,
     "lon": 4.6118,
     "radius_m": 1500,
-    "top": 10
+    "top": 15
    },
    {
     "name": "Gand",
     "lat": 51.0543,
     "lon": 3.7174,
     "radius_m": 2000,
-    "top": 15
+    "top": 40
    },
    {
     "name": "Anvers",
     "lat": 51.2194,
     "lon": 4.4025,
     "radius_m": 2500,
-    "top": 15
+    "top": 40
    },
    {
     "name": "Bruges",
     "lat": 51.2093,
     "lon": 3.2247,
     "radius_m": 1500,
-    "top": 12
+    "top": 30
    },
    {
     "name": "Charleroi",
     "lat": 50.4108,
     "lon": 4.4446,
     "radius_m": 1800,
-    "top": 10
+    "top": 20
    },
    {
     "name": "Louvain",
     "lat": 50.8798,
     "lon": 4.7005,
     "radius_m": 1500,
-    "top": 10
+    "top": 30
    }
   ],
   "max_photo_lookups": 60,
@@ -141,20 +176,20 @@
   }
  },
  "communes": {
-  "_aide": "Toutes les communes belges (communes.json, 565) : les meilleurs restos (top 5) et bars (top 3) de chacune sur Google, seulement s'ils sont bien notés. par_passage communes lues à chaque passage Google (une fois par semaine) : 145 → tout est relu en 4 semaines, soit environ 290 recherches par semaine. Les grandes villes des blocs bars et restaurants sont sautées. publier : false tant que l'app v1.1 (qui ne montre que les villes proches) n'est pas en ligne.",
+  "_aide": "Toutes les communes belges (communes.json, 565) : les meilleurs restos (top 15) et bars (top 12) de chacune sur Google, seulement s'ils sont bien notés. par_passage communes lues à chaque passage Google (une fois par semaine) : 145 → tout est relu en 4 semaines, soit environ 290 recherches par semaine. Les grandes villes des blocs bars et restaurants sont sautées. publier : false tant que l'app v1.1 (qui ne montre que les villes proches) n'est pas en ligne. 3/12/2026 (Dylan : « du choix dans n'importe quelle ville, mais seulement des notes correctes ») : top 15 restos (4,3 et 40 avis) et 12 bars (4,2 et 30 avis), tirés de la même page de 20 résultats (aucune recherche en plus).",
   "enabled": true,
   "publier": true,
   "par_passage": 145,
   "rayon_m": 3000,
   "restaurants": {
-   "top": 5,
-   "min_reviews": 60,
-   "min_rating": 4.4
-  },
-  "bars": {
-   "top": 3,
+   "top": 15,
    "min_reviews": 40,
    "min_rating": 4.3
+  },
+  "bars": {
+   "top": 12,
+   "min_reviews": 30,
+   "min_rating": 4.2
   },
   "max_minutes": 8
  },
