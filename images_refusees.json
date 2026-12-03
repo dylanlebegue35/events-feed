@@ -1,5 +1,5 @@
 {
-  "_aide": "Images d'événements relues à l'œil et refusées : le robot cherche alors une autre affiche ou une vraie photo du lieu (depuis le 30/11). adresses = adresse exacte ; adresse_contient = morceau d'adresse (8 caractères au moins) ; titre_sans_image = expressions (titres) dont l'image est toujours hors sujet. Relecture complète du 17/11/2026 : 1 093 images vues, 3 problèmes. Relecture du 30/11/2026 (2 139 images vues) : photos des salons VIP de Ticketmaster (Mastercard Lounge, Lotto Lounge, Legacy Lounge) à la place de l'artiste, logo du Live Café, couverture Facebook blanche (Skarbone 14).",
+  "_aide": "Images d'événements relues à l'œil et refusées : le robot cherche alors une autre affiche ou une vraie photo du lieu (depuis le 30/11). adresses = adresse exacte ; adresse_contient = morceau d'adresse (8 caractères au moins) ; titre_sans_image = expressions (titres) dont l'image est toujours hors sujet. Relecture complète du 17/11/2026 : 1 093 images vues, 3 problèmes. Relecture du 30/11/2026 (2 139 images vues) : photos des salons VIP de Ticketmaster (Mastercard Lounge, Lotto Lounge, Legacy Lounge) à la place de l'artiste, logo du Live Café, couverture Facebook blanche (Skarbone 14). Relecture du 3/12/2026 (755 images : les 7 prochains jours, les images partagées et les images étirées ou légères) : l'affiche de saison des Premières Scènes (un autre concert du 12/12) sur Didier Super et BEN plg ; la photo par défaut de Ticketmaster (« fallback ») n'est plus prise par le robot.",
   "adresses": [
     "https://www.leforum.be/visuel/SlideFront/GERRA510.jpg",
     "https://s1.ticketm.net/dam/a/3a7/7e23851b-9b2b-47a7-8ae9-11ddcc1813a7_RETINA_PORTRAIT_16_9.jpg",
@@ -13,7 +13,8 @@
     "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-977235471546198.jpg"
   ],
   "adresse_contient": [
-    "visithuy.be/site/Images/boire-manger"
+    "visithuy.be/site/Images/boire-manger",
+    "Affiche-PS-26-27-Site-Web"
   ],
   "titre_sans_image": [
     "be•at Premium",

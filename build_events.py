@@ -2734,7 +2734,10 @@ def ticketmaster():
                 if sd.date() < TODAY:
                     continue
                 cl = (it.get("classifications") or [{}])[0]
-                imgs = sorted(it.get("images") or [], key=lambda i: i.get("width") or 0)
+                # « fallback » : la photo par défaut de Ticketmaster (une scène, une foule), la même pour toute une catégorie,
+                # pas l'artiste (relecture du 3/12/2026 : Mojo Thunder et Guitars a Gogo avaient la même) → jamais
+                imgs = sorted((i for i in it.get("images") or [] if isinstance(i, dict) and not i.get("fallback")),
+                              key=lambda i: i.get("width") or 0)
                 big = [i for i in imgs if (i.get("width") or 0) >= 640]
                 img = (next((i for i in big if i.get("ratio") == "16_9"), None) or (big[0] if big else None) or (imgs[-1] if imgs else {})).get("url")
                 prices = [p["min"] for p in it.get("priceRanges") or [] if p.get("min") is not None]
@@ -2752,7 +2755,8 @@ def ticketmaster():
                 if not img or forfait:
                     atts = [a for a in (it.get("_embedded") or {}).get("attractions") or [] if isinstance(a, dict)] or [{}]
                     artiste = next((a for a in atts if _plain_tokens(a.get("name") or "") & _plain_tokens(base)), atts[0])
-                    att = sorted(artiste.get("images") or [], key=lambda i: i.get("width") or 0)
+                    att = sorted((i for i in artiste.get("images") or [] if isinstance(i, dict) and not i.get("fallback")),
+                                 key=lambda i: i.get("width") or 0)
                     att_big = [i for i in att if (i.get("width") or 0) >= 640]
                     img = (next((i for i in att_big if i.get("ratio") == "16_9"), None) or (att_big[0] if att_big else None) or (att[-1] if att else {})).get("url")
                 k = (re.sub(r"\W+", "", base.lower()), (venue.get("name") or "").lower())
