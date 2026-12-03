@@ -2,16 +2,16 @@
  "sources": [
   {
    "source": "OpenAgenda (France)",
-   "evenements": 8519,
-   "ranges": 8495,
+   "evenements": 8515,
+   "ranges": 8491,
    "pas_des_sorties": 3526,
-   "secondes": 14
+   "secondes": 7
   },
   {
    "source": "Que faire à Paris",
-   "evenements": 2203,
-   "pas_des_sorties": 344,
-   "secondes": 4
+   "evenements": 2202,
+   "pas_des_sorties": 342,
+   "secondes": 3
   },
   {
    "source": "DATAtourisme",
@@ -19,45 +19,45 @@
    "ranges": 15982,
    "pas_des_sorties": 1489,
    "dont_sans_affiche": 10790,
-   "secondes": 49
+   "secondes": 29
   },
   {
    "source": "Ticketmaster",
-   "evenements": 3404,
+   "evenements": 3373,
    "refus": 0,
-   "secondes": 206
+   "secondes": 221
   }
  ],
  "villes": {
   "lille": {
-   "evenements": 560,
-   "avec_photo": 398,
+   "evenements": 558,
+   "avec_photo": 396,
    "photo_du_lieu": 33,
    "sans_photo": 162,
    "lieux": 1097,
    "sources": {
-    "OpenAgenda": 396,
+    "OpenAgenda": 395,
     "Que faire à Paris": 0,
     "DATAtourisme": 27,
-    "Ticketmaster": 137
+    "Ticketmaster": 136
    }
   },
   "paris": {
-   "evenements": 3756,
-   "avec_photo": 2882,
-   "photo_du_lieu": 101,
-   "sans_photo": 874,
+   "evenements": 3740,
+   "avec_photo": 2872,
+   "photo_du_lieu": 102,
+   "sans_photo": 868,
    "lieux": 12751,
    "sources": {
-    "OpenAgenda": 860,
-    "Que faire à Paris": 2112,
+    "OpenAgenda": 857,
+    "Que faire à Paris": 2110,
     "DATAtourisme": 6,
-    "Ticketmaster": 778
+    "Ticketmaster": 767
    }
   },
   "marseille": {
-   "evenements": 323,
-   "avec_photo": 199,
+   "evenements": 322,
+   "avec_photo": 198,
    "photo_du_lieu": 0,
    "sans_photo": 124,
    "lieux": 1325,
@@ -65,33 +65,33 @@
     "OpenAgenda": 131,
     "Que faire à Paris": 0,
     "DATAtourisme": 109,
-    "Ticketmaster": 83
+    "Ticketmaster": 82
    }
   },
   "lyon": {
-   "evenements": 207,
-   "avec_photo": 98,
+   "evenements": 208,
+   "avec_photo": 97,
    "photo_du_lieu": 2,
-   "sans_photo": 109,
+   "sans_photo": 111,
    "lieux": 2494,
    "sources": {
     "OpenAgenda": 82,
     "Que faire à Paris": 0,
     "DATAtourisme": 4,
-    "Ticketmaster": 121
+    "Ticketmaster": 122
    }
   },
   "toulouse": {
-   "evenements": 608,
-   "avec_photo": 349,
-   "photo_du_lieu": 14,
-   "sans_photo": 259,
+   "evenements": 603,
+   "avec_photo": 347,
+   "photo_du_lieu": 13,
+   "sans_photo": 256,
    "lieux": 1184,
    "sources": {
     "OpenAgenda": 365,
     "Que faire à Paris": 0,
     "DATAtourisme": 104,
-    "Ticketmaster": 139
+    "Ticketmaster": 134
    }
   },
   "nice": {
@@ -108,16 +108,16 @@
    }
   },
   "nantes": {
-   "evenements": 754,
-   "avec_photo": 575,
+   "evenements": 750,
+   "avec_photo": 573,
    "photo_du_lieu": 1,
-   "sans_photo": 179,
+   "sans_photo": 177,
    "lieux": 910,
    "sources": {
-    "OpenAgenda": 616,
+    "OpenAgenda": 614,
     "Que faire à Paris": 0,
     "DATAtourisme": 13,
-    "Ticketmaster": 125
+    "Ticketmaster": 123
    }
   },
   "montpellier": {
@@ -134,39 +134,39 @@
    }
   },
   "strasbourg": {
-   "evenements": 170,
-   "avec_photo": 77,
+   "evenements": 168,
+   "avec_photo": 76,
    "photo_du_lieu": 0,
-   "sans_photo": 93,
+   "sans_photo": 92,
    "lieux": 939,
    "sources": {
     "OpenAgenda": 43,
     "Que faire à Paris": 0,
     "DATAtourisme": 69,
-    "Ticketmaster": 58
+    "Ticketmaster": 56
    }
   },
   "bordeaux": {
-   "evenements": 649,
-   "avec_photo": 433,
+   "evenements": 644,
+   "avec_photo": 431,
    "photo_du_lieu": 3,
-   "sans_photo": 216,
+   "sans_photo": 213,
    "lieux": 1255,
    "sources": {
-    "OpenAgenda": 473,
+    "OpenAgenda": 471,
     "Que faire à Paris": 0,
     "DATAtourisme": 30,
-    "Ticketmaster": 146
+    "Ticketmaster": 143
    }
   },
   "rennes": {
-   "evenements": 354,
-   "avec_photo": 214,
+   "evenements": 353,
+   "avec_photo": 213,
    "photo_du_lieu": 0,
    "sans_photo": 140,
    "lieux": 637,
    "sources": {
-    "OpenAgenda": 292,
+    "OpenAgenda": 291,
     "Que faire à Paris": 0,
     "DATAtourisme": 2,
     "Ticketmaster": 60
@@ -225,8 +225,8 @@
    }
   },
   "dijon": {
-   "evenements": 96,
-   "avec_photo": 26,
+   "evenements": 95,
+   "avec_photo": 25,
    "photo_du_lieu": 0,
    "sans_photo": 70,
    "lieux": 498,
@@ -234,7 +234,7 @@
     "OpenAgenda": 22,
     "Que faire à Paris": 0,
     "DATAtourisme": 33,
-    "Ticketmaster": 41
+    "Ticketmaster": 40
    }
   },
   "angers": {
@@ -251,16 +251,16 @@
    }
   },
   "grenoble": {
-   "evenements": 65,
+   "evenements": 63,
    "avec_photo": 25,
    "photo_du_lieu": 0,
-   "sans_photo": 40,
+   "sans_photo": 38,
    "lieux": 785,
    "sources": {
     "OpenAgenda": 25,
     "Que faire à Paris": 0,
     "DATAtourisme": 2,
-    "Ticketmaster": 38
+    "Ticketmaster": 36
    }
   },
   "nimes": {
@@ -277,21 +277,21 @@
    }
   },
   "aix-en-provence": {
-   "evenements": 165,
+   "evenements": 163,
    "avec_photo": 117,
    "photo_du_lieu": 0,
-   "sans_photo": 48,
+   "sans_photo": 46,
    "lieux": 410,
    "sources": {
     "OpenAgenda": 18,
     "Que faire à Paris": 0,
     "DATAtourisme": 109,
-    "Ticketmaster": 38
+    "Ticketmaster": 36
    }
   },
   "clermont-ferrand": {
-   "evenements": 95,
-   "avec_photo": 31,
+   "evenements": 93,
+   "avec_photo": 29,
    "photo_du_lieu": 0,
    "sans_photo": 64,
    "lieux": 426,
@@ -299,7 +299,7 @@
     "OpenAgenda": 22,
     "Que faire à Paris": 0,
     "DATAtourisme": 8,
-    "Ticketmaster": 65
+    "Ticketmaster": 63
    }
   },
   "le-mans": {
@@ -420,16 +420,16 @@
    }
   },
   "rouen": {
-   "evenements": 245,
+   "evenements": 244,
    "avec_photo": 65,
    "photo_du_lieu": 0,
-   "sans_photo": 180,
+   "sans_photo": 179,
    "lieux": 556,
    "sources": {
     "OpenAgenda": 113,
     "Que faire à Paris": 0,
     "DATAtourisme": 60,
-    "Ticketmaster": 72
+    "Ticketmaster": 71
    }
   },
   "orleans": {
@@ -524,29 +524,29 @@
    }
   },
   "versailles": {
-   "evenements": 718,
+   "evenements": 716,
    "avec_photo": 501,
    "photo_du_lieu": 1,
-   "sans_photo": 217,
+   "sans_photo": 215,
    "lieux": 512,
    "sources": {
     "OpenAgenda": 258,
     "Que faire à Paris": 324,
     "DATAtourisme": 7,
-    "Ticketmaster": 129
+    "Ticketmaster": 127
    }
   },
   "beziers": {
-   "evenements": 219,
+   "evenements": 218,
    "avec_photo": 12,
    "photo_du_lieu": 0,
-   "sans_photo": 207,
+   "sans_photo": 206,
    "lieux": 145,
    "sources": {
     "OpenAgenda": 9,
     "Que faire à Paris": 0,
     "DATAtourisme": 184,
-    "Ticketmaster": 26
+    "Ticketmaster": 25
    }
   },
   "pau": {
@@ -628,16 +628,16 @@
    }
   },
   "noisy-le-grand": {
-   "evenements": 1923,
-   "avec_photo": 1467,
+   "evenements": 1925,
+   "avec_photo": 1461,
    "photo_du_lieu": 4,
-   "sans_photo": 456,
+   "sans_photo": 464,
    "lieux": 445,
    "sources": {
-    "OpenAgenda": 476,
-    "Que faire à Paris": 1110,
+    "OpenAgenda": 474,
+    "Que faire à Paris": 1109,
     "DATAtourisme": 2,
-    "Ticketmaster": 335
+    "Ticketmaster": 340
    }
   },
   "cergy": {
@@ -719,16 +719,16 @@
    }
   },
   "bourges": {
-   "evenements": 55,
+   "evenements": 54,
    "avec_photo": 32,
    "photo_du_lieu": 0,
-   "sans_photo": 23,
+   "sans_photo": 22,
    "lieux": 150,
    "sources": {
     "OpenAgenda": 7,
     "Que faire à Paris": 0,
     "DATAtourisme": 35,
-    "Ticketmaster": 13
+    "Ticketmaster": 12
    }
   },
   "montauban": {
@@ -797,16 +797,16 @@
    }
   },
   "sarcelles": {
-   "evenements": 1661,
-   "avec_photo": 1074,
+   "evenements": 1652,
+   "avec_photo": 1069,
    "photo_du_lieu": 3,
-   "sans_photo": 587,
+   "sans_photo": 583,
    "lieux": 286,
    "sources": {
-    "OpenAgenda": 386,
+    "OpenAgenda": 384,
     "Que faire à Paris": 734,
     "DATAtourisme": 3,
-    "Ticketmaster": 538
+    "Ticketmaster": 531
    }
   },
   "lorient": {
@@ -927,16 +927,16 @@
    }
   },
   "saint-quentin": {
-   "evenements": 25,
+   "evenements": 24,
    "avec_photo": 4,
    "photo_du_lieu": 0,
-   "sans_photo": 21,
+   "sans_photo": 20,
    "lieux": 100,
    "sources": {
     "OpenAgenda": 7,
     "Que faire à Paris": 0,
     "DATAtourisme": 10,
-    "Ticketmaster": 8
+    "Ticketmaster": 7
    }
   },
   "arles": {
@@ -1044,8 +1044,8 @@
    }
   },
   "saint-malo": {
-   "evenements": 107,
-   "avec_photo": 4,
+   "evenements": 106,
+   "avec_photo": 3,
    "photo_du_lieu": 0,
    "sans_photo": 103,
    "lieux": 306,
@@ -1053,7 +1053,7 @@
     "OpenAgenda": 7,
     "Que faire à Paris": 0,
     "DATAtourisme": 91,
-    "Ticketmaster": 9
+    "Ticketmaster": 8
    }
   },
   "blois": {
@@ -1200,29 +1200,29 @@
    }
   },
   "saint-brieuc": {
-   "evenements": 57,
+   "evenements": 56,
    "avec_photo": 5,
    "photo_du_lieu": 0,
-   "sans_photo": 52,
+   "sans_photo": 51,
    "lieux": 148,
    "sources": {
     "OpenAgenda": 8,
     "Que faire à Paris": 0,
     "DATAtourisme": 42,
-    "Ticketmaster": 7
+    "Ticketmaster": 6
    }
   },
   "istres": {
-   "evenements": 74,
+   "evenements": 73,
    "avec_photo": 43,
    "photo_du_lieu": 0,
-   "sans_photo": 31,
+   "sans_photo": 30,
    "lieux": 39,
    "sources": {
     "OpenAgenda": 17,
     "Que faire à Paris": 0,
     "DATAtourisme": 43,
-    "Ticketmaster": 14
+    "Ticketmaster": 13
    }
   },
   "mantes-la-jolie": {
@@ -2583,9 +2583,9 @@
  "images": {
   "verifiees_ce_passage": 0,
   "generiques_ecartees": 125,
-  "avec_affiche": 16090,
-  "total": 34751
+  "avec_affiche": 16062,
+  "total": 34714
  },
- "genere": "2026-12-02T23:34:36",
- "minutes": 4.8
+ "genere": "2026-12-03T01:01:39",
+ "minutes": 4.5
 }
