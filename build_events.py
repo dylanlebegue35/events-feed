@@ -1391,6 +1391,9 @@ def _safe_place(p):
     if not (-90 <= lat <= 90 and -180 <= lon <= 180) or lat != lat or lon != lon:
         return None
     q = {"id": p.get("id"), "lat": lat, "lon": lon, "partner": p.get("partner") is True}
+    # adresse courte du lieu (QR code des plexis) : vivyo.app/lieu/<slug>, fixée à la main dans lieux_choisis.json
+    slug = p.get("slug")
+    q["slug"] = slug if isinstance(slug, str) and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) and len(slug) <= 40 else None
     for f, n in PLACE_TEXT.items():
         v = p.get(f)
         if isinstance(v, str):      # caractères invisibles ou qui retournent le texte (U+202E…) : retirés
@@ -1582,6 +1585,11 @@ def build_places():
     REPORT.append({"source": "Lieux en double (même site, moins de 150 m)", "ok": True, "fusionnes": len(fusions)})
     seen = set()
     lieux = [q for q in (_safe_place(p) for p in lieux) if q and not (q["id"] in seen or seen.add(q["id"]))]
+    slugs = set()      # une adresse vivyo.app/lieu/<slug> = un seul lieu : le premier la garde
+    for q in lieux:
+        if q.get("slug") and (q["slug"] in slugs or slugs.add(q["slug"])):
+            REPORT.append({"source": "Lieux", "ok": False, "erreur": f"adresse /lieu/{q['slug']} en double : gardée pour un seul lieu"})
+            q["slug"] = None
     texte = places_texte(lieux)
     # l'app ne lit pas un fichier de plus de 8 Mo (BundledEvents.swift) : la liste serait vide pour tout le monde.
     # Au-delà de 7 Mo (des milliers de faux lieux sur OSM ?), on garde la liste précédente (revue du 23/11)

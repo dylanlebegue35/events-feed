@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fabrique les pages « Que faire à <ville> ce week-end ? » de vivyo.app à partir de events.json.
 
-    python3 build_sorties.py                     # écrit sorties/<ville>.html et sorties/index.html
+    python3 build_sorties.py                     # écrit sorties/<ville>.html, sorties/index.html et sorties/lieu/<slug>.html
     python3 build_sorties.py --maintenant 2026-11-13T18:00   # pour tester un autre moment
 
 Le robot lance ce script après build_events.py, 4 fois par jour. Le Worker vivyo-sorties sert
@@ -54,6 +54,11 @@ CACHE_IMAGES = ICI / "sorties_images.json"      # photos déjà vérifiées : on
 NAVIGATEUR = "Mozilla/5.0 (compatible; VivyoBot/1.0; +https://vivyo.app)"
 HEURE_INCONNUE = "T10:00:00"   # le robot met 10 h quand la page ne donne pas l'heure
 MAX_PAR_PAGE = 60
+LIEUX = ICI / "places.json"     # les lieux qui ont une adresse courte (« slug ») ont leur page vivyo.app/lieu/<slug>
+APP_ID = "6833678212"
+APP_STORE = f"https://apps.apple.com/be/app/id{APP_ID}"
+MAX_PAR_LIEU = 40
+JOURS_LIEU = 120               # les événements d'un lieu jusqu'à 4 mois à l'avance
 MAX_EN_CE_MOMENT = 6
 
 
@@ -96,6 +101,7 @@ def nettoyer(brut):
     ev = {
         "title": texte(brut.get("title"), 140),
         "venue": texte(brut.get("venue"), 100),
+        "address": texte(brut.get("address"), 200),
         "city": texte(brut.get("city"), 60),
         "category": brut.get("category") if isinstance(brut.get("category"), str) else "",
         "lat": nombre(brut.get("lat"), 49, 52),
@@ -389,14 +395,19 @@ h3{font-size:19px;line-height:1.25;margin-top:3px;letter-spacing:-.01em}
 .villes a{display:inline-block;background:var(--soft);border-radius:999px;padding:10px 16px;font-weight:600;text-decoration:none}
 .villes a:hover{color:var(--green)}
 .note{color:var(--muted);font-size:14px;margin-top:28px}
+.hero{display:block;width:100%;height:clamp(220px,42vw,380px);object-fit:cover;border-radius:24px;background:var(--soft);margin-bottom:22px}
+.adresse{color:var(--muted);font-size:16px;margin-top:10px}
 footer{border-top:1px solid var(--line);max-width:860px;margin:0 auto;padding:22px 20px 40px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 18px}
 footer a{text-decoration:none}
 @media (max-width:520px){.vi{width:72px;height:72px}h3{font-size:17px}}
 """
 
 
-def page(titre, description, chemin, corps, ld):
+def page(titre, description, chemin, corps, ld, image=None):
     url = SITE + chemin
+    # bandeau de Safari : « Ouvrir » si Vivyo est installé (l'app reçoit cette adresse), sinon « Obtenir »
+    banniere = f'<meta name="apple-itunes-app" content="app-id={APP_ID}, app-argument={e(url)}">'
+    image = lien_sur(image, https_seulement=True) or f"{SITE}/images/og-image.png"
     return f"""<!doctype html>
 <html lang="fr">
 <head>
@@ -412,14 +423,15 @@ def page(titre, description, chemin, corps, ld):
 <meta property="og:title" content="{e(titre)}">
 <meta property="og:description" content="{e(description)}">
 <meta property="og:url" content="{e(url)}">
-<meta property="og:image" content="{SITE}/images/og-image.png">
+<meta property="og:image" content="{e(image)}">
+{banniere}
 <meta property="og:locale" content="fr_BE">
 <meta property="og:site_name" content="Vivyo">
 <script type="application/ld+json">{json_ld(ld)}</script>
 <style>{STYLE}</style>
 </head>
 <body>
-<nav class="nav"><a class="logo" href="{SITE}/">vivyo</a><a class="app" href="{SITE}/#inscription">L'app arrive sur iPhone</a></nav>
+<nav class="nav"><a class="logo" href="{SITE}/">vivyo</a><a class="app" href="{APP_STORE}">Télécharger l'app</a></nav>
 {corps}
 <footer><span>© {datetime.now(BRUXELLES).year} Vivyo · Belgique</span><a href="{SITE}/">Accueil</a><a href="{SITE}/sorties">Toutes les villes</a><a href="{SITE}/pro">Organisateurs</a><a href="{SITE}/conditions">Conditions</a><a href="{SITE}/confidentialite">Confidentialité</a><a href="mailto:contact@vivyo.app">contact@vivyo.app</a><a href="https://www.instagram.com/vivyoapp" rel="me noopener">Instagram @vivyoapp</a><a href="https://www.tiktok.com/@vivyoapp" rel="me noopener">TikTok @vivyoapp</a><a href="https://www.facebook.com/Vivyo.officiel" rel="me noopener">Facebook</a></footer>
 </body>
@@ -429,8 +441,8 @@ def page(titre, description, chemin, corps, ld):
 
 def bloc_app():
     return (f'<section class="app-cta"><h2>Toutes les sorties près de toi, dans une app.</h2>'
-            f'<p>Vivyo arrive bientôt sur iPhone : la carte, tes favoris et les rappels, gratuitement.</p>'
-            f'<a class="bouton" href="{SITE}/#inscription">Être prévenu de la sortie</a></section>')
+            f'<p>Vivyo est sur iPhone : la carte, tes favoris et les rappels, gratuitement.</p>'
+            f'<a class="bouton" href="{APP_STORE}">Télécharger Vivyo sur l\'App Store</a></section>')
 
 
 def autres_villes(sauf=None):
@@ -504,11 +516,155 @@ def page_index(comptes, maintenant):
                 "concerts, soirées, théâtre et expos, mis à jour 4 fois par jour.", "/sorties", corps, ld)
 
 
+def normaliser(t):
+    """« Scavée du Biéreau 2 » → « scavee du biereau 2 » : sans accents, sans ponctuation, en minuscules."""
+    t = unicodedata.normalize("NFKD", str(t or "")).encode("ascii", "ignore").decode().lower()
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", t).split())
+
+
+def _contient(botte, aiguille):
+    return bool(aiguille) and re.search(rf"(?<![a-z0-9]){re.escape(aiguille)}(?![a-z0-9])", botte) is not None
+
+
+def est_chez(lieu, ev):
+    """Un événement a lieu chez ce lieu : à moins de 3 km, et son lieu porte le nom exact du lieu (« Betch »,
+    « Betch, Scavée… ») ou son adresse contient la rue et le numéro du lieu (« Scavée du Biéreau 2 »).
+    Même règle que l'app (Places.swift, evenements(chez:)) : les deux doivent montrer les mêmes soirées."""
+    if km(lieu["lat"], lieu["lon"], ev["lat"], ev["lon"]) > 3:
+        return False
+    nom = normaliser(lieu.get("name"))
+    if len(nom) >= 3 and nom in (normaliser(ev["venue"]), normaliser(ev["venue"].split(",")[0])):
+        return True
+    rue = normaliser((lieu.get("address") or "").split(",")[0])
+    return len(rue) >= 6 and any(c.isdigit() for c in rue) and _contient(normaliser(ev["venue"] + " " + ev["address"]), rue)
+
+
+def evenements_du_lieu(lieu, evenements, maintenant):
+    """Les prochains événements du lieu, du plus proche au plus lointain. Deux fiches qui commencent à la même minute
+    (le site du lieu et Facebook) = un seul événement : on garde celle qui porte le nom du lieu."""
+    limite = maintenant + timedelta(days=JOURS_LIEU)
+    trouves = []
+    for brut in evenements:
+        try:
+            ev = nettoyer(brut)
+            if not ev or not est_chez(lieu, ev):
+                continue
+            s, f = lire_date(ev["start"]), lire_date(ev["end"] or ev["start"])
+            if not s or s > limite:
+                continue
+            f = max(f or s, s)
+            connue = not ev["start"].endswith(HEURE_INCONNUE)
+            fin_reelle = f if f > s else (s + timedelta(hours=3) if connue else s.replace(hour=23, minute=59))
+            if fin_reelle < maintenant:
+                continue
+            nomme = normaliser(lieu.get("name")) in (normaliser(ev["venue"]), normaliser(ev["venue"].split(",")[0]))
+            trouves.append(({"ev": ev, "debut": s, "fin": f, "heure_connue": connue,
+                             "jour": max(s.date(), maintenant.date())}, nomme))
+        except Exception as erreur:      # une fiche bizarre ne doit jamais empêcher la page
+            print("Fiche ignorée :", type(erreur).__name__, file=sys.stderr)
+    trouves.sort(key=lambda x: (x[0]["debut"], not x[1], x[0]["ev"]["title"]))
+    vus, garde = set(), []
+    for item, _ in trouves:
+        cle = item["debut"].replace(second=0, microsecond=0) if item["heure_connue"] else (item["debut"].date(), item["ev"]["title"].lower())
+        if cle in vus:
+            continue
+        vus.add(cle)
+        garde.append(item)
+    return garde[:MAX_PAR_LIEU]
+
+
+def lieux_avec_page(chemin=LIEUX):
+    try:
+        donnees = json.loads(Path(chemin).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    lieux = []
+    for p in donnees.get("places", []) if isinstance(donnees, dict) else []:
+        if not isinstance(p, dict):
+            continue
+        slug = p.get("slug")
+        lat, lon = nombre(p.get("lat"), -90, 90), nombre(p.get("lon"), -180, 180)
+        if isinstance(slug, str) and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) and len(slug) <= 40 \
+                and lat is not None and lon is not None and texte(p.get("name"), 120):
+            lieux.append({"slug": slug, "name": texte(p.get("name"), 120), "lat": lat, "lon": lon,
+                          "kind_label": texte(p.get("kind_label"), 40), "city": texte(p.get("city"), 60),
+                          "address": texte(p.get("address"), 200), "pitch": texte(p.get("pitch"), 300),
+                          "image": lien_sur(p.get("image"), https_seulement=True),
+                          "website": lien_sur(p.get("website"))})
+    return lieux
+
+
+def carte_lieu(item, photo):
+    """Une ligne de la page d'un lieu : la date d'abord (le lieu, on le connaît déjà)."""
+    ev = item["ev"]
+    cat = CATEGORIES.get(ev.get("category"), "Sortie")
+    quand = jour_long(item["debut"]).capitalize()
+    if item["heure_connue"]:
+        quand += f" · {heure(item['debut'])}"
+    p = prix(ev)
+    lien = lien_sur(ev.get("url") or ev.get("page_url"))
+    image, credit = photo
+    vignette = (f'<img class="vi" src="{e(image)}" alt="" width="88" height="88" loading="lazy" '
+                f'referrerpolicy="no-referrer">') if image else f'<span class="vi vide">{e(cat[:1])}</span>'
+    corps = (f'<p class="cat">{e(cat)}{" · " + e(p) if p else ""}</p>'
+             f'<h3>{e(ev["title"].strip())}</h3><p class="infos">{e(quand)}</p>'
+             + (f'<p class="credit">Photo : {e(credit)}</p>' if credit else ""))
+    if lien:
+        return (f'<li><a class="ev" href="{e(lien)}" target="_blank" rel="nofollow noopener">'
+                f'{vignette}<div>{corps}<span class="voir">Voir l\'événement ↗</span></div></a></li>')
+    return f'<li><div class="ev">{vignette}<div>{corps}</div></div></li>'
+
+
+def page_lieu(lieu, items, secours, valides, maintenant):
+    nom, ville = lieu["name"], lieu["city"]
+    photos = choisir_photos(items, secours, valides)
+    n = len(items)
+    titre = f"{nom}{' · ' + ville if ville else ''} : les prochaines soirées et événements · Vivyo"
+    description = (f"Tous les événements à venir chez {nom}{' à ' + ville if ville else ''} : dates, horaires et prix, "
+                   f"mis à jour 4 fois par jour sur Vivyo.")
+    sous_titre = " · ".join(x for x in (lieu["kind_label"], ville) if x)
+    hero = (f'<img class="hero" src="{e(lieu["image"])}" alt="{e(nom)}" referrerpolicy="no-referrer">'
+            if lieu["image"] else "")
+    if items:
+        liste = f'<ul class="liste">{"".join(carte_lieu(i, ph) for i, ph in zip(items, photos))}</ul>'
+    else:
+        liste = (f'<p class="vide-msg">Pas encore de date annoncée chez {e(nom)}. '
+                 f'Reviens bientôt : cette page se met à jour toute seule.</p>')
+    site = (f' · <a href="{e(lieu["website"])}" rel="nofollow noopener">Leur site</a>' if lieu["website"] else "")
+    maj = f"{jour_long(maintenant)} à {heure(maintenant)}"
+    corps = f"""<header class="top">
+{hero}
+<p class="kicker">{e(sous_titre)}</p>
+<h1>{e(nom)}</h1>
+{f'<p class="lead">{e(lieu["pitch"])}</p>' if lieu["pitch"] else ""}
+{f'<p class="adresse">{e(lieu["address"])}{site}</p>' if lieu["address"] or site else ""}
+</header>
+<main>
+<h2>À venir chez {e(nom)}</h2>
+{liste}
+<p class="maj">{n} date{"s" if n > 1 else ""} · mis à jour le {e(maj)}.</p>
+<section class="app-cta"><h2>{e(nom)} dans ta poche.</h2>
+<p>Retrouve toutes leurs dates dans Vivyo, dis à tes potes que tu y vas et reçois un rappel le jour J. Gratuit.</p>
+<a class="bouton" href="{APP_STORE}">Télécharger Vivyo sur l'App Store</a></section>
+<p class="note">Les dates viennent de {e(nom)} et de sources publiques. Les horaires et les prix peuvent changer : vérifie sur la page de l'événement avant de te déplacer. Tu gères un lieu ? <a href="{SITE}/pro">Fais-le connaître sur Vivyo</a>.</p>
+</main>"""
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Place", "name": nom, "url": f"{SITE}/lieu/{lieu['slug']}",
+         "geo": {"@type": "GeoCoordinates", "latitude": lieu["lat"], "longitude": lieu["lon"]},
+         **({"address": lieu["address"]} if lieu["address"] else {}),
+         **({"image": lieu["image"]} if lieu["image"] else {})},
+        {"@type": "ItemList", "name": f"À venir chez {nom}",
+         "itemListElement": [{"@type": "ListItem", "position": k + 1, "item": evenement_ld(i, ville or nom)}
+                             for k, i in enumerate(items)]}]}
+    return page(titre, description, f"/lieu/{lieu['slug']}", corps, ld, image=lieu["image"])
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--maintenant", help="date et heure à simuler, ex. 2026-11-13T18:00")
     p.add_argument("--events", default=str(ICI / "events.json"))
     p.add_argument("--sortie", default=str(SORTIE))
+    p.add_argument("--lieux", default=str(LIEUX))
     p.add_argument("--sans-verification", action="store_true", help="ne pas vérifier que les photos s'affichent (tests)")
     a = p.parse_args()
     maintenant = lire_date(a.maintenant) if a.maintenant else datetime.now(BRUXELLES)
@@ -521,7 +677,14 @@ def main():
             choix[ville] = choisir(evenements, ville, maintenant)
         except Exception as erreur:
             ratees.append(f"{ville} ({type(erreur).__name__}: {erreur})")
+    lieux, du_lieu = lieux_avec_page(a.lieux), {}
+    for lieu in lieux:
+        try:
+            du_lieu[lieu["slug"]] = evenements_du_lieu(lieu, evenements, maintenant)
+        except Exception as erreur:
+            ratees.append(f"lieu {lieu['slug']} ({type(erreur).__name__}: {erreur})")
     urls = {lien_sur(i["ev"].get("image"), https_seulement=True) for w, m, _, _ in choix.values() for i in w + m}
+    urls |= {lien_sur(i["ev"].get("image"), https_seulement=True) for items in du_lieu.values() for i in items}
     urls.discard(None)
     valides = images_valides(sorted(urls), not a.sans_verification, maintenant)
     secours = charger_secours()
@@ -535,6 +698,22 @@ def main():
         comptes.setdefault(ville, 0)
     print(f"Photos : {len(valides)} sur {len(urls)} s'affichent, les autres sont remplacées par une photo de secours.")
     (dossier / "index.html").write_text(page_index(comptes, maintenant), encoding="utf-8")
+    pages_lieux = dossier / "lieu"
+    pages_lieux.mkdir(exist_ok=True)
+    for lieu in lieux:
+        if lieu["slug"] not in du_lieu:
+            continue
+        try:
+            contenu = page_lieu(lieu, du_lieu[lieu["slug"]], secours, valides, maintenant)
+            (pages_lieux / f"{lieu['slug']}.html").write_text(contenu, encoding="utf-8")
+        except Exception as erreur:
+            ratees.append(f"lieu {lieu['slug']} ({type(erreur).__name__}: {erreur})")
+    if lieux:      # un lieu qui n'a plus d'adresse courte n'a plus de page (sauf si places.json est illisible)
+        for vieille in pages_lieux.glob("*.html"):
+            if vieille.stem not in {l["slug"] for l in lieux}:
+                vieille.unlink()
+    if du_lieu:
+        print("Pages lieux :", ", ".join(f"{s} {len(i)}" for s, i in du_lieu.items()))
     print("Pages sorties :", ", ".join(f"{VILLES[v][0]} {n}" for v, n in comptes.items()))
     if ratees:
         print("Pages non refaites :", "; ".join(ratees), file=sys.stderr)
