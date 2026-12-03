@@ -19,7 +19,7 @@ n'est jamais remplacée. Une photo Google refusée à la main : fr/lieux_revue.j
 La clé vient du secret GitHub GOOGLE_PLACES_KEY (jamais écrite, jamais affichée). Sans clé : on applique seulement ce
 qui est déjà trouvé (c'est ce que fait lieux_fr.py sur le Mac).
 """
-import json, math, os, re, sys, threading, time, urllib.error, urllib.request
+import hashlib, json, math, os, re, sys, threading, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -48,7 +48,7 @@ APPELS_PAR_SECONDE = 4               # 240 par minute : loin du quota par minute
 FENETRES_BELGES = [(h * 60 + 20, h * 60 + 110) for h in (4, 10, 16, 22)]     # de h:20 à h+1:50, en minutes UTC
 RELIRE_JOURS = {"ok": 30, "sans_photo": 30, "introuvable": 90, "pas_sur": 90}
 # qui reçoit sa photo en premier : activités entre potes, musées et salles, bars, puis restos
-RANG = {"museum": 1, "sight": 1, "theatre": 1, "cinema": 1, "concert": 1,
+RANG = {"salle": 1.5, "museum": 1, "sight": 1, "theatre": 1, "cinema": 1, "concert": 1,
         "bar": 2, "pub": 2, "club": 2, "brewery": 2, "karaoke": 2, "wine_bar": 2, "brunch": 3, "restaurant": 4}
 
 
@@ -58,6 +58,76 @@ class Panne(Exception):
 
 class Refus(Exception):
     """Google refuse CETTE demande (HTTP 400 : nom bizarre…) : on saute le lieu."""
+
+
+# Salles des événements sans affiche (2/12/2026) : la même recherche gratuite, avec le nom de la salle et la position de
+# l'événement. Jamais un point de rendez-vous (randonnées RandoDate, « Parking de… », « Départ… ») ni une adresse de rue.
+SALLE_NON = re.compile(r"^\s*(parking|rdv\b|rendez[- ]vous|d[ée]part|devant\b|centre[- ]ville|en ligne|lieu (à|a) (pr[ée]ciser|d[ée]finir)|"
+                       r"divers|plusieurs|sur place|commune\b|village\b|ville\b)", re.I)
+
+
+def cle_salle(nom, lat, lon):
+    base = f"{re.sub(r'[^a-z0-9]+', '', be._plain(nom))}|{round(float(lat), 3)}|{round(float(lon), 3)}"
+    return "salle-" + hashlib.sha1(base.encode()).hexdigest()[:16]
+
+
+MAX_SALLES = 2_500                   # par passage : une source piégée (mille salles inventées) n'affame jamais les bars et restos
+
+
+_noms_villes = None
+
+
+def noms_villes():
+    """Les noms des villes ouvertes, « à plat » : une « salle » qui porte le nom d'une ville n'est pas une salle (deuxième avis
+    du 3/12 : sans nom de lieu, les sources mettent la commune, et Google renverrait la mairie ou un commerce)."""
+    global _noms_villes
+    if _noms_villes is None:
+        _noms_villes = {be._plain(v.get("nom") or "") for v in lire(VILLES_FILE, {}).get("villes", []) if isinstance(v, dict)} - {""}
+    return _noms_villes
+
+
+def salle_valable(e):
+    """Un événement dont on peut chercher la salle : sans affiche à lui, une vraie salle nommée (pas le nom de sa ville)."""
+    v = (e.get("venue") or "").strip() if isinstance(e.get("venue"), str) else ""
+    img = e.get("image")
+    if img and not (e.get("image_lieu") and est_google(img)):
+        return False
+    plat = be._plain(v)
+    ville = be._plain(e.get("city")) if isinstance(e.get("city"), str) else ""
+    return (bool(v) and "RandoDate" not in str(e.get("source") or "") and not be.VENUE_RUE.match(v)
+            and not SALLE_NON.match(v) and bool(be.distinctive_tokens(v)) and plat != ville and plat not in noms_villes())
+
+
+def salles():
+    """Les salles des événements sans affiche (villes et départements) : {clé: lieu à chercher}."""
+    out = {}
+    for f in sorted((FR / "villes").glob("*/events.json")) + sorted((FR / "departements").glob("*/events.json")):
+        for e in (lire(f, {}) or {}).get("events") or []:
+            try:
+                if isinstance(e, dict) and salle_valable(e):
+                    k = cle_salle(e["venue"], e["lat"], e["lon"])
+                    out.setdefault(k, {"id": k, "name": e["venue"].strip()[:120], "lat": float(e["lat"]), "lon": float(e["lon"]),
+                                       "city": e.get("city") if isinstance(e.get("city"), str) else "", "kind": "salle"})
+            except (TypeError, ValueError, KeyError):
+                continue
+    return out
+
+
+def photo_salle(e, cache, refus):
+    """Pour robot_fr.py : la photo Google déjà trouvée de la salle d'un événement sans affiche → (adresse, crédit) ou None."""
+    try:
+        if not salle_valable(e):
+            return None
+        k = cle_salle(e["venue"], e["lat"], e["lon"])
+    except (TypeError, ValueError, KeyError):
+        return None
+    v = cache.get(k)
+    if not v or v.get("statut") != "ok" or v.get("nom") != e["venue"].strip()[:120] or k in refus:
+        return None
+    ref = v.get("ref")
+    if not (isinstance(ref, str) and re.fullmatch(r"places/[\w-]+/photos/[\w-]+", ref)):
+        return None
+    return f"{proxy()}?ref={ref}", v.get("credit") or "Google Maps"
 
 
 def proxy():
@@ -306,8 +376,14 @@ def main():
                     continue
                 vus.add(pid)
                 lot.append((RANG.get(p.get("kind"), 0), i, p, v["nom"]))
+        n_lieux = len(lot)
+        for k, sa in salles().items():            # les salles des événements sans affiche, entre les musées et les bars
+            if len(lot) - n_lieux >= MAX_SALLES:
+                break
+            if k not in refus and a_relire(cache.get(k), sa["name"], aujourd_hui):
+                lot.append((RANG["salle"], len(villes), sa, sa["city"] or "France"))
         lot.sort(key=lambda x: (x[0], x[1]))
-        print(f"{len(lot)} lieux à chercher sur Google (appels gratuits)", flush=True)
+        print(f"{len(lot)} lieux à chercher sur Google (appels gratuits), dont {len(lot) - n_lieux} salles d'événements", flush=True)
         arret = threading.Event()
         verrou = threading.Lock()
 

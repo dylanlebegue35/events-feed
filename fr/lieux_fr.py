@@ -121,24 +121,49 @@ def villes(choix=()):
     return [v for v in vs if not choix or v["slug"] in choix]
 
 
+def _demande(url, req):
+    # un serveur injoignable ne doit pas faire attendre 11 minutes (1/12 : deux serveurs ne répondaient pas)
+    r = subprocess.run(["curl", "-s", "--connect-timeout", "20", "--max-time", "620", "-A", blv.UA,
+                        "-H", "Accept: application/json", "--data-urlencode", "data=[out:json][timeout:600];" + req, url],
+                       capture_output=True)
+    try:
+        return json.loads(r.stdout)
+    except Exception:
+        raise RuntimeError(f"réponse illisible ({r.stdout[:100]!r})")
+
+
+# requête témoin : des restos autour de Notre-Dame de Paris, cherchés dans la carte de France ; un serveur qui n'en
+# trouve aucun n'a pas cette carte (piège belge du 25/11), et ses réponses vides ne valent rien
+SONDE = AREA + 'node(area.fr)(around:500,48.8530,2.3499)["amenity"="restaurant"];out ids 3;'
+_carte_ok = {}
+
+
+def a_la_carte(url):
+    if url not in _carte_ok:
+        try:
+            _carte_ok[url] = bool(_demande(url, SONDE).get("elements"))
+        except Exception:
+            return False          # pas de réponse : on ne sait pas (on redemandera la prochaine fois)
+    return _carte_ok[url]
+
+
 def overpass(requete, nom):
     """Réponse d'Overpass ; le serveur français d'abord (les serveurs allemands étaient saturés le 1/12).
-    Une réponse vide n'est crue que si tous les serveurs disent la même chose (piège belge du 25/11)."""
-    q = "[out:json][timeout:600];" + requete
+    Une réponse vide n'est crue que si tous les serveurs disent la même chose (piège belge du 25/11 : un serveur à qui
+    il manque la carte du pays répond « 0 lieu » sans erreur), ou si le serveur qui la donne a prouvé qu'il a la carte de
+    France (requête témoin). 3/12 : trois serveurs sur quatre saturés ou éteints, et les petites villes sans bar ni
+    monument dans OSM restaient sans aucun lieu."""
+    vide = lambda d: "elements" in d and not d["elements"] and not d.get("remark")
     vides, last = 0, None
     for url in OVERPASS:
         try:
-            # un serveur injoignable ne doit pas faire attendre 11 minutes (1/12 : deux serveurs ne répondaient pas)
-            r = subprocess.run(["curl", "-s", "--connect-timeout", "20", "--max-time", "620", "-A", blv.UA,
-                                "-H", "Accept: application/json", "--data-urlencode", "data=" + q, url], capture_output=True)
-            try:
-                d = json.loads(r.stdout)
-            except Exception:
-                raise RuntimeError(f"réponse illisible ({r.stdout[:100]!r})")
+            d = _demande(url, requete)
             if d.get("elements") and not d.get("remark"):
                 return d["elements"]
-            if "elements" in d and not d["elements"] and not d.get("remark"):
+            if vide(d):
                 vides += 1
+                if "(area.fr)" in requete and a_la_carte(url):
+                    return []
             last = d.get("remark") or "réponse vide"
         except Exception as ex:
             last = ex
@@ -627,7 +652,10 @@ def main(choix=()):
         verdicts = dict(zip(a_verifier, pool.map(robot_fr.verifier_image, a_verifier)))
     robot_fr.ecrire_json(robot_fr.CACHE_IMAGES, robot_fr._cache_images, indent=0, trie=True)
     for x in lieux.values():
-        if x.get("image") and not verdicts.get(x["image"], {}).get("ok"):
+        v = verdicts.get(x["image"], {}) if x.get("image") else {}
+        # une photo qui ne répond pas pour un moment (Wikimedia qui freine, 3/12) n'est pas perdue : relue, elle reste ;
+        # pas encore relue, elle passe par la planche comme les autres (une photo perdue ici ne revenait jamais)
+        if x.get("image") and not v.get("ok") and not v.get("passager"):
             x["image"], x["image_credit"] = None, None
     print(f"Photos vérifiées : {sum(1 for v in verdicts.values() if v.get('ok'))} bonnes sur {len(verdicts)}", flush=True)
 
@@ -705,7 +733,12 @@ def main(choix=()):
             print(f"  ! ville refusée : {v['slug']!r}", file=sys.stderr)
             continue
         d.mkdir(parents=True, exist_ok=True)
-        (d / "places.json").write_text(txt, encoding="utf-8")
+        # un fichier dont seule la date change n'est pas réécrit (sinon chaque récolte touche toutes les villes et se
+        # heurte aux enregistrements des photos Google faits sur GitHub)
+        sans_date = lambda t: re.sub(r'^\{"generated":"[^"]*"', "", t, count=1)
+        ancien = (d / "places.json").read_text(encoding="utf-8") if (d / "places.json").exists() else None
+        if ancien is None or sans_date(ancien) != sans_date(txt):
+            (d / "places.json").write_text(txt, encoding="utf-8")
         par_type = {}
         for p in ok:
             par_type[p["kind"]] = par_type.get(p["kind"], 0) + 1

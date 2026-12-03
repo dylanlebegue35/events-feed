@@ -946,6 +946,11 @@ def verifier_image(url):
     code, body, total = _entete(url)
     if code not in ("200", "206") or not body:
         v = {"ok": False, "raison": f"HTTP {code}", "jour": aujourd_hui}
+        # 3/12 : un refus passager (trop de demandes, serveur en panne, délai dépassé) n'est pas gardé en mémoire ; sinon
+        # Wikimedia, qui freine un moment, retirait pour 3 jours des photos bonnes et déjà relues
+        if code in ("429", "000", "") or str(code).startswith("5"):
+            v["passager"] = True
+            return v
     else:
         ok, d = be.image_valable(body, total)
         v = {"ok": True, "w": d[1], "h": d[2], "jour": aujourd_hui} if ok else {"ok": False, "raison": d, "jour": aujourd_hui}
@@ -1052,7 +1057,77 @@ def photos_des_lieux(evenements, lieux):
                 e["image_credit"] = f"Photo : {p['name']}" + (f" · {credit}" if credit else "")
                 n += 1
                 break
+    # sinon la photo Google de sa salle, trouvée par fr/photos_google_fr.py avec des appels gratuits (2/12/2026)
+    try:
+        import photos_google_fr as pg
+        cache_g, refus_g = pg.lire_cache(), pg.refusees()
+    except Exception as ex:                                   # le cache illisible ne bloque jamais les événements
+        print(f"  ! photos des salles : {type(ex).__name__}", file=sys.stderr)
+        return n
+    for e in evenements:
+        if e.get("image"):
+            continue
+        r = pg.photo_salle(e, cache_g, refus_g)
+        if r:
+            e["image"], e["image_lieu"] = r[0], True
+            e["image_credit"] = f"Photo : {e['venue'].strip()} · {r[1]}"
+            n += 1
     return n
+
+
+# ============================================================ titres en majuscules (3/12/2026)
+# 6 083 titres sur 32 805 étaient tout en majuscules (Ticketmaster, offices de tourisme) : « MON MARI EST ENCEINTE »,
+# « MARCHÉ DE NOËL ». On les écrit comme un titre : une majuscule à chaque mot, sauf les petits mots (« Marché de Noël »),
+# en gardant les sigles (DJ, NTM, PV, VIP…), les chiffres romains et les mots avec des chiffres (UB40, 2026).
+PETITS_MOTS = {"de", "du", "des", "la", "le", "les", "et", "à", "au", "aux", "en", "sur", "sous", "par", "pour", "avec", "un", "une",
+               "ou", "a", "of", "the", "and", "in", "on", "at", "for", "to", "van", "der", "den", "het", "y", "e", "con", "del"}
+SIGLES = {"VIP", "DJ", "DJS", "MC", "AC/DC", "IAM", "NTM", "PNL", "SCH", "BD", "USA", "UK", "FC", "CD", "TV", "OK", "ABBA", "ACDC", "UB40",
+          "RnB", "LGBT", "LGBTQ", "LGBTQIA", "SNCF", "RATP", "OM", "PSG", "OL", "LOSC", "NBA", "NFL", "UFC", "WWE", "BTS", "SDM", "JSX", "TNT",
+          "AI", "IA", "ASMR", "XXL", "XL", "BBQ", "CE1", "CE2", "CM1", "CM2", "CP", "EP", "LP", "UEFA", "FIFA", "MMA", "RAP", "R&B"}
+ABREGES = {"ST", "STE", "MR", "MME", "MLLE", "DR", "CIE", "MM", "BD"}        # « ST-PIERRE » → « St-Pierre »
+ELISIONS = re.compile(r"^(l|d|j|n|s|c|m|t|qu|jusqu|lorsqu|puisqu)(['’])(.+)$", re.I)
+
+
+def en_majuscules(t):
+    lettres = [c for c in t if c.isalpha()]
+    return len(lettres) >= 4 and sum(c.isupper() for c in lettres) / len(lettres) > 0.8
+
+
+def casse_douce(t):
+    """« LYNDA LEMAY & JEAN-FELIX LALANNE » → « Lynda Lemay & Jean-Felix Lalanne » ; « MARCHÉ DE NOËL » → « Marché de Noël »."""
+    morceaux = re.split(r"([\s\-/+&:;,.!?()\[\]«»\"“”…–—|]+)", t)      # l'apostrophe reste dans le mot (« L’ESCLAVAGE »)
+    sortie, debut = [], True
+    for m in morceaux:
+        if not m or not any(c.isalnum() for c in m):
+            sortie.append(m)
+            if re.search(r"[:–—|(\[«“‘!?\"]|\s-\s", m):
+                debut = True                                  # après « : », « – », « ( » : une majuscule
+            continue
+        tete = re.match(r"^[‘’'`]*", m).group(0)                  # guillemets simples collés au mot : « ‘PV »
+        queue = re.search(r"[‘’'`]*$", m[len(tete):]).group(0)
+        m = m[len(tete):len(m) - len(queue)] if queue else m[len(tete):]
+        haut = m.upper()
+        if not m:
+            sortie.append(tete + queue)
+            continue
+        if any(c.isdigit() for c in m) or haut in SIGLES or re.fullmatch(r"[IVX]{2,6}", haut) or (
+                haut not in ABREGES and len(m) <= 4 and m.isalpha() and not re.search(r"[AEIOUYÀÂÄÉÈÊËÎÏÔÖÙÛÜŸ]", haut)):
+            sortie.append(tete + m + queue)
+        else:
+            bas = m.lower()
+            el = ELISIONS.match(bas)
+            if el:
+                pre = el.group(1) + el.group(2)
+                suite = el.group(3) if el.group(1) in ("qu", "jusqu", "lorsqu", "puisqu") else el.group(3)[:1].upper() + el.group(3)[1:]
+                mot = (pre.capitalize() if debut else pre) + suite
+            elif not debut and bas in PETITS_MOTS:
+                mot = bas
+            else:
+                mot = bas[:1].upper() + bas[1:]
+            sortie.append(tete + mot + queue)
+        debut = False
+    t = "".join(sortie)
+    return re.sub(r"(?i)\bac/dc\b", "AC/DC", re.sub(r"(?i)\br&b\b", "R&B", t))
 
 
 # ============================================================ dernier contrôle (comme _safe_place pour les lieux)
@@ -1081,6 +1156,8 @@ def propre(e):
     for f, n in (("title", 200), ("venue", 120), ("city", 60), ("summary", 600), ("hours", 120), ("image_credit", 160)):
         if e.get(f) is not None:
             e[f] = texte(e[f], n) or None
+    if e.get("title") and en_majuscules(e["title"]):
+        e["title"] = casse_douce(e["title"])
     large = lambda t: unicodedata.normalize("NFKC", t or "")          # « ｈｔｔｐｓ » pleine largeur = « https »
     if LIEN_OU_NUMERO.search(large(e["title"])) or LIEN_NU.search(large(e["title"])) or CONTACT.search(large(e["title"])):
         return None                  # « Gagnez un iPhone : appelez le 06… » : pas un événement, une arnaque
