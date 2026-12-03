@@ -1,7 +1,6 @@
 {
 "_aide": "Cache de build_events.py (photos des événements) : adresses en échec (réessayées après 3 jours), grandes versions trouvées sur les pages (relues après 7 jours), dernier jour d'utilisation de chaque copie posters/ext-… (effacée après 21 jours sans événement). Peut être vidé sans risque.",
 "attente": {
-"https://botanique.be/sites/default/files/styles/event_overview/public/2026-03/Imperial%20Triumphant-%20Alex%20Krauss%20-%20Goldstar%202.jpg?itok=m2AzAJme": "2026-12-03",
 "https://botanique.be/sites/default/files/styles/event_overview/public/2026-07/av_03260-1_copie_2_0.jpg?itok=t0m6K2zA": "2026-12-02",
 "https://botanique.be/sites/default/files/styles/event_overview/public/2026-08/STR10YRS_Website_1468x1110px%20%281%29.jpg?itok=o_ZgrN9J": "2026-11-30",
 "https://botanique.be/sites/default/files/styles/event_overview/public/2026-08/STR10YRS_Website_1468x1110px%20%281%29_0.jpg?itok=Vt3reKBj": "2026-11-30"
@@ -407,6 +406,10 @@
 "raison": "trop petite (414×310)",
 "t": "2026-12-03"
 },
+"https://www.trixonline.be/media/cache/default_date_list_item/uploads/media/default/16a3/d7/7cecc019c12751081dfcec52a490f0e8d138aaf2.webp": {
+"raison": "trop petite (414×310)",
+"t": "2026-12-03"
+},
 "https://www.trixonline.be/media/cache/default_date_list_item/uploads/media/default/1858/14/85a78a0c7f56ca3ebe1f8be7e2d6487a024daf9e.webp": {
 "raison": "trop petite (414×310)",
 "t": "2026-12-03"
@@ -445,7 +448,7 @@
 },
 "https://www.trixonline.be/media/cache/default_date_list_item/uploads/media/default/9a95/d4/1f21e3164b782c68ca5d8ffb5efafa153d63b50f.webp": {
 "raison": "trop petite (414×310)",
-"t": "2026-11-30"
+"t": "2026-12-03"
 },
 "https://www.trixonline.be/media/cache/default_date_list_item/uploads/media/default/a183/f7/98a2b609123d3c3309eed8150a882511e456018b.webp": {
 "raison": "trop petite (414×310)",
@@ -1167,6 +1170,13 @@
 "logo": [],
 "t": "2026-11-30"
 },
+"https://www.trixonline.be/nl/event/a-tribute-to-the-kids-releaseshow|7cecc019c12751081dfcec52a490f0e8d138aaf2": {
+"images": [
+"https://www.trixonline.be/media/cache/default_event_detail/uploads/media/default/16a3/d7/7cecc019c12751081dfcec52a490f0e8d138aaf2.webp"
+],
+"logo": [],
+"t": "2026-12-03"
+},
 "https://www.trixonline.be/nl/event/a-tribute-to-the-kids-releaseshow|98a2b609123d3c3309eed8150a882511e456018b": {
 "images": [
 "https://www.trixonline.be/media/cache/default_event_detail/uploads/media/default/a183/f7/98a2b609123d3c3309eed8150a882511e456018b.webp"
@@ -1481,6 +1491,7 @@
 "ext-3ab9c860e82450124b6d.webp": "2026-11-30",
 "ext-3abd97165631736fbddc.jpg": "2026-12-03",
 "ext-3b70312cccc27b60c63d.jpg": "2026-12-03",
+"ext-3c394319571db21dd278.jpg": "2026-12-03",
 "ext-3c4013629e2222cdb962.jpg": "2026-12-03",
 "ext-3cdbeeacdb33ef674092.jpg": "2026-12-03",
 "ext-3cec0e99ea9cc99c8f28.jpg": "2026-12-03",
@@ -1702,6 +1713,7 @@
 "ext-7b911c713fbc3a5f936c.jpg": "2026-11-30",
 "ext-7be6414003f997e58244.jpg": "2026-11-30",
 "ext-7c2468e0cad329c6f363.jpg": "2026-12-02",
+"ext-7c921053ded650897205.jpg": "2026-12-03",
 "ext-7c95fbe828906f6f6e3d.jpg": "2026-12-03",
 "ext-7cb17838391b1f1ac346.jpg": "2026-12-03",
 "ext-7ccb96978027b966f6ae.jpg": "2026-12-03",
@@ -1758,6 +1770,7 @@
 "ext-8b748566f5ef9783210e.jpg": "2026-12-03",
 "ext-8b9555bed1b955b530e8.jpg": "2026-12-03",
 "ext-8bed6704d06ec07b3579.jpg": "2026-12-03",
+"ext-8bf277b8b5e122fddff4.webp": "2026-12-03",
 "ext-8c40a4498c8f8e6f15b9.jpg": "2026-12-03",
 "ext-8c82985ac88a1064c6a6.jpg": "2026-12-03",
 "ext-8ca0b0bd6421d6090a82.jpg": "2026-12-03",
@@ -1849,7 +1862,7 @@
 "ext-a6cdcefbf597ee71adf2.webp": "2026-12-03",
 "ext-a746f0db2ebd4c79a58c.jpg": "2026-12-03",
 "ext-a79b73f849ecb9ddff25.jpg": "2026-11-30",
-"ext-a7ea66cf6113fe681d99.jpg": "2026-12-02",
+"ext-a7ea66cf6113fe681d99.jpg": "2026-12-03",
 "ext-a7fd910ad7c2876f4ea8.jpg": "2026-12-01",
 "ext-a8018fc76227b6ca9392.jpg": "2026-12-03",
 "ext-a80e7e7026c3f21f1fa6.jpg": "2026-12-03",
@@ -1958,6 +1971,7 @@
 "ext-c93dd82c43888e85765d.jpg": "2026-12-03",
 "ext-c9782e75d5ac85eb3d9b.jpg": "2026-12-03",
 "ext-ca921d00387181f2c1bd.jpg": "2026-12-03",
+"ext-cb43c57f7ff9e4cf80a0.jpg": "2026-12-03",
 "ext-cb939d1d69d1be1170f6.jpg": "2026-12-03",
 "ext-cbd1b87730693d1f5fa2.jpg": "2026-12-03",
 "ext-cc1ebdbf1944bd6cebd4.jpg": "2026-12-03",
@@ -2080,7 +2094,7 @@
 "ext-f70918fe743c681585fd.jpg": "2026-12-03",
 "ext-f767c62ef3508cd66b43.jpg": "2026-12-03",
 "ext-f82eedf22f05cc569bad.jpg": "2026-12-03",
-"ext-f845480a8d46fdb8af4b.webp": "2026-12-02",
+"ext-f845480a8d46fdb8af4b.webp": "2026-12-03",
 "ext-f859c83ee686d2ccdc86.jpg": "2026-12-03",
 "ext-f862137dbcb8631da041.jpg": "2026-12-03",
 "ext-f893a9d45df2a9d9e492.jpg": "2026-12-03",
