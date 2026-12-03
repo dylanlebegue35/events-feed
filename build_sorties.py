@@ -540,8 +540,9 @@ def est_chez(lieu, ev):
 
 
 def evenements_du_lieu(lieu, evenements, maintenant):
-    """Les prochains événements du lieu, du plus proche au plus lointain. Deux fiches qui commencent à la même minute
-    (le site du lieu et Facebook) = un seul événement : on garde celle qui porte le nom du lieu."""
+    """Les prochains événements du lieu, du plus proche au plus lointain. Une fiche trouvée seulement par l'adresse
+    (Facebook) qui commence à la même minute qu'une fiche au nom du lieu est un doublon : on la retire. Une fiche au nom
+    du lieu n'est jamais retirée pour une autre (un faux événement ne peut pas faire disparaître une vraie soirée)."""
     limite = maintenant + timedelta(days=JOURS_LIEU)
     trouves = []
     for brut in evenements:
@@ -563,9 +564,16 @@ def evenements_du_lieu(lieu, evenements, maintenant):
         except Exception as erreur:      # une fiche bizarre ne doit jamais empêcher la page
             print("Fiche ignorée :", type(erreur).__name__, file=sys.stderr)
     trouves.sort(key=lambda x: (x[0]["debut"], not x[1], x[0]["ev"]["title"]))
+
+    def moment(item):
+        return item["debut"].replace(second=0, microsecond=0) if item["heure_connue"] \
+            else (item["debut"].date(), item["ev"]["title"].lower())
+    nommes = {moment(item) for item, nomme in trouves if nomme}
     vus, garde = set(), []
-    for item, _ in trouves:
-        cle = item["debut"].replace(second=0, microsecond=0) if item["heure_connue"] else (item["debut"].date(), item["ev"]["title"].lower())
+    for item, nomme in trouves:
+        if not nomme and moment(item) in nommes:
+            continue
+        cle = (moment(item), item["ev"]["title"].lower()) if nomme else moment(item)
         if cle in vus:
             continue
         vus.add(cle)
@@ -708,10 +716,8 @@ def main():
             (pages_lieux / f"{lieu['slug']}.html").write_text(contenu, encoding="utf-8")
         except Exception as erreur:
             ratees.append(f"lieu {lieu['slug']} ({type(erreur).__name__}: {erreur})")
-    if lieux:      # un lieu qui n'a plus d'adresse courte n'a plus de page (sauf si places.json est illisible)
-        for vieille in pages_lieux.glob("*.html"):
-            if vieille.stem not in {l["slug"] for l in lieux}:
-                vieille.unlink()
+    # jamais d'effacement automatique : un QR code imprimé ne doit pas tomber sur « introuvable » à cause d'un
+    # passage raté du robot. Pour retirer la page d'un lieu, effacer sorties/lieu/<slug>.html à la main.
     if du_lieu:
         print("Pages lieux :", ", ".join(f"{s} {len(i)}" for s, i in du_lieu.items()))
     print("Pages sorties :", ", ".join(f"{VILLES[v][0]} {n}" for v, n in comptes.items()))
