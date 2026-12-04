@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T11:32:39",
+  "generated": "2026-12-04T23:47:43",
   "events": [
     {
       "id": "web-visithuy-l-invention-cach-e-2026-05-25",
@@ -12,9 +12,9 @@
       "start": "2026-05-25T10:00:00",
       "end": "2026-12-31T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-huy-quai-de-namur.jpg",
-      "page_url": "https://www.visithuy.be/evenements/evenements",
-      "url": "https://www.visithuy.be/evenements/evenements",
-      "summary": "Événement proposé du 25/05/2026 au 31/12/2026.",
+      "page_url": null,
+      "url": "https://www.visithuy.be",
+      "summary": "L'invention cachée, du 25/05/2026 au 31/12/2026.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -47,21 +47,23 @@
     {
       "id": "web-recyclart-bruxelles-reports-stadpluraal-the-non-ableist-city-2026-07-01",
       "title": "Reports: STADPLURAAL – The Non-Ableist City",
-      "category": "culture",
+      "category": "expo",
       "venue": "Recyclart",
       "city": "Bruxelles",
       "lat": 50.8475126,
       "lon": 4.328181,
       "start": "2026-07-01T10:00:00",
       "end": "2026-12-31T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-eff59b7c2b8e5c45c23e.png",
-      "page_url": "https://recyclart.be/fr/agenda/reports-stadpluraal-the-non-ableist-city",
-      "url": "https://recyclart.be/fr/agenda/reports-stadpluraal-the-non-ableist-city",
-      "summary": "Reports: STADPLURAAL – The Non-Ableist CityThis report series brings together the discussions from STADPLURAAL 2026, Recyclart’s multidisciplinary exchange format on the right to the city and collecti…",
+      "image": null,
+      "page_url": null,
+      "url": "https://www.recyclart.be",
+      "summary": "Exposition « Reports: STADPLURAAL – The Non-Ableist City », visible du 1er juillet au 31 décembre 2026.",
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "découverte"
+      ],
       "source": "Recyclart (Bruxelles)"
     },
     {
@@ -176,10 +178,10 @@
       "id": "web-recyclart-bruxelles-expo-bar-resto-rue-de-manchester-13-by-melissa-fauve-anzalon",
       "title": "Expo Bar Resto | Rue de Manchester 13 by Melissa Fauve Anzalone",
       "category": "expo",
-      "venue": "Rue de Manchester 13",
+      "venue": "Recyclart",
       "city": "Bruxelles",
-      "lat": 50.847573,
-      "lon": 4.3286366,
+      "lat": 50.8475126,
+      "lon": 4.328181,
       "start": "2026-11-04T10:00:00",
       "end": "2026-12-18T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b0395f2806e352e0d34f.jpg",
@@ -190,7 +192,8 @@
       "free": null,
       "audience": [],
       "tags": [
-        "découverte"
+        "découverte",
+        "gourmand"
       ],
       "source": "Recyclart (Bruxelles)"
     },
@@ -220,7 +223,7 @@
     {
       "id": "web-ville-de-huy-maison-du-p-re-no-l-des-associations-2026-11-20",
       "title": "Maison du Père Noël des Associations",
-      "category": "family",
+      "category": "fair",
       "venue": "Huy",
       "city": "Huy",
       "lat": 50.5180856,
@@ -230,12 +233,10 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5e45f10c7e2a674d1b5a.jpg",
       "page_url": "https://www.huy.be/agenda/maison-du-pere-noel-des-associations?u=aa2686cdb0184105a2e2a3f19f00854a",
       "url": "https://www.huy.be/agenda/maison-du-pere-noel-des-associations?u=aa2686cdb0184105a2e2a3f19f00854a",
-      "summary": "La Maison du Père Noël des Associations accueille le public du 20 novembre au 27 décembre.",
+      "summary": "La Maison du Père Noël des Associations accueille le public à Huy du 20 novembre au 27 décembre.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "family"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Ville de Huy"
     },
@@ -252,7 +253,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-eae3feedcde0b4b61f9e.jpg",
       "page_url": "https://www.huy.be/agenda/plaisirs-de-noel-tout-le-programme-du-20-nov-au-3?u=f2b2d635d82e426f8d69da3318713c32",
       "url": "https://www.huy.be/agenda/plaisirs-de-noel-tout-le-programme-du-20-nov-au-3?u=f2b2d635d82e426f8d69da3318713c32",
-      "summary": "Programme des Plaisirs de Noël à Huy, du 20 novembre au 3 janvier.",
+      "summary": "Tout le programme des Plaisirs de Noël à Huy, du 20 novembre au 3 janvier.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -881,48 +882,6 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "tm-Z698xZG2Z1kj-F977",
-      "title": "Jiro Taniguchi",
-      "category": "fair",
-      "venue": "Fondation Folon",
-      "city": "La Hulpe",
-      "lat": 50.7305,
-      "lon": 4.44987,
-      "start": "2026-12-04T00:00:00",
-      "end": "2027-02-14T00:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1ce5cae2227819c7345b.jpg",
-      "url": "https://www.ticketmaster.be/event/jiro-taniguchi-tickets/721217104",
-      "summary": "",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/jiro-taniguchi-tickets/721217104",
-      "address": "Drève de la ramée 4, 1310 La Hulpe"
-    },
-    {
-      "id": "tm-Z698xZG2Z16vPpveuO",
-      "title": "Marc Chagall",
-      "category": "fair",
-      "venue": "CAP - Musée des Beaux-Arts",
-      "city": "Mons",
-      "lat": 50.45576,
-      "lon": 3.95232,
-      "start": "2026-12-04T00:00:00",
-      "end": "2027-01-24T00:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6559bcb3c80d163f8b61.jpg",
-      "url": "https://www.ticketmaster.be/event/marc-chagall-matieres-tickets/1956042360",
-      "summary": "Original and unclassifiable, Marc Chagall's work (1887--1985) draws on a wealth of references, shaped by his cultural roots and by the experiences that marked his long career as a painter, between Russia, France and the United States. In each of these places, the artist proved deeply receptive to cr",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/marc-chagall-matieres-tickets/1956042360",
-      "address": "Rue Neuve 8, 7000 Mons"
-    },
-    {
       "id": "fbx-883742051408754",
       "title": "SCHEMATHERAPIE DE COUPLE",
       "category": "concert",
@@ -1296,35 +1255,10 @@
       "summary": "Concert de Bizkit Park et Stoneberized à l'OM.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/ccfd085614044578ac649ba024a3678b/"
-    },
-    {
-      "id": "fbx-2155608578328151",
-      "title": "Concert Michel chante Sardou",
-      "category": "concert",
-      "venue": "Collégiale de Huy",
-      "city": "Huy",
-      "lat": 50.519,
-      "lon": 5.23828,
-      "start": "2026-12-04T20:00:00",
-      "end": "2026-12-04T23:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-2155608578328151.jpg",
-      "page_url": "https://www.facebook.com/events/2155608578328151/",
-      "url": "https://sales.resevents.be/event/56911/michel-chante-sardou",
-      "summary": "Michel Curvers, avec cinq musiciens, trois choristes et un quatuor à cordes, revisite les grandes chansons de Michel Sardou. Pendant près de deux heures, le public retrouve les refrains et chante avec le groupe.",
-      "price_from": 30.0,
-      "free": false,
-      "audience": [],
-      "tags": [],
-      "source": "Facebook (extension)",
-      "time_known": true,
-      "tickets": "https://sales.resevents.be/event/56911/michel-chante-sardou",
-      "price_max": 36.0
     },
     {
       "id": "fbx-878820601957315",
@@ -1350,55 +1284,13 @@
       "address": "Rue de la Motte 38, 4500"
     },
     {
-      "id": "web-ville-de-huy-march-de-no-l-de-la-maison-de-l-enfant-2026-12-04",
-      "title": "Marché de Noël de la Maison de l'Enfant",
-      "category": "fair",
-      "venue": "Huy",
-      "city": "Huy",
-      "lat": 50.5180856,
-      "lon": 5.2408138,
-      "start": "2026-12-04T10:00:00",
-      "end": "2026-12-04T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5b16b6254ff8fbe5be84.jpg",
-      "page_url": "https://www.huy.be/agenda/marche-de-noel-de-la-maison-de-lenfant?u=642d5f362d6d43228df74bfa9e866b93",
-      "url": "https://www.huy.be/agenda/marche-de-noel-de-la-maison-de-lenfant?u=642d5f362d6d43228df74bfa9e866b93",
-      "summary": "Marché de Noël organisé par la Maison de l'Enfant le 4 décembre.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ville de Huy"
-    },
-    {
-      "id": "web-ville-de-huy-trio-orchestrio-concert-la-bougie-maison-du-p-re-no-l-2026-12-04",
-      "title": "Trio Orchestrio - Concert à la bougie - Maison du Père Noël",
-      "category": "concert",
-      "venue": "Maison du Père Noël",
-      "city": "Huy",
-      "lat": 50.5030983,
-      "lon": 5.1730226,
-      "start": "2026-12-04T10:00:00",
-      "end": "2026-12-04T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a90b495323d5f7fecb4b.jpg",
-      "page_url": "https://www.huy.be/agenda/trio-orchestrio-concert-a-la-bougie-maison-du-pere?u=d4eeab5b044f41a89ad7fbaa93600018",
-      "url": "https://www.huy.be/agenda/trio-orchestrio-concert-a-la-bougie-maison-du-pere?u=d4eeab5b044f41a89ad7fbaa93600018",
-      "summary": "Concert à la bougie du Trio Orchestrio à la Maison du Père Noël le 4 décembre.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "romantique"
-      ],
-      "source": "Ville de Huy"
-    },
-    {
       "id": "web-fuse-bruxelles-fuse-presents-aerea-live-bailey-ibbs-papa-nugs-2026-12-04",
       "title": "Fuse presents: AEREA (live), Bailey Ibbs & Papa Nugs",
       "category": "party",
-      "venue": "Fuse (Room 01)",
+      "venue": "Fuse",
       "city": "Bruxelles",
-      "lat": 50.8467372,
-      "lon": 4.352493,
+      "lat": 50.8353591,
+      "lon": 4.3447628,
       "start": "2026-12-04T10:00:00",
       "end": "2026-12-04T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2d966389142929a7f17c.jpg",
@@ -1435,117 +1327,10 @@
       "audience": [
         "young"
       ],
-      "tags": [],
-      "source": "Recyclart (Bruxelles)"
-    },
-    {
-      "id": "web-ancienne-belgique-bruxelles-slift-gros-coeur-2026-12-04",
-      "title": "SLIFT + GROS COEUR",
-      "category": "concert",
-      "venue": "Ancienne Belgique",
-      "city": "Bruxelles",
-      "lat": 50.8470454,
-      "lon": 4.3492674,
-      "start": "2026-12-04T19:00:00",
-      "end": "2026-12-04T19:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-aec3d50348c84c796346.jpg",
-      "page_url": "https://www.abconcerts.be/fr/agenda/slift/a10Qw00000EvtULIAZ",
-      "url": "https://www.abconcerts.be/fr/agenda/slift/a10Qw00000EvtULIAZ",
-      "summary": "Le trio toulousain SLIFT présente sur scène son nouvel album Fantasia, à paraître en juin 2026 chez Subpop, lors de son unique date belge à l'AB. Le groupe Gros Coeur assure la première partie.",
-      "price_from": 1.25,
-      "free": false,
-      "audience": [
-        "young"
+      "tags": [
+        "soirée"
       ],
-      "tags": [],
-      "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Brussel",
-      "time_known": true
-    },
-    {
-      "id": "web-trix-anvers-jet-van-der-steen-2026-12-04",
-      "title": "Jet van der Steen",
-      "category": "concert",
-      "venue": "Trix",
-      "city": "Anvers",
-      "lat": 51.2195776,
-      "lon": 4.4483726,
-      "start": "2026-12-04T19:30:00",
-      "end": "2026-12-04T19:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0ad9a0eb8c1204d6a0ce.webp",
-      "page_url": "https://www.trixonline.be/nl/event/jet-van-der-steen-1",
-      "url": "https://www.trixonline.be/nl/event/jet-van-der-steen-1",
-      "summary": "Jet van der Steen présente sa pop éclectique aux influences électroniques, avec des titres comme « Dans Op Het Mes » et « Ik Bouw Een Huis ». Le concert au Trix d'Anvers débute par CHIMMI, puis Jet van der Steen monte sur scène vers 21:00.",
-      "price_from": 3.1,
-      "free": false,
-      "audience": [],
-      "tags": [],
-      "source": "Trix (Anvers)",
-      "time_known": true
-    },
-    {
-      "id": "web-trix-anvers-aghogho-2026-12-04",
-      "title": "Aghogho",
-      "category": "concert",
-      "venue": "Trix",
-      "city": "Anvers",
-      "lat": 51.2195776,
-      "lon": 4.4483726,
-      "start": "2026-12-04T19:30:00",
-      "end": "2026-12-04T19:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fad47d5292f941ac89bb.webp",
-      "page_url": "https://www.trixonline.be/nl/event/aghogho",
-      "url": "https://www.trixonline.be/nl/event/aghogho",
-      "summary": "Warme vocals, diepe baslijnen en onweerstaanbare funky ritmes. Met die elementen creëert zangeres en bassiste Aghogho een blend van soul, funk en afrobeat. Groot nieuws: ze stelt haar haar gloednieuwe EP voor!",
-      "price_from": 1.8,
-      "free": false,
-      "audience": [],
-      "tags": [],
-      "source": "Trix (Anvers)",
-      "time_known": true
-    },
-    {
-      "id": "web-trix-anvers-plastik-plastik-2026-12-04",
-      "title": "plastik/plastik",
-      "category": "concert",
-      "venue": "Trix",
-      "city": "Anvers",
-      "lat": 51.2195776,
-      "lon": 4.4483726,
-      "start": "2026-12-04T20:30:00",
-      "end": "2026-12-04T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0132eb8006c09fc41682.webp",
-      "page_url": "https://www.trixonline.be/nl/event/plastik-plastik",
-      "url": "https://www.trixonline.be/nl/event/plastik-plastik",
-      "summary": "Le groupe plastik/plastik joue au Trix à Anvers un concert de no wave bruyante et déstabilisante, dans la lignée de Sonic Youth, Squid et Dry Cleaning. Le billet à 3,50 € comprend une boisson pendant la soirée.",
-      "price_from": 3.5,
-      "free": false,
-      "audience": [],
-      "tags": [],
-      "source": "Trix (Anvers)",
-      "time_known": true
-    },
-    {
-      "id": "web-het-depot-louvain-bimdek-2026-12-04",
-      "title": "BIMDEK",
-      "category": "theatre",
-      "venue": "Het Depot",
-      "city": "Louvain",
-      "lat": 50.881515,
-      "lon": 4.7137996,
-      "start": "2026-12-04T20:00:00",
-      "end": "2026-12-04T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-cc8e764fe3a92d8e549c.jpg",
-      "page_url": "https://www.hetdepot.be/concert/2026/bimdek",
-      "url": "https://apps.ticketmatic.com/widgets/hetdepot/flow/newwebskin?event=379545650251&l=nl#!/addtickets",
-      "summary": "Hugo Matthysen, Ronny Mosuse et Aram Van Ballaert présentent BIMDEK, la suite de leur tournée HURORAM!. Le spectacle mêle des chansons du répertoire de Hugo, des nouveautés et un lied dans la langue d'origine du mot Bimdek, entre anecdotes absurdes et humour.",
-      "price_from": 6.4,
-      "free": false,
-      "audience": [],
-      "tags": [],
-      "source": "Het Depot (Louvain)",
-      "time_known": true,
-      "tickets": "https://apps.ticketmatic.com/widgets/hetdepot/flow/newwebskin?event=379545650251&l=nl#!/addtickets"
+      "source": "Recyclart (Bruxelles)"
     },
     {
       "id": "fbx-2933201943689303",
@@ -1839,6 +1624,26 @@
       "address": "Rue de Sirieu 28, 7062 Soignies"
     },
     {
+      "id": "fbx-1678360220508727",
+      "title": "Marché de Noël de la maison de l’enfant",
+      "category": "fair",
+      "venue": "Rue de La Paix, 3 4500 Tihange, Huy, Belgique",
+      "city": "Huy",
+      "lat": 50.5030983,
+      "lon": 5.1730226,
+      "start": "2026-12-04T16:00:00",
+      "end": "2026-12-04T19:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1678360220508727.jpg",
+      "page_url": "https://www.facebook.com/events/1678360220508727/",
+      "url": "https://www.facebook.com/events/1678360220508727/",
+      "summary": "Marché à Huy, Rue de La Paix, 3 4500 Tihange, Huy, Belgique, le vendredi 4 décembre à 16 h. Toutes les infos sur la page Facebook de l'événement.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Facebook (extension)"
+    },
+    {
       "id": "fbx-1516401803643697",
       "title": "6e Marché de Noël de l'ITL",
       "category": "fair",
@@ -1949,30 +1754,6 @@
       "tags": [],
       "source": "Facebook (extension)",
       "time_known": true
-    },
-    {
-      "id": "tm-Z698xZG2Z1kjU_3ZN",
-      "title": "Studio 100 Singalong",
-      "category": "concert",
-      "venue": "AFAS Dome - Mastercard Lounge",
-      "city": "Merksem (Antwerpen)",
-      "lat": 51.23024,
-      "lon": 4.44176,
-      "start": "2026-12-04T17:30:00",
-      "end": "2026-12-05T17:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-afas-dome-1.jpg",
-      "url": "https://www.ticketmaster.be/event/studio-100-singalong-%7C-beat-premium-comfort-experience-tickets/736652023",
-      "summary": "Make your visit to the AFAS Dome a unique experience as a Mastercard cardholder with the be•at Premium Comfort Experience in the Mastercard Lounge. What can you expect? • Separate entrance to the Mastercard Lounge starting 60 minutes before the AFAS Dome doors open. • An exclusive space with comfort",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/studio-100-singalong-%7C-beat-premium-comfort-experience-tickets/736652023",
-      "address": "Schijnpoortweg 119, 2170 Merksem (Antwerpen)",
-      "time_known": true,
-      "image_credit": "AFAS Dome · Andries Schotte, CC BY 4.0",
-      "image_lieu": true
     },
     {
       "id": "fbx-1502317977846566",
@@ -2329,28 +2110,6 @@
       ],
       "tags": [],
       "source": "Botanique (Bruxelles)"
-    },
-    {
-      "id": "tm-Z698xZG2Z16vOVadfJ",
-      "title": "beabadoobee: The Powerlines Tour",
-      "category": "concert",
-      "venue": "Vorst Nationaal/Forest National",
-      "city": "Forest (Brussels)",
-      "lat": 50.80999,
-      "lon": 4.32601,
-      "start": "2026-12-04T18:30:00",
-      "end": "2026-12-04T18:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5aaa51b48faedc43db58.jpg",
-      "url": "https://www.ticketmaster.be/event/beabadoobee-the-powerlines-tour-tickets/1834243526",
-      "summary": "The complete timing can be found a few days before the concert on www.forest-national.be.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/beabadoobee-the-powerlines-tour-tickets/1834243526",
-      "address": "Avenue Victor Rousseau 208, 1190 Forest (Brussels)",
-      "time_known": true
     },
     {
       "id": "fbx-1794847468612837",
@@ -2885,6 +2644,29 @@
       "address": "Rue de l'Étang 3, 1315 Incourt"
     },
     {
+      "id": "fbx-2155608578328151",
+      "title": "Concert Michel chante Sardou",
+      "category": "concert",
+      "venue": "Collégiale de Huy",
+      "city": "Huy",
+      "lat": 50.519,
+      "lon": 5.23828,
+      "start": "2026-12-04T20:00:00",
+      "end": "2026-12-04T23:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-2155608578328151.jpg",
+      "page_url": "https://www.facebook.com/events/2155608578328151/",
+      "url": "https://sales.resevents.be/event/56911/michel-chante-sardou",
+      "summary": "Michel Curvers, avec cinq musiciens, trois choristes et un quatuor à cordes, revisite les grandes chansons de Michel Sardou. Pendant près de deux heures, le public retrouve les refrains et chante avec le groupe.",
+      "price_from": 30.0,
+      "free": false,
+      "audience": [],
+      "tags": [],
+      "source": "Facebook (extension)",
+      "time_known": true,
+      "tickets": "https://sales.resevents.be/event/56911/michel-chante-sardou",
+      "price_max": 36.0
+    },
+    {
       "id": "fbx-2320996085398996",
       "title": "Corrida de Spa 2026",
       "category": "sport",
@@ -3214,27 +2996,6 @@
       "address": "Rue Léopold 6, 5500 Dinant"
     },
     {
-      "id": "web-le-forum-li-ge-nino-arial-pas-comme-eux-2026-12-04",
-      "title": "NINO ARIAL : PAS COMME EUX",
-      "category": "theatre",
-      "venue": "Le Forum",
-      "city": "Liège",
-      "lat": 50.64077,
-      "lon": 5.57031,
-      "start": "2026-12-04T20:00:00",
-      "end": "2026-12-04T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-374321d835da8d42dd1d.jpg",
-      "page_url": "https://www.leforum.be/spectacle_202612042000.html",
-      "url": "https://www.leforum.be/spectacle_202612042000.html",
-      "summary": "Spectacle de Nino Arial intitulé « Pas comme eux », présenté par Kiss Kiss Prod en accord avec Juicy Production au Forum de Liège, le 4 décembre 2026 à 20h. La page ne décrit pas le contenu du spectacle.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Le Forum (Liège)",
-      "time_known": true
-    },
-    {
       "id": "web-village-de-no-l-li-ge-disco-fever-on-ice-2026-12-04",
       "title": "Disco Fever On Ice",
       "category": "party",
@@ -3250,9 +3011,7 @@
       "summary": "Soirée sur la patinoire rouge de la Place Cathédrale, avec une playlist qui fait danser directement sur la glace. L'événement a lieu de 20h à 23h.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [
         "soirée"
       ],
@@ -3261,138 +3020,6 @@
       "time_known": true,
       "image_credit": "Village de Noël de Liège · chris friese, CC BY 2.0",
       "image_lieu": true
-    },
-    {
-      "id": "tm-Z698xZG2Z1kpb0S74",
-      "title": "Mostly Autumn (uk)",
-      "category": "concert",
-      "venue": "Spirit of 66",
-      "city": "Verviers",
-      "lat": 50.59353,
-      "lon": 5.86109,
-      "start": "2026-12-04T20:00:00",
-      "end": "2026-12-04T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-584fb2dadcebf461c1c7.jpg",
-      "url": "https://www.ticketmaster.be/event/mostly-autumn-uk--tickets/598933115",
-      "summary": "",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/mostly-autumn-uk--tickets/598933115",
-      "address": "Place du Martyr, 16, 4800 Verviers",
-      "time_known": true
-    },
-    {
-      "id": "tm-Z698xZG2Z16v84_VP3",
-      "title": "Arnout Van den Bossche \"Coach\"",
-      "category": "theatre",
-      "venue": "Trixxo Theater Hasselt",
-      "city": "Hasselt",
-      "lat": 50.93311,
-      "lon": 5.36207,
-      "start": "2026-12-04T20:00:00",
-      "end": "2026-12-04T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d66d7d16c4fe00b4b2da.jpg",
-      "url": "https://www.ticketmaster.be/event/arnout-van-den-bossche-coach-tickets/1415674952",
-      "summary": "The complete timing can be found a few days before the concert on www.trixxo-theater.be.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/arnout-van-den-bossche-coach-tickets/1415674952",
-      "address": "Trichterheideweg, 3500 Hasselt",
-      "time_known": true
-    },
-    {
-      "id": "tm-Z698xZG2Z1kjVZIq3",
-      "title": "Jeanne d'Arc by the Glen Lambrecht Ballet",
-      "category": "theatre",
-      "venue": "Cirque Royal - Koninklijk Circus",
-      "city": "Brussels",
-      "lat": 50.84906,
-      "lon": 4.36565,
-      "start": "2026-12-04T20:00:00",
-      "end": "2026-12-04T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-da5c433c7ce2692010c8.jpg",
-      "url": "https://www.ticketmaster.be/event/jeanne-darc-by-the-glen-lambrecht-ballet-tickets/734028752",
-      "summary": "The new production \"Jeanne d'Arc\" will set the stage ablaze from next autumn. One woman, one flame, a legend reborn in a World Premiere. The iconic figure of French history, Jeanne d'Arc, inspires a powerful new contemporary choreographic creation. In this world premiere performed by the Glen Lambre",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/jeanne-darc-by-the-glen-lambrecht-ballet-tickets/734028752",
-      "address": "R de l'Enseignement-Onderrichtsstraat 81, 1000 Brussels",
-      "time_known": true
-    },
-    {
-      "id": "tm-Z698xZG2Z1koobPkv",
-      "title": "TWAS THE NIGHT BEFORE BY CIRQUE DU SOLEIL",
-      "category": "theatre",
-      "venue": "Stadsschouwburg Antwerpen",
-      "city": "Antwerp",
-      "lat": 51.21579,
-      "lon": 4.40989,
-      "start": "2026-12-04T20:00:00",
-      "end": "2026-12-06T14:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-bd00d8899bbfc9b247f2.jpg",
-      "url": "https://www.ticketmaster.be/event/twas-the-night-before-by-cirque-du-soleil-tickets/451625181",
-      "summary": "This show is in English. ----- From Sinterklaas to Santa Claus 'Twas the Night Before... is inspired by the classic 19th-century poem 'A Visit from Saint Nicholas' by Clement Clarke Moore, first published in 1823. This poem played a key role in shaping the modern image of Santa Claus: a jolly, rathe",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/twas-the-night-before-by-cirque-du-soleil-tickets/451625181",
-      "address": "Theaterplein 1, 2000 Antwerp",
-      "time_known": true
-    },
-    {
-      "id": "tm-Z698xZG2Z16vf0FYQK",
-      "title": "Yannick Noben \"Eindejaarsconference 2026\"",
-      "category": "theatre",
-      "venue": "Capitole Gent",
-      "city": "Ghent",
-      "lat": 51.04811,
-      "lon": 3.73222,
-      "start": "2026-12-04T20:00:00",
-      "end": "2026-12-04T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6ae44f6665f0b03e6e8d.jpg",
-      "url": "https://www.ticketmaster.be/event/yannick-noben-eindejaarsconference-2026-tickets/1524230693",
-      "summary": "Yannick Noben ging in razendtempo van dé comedyrevelatie van de afgelopen jaren naar een vaste waarde in de Vlaamse comedywereld. Deze sappige, imposante en warme Limburger groeide uit tot een nationaal fenomeen. Jaar na jaar verovert hij niet alleen de zalen, maar ook de harten van zijn publiek. Oo",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/yannick-noben-eindejaarsconference-2026-tickets/1524230693",
-      "address": "Graaf van Vlaanderenplein 5, 9000 Ghent",
-      "time_known": true
-    },
-    {
-      "id": "tm-Z698xZG2Z16vqOk9Qa",
-      "title": "Laurent Gerra \"Se met à table !\"",
-      "category": "theatre",
-      "venue": "Théâtre Royal",
-      "city": "Mons",
-      "lat": 50.45429,
-      "lon": 3.95193,
-      "start": "2026-12-04T20:00:00",
-      "end": "2026-12-04T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f4d04eb9bec3e77d8f83.jpg",
-      "url": "https://www.ticketmaster.be/event/laurent-gerra-se-met-a-table--tickets/1760197689",
-      "summary": "Laurent Gerra revient au Théâtre Royal de Mons avec son spectacle, encore plus piquant et savoureux que jamais. Quand Laurent Gerra passe à table, on sait d'avance que tout sera mitonné aux petits oignons. Une revue décapante où politiques, chanteurs, personnalités de la télévision et du cinéma pass",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/laurent-gerra-se-met-a-table--tickets/1760197689",
-      "address": "Grand Place, 7000 Mons",
-      "time_known": true
     },
     {
       "id": "fbx-1113655601377317",
@@ -3576,6 +3203,48 @@
       "time_known": true,
       "end_known": true,
       "image_credit": "Y-mode Gilly"
+    },
+    {
+      "id": "tm-Z698xZG2Z1kFbxdx3",
+      "title": "Jiro Taniguchi",
+      "category": "fair",
+      "venue": "Fondation Folon",
+      "city": "La Hulpe",
+      "lat": 50.7305,
+      "lon": 4.44987,
+      "start": "2026-12-05T00:00:00",
+      "end": "2027-02-14T00:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1ce5cae2227819c7345b.jpg",
+      "url": "https://www.ticketmaster.be/event/jiro-taniguchi-tickets/218883892",
+      "summary": "",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/jiro-taniguchi-tickets/218883892",
+      "address": "Drève de la ramée 4, 1310 La Hulpe"
+    },
+    {
+      "id": "tm-Z698xZG2Z16v1dqvut",
+      "title": "Marc Chagall",
+      "category": "fair",
+      "venue": "CAP - Musée des Beaux-Arts",
+      "city": "Mons",
+      "lat": 50.45576,
+      "lon": 3.95232,
+      "start": "2026-12-05T00:00:00",
+      "end": "2027-01-26T00:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6559bcb3c80d163f8b61.jpg",
+      "url": "https://www.ticketmaster.be/event/marc-chagall-matieres-tickets/1283741369",
+      "summary": "Original and unclassifiable, Marc Chagall's work (1887--1985) draws on a wealth of references, shaped by his cultural roots and by the experiences that marked his long career as a painter, between Russia, France and the United States. In each of these places, the artist proved deeply receptive to cr",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/marc-chagall-matieres-tickets/1283741369",
+      "address": "Rue Neuve 8, 7000 Mons"
     },
     {
       "id": "fbx-1768510664575177",
@@ -4309,7 +3978,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-4719b8c85395a75f3f8b.jpg",
       "page_url": null,
       "url": "https://shop.paylogic.com/ca347b24a44843b0aafdd72869800c3e",
-      "summary": "Concert de Pierre de Maere et Edgar André à l'OM, affiche sold out.",
+      "summary": "Concert de Pierre de Maere + Edgar André à l'OM, complet (sold out).",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -4344,10 +4013,10 @@
       "id": "web-fuse-bruxelles-fuse-presents-bcco-w-nastia-fenim0re-klaps-2026-12-05",
       "title": "Fuse presents: BCCO w/ Nastia, FENIM0RE & Klaps",
       "category": "party",
-      "venue": "Fuse (Room 01)",
+      "venue": "Fuse",
       "city": "Bruxelles",
-      "lat": 50.8467372,
-      "lon": 4.352493,
+      "lat": 50.8353591,
+      "lon": 4.3447628,
       "start": "2026-12-05T10:00:00",
       "end": "2026-12-05T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6a012b3d970904051bcf.jpg",
@@ -4390,28 +4059,27 @@
       "time_known": true
     },
     {
-      "id": "web-ancienne-belgique-bruxelles-gurriers-enola-gay-mixed-waste-2026-12-05",
-      "title": "Gurriers + Enola Gay, Mixed Waste",
+      "id": "web-ancienne-belgique-bruxelles-gurriers-2026-12-05",
+      "title": "Gurriers",
       "category": "concert",
       "venue": "Ancienne Belgique",
       "city": "Bruxelles",
       "lat": 50.8470454,
       "lon": 4.3492674,
-      "start": "2026-12-05T18:30:00",
-      "end": "2026-12-05T18:30:00",
+      "start": "2026-12-05T10:00:00",
+      "end": "2026-12-05T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-4f77d49b2e9ab62fad9e.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/gurriers/a10Qw00000FA6czIAD",
       "url": "https://www.abconcerts.be/fr/agenda/gurriers/a10Qw00000FA6czIAD",
-      "summary": "Concert du groupe Gurriers, qui présente son deuxième album « Nobody's Coming To Save You », avec les premières parties Enola Gay et Mixed Waste. Le concert a lieu à l'AB Grande salle, à Bruxelles.",
-      "price_from": 25.0,
-      "free": false,
+      "summary": "Sortie de leur deuxième album « Nobody's Coming To Save You ».",
+      "price_from": null,
+      "free": null,
       "audience": [
         "young"
       ],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Brussel",
-      "time_known": true
+      "address": "AB Anspachlaan 110 1000 Brussel"
     },
     {
       "id": "web-ancienne-belgique-bruxelles-ab-x-vk-bilal-2026-12-05",
@@ -4426,12 +4094,10 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9518a8c30b6cab69fbd3.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/ab-x-vk-bilal/a10Qw00000IGYcrIAH",
       "url": "https://www.abconcerts.be/fr/agenda/ab-x-vk-bilal/a10Qw00000IGYcrIAH",
-      "summary": "Celebrating 25 Years of iconic debut album '1st Born Second'",
+      "summary": "Celebrating 25 Years of iconic debut album '1st Born Second'.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
       "address": "VK Concerts 1080 Sint-Jans-Molenbeek"
@@ -4452,9 +4118,7 @@
       "summary": "Félicette présente son premier album « Rope Cord Twine Thread String », un folk expérimental aux ambiances éthérées mêlant pop et art rock. En première partie, From 2, collectif indie-folk de cinq voix, présente ses mélodies.",
       "price_from": 1.25,
       "free": false,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
       "address": "AB Anspachlaan 110 1000 Brussel"
@@ -4661,6 +4325,28 @@
       "time_known": true,
       "image_credit": "Village de Noël de Liège · Sally V, CC BY-SA 4.0",
       "image_lieu": true
+    },
+    {
+      "id": "tm-Z698xZG2Z1kGVj8-w",
+      "title": "TWAS THE NIGHT BEFORE BY CIRQUE DU SOLEIL",
+      "category": "theatre",
+      "venue": "Stadsschouwburg Antwerpen",
+      "city": "Antwerp",
+      "lat": 51.21579,
+      "lon": 4.40989,
+      "start": "2026-12-05T13:00:00",
+      "end": "2026-12-06T14:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-bd00d8899bbfc9b247f2.jpg",
+      "url": "https://www.ticketmaster.be/event/twas-the-night-before-by-cirque-du-soleil-tickets/334710872",
+      "summary": "This show is in English. ----- From Sinterklaas to Santa Claus 'Twas the Night Before... is inspired by the classic 19th-century poem 'A Visit from Saint Nicholas' by Clement Clarke Moore, first published in 1823. This poem played a key role in shaping the modern image of Santa Claus: a jolly, rathe",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/twas-the-night-before-by-cirque-du-soleil-tickets/334710872",
+      "address": "Theaterplein 1, 2000 Antwerp",
+      "time_known": true
     },
     {
       "id": "fbx-1551776953724345",
@@ -5493,6 +5179,30 @@
       "image_credit": "Markus Felix, CC BY-SA 3.0, Wikimedia Commons"
     },
     {
+      "id": "tm-Z698xZG2Z1kC809A7",
+      "title": "Studio 100 Singalong",
+      "category": "concert",
+      "venue": "AFAS Dome - Mastercard Lounge",
+      "city": "Merksem (Antwerpen)",
+      "lat": 51.23024,
+      "lon": 4.44176,
+      "start": "2026-12-05T17:30:00",
+      "end": "2026-12-05T17:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-afas-dome-1.jpg",
+      "url": "https://www.ticketmaster.be/event/studio-100-singalong-%7C-beat-premium-comfort-experience-tickets/390917144",
+      "summary": "Make your visit to the AFAS Dome a unique experience as a Mastercard cardholder with the be•at Premium Comfort Experience in the Mastercard Lounge. What can you expect? • Separate entrance to the Mastercard Lounge starting 60 minutes before the AFAS Dome doors open. • An exclusive space with comfort",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/studio-100-singalong-%7C-beat-premium-comfort-experience-tickets/390917144",
+      "address": "Schijnpoortweg 119, 2170 Merksem (Antwerpen)",
+      "time_known": true,
+      "image_credit": "AFAS Dome · Andries Schotte, CC BY 4.0",
+      "image_lieu": true
+    },
+    {
       "id": "fbx-1637686321470503",
       "title": "Finale de l'Envol des Cités 2026",
       "category": "culture",
@@ -6171,9 +5881,7 @@
       "summary": "Soirée « Génération 2000 dans la place » sur la Place Cathédrale, avec une playlist spéciale années 2000. L'événement se déroule de 20h à 23h.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [
         "soirée"
       ],
@@ -7059,32 +6767,32 @@
       "summary": "Concert de Babyshambles et Spike Fuck à l'OM.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/958d9e731f8d4a93b5a34a16cea9ecc6"
     },
     {
-      "id": "web-ville-de-huy-bourse-aux-v-tements-de-f-te-maison-du-p-re-no-l-2026-12-06",
-      "title": "Bourse aux vêtements de fête - Maison du Père Noël",
+      "id": "fbx-1660625629102565",
+      "title": "Bourse aux vêtements de fête",
       "category": "flea",
-      "venue": "Maison du Père Noël",
+      "venue": "Espace Saint-Mengold",
       "city": "Huy",
-      "lat": 50.5030983,
-      "lon": 5.1730226,
-      "start": "2026-12-06T10:00:00",
-      "end": "2026-12-06T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-660d3a73093cf144b2af.jpg",
-      "page_url": "https://www.huy.be/agenda/bourse-aux-vetements-de-fete-maison-du-pere-noel?u=964b2cc9db6f4dbbbd35325aad123250",
-      "url": "https://www.huy.be/agenda/bourse-aux-vetements-de-fete-maison-du-pere-noel?u=964b2cc9db6f4dbbbd35325aad123250",
-      "summary": "Bourse aux vêtements de fête à la Maison du Père Noël le 6 décembre.",
+      "lat": 50.518105,
+      "lon": 5.241844,
+      "start": "2026-12-06T14:00:00",
+      "end": "2026-12-06T18:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1660625629102565.jpg",
+      "page_url": "https://www.facebook.com/events/1660625629102565/",
+      "url": "https://www.facebook.com/events/1660625629102565/",
+      "summary": "Brocante à Huy, Espace Saint-Mengold, le dimanche 6 décembre à 14 h. Toutes les infos sur la page Facebook de l'événement.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Ville de Huy"
+      "source": "Facebook (extension)",
+      "time_known": true,
+      "end_known": true
     },
     {
       "id": "web-grand-curtius-li-ge-cr-amus-e-des-diablotins-paillettes-en-pr-sence-de-saint-nic",
@@ -7151,11 +6859,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7322a279fd1f884ddf9f.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/brunch-listening-session-susobrino-personally-presents-his-new-album/a10Qu00000ZfMZvIAN",
       "url": "https://www.abconcerts.be/fr/agenda/brunch-listening-session-susobrino-personally-presents-his-new-album/a10Qu00000ZfMZvIAN",
-      "summary": "Pré-écoute exclusive du nouvel album du « roi de la cumbia » bruxellois",
+      "summary": "Pré-écoute exclusive du nouvel album du « roi de la cumbia » bruxellois.",
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "gourmand"
+      ],
       "source": "Ancienne Belgique (Bruxelles)",
       "address": "AB Steenstraat 11 1000 Brussel"
     },
@@ -7163,7 +6873,7 @@
       "id": "web-ancienne-belgique-bruxelles-resonate-curated-by-nixie-day-2-in-pilar-2026-12-06",
       "title": "Resonate curated by NiXiE - DAY 2 in Pilar",
       "category": "concert",
-      "venue": "PILAR",
+      "venue": "Pilar",
       "city": "Bruxelles",
       "lat": 50.8234164,
       "lon": 4.3980478,
@@ -7172,7 +6882,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c632b6fdbccc1e42b349.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/resonate-curated-by-nixie-day-2-in-pilar/a10Qw00000SweOLIAZ",
       "url": "https://www.abconcerts.be/fr/agenda/resonate-curated-by-nixie-day-2-in-pilar/a10Qw00000SweOLIAZ",
-      "summary": "Un voyage sensoriel de deux jours aux confins de la trance, du bien-être et de l'ambient",
+      "summary": "Un voyage sensoriel de deux jours aux confins de la trance, du bien-être et de l'ambient.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -7195,7 +6905,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6ea3ac7d1742eedb93d1.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/trixie-whitley/a10Qw00000F5xEwIAJ",
       "url": "https://www.abconcerts.be/fr/agenda/trixie-whitley/a10Qw00000F5xEwIAJ",
-      "summary": "La grande dame du rock alternatif belge de retour à l'AB",
+      "summary": "La grande dame du rock alternatif belge de retour à l'AB.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -7239,10 +6949,10 @@
       "lon": 3.9570338,
       "start": "2026-12-06T10:00:00",
       "end": "2026-12-07T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-53c7afdbda0c63d32af8.webp",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-293741522c64428937dd.webp",
       "page_url": "https://www.surmars.be/agenda/2026-12/musique/la-saint-nicolas-sur-mars",
       "url": "https://shop.infinitix.be/SURMARSBE_INF/S/5BE0794F-E0B5-F124-9D53-F6C7ABCC75FC/?d=53036519-81FC-E95B-3287-BD1EA8D241AB",
-      "summary": "Les cowboys de l'espace débarquent en santiags à paillettes, chapeaux scintillants et chevaux indomptables, entre cactus imaginaires et refrains qui font danser.",
+      "summary": "Sortie en famille à Mons, Théâtre du Manège, le dimanche 6 décembre à 16 h. Toutes les infos sur la page Facebook de l'événement.",
       "price_from": 3.0,
       "free": false,
       "audience": [
@@ -7679,28 +7389,6 @@
       "address": "Hopmarkt 51, 9300 Aalst"
     },
     {
-      "id": "fbx-1660625629102565",
-      "title": "Bourse aux vêtements de fête",
-      "category": "flea",
-      "venue": "Espace Saint-Mengold",
-      "city": "Huy",
-      "lat": 50.518105,
-      "lon": 5.241844,
-      "start": "2026-12-06T14:00:00",
-      "end": "2026-12-06T18:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1660625629102565.jpg",
-      "page_url": "https://www.facebook.com/events/1660625629102565/",
-      "url": "https://www.facebook.com/events/1660625629102565/",
-      "summary": "Brocante à Huy, Espace Saint-Mengold, le dimanche 6 décembre à 14 h. Toutes les infos sur la page Facebook de l'événement.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Facebook (extension)",
-      "time_known": true,
-      "end_known": true
-    },
-    {
       "id": "fbx-1619825036363323",
       "title": "Drink de Noël 🎄",
       "category": "culture",
@@ -7985,9 +7673,7 @@
       "summary": "Le groupe de rock Nationale3 se produit sur le Podium du Village de Noël de Liège le 6 décembre 2026, de 15h à 16h. Ce concert fait partie de la programmation festive du marché de Noël.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true,
@@ -8342,9 +8028,7 @@
       "summary": "Le groupe de cover rock Music Break se produit sur le Podium du Village de Noël de Liège. Le concert est programmé de 19h à 20h le 6 décembre 2026.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true,
@@ -8634,7 +8318,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6b3f293b0e1149c17e6c.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/polyphia/a10Qw00000FJGJlIAP",
       "url": "https://www.abconcerts.be/fr/agenda/polyphia/a10Qw00000FJGJlIAP",
-      "summary": "BE NOT AFRAID World Tour",
+      "summary": "BE NOT AFRAID World Tour.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -8687,7 +8371,9 @@
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "découverte"
+      ],
       "source": "Mars – Mons arts de la scène",
       "time_known": true
     },
@@ -9021,7 +8707,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5b6a55bd2c9976d47939.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/blondshell/a10Qw00000E4RXrIAN",
       "url": "https://www.abconcerts.be/fr/agenda/blondshell/a10Qw00000E4RXrIAN",
-      "summary": "Un rock alternatif incisif qui reste en tête",
+      "summary": "Un rock alternatif incisif qui reste en tête.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -9030,6 +8716,29 @@
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
       "address": "AB Anspachlaan 110 1000 Bruxelles"
+    },
+    {
+      "id": "web-ancienne-belgique-bruxelles-ku-leuven-x-ab-talk-music-for-everyone-inclusion-in-",
+      "title": "KU Leuven x AB Talk: Music for everyone? Inclusion in the music sector",
+      "category": "talks",
+      "venue": "Ancienne Belgique",
+      "city": "Bruxelles",
+      "lat": 50.8470454,
+      "lon": 4.3492674,
+      "start": "2026-12-08T10:00:00",
+      "end": "2026-12-08T10:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f7a835629f1150bad371.jpg",
+      "page_url": "https://www.abconcerts.be/fr/agenda/ku-leuven-x-ab-talk-music-for-everyone-inclusion-in-the-music-sector/a10Qw00000JqiMzIAJ",
+      "url": "https://www.abconcerts.be/fr/agenda/ku-leuven-x-ab-talk-music-for-everyone-inclusion-in-the-music-sector/a10Qw00000JqiMzIAJ",
+      "summary": "Comment rendre le secteur de la musique plus inclusif pour les personnes neurodivergentes et personnes atteintes de handicaps invisibles ?",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "découverte"
+      ],
+      "source": "Ancienne Belgique (Bruxelles)",
+      "address": "AB Anspachlaan 110 1000 Brussel"
     },
     {
       "id": "web-het-depot-louvain-hiqpy-kram-2026-12-08",
@@ -9233,7 +8942,7 @@
       "free": null,
       "audience": [],
       "tags": [
-        "entre potes"
+        "soirée"
       ],
       "source": "Village de Noël (Liège)",
       "end_known": true,
@@ -9895,27 +9604,6 @@
       "tickets": "https://shop.paylogic.com/a1174aa8c6cc43fd9283a8722b3054b1"
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-les-mes-bossales-2026-12-09",
-      "title": "Les Âmes bossales",
-      "category": "cinema",
-      "venue": "Sauvenière",
-      "city": "Liège",
-      "lat": 50.6432641,
-      "lon": 5.5679468,
-      "start": "2026-12-09T20:00:00",
-      "end": "2026-12-09T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6f9d226de37e513e5f52.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3207/les-ames-bossales",
-      "url": "https://www.grignoux.be/fr/evenement/3207/les-ames-bossales",
-      "summary": "Projection unique du documentaire Les Âmes bossales, en présence du réalisateur François Perlier et de Ketly Astier, de Liège Aide Haïti. Le film suit des militants haïtiens qui luttent contre les inégalités et la corruption.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Les Grignoux – cinéma (Liège)",
-      "time_known": true
-    },
-    {
       "id": "web-les-grignoux-cin-ma-li-ge-marcinelle-le-56-minutes-2026-12-09",
       "title": "Marcinelle, le 56 minutes",
       "category": "cinema",
@@ -9929,6 +9617,27 @@
       "page_url": "https://www.grignoux.be/fr/evenement/3211/marcinelle-le-56-minutes",
       "url": "https://www.grignoux.be/fr/evenement/3211/marcinelle-le-56-minutes",
       "summary": "Projection unique du film « Marcinelle, le 56 minutes », mêlant films, images et sons sur l'émigration vers les charbonnages belges et la catastrophe de Marcinelle. Elle est précédée d'une présentation par Virginie Vandeputte (SONUMA) et Colette Ista (Bois du Cazier).",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Les Grignoux – cinéma (Liège)",
+      "time_known": true
+    },
+    {
+      "id": "web-les-grignoux-cin-ma-li-ge-les-mes-bossales-2026-12-09",
+      "title": "Les Âmes bossales",
+      "category": "cinema",
+      "venue": "Sauvenière",
+      "city": "Liège",
+      "lat": 50.6432641,
+      "lon": 5.5679468,
+      "start": "2026-12-09T20:00:00",
+      "end": "2026-12-09T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6f9d226de37e513e5f52.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3207/les-ames-bossales",
+      "url": "https://www.grignoux.be/fr/evenement/3207/les-ames-bossales",
+      "summary": "Projection unique du documentaire Les Âmes bossales, en présence du réalisateur François Perlier et de Ketly Astier, de Liège Aide Haïti. Le film suit des militants haïtiens qui luttent contre les inégalités et la corruption.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -9973,9 +9682,7 @@
       "summary": "Le quatuor amstellodamois Hiqpy, groupe indie rock aux guitares fuzzy et aux adlibs galvanisants, présente son premier album fraîchement sorti. La chanteuse Abir y évoque ses racines tunisiennes et la liberté occidentale.",
       "price_from": 4.1,
       "free": false,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Trix (Anvers)"
     },
@@ -10128,16 +9835,17 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1908662656958310.jpg",
       "page_url": "https://www.facebook.com/events/1908662656958310/",
       "url": "https://letry.odoo.com/event/atelier-vannerie-46/register",
-      "summary": "Atelier à Louvain-la-Neuve, rue du puits 37, 1341 Ottignies-Louvain-la-Neuve, Belgium, le mercredi 9 décembre à 14 h. Toutes les infos sur la page Facebook de l'événement.",
-      "price_from": null,
-      "free": null,
+      "summary": "Atelier d'initiation à la vannerie animé par Brins en Folie, où chacun réalise sa propre décoration de Noël en osier à partager en famille ou entre amis. Accessible à partir de 8 ans, les enfants devant être accompagnés d'un adulte.",
+      "price_from": 50.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)",
       "time_known": true,
       "end_known": true,
       "tickets": "https://letry.odoo.com/event/atelier-vannerie-46/register",
-      "address": "rue du puits 37, 1341 Ottignies-Louvain-la-Neuve"
+      "address": "rue du puits 37, 1341 Ottignies-Louvain-la-Neuve",
+      "price_max": 50.0
     },
     {
       "id": "tm-Z698xZG2Z1ku-oVQ7",
@@ -10148,7 +9856,7 @@
       "lat": 51.21579,
       "lon": 4.40989,
       "start": "2026-12-09T15:00:00",
-      "end": "2026-12-29T14:00:00",
+      "end": "2026-12-29T19:30:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-849eace539fba987a806.jpg",
       "url": "https://www.ticketmaster.be/event/oliver-twist-tickets/361474684",
       "summary": "The complete timing can be found a few days before the show on www.stadsschouwburg-antwerpen.be.",
@@ -10266,7 +9974,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-87d3f9cb1d49332bd303.jpg",
       "page_url": "https://www.surmars.be/agenda/2026-12/musique/concert-confidence",
       "url": "https://shop.infinitix.be/SURMARSBE_INF/S/C9BBEE86-A8EF-B256-687E-0D0780C47AD2/?d=620B374F-13EA-FC0E-82B9-F35F4470833F",
-      "summary": "Concert confidence programmé le mercredi 9 décembre à 18h00.",
+      "summary": "Concert confidence, programmé à 18h00.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -11146,36 +10854,15 @@
       "start": "2026-12-10T10:00:00",
       "end": "2026-12-10T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/choisie-leurs-regards-eurasie.webp",
-      "page_url": "https://www.visithuy.be/evenements/centre-culturel",
-      "url": "https://www.visithuy.be/evenements/centre-culturel",
-      "summary": "Événement de la catégorie « Exploration du Monde » au Centre Culturel de Huy, intitulé « Leurs regards, 25 000 km à travers l'Eurasie ». La page ne détaille pas le contenu : le titre évoque un voyage de 25 000 km à travers l'Eurasie vu à travers des regards.",
+      "page_url": null,
+      "url": "https://www.visithuy.be",
+      "summary": "Événement du Centre Culturel de Huy prévu le 10 décembre 2026, classé dans la catégorie « Exploration du Monde ». Son titre annonce un voyage de 25 000 km à travers l'Eurasie.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "VisitHuy",
       "image_credit": "Exploration du Monde"
-    },
-    {
-      "id": "web-les-grignoux-cin-ma-li-ge-tahiti-80-carla-biber-2026-12-10",
-      "title": "Tahiti 80 + Carla Biber",
-      "category": "concert",
-      "venue": "brasserie Sauvenière",
-      "city": "Liège",
-      "lat": 50.6434174,
-      "lon": 5.568815,
-      "start": "2026-12-10T20:30:00",
-      "end": "2026-12-10T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-50aa171d9475dc8bd8af.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3155/tahiti-80-carla-biber",
-      "url": "https://www.grignoux.be/fr/evenement/3155/tahiti-80-carla-biber",
-      "summary": "Le groupe rouennais Tahiti 80, référence de la pop indépendante depuis plus de vingt-cinq ans, présente un concert de pop mélodique et lumineuse. En première partie, la batteuse et chanteuse liégeoise Carla Biber propose une pop aux refrains entêtants.",
-      "price_from": 20.0,
-      "free": false,
-      "audience": [],
-      "tags": [],
-      "source": "Les Grignoux – cinéma (Liège)",
-      "time_known": true
     },
     {
       "id": "web-les-grignoux-cin-ma-li-ge-out-of-the-picture-2026-12-10",
@@ -11199,9 +10886,30 @@
       "time_known": true
     },
     {
+      "id": "web-les-grignoux-cin-ma-li-ge-tahiti-80-carla-biber-2026-12-10",
+      "title": "Tahiti 80 + Carla Biber",
+      "category": "concert",
+      "venue": "brasserie Sauvenière",
+      "city": "Liège",
+      "lat": 50.6434174,
+      "lon": 5.568815,
+      "start": "2026-12-10T20:30:00",
+      "end": "2026-12-10T20:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-50aa171d9475dc8bd8af.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3155/tahiti-80-carla-biber",
+      "url": "https://www.grignoux.be/fr/evenement/3155/tahiti-80-carla-biber",
+      "summary": "Le groupe rouennais Tahiti 80, référence de la pop indépendante depuis plus de vingt-cinq ans, présente un concert de pop mélodique et lumineuse. En première partie, la batteuse et chanteuse liégeoise Carla Biber propose une pop aux refrains entêtants.",
+      "price_from": 20.0,
+      "free": false,
+      "audience": [],
+      "tags": [],
+      "source": "Les Grignoux – cinéma (Liège)",
+      "time_known": true
+    },
+    {
       "id": "web-recyclart-bruxelles-carrosseries-2026-12-10",
       "title": "Carrosseries",
-      "category": "concert",
+      "category": "party",
       "venue": "Recyclart",
       "city": "Bruxelles",
       "lat": 50.8475126,
@@ -11217,7 +10925,9 @@
       "audience": [
         "young"
       ],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "Recyclart (Bruxelles)"
     },
     {
@@ -11262,8 +10972,8 @@
       "source": "Trix (Anvers)"
     },
     {
-      "id": "web-het-depot-louvain-rauw-open-stage-for-hiphop-creatives-2026-12-10",
-      "title": "RAUW! Open stage for hiphop creatives",
+      "id": "web-het-depot-louvain-rauw-2026-12-10",
+      "title": "RAUW!",
       "category": "concert",
       "venue": "Het Depot",
       "city": "Louvain",
@@ -11274,15 +10984,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-11c7693c36db88b9f47f.jpg",
       "page_url": "https://www.hetdepot.be/concert/2026/rauw-6",
       "url": "https://www.hetdepot.be/concert/2026/rauw-6",
-      "summary": "Scène ouverte pour les créatifs du hip-hop : de jeunes artistes présentent leur travail sur scène, entre beats, rimes et autres expressions hip-hop. Le concert a lieu dans la foyer du Depot à Louvain, organisé avec BURn Leuven.",
+      "summary": "Scène ouverte (open mic) réservée aux créatifs hip-hop : les jeunes talents présentent leur travail sur scène, avec beats, rimes et tout l'univers du hip-hop. L'entrée est gratuite et le concert a lieu dans le foyer du Depot.",
       "price_from": null,
       "free": true,
       "audience": [
         "young"
       ],
       "tags": [
-        "gratuit",
-        "créatif"
+        "gratuit"
       ],
       "source": "Het Depot (Louvain)"
     },
@@ -11764,7 +11473,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-87d3f9cb1d49332bd303.jpg",
       "page_url": "https://www.surmars.be/agenda/2026-12/musique/concert-confidence",
       "url": "https://shop.infinitix.be/SURMARSBE_INF/S/C9BBEE86-A8EF-B256-687E-0D0780C47AD2/?d=6005E31D-9012-6164-AE7F-1D762304D4DF",
-      "summary": "Concert confidence programmé le jeudi 10 décembre à 18h00.",
+      "summary": "Concert confidence, programmé à 18h00.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -11981,8 +11690,8 @@
       "address": "Rue Victor Gilmet,10, Namur"
     },
     {
-      "id": "web-village-de-no-l-li-ge-dj-oli-soquette-jeudredi-de-la-dalle-2-2026-12-10",
-      "title": "DJ Oli Soquette (Jeudredi de la Dalle #2)",
+      "id": "web-village-de-no-l-li-ge-jeudredi-de-la-dalle-2-dj-oli-soquette-2026-12-10",
+      "title": "Jeudredi de la Dalle #2 - DJ Oli Soquette",
       "category": "party",
       "venue": "Dalle St-Lambert",
       "city": "Liège",
@@ -11990,10 +11699,10 @@
       "lon": 5.5736112,
       "start": "2026-12-10T19:00:00",
       "end": "2026-12-10T23:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-3.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-4.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Set du DJ Oli Soquette sur la Dalle St-Lambert, dans le cadre de la soirée « Jeudredi de la Dalle » (2e édition). L'événement est programmé de 19h à 23h30.",
+      "summary": "Soirée DJ avec Oli Soquette sur la Dalle St-Lambert, intitulée « Jeudredi de la Dalle #2 ». Le programme se déroule de 19h à 23h30 au Village de Noël de Liège.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -12009,8 +11718,8 @@
       "image_lieu": true
     },
     {
-      "id": "web-village-de-no-l-li-ge-pascal-fumal-dj-2026-12-10",
-      "title": "Pascal Fumal (DJ)",
+      "id": "web-village-de-no-l-li-ge-pascal-fumal-2026-12-10",
+      "title": "Pascal Fumal",
       "category": "party",
       "venue": "Podium",
       "city": "Liège",
@@ -12018,10 +11727,10 @@
       "lon": 5.5736112,
       "start": "2026-12-10T19:00:00",
       "end": "2026-12-10T23:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-2.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-3.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Pascal Fumal, DJ, se produit sur le Podium du Village de Noël de Liège le 10 décembre 2026, de 19h à 23h. La page ne donne pas d'autre détail sur son set ni sur le tarif de l'entrée.",
+      "summary": "Pascal Fumal, DJ, se produit au Podium du Village de Noël de Liège le 10 décembre 2026. Le set est programmé de 19h à 23h.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -12323,7 +12032,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-917565824daf4dd06986.jpg",
       "page_url": "https://www.surmars.be/agenda/2026-12/theatre/lenveillee",
       "url": "https://shop.infinitix.be/SURMARSBE_INF/S/35CFFD70-788B-F1B1-C4F4-D7F16B08A38C/?d=93A26C29-3B01-0537-B48C-A66756B3B447",
-      "summary": "Spectacle de théâtre programmé le jeudi 10 décembre à 20h00.",
+      "summary": "Spectacle L'Enveillée, programmé le jeudi 10 décembre à 20h00.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -13242,13 +12951,15 @@
       "summary": "Didier Super et son groupe Discount proposent une soirée rock, provocante et autodérisoire au Reflektor, avec en première partie BOUM PATAT, projet électro fun métal d'Olivier Wittenberg. Le concert a lieu le 11 décembre 2026.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)"
     },
     {
-      "id": "web-ville-de-huy-parade-cyclable-lumineuse-2026-12-11",
-      "title": "Parade cyclable lumineuse",
+      "id": "web-visithuy-parade-hutoise-cyclable-et-lumineuse-2026-12-11",
+      "title": "Parade Hutoise Cyclable et Lumineuse",
       "category": "outdoor",
       "venue": "Huy",
       "city": "Huy",
@@ -13258,24 +12969,42 @@
       "end": "2026-12-11T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a532ccc3cfdb937d9574.jpg",
       "page_url": "https://www.huy.be/agenda/parade-cyclable-lumineuse?u=ae37d6dea84944e2b216863c9a64a7d6",
-      "url": "https://www.huy.be/agenda/parade-cyclable-lumineuse?u=ae37d6dea84944e2b216863c9a64a7d6",
-      "summary": "Parade cyclable lumineuse à Huy le 11 décembre.",
+      "url": "https://www.visithuy.be",
+      "summary": "Parade Hutoise Cyclable et Lumineuse le 11/12/2026.",
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [
-        "en plein air"
-      ],
+      "tags": [],
+      "source": "VisitHuy"
+    },
+    {
+      "id": "web-ville-de-huy-atelier-chants-de-no-l-maison-du-p-re-no-l-2026-12-11",
+      "title": "Atelier chants de Noël - Maison du Père Noël",
+      "category": "workshop",
+      "venue": "Huy",
+      "city": "Huy",
+      "lat": 50.5180856,
+      "lon": 5.2408138,
+      "start": "2026-12-11T10:00:00",
+      "end": "2026-12-11T10:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-644ebab10673a254f088.jpg",
+      "page_url": "https://www.huy.be/agenda/atelier-chants-de-noel-maison-du-pere-noel?u=0add432ce5c1467ba8425b4482e14371",
+      "url": "https://www.huy.be/agenda/atelier-chants-de-noel-maison-du-pere-noel?u=0add432ce5c1467ba8425b4482e14371",
+      "summary": "Atelier de chants de Noël à la Maison du Père Noël le 11 décembre.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
       "source": "Ville de Huy"
     },
     {
       "id": "web-fuse-bruxelles-fuse-presents-prada2000-alba-franch-antonym-2026-12-11",
       "title": "Fuse presents: PRADA2000, Alba Franch & Antonym",
       "category": "party",
-      "venue": "Fuse (Room 01)",
+      "venue": "Fuse",
       "city": "Bruxelles",
-      "lat": 50.8467372,
-      "lon": 4.352493,
+      "lat": 50.8353591,
+      "lon": 4.3447628,
       "start": "2026-12-11T10:00:00",
       "end": "2026-12-11T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-85ce1c41cdb0b38cb22a.jpg",
@@ -14543,9 +14272,7 @@
       "summary": "Soirée à thème consacrée aux années 90-2000, organisée sur la Place Cathédrale dans le cadre du Village de Noël de Liège, de 18h à 22h. La page ne détaille pas davantage le programme.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [
         "soirée"
       ],
@@ -14554,6 +14281,27 @@
       "time_known": true,
       "image_credit": "Village de Noël de Liège · Sally V, CC BY-SA 4.0",
       "image_lieu": true
+    },
+    {
+      "id": "web-mars-mons-arts-de-la-sc-ne-concert-confidence-2026-12-11",
+      "title": "Concert confidence",
+      "category": "concert",
+      "venue": "Mars",
+      "city": "Mons",
+      "lat": 50.4650237,
+      "lon": 3.9554029,
+      "start": "2026-12-11T18:00:00",
+      "end": "2026-12-11T18:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-87d3f9cb1d49332bd303.jpg",
+      "page_url": "https://www.surmars.be/agenda/2026-12/musique/concert-confidence",
+      "url": "https://shop.infinitix.be/SURMARSBE_INF/S/C9BBEE86-A8EF-B256-687E-0D0780C47AD2/?d=EE9DAFB8-8021-F78E-91F3-00BAA61989A8",
+      "summary": "Concert confidence, programmé à 18h00.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Mars – Mons arts de la scène",
+      "tickets": "https://shop.infinitix.be/SURMARSBE_INF/S/C9BBEE86-A8EF-B256-687E-0D0780C47AD2/?d=EE9DAFB8-8021-F78E-91F3-00BAA61989A8"
     },
     {
       "id": "fbx-1583567772885109",
@@ -15284,7 +15032,7 @@
       "url": "https://shop.utick.net/?pos=ROCKERILL&module=ACTIVITYSERIEDETAILS&s=8D8AD534-931D-0C2F-4C5D-87F3FA5C6E7E",
       "summary": "Pour cette dernière soirée punky de l'année, on accueille un groupe mythique de la scène anglaise: Peter and The Test Tube Babies ! Le groupe s’est formé près de Brighton en 1978, un an après l’explosion punk qui allait bouleverser durablement le paysage musical. Depuis, ce quatuor s’est spécialisé ",
       "price_from": 15,
-      "free": null,
+      "free": false,
       "audience": [
         "young"
       ],
@@ -15296,6 +15044,27 @@
       "time_known": true,
       "address": "Rue de la Providence 136, 6030 Marchienne-au-Pont",
       "tickets": "https://shop.utick.net/?pos=ROCKERILL&module=ACTIVITYSERIEDETAILS&s=8D8AD534-931D-0C2F-4C5D-87F3FA5C6E7E"
+    },
+    {
+      "id": "web-mars-mons-arts-de-la-sc-ne-soveida-2026-12-11",
+      "title": "Soveida",
+      "category": "concert",
+      "venue": "Mars",
+      "city": "Mons",
+      "lat": 50.4650237,
+      "lon": 3.9554029,
+      "start": "2026-12-11T20:00:00",
+      "end": "2026-12-11T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-020fdcb22b0dfd07504f.jpg",
+      "page_url": "https://www.surmars.be/agenda/2026-12/musique/soveida",
+      "url": "https://shop.infinitix.be/SURMARSBE_INF/S/19A83C53-AEFA-9117-6FE4-4A29E3F9C0A9/?d=651196D2-D8E9-21BD-66AC-74E7DBA3B815",
+      "summary": "Concert de Soveida, programmé le vendredi 11 décembre à 20h00.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Mars – Mons arts de la scène",
+      "tickets": "https://shop.infinitix.be/SURMARSBE_INF/S/19A83C53-AEFA-9117-6FE4-4A29E3F9C0A9/?d=651196D2-D8E9-21BD-66AC-74E7DBA3B815"
     },
     {
       "id": "fb-1458952072961842",
@@ -16805,7 +16574,7 @@
     },
     {
       "id": "web-reflektor-li-ge-1-res-sc-nes-l4nky-grim-la-valkyrie-hel-ivexy-2026-12-12",
-      "title": "1ères Scènes : L4NKY! , GRIM , LA VALKYRIE, HEL , IVEXY",
+      "title": "1ères Scènes : L4NKY!, GRIM, LA VALKYRIE, HEL, IVEXY",
       "category": "concert",
       "venue": "Reflektor",
       "city": "Liège",
@@ -16815,15 +16584,17 @@
       "end": "2026-12-12T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8ca0b0bd6421d6090a82.jpg",
       "page_url": "https://reflektor.be/concert/1eres-scenes-3/",
-      "url": "https://feverup.com/m/650639",
-      "summary": "Concert 1ères Scènes 2026 au Reflektor à Liège, avec cinq artistes et groupes liégeois : L4NKY! (rap fr), GRIM (cabaret rock), LA VALKYRIE (indie pop), HEL (rap fr) et IVEXY (hyper-pop). Une soirée de découvertes de la scène émergente liégeoise.",
+      "url": "https://feverup.com/m/650639?srsltid=AfmBOopFNWbf75ZR_zcQxaoJ4WyCG2vMSVWrYadWhqoW9f-i3SKHlZ0H",
+      "summary": "Cinq artistes et groupes liégeois se produisent sur la même scène au Reflektor à Liège : L4NKY! (rap fr), GRIM (cabaret rock), LA VALKYRIE (indie pop), HEL (rap fr) et IVEXY (hyper-pop). Une soirée de découverte musicale pour soutenir la scène émergente liégeoise.",
       "price_from": 5.0,
       "free": false,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
       "price_max": 5.0,
-      "tickets": "https://feverup.com/m/650639"
+      "tickets": "https://feverup.com/m/650639?srsltid=AfmBOopFNWbf75ZR_zcQxaoJ4WyCG2vMSVWrYadWhqoW9f-i3SKHlZ0H"
     },
     {
       "id": "web-visithuy-exposition-de-ch-teau-en-galerie-2026-12-12",
@@ -16836,9 +16607,9 @@
       "start": "2026-12-12T10:00:00",
       "end": "2027-01-24T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-13dd3ff48c20c1471d65.png",
-      "page_url": "https://www.visithuy.be/evenements/expositions",
-      "url": "https://www.visithuy.be/evenements/expositions",
-      "summary": "Exposition intitulée « Exposition : de château en galerie », présentée à Huy du 12/12/2026 au 24/01/2027. La page ne décrit ni le contenu de l'exposition ni ses modalités pratiques.",
+      "page_url": null,
+      "url": "https://www.visithuy.be",
+      "summary": "Exposition : de château en galerie, du 12/12/2026 au 24/01/2027.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -16846,13 +16617,33 @@
       "source": "VisitHuy"
     },
     {
+      "id": "web-ville-de-huy-ma-petite-bibli-de-no-l-animations-autour-du-livre-maison-du-p-re-n",
+      "title": "Ma petite Bibli de Noël - Animations autour du livre - Maison du Père Noël",
+      "category": "culture",
+      "venue": "Huy",
+      "city": "Huy",
+      "lat": 50.5180856,
+      "lon": 5.2408138,
+      "start": "2026-12-12T10:00:00",
+      "end": "2026-12-12T10:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3e824d12b737c68a94ac.jpg",
+      "page_url": "https://www.huy.be/agenda/ma-petite-bibli-de-noel-animations-autour-du-livre?u=a576380bbddd44ad8e90838d95eab66d",
+      "url": "https://www.huy.be/agenda/ma-petite-bibli-de-noel-animations-autour-du-livre?u=a576380bbddd44ad8e90838d95eab66d",
+      "summary": "Animations autour du livre « Ma petite Bibli de Noël » à la Maison du Père Noël le 12 décembre.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ville de Huy"
+    },
+    {
       "id": "web-fuse-bruxelles-fuse-presents-tommy-four-seven-kr-z-dh-r-2026-12-12",
       "title": "Fuse presents: Tommy Four Seven, Kr!z & DHÆÜR",
       "category": "party",
-      "venue": "Fuse (Room 01)",
+      "venue": "Fuse",
       "city": "Bruxelles",
-      "lat": 50.8467372,
-      "lon": 4.352493,
+      "lat": 50.8353591,
+      "lon": 4.3447628,
       "start": "2026-12-12T10:00:00",
       "end": "2026-12-12T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-202b61a36e7ba83813b1.jpg",
@@ -18822,9 +18613,7 @@
       "summary": "Soirée musicale sur la patinoire de la Place Cathédrale, animée par une playlist 100% belge. L'événement a lieu le 12 décembre 2026 de 20h à 23h.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [
         "soirée"
       ],
@@ -19202,8 +18991,8 @@
       "address": "Nelson Mandelaplein 18, 8500 Kortrijk"
     },
     {
-      "id": "web-rockerill-charleroi-flashforward-dave-clarke-madben-megane-brescich-2026-12-12",
-      "title": "Flashforward: Dave Clarke + Madben + Megane Brescich",
+      "id": "web-rockerill-charleroi-flashforward-dave-clarke-madben-megane-brescich-sold-out-202",
+      "title": "Flashforward: Dave Clarke + Madben + Megane Brescich (SOLD-OUT)",
       "category": "party",
       "venue": "Rockerill",
       "city": "Charleroi",
@@ -19211,12 +19000,12 @@
       "lon": 4.4049544,
       "start": "2026-12-12T22:00:00",
       "end": "2026-12-12T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-cbd1b87730693d1f5fa2.jpg",
-      "page_url": "https://www.rockerill.com/agenda/flashforward-dave-clarke-madben-megane-brescich-derniers-tickets-51505/",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b31951edf77ebadf97f4.jpg",
+      "page_url": "https://www.rockerill.com/agenda/flashforward-dave-clarke-madben-megane-brescich-sold-out-51505/",
       "url": "https://shop.utick.net/?pos=ROCKERILL&module=ACTIVITYSERIEDETAILS&s=945D55A0-2729-BC59-B52B-92577D1C04E3",
       "summary": "Véritable légende de la scène électronique, Dave Clarke est une référence incontournable de la techno depuis plus de trois décennies. DJ, producteur, photographe et animateur radio, il incarne une vision exigeante, engagée et résolument avant-gardiste de la musique électronique. Des plus grands fest",
       "price_from": 25,
-      "free": null,
+      "free": false,
       "audience": [
         "young"
       ],
@@ -19420,15 +19209,16 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1831523324639316.jpg",
       "page_url": "https://www.facebook.com/events/1831523324639316/",
       "url": "https://mya-sport.be/fr/pr1/home/events",
-      "summary": "Rendez-vous sportif à Wavre, Rue de Wavre 60, 1301 Wavre, le dimanche 13 décembre à 9 h 30. Toutes les infos sur la page Facebook de l'événement.",
-      "price_from": null,
-      "free": null,
+      "summary": "Tournoi de football en salle au Verseau à Bierges, le 13 décembre 2026, avec deux catégories : 3–5 ans et 6–14 ans. Le tarif est de 10 € par participant, avec inscription en ligne sur PromoSport.",
+      "price_from": 10.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)",
       "time_known": true,
       "tickets": "https://mya-sport.be/fr/pr1/home/events",
-      "address": "Rue de Wavre 60, 1301 Wavre"
+      "address": "Rue de Wavre 60, 1301 Wavre",
+      "price_max": 10.0
     },
     {
       "id": "fbx-1744711099921470",
@@ -19769,8 +19559,8 @@
       "time_known": true
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-la-bola-negra-2026-12-13",
-      "title": "La bola negra",
+      "id": "web-les-grignoux-cin-ma-li-ge-la-bola-negra-s-ance-anticip-e-2026-12-13",
+      "title": "La bola negra (séance anticipée)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -19781,7 +19571,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fc186576c8c211dc43d5.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3209/la-bola-negra",
       "url": "https://www.grignoux.be/fr/evenement/3209/la-bola-negra",
-      "summary": "Le film suit trois hommes à trois époques de l'histoire espagnole (1932, 1937, 2017), marqués par le rejet social, la guerre et leurs désirs enfouis. Réalisé par Javier Ambrossi et Javier Calvo, il s'inspire d'une pièce d'Alberto Conejero et d'un texte inachevé de Lorca.",
+      "summary": "Fresque chorale de Javier Ambrossi et Javier Calvo, inspirée d'une pièce d'Alberto Conejero et d'une œuvre inachevée de Federico García Lorca. Elle suit trois hommes à trois époques de l'histoire espagnole (1932, 1937, 2017), marqués par le rejet social et la guerre.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -19815,7 +19605,7 @@
       "id": "web-op-ra-royal-de-wallonie-no-l-l-op-ra-concert-du-ch-ur-jeunes-2026-12-13",
       "title": "Noël à l'Opéra – Concert du Chœur Jeunes",
       "category": "concert",
-      "venue": "Opéra Royal de Wallonie-Liège",
+      "venue": "Opéra Royal de Wallonie",
       "city": "Liège",
       "lat": 50.6432887,
       "lon": 5.5702932,
@@ -19838,7 +19628,7 @@
       "id": "web-op-ra-royal-de-wallonie-no-l-en-famille-l-op-ra-2026-12-13",
       "title": "Noël en famille à l'Opéra",
       "category": "family",
-      "venue": "Opéra Royal de Wallonie-Liège",
+      "venue": "Opéra Royal de Wallonie",
       "city": "Liège",
       "lat": 50.6432887,
       "lon": 5.5702932,
@@ -21319,9 +21109,7 @@
       "summary": "Le groupe pop/rock Label Rock se produit sur le Podium du Village de Noël de Liège le 13 décembre 2026, de 18h à 19h. Le concert fait partie de la programmation festive du marché de Noël.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true,
@@ -21619,8 +21407,8 @@
       "time_known": true
     },
     {
-      "id": "web-het-depot-louvain-depot-caf-studio-brussel-present-danny-blue-2026-12-14",
-      "title": "Depot Café & Studio Brussel present Danny Blue",
+      "id": "web-het-depot-louvain-depot-caf-studio-brussel-pr-sente-danny-blue-2026-12-14",
+      "title": "Depot Café & Studio Brussel présente Danny Blue",
       "category": "concert",
       "venue": "Het Depot",
       "city": "Louvain",
@@ -21628,16 +21416,15 @@
       "lon": 4.7137996,
       "start": "2026-12-14T20:00:00",
       "end": "2026-12-14T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-27e93c68d2eecaee70bc.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1adf7dcca992569e7bc4.jpg",
       "page_url": "https://www.hetdepot.be/concert/2026/depot-cafe-studio-brussel-present-danny-blue",
       "url": "https://www.hetdepot.be/concert/2026/depot-cafe-studio-brussel-present-danny-blue",
-      "summary": "Le Depot Café accueille le groupe anversois Danny Blue, indie rock aux accents shoegaze et grunge, après un court échange avec l'artiste puis un set live dans une ambiance intime. Un invité passe ensuite des disques, pour découvrir de nouveaux morceaux comme des classiques.",
+      "summary": "Soirée Depot Café à Leuven : une courte discussion avec le groupe anversois Danny Blue, puis un set live dans l'intimité du Depot Café. Un invité joue ensuite des disques ; le groupe mêle shoegaze, grunge et indie rock mélodique.",
       "price_from": null,
       "free": true,
       "audience": [],
       "tags": [
-        "gratuit",
-        "découverte"
+        "gratuit"
       ],
       "source": "Het Depot (Louvain)",
       "time_known": true
@@ -21977,8 +21764,8 @@
       "end_known": true
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-dune-troisi-me-partie-2026-12-15",
-      "title": "Dune : Troisième partie",
+      "id": "web-les-grignoux-cin-ma-li-ge-dune-troisi-me-partie-avant-premi-re-2026-12-15",
+      "title": "Dune : Troisième partie (avant-première)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -21989,7 +21776,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fb1578b66fc9791b7f05.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3119/dune-troisieme-partie",
       "url": "https://www.grignoux.be/fr/evenement/3119/dune-troisieme-partie",
-      "summary": "Dernier volet de la trilogie Dune réalisé par Denis Villeneuve, présenté en avant-première. Paul Atréides, empereur impitoyable, affronte la rébellion, les trahisons et une conspiration où Chani pourrait détenir la clé.",
+      "summary": "Dernier volet de la trilogie Dune, réalisé par Denis Villeneuve : Paul Atréides, empereur impitoyable, affronte d'anciens alliés, de nouvelles menaces et une conspiration où Chani pourrait détenir la clé. Avant-première exceptionnelle, préventes disponibles uniquement aux caisses des cinémas.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -22036,6 +21823,29 @@
       "audience": [],
       "tags": [],
       "source": "Trix (Anvers)"
+    },
+    {
+      "id": "web-het-depot-louvain-milow-homecoming-xmas-concert-2026-12-15",
+      "title": "Milow - Homecoming Xmas Concert",
+      "category": "concert",
+      "venue": "Het Depot",
+      "city": "Louvain",
+      "lat": 50.881515,
+      "lon": 4.7137996,
+      "start": "2026-12-15T20:00:00",
+      "end": "2026-12-15T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a558caf3f37a0db05e3f.jpg",
+      "page_url": "https://www.hetdepot.be/concert/2026/milow",
+      "url": "https://apps.ticketmatic.com/widgets/hetdepot/flow/newwebskin?event=446439377530&l=nl#!/addtickets",
+      "summary": "Concert de Noël intime et unplugged de Milow au Depot à Louvain, dans une formule exclusive. La totalité des recettes est reversée à la zorgboerderij Rimpeling, qui accompagne des personnes fragilisées.",
+      "price_from": 39.0,
+      "free": false,
+      "audience": [],
+      "tags": [],
+      "source": "Het Depot (Louvain)",
+      "price_max": 43.0,
+      "time_known": true,
+      "tickets": "https://apps.ticketmatic.com/widgets/hetdepot/flow/newwebskin?event=446439377530&l=nl#!/addtickets"
     },
     {
       "id": "fbx-1687682132872139",
@@ -22122,7 +21932,9 @@
       "summary": "Un thé dansant est proposé place Cathédrale le 15 décembre 2026, de 15h à 17h. La page ne précise ni le tarif ni le déroulement de l'événement.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "senior"
+      ],
       "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true,
@@ -22233,7 +22045,7 @@
       "free": null,
       "audience": [],
       "tags": [
-        "entre potes"
+        "soirée"
       ],
       "source": "Village de Noël (Liège)",
       "end_known": true,
@@ -23007,9 +22819,7 @@
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [
-        "créatif"
-      ],
+      "tags": [],
       "source": "Mars – Mons arts de la scène",
       "time_known": true
     },
@@ -23748,20 +23558,17 @@
       "end": "2026-12-17T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d10a6deda23fae4c9fca.jpg",
       "page_url": "https://reflektor.be/concert/ben-plg/",
-      "url": "https://shop.paylogic.com/ead758da39554f3fb7e92fca14d3f5c4/",
+      "url": "https://premieresscenes.be/reflektor/",
       "summary": "Concert de BEN plg, annoncé le 17 décembre 2026 en partenariat avec TARMAC. La page ne précise ni le programme détaillé, ni le lieu complet, ni les horaires.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
-      "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/ead758da39554f3fb7e92fca14d3f5c4/"
+      "source": "Reflektor (Liège)"
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-le-faux-soir-2026-12-17",
-      "title": "Le Faux Soir",
+      "id": "web-les-grignoux-cin-ma-li-ge-le-faux-soir-projection-sp-ciale-2026-12-17",
+      "title": "Le Faux Soir (projection spéciale)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -23772,7 +23579,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9d4870f91e1713862718.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3230/le-faux-soir",
       "url": "https://www.grignoux.be/fr/evenement/3230/le-faux-soir",
-      "summary": "Projection spéciale du film Le Faux Soir : en 1943, des résistants belges impriment une fausse édition du journal Le Soir, saturée d'articles ridiculisant l'occupant nazi. La séance réunit Maryse Hendrix (Amnesty International) et deux journalistes (Médor, Wilfried mag).",
+      "summary": "Projection spéciale du film Le Faux Soir : en 1943, des résistants belges impriment une fausse édition du journal Le Soir, confisqué par les nazis, pour ridiculiser l'occupant. Elle est suivie d'une rencontre avec Maryse Hendrix (Amnesty International) et deux journalistes.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -23781,8 +23588,8 @@
       "time_known": true
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-le-fabuleux-destin-d-am-lie-poulain-2026-12-17",
-      "title": "Le Fabuleux Destin d'Amélie Poulain",
+      "id": "web-les-grignoux-cin-ma-li-ge-le-fabuleux-destin-d-am-lie-poulain-cin-jack-2026-12-1",
+      "title": "Le Fabuleux Destin d'Amélie Poulain (Ciné Jack)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -23793,7 +23600,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-77bad8c9c7719cc62980.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3205/le-fabuleux-destin-damelie-poulain",
       "url": "https://www.grignoux.be/fr/evenement/3205/le-fabuleux-destin-damelie-poulain",
-      "summary": "Projection du film « Le Fabuleux Destin d'Amélie Poulain », qui suit Amélie, jeune serveuse de Montmartre décidée à faire le bien autour d'elle. La séance est suivie d'un ciné-club et d'une animation en salle.",
+      "summary": "Projection du film Le Fabuleux Destin d'Amélie Poulain, suivie d'un ciné-club et d'une animation en salle. Le film suit Amélie, jeune serveuse de Montmartre qui observe les gens et veut faire le bien autour d'elle.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -23805,7 +23612,7 @@
       "id": "web-op-ra-royal-de-wallonie-tha-s-2026-12-17",
       "title": "Thaïs",
       "category": "theatre",
-      "venue": "Opéra Royal de Wallonie-Liège",
+      "venue": "Opéra Royal de Wallonie",
       "city": "Liège",
       "lat": 50.6432887,
       "lon": 5.5702932,
@@ -24286,8 +24093,8 @@
       "end_known": true
     },
     {
-      "id": "web-village-de-no-l-li-ge-mister-greg-dj-jeudredi-de-la-dalle-3-2026-12-17",
-      "title": "Mister GreG DJ (Jeudredi de la Dalle #3)",
+      "id": "web-village-de-no-l-li-ge-jeudredi-de-la-dalle-3-mister-greg-dj-2026-12-17",
+      "title": "Jeudredi de la Dalle #3 - Mister GreG DJ",
       "category": "party",
       "venue": "Dalle St-Lambert",
       "city": "Liège",
@@ -24295,38 +24102,10 @@
       "lon": 5.5736112,
       "start": "2026-12-17T19:00:00",
       "end": "2026-12-17T23:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-1.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-3.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Mister GreG DJ anime la troisième édition du Jeudredi de la Dalle, sur la Dalle St-Lambert. Le set musical se déroule de 19h à 23h30.",
-      "price_from": null,
-      "free": null,
-      "audience": [
-        "young"
-      ],
-      "tags": [
-        "soirée"
-      ],
-      "source": "Village de Noël (Liège)",
-      "end_known": true,
-      "time_known": true,
-      "image_credit": "Village de Noël de Liège · Sally V, CC BY-SA 4.0",
-      "image_lieu": true
-    },
-    {
-      "id": "web-village-de-no-l-li-ge-mc-fly-dj-2026-12-17",
-      "title": "Mc Fly (DJ)",
-      "category": "party",
-      "venue": "Podium",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
-      "start": "2026-12-17T19:00:00",
-      "end": "2026-12-17T23:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-2.jpg",
-      "page_url": null,
-      "url": "https://www.villagedenoel.be",
-      "summary": "Le DJ Mc Fly anime une soirée musicale sur le Podium du Village de Noël de Liège, le 17 décembre 2026, de 19h à 23h. Le programme se déroule au cœur du marché de Noël.",
+      "summary": "Soirée DJ avec Mister GreG DJ, troisième édition du « Jeudredi de la Dalle », à la Dalle St-Lambert dans le cadre du Village de Noël de Liège. L'événement est programmé de 19h à 23h30.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -24339,6 +24118,34 @@
       "end_known": true,
       "time_known": true,
       "image_credit": "Village de Noël de Liège · chris friese, CC BY 2.0",
+      "image_lieu": true
+    },
+    {
+      "id": "web-village-de-no-l-li-ge-mc-fly-2026-12-17",
+      "title": "Mc Fly",
+      "category": "party",
+      "venue": "Podium",
+      "city": "Liège",
+      "lat": 50.6450944,
+      "lon": 5.5736112,
+      "start": "2026-12-17T19:00:00",
+      "end": "2026-12-17T23:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-1.jpg",
+      "page_url": null,
+      "url": "https://www.villagedenoel.be",
+      "summary": "Mc Fly se produit en DJ sur le Podium du Village de Noël de Liège le 17 décembre 2026. Le set est programmé de 19h à 23h.",
+      "price_from": null,
+      "free": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Village de Noël (Liège)",
+      "end_known": true,
+      "time_known": true,
+      "image_credit": "Village de Noël de Liège · Sally V, CC BY-SA 4.0",
       "image_lieu": true
     },
     {
@@ -25149,23 +24956,23 @@
       "end": "2026-12-18T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-575cda63e6d8730a2ee0.jpg",
       "page_url": "https://reflektor.be/concert/the-jazz-room-un-hommage-a-frank-sinatra-et-a-louis-armstrong-12-2026/",
-      "url": "https://www.livecafe.be/billetterie/cookie-collectif",
+      "url": "https://www.livecafe.be/billetterie/cookie-collectif?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=IwY2xjawVG-B1leHRuA2FlbQIxMABwZG9mAWJyaWQRMWNDVTNWZTJwajd3TDRCVDhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEemeG1mmRUc5KVTw84Xppq0htijKTDX3pvMlu1ir0jrSTjRuUP3-ZxBI_XjmE_aem_V0hjqwWZysIzCUfokW5kpw",
       "summary": "Hommage musical à Frank Sinatra et Louis Armstrong : un groupe réinterprète leurs chansons emblématiques (Fly Me to the Moon, My Way, What a Wonderful World, When You're Smiling) dans un cadre intimiste au Reflektor à Liège. Le concert dure 1h et est réservé aux 18 ans et plus.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://www.livecafe.be/billetterie/cookie-collectif"
+      "tickets": "https://www.livecafe.be/billetterie/cookie-collectif?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=IwY2xjawVG-B1leHRuA2FlbQIxMABwZG9mAWJyaWQRMWNDVTNWZTJwajd3TDRCVDhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEemeG1mmRUc5KVTw84Xppq0htijKTDX3pvMlu1ir0jrSTjRuUP3-ZxBI_XjmE_aem_V0hjqwWZysIzCUfokW5kpw"
     },
     {
       "id": "web-fuse-bruxelles-fuse-presents-weval-dj-set-ross-from-friends-2026-12-18",
       "title": "Fuse presents: Weval (DJ set) & Ross From Friends",
       "category": "party",
-      "venue": "Fuse (Room 01)",
+      "venue": "Fuse",
       "city": "Bruxelles",
-      "lat": 50.8467372,
-      "lon": 4.352493,
+      "lat": 50.8353591,
+      "lon": 4.3447628,
       "start": "2026-12-18T10:00:00",
       "end": "2026-12-18T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-862a2861db2a4634d534.jpg",
@@ -26641,7 +26448,7 @@
     },
     {
       "id": "web-village-de-no-l-li-ge-eagle-s-road-classic-21-2026-12-18",
-      "title": "Eagle's road – Classic 21",
+      "title": "Eagle's road Classic 21",
       "category": "concert",
       "venue": "Place Cathédrale",
       "city": "Liège",
@@ -26652,7 +26459,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-2.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Animation intitulée « Eagle's road – Classic 21 », programmée le 18 décembre 2026 de 20h à 21h30 sur la Place Cathédrale, à côté de la patinoire rouge. La page ne détaille pas son contenu.",
+      "summary": "« Eagle's road Classic 21 » est programmé le 18 décembre 2026 de 20h à 21h30 sur la Place Cathédrale, dans le cadre du Village de Noël de Liège. La page ne décrit pas le contenu de cette animation.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -26678,7 +26485,7 @@
       "url": "https://shop.utick.net/?pos=ROCKERILL&module=ACTIVITYSERIEDETAILS&s=886011DD-06BF-53DA-122D-6EED8341E3D7",
       "summary": "Depuis plus de quinze ans, THE PRESTIGE façonne une identité singulière où hardcore, post-metal et rock atmosphérique se rencontrent dans un équilibre entre violence et émotion. Le quatuor parisien s'est imposé comme l'une des formations les plus respectées de la scène heavy française grâce à une ap",
       "price_from": 15,
-      "free": null,
+      "free": false,
       "audience": [
         "young"
       ],
@@ -27648,15 +27455,17 @@
       "summary": "Le Cookie Festival revient le 19 décembre 2026 au Reflektor à Liège pour une édition axée sur le partage, la culture hip-hop et la convivialité. Au programme : stands, concerts et DJs de 16h à 1h30.",
       "price_from": 10.0,
       "free": false,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
       "time_known": true,
       "tickets": "https://shop.paylogic.com/cf4442a96e5240328230aecc35edb4bf/"
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-carmen-l-oiseau-rebelle-2026-12-19",
-      "title": "Carmen, l'oiseau rebelle",
+      "id": "web-les-grignoux-cin-ma-li-ge-carmen-l-oiseau-rebelle-avant-premi-re-2026-12-19",
+      "title": "Carmen, l'oiseau rebelle (avant-première)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -27667,7 +27476,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e239d0e3f34dae6e448b.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3217/carmen-loiseau-rebelle",
       "url": "https://www.grignoux.be/fr/evenement/3217/carmen-loiseau-rebelle",
-      "summary": "Dans les ruelles de Séville, Salva, Belén et leur bande tentent d'écarter la menace qui pèse sur Carmen, gitane libre et flamboyante. Ce film d'animation de Sébastien Laudenbach, librement inspiré de l'opéra de Bizet, est présenté en avant-première.",
+      "summary": "Dans les ruelles de Séville, Salva, Belén et leur bande tentent d'éloigner la menace qui pèse sur Carmen, gitane libre et flamboyante. Film d'animation de Sébastien Laudenbach, librement inspiré de l'opéra de Bizet, présenté en avant-première.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -27679,10 +27488,10 @@
       "id": "web-fuse-bruxelles-fuse-presents-blawan-dj-set-speedy-j-vladimir-ivkovic-2026-12-19",
       "title": "Fuse presents: Blawan (DJ set), Speedy J & Vladimir Ivkovic",
       "category": "party",
-      "venue": "Fuse (Room 01)",
+      "venue": "Fuse",
       "city": "Bruxelles",
-      "lat": 50.8467372,
-      "lon": 4.352493,
+      "lat": 50.8353591,
+      "lon": 4.3447628,
       "start": "2026-12-19T10:00:00",
       "end": "2026-12-19T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b0455debe8695456083e.jpg",
@@ -27713,7 +27522,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-078b6d025a66c87743ba.webp",
       "page_url": "https://www.trixonline.be/nl/event/mammoth-1",
       "url": "https://www.trixonline.be/nl/event/mammoth-1",
-      "summary": "Concert de Mammoth au Trix, à Anvers.",
+      "summary": "Concert de Mammoth au Trix Antwerpen.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -28140,7 +27949,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-841527445262712.jpg",
       "page_url": "https://www.facebook.com/events/841527445262712/",
       "url": "https://shop.utick.net/?module=ACTIVITYSERIEDETAILS&pos=LASUCRERIEWAVRE&s=6BBC307E-3342-AD2F-EA5F-8DB309882A33",
-      "summary": "La célèbre comédie musicale Annie jouée à La Sucrerie.",
+      "summary": "Adaptation francophone de la comédie musicale culte de Broadway Annie, qui suit une petite orpheline new-yorkaise rêvant de retrouver ses parents. Le spectacle familial, porté par 25 artistes et des chansons iconiques comme « Tomorrow », mêle humour, émotion et numéros dansés.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -29659,7 +29468,7 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-cin-p-tit-dej-2026-12-20",
       "title": "Ciné P'tit Dej",
-      "category": "cinema",
+      "category": "family",
       "venue": "Liège",
       "city": "Liège",
       "lat": 50.6450944,
@@ -29672,7 +29481,9 @@
       "summary": "Ciné P'tit Dej est un rendez-vous familial avec buffet petit-déjeuner à 9h à la brasserie Sauvenière, suivi à 11h d'une séance au choix parmi Changer l'eau des fleurs, Claude, Carmen, l'oiseau rebelle et Le Noël d'Ernest & Célestine. Le programme est proposé pour tous les âges.",
       "price_from": 10.0,
       "free": false,
-      "audience": [],
+      "audience": [
+        "family"
+      ],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "time_known": true
@@ -30648,7 +30459,9 @@
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "romantique"
+      ],
       "source": "Village de Noël (Liège)",
       "end_known": true
     },
@@ -31119,7 +30932,7 @@
       "free": null,
       "audience": [],
       "tags": [
-        "entre potes"
+        "soirée"
       ],
       "source": "Village de Noël (Liège)",
       "end_known": true,
@@ -31696,8 +31509,8 @@
       "end_known": true
     },
     {
-      "id": "web-village-de-no-l-li-ge-fred-d-sir-dj-2026-12-25",
-      "title": "Fred Désir (DJ)",
+      "id": "web-village-de-no-l-li-ge-fred-d-sir-2026-12-25",
+      "title": "Fred Désir",
       "category": "party",
       "venue": "Podium",
       "city": "Liège",
@@ -31708,7 +31521,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-4.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "DJ set de Fred Désir sur le Podium du Village de Noël de Liège, le 25 décembre 2026. La page ne donne ni description détaillée ni tarif pour cette date.",
+      "summary": "Le DJ Fred Désir se produit sur le Podium du Village de Noël de Liège le 25 décembre 2026. Le set est prévu de 19h à 23h.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -32151,11 +31964,10 @@
       "summary": "Soirée Christmas pull party sur la patinoire de la Place Cathédrale, avec un concours du plus beau pull de Noël. L'événement a lieu de 20h à 23h le 26 décembre 2026.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [
-        "soirée"
+        "soirée",
+        "créatif"
       ],
       "source": "Village de Noël (Liège)",
       "end_known": true,
@@ -32785,7 +32597,9 @@
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "Village de Noël (Liège)",
       "end_known": true,
       "time_known": true,
@@ -32878,9 +32692,7 @@
       "summary": "Cynara, groupe op-rock, se produit sur le Podium du Village de Noël de Liège le 27 décembre 2026. Le concert fait partie de la programmation du marché de Noël.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true,
@@ -33147,8 +32959,8 @@
       "end_known": true
     },
     {
-      "id": "web-village-de-no-l-li-ge-karaok-xxl-derni-re-2026-12-29",
-      "title": "Karaoké XXL (dernière)",
+      "id": "web-village-de-no-l-li-ge-karaok-xxl-2026-12-29",
+      "title": "Karaoké XXL",
       "category": "party",
       "venue": "Place Cathédrale",
       "city": "Liège",
@@ -33159,12 +32971,12 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-2.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Karaoké XXL sur la Place Cathédrale, dans le cadre du Village de Noël de Liège, où l'on vient chanter en groupe avec ses proches. C'est la dernière occasion de participer à cette animation cette saison.",
+      "summary": "Karaoké XXL sur la Place Cathédrale, au Village de Noël de Liège, de 18h à 20h. C'est l'occasion de chanter en groupe avec ses proches, la dernière de la saison.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [
-        "entre potes"
+        "soirée"
       ],
       "source": "Village de Noël (Liège)",
       "end_known": true,
@@ -33265,7 +33077,7 @@
     },
     {
       "id": "web-village-de-no-l-li-ge-soir-e-de-fermeture-de-la-dalle-dj-oli-soquette-2026-12-30",
-      "title": "Soirée de fermeture de la Dalle (DJ Oli Soquette)",
+      "title": "Soirée de fermeture de la Dalle - DJ Oli Soquette",
       "category": "party",
       "venue": "Dalle St-Lambert",
       "city": "Liège",
@@ -33276,7 +33088,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-2.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Soirée de fermeture de la Dalle animée par le DJ Oli Soquette, à la Dalle Saint-Lambert, au cœur du Village de Noël de Liège. L'événement est présenté comme la dernière soirée de la Dalle avant sa fermeture.",
+      "summary": "Le DJ Oli Soquette anime la soirée de fermeture de la Dalle St-Lambert, sur le Village de Noël de Liège, le 30 décembre 2026. La page ne précise ni tarif ni conditions d'entrée.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -33376,8 +33188,12 @@
       "summary": "Soirée du Nouvel An au Reflektor, organisée avec Mopao, de 23h à 6h : une nuit de fête aux sonorités afro, latino, caribéennes et brésiliennes, mêlant R&B, hip-hop, house et eurodance. Au programme : Cozy, Tari, Tala, Mopao, Major Mathilde, Riisloo et Labok.",
       "price_from": 12.0,
       "free": false,
-      "audience": [],
-      "tags": [],
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée"
+      ],
       "source": "Reflektor (Liège)",
       "end_known": true,
       "price_max": 18.0,
@@ -33580,14 +33396,15 @@
       "page_url": "https://www.facebook.com/events/3445146272324862/",
       "url": "https://my.weezevent.com/reveillon-de-nouvel-an",
       "summary": "Pour clôturer l'année en beauté, Les Tables Enchantées vous invitent à une soirée d'exception, sous le signe des bulles, de la gourmandise et de la fête ! Deux formules au choix : Walking Dinner d'exception · Dès 19h00 · 85€ par personne (hors boissons)L'accueil : une coupe de champagne et ses atten",
-      "price_from": null,
-      "free": null,
+      "price_from": 25.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)",
       "time_known": true,
       "end_known": true,
-      "tickets": "https://my.weezevent.com/reveillon-de-nouvel-an"
+      "tickets": "https://my.weezevent.com/reveillon-de-nouvel-an",
+      "price_max": 85.0
     },
     {
       "id": "fbx-1109854161734860",
@@ -34823,7 +34640,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-3220545058148448.jpg",
       "page_url": "https://www.facebook.com/events/3220545058148448/",
       "url": "https://lasucreriewavre.be/agenda/thierry-lhermitte",
-      "summary": "Soirée rencontre avec le comédien Thierry Lhermitte à La Sucrerie.",
+      "summary": "Thierry Lhermitte présente « La Rencontre », création inédite de Charles Pépin inspirée de son essai. Mêlant lectures, poèmes, extraits de films et chansons, il explore les rencontres amoureuses, amicales, professionnelles ou spirituelles.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -35182,7 +34999,7 @@
       "url": "https://shop.utick.net/?pos=ROCKERILL&module=ACTIVITYSERIEDETAILS&s=3EFAE079-99BE-C789-0D02-8C9102FDFF72",
       "summary": "C'est la première de l'année, et ça va péter! Avec le punk sautillant des Lapins Électriques, le garage des Tournaisiens Shake Man Shake, et l'électro-punk de Trioxyde. DJ Cämil clôturera la soirée avec sa techno sombre et hypnotique taillée pour le dancefloor.",
       "price_from": 10,
-      "free": null,
+      "free": false,
       "audience": [
         "young"
       ],
@@ -35237,6 +35054,28 @@
       "source": "Ticketmaster",
       "tickets": "https://www.ticketmaster.be/event/francois-pirette--six-seven-tickets/392476217",
       "address": "Rue Renaud Strivay 44, 4100 Seraing",
+      "time_known": true
+    },
+    {
+      "id": "tm-Z698xZG2Z1k0SfAFs",
+      "title": "Olivier de Benoist",
+      "category": "theatre",
+      "venue": "Cirque Royal - Koninklijk Circus",
+      "city": "Brussels",
+      "lat": 50.84906,
+      "lon": 4.36565,
+      "start": "2027-01-08T20:00:00",
+      "end": "2027-01-08T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2f87a9371ec2ed8f186c.jpg",
+      "url": "https://www.ticketmaster.be/event/olivier-de-benoist-tickets/933505231",
+      "summary": "Se sentant un chouia mélancolique, Olivier de Benoist a pris la décision de se ressourcer auprès de sa famille. Et, de fait, après quelques jours à côtoyer au quotidien sa femme et ses enfants, son état a radicalement changé. Il est maintenant totalement dépressif et songe même au suicide. Ayant bie",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/olivier-de-benoist-tickets/933505231",
+      "address": "R de l'Enseignement-Onderrichtsstraat 81, 1000 Brussels",
       "time_known": true
     },
     {
@@ -36315,7 +36154,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7967496816a46ccf234a.webp",
       "page_url": "https://www.trixonline.be/nl/event/floor-jansen",
       "url": "https://www.trixonline.be/nl/event/floor-jansen",
-      "summary": "Concert de Floor Jansen au Trix, à Anvers.",
+      "summary": "Concert de Floor Jansen au Trix Antwerpen.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -36559,7 +36398,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e5a2fc7e86e45601d81b.webp",
       "page_url": "https://www.trixonline.be/nl/event/bleech-9-3",
       "url": "https://www.trixonline.be/nl/event/bleech-9-3",
-      "summary": "Concert de Bleech 9:3 au Trix, à Anvers.",
+      "summary": "Concert de Bleech 9:3 au Trix Antwerpen.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -36809,7 +36648,7 @@
       "url": "https://shop.utick.net/?pos=ROCKERILL&module=ACTIVITYSERIEDETAILS&s=0619E149-F10D-E15A-ECFF-88D536F8D3D9",
       "summary": "Première Hell is Here de l'année avec une bonne dose de guitares lourdes entre stoner, grunge et doom à la sauce 90's !Deux nouveaux projets à découvrir : le trio Jezus Eik et son post-grunge alternatif, ainsi que les Montois de Pigz, quelque part entre sludge, doom et noise.Lost Reverend & The Sinn",
       "price_from": 10,
-      "free": null,
+      "free": false,
       "audience": [
         "young"
       ],
@@ -37663,14 +37502,15 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1893700891326659.jpg",
       "page_url": "https://www.facebook.com/events/1893700891326659/",
       "url": "https://shop.utick.net/?module=QUANTITY&q=292D9E5C-AD0A-D857-C6DE-CC7E28AB2C04&pos=LASUCRERIEWAVRE",
-      "summary": "Retour sur scène de l'humoriste Jérôme de Warzée avec son nouveau spectacle.",
-      "price_from": null,
-      "free": null,
+      "summary": "Spectacle de Jérôme de Warzée intitulé « Va au Diable ! », présenté à La Sucrerie (Auditorium 850) à Wavre. Les places sont proposées en trois catégories : Carré d'Or (55 €), Cat 1 (45 €) et Cat 2 (35 €).",
+      "price_from": 35.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)",
       "time_known": true,
-      "tickets": "https://shop.utick.net/?module=QUANTITY&q=292D9E5C-AD0A-D857-C6DE-CC7E28AB2C04&pos=LASUCRERIEWAVRE"
+      "tickets": "https://shop.utick.net/?module=QUANTITY&q=292D9E5C-AD0A-D857-C6DE-CC7E28AB2C04&pos=LASUCRERIEWAVRE",
+      "price_max": 55.0
     },
     {
       "id": "tm-Z698xZG2Z16ev8A74v",
@@ -37875,6 +37715,26 @@
       "time_known": true
     },
     {
+      "id": "web-trix-anvers-comeback-kid-2027-01-20",
+      "title": "Comeback Kid",
+      "category": "concert",
+      "venue": "Trix",
+      "city": "Anvers",
+      "lat": 51.2195776,
+      "lon": 4.4483726,
+      "start": "2027-01-20T10:00:00",
+      "end": "2027-01-20T10:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5e9da5e962c891a77e1e.webp",
+      "page_url": "https://www.trixonline.be/nl/event/comeback-kid-1",
+      "url": "https://www.trixonline.be/nl/event/comeback-kid-1",
+      "summary": "Na meer dan 25 jaar aan de top van de hardcore brengt Comeback Kid hun meedogenloze energie opnieuw naar het podium met hun achtste album Chosen Hell, vergezeld door Haywire, Speedway en Whispers als support.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Trix (Anvers)"
+    },
+    {
       "id": "web-grand-curtius-li-ge-cin-mus-e-anna-et-vincent-la-premi-re-fan-de-van-gogh-2027-0",
       "title": "CinéMusée : Anna et Vincent, la première fan de Van Gogh",
       "category": "cinema",
@@ -37975,7 +37835,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1537949714418469.jpg",
       "page_url": "https://www.facebook.com/events/1537949714418469/",
       "url": "https://lasucreriewavre.be/agenda/mars-et-venus-2",
-      "summary": "Comédie sur les différences hommes-femmes, version remise au goût du jour.",
+      "summary": "One man show de Paul Dewandre, mis en scène par Thomas Le Douarec, où l'humoriste parle d'amour et de compréhension mutuelle en couple avec humour et profondeur. Durée 1h35, sans entracte.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -38247,6 +38107,47 @@
       "source": "Facebook (extension)",
       "time_known": true,
       "tickets": "https://app.assistonline.eu/mvc/Activity/Order?LockKey=7379ff3c-cf27-4f10-a572-bab60da17531&ActivityKey=cba749ea-c693-4c8f-89b7-34c41d8592c1"
+    },
+    {
+      "id": "web-trix-anvers-precious-mascarina-2027-01-22",
+      "title": "Precious Mascarina",
+      "category": "concert",
+      "venue": "Trix",
+      "city": "Anvers",
+      "lat": 51.2195776,
+      "lon": 4.4483726,
+      "start": "2027-01-22T10:00:00",
+      "end": "2027-01-22T10:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5d79a99fa238489c87e4.webp",
+      "page_url": "https://www.trixonline.be/nl/event/precious-mascarina-1",
+      "url": "https://www.trixonline.be/nl/event/precious-mascarina-1",
+      "summary": "Precious Mascarina maakt dromerige ambient en experimentele pop in de lijn van Oklou en FKA twigs, waarin stiltes en elektronica samenvloeien tot een muzikaal dagboek.Je betaalt € 3,5 in ruil voor een drankje tijdens het optreden.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Trix (Anvers)"
+    },
+    {
+      "id": "web-trix-anvers-hybrid-minds-2027-01-22",
+      "title": "Hybrid Minds",
+      "category": "concert",
+      "venue": "Trix",
+      "city": "Anvers",
+      "lat": 51.2195776,
+      "lon": 4.4483726,
+      "start": "2027-01-22T19:30:00",
+      "end": "2027-01-22T19:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ec51ea7afb3e56ce3eaa.webp",
+      "page_url": "https://www.trixonline.be/nl/event/hybrid-minds",
+      "url": "https://www.trixonline.be/nl/event/hybrid-minds",
+      "summary": "Hybrid Minds behoort tot de absolute top van het drum-&-bass-genre. Na shows in de Wembley Arena en het iconische Alexandra Palace in Londen is het nu de beurt aan Trix. Speciaal voor deze avond nodigen ze Grafix, Idle Days en Maze uit! FIRST WAVE = SOLD OUT!",
+      "price_from": 5.8,
+      "free": false,
+      "audience": [],
+      "tags": [],
+      "source": "Trix (Anvers)",
+      "time_known": true
     },
     {
       "id": "fbx-1777513453302380",
@@ -38644,12 +38545,12 @@
       "lon": 4.4049544,
       "start": "2027-01-22T20:00:00",
       "end": "2027-01-22T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-af7d50318c1074bfb7d4.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3b2bcb6966fb67cf77bc.jpg",
       "page_url": "https://www.rockerill.com/agenda/apunkalypse-now-seasick-teenage-exorcists-luka-the-moonshiners-afterparty-52610/",
-      "url": "https://www.rockerill.com/agenda/apunkalypse-now-seasick-teenage-exorcists-luka-the-moonshiners-afterparty-52610/",
+      "url": "https://shop.utick.net/?pos=ROCKERILL&module=ACTIVITYSERIEDETAILS&s=F78D2FB7-D509-6AD7-C532-0041BD2D70BF",
       "summary": "Soirée Apunkalypse Now éclectique avec pas moins de quatre groupes au line-up:Le retour du noise liégeois Seasick, le trio psyché Teenagage Exorcists, le punk-hardcore des parisiens Last Night et la Release Party du nouvel album des Loka & The Moonshiners!Triple afterparty avec Les Froozes, Googoomu",
-      "price_from": null,
-      "free": null,
+      "price_from": 15,
+      "free": false,
       "audience": [
         "young"
       ],
@@ -38658,7 +38559,8 @@
       ],
       "source": "Rockerill (Charleroi)",
       "time_known": true,
-      "address": "Rue de la Providence 136, 6030 Marchienne-au-Pont"
+      "address": "Rue de la Providence 136, 6030 Marchienne-au-Pont",
+      "tickets": "https://shop.utick.net/?pos=ROCKERILL&module=ACTIVITYSERIEDETAILS&s=F78D2FB7-D509-6AD7-C532-0041BD2D70BF"
     },
     {
       "id": "tm-Z698xZG2Z1kCd4wO-",
@@ -39029,14 +38931,15 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-965023742643315.jpg",
       "page_url": "https://www.facebook.com/events/965023742643315/",
       "url": "https://sales.resevents.be/event/2434/abba-connexion-en-concert",
-      "summary": "Concert hommage reprenant les tubes d'ABBA par le groupe ABBA Connexion.",
-      "price_from": null,
-      "free": null,
+      "summary": "Le groupe ABBA Connexion propose un spectacle fidèle à ABBA, avec sa scénographie, ses costumes et son répertoire, dont Waterloo, Take a chance on me, Money money et Dancing Queen. Le public y retrouve l'ambiance disco des années 70.",
+      "price_from": 30.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)",
       "time_known": true,
-      "tickets": "https://sales.resevents.be/event/2434/abba-connexion-en-concert"
+      "tickets": "https://sales.resevents.be/event/2434/abba-connexion-en-concert",
+      "price_max": 38.0
     },
     {
       "id": "fbx-1938404790115666",
@@ -39895,7 +39798,7 @@
       "id": "web-op-ra-royal-de-wallonie-lohengrin-2027-01-29",
       "title": "Lohengrin",
       "category": "theatre",
-      "venue": "Opéra Royal de Wallonie-Liège",
+      "venue": "Opéra Royal de Wallonie",
       "city": "Liège",
       "lat": 50.6432887,
       "lon": 5.5702932,
@@ -40094,7 +39997,7 @@
       "id": "web-op-ra-royal-de-wallonie-lucile-et-l-ia-2027-01-30",
       "title": "Lucile et L.ia",
       "category": "theatre",
-      "venue": "Opéra Royal de Wallonie-Liège",
+      "venue": "Opéra Royal de Wallonie",
       "city": "Liège",
       "lat": 50.6432887,
       "lon": 5.5702932,
@@ -40223,7 +40126,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1680659989615637.jpg",
       "page_url": "https://www.facebook.com/events/1680659989615637/",
       "url": "https://lasucreriewavre.be/agenda/brasero-hommage-pierre-rapsat",
-      "summary": "Le groupe Brasero rend hommage au chanteur belge Pierre Rapsat.",
+      "summary": "Olivier Fivet et le groupe Brasero rendent hommage à Pierre Rapsat en reprenant ses grands titres (Lâcher les fauves, Dazibao, Ensemble, Passagers de la nuit…). Pour les 25 ans de sa disparition et les 15 ans du groupe, la tournée accueille artistes invités et duos.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -41006,14 +40909,15 @@
       "end": "2027-02-06T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a8018fc76227b6ca9392.jpg",
       "page_url": "https://reflektor.be/concert/black-box-revelation-2/",
-      "url": "https://shop.paylogic.com/339752fbb7534d6ab2858c66698909c5",
+      "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fshop.paylogic.com%2F339752fbb7534d6ab2858c66698909c5&data=05%7C02%7Clea%402stations.be%7Cec1362e245624d8af73408dec0771c14%7Cfac9bd292709468684f679246922c969%7C0%7C0%7C639159814971118814%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=cSMAtEL%2FiMcMW9Gg30zPw%2F08Jjd0hlBbLl9zty3Eaig%3D&reserved=0",
       "summary": "Double affiche au Reflektor : le duo rock belge Black Box Revelation, qui mêle guitares blues rock et sonorités électroniques, puis Petite Noir et Youniss avec leur avant-pop brute et accrocheuse.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
-      "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/339752fbb7534d6ab2858c66698909c5"
+      "source": "Reflektor (Liège)"
     },
     {
       "id": "web-trix-anvers-ecco2k-2027-02-06",
@@ -41031,9 +40935,7 @@
       "summary": "Zes jaar na zijn debuut 'E' komt Ecco2k naar Trix om zijn gloednieuwe, langverwachte tweede album 'Echo' live voor te stellen.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Trix (Anvers)"
     },
@@ -41636,9 +41538,7 @@
       "summary": "Festival de deux jours consacré à la nouvelle musique belge, les 12 et 13 février 2027 à Trix (Anvers), avec environ 70 groupes sur six ou sept scènes. Des billets à la journée ou pour le week-end sont en vente, et le camping sur place est mentionné.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Trix (Anvers)"
     },
@@ -42722,7 +42622,7 @@
       "id": "web-op-ra-royal-de-wallonie-musica-da-camera-2027-02-21",
       "title": "Musica da camera",
       "category": "concert",
-      "venue": "Opéra Royal de Wallonie-Liège",
+      "venue": "Opéra Royal de Wallonie",
       "city": "Liège",
       "lat": 50.6432887,
       "lon": 5.5702932,
@@ -42794,7 +42694,7 @@
       "end": "2027-02-21T18:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-53feef42d09c6d1e46f3.jpg",
       "url": "https://www.ticketmaster.be/event/ambre-tickets/896364476",
-      "summary": "Révélée au grand public en remportant la 13? saison de la Star Academy, Ambre ouvre aujourd'hui un nouveau chapitre de son histoire. Avec << j'me demande >>, son premier single, elle dévoile un univers sincère et profondément intime, porté par une voix singulière et un univers musical intense. Après",
+      "summary": "Révélée au grand public en remportant la 13e saison de la Star Academy, Ambre ouvre aujourd'hui un nouveau chapitre de son histoire. Avec << j'me demande >>, son premier single, elle dévoile un univers sincère et profondément intime, porté par une voix singulière et un univers musical intense. Après",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -43503,7 +43403,9 @@
       "summary": "Pony Pony Run Run, groupe pop français des années 2010 (tube « Hey You »), revient après dix ans d'absence avec de nouveaux titres, ses hits et un show au final explosif. Concert le 4 mars 2027 au Reflektor, dans le cadre d'une tournée.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/351bd441de3b42be96c54a25410a21a6/"
@@ -43630,14 +43532,14 @@
       "end": "2027-03-05T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-728879bbe5d72e8137a2.jpg",
       "page_url": "https://reflektor.be/concert/roni-kaspi/",
-      "url": "https://shop.paylogic.com/d9fcd4007bd840c498fc50e6c5f4d954",
+      "url": "https://shop.paylogic.com/5541a9a8216f4186abc112db7471d271",
       "summary": "Concert de Roni Kaspi, batteuse, autrice-compositrice-interprète et productrice, au Regina Club à Liège le 5 mars 2027. Elle y mêle les fondamentaux du jazz à la pop alternative, à la soul, aux musiques du monde et aux sonorités électroniques.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/d9fcd4007bd840c498fc50e6c5f4d954"
+      "tickets": "https://shop.paylogic.com/5541a9a8216f4186abc112db7471d271"
     },
     {
       "id": "tm-Z698xZG2Z1k7Op6fJ",
@@ -44236,13 +44138,15 @@
       "lon": 4.7137996,
       "start": "2027-03-13T20:00:00",
       "end": "2027-03-13T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7e88f9c672af419aaf4e.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8d4becbbd1a8e422e72c.jpg",
       "page_url": "https://www.hetdepot.be/concert/2027/live-nation-presents-merol",
       "url": "https://www.hetdepot.be/concert/2027/live-nation-presents-merol",
       "summary": "Merol présente son show électropunk aux influences rock et techno, autour de son nouvel album « Leve de Feeks ». Elle y interprète aussi ses tubes, comme « Hou Je Bek » et « Bef Me ».",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Het Depot (Louvain)",
       "time_known": true
@@ -45059,7 +44963,9 @@
       "summary": "Concert du groupe post-punk The Chameleons au Reflektor, le 21 mars 2027, avec leurs guitares éthérées et des titres issus de leurs albums cultes des années 80. Réputés pour leurs performances live intenses et chargées d'émotion, ils sont revenus en 2021 autour de Mark Burgess et Reg Smithies.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/3c859bbfa60b40a69566b9a4144a45f8"
@@ -45293,14 +45199,14 @@
       "end": "2027-03-26T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c1cca961e4802fd6ecfe.png",
       "page_url": "https://reflektor.be/concert/berode-2/",
-      "url": "https://shop.paylogic.com/f392511656854e3ab20f38240338c21a",
+      "url": "https://shop.paylogic.com/ead758da39554f3fb7e92fca14d3f5c4/",
       "summary": "Concert de Bérode (Quentin Maquet), auteur-compositeur liégeois, avec son nouveau groupe Club Masala, au Reflektor. Un set de chansons entre intime et absurde, mélancolie et humour, aux sonorités jazz, cuivrées et festives, en avant-goût de son premier album.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/f392511656854e3ab20f38240338c21a"
+      "tickets": "https://shop.paylogic.com/ead758da39554f3fb7e92fca14d3f5c4/"
     },
     {
       "id": "tm-Z698xZG2Z1kbF7OPg",
@@ -45432,6 +45338,28 @@
       "source": "Ticketmaster",
       "tickets": "https://www.ticketmaster.be/event/easy-lover-tribute-to-phil-collins--genesis-tickets/1438135583",
       "address": "Place du Martyr, 16, 4800 Verviers",
+      "time_known": true
+    },
+    {
+      "id": "tm-Z698xZG2Z1kaIFY_8",
+      "title": "MARINE",
+      "category": "concert",
+      "venue": "Vorst Nationaal/Forest National",
+      "city": "Forest (Brussels)",
+      "lat": 50.80999,
+      "lon": 4.32601,
+      "start": "2027-03-27T20:00:00",
+      "end": "2027-03-27T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9cac924f098abcfff55f.jpg",
+      "url": "https://www.ticketmaster.be/event/marine-tickets/268230650",
+      "summary": "The complete timing can be found a few days before the concert on www.forest-national.be",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/marine-tickets/268230650",
+      "address": "Avenue Victor Rousseau 208, 1190 Forest (Brussels)",
       "time_known": true
     },
     {
@@ -46749,14 +46677,14 @@
       "end": "2027-04-23T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-45caaeb488c213e60787.jpg",
       "page_url": "https://reflektor.be/concert/carbonne/",
-      "url": "https://shop.paylogic.com/78a86cb256704a258666faf0f0e28039",
+      "url": "https://shop.paylogic.com/f392511656854e3ab20f38240338c21a",
       "summary": "Concert de Carbonne, chanteur né près de Montpellier, entouré de membres de sa famille et de ses amis musiciens. Ses chansons abordent des thèmes universels, parfois durs, avec une certaine légèreté et un son sincère aux couleurs du sud.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/78a86cb256704a258666faf0f0e28039"
+      "tickets": "https://shop.paylogic.com/f392511656854e3ab20f38240338c21a"
     },
     {
       "id": "tm-Z698xZG2Z16vf94gua",
@@ -46916,6 +46844,28 @@
       "time_known": true
     },
     {
+      "id": "tm-LvZ18Qiz2DVmzbSecOQTD",
+      "title": "Derek Ogilvie",
+      "category": "family",
+      "venue": "NH Brugge",
+      "city": "Brugge",
+      "lat": 51.20398,
+      "lon": 3.21646,
+      "start": "2027-04-25T13:30:00",
+      "end": "2027-04-25T13:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6dd4d33e290ed0391835.jpg",
+      "url": "https://www.universe.com/events/derek-ogilvie-upclose-and-personal-tickets-MP93CW?ref=ticketmaster",
+      "summary": "",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.universe.com/events/derek-ogilvie-upclose-and-personal-tickets-MP93CW?ref=ticketmaster",
+      "address": "Boeveriestraat 2, 8000 Brugge",
+      "time_known": true
+    },
+    {
       "id": "tm-Z698xZG2Z16vpv8z7U",
       "title": "Vrienden voor het Leven",
       "category": "concert",
@@ -46935,6 +46885,28 @@
       "source": "Ticketmaster",
       "tickets": "https://www.ticketmaster.be/event/vrienden-voor-het-leven-tickets/1581438136",
       "address": "Trichterheideweg, 3500 Hasselt",
+      "time_known": true
+    },
+    {
+      "id": "tm-Z698xZG2Z16vqIud7k",
+      "title": "Wishbone Ash",
+      "category": "concert",
+      "venue": "Spirit of 66",
+      "city": "Verviers",
+      "lat": 50.59353,
+      "lon": 5.86109,
+      "start": "2027-04-28T20:00:00",
+      "end": "2027-04-28T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-16469bdf8a292ee4eb20.jpg",
+      "url": "https://www.ticketmaster.be/event/wishbone-ash-tickets/1768343106",
+      "summary": "Road Warriors Tour 2027",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/wishbone-ash-tickets/1768343106",
+      "address": "Place du Martyr, 16, 4800 Verviers",
       "time_known": true
     },
     {
@@ -48333,16 +48305,14 @@
       "end": "2027-07-03T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-eceea0f631385bf40e24.jpg",
       "page_url": "https://reflektor.be/concert/fat-freddys-drop/",
-      "url": "https://shop.paylogic.com/5541a9a8216f4186abc112db7471d271",
+      "url": "https://shop.paylogic.com/78a86cb256704a258666faf0f0e28039",
       "summary": "Concert de Fat Freddy's Drop, groupe originaire de Wellington (Nouvelle-Zélande) mêlant reggae, dub, soul, techno et jazz. Le groupe y revisite ses classiques comme « Based On A True Story », « Blackbird » et « BAYS » dans une ambiance dancefloor.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/5541a9a8216f4186abc112db7471d271"
+      "tickets": "https://shop.paylogic.com/78a86cb256704a258666faf0f0e28039"
     },
     {
       "id": "tm-Z698xZG2Z16eZ_oUGK",
@@ -48559,7 +48529,9 @@
       "summary": "Concert du groupe de rock britannique The Mission, formé en 1985 et auteur de titres comme « Wasteland » et « Tower of Strength ». Reformé en 2011, le groupe a vendu plus de cinq millions d’albums dans le monde.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)"
     },
@@ -48855,7 +48827,9 @@
       "summary": "Pleymo est un groupe français de nu metal formé en 1997, connu pour son énergie brute et ses influences mêlant rock, métal et hip-hop. 250 000 albums vendus dans le monde entier, des nominations aux Victoires de la Musique et aux MTV Music Awards ont fait de Pleymo un groupe majeur sur la scène rock",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
       "end_known": true,
@@ -49109,6 +49083,28 @@
       "time_known": true,
       "tickets": "https://www.vorst-nationaal.be/fr/evenement/hoshi-b879b3ce",
       "end_known": true
+    },
+    {
+      "id": "tm-Z698xZG2Z16v8FaYFJ",
+      "title": "DE SPIEKPIETJES 2027: FEEST VOOR SINTERKLAAS",
+      "category": "theatre",
+      "venue": "Trixxo Theater Hasselt",
+      "city": "Hasselt",
+      "lat": 50.93311,
+      "lon": 5.36207,
+      "start": "2027-12-05T15:00:00",
+      "end": "2027-12-05T15:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8880f01ee2fdc163ce13.jpg",
+      "url": "https://www.ticketmaster.be/event/de-spiekpietjes-2027-feest-voor-sinterklaas-tickets/1408270226",
+      "summary": "The complete timing can be found a few days before the show on www.trixxo-theater.be.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/de-spiekpietjes-2027-feest-voor-sinterklaas-tickets/1408270226",
+      "address": "Trichterheideweg, 3500 Hasselt",
+      "time_known": true
     },
     {
       "id": "web-le-forum-li-ge-ycare-r-silience-tour-2027-12-11",
