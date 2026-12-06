@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:30:45",
+ "generated": "2026-12-06T11:10:14",
  "events": [
   {
    "id": "oa-57605118",
@@ -9,7 +9,7 @@
    "city": "Pithiviers",
    "lat": 48.173298,
    "lon": 2.241995,
-   "start": "2026-12-05T00:00:00",
+   "start": "2026-12-06T16:00:00",
    "end": "2027-06-27T23:59:00",
    "image": "https://img.openagenda.com/main/3e6200436bab43d7a75309c2287cba94.full.image.jpg",
    "image_credit": "Mémorial de la Shoah",
@@ -21,7 +21,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (TEST Loiret - Tourinsoft)"
+   "source": "OpenAgenda (TEST Loiret - Tourinsoft)",
+   "time_known": true
   },
   {
    "id": "oa-69765287",
@@ -31,7 +32,7 @@
    "city": "Chilleurs-aux-bois",
    "lat": 48.063846,
    "lon": 2.152048,
-   "start": "2026-12-05T00:00:00",
+   "start": "2026-12-06T00:00:00",
    "end": "2026-12-31T23:59:00",
    "image": "https://img.openagenda.com/main/cd983425871e4bd08b3ccca44a164c9e.full.image.jpg",
    "image_credit": "Département du Loiret / Johnatan Savarit",
@@ -53,7 +54,7 @@
    "city": "Chilleurs-aux-bois",
    "lat": 48.063846,
    "lon": 2.152048,
-   "start": "2026-12-05T10:00:00",
+   "start": "2026-12-06T10:00:00",
    "end": "2026-12-06T17:30:00",
    "image": "https://img.openagenda.com/main/321e1bde7e4c4dd9b4318f0f29bad2a3.full.image.jpg",
    "image_credit": "Département du Loiret / Johnatan Savarit",
@@ -62,7 +63,7 @@
    "summary": "Faîtes vos emplettes au Château de Chamerolles. Une cinquantaine d'artisans locaux participent à la 2ème édition du marché de Noël. Ateliers créatifs, spectacles de jonglerie de feu, chorale ... et",
    "price_from": null,
    "free": true,
-   "hours": "2 dates : sam. 5 et dim. 6 déc.",
+   "hours": null,
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (TEST Loiret - Tourinsoft)"
@@ -88,28 +89,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (TEST Loiret - Tourinsoft)"
-  },
-  {
-   "id": "dt-8ff79b3d-8f78-3b3f-a3eb-b7c3f66f4471",
-   "title": "Visite guidée de l'exposition \"Spirou dans la tourmente de la Shoah\"",
-   "category": "expo",
-   "venue": "",
-   "city": "",
-   "lat": 48.173504,
-   "lon": 2.242292,
-   "start": "2026-12-06T16:00:00",
-   "end": "2027-06-06T23:00:00",
-   "image": "https://centre.media.tourinsoft.eu/upload/Exposition-Spirou.jpg",
-   "image_credit": "©Mémorial de la Shoah",
-   "url": null,
-   "page_url": null,
-   "summary": "Partez à la découverte de l'histoire de Spirou pendant la Seconde Guerre mondiale",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "oa-34954112",
@@ -308,6 +287,28 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (TEST Loiret - Tourinsoft)"
+  },
+  {
+   "id": "oa-6222610",
+   "title": "Apéro des randonneurs — Pithiviers",
+   "category": "party",
+   "venue": "Centre-ville de Pithiviers",
+   "city": "Pithiviers",
+   "lat": 48.17185,
+   "lon": 2.25185,
+   "start": "2026-12-18T19:00:00",
+   "end": "2026-12-18T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://openagenda.com/randodate/events/apero-des-randonneurs-pithiviers-5234689",
+   "page_url": "https://openagenda.com/randodate/events/apero-des-randonneurs-pithiviers-5234689",
+   "summary": "Apéro entre randonneurs à Pithiviers pour préparer une vraie sortie : itinéraires, niveau, covoiturage. Petit groupe (8 max). Inscription gratuite sur RandoDate",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (RandoDate — apéros et randonnées entre célibataires)"
   },
   {
    "id": "oa-77649847",

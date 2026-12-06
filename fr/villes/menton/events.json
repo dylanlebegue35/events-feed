@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:30:33",
+ "generated": "2026-12-06T11:09:51",
  "events": [
   {
    "id": "dt-02783d62-bb51-3f6b-b3ec-e5a0a2d18e2b",
@@ -55,8 +55,8 @@
    "lon": 7.497559,
    "start": "2026-12-18T20:00:00",
    "end": "2026-12-18T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJi7e8_2HpzRIR349VVqpxpe4/photos/AV-0GLeo4Sbrdc-wKlf44waMtrujp10kTTY7xOhDWVvy3dllvYDppMbCwUYabdaNtBPfdMCIf05kD10yx3qvctCATwHiH_yB59wlfr-RcISCRhvKuUTeuJsGZH8iPpfbGoi5ERRIwoE7Xv1qDFBs9B9bnipS9lt2T1sTe1EWXKySLvd7qL27Tmt3eFOo0lbtqJEeORSG61OqVx5iPvqMqINUfLvNUpM6J6J0nzjZvqsU6Pv4AnmOwY6Ov-nBg7qy_VzB40O45m-L90wSlTqT4AIHROOzUkM-wScPNXQ50oRpYdcM0EH4NKJ77A4fMOk-FwOrV_iDFCvXNPSdZCKAcJpHAV2fKr-jIjZrPHxEEUxkKZV-l-Y0bhrrwv9l_aOVtmW-YF6Gl5Ew3Sef3lrOekeIbwUHSdKcCYg",
+   "image_credit": "Photo : PALAIS DE L'EUROPE · Lia Rivera · Google Maps",
    "url": "https://www.ticketmaster.fr/fr/manifestation/michael-the-show-billet/idmanif/653578/idtier/18864121",
    "page_url": null,
    "summary": "MICHAEL THE SHOW à Menton, PALAIS DE L'EUROPE",
@@ -65,7 +65,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7uM7b",
@@ -77,8 +78,8 @@
    "lon": 7.499984,
    "start": "2026-12-18T20:00:00",
    "end": "2026-12-18T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ--y2KmDpzRIRHz18XuP6-7U/photos/AV-0GLf0Bf8mi-4NzcMZJyLILwZtqvdXeKebByWsZHyU6SeqqssM4PE7svkoDzSj0XlB2K6czr6uocKhcfgmau44h82Nnwjp0q_id9BZrtxRTeExAzIihyFU1xWd-xRfX6ZHzdDLckdlphQAiwkHgtwOS2-SJphNX80Kwp8q7e4h0paFs8Mjt6GWA5ah6ADVLzm9FVxd3z3u0VG_ZoHtW1F8MjFdhMYYNPVMrohdFVSFGioYETFy7RS60ueid3gUTWNncd-iqAOmMEvteeSOI4Hb97TT8zg1mJZ3Y9V2sN_nS6i8hkkbFiy6QKVAgP6PKruj4URdU7VZNydKKVQkfoG-fnrowKFtYMuqiUghtJwpz3PdS68bHh-LSVcmW-EZgUziftUjfNTkCNoVa4zPbWUsd3uXw1g2h1U",
+   "image_credit": "Photo : CASINO BARRIERE DE MENTON · Luca Caruso · Google Maps",
    "url": "https://www.ticketmaster.fr/fr/manifestation/gospel-dream-billet/idmanif/666420/idtier/18864121",
    "page_url": null,
    "summary": "GOSPEL DREAM à Menton, CASINO BARRIERE DE MENTON",
@@ -87,7 +88,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7uJ7F",
@@ -110,6 +112,28 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "dt-f4dbc25c-8144-3502-8da6-8da6bedb9d8e",
+   "title": "Ateliers de Noël",
+   "category": "sport",
+   "venue": "Jardin du Palais de Carnolès",
+   "city": "Menton",
+   "lat": 43.766659,
+   "lon": 7.4884,
+   "start": "2026-12-23T15:00:00",
+   "end": "2026-12-30T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Les mercredis 23 et 30 décembre, les Jardins d’exception de Menton vous invitent à célébrer les fêtes autrement, au Palais de Carnolès, autour d'un atelier créatif et gourmand inspiré de leur patrimoine végétal",
+   "price_from": 10.0,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   }
  ]
 }
