@@ -1,7 +1,6 @@
 {
 "_aide": "Cache de build_events.py (photos des événements) : adresses en échec (réessayées après 3 jours), grandes versions trouvées sur les pages (relues après 7 jours), dernier jour d'utilisation de chaque copie posters/ext-… (effacée après 21 jours sans événement). Peut être vidé sans risque.",
 "attente": {
-"https://botanique.be/sites/default/files/styles/event_overview/public/2026-05/B0057652-Edit.jpg?itok=cD8s4eF9": "2026-12-06",
 "https://botanique.be/sites/default/files/styles/event_overview/public/2026-06/SI%CC%88AN%20ABLE%20annonce%20Bota.jpg?itok=_jy8B2WL": "2026-12-03",
 "https://botanique.be/sites/default/files/styles/event_overview/public/2026-07/Photo%201%20Kadavar_Credit%20Marina%20Monaco.jpg?itok=DaKSoReb": "2026-12-05",
 "https://botanique.be/sites/default/files/styles/event_overview/public/2026-07/WhatsApp%20Image%202026-07-13%20at%2013.34.33%20%281%29.jpeg?itok=h_2GY2yI": "2026-12-06",
@@ -41,6 +40,10 @@
 "https://agenda.enwallonie.be/huy/homepage/ae37d6dea84944e2b216863c9a64a7d6/@@images/image-430-ed2d58d496c292afc0263ae20d26e34d.jpeg": {
 "raison": "trop petite (430×257)",
 "t": "2026-12-04"
+},
+"https://agenda.enwallonie.be/huy/homepage/d454a200c0b54a149fad1ae50e317f77/@@images/image-430-ec15ae4c49195daeec098e26dafa2393.jpeg": {
+"raison": "trop petite (430×257)",
+"t": "2026-12-06"
 },
 "https://agenda.enwallonie.be/huy/homepage/d4eeab5b044f41a89ad7fbaa93600018/@@images/image-430-89e5a8ce43026fcfcc29e8c6144b0d26.jpeg": {
 "raison": "trop petite (430×257)",
@@ -955,6 +958,13 @@
 "logo": [],
 "t": "2026-11-30"
 },
+"https://www.huy.be/agenda/marche-de-noel-au-shopping-batta?u=d454a200c0b54a149fad1ae50e317f77|image-430-ec15ae4c49195daeec098e26dafa2393": {
+"images": [
+"https://agenda.enwallonie.be/huy/homepage/d454a200c0b54a149fad1ae50e317f77/@@images/image-430-ec15ae4c49195daeec098e26dafa2393.jpeg"
+],
+"logo": [],
+"t": "2026-12-06"
+},
 "https://www.huy.be/agenda/marche-de-noel-de-la-maison-de-lenfant?u=642d5f362d6d43228df74bfa9e866b93|image-430-57bf3ca9c84dadb1e55d37caf6fa58ad": {
 "images": [
 "https://agenda.enwallonie.be/huy/homepage/642d5f362d6d43228df74bfa9e866b93/@@images/image-430-57bf3ca9c84dadb1e55d37caf6fa58ad.jpeg"
@@ -1700,7 +1710,7 @@
 "ext-261a7e3f9d8cac93259c.jpg": "2026-12-03",
 "ext-266ad9b2ed7f7d626341.jpg": "2026-12-06",
 "ext-26cc8daa8c2a01b08a4e.webp": "2026-12-06",
-"ext-275e3f7ccbbe172f0c39.jpg": "2026-12-05",
+"ext-275e3f7ccbbe172f0c39.jpg": "2026-12-06",
 "ext-27ce65ebd5c04b9514ff.jpg": "2026-12-06",
 "ext-27e93c68d2eecaee70bc.jpg": "2026-12-06",
 "ext-280d565f0c04514e2f45.jpg": "2026-12-06",
@@ -1752,6 +1762,7 @@
 "ext-3582f5c981b40e3b3c67.jpg": "2026-12-06",
 "ext-3586a91644aabd469728.jpg": "2026-12-05",
 "ext-3634038e17d9f26bc64a.jpg": "2026-12-06",
+"ext-3681de8523a1a9a5eacc.jpg": "2026-12-06",
 "ext-374321d835da8d42dd1d.jpg": "2026-12-04",
 "ext-37a3dd142731b9bd9f71.jpg": "2026-11-30",
 "ext-3880d50fbbfebaa0e30e.jpg": "2026-12-06",
@@ -1836,6 +1847,7 @@
 "ext-4e7a7b9d29eddaaab3a6.jpg": "2026-12-01",
 "ext-4eb3418eb657ec0e2953.jpg": "2026-12-06",
 "ext-4f0edfb2b42cd8837b77.jpg": "2026-12-06",
+"ext-4f2e2c9d08c57d701fbb.jpg": "2026-12-06",
 "ext-4f3e9d9875daebcc17b0.jpg": "2026-12-05",
 "ext-4f47567dc4f8284e7fc1.jpg": "2026-12-06",
 "ext-4f4f6059781bff695634.jpg": "2026-12-06",
@@ -1864,6 +1876,7 @@
 "ext-55b5e6eef426fb844fc6.jpg": "2026-12-06",
 "ext-55df866d21b6d24c4dc3.jpg": "2026-12-05",
 "ext-55e7281d5570c610dc9c.jpg": "2026-12-06",
+"ext-56acf4b96f8321b6ff62.jpg": "2026-12-06",
 "ext-56e7c77ace185e68975f.jpg": "2026-12-06",
 "ext-5714531693d7142d3d16.jpg": "2026-12-03",
 "ext-575180835f351ec3a239.jpg": "2026-12-06",
@@ -1891,7 +1904,7 @@
 "ext-5b6a55bd2c9976d47939.jpg": "2026-12-06",
 "ext-5bab261621bba4dff020.jpg": "2026-12-06",
 "ext-5be33158a02769b8a3f8.jpg": "2026-12-01",
-"ext-5c09b76b8f6c9dd848cf.webp": "2026-12-05",
+"ext-5c09b76b8f6c9dd848cf.webp": "2026-12-06",
 "ext-5c4e8b3a93ba7c77ec0f.jpg": "2026-12-06",
 "ext-5c7c2f16870367387808.jpg": "2026-12-06",
 "ext-5c7f0772f288a43d8caa.jpg": "2026-12-06",
@@ -1925,7 +1938,7 @@
 "ext-64acd00384d0dc3bca11.webp": "2026-12-06",
 "ext-64b5e2dceb44bf660d73.jpg": "2026-12-03",
 "ext-64de70986bb0f1074984.jpg": "2026-11-30",
-"ext-64fc88f396a3b3740e83.jpg": "2026-12-03",
+"ext-64fc88f396a3b3740e83.jpg": "2026-12-06",
 "ext-653532dde9d35e0107d8.jpg": "2026-12-06",
 "ext-65363b08009260b105fb.jpg": "2026-12-03",
 "ext-6559a956b7c7a0f680b7.webp": "2026-12-02",
@@ -2155,6 +2168,7 @@
 "ext-a3480b13b698ca54fcfa.jpg": "2026-12-01",
 "ext-a35302e61d8b23851774.jpg": "2026-12-06",
 "ext-a374ecd9cd56cffd46e6.jpg": "2026-12-06",
+"ext-a3e7d1bc7807a5054f38.jpg": "2026-12-06",
 "ext-a4535db75b30e690f3cb.jpg": "2026-12-05",
 "ext-a532ccc3cfdb937d9574.jpg": "2026-12-06",
 "ext-a5413f1ac4e9017fb111.webp": "2026-12-06",
@@ -2288,6 +2302,7 @@
 "ext-cbd1b87730693d1f5fa2.jpg": "2026-12-04",
 "ext-cc1ebdbf1944bd6cebd4.jpg": "2026-12-06",
 "ext-cc8e764fe3a92d8e549c.jpg": "2026-12-04",
+"ext-cd2d635d7d14d89cf8c4.jpg": "2026-12-06",
 "ext-cd762145303113789622.jpg": "2026-12-06",
 "ext-cdb0a76ba1aa2b7fdf38.jpg": "2026-12-06",
 "ext-ceb1eee1af2d8a60b225.jpg": "2026-12-06",
@@ -2404,6 +2419,7 @@
 "ext-f18333a7959ed4122c4a.jpg": "2026-12-05",
 "ext-f19845496cd26560da76.jpg": "2026-12-06",
 "ext-f1c2835cce31a6b8dcd7.jpg": "2026-12-06",
+"ext-f1c9cfacee8b9b3101a2.jpg": "2026-12-06",
 "ext-f1cc4efb0d7755715f1f.jpg": "2026-12-06",
 "ext-f20208971053d351f58a.jpg": "2026-12-06",
 "ext-f2608afc153326a026cf.jpg": "2026-12-06",
