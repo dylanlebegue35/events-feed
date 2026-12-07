@@ -57,7 +57,10 @@ def ecoule(limite):
 
 def note(source, **kw):
     if "erreur" in kw:            # le rapport est public : pas d'adresse signée ni de texte arbitraire d'une source
-        kw["erreur"] = re.sub(r"[^\w\s:().,'/=+-]", " ", URL_SIGNEE.sub(" [adresse retirée] ", str(kw["erreur"])))[:200]
+        erreur, cle = str(kw["erreur"]), (os.environ.get("TICKETMASTER_KEY") or "").strip()
+        if cle:                   # ceinture en plus : la clé du passage n'est jamais recopiée
+            erreur = erreur.replace(cle, "***").replace(quote(cle), "***")
+        kw["erreur"] = re.sub(r"[^\w\s:().,'/=+-]", " ", URL_SIGNEE.sub(" [adresse retirée] ", erreur))[:200]
     RAPPORT["sources"].append(dict(source=source, **kw))
     print(f"[{(time.time() - DEBUT) / 60:.1f} min] {source} : " + ", ".join(f"{k}={v}" for k, v in kw.items()), flush=True)
 
@@ -972,54 +975,169 @@ def facebook_fr(maintenant, horizon):
 
 
 # ============================================================ 3. Ticketmaster (clé gardée côté robot, jamais dans l'app)
+TM_PAS = 0.25                  # au plus 4 départs de requêtes par seconde (limite de Ticketmaster : 5)
+_tm_dernier = [0.0]
+TM_MAX_REQUETES = 1500         # par passage (~800 attendues) : le quota du jour (5 000) est partagé avec la Belgique
+_tm_envois = [0]               # chaque essai envoyé compte dans ce quota
+
+
+def _tm_demande(url):
+    """Une requête Ticketmaster : (données, None) ou (None, cause). La cause est toujours un mot à nous : le texte de
+    Ticketmaster peut contenir la clé (« Identifier : … ») et le rapport du robot est public."""
+    cause = "autre refus"
+    for essai in range(3):
+        attente = _tm_dernier[0] + TM_PAS - time.time()
+        if attente > 0:
+            time.sleep(attente)
+        _tm_dernier[0] = time.time()
+        _tm_envois[0] += 1
+        raw = subprocess.run(["curl", "-s", "--max-time", "20", url], capture_output=True, text=True, errors="replace").stdout
+        try:
+            data = json.loads(raw)
+            faute = str((data.get("fault") or {}).get("faultstring") or "; ".join(
+                str(e.get("detail") or e.get("code") or "") for e in data.get("errors") or [])).lower()
+        except Exception:
+            cause = "réponse illisible"
+        else:
+            if not faute:
+                return data, None
+            if "quota" in faute:
+                return None, "quota du jour atteint"          # inutile d'insister, et la Belgique a la même clé
+            if "spike" not in faute and "rate limit" not in faute:
+                return None, "autre refus"
+            cause = "trop de demandes"
+        if essai < 2:
+            time.sleep((1, 3)[essai])
+    return None, cause
+
+
+def _tm_page(data):
+    """(spectacles, nombre de pages) d'une réponse, quelle que soit sa forme : une réponse bizarre pour une ville ne doit
+    pas faire tomber Ticketmaster pour toute la France."""
+    emb, page = data.get("_embedded"), data.get("page")
+    items = emb.get("events") if isinstance(emb, dict) else None
+    try:
+        pages = int(page.get("totalPages") or 1)
+    except Exception:
+        pages = 1
+    return [it for it in items if isinstance(it, dict)] if isinstance(items, list) else [], pages
+
+
+def _tm_voulu(it):
+    """Comme le filtre « classificationName » de Ticketmaster : un des niveaux du classement est dans notre liste."""
+    voulus = {s.lower() for s in be.TM_SEGMENTS}
+    return any(isinstance(c, dict) and any(isinstance(c.get(k), dict) and str(c[k].get("name") or "").lower() in voulus
+                                           for k in ("segment", "genre", "subGenre", "type", "subType"))
+               for c in (it["classifications"] if isinstance(it.get("classifications"), list) else []))
+
+
 def ticketmaster_fr(vs, maintenant, horizon):
+    """(événements, bilan) ; bilan = villes pas lues en entier (« ratees »), nombre de requêtes et causes des échecs.
+    8/12 : quatre requêtes par ville (~1 600 par passage) frôlaient les 12 minutes de lecture et, avec plusieurs passages le
+    même jour, le quota du jour (5 000) : des villes perdaient leurs spectacles. Une seule requête suffit quand une ville a
+    200 résultats au plus."""
     key = (os.environ.get("TICKETMASTER_KEY") or "").strip()
     if not key:
         raise RuntimeError("TICKETMASTER_KEY absente (normal sur le Mac : la clé ne vit que dans GitHub)")
-    found, erreurs, reponses = {}, [], 0
+    found, causes, ratees, vus, compte = {}, {}, set(), set(), {"requetes": 0, "reponses": 0}
+    _tm_envois[0] = 0
     fin_iso = (maintenant + timedelta(days=HORIZON_JOURS)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    for v in vs:
-        if ecoule(FIN_SOURCES):
-            erreurs.append("temps écoulé")
-            break
-        for seg in be.TM_SEGMENTS:
-            for page in range(3):                    # Paris : plus de 200 événements par segment
-                url = ("https://app.ticketmaster.com/discovery/v2/events.json?apikey=" + quote(key) +
-                       f"&latlong={v['lat']},{v['lon']}&radius={int(v.get('rayon_evenements_km', 15))}&unit=km&countryCode=FR"
-                       f"&size=200&page={page}&sort=date,asc&locale=*&endDateTime={fin_iso}&classificationName={quote(seg)}")
-                raw = subprocess.run(["curl", "-s", "--max-time", "30", url], capture_output=True, text=True).stdout
-                time.sleep(0.25)                     # 5 requêtes par seconde au plus
-                try:
-                    data = json.loads(raw)
-                except Exception:
-                    erreurs.append("réponse illisible")
+    stop = None
+    # un jour dans un sens, un jour dans l'autre : si le temps manquait, ce ne seraient pas toujours les mêmes villes
+    for v in (list(vs) if maintenant.toordinal() % 2 == 0 else list(vs)[::-1]):
+        if not stop and ecoule(FIN_SOURCES):
+            stop = "temps écoulé"
+        if not stop and max(compte["requetes"], _tm_envois[0]) >= TM_MAX_REQUETES:
+            stop = "plafond de requêtes"
+        if stop:
+            ratees.add(v["slug"])
+            causes[stop] = causes.get(stop, 0) + 1
+            continue
+        base = ("https://app.ticketmaster.com/discovery/v2/events.json?apikey=" + quote(key) +
+                f"&latlong={v['lat']},{v['lon']}&radius={int(v.get('rayon_evenements_km', 15))}&unit=km&countryCode=FR"
+                f"&size=200&sort=date,asc&locale=*&endDateTime={fin_iso}")
+
+        def lire(suite):
+            # aussi entre deux requêtes d'une grande ville : ni le temps ni le plafond ne sont dépassés
+            if ecoule(FIN_SOURCES):
+                data, cause = None, "temps écoulé"
+            elif max(compte["requetes"], _tm_envois[0]) >= TM_MAX_REQUETES:
+                data, cause = None, "plafond de requêtes"
+            else:
+                data, cause = _tm_demande(base + suite)
+                compte["requetes"] += 1
+            if cause:
+                causes[cause] = causes.get(cause, 0) + 1
+                ratees.add(v["slug"])
+            else:
+                compte["reponses"] += 1
+            return data, cause
+
+        items, arret = [], ("quota du jour atteint", "temps écoulé", "plafond de requêtes")
+        data, cause = lire("&page=0")
+        premiers, pages = _tm_page(data) if data is not None else ([], 0)
+        if data is not None and pages <= 1:
+            items = [it for it in premiers if _tm_voulu(it)]
+        elif data is not None:                       # grande ville : genre par genre (Paris : plus de 200 par genre)
+            for seg in be.TM_SEGMENTS:
+                for page in range(3):
+                    data, cause = lire(f"&page={page}&classificationName={quote(seg)}")
+                    if data is None:
+                        break
+                    suite, pages = _tm_page(data)
+                    items += suite
+                    if page + 1 >= pages:
+                        break
+                if cause in arret:
                     break
-                faute = (data.get("fault") or {}).get("faultstring") or "; ".join(
-                    e.get("detail") or e.get("code") or "" for e in data.get("errors") or [])
-                if faute:
-                    erreurs.append(faute)
-                    break
-                reponses += 1
-                for it in (data.get("_embedded") or {}).get("events", []):
-                    ev = _tm_evenement(it, v, maintenant)
-                    if not ev:
-                        continue
-                    k = (re.sub(r"\W+", "", plat(ev["title"])), plat(ev["venue"]))
-                    if k in found:                   # même spectacle sur plusieurs dates : une fiche, « jusqu'au » la dernière
-                        first = found[k]
-                        if ev["start"] < first["start"]:
-                            ev["end"] = max(first["end"], ev["end"])
-                            found[k] = ev
-                        else:
-                            first["end"] = max(first["end"], ev["end"])
-                    else:
-                        found[k] = ev
-                pages = (data.get("page") or {}).get("totalPages") or 1
-                if page + 1 >= pages:
-                    break
-    if erreurs and not reponses:
-        raise RuntimeError("Ticketmaster refuse toutes les requêtes : " + " | ".join(sorted(set(erreurs)))[:300])
-    return list(found.values()), sorted(set(erreurs))
+        if cause in arret:
+            stop = cause
+        for it in items:
+            vus.add("tm-" + str(it.get("id", ""))[:60])     # vu aujourd'hui, même écarté (annulé…) : jamais repris d'hier
+            try:
+                ev = _tm_evenement(it, v, maintenant)
+            except Exception:
+                continue
+            if not ev:
+                continue
+            k = (re.sub(r"\W+", "", plat(ev["title"])), plat(ev["venue"]))
+            if k in found:                           # même spectacle sur plusieurs dates : une fiche, « jusqu'au » la dernière
+                first = found[k]
+                if ev["start"] < first["start"]:
+                    ev["end"] = max(first["end"], ev["end"])
+                    found[k] = ev
+                else:
+                    first["end"] = max(first["end"], ev["end"])
+            else:
+                found[k] = ev
+    if causes and not compte["reponses"]:
+        raise RuntimeError("Ticketmaster refuse toutes les requêtes : " + ", ".join(sorted(causes)))
+    return list(found.values()), {"ratees": ratees, "vus": vus, "requetes": max(compte["requetes"], _tm_envois[0]),
+                                  "causes": causes}
+
+
+def reprendre_tm(v, frais, villes_lues, refusees, maintenant, vus=frozenset()):
+    """Pour une ville pas lue en entier : ses spectacles Ticketmaster du passage précédent, à venir, qu'aucune ville lue ne
+    couvre (une ville lue les aurait retrouvés). Sans cela, ils disparaissaient jusqu'au passage suivant."""
+    cle = lambda e: (re.sub(r"\W+", "", plat(e.get("title"))), plat(e.get("venue")))
+    ids, cles = {e["id"] for e in frais} | set(vus), {cle(e) for e in frais}
+    sans_affiche = _titres_sans_affiche()
+    out = []
+    for e in lire_json(FR / "villes" / v["slug"] / "events.json", {}).get("events", []):
+        try:
+            lat, lon = float(e["lat"]), float(e["lon"])
+            if (e["source"] != "Ticketmaster" or str(e["end"]) < maintenant.isoformat() or pas_une_sortie(e["title"])
+                    or e["id"] in ids or cle(e) in cles
+                    or km(v["lat"], v["lon"], lat, lon) > v.get("rayon_evenements_km", 15)
+                    or villes_dans_le_rayon(lat, lon, villes_lues)):
+                continue
+        except Exception:
+            continue
+        if e.get("image") and (cle_image(e["image"]) in refusees or (not e.get("image_lieu") and (
+                BANQUE_IMAGES.search(e.get("image_credit") or "") or (sans_affiche and sans_affiche.search(plat(e["title"])))))):
+            e = {**e, "image": None, "image_credit": None}
+        out.append(e)
+    return out
 
 
 def _tm_evenement(it, ville, maintenant):
@@ -1576,10 +1694,13 @@ def main(choix=()):
         note("Facebook (relevé)", ok=False, erreur=str(ex)[:200])
     # 3) Ticketmaster (cherché ville par ville, rangé dans chaque ville proche)
     t = time.time()
+    tm_ratees, tm_vus = set(), set()
     try:
-        evs, erreurs = ticketmaster_fr(a_faire, maintenant, horizon)
+        evs, bilan = ticketmaster_fr(a_faire, maintenant, horizon)
+        tm_ratees, tm_vus = bilan["ratees"], bilan.get("vus", set())
         n = sum(1 for e in evs if ranger(e, a_faire, par_ville))
-        note("Ticketmaster", evenements=n, refus=len(erreurs), secondes=round(time.time() - t))
+        note("Ticketmaster", evenements=n, requetes=bilan["requetes"], villes_pas_lues=len(tm_ratees),
+             causes=bilan["causes"], secondes=round(time.time() - t))
     except Exception as ex:
         for s in echecs:
             echecs[s].add("Ticketmaster")
@@ -1614,6 +1735,21 @@ def main(choix=()):
     # 4) photos (une seule passe pour tout), puis un fichier par ville et par département
     tous = [e for evs in par_ville.values() for e in evs] + [e for evs in par_dep.values() for e in evs]
     choisir_images(tous, refusees)
+    # après le choix des images (ces fiches ont déjà la leur) : les villes que Ticketmaster n'a pas pu lire gardent les leurs
+    if tm_ratees:
+        villes_lues = [v for v in a_faire if v["slug"] not in tm_ratees]
+        reprises = 0
+        for v in a_faire:
+            if v["slug"] not in tm_ratees:
+                continue
+            try:                                        # une reprise ratée ne doit pas empêcher d'écrire les villes
+                gardes = reprendre_tm(v, par_ville[v["slug"]], villes_lues, refusees, maintenant, tm_vus)
+            except Exception as ex:
+                print(f"  ! reprise Ticketmaster de {v['slug']} impossible : {type(ex).__name__}", file=sys.stderr)
+                continue
+            par_ville[v["slug"]] += gardes
+            reprises += len(gardes)
+        note("Ticketmaster (villes pas lues : spectacles du passage précédent gardés)", villes=len(tm_ratees), evenements=reprises)
     ecrire_json(CACHE_IMAGES, {u: v for u, v in _cache_images.items()
                                if isinstance(v, dict) and v.get("jour", "") >= (date.today() - timedelta(days=30)).isoformat()}, indent=0, trie=True)
     ancien = lire_json(INDEX_FILE, {}) if INDEX_FILE.exists() else {}
