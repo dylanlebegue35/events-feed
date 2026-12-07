@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-07T20:23:21",
+  "genere": "2026-12-07T20:47:44",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -8,8 +8,6 @@
       "ia_a_trouve": 37,
       "gardes": 37,
       "ecartes": 0,
-      "morceaux": 3,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -53,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40421,
+      "page_caracteres": 40423,
       "ia_a_trouve": 119,
       "gardes": 119,
       "ecartes": 0,
@@ -93,8 +91,6 @@
       "ia_a_trouve": 2,
       "gardes": 0,
       "ecartes": 2,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -122,8 +118,6 @@
       "ia_a_trouve": 46,
       "gardes": 46,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -278,7 +272,13 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers, Gand, Louvain, Bruges, Bruxelles, Namur, Mons, Charleroi"
+      "erreur": "villes gardées du passage précédent : Liège, Verviers, Tournai, Anvers, Gand, Bruges, Bruxelles, Namur, Mons, Charleroi"
+    },
+    {
+      "source": "Google : photos des lieux (rattrapage)",
+      "ok": true,
+      "cherches": 1,
+      "restent": 0
     },
     {
       "source": "Google : notes des restos et bars",
@@ -287,8 +287,8 @@
       "lues": 0,
       "lectures_du_mois": 2000,
       "plafond": 2000,
-      "notes_publiees": 7705,
-      "retires": 59,
+      "notes_publiees": 5231,
+      "retires": 36,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -306,31 +306,38 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1673
+      "a_lire": 841
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 40,
-      "cartes": 2657,
-      "reservations": 307
+      "sites_lus": 44,
+      "cartes": 1718,
+      "reservations": 191
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 23
+      "fusionnes": 24
+    },
+    {
+      "source": "Liens photo courts (photo_refs)",
+      "ok": true,
+      "references": 6781,
+      "fichiers_ecrits": 256,
+      "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
       "avec_photo": 1916,
       "total": 1927,
-      "copiees_dans_posters": 3,
+      "copiees_dans_posters": 0,
       "grandes_versions": 67,
       "photos_du_lieu": 61,
       "copies_effacees": 0,
       "pages_relues": 0,
-      "secondes": 2
+      "secondes": 0
     }
   ],
   "avec_image": 1916,
@@ -437,25 +444,25 @@
   "fiches": {
     "total": 1927,
     "photo": 1916,
-    "debut": 1711,
-    "fin": 850,
-    "prix": 410,
+    "debut": 1712,
+    "fin": 852,
+    "prix": 426,
     "reservation": 1154,
     "adresse": 1851
   },
-  "minutes": 12.1,
+  "minutes": 11.0,
   "durees": {
-    "Spa-Francorchamps": 7,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 168,
-    "Agendas WordPress": 2,
+    "Pages web (IA)": 57,
+    "Agendas WordPress": 1,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 26,
+    "Ticketmaster": 24,
     "Doublons": 1,
-    "Pages des billetteries": 89,
-    "Lieux": 432,
-    "Photos des événements": 2
+    "Pages des billetteries": 98,
+    "Lieux": 474,
+    "Photos des événements": 0
   }
 }
