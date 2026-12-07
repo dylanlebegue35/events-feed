@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-07T18:00:02",
+  "genere": "2026-12-07T20:23:21",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -42,7 +42,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 46190,
+      "page_caracteres": 44493,
       "ia_a_trouve": 18,
       "gardes": 18,
       "ecartes": 0,
@@ -53,7 +53,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40430,
+      "page_caracteres": 40421,
       "ia_a_trouve": 119,
       "gardes": 119,
       "ecartes": 0,
@@ -89,10 +89,12 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 12303,
+      "page_caracteres": 12304,
       "ia_a_trouve": 2,
       "gardes": 0,
       "ecartes": 2,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -116,10 +118,12 @@
     {
       "source": "Village de Noël (Liège)",
       "ok": true,
-      "page_caracteres": 17638,
-      "ia_a_trouve": 44,
-      "gardes": 44,
+      "page_caracteres": 17938,
+      "ia_a_trouve": 46,
+      "gardes": 46,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -274,13 +278,7 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Namur, Mons, Louvain-la-Neuve, Verviers, Huy, Tournai, Anvers, Hasselt, Bruxelles"
-    },
-    {
-      "source": "Google : photos des lieux (rattrapage)",
-      "ok": true,
-      "cherches": 38,
-      "restent": 0
+      "erreur": "villes gardées du passage précédent : Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers, Gand, Louvain, Bruges, Bruxelles, Namur, Mons, Charleroi"
     },
     {
       "source": "Google : notes des restos et bars",
@@ -289,8 +287,8 @@
       "lues": 0,
       "lectures_du_mois": 2000,
       "plafond": 2000,
-      "notes_publiees": 5234,
-      "retires": 61,
+      "notes_publiees": 7705,
+      "retires": 59,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -308,35 +306,35 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 841
+      "a_lire": 1673
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 46,
-      "cartes": 1712,
-      "reservations": 192
+      "sites_lus": 40,
+      "cartes": 2657,
+      "reservations": 307
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 33
+      "fusionnes": 23
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 1912,
-      "total": 1923,
-      "copiees_dans_posters": 0,
+      "avec_photo": 1916,
+      "total": 1927,
+      "copiees_dans_posters": 3,
       "grandes_versions": 67,
-      "photos_du_lieu": 53,
+      "photos_du_lieu": 61,
       "copies_effacees": 0,
       "pages_relues": 0,
-      "secondes": 1
+      "secondes": 2
     }
   ],
-  "avec_image": 1912,
-  "total": 1923,
+  "avec_image": 1916,
+  "total": 1927,
   "photos": {
     "sans_photo": 11,
     "raisons": {
@@ -437,27 +435,27 @@
     ]
   },
   "fiches": {
-    "total": 1923,
-    "photo": 1912,
-    "debut": 1710,
-    "fin": 846,
-    "prix": 413,
-    "reservation": 1150,
-    "adresse": 1850
+    "total": 1927,
+    "photo": 1916,
+    "debut": 1711,
+    "fin": 850,
+    "prix": 410,
+    "reservation": 1154,
+    "adresse": 1851
   },
-  "minutes": 11.6,
+  "minutes": 12.1,
   "durees": {
-    "Spa-Francorchamps": 3,
+    "Spa-Francorchamps": 7,
     "Manuel": 0,
-    "Pages web (IA)": 137,
+    "Pages web (IA)": 168,
     "Agendas WordPress": 2,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
-    "Doublons": 0,
-    "Pages des billetteries": 139,
-    "Lieux": 389,
-    "Photos des événements": 1
+    "Ticketmaster": 26,
+    "Doublons": 1,
+    "Pages des billetteries": 89,
+    "Lieux": 432,
+    "Photos des événements": 2
   }
 }

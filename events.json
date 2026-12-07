@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T18:00:02",
+  "generated": "2026-12-07T20:23:21",
   "events": [
     {
       "id": "web-visithuy-l-invention-cach-e-2026-05-25",
@@ -809,27 +809,6 @@
       "address": "Muntstraat 28/30, 3000 Leuven"
     },
     {
-      "id": "tm-Z698xZG2Z16v1_jzfY",
-      "title": "Natalia, The Christmas Experience",
-      "category": "concert",
-      "venue": "Cirque Royal - Koninklijk Circus",
-      "city": "Brussels",
-      "lat": 50.84906,
-      "lon": 4.36565,
-      "start": "2026-12-07T00:00:00",
-      "end": "2026-12-07T00:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-554545db5ece038f25da.jpg",
-      "url": "https://www.ticketmaster.be/event/natalia-the-christmas-experience-tickets/1299738530",
-      "summary": "Natalia kondigt haar allereerste kerstconcerten aan! Powerhouse Natalia zet elk podium in vuur en vlam, maar dit najaar doet ze dat met kerstlichtjes. Gekend om haar krachtige stem, energieke shows en ongeëvenaarde live-performances, zet de Kempense nachtegaal met zichtbaar plezier haar tanden in ee",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/natalia-the-christmas-experience-tickets/1299738530",
-      "address": "R de l'Enseignement-Onderrichtsstraat 81, 1000 Brussels"
-    },
-    {
       "id": "fbx-1687631522727227",
       "title": "Chalet de la solidarité: Mons cœur en neige",
       "category": "culture",
@@ -851,6 +830,27 @@
       "time_known": true,
       "end_known": true,
       "address": "Grand-Place, 7000 Mons"
+    },
+    {
+      "id": "web-les-grignoux-cin-ma-li-ge-le-priv-2026-12-07",
+      "title": "Le Privé",
+      "category": "cinema",
+      "venue": "Liège",
+      "city": "Liège",
+      "lat": 50.6450944,
+      "lon": 5.5736112,
+      "start": "2026-12-07T20:00:00",
+      "end": "2026-12-07T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-255d335585dc1217c2ae.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3194/le-prive",
+      "url": "https://www.grignoux.be/fr/evenement/3194/le-prive",
+      "summary": "Projection du film « Le Privé » de Robert Altman, avec Elliott Gould dans le rôle du détective Philip Marlowe, suivie d'une présentation par Dick Tomasovic, professeur à l'ULiège. Le détective enquête dans le Los Angeles des années 1970 sur un meurtre et une disparition.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Les Grignoux – cinéma (Liège)",
+      "time_known": true
     },
     {
       "id": "web-ancienne-belgique-bruxelles-polyphia-perturbator-rj-pasin-2026-12-07",
@@ -1009,7 +1009,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1129313043082152.jpg",
       "page_url": "https://www.facebook.com/events/1129313043082152/",
       "url": "https://lalouviere-formulaires.guichet-citoyen.be/apc/conferences/",
-      "summary": "Rencontre à La Louvière, Maison des Associations, le lundi 7 décembre à 18 h. Toutes les infos sur la page Facebook de l'événement.",
+      "summary": "Conférence sur le burn-out parental, c'est-à-dire le moment où le rôle de parent devient épuisant. La page ne précise ni le programme, ni l'intervenant, ni le lieu.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -1205,27 +1205,6 @@
       "tickets": "https://www.ticketmaster.be/event/olivier-de-benoist-tickets/1202551572?language=fr-be"
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-le-priv-2026-12-07",
-      "title": "Le Privé",
-      "category": "cinema",
-      "venue": "Churchill",
-      "city": "Liège",
-      "lat": 50.641265,
-      "lon": 5.5699268,
-      "start": "2026-12-07T20:00:00",
-      "end": "2026-12-07T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-255d335585dc1217c2ae.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3194/le-prive",
-      "url": "https://www.grignoux.be/fr/evenement/3194/le-prive",
-      "summary": "Projection du film « Le Privé » de Robert Altman, avec Elliott Gould dans le rôle du détective Philip Marlowe, suivie d'une présentation par Dick Tomasovic, professeur à l'ULiège. Le détective enquête dans le Los Angeles des années 1970 sur un meurtre et une disparition.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Les Grignoux – cinéma (Liège)",
-      "time_known": true
-    },
-    {
       "id": "web-mars-mons-arts-de-la-sc-ne-anima-baltica-2026-12-07",
       "title": "Anima Baltica",
       "category": "concert",
@@ -1245,28 +1224,6 @@
       "tags": [],
       "source": "Mars – Mons arts de la scène",
       "tickets": "https://shop.infinitix.be/SURMARSBE_INF/S/913EE68F-758F-8512-EFB0-C61913409ADE/?d=B2DF9688-FAAB-F8D2-AB20-32AE21698D86"
-    },
-    {
-      "id": "tm-Z698xZG2Z16v44uw4k",
-      "title": "Atomic Rooster (UK) Classic Rock",
-      "category": "concert",
-      "venue": "Spirit of 66",
-      "city": "Verviers",
-      "lat": 50.59353,
-      "lon": 5.86109,
-      "start": "2026-12-07T20:00:00",
-      "end": "2026-12-07T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d6cd7dd0ced690a4b135.jpg",
-      "url": "https://www.ticketmaster.be/event/atomic-rooster-uk-classic-rock-tickets/1555372546",
-      "summary": "",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/atomic-rooster-uk-classic-rock-tickets/1555372546",
-      "address": "Place du Martyr, 16, 4800 Verviers",
-      "time_known": true
     },
     {
       "id": "tm-Z698xZG2Z1kaykaov",
@@ -1311,8 +1268,8 @@
       "address": "Rue Neuve 8, 7000 Mons"
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-colony-2026-12-08",
-      "title": "Colony",
+      "id": "web-les-grignoux-cin-ma-li-ge-colony-l-trange-s-ance-2026-12-08",
+      "title": "Colony (L'Étrange Séance)",
       "category": "cinema",
       "venue": "Sauvenière",
       "city": "Liège",
@@ -1323,7 +1280,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f862137dbcb8631da041.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3203/colony",
       "url": "https://www.grignoux.be/fr/evenement/3203/colony",
-      "summary": "Au cinéma Sauvenière, Colony suit un PDG dont une technologie de mise en réseau biologique des individus tourne mal : une épidémie de « zombies connectés » menace de gagner Séoul. La séance est précédée d'une présentation et suivie d'un échange en salle.",
+      "summary": "Projection du film de genre « Colony », dans lequel la technologie de mise en réseau biologique d'un PDG se retourne contre lui et déclenche une épidémie de « zombies connectés » qui menace de déferler sur Séoul. La séance, qui comprend une présentation avant le film et un échange en salle ensuite, ",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -1635,9 +1592,7 @@
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [
-        "entre potes"
-      ],
+      "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true,
       "time_known": true,
@@ -2270,14 +2225,14 @@
       "end": "2026-12-09T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f82eedf22f05cc569bad.jpg",
       "page_url": "https://reflektor.be/concert/emel/",
-      "url": "https://shop.paylogic.com/2a4a6d38ec4143789b1350935d75ba63",
+      "url": "https://shop.paylogic.com/ff0a55215fdb41c1a822a4b119df2f25",
       "summary": "Emel présente son album MRA, un manifeste pop, world et électro pour l'émancipation féminine, mêlant trap africain, batucada et drum'n'bass. Son parcours inclut aussi les titres phares « Kelmti Horra » et « Holm ».",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/2a4a6d38ec4143789b1350935d75ba63"
+      "tickets": "https://shop.paylogic.com/ff0a55215fdb41c1a822a4b119df2f25"
     },
     {
       "id": "web-reflektor-li-ge-kahil-el-zabar-isaiah-collier-duo-2026-12-09",
@@ -2291,35 +2246,14 @@
       "end": "2026-12-09T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-08fee56156a2304f47c7.png",
       "page_url": "https://reflektor.be/concert/kahil-elzabar-isaiah-collier-duo/",
-      "url": "https://shop.paylogic.com/ff0a55215fdb41c1a822a4b119df2f25",
+      "url": "https://shop.paylogic.com/a1174aa8c6cc43fd9283a8722b3054b1",
       "summary": "Concert de spiritual jazz du duo Kahil El'Zabar et Isaiah Collier au Regina Club de Liège, premier rendez-vous de la nouvelle série jazz du lieu. Kahil El'Zabar, figure de l'Ethnic Heritage Ensemble, partage la scène avec le saxophoniste américain Isaiah Collier.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/ff0a55215fdb41c1a822a4b119df2f25"
-    },
-    {
-      "id": "web-les-grignoux-cin-ma-li-ge-marcinelle-le-56-minutes-2026-12-09",
-      "title": "Marcinelle, le 56 minutes",
-      "category": "cinema",
-      "venue": "Churchill",
-      "city": "Liège",
-      "lat": 50.641265,
-      "lon": 5.5699268,
-      "start": "2026-12-09T18:00:00",
-      "end": "2026-12-09T18:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2b6677b5cb0662cb343c.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3211/marcinelle-le-56-minutes",
-      "url": "https://www.grignoux.be/fr/evenement/3211/marcinelle-le-56-minutes",
-      "summary": "Projection unique du film « Marcinelle, le 56 minutes », mêlant films, images et sons sur l'émigration vers les charbonnages belges et la catastrophe de Marcinelle. Elle est précédée d'une présentation par Virginie Vandeputte (SONUMA) et Colette Ista (Bois du Cazier).",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Les Grignoux – cinéma (Liège)",
-      "time_known": true
+      "tickets": "https://shop.paylogic.com/a1174aa8c6cc43fd9283a8722b3054b1"
     },
     {
       "id": "web-les-grignoux-cin-ma-li-ge-les-mes-bossales-2026-12-09",
@@ -2335,6 +2269,27 @@
       "page_url": "https://www.grignoux.be/fr/evenement/3207/les-ames-bossales",
       "url": "https://www.grignoux.be/fr/evenement/3207/les-ames-bossales",
       "summary": "Projection unique du documentaire Les Âmes bossales, en présence du réalisateur François Perlier et de Ketly Astier, de Liège Aide Haïti. Le film suit des militants haïtiens qui luttent contre les inégalités et la corruption.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Les Grignoux – cinéma (Liège)",
+      "time_known": true
+    },
+    {
+      "id": "web-les-grignoux-cin-ma-li-ge-marcinelle-le-56-minutes-2026-12-09",
+      "title": "Marcinelle, le 56 minutes",
+      "category": "cinema",
+      "venue": "Churchill",
+      "city": "Liège",
+      "lat": 50.641265,
+      "lon": 5.5699268,
+      "start": "2026-12-09T18:00:00",
+      "end": "2026-12-09T18:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2b6677b5cb0662cb343c.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3211/marcinelle-le-56-minutes",
+      "url": "https://www.grignoux.be/fr/evenement/3211/marcinelle-le-56-minutes",
+      "summary": "Projection unique du film « Marcinelle, le 56 minutes », mêlant films, images et sons sur l'émigration vers les charbonnages belges et la catastrophe de Marcinelle. Elle est précédée d'une présentation par Virginie Vandeputte (SONUMA) et Colette Ista (Bois du Cazier).",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -2429,7 +2384,7 @@
       "lon": 4.3659372,
       "start": "2026-12-09T19:30:00",
       "end": "2026-12-09T19:30:00",
-      "image": "https://botanique.be/sites/default/files/styles/event_overview/public/2026-04/Affiche_Canari.jpg?itok=kEWccGSR",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-86071d2e718d533ef1d1.jpg",
       "page_url": "https://botanique.be/fr/concert/maelle-millie-hopes-2026",
       "url": "https://botanique.be/fr/concert/maelle-millie-hopes-2026#tickets-widget",
       "summary": "Maëlle présente une pop élégante et intime, portée par une écriture sensible, après sa révélation à 17 ans dans The Voice. En première partie, la Belge Millie Hopes propose une pop francophone aux textes intimes et à l'énergie électrique.",
@@ -2764,6 +2719,32 @@
       "time_known": true,
       "end_known": true,
       "address": "rue du Viaduc 27B, 7500 Tournai"
+    },
+    {
+      "id": "web-village-de-no-l-li-ge-la-nocturne-du-mercredi-2026-12-09",
+      "title": "La Nocturne du Mercredi",
+      "category": "party",
+      "venue": "Dalle St-Lambert",
+      "city": "Liège",
+      "lat": 50.6450944,
+      "lon": 5.5736112,
+      "start": "2026-12-09T18:00:00",
+      "end": "2026-12-10T00:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-2.jpg",
+      "page_url": null,
+      "url": "https://www.villagedenoel.be",
+      "summary": "La Nocturne du Mercredi est une soirée prolongée sur la Dalle Saint-Lambert, dans le cadre du Village de Noël de Liège. La page n'en détaille pas le programme ni les animations.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Village de Noël (Liège)",
+      "end_known": true,
+      "time_known": true,
+      "image_credit": "Village de Noël de Liège · chris friese, CC BY 2.0",
+      "image_lieu": true
     },
     {
       "id": "web-mars-mons-arts-de-la-sc-ne-concert-confidence-2026-12-09",
@@ -3674,7 +3655,7 @@
       "id": "web-les-grignoux-cin-ma-li-ge-tahiti-80-carla-biber-2026-12-10",
       "title": "Tahiti 80 + Carla Biber",
       "category": "concert",
-      "venue": "brasserie Sauvenière",
+      "venue": "Brasserie Sauvenière",
       "city": "Liège",
       "lat": 50.6434174,
       "lon": 5.568815,
@@ -4576,8 +4557,8 @@
       "address": "Rue Victor Gilmet,10, Namur"
     },
     {
-      "id": "web-village-de-no-l-li-ge-jeudredi-de-la-dalle-2-dj-oli-soquette-2026-12-10",
-      "title": "Jeudredi de la Dalle #2 - DJ Oli Soquette",
+      "id": "web-village-de-no-l-li-ge-dj-oli-soquette-jeudredi-de-la-dalle-2-2026-12-10",
+      "title": "DJ Oli Soquette - Jeudredi de la Dalle #2",
       "category": "party",
       "venue": "Dalle St-Lambert",
       "city": "Liège",
@@ -4585,10 +4566,10 @@
       "lon": 5.5736112,
       "start": "2026-12-10T19:00:00",
       "end": "2026-12-10T23:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-4.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-3.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Soirée DJ avec Oli Soquette sur la Dalle St-Lambert, intitulée « Jeudredi de la Dalle #2 ». Le programme se déroule de 19h à 23h30 au Village de Noël de Liège.",
+      "summary": "Soirée DJ animée par Oli Soquette, dans le cadre de la série « Jeudredi de la Dalle » (2e édition), sur la Dalle St-Lambert. L'événement fait partie du programme du Village de Noël de Liège.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -5833,14 +5814,15 @@
       "end": "2026-12-11T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2cacdc28ad8d6b5efceb.png",
       "page_url": "https://reflektor.be/concert/didier-super-et-son-groupe-discount/",
-      "url": "https://shop.paylogic.com/a1174aa8c6cc43fd9283a8722b3054b1",
+      "url": "https://premieresscenes.be/reflektor/",
       "summary": "Didier Super et son groupe Discount proposent une soirée rock, provocante et autodérisoire au Reflektor, avec en première partie BOUM PATAT, projet électro fun métal d'Olivier Wittenberg. Le concert a lieu le 11 décembre 2026.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
-      "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/a1174aa8c6cc43fd9283a8722b3054b1"
+      "source": "Reflektor (Liège)"
     },
     {
       "id": "web-reflektor-li-ge-mentissa-tarik-2026-12-11",
@@ -5855,7 +5837,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6e63f0aa9c7438d8f617.jpg",
       "page_url": null,
       "url": "https://shop.paylogic.com/e6ac28615e3c4541a8d72b90d5f62ad9",
-      "summary": "Concert de Mentissa + Tarik au OM le 11 décembre 2026, derniers tickets disponibles.",
+      "summary": "Concert de Mentissa + Tarik à OM le 11 décembre 2026, derniers tickets disponibles.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -6039,9 +6021,9 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e802db0eeef5dd1fbaef.webp",
       "page_url": "https://www.trixonline.be/nl/event/taria",
       "url": "https://www.trixonline.be/nl/event/taria",
-      "summary": "TARIA is een Antwerpse DJ en multidisciplinair kunstenaar die bouncy en hardtechno naadloos mixt met invloeden uit hiphop, rap en trap.",
+      "summary": "Taria, DJ et artiste multidisciplinaire anversoise, mêle bouncy et hardtechno à des influences hip-hop, rap et trap, avec un son « Ghetto Bounce » fait de basses lourdes. L'entrée est gratuite pour cet aftershow qui suit le concert d'Antoon in de Zaal au Trix d'Anvers.",
       "price_from": null,
-      "free": null,
+      "free": true,
       "audience": [
         "young"
       ],
@@ -7203,7 +7185,7 @@
     },
     {
       "id": "web-village-de-no-l-li-ge-soir-e-rtbf-tipik-ann-es-90-2000-2026-12-11",
-      "title": "Soirée RTBF Tipik - Années 90-2000",
+      "title": "Soirée RTBF Tipik - années 90-2000",
       "category": "party",
       "venue": "Place Cathédrale",
       "city": "Liège",
@@ -7214,7 +7196,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-patinoire.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "La Soirée RTBF Tipik est consacrée aux années 90-2000 et se déroule sur la Place Cathédrale, dans le cadre du Marché de Noël de Liège. L'événement a lieu le 11 décembre 2026, de 18h à 22h.",
+      "summary": "Soirée RTBF Tipik consacrée aux années 90-2000, sur la Place Cathédrale du Village de Noël de Liège. La page ne précise ni les artistes ni le contenu détaillé de la soirée.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -9521,27 +9503,27 @@
     },
     {
       "id": "web-reflektor-li-ge-1-res-sc-nes-l4nky-grim-la-valkyrie-hel-ivexy-2026-12-12",
-      "title": "1ères Scènes : L4NKY!, GRIM, LA VALKYRIE, HEL, IVEXY",
+      "title": "1ères Scènes : L4NKY! , GRIM , LA VALKYRIE, HEL , IVEXY",
       "category": "concert",
       "venue": "Reflektor",
       "city": "Liège",
       "lat": 50.6432641,
       "lon": 5.5679468,
-      "start": "2026-12-12T19:30:00",
-      "end": "2026-12-12T19:30:00",
+      "start": "2026-12-12T10:00:00",
+      "end": "2026-12-12T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8ca0b0bd6421d6090a82.jpg",
       "page_url": "https://reflektor.be/concert/1eres-scenes-3/",
-      "url": "https://premieresscenes.be/reflektor/",
-      "summary": "Cinq artistes et groupes liégeois se produisent sur la même scène au Reflektor à Liège : L4NKY! (rap fr), GRIM (cabaret rock), LA VALKYRIE (indie pop), HEL (rap fr) et IVEXY (hyper-pop). Une soirée de découverte musicale pour soutenir la scène émergente liégeoise.",
+      "url": "https://feverup.com/m/650639",
+      "summary": "Concert 1ères Scènes 2026 au Reflektor à Liège, avec cinq artistes et groupes liégeois : L4NKY! (rap fr), GRIM (cabaret rock), LA VALKYRIE (indie pop), HEL (rap fr) et IVEXY (hyper-pop). Une soirée de découvertes de la scène émergente liégeoise.",
       "price_from": 5.0,
       "free": false,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
       "price_max": 5.0,
-      "price_presale": 5.0,
-      "price_door": 5.0,
-      "time_known": true
+      "tickets": "https://feverup.com/m/650639"
     },
     {
       "id": "web-reflektor-li-ge-imany-2026-12-12",
@@ -9556,7 +9538,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-cdf4c0eb5dcafbe0c1dd.png",
       "page_url": null,
       "url": "https://shop.paylogic.com/1e5ce7493d7e4c02bb1e5790275d75d4/offsale",
-      "summary": "Concert d'Imany au OM le 12 décembre 2026.",
+      "summary": "Concert d'Imany à OM le 12 décembre 2026.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -10463,8 +10445,8 @@
       "end_known": true
     },
     {
-      "id": "web-village-de-no-l-li-ge-conseil-villageois-intronisation-de-citoyens-d-honneur-du-",
-      "title": "Conseil Villageois - Intronisation de citoyens d'honneur du Village",
+      "id": "web-village-de-no-l-li-ge-conseil-villageois-intronisation-de-citoyens-d-honneur-202",
+      "title": "Conseil Villageois - Intronisation de citoyens d'honneur",
       "category": "culture",
       "venue": "Podium",
       "city": "Liège",
@@ -10472,16 +10454,19 @@
       "lon": 5.5736112,
       "start": "2026-12-12T16:00:00",
       "end": "2026-12-12T17:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d310b6b8702db9fd8a08.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-1.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Marché de Noël au cœur de Liège : chalets d'artisans, gastronomie, grande roue et piste de luge sur la place Saint-Lambert, la place du Marché et l'Espace Tivoli.",
+      "summary": "Le Conseil Villageois y procède à l'intronisation de citoyens d'honneur du Village de Noël. La cérémonie a lieu sur le Podium du village.",
       "price_from": null,
-      "free": true,
+      "free": null,
       "audience": [],
       "tags": [],
       "source": "Village de Noël (Liège)",
-      "end_known": true
+      "end_known": true,
+      "time_known": true,
+      "image_credit": "Village de Noël de Liège · Sally V, CC BY-SA 4.0",
+      "image_lieu": true
     },
     {
       "id": "fbx-1619688129646803",
@@ -11327,15 +11312,16 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1371712605113409.jpg",
       "page_url": "https://www.facebook.com/events/1371712605113409/",
       "url": "https://tsmiske.be/programma/folk-land-met-ramon-van-pan-de-capazo",
-      "summary": "Concert folk du groupe Land.",
-      "price_from": null,
-      "free": null,
+      "summary": "LAND, mené par Ramon Rodriguez, joue de vieilles mélodies populaires néerlandaises tirées d'un recueil amstellodamois de 1712 (près de 1000 airs). Au programme : flûte à une main, tambour, vielle à roue, cornemuse, violon et bouzouki.",
+      "price_from": 12.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)",
       "time_known": true,
       "tickets": "https://tsmiske.be/programma/folk-land-met-ramon-van-pan-de-capazo",
-      "address": "Gemeenteplein 7, 1730 Asse"
+      "address": "Gemeenteplein 7, 1730 Asse",
+      "price_max": 12.0
     },
     {
       "id": "fbx-2513933749061467",
@@ -12561,8 +12547,8 @@
       "time_known": true
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-la-bola-negra-2026-12-13",
-      "title": "La bola negra",
+      "id": "web-les-grignoux-cin-ma-li-ge-la-bola-negra-s-ance-anticip-e-2026-12-13",
+      "title": "La Bola negra (séance anticipée)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -12573,7 +12559,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fc186576c8c211dc43d5.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3209/la-bola-negra",
       "url": "https://www.grignoux.be/fr/evenement/3209/la-bola-negra",
-      "summary": "Le film suit trois hommes à trois époques de l'histoire espagnole (1932, 1937, 2017), marqués par le rejet social, la guerre et leurs désirs enfouis. Réalisé par Javier Ambrossi et Javier Calvo, il s'inspire d'une pièce d'Alberto Conejero et d'un texte inachevé de Lorca.",
+      "summary": "Film de Javier Ambrossi et Javier Calvo, fresque poético-historique qui suit trois hommes à trois époques de l'histoire espagnole : 1932, 1937 et 2017. Inspiré d'une pièce d'Alberto Conejero et d'une œuvre inachevée de Federico García Lorca.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -13873,8 +13859,8 @@
       "address": "Overbekeplein 1, Kortrijk"
     },
     {
-      "id": "web-village-de-no-l-li-ge-conseil-villageois-intronisation-de-citoyens-d-honneur-du-",
-      "title": "Conseil Villageois - Intronisation de citoyens d'honneur du Village",
+      "id": "web-village-de-no-l-li-ge-conseil-villageois-intronisation-de-citoyens-d-honneur-202",
+      "title": "Conseil Villageois - Intronisation de citoyens d'honneur",
       "category": "culture",
       "venue": "Podium",
       "city": "Liège",
@@ -13882,16 +13868,19 @@
       "lon": 5.5736112,
       "start": "2026-12-13T16:00:00",
       "end": "2026-12-13T17:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d310b6b8702db9fd8a08.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-1.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Marché de Noël au cœur de Liège : chalets d'artisans, gastronomie, grande roue et piste de luge sur la place Saint-Lambert, la place du Marché et l'Espace Tivoli.",
+      "summary": "Le Conseil Villageois procède à l'intronisation de citoyens d'honneur du Village de Noël de Liège, sur le Podium du Village. L'événement a lieu le 13 décembre 2026, de 16h à 17h.",
       "price_from": null,
-      "free": true,
+      "free": null,
       "audience": [],
       "tags": [],
       "source": "Village de Noël (Liège)",
-      "end_known": true
+      "end_known": true,
+      "time_known": true,
+      "image_credit": "Village de Noël de Liège · Sally V, CC BY-SA 4.0",
+      "image_lieu": true
     },
     {
       "id": "fbx-1582605536968456",
@@ -14092,8 +14081,8 @@
       "address": "9 Rue Jardon, Verviers"
     },
     {
-      "id": "web-village-de-no-l-li-ge-m-lodie-d-hiver-reprises-jazz-blues-2026-12-13",
-      "title": "Mélodie d'hiver - Reprises jazz & blues",
+      "id": "web-village-de-no-l-li-ge-m-lodie-d-hiver-2026-12-13",
+      "title": "Mélodie d'hiver",
       "category": "concert",
       "venue": "Place Cathédrale",
       "city": "Liège",
@@ -14104,7 +14093,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-2.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Concert de reprises jazz et blues sur la Place Cathédrale, dans le cadre du Village de Noël de Liège. Le spectacle est prévu de 18h à 20h.",
+      "summary": "Concert de reprises jazz et blues sur la Place Cathédrale, le 13 décembre 2026 de 18h à 20h. L'événement fait partie du programme du Village de Noël de Liège.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -14833,8 +14822,8 @@
       "end_known": true
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-dune-troisi-me-partie-2026-12-15",
-      "title": "Dune : Troisième partie",
+      "id": "web-les-grignoux-cin-ma-li-ge-dune-troisi-me-partie-avant-premi-re-2026-12-15",
+      "title": "Dune : Troisième partie (avant-première)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -14845,7 +14834,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fb1578b66fc9791b7f05.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3119/dune-troisieme-partie",
       "url": "https://www.grignoux.be/fr/evenement/3119/dune-troisieme-partie",
-      "summary": "Dernier volet de la trilogie Dune réalisé par Denis Villeneuve, présenté en avant-première. Paul Atréides, empereur impitoyable, affronte la rébellion, les trahisons et une conspiration où Chani pourrait détenir la clé.",
+      "summary": "Dernier volet de la trilogie Dune, réalisé par Denis Villeneuve : Paul Atréides, empereur impitoyable, affronte d'anciens alliés, de nouvelles menaces et une conspiration où Chani pourrait détenir la clé. Avant-première exceptionnelle, préventes disponibles uniquement aux caisses des cinémas.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -15004,9 +14993,7 @@
       "summary": "Thé dansant « Valse des flocons » proposé le 15 décembre 2026 de 15h à 17h Place Cathédrale, au Village de Noël de Liège. L'événement est présenté comme un après-midi de danse.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "senior"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true,
@@ -15116,9 +15103,7 @@
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [
-        "entre potes"
-      ],
+      "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true,
       "time_known": true,
@@ -15608,7 +15593,7 @@
       "id": "web-les-grignoux-cin-ma-li-ge-mercredi-swing-au-caf-o-2026-12-16",
       "title": "Mercredi Swing au Caféo",
       "category": "concert",
-      "venue": "Caféo",
+      "venue": "Liège",
       "city": "Liège",
       "lat": 50.6450944,
       "lon": 5.5736112,
@@ -16080,12 +16065,39 @@
         "student"
       ],
       "tags": [
-        "étudiant"
+        "étudiant",
+        "soirée"
       ],
       "source": "Village de Noël (Liège)",
       "end_known": true,
       "time_known": true,
       "image_credit": "Village de Noël de Liège · Sally V, CC BY-SA 4.0",
+      "image_lieu": true
+    },
+    {
+      "id": "web-village-de-no-l-li-ge-la-nocturne-du-mercredi-2-2026-12-16",
+      "title": "La Nocturne du Mercredi #2",
+      "category": "party",
+      "venue": "Dalle St-Lambert",
+      "city": "Liège",
+      "lat": 50.6450944,
+      "lon": 5.5736112,
+      "start": "2026-12-16T18:00:00",
+      "end": "2026-12-17T00:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-4.jpg",
+      "page_url": null,
+      "url": "https://www.villagedenoel.be",
+      "summary": "La Nocturne du Mercredi #2 est une soirée prolongée sur la Dalle Saint-Lambert, dans le cadre du Marché de Noël de Liège. L'événement est annoncé le mercredi 16 décembre 2026, de 18h00 à 00h00.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Village de Noël (Liège)",
+      "end_known": true,
+      "time_known": true,
+      "image_credit": "Village de Noël de Liège · chris friese, CC BY 2.0",
       "image_lieu": true
     },
     {
@@ -16689,8 +16701,8 @@
       "time_known": true
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-le-fabuleux-destin-d-am-lie-poulain-2026-12-17",
-      "title": "Le Fabuleux Destin d'Amélie Poulain",
+      "id": "web-les-grignoux-cin-ma-li-ge-le-fabuleux-destin-d-am-lie-poulain-cin-jack-2026-12-1",
+      "title": "Le Fabuleux Destin d'Amélie Poulain (Ciné Jack)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -16701,7 +16713,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-77bad8c9c7719cc62980.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3205/le-fabuleux-destin-damelie-poulain",
       "url": "https://www.grignoux.be/fr/evenement/3205/le-fabuleux-destin-damelie-poulain",
-      "summary": "Projection du film « Le Fabuleux Destin d'Amélie Poulain », qui suit Amélie, jeune serveuse de Montmartre décidée à faire le bien autour d'elle. La séance est suivie d'un ciné-club et d'une animation en salle.",
+      "summary": "Projection du film Le Fabuleux Destin d'Amélie Poulain, suivie d'un ciné-club et d'une animation en salle. Le film suit Amélie, jeune serveuse de Montmartre qui observe les gens et veut faire le bien autour d'elle.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -17196,8 +17208,8 @@
       "end_known": true
     },
     {
-      "id": "web-village-de-no-l-li-ge-jeudredi-de-la-dalle-3-mister-greg-dj-2026-12-17",
-      "title": "Jeudredi de la Dalle #3 - Mister GreG DJ",
+      "id": "web-village-de-no-l-li-ge-mister-greg-dj-jeudredi-de-la-dalle-3-2026-12-17",
+      "title": "Mister GreG DJ - Jeudredi de la Dalle #3",
       "category": "party",
       "venue": "Dalle St-Lambert",
       "city": "Liège",
@@ -17205,10 +17217,10 @@
       "lon": 5.5736112,
       "start": "2026-12-17T19:00:00",
       "end": "2026-12-17T23:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-3.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-1.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Soirée DJ avec Mister GreG DJ, troisième édition du « Jeudredi de la Dalle », à la Dalle St-Lambert dans le cadre du Village de Noël de Liège. L'événement est programmé de 19h à 23h30.",
+      "summary": "Mister GreG DJ anime la soirée « Jeudredi de la Dalle #3 » sur la Dalle St-Lambert, dans le cadre du Village de Noël de Liège. La soirée se déroule de 19h à 23h30.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -17220,7 +17232,7 @@
       "source": "Village de Noël (Liège)",
       "end_known": true,
       "time_known": true,
-      "image_credit": "Village de Noël de Liège · chris friese, CC BY 2.0",
+      "image_credit": "Village de Noël de Liège · Sally V, CC BY-SA 4.0",
       "image_lieu": true
     },
     {
@@ -18060,14 +18072,14 @@
       "end": "2026-12-18T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-575cda63e6d8730a2ee0.jpg",
       "page_url": "https://reflektor.be/concert/the-jazz-room-un-hommage-a-frank-sinatra-et-a-louis-armstrong-12-2026/",
-      "url": "https://feverup.com/m/650639?srsltid=AfmBOopFNWbf75ZR_zcQxaoJ4WyCG2vMSVWrYadWhqoW9f-i3SKHlZ0H",
+      "url": "https://www.livecafe.be/billetterie/cookie-collectif",
       "summary": "Hommage musical à Frank Sinatra et Louis Armstrong : un groupe réinterprète leurs chansons emblématiques (Fly Me to the Moon, My Way, What a Wonderful World, When You're Smiling) dans un cadre intimiste au Reflektor à Liège. Le concert dure 1h et est réservé aux 18 ans et plus.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://feverup.com/m/650639?srsltid=AfmBOopFNWbf75ZR_zcQxaoJ4WyCG2vMSVWrYadWhqoW9f-i3SKHlZ0H"
+      "tickets": "https://www.livecafe.be/billetterie/cookie-collectif"
     },
     {
       "id": "web-ville-de-huy-duo-mv-ceol-concert-la-bougie-maison-du-p-re-no-l-2026-12-18",
@@ -19119,18 +19131,20 @@
       "lat": 50.736171,
       "lon": 4.239386,
       "start": "2026-12-18T19:30:00",
-      "end": "2026-12-18T22:30:00",
+      "end": "2026-12-18T23:15:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-4160672827566632.jpg",
       "page_url": "https://www.facebook.com/events/4160672827566632/",
       "url": "https://my.weezevent.com/coldplayers-tribute-to-coldplay-support-one-kiss-tribute-to-dua-lipa",
       "summary": "COLDPLAYERS – Tribute to ColdplaySupport act: One Kiss – Tribute to Dua Lipa Programme (indicative)19:30 – Doors20:00–21:00 – One Kiss21:30–23:15 – Coldplayers Two tribute acts, one evening filled with music, emotion and energy! On 18 December 2026, Coldplayers brings the world of Coldplay to CC ’t ",
-      "price_from": null,
-      "free": null,
+      "price_from": 24.9,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)",
       "time_known": true,
-      "tickets": "https://my.weezevent.com/coldplayers-tribute-to-coldplay-support-one-kiss-tribute-to-dua-lipa"
+      "tickets": "https://my.weezevent.com/coldplayers-tribute-to-coldplay-support-one-kiss-tribute-to-dua-lipa",
+      "price_max": 24.9,
+      "end_known": true
     },
     {
       "id": "fbx-1896974844988795",
@@ -20604,19 +20618,21 @@
       "end": "2026-12-19T16:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a9b5bfad8505a0d02420.jpg",
       "page_url": "https://reflektor.be/concert/cookie-festival/",
-      "url": "https://www.livecafe.be/billetterie/cookie-collectif?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=IwY2xjawVG-B1leHRuA2FlbQIxMABwZG9mAWJyaWQRMWNDVTNWZTJwajd3TDRCVDhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEemeG1mmRUc5KVTw84Xppq0htijKTDX3pvMlu1ir0jrSTjRuUP3-ZxBI_XjmE_aem_V0hjqwWZysIzCUfokW5kpw",
+      "url": "https://shop.paylogic.com/cf4442a96e5240328230aecc35edb4bf/",
       "summary": "Le Cookie Festival revient le 19 décembre 2026 au Reflektor à Liège pour une édition axée sur le partage, la culture hip-hop et la convivialité. Au programme : stands, concerts et DJs de 16h à 1h30.",
       "price_from": 10.0,
       "free": false,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
       "time_known": true,
-      "tickets": "https://www.livecafe.be/billetterie/cookie-collectif?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=IwY2xjawVG-B1leHRuA2FlbQIxMABwZG9mAWJyaWQRMWNDVTNWZTJwajd3TDRCVDhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEemeG1mmRUc5KVTw84Xppq0htijKTDX3pvMlu1ir0jrSTjRuUP3-ZxBI_XjmE_aem_V0hjqwWZysIzCUfokW5kpw"
+      "tickets": "https://shop.paylogic.com/cf4442a96e5240328230aecc35edb4bf/"
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-carmen-l-oiseau-rebelle-2026-12-19",
-      "title": "Carmen, l'oiseau rebelle",
+      "id": "web-les-grignoux-cin-ma-li-ge-carmen-l-oiseau-rebelle-avant-premi-re-2026-12-19",
+      "title": "Carmen, l'oiseau rebelle (avant-première)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -20627,7 +20643,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e239d0e3f34dae6e448b.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3217/carmen-loiseau-rebelle",
       "url": "https://www.grignoux.be/fr/evenement/3217/carmen-loiseau-rebelle",
-      "summary": "Dans les ruelles de Séville, Salva, Belén et leur bande tentent d'écarter la menace qui pèse sur Carmen, gitane libre et flamboyante. Ce film d'animation de Sébastien Laudenbach, librement inspiré de l'opéra de Bizet, est présenté en avant-première.",
+      "summary": "Dans les ruelles de Séville, Salva, Belén et leur bande tentent d'éloigner la menace qui pèse sur Carmen, gitane libre et flamboyante. Film d'animation de Sébastien Laudenbach, librement inspiré de l'opéra de Bizet, présenté en avant-première.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -21335,8 +21351,8 @@
       "time_known": true
     },
     {
-      "id": "web-village-de-no-l-li-ge-conseil-villageois-intronisation-de-citoyens-d-honneur-du-",
-      "title": "Conseil Villageois - Intronisation de citoyens d'honneur du Village",
+      "id": "web-village-de-no-l-li-ge-conseil-villageois-intronisation-de-citoyens-d-honneur-202",
+      "title": "Conseil Villageois - Intronisation de citoyens d'honneur",
       "category": "culture",
       "venue": "Podium",
       "city": "Liège",
@@ -21344,16 +21360,19 @@
       "lon": 5.5736112,
       "start": "2026-12-19T16:00:00",
       "end": "2026-12-19T17:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d310b6b8702db9fd8a08.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-1.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Marché de Noël au cœur de Liège : chalets d'artisans, gastronomie, grande roue et piste de luge sur la place Saint-Lambert, la place du Marché et l'Espace Tivoli.",
+      "summary": "Le Conseil Villageois y organise une cérémonie d'intronisation de citoyens d'honneur du Village, sur le Podium du Village de Noël de Liège. L'événement a lieu le 19 décembre 2026, de 16h à 17h.",
       "price_from": null,
-      "free": true,
+      "free": null,
       "audience": [],
       "tags": [],
       "source": "Village de Noël (Liège)",
-      "end_known": true
+      "end_known": true,
+      "time_known": true,
+      "image_credit": "Village de Noël de Liège · Sally V, CC BY-SA 4.0",
+      "image_lieu": true
     },
     {
       "id": "fbx-3606105009558020",
@@ -21992,7 +22011,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-879091568262998.jpg",
       "page_url": "https://www.facebook.com/events/879091568262998/",
       "url": "https://www.billetweb.fr/be-witness-en-concert-a-la-louviere",
-      "summary": "Concert de Noël du groupe Be Witness, de retour à La Louvière après une première édition en 2025.",
+      "summary": "Concert du groupe Be Witness à l'église Saint-Joseph de La Louvière, avec louange pop entraînante, chants méditatifs et temps de prédication. Le groupe y présente son nouvel album « Il est temps ».",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -23576,8 +23595,8 @@
       "address": "Koutermolenstraat 6 B, 9111 Belsele"
     },
     {
-      "id": "web-village-de-no-l-li-ge-conseil-villageois-intronisation-de-citoyens-d-honneur-du-",
-      "title": "Conseil Villageois - Intronisation de citoyens d'honneur du Village",
+      "id": "web-village-de-no-l-li-ge-conseil-villageois-intronisation-de-citoyens-d-honneur-202",
+      "title": "Conseil Villageois - Intronisation de citoyens d'honneur",
       "category": "culture",
       "venue": "Podium",
       "city": "Liège",
@@ -23585,16 +23604,19 @@
       "lon": 5.5736112,
       "start": "2026-12-20T16:00:00",
       "end": "2026-12-20T17:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d310b6b8702db9fd8a08.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-1.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Marché de Noël au cœur de Liège : chalets d'artisans, gastronomie, grande roue et piste de luge sur la place Saint-Lambert, la place du Marché et l'Espace Tivoli.",
+      "summary": "Le Conseil Villageois procède à l'intronisation de citoyens d'honneur du Village de Noël de Liège. L'événement se déroule sur le Podium du Village, de 16h à 17h.",
       "price_from": null,
-      "free": true,
+      "free": null,
       "audience": [],
       "tags": [],
       "source": "Village de Noël (Liège)",
-      "end_known": true
+      "end_known": true,
+      "time_known": true,
+      "image_credit": "Village de Noël de Liège · Sally V, CC BY-SA 4.0",
+      "image_lieu": true
     },
     {
       "id": "fb-4545226592409274",
@@ -24171,9 +24193,7 @@
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [
-        "entre potes"
-      ],
+      "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true,
       "time_known": true,
@@ -24703,8 +24723,8 @@
       "address": "10, quai Arthur Rimbaud, Charleroi"
     },
     {
-      "id": "web-village-de-no-l-li-ge-no-l-en-douceur-2026-12-25",
-      "title": "Noël en douceur",
+      "id": "web-village-de-no-l-li-ge-no-l-en-douceur-s-ance-familiale-2026-12-25",
+      "title": "Noël en douceur - Séance familiale",
       "category": "family",
       "venue": "Place Cathédrale",
       "city": "Liège",
@@ -25075,8 +25095,8 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "web-village-de-no-l-li-ge-conseil-villageois-intronisation-de-citoyens-d-honneur-du-",
-      "title": "Conseil Villageois - Intronisation de citoyens d'honneur du Village",
+      "id": "web-village-de-no-l-li-ge-conseil-villageois-intronisation-de-citoyens-d-honneur-202",
+      "title": "Conseil Villageois - Intronisation de citoyens d'honneur",
       "category": "culture",
       "venue": "Podium",
       "city": "Liège",
@@ -25084,16 +25104,19 @@
       "lon": 5.5736112,
       "start": "2026-12-26T16:00:00",
       "end": "2026-12-26T17:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d310b6b8702db9fd8a08.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-1.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Marché de Noël au cœur de Liège : chalets d'artisans, gastronomie, grande roue et piste de luge sur la place Saint-Lambert, la place du Marché et l'Espace Tivoli.",
+      "summary": "Cérémonie du Conseil Villageois au Podium du Village de Noël de Liège, où sont intronisés des citoyens d'honneur du Village. L'événement a lieu de 16h à 17h.",
       "price_from": null,
-      "free": true,
+      "free": null,
       "audience": [],
       "tags": [],
       "source": "Village de Noël (Liège)",
-      "end_known": true
+      "end_known": true,
+      "time_known": true,
+      "image_credit": "Village de Noël de Liège · Sally V, CC BY-SA 4.0",
+      "image_lieu": true
     },
     {
       "id": "fbx-2719484451782027",
@@ -25755,8 +25778,8 @@
       "time_known": true
     },
     {
-      "id": "web-village-de-no-l-li-ge-conseil-villageois-intronisation-de-citoyens-d-honneur-du-",
-      "title": "Conseil Villageois - Intronisation de citoyens d'honneur du Village",
+      "id": "web-village-de-no-l-li-ge-conseil-villageois-intronisation-de-citoyens-d-honneur-202",
+      "title": "Conseil Villageois - Intronisation de citoyens d'honneur",
       "category": "culture",
       "venue": "Podium",
       "city": "Liège",
@@ -25764,16 +25787,19 @@
       "lon": 5.5736112,
       "start": "2026-12-27T16:00:00",
       "end": "2026-12-27T17:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d310b6b8702db9fd8a08.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-1.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Marché de Noël au cœur de Liège : chalets d'artisans, gastronomie, grande roue et piste de luge sur la place Saint-Lambert, la place du Marché et l'Espace Tivoli.",
+      "summary": "Cérémonie d'intronisation de citoyens d'honneur du Village, organisée par le Conseil Villageois sur le Podium du Village de Noël de Liège. L'événement se déroule de 16h à 17h.",
       "price_from": null,
-      "free": true,
+      "free": null,
       "audience": [],
       "tags": [],
       "source": "Village de Noël (Liège)",
-      "end_known": true
+      "end_known": true,
+      "time_known": true,
+      "image_credit": "Village de Noël de Liège · Sally V, CC BY-SA 4.0",
+      "image_lieu": true
     },
     {
       "id": "fbx-1680876292996451",
@@ -25843,7 +25869,7 @@
     {
       "id": "web-village-de-no-l-li-ge-sunday-classic-2026-12-27",
       "title": "Sunday classic",
-      "category": "party",
+      "category": "concert",
       "venue": "Place Cathédrale",
       "city": "Liège",
       "lat": 50.6406903,
@@ -26220,7 +26246,7 @@
     },
     {
       "id": "web-village-de-no-l-li-ge-karaok-xxl-derni-re-occasion-2026-12-29",
-      "title": "Karaoké XXL - Dernière occasion",
+      "title": "Karaoké XXL - dernière occasion",
       "category": "party",
       "venue": "Place Cathédrale",
       "city": "Liège",
@@ -26231,13 +26257,11 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-1.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Karaoké XXL sur la Place Cathédrale : venez chanter en groupe avec vos proches. C'est la dernière occasion de participer à ce karaoké pendant le Village de Noël de Liège.",
+      "summary": "Karaoké XXL sur la Place Cathédrale du Village de Noël de Liège, où l'on vient chanter en groupe avec ses proches. C'est la dernière occasion de participer à ce karaoké.",
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [
-        "entre potes"
-      ],
+      "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true,
       "time_known": true,
@@ -26289,7 +26313,7 @@
     },
     {
       "id": "web-village-de-no-l-li-ge-soir-e-danses-latino-5-derni-re-2026-12-29",
-      "title": "Soirée danses latino #5 (dernière)",
+      "title": "Soirée danses latino #5 - dernière",
       "category": "party",
       "venue": "Dalle St-Lambert",
       "city": "Liège",
@@ -26300,7 +26324,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-village-noel-liege-4.jpg",
       "page_url": null,
       "url": "https://www.villagedenoel.be",
-      "summary": "Soirée dansante latino sur la Dalle St-Lambert, au Village de Noël de Liège, pour danser la salsa et la bachata. C'est la cinquième et dernière édition de ce rendez-vous.",
+      "summary": "Soirée dansante latino sur la Dalle St-Lambert, dans le cadre du Village de Noël de Liège, où l'on vient danser la salsa et la bachata une dernière fois (édition #5). L'événement se déroule de 19h à 21h45.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -26380,9 +26404,7 @@
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [
-        "soirée"
-      ],
+      "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true,
       "time_known": true,
@@ -26445,7 +26467,7 @@
       "end": "2027-01-01T06:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-519e6c4bddac2cc1378d.png",
       "page_url": "https://reflektor.be/concert/le-nouvel-an-du-reflektor-curated-by-mopao/",
-      "url": "https://shop.paylogic.com/cf4442a96e5240328230aecc35edb4bf/",
+      "url": "https://feverup.com/m/521008/fr",
       "summary": "Soirée du Nouvel An au Reflektor, organisée avec Mopao, de 23h à 6h : une nuit de fête aux sonorités afro, latino, caribéennes et brésiliennes, mêlant R&B, hip-hop, house et eurodance. Au programme : Cozy, Tari, Tala, Mopao, Major Mathilde, Riisloo et Labok.",
       "price_from": 12.0,
       "free": false,
@@ -26459,7 +26481,7 @@
       "end_known": true,
       "price_max": 18.0,
       "time_known": true,
-      "tickets": "https://shop.paylogic.com/cf4442a96e5240328230aecc35edb4bf/"
+      "tickets": "https://feverup.com/m/521008/fr"
     },
     {
       "id": "web-th-tre-de-li-ge-r-veillon-du-nouvel-an-2026-2026-12-31",
@@ -26982,7 +27004,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1646805093789087.jpg",
       "page_url": "https://www.facebook.com/events/1646805093789087/",
       "url": "https://www.lessoireesdelaurent.be/",
-      "summary": "Soirée à La Louvière, Louv expo, le jeudi 31 décembre à 21 h. Toutes les infos sur la page Facebook de l'événement.",
+      "summary": "Soirée du Nouvel An « Last Night of the Year » au Louvexpo à La Louvière, avec un show et une ambiance festive. L'événement se déroule de 21h30 à 05h00.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -27028,7 +27050,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-2546027722567808.jpg",
       "page_url": "https://www.facebook.com/events/2546027722567808/",
       "url": "https://lessoireesdelaurent.be/",
-      "summary": "Événement à La Louvière, Louvexpo, le jeudi 31 décembre à 21 h. Toutes les infos sur la page Facebook de l'événement.",
+      "summary": "Soirée du Nouvel An « Last Night of the Year » à Louvexpo, à La Louvière, avec un show, en salle ou en table VIP réservable sur demande. Un pack combine cette soirée avec l'after « La Nuit Blanche XXL » du 2 janvier.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -28519,14 +28541,14 @@
       "end": "2027-01-09T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-575cda63e6d8730a2ee0.jpg",
       "page_url": "https://reflektor.be/concert/the-jazz-room-un-voyage-au-coeur-de-la-nouvelle-orleans/",
-      "url": "https://feverup.com/m/521008/fr",
+      "url": "https://shop.paylogic.com/e528734395f748d29122d4fd79f121c5",
       "summary": "Spectacle de jazz en direct au Reflektor à Liège, avec musiciens et chanteurs, mêlant tubes classiques et improvisations spontanées. Le public voyage vers La Nouvelle-Orléans, berceau du jazz, pendant environ une heure, dans un bar d'ambiance des années 1920.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://feverup.com/m/521008/fr"
+      "tickets": "https://shop.paylogic.com/e528734395f748d29122d4fd79f121c5"
     },
     {
       "id": "fbx-1022273754259231",
@@ -33154,14 +33176,14 @@
       "end": "2027-01-29T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-863f3fd8877a5b415c2e.jpg",
       "page_url": "https://reflektor.be/concert/piche/",
-      "url": "https://shop.paylogic.com/d47b72fedfb249f88dd158e7287f0263",
+      "url": "https://shop.paylogic.com/f918054df7a245e18d137c19a35b84f0",
       "summary": "Concert de Piche, artiste drag et chanteur français révélé par Drag Race France, à la salle Reflektor le 29 janvier 2027. Les 50 premiers acheteurs peuvent remporter un Meet & Greet exclusif avec l'artiste à l'issue du concert.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/d47b72fedfb249f88dd158e7287f0263"
+      "tickets": "https://shop.paylogic.com/f918054df7a245e18d137c19a35b84f0"
     },
     {
       "id": "web-op-ra-royal-de-wallonie-lohengrin-2027-01-29",
@@ -34104,14 +34126,14 @@
       "end": "2027-02-05T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6f981dc8d3be0e01ac6f.jpg",
       "page_url": "https://reflektor.be/concert/bardix-le-gaulois/",
-      "url": "https://shop.paylogic.com/f918054df7a245e18d137c19a35b84f0",
+      "url": "https://shop.paylogic.com/21b05858747541138e3db4afc5d1efbf",
       "summary": "Bardix le Gaulois fusionne les sonorités celtiques avec la puissance de la techno pour créer la Techno Gauloise. Entre flûtes envoûtantes, cornemuses épiques et basses percutantes, il transporte son public dans un voyage électro-tribal unique.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/f918054df7a245e18d137c19a35b84f0"
+      "tickets": "https://shop.paylogic.com/21b05858747541138e3db4afc5d1efbf"
     },
     {
       "id": "fb-2859315857800632",
@@ -34306,14 +34328,16 @@
       "end": "2027-02-06T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a8018fc76227b6ca9392.jpg",
       "page_url": "https://reflektor.be/concert/black-box-revelation-2/",
-      "url": "https://shop.paylogic.com/21b05858747541138e3db4afc5d1efbf",
+      "url": "https://shop.paylogic.com/339752fbb7534d6ab2858c66698909c5",
       "summary": "Double affiche au Reflektor : le duo rock belge Black Box Revelation, qui mêle guitares blues rock et sonorités électroniques, puis Petite Noir et Youniss avec leur avant-pop brute et accrocheuse.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/21b05858747541138e3db4afc5d1efbf"
+      "tickets": "https://shop.paylogic.com/339752fbb7534d6ab2858c66698909c5"
     },
     {
       "id": "web-trix-anvers-ecco2k-2027-02-06",
@@ -35673,13 +35697,14 @@
       "end": "2027-02-18T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d70e416186f72ffbc930.jpg",
       "page_url": "https://reflektor.be/concert/sam-bettens/",
-      "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fshop.paylogic.com%2F339752fbb7534d6ab2858c66698909c5&data=05%7C02%7Clea%402stations.be%7Cec1362e245624d8af73408dec0771c14%7Cfac9bd292709468684f679246922c969%7C0%7C0%7C639159814971118814%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=cSMAtEL%2FiMcMW9Gg30zPw%2F08Jjd0hlBbLl9zty3Eaig%3D&reserved=0",
+      "url": "https://shop.paylogic.com/20de10831e7b4cbabfcf7d7b62ea4fe8/",
       "summary": "Sam Bettens, artiste multi-platine et membre de K's Choice, se produit au Reflektor le 18 février 2027 pour présenter son nouvel album country-Americana, enregistré à Nashville avec Tom Bukovac. Les billets sont en vente en ligne.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Reflektor (Liège)"
+      "source": "Reflektor (Liège)",
+      "tickets": "https://shop.paylogic.com/20de10831e7b4cbabfcf7d7b62ea4fe8/"
     },
     {
       "id": "tm-Z698xZG2Z1A3rZZa",
@@ -35939,14 +35964,14 @@
       "end": "2027-02-20T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0674543475c5e37cd989.png",
       "page_url": "https://reflektor.be/concert/noe-preszow-2/",
-      "url": "https://shop.paylogic.com/20de10831e7b4cbabfcf7d7b62ea4fe8/",
+      "url": "https://shop.paylogic.com/5863b3f1655d4655936b60522551e31c",
       "summary": "Concert du bruxellois Noé Preszow, auteur-compositeur de chanson française et pop, avec des titres de ses albums « À nous » et « [prèchof] ». Le concert a lieu au Reflektor ; l'artiste annonce aussi une tournée en France et en Belgique début 2027.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/20de10831e7b4cbabfcf7d7b62ea4fe8/"
+      "tickets": "https://shop.paylogic.com/5863b3f1655d4655936b60522551e31c"
     },
     {
       "id": "tm-Z698xZG2Z1ku8C37E",
@@ -36885,14 +36910,16 @@
       "end": "2027-03-04T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9a2459cb20d91404e174.jpg",
       "page_url": "https://reflektor.be/concert/pony-pony-run-run/",
-      "url": "https://shop.paylogic.com/5863b3f1655d4655936b60522551e31c",
+      "url": "https://shop.paylogic.com/351bd441de3b42be96c54a25410a21a6/",
       "summary": "Pony Pony Run Run, groupe pop français des années 2010 (tube « Hey You »), revient après dix ans d'absence avec de nouveaux titres, ses hits et un show au final explosif. Concert le 4 mars 2027 au Reflektor, dans le cadre d'une tournée.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/5863b3f1655d4655936b60522551e31c"
+      "tickets": "https://shop.paylogic.com/351bd441de3b42be96c54a25410a21a6/"
     },
     {
       "id": "tm-Z698xZG2Z1kaU8tZw",
@@ -36995,14 +37022,14 @@
       "end": "2027-03-05T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-4befddfa5b44131af84e.jpg",
       "page_url": "https://reflektor.be/concert/exsonvaldes/",
-      "url": "https://shop.paylogic.com/351bd441de3b42be96c54a25410a21a6/",
+      "url": "https://shop.paylogic.com/a82b7df1f3194e9f8e1566977161e4ec",
       "summary": "Concert du trio parisien Exsonvaldes, qui présente son sixième album Ninety Seconds to Midnight, entre guitares saturées, refrains accrocheurs et synthés tourbillonnants. Le groupe, connu pour L'Aérotrain, y retrouve l'énergie du rock indé des années 90.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/351bd441de3b42be96c54a25410a21a6/"
+      "tickets": "https://shop.paylogic.com/a82b7df1f3194e9f8e1566977161e4ec"
     },
     {
       "id": "web-reflektor-li-ge-roni-kaspi-2027-03-05",
@@ -37016,14 +37043,13 @@
       "end": "2027-03-05T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-728879bbe5d72e8137a2.jpg",
       "page_url": null,
-      "url": "https://shop.paylogic.com/d9fcd4007bd840c498fc50e6c5f4d954",
-      "summary": "Concert de Roni Kaspi au Regina Club le 5 mars 2027.",
+      "url": "https://www.reflektor.be",
+      "summary": "Concert de Roni Kaspi, programmé le 5 mars 2027 au Regina Club (Reflektor), selon la liste des concerts de la page. La page ne détaille ni le programme ni les tarifs.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/d9fcd4007bd840c498fc50e6c5f4d954"
+      "source": "Reflektor (Liège)"
     },
     {
       "id": "tm-Z698xZG2Z1k7Op6fJ",
@@ -37519,14 +37545,14 @@
       "end": "2027-03-12T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-716c8139bb84b7c01f1a.jpg",
       "page_url": "https://reflektor.be/concert/eosine-2/",
-      "url": "https://shop.paylogic.com/a82b7df1f3194e9f8e1566977161e4ec",
+      "url": "https://shop.paylogic.com/d65b380368744ec9a5f38f20f67a20f6/",
       "summary": "Le quatuor indie belge Eosine, basé entre Liège et Gand, propose un post-punk et un emo intenses, portés par la voix d'Elena Lacroix. Ses morceaux phares incluent « Digitaline » (EP Liminal) et le single « And Now It Shows ».",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/a82b7df1f3194e9f8e1566977161e4ec"
+      "tickets": "https://shop.paylogic.com/d65b380368744ec9a5f38f20f67a20f6/"
     },
     {
       "id": "tm-Z698xZG2Z1AyOSPb",
@@ -37944,14 +37970,14 @@
       "end": "2027-03-16T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-29d85ae20022717a6087.jpg",
       "page_url": "https://reflektor.be/concert/gwendoline/",
-      "url": "https://shop.paylogic.com/d65b380368744ec9a5f38f20f67a20f6/",
+      "url": "https://shop.paylogic.com/03f041539bfe460ba7be3f64aebb9b96",
       "summary": "Le duo rennais Gwendoline, formé de Micka et Pierre, joue une shlag wave sombre mêlant chant parlé et textes fatalistes et sarcastiques. Le concert du 16 mars 2027 au Reflektor présente ce groupe indé.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/d65b380368744ec9a5f38f20f67a20f6/"
+      "tickets": "https://shop.paylogic.com/03f041539bfe460ba7be3f64aebb9b96"
     },
     {
       "id": "tm-Z698xZG2Z1kk3-M-Y",
@@ -38449,14 +38475,14 @@
       "end": "2027-03-21T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9c4eba5e7ac801354881.png",
       "page_url": "https://reflektor.be/concert/the-chameleons/",
-      "url": "https://shop.paylogic.com/03f041539bfe460ba7be3f64aebb9b96",
+      "url": "https://shop.paylogic.com/3c859bbfa60b40a69566b9a4144a45f8",
       "summary": "Concert du groupe post-punk The Chameleons au Reflektor, le 21 mars 2027, avec leurs guitares éthérées et des titres issus de leurs albums cultes des années 80. Réputés pour leurs performances live intenses et chargées d'émotion, ils sont revenus en 2021 autour de Mark Burgess et Reg Smithies.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/03f041539bfe460ba7be3f64aebb9b96"
+      "tickets": "https://shop.paylogic.com/3c859bbfa60b40a69566b9a4144a45f8"
     },
     {
       "id": "web-le-forum-li-ge-le-temps-qui-reste-2027-03-21",
@@ -38491,14 +38517,14 @@
       "end": "2027-03-23T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-afb7fef673b264df83e5.jpg",
       "page_url": "https://reflektor.be/concert/other-lives/",
-      "url": "https://shop.paylogic.com/3c859bbfa60b40a69566b9a4144a45f8",
+      "url": "https://shop.paylogic.com/40d397ab199c4f7c98f4bbefd58f3b91",
       "summary": "Concert du groupe américain Other Lives, originaire de Stillwater (Oklahoma), le 23 mars 2027 à Reflektor. Le groupe propose une musique aux arrangements orchestraux et aux textures cinématographiques, mêlant musique de chambre, post-rock et folk contemporain.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/3c859bbfa60b40a69566b9a4144a45f8"
+      "tickets": "https://shop.paylogic.com/40d397ab199c4f7c98f4bbefd58f3b91"
     },
     {
       "id": "tm-Z698xZG2Z1k1kJbOJ",
@@ -39095,6 +39121,28 @@
       "time_known": true
     },
     {
+      "id": "tm-Z698xZG2Z1kre-NJ9",
+      "title": "Raphaël",
+      "category": "concert",
+      "venue": "Cirque Royal - Koninklijk Circus",
+      "city": "Brussels",
+      "lat": 50.84906,
+      "lon": 4.36565,
+      "start": "2027-04-02T20:00:00",
+      "end": "2027-04-02T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2388b98b1095485fbffe.jpg",
+      "url": "https://www.ticketmaster.be/event/raphael-karaoke-tickets/782863997",
+      "summary": "Raphaël, auteur-compositeur-interprète légendaire de la scène française contemporaine, fait son grand retour avec \"L'espoir\", une chanson émouvante avec des mots simples et une mélodie enivrante qui nous renvoie à quelque chose de profondément humain, rester fidèle à l'enfant que l'on a été, rêver d",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/raphael-karaoke-tickets/782863997",
+      "address": "R de l'Enseignement-Onderrichtsstraat 81, 1000 Brussels",
+      "time_known": true
+    },
+    {
       "id": "fb-1806645983651300",
       "title": "Baloise Namur Marathon 3 & 4 avril 2027",
       "category": "sport",
@@ -39382,14 +39430,14 @@
       "end": "2027-04-08T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ae2b6ffba81e78f588a1.jpg",
       "page_url": "https://reflektor.be/concert/django-2/",
-      "url": "https://shop.paylogic.com/40d397ab199c4f7c98f4bbefd58f3b91",
+      "url": "https://shop.paylogic.com/66d50d2e3d264745be97cdeed49826d0",
       "summary": "Le rappeur Django se produit sur la scène de Reflektor le 8 avril 2027. Il y présente un univers mêlant rap, mélodies autotunées et sonorités sombres, dans la continuité de son album LAZAR.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/40d397ab199c4f7c98f4bbefd58f3b91"
+      "tickets": "https://shop.paylogic.com/66d50d2e3d264745be97cdeed49826d0"
     },
     {
       "id": "local-marni-4194-20270408-2000",
@@ -39456,6 +39504,22 @@
       "tickets": "https://www.ticketmaster.be/event/the-black-moods-usa--tickets/164008141",
       "address": "Place du Martyr, 16, 4800 Verviers",
       "time_known": true
+    },
+    {
+      "id": "spa-769-2027-04-09",
+      "title": "MICHELIN 12H SPA-FRANCORCHAMPS",
+      "category": "motorsport",
+      "venue": "Circuit de Spa-Francorchamps",
+      "city": "Stavelot",
+      "lat": 50.4372,
+      "lon": 5.9714,
+      "start": "2027-04-09T10:00:00",
+      "end": "2027-04-11T18:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-34cfac56c714cb435e09.jpg",
+      "url": "https://eshop.spa-francorchamps.be/",
+      "summary": "Access to the campsite: from 07h00 on the first day of the event until 20h00 on the last day of the event.",
+      "source": "spa-francorchamps.be",
+      "tickets": "https://eshop.spa-francorchamps.be/"
     },
     {
       "id": "local-marni-4194-20270409-2000",
@@ -40113,14 +40177,14 @@
       "end": "2027-04-19T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-23b278a1c72fbbe66544.jpg",
       "page_url": "https://reflektor.be/concert/gail-ann-dorsey/",
-      "url": "https://shop.paylogic.com/66d50d2e3d264745be97cdeed49826d0",
+      "url": "https://shop.paylogic.com/23aab40727664cd9a172d19b64de7350/",
       "summary": "Gail Ann Dorsey, chanteuse et bassiste ayant accompagné David Bowie de 1995 à 2004, y interprète le répertoire de Bowie dans Blackstar Symphony, aux côtés d'un orchestre de 65 musiciens. Le concert a été déplacé du Reflektor à l'OM.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/66d50d2e3d264745be97cdeed49826d0"
+      "tickets": "https://shop.paylogic.com/23aab40727664cd9a172d19b64de7350/"
     },
     {
       "id": "tm-Z698xZG2Z16v4e0svv",
@@ -40209,6 +40273,22 @@
       "tags": [],
       "source": "Le Forum (Liège)",
       "time_known": true
+    },
+    {
+      "id": "spa-770-2027-04-23",
+      "title": "SPA SUMMER CLASSIC",
+      "category": "motorsport",
+      "venue": "Circuit de Spa-Francorchamps",
+      "city": "Stavelot",
+      "lat": 50.4372,
+      "lon": 5.9714,
+      "start": "2027-04-23T10:00:00",
+      "end": "2027-04-25T18:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c0a993c8595c559a62a0.jpg",
+      "url": "https://eshop.spa-francorchamps.be/",
+      "summary": "Access to the campsite: from 07h00 on the first day of the event until 20h00 on the last day of the event.",
+      "source": "spa-francorchamps.be",
+      "tickets": "https://eshop.spa-francorchamps.be/"
     },
     {
       "id": "web-reflektor-li-ge-carbonne-2027-04-23",
@@ -40335,14 +40415,14 @@
       "end": "2027-04-24T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-44e7114b7313af26e2bf.jpg",
       "page_url": "https://reflektor.be/concert/bilal-hassani/",
-      "url": "https://shop.paylogic.com/23aab40727664cd9a172d19b64de7350/",
+      "url": "https://shop.paylogic.com/9e104cc2df4746b489345ed3aa37a06b",
       "summary": "Bilal Hassani présente son nouvel album « Bonsoir Paris », une pop dansante mêlant house des années 90 et électro, au Reflektor le 24 avril 2027. Le concert promet une soirée festive autour de la fête, de la nuit et de la liberté d'être soi.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/23aab40727664cd9a172d19b64de7350/"
+      "tickets": "https://shop.paylogic.com/9e104cc2df4746b489345ed3aa37a06b"
     },
     {
       "id": "tm-Z698xZG2Z1k3vP9oN",
@@ -40619,14 +40699,14 @@
       "end": "2027-05-05T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c1bbbcd3265a229ca94e.jpg",
       "page_url": "https://reflektor.be/concert/birdpen/",
-      "url": "https://shop.paylogic.com/9e104cc2df4746b489345ed3aa37a06b",
+      "url": "https://shop.paylogic.com/882e7700ceea44eba0878628fd45d5ee",
       "summary": "Concert de rock psychédélique du groupe BirdPen, avec des rythmes krautrock, des basses marquées et des guitares psychédéliques. Le groupe revient avec Think Of Nice Things, son septième album, attendu au printemps 2027.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/9e104cc2df4746b489345ed3aa37a06b"
+      "tickets": "https://shop.paylogic.com/882e7700ceea44eba0878628fd45d5ee"
     },
     {
       "id": "tm-Z698xZG2Z16v8NeKZ_",
@@ -40688,14 +40768,14 @@
       "end": "2027-05-07T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3cec0e99ea9cc99c8f28.jpg",
       "page_url": "https://reflektor.be/concert/axelle-red-report/",
-      "url": "https://shop.paylogic.com/3a6937ce153b4d91bd98dd9419eb8ed1",
+      "url": "https://shop.paylogic.com/d9fcd4007bd840c498fc50e6c5f4d954",
       "summary": "Concert d'Axelle Red, figure de la pop et de la soul européennes, reporté au vendredi 7 mai 2027 à l'OM, où le public retrouvera ses grands titres comme Sensualité ou Parce que c'est toi. Les tickets déjà achetés restent valables pour cette nouvelle date.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/3a6937ce153b4d91bd98dd9419eb8ed1"
+      "tickets": "https://shop.paylogic.com/d9fcd4007bd840c498fc50e6c5f4d954"
     },
     {
       "id": "fb-1448370563726497",
@@ -40754,14 +40834,16 @@
       "end": "2027-05-08T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f0e2665fe704ff5fb9b2.jpg",
       "page_url": "https://reflektor.be/concert/sunn-o/",
-      "url": "https://shop.paylogic.com/63cfcc413b7d40b2b48494d4ee5ee22b/",
+      "url": "https://my.weezevent.com/pleymo",
       "summary": "Concert de SUNN O))) le 8 mai 2027 à l'OM. Deux expériences VIP sont proposées en plus des billets standard : accès aux 20 dernières minutes des balances, avec accès prioritaire ou poster dédicacé, pass laminé et tote bag selon la formule.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/63cfcc413b7d40b2b48494d4ee5ee22b/"
+      "tickets": "https://my.weezevent.com/pleymo"
     },
     {
       "id": "tm-Z698xZG2Z1kqt8Jq_",
@@ -40886,14 +40968,14 @@
       "end": "2027-05-13T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-897cbd7e81dc5aa80d1c.jpg",
       "page_url": "https://reflektor.be/concert/feldup-the-showerheads/",
-      "url": "https://shop.paylogic.com/882e7700ceea44eba0878628fd45d5ee",
+      "url": "https://shop.paylogic.com/ddd236c905a444638e776f1f14fb4d8c",
       "summary": "Concert de rock alternatif de Feldup accompagné de son groupe The Showerheads, pour présenter l'album « Towards Happiness » (septembre 2026), premier album enregistré en groupe. Le set mêle guitares abrasives et mélodies plus apaisées autour des épreuves personnelles du musicien.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/882e7700ceea44eba0878628fd45d5ee"
+      "tickets": "https://shop.paylogic.com/ddd236c905a444638e776f1f14fb4d8c"
     },
     {
       "id": "local-marni-4266-20270513-2000",
@@ -40971,14 +41053,14 @@
       "end": "2027-05-14T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-da175899ba0f6e38f129.jpg",
       "page_url": "https://reflektor.be/concert/melissa/",
-      "url": "https://shop.paylogic.com/ddd236c905a444638e776f1f14fb4d8c",
+      "url": "https://shop.paylogic.com/96bb79d9b0974510a9d7bf25d0010bc0/",
       "summary": "Melissa présente une pop vibrante, entre énergie électrique et sensibilité douce, inspirée du design et de la tendance Y2K. Le concert de cette tournée mêle émotion pure et énergie fulgurante, autour de son premier EP « Tout va bien (jcrois) ».",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/ddd236c905a444638e776f1f14fb4d8c"
+      "tickets": "https://shop.paylogic.com/96bb79d9b0974510a9d7bf25d0010bc0/"
     },
     {
       "id": "web-trix-anvers-laura-tesoro-2027-05-14",
@@ -41045,6 +41127,28 @@
       "address": "Pont d'Avroy, 14, 4000 Liège",
       "time_known": true,
       "page_url": "https://www.leforum.be/spectacle_202705142000.html"
+    },
+    {
+      "id": "tm-Z698xZG2Z16vqJrFpd",
+      "title": "Absolva (UK)",
+      "category": "concert",
+      "venue": "Spirit of 66",
+      "city": "Verviers",
+      "lat": 50.59353,
+      "lon": 5.86109,
+      "start": "2027-05-14T20:00:00",
+      "end": "2027-05-14T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-aae05d982244427a12a1.jpg",
+      "url": "https://www.ticketmaster.be/event/absolva-uk--tickets/1766788583",
+      "summary": "",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/absolva-uk--tickets/1766788583",
+      "address": "Place du Martyr, 16, 4800 Verviers",
+      "time_known": true
     },
     {
       "id": "tm-Z698xZG2Z1k7zP-kK",
@@ -42138,14 +42242,14 @@
       "end": "2027-09-24T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-92097dccaccef566aa88.jpg",
       "page_url": "https://reflektor.be/concert/the-mission/",
-      "url": "https://shop.paylogic.com/96bb79d9b0974510a9d7bf25d0010bc0/",
+      "url": "https://shop.paylogic.com/63cfcc413b7d40b2b48494d4ee5ee22b/",
       "summary": "Concert du groupe de rock britannique The Mission, formé en 1985 et auteur de titres comme « Wasteland » et « Tower of Strength ». Reformé en 2011, le groupe a vendu plus de cinq millions d’albums dans le monde.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/96bb79d9b0974510a9d7bf25d0010bc0/"
+      "tickets": "https://shop.paylogic.com/63cfcc413b7d40b2b48494d4ee5ee22b/"
     },
     {
       "id": "web-le-forum-li-ge-bernard-lavilliers-tour-2027-2027-10-02",
@@ -42431,20 +42535,20 @@
       "city": "Liège",
       "lat": 50.6073612,
       "lon": 5.5364634,
-      "start": "2027-11-14T20:00:00",
-      "end": "2027-11-14T22:30:00",
+      "start": "2027-11-14T10:00:00",
+      "end": "2027-11-14T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8e3e20ba6e594856ca0d.jpg",
       "page_url": "https://reflektor.be/concert/pleymo/",
-      "url": "https://my.weezevent.com/pleymo",
-      "summary": "Pleymo est un groupe français de nu metal formé en 1997, connu pour son énergie brute et ses influences mêlant rock, métal et hip-hop. 250 000 albums vendus dans le monde entier, des nominations aux Victoires de la Musique et aux MTV Music Awards ont fait de Pleymo un groupe majeur sur la scène rock",
+      "url": "https://shop.paylogic.com/3a6937ce153b4d91bd98dd9419eb8ed1",
+      "summary": "Concert du groupe français de nu metal Pleymo, formé en 1997, qui mêle rock, metal et hip-hop. Le groupe est réputé pour ses concerts explosifs et son lien direct avec le public.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "end_known": true,
-      "time_known": true,
-      "tickets": "https://my.weezevent.com/pleymo"
+      "tickets": "https://shop.paylogic.com/3a6937ce153b4d91bd98dd9419eb8ed1"
     },
     {
       "id": "tm-Z698xZG2Z16eZJ8SQo",
