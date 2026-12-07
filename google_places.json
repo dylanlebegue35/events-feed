@@ -4,7 +4,7 @@
  "min_days_between_runs": 7,
  "photo_proxy": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo",
  "_aide_photo_liens_courts": "7/12/2026 : liens photo courts dans places.json (<Worker>/p/<16 caractères>, ~65 caractères au lieu de ~520 ; ~3 Mo de moins). Le robot écrit toujours la table photo_refs/ (gardée 30 jours après le dernier usage). false = places.json garde les liens longs (phase 1 : vérifier la route /p/ du Worker avec de vraies entrées) ; true = places.json publie les liens courts. Le Worker doit avoir la route /p/ AVANT de passer à true.",
- "photo_liens_courts": false,
+ "photo_liens_courts": true,
  "types": [
   "bar",
   "pub",
