@@ -707,12 +707,172 @@ def _google_photo(place, proxy):
 
 
 def _google_ok(url):
-    """Photo Google servie par NOTRE Worker (et pas une adresse qui contient seulement « /photo?ref= »)."""
+    """Photo Google servie par NOTRE Worker (et pas une adresse qui contient seulement « /photo?ref= ») : lien long
+    (<proxy>?ref=places/…) ou lien court publié dans places.json (<base>/p/<16 caractères hexadécimaux>, 7/12/2026)."""
     try:
         proxy = json.loads(GOOGLE_CONFIG.read_text()).get("photo_proxy", "")
     except Exception:
         return False
-    return bool(proxy) and isinstance(url, str) and url.startswith(proxy + "?ref=places/") and not re.search(r'[\s"<>]', url)
+    if not proxy or not isinstance(url, str) or re.search(r'[\s"<>]', url):
+        return False
+    base = _base_liens_courts(proxy)
+    return url.startswith(proxy + "?ref=places/") or bool(base and re.fullmatch(re.escape(base) + r"/p/[0-9a-f]{16}", url))
+
+
+# ------------------------------------------------------------ Liens photo courts (7/12/2026)
+# Un lien de photo Google fait ~520 caractères (<proxy>?ref=places/<placeId>/photos/<référence très longue>) : ~6 800 photos
+# pesaient 3,5 Mo dans places.json, que les apps refusent à partir de 8 Mo. À l'écriture de places.json SEULEMENT, chaque
+# lien devient <base>/p/<h>, h = sha256(placeId du lieu Google) en 16 caractères hexadécimaux : le lien court d'un lieu ne
+# change jamais (les plans et sorties de l'app le gardent pour toujours) et suit la photo actuelle du lieu. Le Worker
+# vivyo-inbox retrouve la référence dans photo_refs/<2 premiers caractères de h>.json ({h: [référence, "AAAA-MM-JJ"]}).
+# Tout le reste du robot (google_store.json, choix des photos) garde les liens longs.
+# Une entrée reste tant que le lieu est publié avec sa photo Google, puis jusqu'à 30 jours après la dernière date notée
+# (les téléphones gardent de vieux places.json). La date n'est remise à jour que si elle a plus de 7 jours (moins de
+# fichiers réécrits) : une entrée qui ne sert plus part donc 23 à 30 jours après son dernier usage.
+# Un lien court n'est publié que si son h était déjà dans la table au début du passage (publiée par un passage précédent,
+# donc lisible par le Worker) : l'app garde un lien en échec jusqu'à son redémarrage (RemoteImage.swift). Sinon : lien long.
+# Réglage « photo_liens_courts » de google_places.json : false = la table est écrite mais places.json garde les liens longs
+# (pour vérifier le Worker avec de vraies entrées) ; true = liens courts publiés, si le Worker répond bien sur /p/.
+PHOTO_REFS = HERE / "photo_refs"
+PHOTO_REFS_JOURS = 30
+PHOTO_REFS_RAFRAICHIR = 7
+REF_PHOTO = re.compile(r"places/([A-Za-z0-9_-]+)/photos/[A-Za-z0-9_-]+")    # la même règle que la route /photo du Worker
+LIEN_COURT = re.compile(r"/p/[0-9a-f]{16}$")
+
+
+def _base_liens_courts(proxy):
+    """<base> des liens courts : le photo_proxy sans « /photo » (None si le réglage n'a pas cette forme)."""
+    return proxy[:-len("/photo")] if isinstance(proxy, str) and re.fullmatch(r"https://[a-z0-9.-]+/photo", proxy) else None
+
+
+def hash_ref(ref):
+    """h d'une référence de photo : sha256 de l'identifiant du lieu Google (placeId), 16 caractères hexadécimaux."""
+    m = REF_PHOTO.fullmatch(ref) if isinstance(ref, str) else None
+    return hashlib.sha256(m.group(1).encode("utf-8")).hexdigest()[:16] if m else None
+
+
+def _lire_table_photos(dossier=None):
+    """Toute la table {h: [référence, date]} ; une entrée mal formée (fichier abîmé, édité à la main) est ignorée."""
+    dossier = dossier or PHOTO_REFS
+    table = {}
+    for f in sorted(dossier.glob("*.json")) if dossier.exists() else []:
+        if not re.fullmatch(r"[0-9a-f]{2}\.json", f.name):
+            continue
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for h, v in (d.items() if isinstance(d, dict) else ()):
+            if (re.fullmatch(r"[0-9a-f]{16}", h) and h.startswith(f.name[:2]) and isinstance(v, list) and len(v) == 2
+                    and isinstance(v[0], str) and hash_ref(v[0]) == h
+                    and isinstance(v[1], str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", v[1])):
+                table[h] = [v[0], v[1]]
+    return table
+
+
+def worker_liens_courts_ok(base):
+    """Le Worker a-t-il la route /p/ ? Un hachage inventé doit répondre 404 « Introuvable » (l'ancien Worker répond
+    « Vivyo » en 200 ; GitHub en panne : 502). Sinon on publie les liens longs."""
+    r = subprocess.run(["curl", "-s", "--max-time", "20", "-o", "-", "-w", "\n%{http_code}", f"{base}/p/0000000000000000"],
+                       capture_output=True)
+    corps, _, code = r.stdout.decode("utf-8", errors="ignore").rpartition("\n")
+    return code.strip() == "404" and corps.strip() == "Introuvable"
+
+
+def liens_courts_actifs():
+    """Liens courts à publier ce passage ? (réglage à true, et le Worker répond bien sur /p/) ; noté dans le rapport."""
+    try:
+        cfg = json.loads(GOOGLE_CONFIG.read_text())
+    except Exception:
+        return False
+    if cfg.get("photo_liens_courts") is not True:
+        return False
+    base = _base_liens_courts(cfg.get("photo_proxy"))
+    try:
+        ok = bool(base) and worker_liens_courts_ok(base)
+    except Exception:
+        ok = False
+    if not ok:
+        REPORT.append({"source": "Liens photo courts", "ok": False,
+                       "erreur": "le Worker ne répond pas 404 « Introuvable » sur /p/0000000000000000 : liens longs publiés"})
+    return ok
+
+
+def liens_photos_publies(lieux, table=None, dossier=None, court=False):
+    """Les lieux tels qu'ils seront publiés dans places.json, et les références qu'ils utilisent ({h: référence}).
+    court=True (liens_courts_actifs) : chaque photo Google du Worker dont le lieu est déjà dans la table devient <base>/p/<h> ;
+    sinon les liens restent longs (leurs références sont quand même notées). Un lien court déjà publié (liste de la veille
+    reprise) est retrouvé dans la table. Deux références pour le même lieu Google dans un passage : la première est notée,
+    l'autre garde son lien long."""
+    try:
+        cfg = json.loads(GOOGLE_CONFIG.read_text())
+    except Exception:
+        cfg = {}
+    proxy = cfg.get("photo_proxy") if isinstance(cfg.get("photo_proxy"), str) else ""
+    base = _base_liens_courts(proxy)
+    court = court is True and base is not None
+    table = _lire_table_photos(dossier) if table is None else table
+    utilises, sortie = {}, []
+    for p in lieux:
+        url = p.get("image")
+        ref = h = None
+        if proxy and isinstance(url, str) and url.startswith(proxy + "?ref=") and REF_PHOTO.fullmatch(url[len(proxy) + 5:]):
+            ref = url[len(proxy) + 5:]
+            h = hash_ref(ref)
+            connu = (table.get(h) or [None])[0]
+            if utilises.get(h, ref) != ref or (connu and REF_PHOTO.fullmatch(connu).group(1) != REF_PHOTO.fullmatch(ref).group(1)):
+                sortie.append(p)            # 2e référence du même lieu, ou vraie collision de hachage : lien long, rien noté
+                continue
+        elif base and isinstance(url, str) and re.fullmatch(re.escape(base) + r"/p/[0-9a-f]{16}", url):
+            h = url[-16:]
+            ref = (table.get(h) or [None])[0]
+            if ref is None or utilises.get(h, ref) != ref:
+                sortie.append(dict(p, image=None, image_credit=None))     # lien court inconnu : il ne marcherait pas
+                continue
+        if ref:
+            utilises[h] = ref
+            if court and h in table:
+                p = dict(p, image=f"{base}/p/{h}")
+            elif not url.startswith(proxy + "?ref="):
+                p = dict(p, image=f"{proxy}?ref={ref}")                    # pas (encore) de lien court : lien long
+        sortie.append(p)
+    return sortie, utilises
+
+
+def ecrire_table_photos(utilises, aujourd_hui=None, dossier=None):
+    """Note les références utilisées (date du jour si la date notée a plus de 7 jours ou si la référence a changé),
+    oublie celles dont la date a plus de 30 jours. N'écrit que les fichiers qui changent. Renvoie (fichiers écrits, oubliées)."""
+    dossier = dossier or PHOTO_REFS
+    jour0 = aujourd_hui or datetime.now().date()
+    jour = jour0.isoformat()
+    limite = (jour0 - timedelta(days=PHOTO_REFS_JOURS)).isoformat()
+    a_rafraichir = (jour0 - timedelta(days=PHOTO_REFS_RAFRAICHIR)).isoformat()
+    table = _lire_table_photos(dossier)
+    for h, ref in utilises.items():
+        if h not in table or table[h][0] != ref or table[h][1] < a_rafraichir:
+            table[h] = [ref, jour]
+    retirees = sum(1 for v in table.values() if v[1] < limite)
+    table = {h: v for h, v in table.items() if v[1] >= limite}
+    par_fichier = {}
+    for h, v in table.items():
+        par_fichier.setdefault(h[:2], {})[h] = v
+    dossier.mkdir(exist_ok=True)
+    ecrits = 0
+    for f in dossier.glob("*.json"):
+        if re.fullmatch(r"[0-9a-f]{2}\.json", f.name) and f.name[:2] not in par_fichier:
+            f.unlink()                      # plus aucune entrée gardée pour ce préfixe
+            ecrits += 1
+    for pre, d in par_fichier.items():
+        f = dossier / f"{pre}.json"
+        texte = "{\n" + ",\n".join(json.dumps(h) + ":" + json.dumps(d[h], separators=(",", ":")) for h in sorted(d)) + "\n}\n"
+        try:
+            if f.read_text(encoding="utf-8") == texte:
+                continue
+        except OSError:
+            pass
+        f.write_text(texte, encoding="utf-8")
+        ecrits += 1
+    return ecrits, retirees
 
 
 def _meme_nom(a, b):
@@ -1489,6 +1649,21 @@ def alleger_places(lieux, limite=PLACES_MAX_OCTETS):
     return [q for k, q in enumerate(lieux) if k not in retires], len(retires)
 
 
+def _noter_photos_publiees(lieux, table, nouvelles=None):
+    """Met à jour photo_refs/ avec les photos Google de ces lieux, tels qu'ils seront publiés (liens longs ou courts ;
+    nouvelles = {h: référence} des liens courts qui ne sont pas encore dans la table). Renvoie False en cas d'échec."""
+    try:
+        connue = dict(table, **{h: [r, ""] for h, r in (nouvelles or {}).items()})
+        _, utilises = liens_photos_publies(lieux, connue)
+        ecrits, retirees = ecrire_table_photos(utilises)
+        REPORT.append({"source": "Liens photo courts (photo_refs)", "ok": True, "references": len(utilises),
+                       "fichiers_ecrits": ecrits, "oubliees_30_jours": retirees})
+        return True
+    except Exception as ex:
+        REPORT.append({"source": "Liens photo courts (photo_refs)", "ok": False, "erreur": str(ex)[:200]})
+        return False
+
+
 def build_places():
     """Lieux sans date (« Quand tu veux » dans l'app) : ceux choisis à la main d'abord (bars, partenaires),
     puis ceux trouvés sur OpenStreetMap. Écrit places.json."""
@@ -1563,7 +1738,9 @@ def build_places():
     except Exception as ex:
         print(f"Cartes des restos : ÉCHEC ({ex}), on continue sans", file=sys.stderr)
     # photo du site officiel déjà trouvée : on la reprend (les photos libres et Google, elles, sont revérifiées)
-    old = {p["id"]: p for p in prev if p.get("image") and "wikimedia.org" not in p["image"] and "/photo?ref=" not in p["image"]}
+    # (une photo Google, lien long ou court, n'est jamais reprise comme « photo du site » : elle est réappliquée depuis le stock)
+    old = {p["id"]: p for p in prev if p.get("image") and "wikimedia.org" not in p["image"] and "/photo?ref=" not in p["image"]
+           and not _google_ok(p["image"]) and not LIEN_COURT.search(p["image"])}
     # site venu d'OpenStreetMap ou de Wikidata (modifiables par n'importe qui) : gardé seulement s'il est bien celui du lieu,
     # sinon le bouton « Site » de l'app pourrait ouvrir la page de n'importe qui
     for p in lieux:
@@ -1631,6 +1808,9 @@ def build_places():
         if q.get("slug") and (q["slug"] in slugs or slugs.add(q["slug"])):
             REPORT.append({"source": "Lieux", "ok": False, "erreur": f"adresse /lieu/{q['slug']} en double : gardée pour un seul lieu"})
             q["slug"] = None
+    # liens photo tels qu'ils seront publiés (courts si « photo_liens_courts » vaut true) : l'allègement mesure le vrai fichier
+    table_photos = _lire_table_photos()           # la table telle qu'elle est en ligne (passages précédents)
+    lieux, refs_photos = liens_photos_publies(lieux, table_photos, court=liens_courts_actifs())
     lieux, alleges = alleger_places(lieux)
     if alleges:
         REPORT.append({"source": "Lieux allégés", "ok": True, "retires": alleges,
@@ -1641,6 +1821,12 @@ def build_places():
     if len(texte.encode("utf-8")) > PLACES_MAX_OCTETS:
         REPORT.append({"source": "Lieux", "ok": False, "erreur": f"places.json trop gros ({len(texte.encode('utf-8')) // 1000} Ko) : liste précédente gardée"})
         print("Lieux : fichier trop gros, on garde la liste précédente", file=sys.stderr)
+        _noter_photos_publiees(prev, table_photos)      # la liste gardée reste en ligne : ses liens courts doivent marcher
+        return lieux
+    # la table d'abord : un lien court publié doit toujours avoir son entrée (les deux partent dans le même enregistrement).
+    # Table pas écrite et liens courts dans le fichier : on garde la liste précédente plutôt que des photos qui ne s'ouvrent pas
+    if not _noter_photos_publiees(lieux, table_photos, refs_photos) and any("/p/" in (q.get("image") or "") and _google_ok(q.get("image")) for q in lieux):
+        print("Lieux : table des liens photo pas écrite, on garde la liste précédente", file=sys.stderr)
         return lieux
     out_file.write_text(texte, encoding="utf-8")
     n_villes = sum(1 for p in lieux if p["id"] in {v.get("id") for v in villes})
