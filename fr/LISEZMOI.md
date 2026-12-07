@@ -12,7 +12,7 @@ passage belge (`update.yml`) ne se relance pas quand `fr/` change.
 | Fichier | Rôle | Qui l'écrit |
 |---|---|---|
 | `villes.json` | Les villes ouvertes (nom, centre, rayons, étape). Ajouter une ville = ajouter une ligne | à la main |
-| `robot_fr.py` | Événements : OpenAgenda, Que faire à Paris, DATAtourisme, Ticketmaster | — |
+| `robot_fr.py` | Événements : OpenAgenda, Que faire à Paris, DATAtourisme, Pays de la Loire (fichier de la Région, ODbL ; noms des communes dans `communes_pdl.json`), relevé Facebook (`facebook_fr.json`, fait sur le Mac avec `outils/fb_trier_france.py`), Ticketmaster | — |
 | `lieux_fr.py` | Lieux : OpenStreetMap, Wikidata, Commons (à relancer à la main, une fois par mois) | — |
 | `tableau_fr.py` | Tableau d'avancement (ville, événements, lieux, photos) | — |
 | `index.json` | Pour l'app : les villes et l'adresse de leurs fichiers | robot |

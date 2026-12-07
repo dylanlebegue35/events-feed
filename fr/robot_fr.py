@@ -95,12 +95,12 @@ def ecrire_json(path, data, indent=1, trie=False):
     tmp.replace(path)
 
 
-def curl_json(url, timeout=120, tries=2, headers=()):
+def curl_json(url, timeout=120, tries=2, headers=(), max_octets=150000000):
     """Réponse JSON d'une adresse https (curl, comme le robot belge : rien à installer)."""
     last = None
     for k in range(tries):
         cmd = ["curl", "-sg", "--compressed", "--proto", "=https", "--proto-redir", "=https", "--max-time", str(timeout),
-               "--max-filesize", "150000000", "-A", UA]
+               "--max-filesize", str(int(max_octets)), "-A", UA]
         for h in headers:
             cmd += ["-H", h]
         r = subprocess.run(cmd + ["--", url], capture_output=True)
@@ -762,6 +762,170 @@ def datatourisme(vs, maintenant, horizon):
     return out, ecartes, sans_image
 
 
+# ============================================================ 2 ter. Pays de la Loire (offices de tourisme de la région, ODbL)
+# 7/12/2026 : fichier quotidien de la Région des Pays de la Loire (data.paysdelaloire.fr, licence ODbL), « Offre touristique :
+# fêtes et manifestations ». Une bonne part n'arrive pas dans DATAtourisme (Le Mans : +221 événements, Saumur : +64, Sablé,
+# La Flèche, Baugé…). Ni photo ni description : photo du lieu, sinon carte Vivyo. Pas de Vendée dans ce fichier.
+PDL_URL = ("https://data.paysdelaloire.fr/api/explore/v2.1/catalog/datasets/"
+           "234400034_070-002_offre-touristique-fetes_et_manifestations-rpdl/exports/json")
+PDL_SOURCE = "Pays de la Loire (offices de tourisme, ODbL)"
+DEPS_PDL = ("44", "49", "53", "72", "85")
+PDL_MIN = 500
+PDL_CATEGORIES = {"Concert": "concert", "Spectacle": "theatre", "Théâtre": "theatre", "Danse (spectacle)": "theatre",
+                  "Cirque": "theatre", "Exposition": "expo", "Cinéma": "cinema", "Festival": "festival",
+                  "Manifestation sportive": "sport", "Rallye": "motorsport", "Randonnée": "outdoor", "Conférence": "talks",
+                  "Stages-Atelier-Jeux": "workshop", "Contes et lectures": "family", "Brocantes & vide-greniers": "flea",
+                  "Foire ou salon": "fair", "Animations de Noël": "fair", "Fêtes populaires": "fair",
+                  "Feux d'artifice": "fair", "Visites et sorties à thèmes": "culture", "Sortie nature / environnement": "outdoor"}
+
+
+def _pdl_seances(granule):
+    """« 20/12/2026||23/12/2026||10:30||18:00||||,… » → [(début, fin)] ; une période de plus de 45 jours n'est pas un
+    événement (horaires d'un lieu), comme pour DATAtourisme."""
+    seances = []
+    for periode in str(granule or "").split(",")[:200]:
+        p = periode.split("||")
+        try:
+            d1 = datetime.strptime(p[0].strip(), "%d/%m/%Y")
+            d2 = datetime.strptime(p[1].strip(), "%d/%m/%Y") if len(p) > 1 and p[1].strip() else d1
+        except Exception:
+            continue
+        h1 = p[2].strip() if len(p) > 2 and re.fullmatch(r"\d\d:\d\d", p[2].strip()) else None
+        h2 = p[3].strip() if len(p) > 3 and re.fullmatch(r"\d\d:\d\d", p[3].strip()) else None
+        try:
+            debut = datetime.fromisoformat(f"{d1.date().isoformat()}T{h1 or '10:00'}:00")
+            fin = datetime.fromisoformat(f"{d2.date().isoformat()}T{h2 or '23:00'}:00")
+        except Exception:
+            continue
+        if (fin - debut).days <= 45:
+            seances.append((debut, max(fin, debut), bool(h1)))
+    return seances
+
+
+def pays_de_la_loire(maintenant, horizon):
+    # 3 Mo et 3 446 fiches, lus en 3 s le 7/12 : jamais plus de 2 min, 30 Mo ou 8 000 fiches (deuxième avis du 7/12)
+    donnees = curl_json(PDL_URL, timeout=60, max_octets=30000000)
+    if not isinstance(donnees, list) or len(donnees) < 300:
+        raise RuntimeError(f"fichier inattendu ({len(donnees) if isinstance(donnees, list) else type(donnees).__name__})")
+    noms = (lire_json(FR / "communes_pdl.json", {}) or {}).get("communes") or {}
+    out, ecartes, vus = [], 0, set()
+    for x in donnees[:8000]:
+        if not isinstance(x, dict):
+            continue
+        try:
+            lat, lon = float(x.get("latitude")), float(x.get("longitude"))
+        except Exception:
+            continue
+        if not (46.2 <= lat <= 48.6 and -2.7 <= lon <= 0.95):       # la région, rien d'autre
+            continue
+        titre = texte(x.get("nomoffre"), 200)
+        if not titre:
+            continue
+        seances = _pdl_seances(x.get("ouverturegranule"))
+        q = choisir_seances([(d, f) for d, f, _ in seances], maintenant, horizon)
+        if not q:
+            continue
+        jours = {d.date() for d, _, _ in seances}
+        etendue = (max(f for _, f, _ in seances).date() - min(d for d, _, _ in seances).date()).days + 1
+        if etendue > 45 and len(jours) > 0.6 * etendue:
+            ecartes += 1      # chaque jour pendant des mois (« Rendez-vous nature en Anjou », 12/08 → 31/12) : des horaires
+            continue
+        if re.search(r"appel [àa] (participation|candidatures?|b[ée]n[ée]voles|projets?)|recherche (de )?(b[ée]n[ée]voles|exposants)", titre, re.I):
+            ecartes += 1
+            continue
+        rubrique = str(x.get("categorie") or "")
+        marche_ordinaire = rubrique == "Marché" and not re.search(
+            r"no[ëe]l|cr[ée]ateur|artisan|nocturne|gourmand|producteurs de pays|truffe|f[êe]te|festi|brocante|puces", titre, re.I)
+        if pas_une_sortie(titre) or marche_ordinaire or re.search(
+                r"^\s*\[?\(?(annul|report)|\bmarch[ée] (hebdomadaire|alimentaire|de produits|du (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche))", titre, re.I):
+            ecartes += 1
+            continue
+        insee = str(x.get("codeinseecommune") or "")
+        commune = texte(noms.get(insee) or x.get("commune"), 60) or ""   # « LA FLECHE » → « La Flèche »
+        commune = commune.title() if commune.isupper() else commune
+        cle = (re.sub(r"\W+", "", plat(titre)), insee, q[0].date().isoformat())
+        if cle in vus:
+            continue
+        vus.add(cle)
+        lieu = next((texte(x.get(k), 120) for k in ("adresse1", "adresse2", "adresse3") if x.get(k) and not re.match(
+            r"^\d|^(rue|avenue|av\.|bd|boulevard|place|pl\.|chemin|route|quai|allée|impasse|lieu-dit|cours)\b", str(x.get(k)), re.I)), None)
+        site = str(x.get("commweb") or "").strip()
+        # le titre ne valide pas le lien (deuxième avis du 7/12) : celui qui dépose la fiche écrit les deux (« Concert
+        # Carrefour » + carrefour-gagnez.com) ; 213 liens d'organisateurs sur 922 perdus, l'événement reste
+        if not site.startswith("https://") or not (any(be.own_site(nom, site) for nom in (lieu, commune) if nom) or re.match(
+                r"https://([a-z0-9-]+\.)*([a-z0-9-]*(tourisme|tourism|mairie|ville|metropole|agglo)[a-z0-9-]*\.fr|[a-z0-9-]+\.gouv\.fr)/", site, re.I)):
+            site = None              # un lien vers n'importe quel autre site n'est pas publié (comme DATAtourisme)
+        gratuit = True if str(x.get("tarifgratuit") or "").lower() == "oui" else None
+        debut, fin, dates = q
+        if not dates and not any(h for d, f, h in seances if d == debut):
+            dates = "Heure non précisée (voir l'office de tourisme)"
+        ident = hashlib.sha1("|".join(cle).encode()).hexdigest()[:16]
+        out.append({
+            "id": "pdl-" + ident, "title": titre, "category": PDL_CATEGORIES.get(rubrique) or categorie(titre),
+            "venue": lieu or commune, "city": commune, "lat": lat, "lon": lon,
+            "start": debut.isoformat(), "end": fin.isoformat(), "_images": [], "image": None, "image_credit": None,
+            "url": site, "page_url": None, "summary": f"{titre} à {commune}." if commune else titre,
+            "price_from": None, "free": gratuit, "hours": dates, "audience": [], "tags": [],
+            "source": PDL_SOURCE, "_dep": code_departement(insee or None, str(x.get("codepostal") or "") or None),
+        })
+    return out, ecartes
+
+
+# ============================================================ 2 quater. Facebook (relevé fait à la main sur le Mac)
+# 7/12/2026 (Dylan : « Relevé Facebook ») : pour les villes sans source ouverte (Nice, Nîmes, Toulon, la Corse…), les
+# événements publics relevés en lecture seule puis triés par outils/fb_trier_france.py. Le robot ne lit jamais Facebook :
+# seulement ce fichier, et il revérifie chaque fiche (lien de l'événement et rien d'autre, aucune photo).
+FB_FILE = FR / "facebook_fr.json"
+FB_SOURCE = "Facebook (relevé)"
+FB_REFUS_FILE = FR / "facebook_refus.json"      # {"ids": ["fb-123", …]} : retirer une fiche (demande, erreur, annulation)
+# n'importe qui crée un événement Facebook avec le titre et l'adresse qu'il veut (deuxième avis du 7/12) : ni contact, ni
+# lien, ni paiement, ni fête privée chez quelqu'un, ni accusation contre une personne
+FB_INTERDIT = re.compile(
+    r"(?<!\d)\d(?:[\s.,_/-]?\d){8,}|@\w{3,}|\w@\w+\.\w|https?://|\bwww\.|"
+    r"\b[a-z0-9-]{2,}\.(com|fr|org|net|be|eu|events?|shop|top|ru|io|me|info|link|xyz|app|page|site|club|biz|co)\b|"
+    r"\b(lydia|paylib|paypal|whats ?app|telegram|snap(chat)?|iban|virement|digicode|interphone)\b|\binsta(gram)?\s*:|"
+    r"anniversaire de|mon anniv|pot de d[ée]part|cr[ée]maill[èe]re|baby ?shower|\bevjf\b|\bevg\b|enterrement de vie|"
+    r"open ?bar chez|soir[ée]e chez moi|\bchez moi\b|\bappartement\b|\bappt\b|\b\d+(er|e|ème) [ée]tage\b|"
+    r"voleu(r|se)|arnaqueu|\bescroc|balance (ton|ta)\b|p[ée]dophile|connard|salope|\bpute\b", re.I)
+
+
+def fb_refus():
+    d = lire_json(FB_REFUS_FILE, {})
+    return {str(i) for i in ((d.get("ids") if isinstance(d, dict) else None) or [])}
+
+
+def fb_interdit(*textes):
+    return any(FB_INTERDIT.search(unicodedata.normalize("NFKC", str(t or ""))) for t in textes)
+
+
+def facebook_fr(maintenant, horizon):
+    d = lire_json(FB_FILE, {})
+    out, retires = [], fb_refus()
+    for x in ((d.get("events") if isinstance(d, dict) else None) or [])[:6000]:
+        try:
+            num = re.fullmatch(r"fb-(\d{6,25})", str(x["id"])).group(1)
+            debut, fin = datetime.fromisoformat(str(x["start"])), datetime.fromisoformat(str(x["end"]))
+            lat, lon = float(x["lat"]), float(x["lon"])
+            titre = texte(x["title"], 200)
+            if not titre or fin < maintenant or debut > horizon or (fin - debut).days > 45 or pas_une_sortie(titre):
+                continue
+            if f"fb-{num}" in retires or fb_interdit(x["title"], x.get("venue"), x.get("city"), x.get("summary")):
+                continue
+            lien = f"https://www.facebook.com/events/{num}/"
+            out.append({
+                "id": f"fb-{num}", "title": titre, "category": str(x.get("category") or "culture"),
+                "venue": texte(x.get("venue"), 120) or texte(x.get("city"), 60), "city": texte(x.get("city"), 60) or "",
+                "lat": lat, "lon": lon, "start": debut.isoformat(), "end": fin.isoformat(),
+                "_images": [], "image": None, "image_credit": None, "url": lien, "page_url": lien,
+                "summary": texte(x.get("summary"), 300) or titre, "price_from": None, "free": None,
+                "hours": texte(x.get("hours"), 80), "audience": [], "tags": [], "source": FB_SOURCE,
+                "_dep": str(x.get("_dep") or "")[:3] or None,
+            })
+        except Exception:
+            continue
+    return out
+
+
 # ============================================================ 3. Ticketmaster (clé gardée côté robot, jamais dans l'app)
 def ticketmaster_fr(vs, maintenant, horizon):
     key = (os.environ.get("TICKETMASTER_KEY") or "").strip()
@@ -1185,8 +1349,9 @@ def propre(e):
 
 
 # ============================================================ assemblage
-def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant):
-    """Doublons, photos du lieu, contrôle et écriture du fichier d'une ville ou d'un département ; la liste écrite, ou None."""
+def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=None):
+    """Doublons, photos du lieu, contrôle et écriture du fichier d'une ville ou d'un département ; la liste écrite, ou None.
+    encore_ici(e) : pour un département, faux pour un événement du fichier d'avant qui est maintenant près d'une ville ouverte."""
     precedent = lire_json(dossier / "events.json", {}).get("events", [])
     # une source en panne : ses événements du passage précédent restent (s'ils ne sont pas passés)
     for src in echecs_zone:
@@ -1197,15 +1362,26 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant):
     vus, uniq = set(), []
     # à titre et jour égaux, la fiche gardée est celle de la source la plus fiable (Ticketmaster, Que faire à Paris,
     # offices de tourisme), jamais celle d'un agenda OpenAgenda ouvert à tous (revue de sécurité du 1/12, étape 4)
-    rang = lambda x: next((k for k, src in enumerate(("Ticketmaster", "Que faire à Paris", "DATAtourisme"))
-                           if str(x.get("source", "")).startswith(src)), 3)
+    rang = lambda x: next((k for k, src in enumerate(("Ticketmaster", "Que faire à Paris", "DATAtourisme", "Pays de la Loire",
+                                                      "OpenAgenda", "Facebook"))
+                           if str(x.get("source", "")).startswith(src)), 6)
     for e in sorted(evs, key=lambda x: (x["start"][:10], rang(x), x["start"], x["id"])):
         k = (re.sub(r"\W+", "", plat(e["title"])), e["start"][:10])
         if k not in vus:
             vus.add(k)
             uniq.append(e)
     uniq.sort(key=lambda x: (x["start"], x["id"]))
-    uniq = be.merge_duplicates(uniq)
+    # une fiche Facebook (créée par n'importe qui) ne se fond jamais dans la fiche d'une autre source et ne la remplace
+    # jamais : « … - billets » au même endroit prenait la place de la fiche officielle (deuxième avis du 7/12)
+    de_fb = lambda x: str(x.get("source", "")).startswith("Facebook")
+    fbs = [e for e in uniq if de_fb(e)]
+    uniq = be.merge_duplicates([e for e in uniq if not de_fb(e)])
+    if fbs:
+        par_jour = {}
+        for e in uniq:
+            par_jour.setdefault(e["start"][:10], []).append(e)
+        uniq += [f for f in be.merge_duplicates(fbs) if not any(be._same_event(o, f) for o in par_jour.get(f["start"][:10], []))]
+        uniq.sort(key=lambda x: (x["start"], x["id"]))
     # n'importe qui peut ouvrir un agenda OpenAgenda : un seul agenda ne peut pas remplir tout un fichier et en chasser les
     # autres événements (revue de sécurité du 1/12, étape 4 ; le plus gros agenda réel, Shotgun à Paris, en a 289)
     par_agenda, garde = {}, []
@@ -1235,9 +1411,15 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant):
                                     "events": propres}, ensure_ascii=False, indent=1)
     if len(texte_fichier.encode("utf-8")) > MAX_OCTETS_VILLE:
         return None
-    if precedent and len(propres) < 0.4 * len(precedent) and not echecs_zone:
+    # comparé à ce que le fichier d'avant devrait encore contenir : ses événements pas encore passés et, pour un département,
+    # pas passés depuis dans une ville ouverte. Avant (7/12) : comparé au fichier entier, chaque nouvelle ville figeait pour
+    # toujours le fichier de son département (24 départements figés depuis l'ouverture des villes 101 à 400, le 3/12).
+    retires = fb_refus()
+    attendus = [e for e in precedent if str(e.get("end") or e.get("start") or "") >= maintenant.isoformat()
+                and e.get("id") not in retires and (encore_ici is None or encore_ici(e))]
+    if attendus and len(propres) < 0.4 * len(attendus) and not echecs_zone:
         # chute brutale sans panne visible : on garde le fichier d'avant et on le signale (à regarder à la main)
-        note(f"{nom} : chute brutale ({len(precedent)} → {len(propres)}), fichier précédent gardé", ok=False)
+        note(f"{nom} : chute brutale ({len(attendus)} → {len(propres)}), fichier précédent gardé", ok=False)
         return None
     if FR not in (dossier / "events.json").resolve().parents:
         raise ValueError(f"le robot France n'écrit que dans fr/ ({dossier})")
@@ -1246,7 +1428,8 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant):
     avec = sum(1 for e in propres if e.get("image"))
     return propres, {"evenements": len(propres), "avec_photo": avec, "photo_du_lieu": n_lieu, "sans_photo": len(propres) - avec,
                      "lieux": len(lieux), "sources": {src: sum(1 for e in propres if e["source"].startswith(src))
-                                                      for src in ("OpenAgenda", "Que faire à Paris", "DATAtourisme", "Ticketmaster")}}
+                                                      for src in ("OpenAgenda", "Que faire à Paris", "DATAtourisme",
+                                                                  "Pays de la Loire", "Ticketmaster", "Facebook")}}
 
 
 def main(choix=()):
@@ -1312,6 +1495,37 @@ def main(choix=()):
             note("DATAtourisme", ok=False, erreur=str(ex)[:200])
     else:
         panne("DATAtourisme")
+    # 2 ter) Pays de la Loire (fichier quotidien de la Région : Le Mans, Saumur, Sablé, La Flèche… ; chaque ville proche,
+    # sinon le département). En panne, seules les villes et les départements de la région gardent le passage précédent.
+    villes_pdl = [v["slug"] for v in a_faire if 46.0 <= v["lat"] <= 48.8 and -2.9 <= v["lon"] <= 1.2]
+    if villes_pdl or any(c in par_dep for c in DEPS_PDL):
+        def panne_pdl():
+            panne("Pays de la Loire", villes_pdl)
+            for c in DEPS_PDL:
+                if c in echecs_dep:
+                    echecs_dep[c].add("Pays de la Loire")
+        if not ecoule(FIN_SOURCES):
+            t = time.time()
+            try:
+                evs, ecartes = pays_de_la_loire(maintenant, horizon)
+                if len(evs) < PDL_MIN:      # 2 102 le 7/12 : un format changé donnerait 0 sans erreur (deuxième avis du 7/12)
+                    raise RuntimeError(f"trop peu d'événements ({len(evs)}), passage précédent gardé")
+                n = sum(1 for e in evs if ranger_tout(e))
+                note("Pays de la Loire", evenements=len(evs), ranges=n, pas_des_sorties=ecartes, secondes=round(time.time() - t))
+            except Exception as ex:
+                panne_pdl()
+                note("Pays de la Loire", ok=False, erreur=str(ex)[:200])
+        else:
+            panne_pdl()
+    # 2 quater) Facebook : le fichier du dernier relevé (les événements passés tombent tout seuls)
+    try:
+        evs = facebook_fr(maintenant, horizon)
+        if evs:
+            n = sum(1 for e in evs if ranger_tout(e))
+            note("Facebook (relevé)", evenements=len(evs), ranges=n)
+    except Exception as ex:
+        panne("Facebook")
+        note("Facebook (relevé)", ok=False, erreur=str(ex)[:200])
     # 3) Ticketmaster (cherché ville par ville, rangé dans chaque ville proche)
     t = time.time()
     try:
@@ -1343,10 +1557,17 @@ def main(choix=()):
                     "rayon_km": v.get("rayon_evenements_km", 15), "evenements": len(propres), "lieux": len(lieux),
                     "events": RAW_FR + f"villes/{s}/events.json",
                     "places": RAW_FR + f"villes/{s}/places.json" if lieux else None}
+    def hors_des_villes(e):
+        """Un événement du fichier d'avant d'un département qui n'est toujours près d'aucune ville ouverte."""
+        try:
+            return not villes_dans_le_rayon(float(e["lat"]), float(e["lon"]), tout)
+        except Exception:
+            return True
+
     for d in deps:
         c = d["code"]
         dossier = FR / "departements" / c
-        r = ecrire_zone(dossier, d["nom"], par_dep[c], echecs_dep[c], [], maintenant)
+        r = ecrire_zone(dossier, d["nom"], par_dep[c], echecs_dep[c], [], maintenant, encore_ici=hors_des_villes)
         if not r:
             continue
         propres, RAPPORT["departements"][c] = r
