@@ -1611,6 +1611,11 @@ def build_places():
             if label == "Restaurant" and isinstance(p.get("_cuisine_site"), str):
                 label = p["_cuisine_site"]
             p["kind_label"] = label
+    # 7/12/2026 : un même lieu présent deux fois (liste de la veille reprise quand OpenStreetMap ne répond pas) faisait
+    # demander plus de 1 600 « fusions » d'un coup : le garde-fou bloquait alors aussi les vraies (35). Le premier est gardé,
+    # comme le fait de toute façon le tri par identifiant plus bas.
+    vus_id = set()
+    lieux = [p for p in lieux if not (p.get("id") in vus_id or vus_id.add(p.get("id")))]
     # même site web, à moins de 150 m, même famille de lieux = un seul lieu (Contes de Salme / Goûts et Merveilles, Vielsalm)
     lieux, fusions = fusionner_doublons(lieux, own_site)
     if fusions and fusions[0][2].startswith("garde-fou"):
