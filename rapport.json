@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-07T16:22:24",
+  "genere": "2026-12-07T17:41:27",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -19,9 +19,7 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Tourisme Spa",
@@ -44,7 +42,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 46462,
+      "page_caracteres": 46190,
       "ia_a_trouve": 18,
       "gardes": 18,
       "ecartes": 0,
@@ -79,8 +77,6 @@
       "ia_a_trouve": 5,
       "gardes": 5,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -90,8 +86,6 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -101,8 +95,6 @@
       "ia_a_trouve": 2,
       "gardes": 0,
       "ecartes": 2,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -112,8 +104,6 @@
       "ia_a_trouve": 8,
       "gardes": 8,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -123,8 +113,6 @@
       "ia_a_trouve": 12,
       "gardes": 8,
       "ecartes": 4,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -134,8 +122,6 @@
       "ia_a_trouve": 44,
       "gardes": 44,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -145,8 +131,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -156,8 +140,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -167,8 +149,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -187,8 +167,6 @@
       "ia_a_trouve": 9,
       "gardes": 9,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -207,14 +185,12 @@
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Botanique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 4039,
+      "page_caracteres": 3945,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
@@ -238,8 +214,6 @@
       "ia_a_trouve": 15,
       "gardes": 15,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -249,8 +223,6 @@
       "ia_a_trouve": 18,
       "gardes": 18,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -290,7 +262,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 32,
+      "pages_lues": 5,
       "pages_lues_par_ia": 25
     },
     {
@@ -301,18 +273,12 @@
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 37
+      "appliquees": 38
     },
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Bruxelles, Namur, Mons, Charleroi, Louvain-la-Neuve, Verviers, Tournai, Anvers, Gand, Louvain, Bruges, Hasselt"
-    },
-    {
-      "source": "Google : photos des lieux (rattrapage)",
-      "ok": true,
-      "cherches": 1,
-      "restent": 0
+      "erreur": "villes gardées du passage précédent : Mons, Charleroi, Verviers, Arlon, Tournai, Anvers, Gand, Bruges, Hasselt, Bruxelles"
     },
     {
       "source": "Google : notes des restos et bars",
@@ -322,7 +288,7 @@
       "lectures_du_mois": 2000,
       "plafond": 2000,
       "notes_publiees": 7717,
-      "retires": 182,
+      "retires": 201,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -340,13 +306,13 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1681
+      "a_lire": 1684
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 42,
-      "cartes": 2658,
+      "sites_lus": 41,
+      "cartes": 2661,
       "reservations": 310
     },
     {
@@ -360,30 +326,25 @@
       "fusionnes": 0
     },
     {
-      "source": "Lieux",
-      "ok": false,
-      "erreur": "places.json trop gros (7345 Ko) : liste précédente gardée"
-    },
-    {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 1913,
+      "avec_photo": 1914,
       "total": 1925,
-      "copiees_dans_posters": 15,
-      "grandes_versions": 69,
+      "copiees_dans_posters": 4,
+      "grandes_versions": 67,
       "photos_du_lieu": 53,
       "copies_effacees": 0,
-      "pages_relues": 66,
-      "secondes": 71
+      "pages_relues": 0,
+      "secondes": 2
     }
   ],
-  "avec_image": 1913,
+  "avec_image": 1914,
   "total": 1925,
   "photos": {
-    "sans_photo": 12,
+    "sans_photo": 11,
     "raisons": {
       "trop petite (334×272)": 1,
-      "aucune image": 9,
+      "aucune image": 8,
       "trop petite (414×414)": 1,
       "trop petite (430×226)": 1
     },
@@ -469,14 +430,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "tm-Z698xZG2Z16eeAj_qe",
-        "titre": "MORRISSEY",
-        "lieu": "Vorst Nationaal/Forest National",
-        "ville": "Forest (Brussels)",
-        "source": "Ticketmaster",
-        "raison": "aucune image"
-      },
-      {
         "id": "fb-1856752628653821",
         "titre": "Soirée fax x old rams",
         "lieu": "Chez Fax Verviers",
@@ -488,26 +441,26 @@
   },
   "fiches": {
     "total": 1925,
-    "photo": 1913,
-    "debut": 1699,
-    "fin": 844,
-    "prix": 390,
+    "photo": 1914,
+    "debut": 1707,
+    "fin": 847,
+    "prix": 400,
     "reservation": 1152,
-    "adresse": 1854
+    "adresse": 1852
   },
-  "minutes": 16.1,
+  "minutes": 11.8,
   "durees": {
     "Spa-Francorchamps": 7,
     "Manuel": 0,
-    "Pages web (IA)": 363,
+    "Pages web (IA)": 158,
     "Agendas WordPress": 1,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 27,
+    "Ticketmaster": 26,
     "Doublons": 0,
-    "Pages des billetteries": 148,
-    "Lieux": 350,
-    "Photos des événements": 71
+    "Pages des billetteries": 121,
+    "Lieux": 390,
+    "Photos des événements": 2
   }
 }
