@@ -1453,6 +1453,42 @@ def places_texte(lieux, generated=None):
     return '{"generated":' + json.dumps(generated) + ',"places":[\n' + ",\n".join(lignes) + "\n]}\n"
 
 
+# 7/12/2026 : au-delà de cette taille, on allège places.json au lieu de garder la liste de la veille. Le 4/12, le fichier
+# a dépassé 7 Mo (des milliers de photos Google, ~520 octets par lien) : l'app est restée figée trois jours sur l'ancienne
+# liste. L'app refuse un fichier de 8 000 000 octets ou plus (BundledEvents.swift) : on garde une marge.
+PLACES_MAX_OCTETS = 7_500_000
+
+
+def alleger_places(lieux, limite=PLACES_MAX_OCTETS):
+    """Retire les restos, bars et brunchs les moins sûrs jusqu'à ce que places.json tienne sous la limite : d'abord ceux
+    sans photo ni note, puis sans photo, puis sans note, puis les moins bien notés (à note égale : les restos d'abord).
+    Jamais un lieu choisi à la main (vivyo-, ajout-), un partenaire, ni un autre type de lieu. Renvoie (lieux, nombre retiré)."""
+    def taille(q):
+        return len(json.dumps({k: v for k, v in q.items() if v is not None}, ensure_ascii=False,
+                              separators=(",", ":")).encode("utf-8")) + 2
+    total = sum(taille(q) for q in lieux) + 200
+    if total <= limite:
+        return lieux, 0
+    ordre = {"restaurant": 0, "bar": 1, "brunch": 2}
+
+    def nombre(v, f):
+        try:
+            return f(v or 0)
+        except (TypeError, ValueError):
+            return f(0)
+    candidats = [k for k, q in enumerate(lieux) if q.get("kind") in ordre and q.get("partner") is not True
+                 and not str(q.get("id", "")).startswith(("vivyo-", "ajout-"))]
+    candidats.sort(key=lambda k: (bool(lieux[k].get("image")), bool(lieux[k].get("rating")), nombre(lieux[k].get("rating"), float),
+                                  nombre(lieux[k].get("reviews"), int), ordre[lieux[k]["kind"]]))
+    retires = set()
+    for k in candidats:
+        if total <= limite:
+            break
+        total -= taille(lieux[k])
+        retires.add(k)
+    return [q for k, q in enumerate(lieux) if k not in retires], len(retires)
+
+
 def build_places():
     """Lieux sans date (« Quand tu veux » dans l'app) : ceux choisis à la main d'abord (bars, partenaires),
     puis ceux trouvés sur OpenStreetMap. Écrit places.json."""
@@ -1590,10 +1626,14 @@ def build_places():
         if q.get("slug") and (q["slug"] in slugs or slugs.add(q["slug"])):
             REPORT.append({"source": "Lieux", "ok": False, "erreur": f"adresse /lieu/{q['slug']} en double : gardée pour un seul lieu"})
             q["slug"] = None
+    lieux, alleges = alleger_places(lieux)
+    if alleges:
+        REPORT.append({"source": "Lieux allégés", "ok": True, "retires": alleges,
+                       "raison": f"places.json gardé sous {PLACES_MAX_OCTETS // 1000} Ko : restos et bars les moins sûrs retirés"})
     texte = places_texte(lieux)
     # l'app ne lit pas un fichier de plus de 8 Mo (BundledEvents.swift) : la liste serait vide pour tout le monde.
-    # Au-delà de 7 Mo (des milliers de faux lieux sur OSM ?), on garde la liste précédente (revue du 23/11)
-    if len(texte.encode("utf-8")) > 7_000_000:
+    # Encore trop gros après l'allègement (des milliers de faux lieux sur OSM ?) : on garde la liste précédente (revue du 23/11)
+    if len(texte.encode("utf-8")) > PLACES_MAX_OCTETS:
         REPORT.append({"source": "Lieux", "ok": False, "erreur": f"places.json trop gros ({len(texte.encode('utf-8')) // 1000} Ko) : liste précédente gardée"})
         print("Lieux : fichier trop gros, on garde la liste précédente", file=sys.stderr)
         return lieux
