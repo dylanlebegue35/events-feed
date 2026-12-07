@@ -212,7 +212,10 @@ PAS_UNE_SORTIE = re.compile(
     r"charte des bonnes pratiques|habitat participatif|foire aux questions|pr[ée]vention routi[èe]re|parents en action|appel [àa] projets|vinitech|d[ée]chets verts|broyage|atelier informatique|agricaf[ée]s|formation pro|forindustrie|financer mon projet|devenir entrepreneur|studyrama|terminales|arnaques|recherche exposants|portes ouvertes solidaire|don de plasma|distribution de (composteurs|broyat)|accompagnement [àa] l'emploi|rencontre ton m[ée]tier|r[ée]duisez vos factures|eco-gestes|salons et forums|logiciel libre|r[ée]paration v[ée]lo",
     re.I)
 AGENDAS_EXCLUS = re.compile(r"france travail|p[ôo]le emploi|mission locale|cap emploi|apec\b|pr[ée]fecture|"
-                            r"dioc[eè]se|paroisse", re.I)
+                            r"dioc[eè]se|paroisse|"
+                            # RandoDate (retiré le 7/12, choix de Dylan) : rencontres pour célibataires recopiées dans
+                            # presque toutes les villes (2 520 lignes sur 30 030), sans description
+                            r"randodate", re.I)
 
 
 # Relecture des 90 villes de l'étape 2 (1/12) : orientation, métiers, industrie, numérique d'aide, séminaires, marchés
@@ -1352,7 +1355,10 @@ def propre(e):
 def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=None):
     """Doublons, photos du lieu, contrôle et écriture du fichier d'une ville ou d'un département ; la liste écrite, ou None.
     encore_ici(e) : pour un département, faux pour un événement du fichier d'avant qui est maintenant près d'une ville ouverte."""
-    precedent = lire_json(dossier / "events.json", {}).get("events", [])
+    # un agenda écarté depuis le dernier passage ne compte plus : ni repris quand OpenAgenda est en panne, ni attendu par
+    # le contrôle de chute brutale (sinon les zones où il faisait l'essentiel de la liste resteraient figées)
+    precedent = [e for e in lire_json(dossier / "events.json", {}).get("events", [])
+                 if not (str(e.get("source", "")).startswith("OpenAgenda (") and AGENDAS_EXCLUS.search(e["source"]))]
     # une source en panne : ses événements du passage précédent restent (s'ils ne sont pas passés)
     for src in echecs_zone:
         garde = [e for e in precedent if str(e.get("source", "")).startswith(src) and e.get("end", "") >= maintenant.isoformat()]
