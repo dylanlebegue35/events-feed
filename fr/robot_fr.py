@@ -164,6 +164,48 @@ def villes_dans_le_rayon(lat, lon, vs):
     return [v for v in vs if km(lat, lon, v["lat"], v["lon"]) <= v.get("rayon_evenements_km", 15)]
 
 
+# Petites villes (7/12, « les trous ») : l'app montre 25 km par défaut, les fichiers des villes s'arrêtaient à 15 km. Une
+# ville qui a moins de PLANCHER_VILLE événements chez elle est complétée avec les plus proches, jusqu'à 25 km ; les autres
+# ne changent pas.
+RAYON_COMPLEMENT_KM = 25
+PLANCHER_VILLE = 100
+# n'importe qui peut ouvrir un agenda OpenAgenda et placer ses « événements » juste après 15 km : un même agenda n'apporte
+# que PAR_AGENDA_COMPLEMENT événements à une petite ville (deuxième avis du 7/12)
+PAR_AGENDA_COMPLEMENT = 20
+
+
+def completer(v, liste, reserve):
+    """Les événements à ajouter à une petite ville : les plus proches entre son rayon et 25 km, jusqu'à PLANCHER_VILLE."""
+    cle = lambda e: (re.sub(r"\W+", "", plat(e["title"])), str(e["start"])[:10])
+    vus = {cle(e) for e in liste}
+    if len(vus) >= PLANCHER_VILLE:
+        return []
+    rayon = v.get("rayon_evenements_km", 15)
+    autour = []
+    for e in reserve:
+        try:
+            lat, lon = float(e["lat"]), float(e["lon"])
+        except Exception:
+            continue
+        if abs(lat - v["lat"]) > 0.25:
+            continue
+        d = km(v["lat"], v["lon"], lat, lon)
+        if rayon < d <= RAYON_COMPLEMENT_KM:
+            autour.append((d, str(e["start"]), str(e["id"]), e))
+    ajouts, par_agenda = [], {}
+    for *_, e in sorted(autour, key=lambda x: x[:3]):
+        if len(vus) >= PLANCHER_VILLE:
+            break
+        src = str(e.get("source", ""))
+        if src.startswith("OpenAgenda") and par_agenda.get(src, 0) >= PAR_AGENDA_COMPLEMENT:
+            continue
+        if cle(e) not in vus:
+            vus.add(cle(e))
+            par_agenda[src] = par_agenda.get(src, 0) + 1
+            ajouts.append({**e, "_images": list(e.get("_images") or [])})
+    return ajouts
+
+
 def ranger(e, vs, par_ville):
     """Range une copie de l'événement dans chaque ville proche ; nombre de villes."""
     vv = villes_dans_le_rayon(e["lat"], e["lon"], vs)
@@ -1352,7 +1394,7 @@ def propre(e):
 
 
 # ============================================================ assemblage
-def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=None):
+def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=None, lieux_voisins=()):
     """Doublons, photos du lieu, contrôle et écriture du fichier d'une ville ou d'un département ; la liste écrite, ou None.
     encore_ici(e) : pour un département, faux pour un événement du fichier d'avant qui est maintenant près d'une ville ouverte."""
     # un agenda écarté depuis le dernier passage ne compte plus : ni repris quand OpenAgenda est en panne, ni attendu par
@@ -1399,7 +1441,7 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
                 continue
         garde.append(e)
     uniq = garde
-    n_lieu = photos_des_lieux(uniq, lieux)
+    n_lieu = photos_des_lieux(uniq, list(lieux) + list(lieux_voisins))    # voisins : pour une petite ville complétée
     ids, propres = set(), []
     for e in uniq:
         q = propre(dict(e))
@@ -1543,6 +1585,32 @@ def main(choix=()):
             echecs[s].add("Ticketmaster")
         note("Ticketmaster", ok=False, erreur=str(ex)[:200])
 
+    # petites villes complétées jusqu'à 25 km avec ce que le passage a déjà lu (seulement au passage complet, où l'on a tout)
+    completees = {}
+    if complet:
+        reserve = {}
+        for liste in (*par_ville.values(), *par_dep.values()):
+            for e in liste:
+                reserve.setdefault(e["id"], e)
+        try:
+            ajouts = {v["slug"]: completer(v, par_ville[v["slug"]], reserve.values()) for v in a_faire}
+            for slug, a in ajouts.items():
+                if a:
+                    par_ville[slug] += a
+                    completees[slug] = len(a)
+            note("Petites villes complétées jusqu'à 25 km", villes=len(completees), evenements=sum(completees.values()))
+        except Exception as ex:                 # le complément ne doit jamais empêcher d'écrire les villes
+            note("Petites villes complétées jusqu'à 25 km", ok=False, erreur=str(ex)[:200])
+    # les photos de lieux des villes : un événement venu d'à côté garde la photo de sa salle
+    photos_partout = []
+    for v in tout if completees else ():
+        try:                                    # un fichier de lieux abîmé ne doit pas arrêter le passage
+            photos_partout += [p for p in lire_json(FR / "villes" / v["slug"] / "places.json", {}).get("places", [])
+                               if p.get("image") and p.get("name") and isinstance(p.get("lat"), (int, float))
+                               and isinstance(p.get("lon"), (int, float))]
+        except Exception as ex:
+            print(f"  ! lieux de {v['slug']} illisibles : {type(ex).__name__}", file=sys.stderr)
+
     # 4) photos (une seule passe pour tout), puis un fichier par ville et par département
     tous = [e for evs in par_ville.values() for e in evs] + [e for evs in par_dep.values() for e in evs]
     choisir_images(tous, refusees)
@@ -1555,7 +1623,9 @@ def main(choix=()):
         s = v["slug"]
         dossier = FR / "villes" / s
         lieux = lire_json(dossier / "places.json", {}).get("places", [])
-        r = ecrire_zone(dossier, v["nom"], par_ville[s], echecs[s], lieux, maintenant)
+        voisins = [p for p in photos_partout if abs(p["lat"] - v["lat"]) <= 0.25
+                   and km(v["lat"], v["lon"], p["lat"], p["lon"]) <= RAYON_COMPLEMENT_KM + 1] if s in completees else []
+        r = ecrire_zone(dossier, v["nom"], par_ville[s], echecs[s], lieux, maintenant, lieux_voisins=voisins)
         if not r:
             continue
         propres, RAPPORT["villes"][s] = r
@@ -1563,6 +1633,8 @@ def main(choix=()):
                     "rayon_km": v.get("rayon_evenements_km", 15), "evenements": len(propres), "lieux": len(lieux),
                     "events": RAW_FR + f"villes/{s}/events.json",
                     "places": RAW_FR + f"villes/{s}/places.json" if lieux else None}
+        if s in completees:
+            index[s]["complete_jusqu_a_km"] = RAYON_COMPLEMENT_KM
     def hors_des_villes(e):
         """Un événement du fichier d'avant d'un département qui n'est toujours près d'aucune ville ouverte."""
         try:
@@ -1585,7 +1657,9 @@ def main(choix=()):
                              "pays": "FR",
                              "_aide": "Villes et départements de France de Vivyo (pas encore ouverts dans l'app : REPRISE/13-france.md). "
                                       "Chaque ville a ses fichiers, au format de events.json et places.json. Un département "
-                                      "contient les événements qui ne sont près d'aucune ville ouverte (à moins de son « rayon_km »).",
+                                      "contient les événements qui ne sont près d'aucune ville ouverte (à moins de son « rayon_km »). Une ville "
+                                      "peu fournie est complétée jusqu'à « complete_jusqu_a_km » : un événement peut alors être aussi "
+                                      "dans un autre fichier, avec le même « id ».",
                              "villes": sorted((x for x in index.values() if x.get("slug") in ordre), key=lambda x: ordre[x["slug"]]),
                              "departements": [index_dep[c] for c in codes if c in index_dep]})
     RAPPORT["genere"] = datetime.now(PARIS_TZ).replace(tzinfo=None).isoformat(timespec="seconds")

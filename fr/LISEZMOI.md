@@ -16,7 +16,7 @@ passage belge (`update.yml`) ne se relance pas quand `fr/` change.
 | `lieux_fr.py` | Lieux : OpenStreetMap, Wikidata, Commons (à relancer à la main, une fois par mois) | — |
 | `tableau_fr.py` | Tableau d'avancement (ville, événements, lieux, photos) | — |
 | `index.json` | Pour l'app : les villes et l'adresse de leurs fichiers | robot |
-| `villes/<ville>/events.json` | Événements à 15 km de la ville, **format de `events.json`** | robot, chaque jour |
+| `villes/<ville>/events.json` | Événements à 15 km de la ville (moins de 100 : complétée avec les plus proches jusqu'à 25 km, le rayon par défaut de l'app), **format de `events.json`** | robot, chaque jour |
 | `villes/<ville>/places.json` | Lieux de la ville, **format de `places.json`** | `lieux_fr.py` |
 | `lieux.json` | Tous les lieux avant découpage (pour relire et comparer) | `lieux_fr.py` |
 | `images_refusees.json` | Affiches refusées à la relecture ; débuts de titres sans vraie affiche | à la main |
