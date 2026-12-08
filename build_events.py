@@ -2956,14 +2956,98 @@ def _tm_category(segment, genre):
     return "culture"
 
 
+# 8/12/2026 : le quota du jour est partagé avec la France ; vide, Ticketmaster refusait tout et ses spectacles
+# disparaissaient de l'app jusqu'au passage suivant. Quand une requête échoue, ceux du passage précédent restent.
+TM_GARDE_JOURS = 3          # des requêtes qui échouent à chaque passage depuis plus longtemps : on ne les garde plus
+TM_RAPPORT = HERE / "rapport.json"
+
+
+def _tm_cause(texte):
+    """Un mot à nous pour le rapport public : le texte de Ticketmaster peut contenir la clé (« Identifier : … »)."""
+    t = str(texte).lower()
+    for mot, cause in (("temps du robot", "temps du robot écoulé"), ("quota", "quota du jour atteint"),
+                       ("spike", "trop de demandes"), ("rate limit", "trop de demandes"),
+                       ("illisible", "réponse illisible"), ("inattendue", "réponse inattendue")):
+        if mot in t:
+            return cause
+    return "autre refus"
+
+
+def _tm_erreurs_depuis():
+    """Depuis quand chaque passage a des requêtes qui échouent (noté dans le rapport précédent), sinon aujourd'hui.
+    Seul un passage sans aucun échec remet le compteur à zéro."""
+    try:
+        for ligne in json.loads(TM_RAPPORT.read_text(encoding="utf-8"))["sources"]:
+            if ligne.get("source") == "Ticketmaster" and ligne.get("erreurs_depuis"):
+                return min(date.fromisoformat(ligne["erreurs_depuis"]), TODAY)
+    except Exception:
+        pass
+    return TODAY
+
+
+def _tm_gardes(found, vus, rates):
+    """Spectacles Ticketmaster du passage précédent à garder : encore à venir, pas revus cette fois (annulés compris) et,
+    si une partie a répondu, proches d'un point qui n'a pas répondu partout (rates ; None quand rien n'a répondu)."""
+    try:
+        anciens = json.loads(OUT.read_text(encoding="utf-8"))["events"]
+    except Exception:
+        return []
+    gardes = []
+    for e in anciens:
+        try:
+            if (e.get("source") != "Ticketmaster" or not e["id"].startswith("tm-") or e["id"] in vus
+                    or not isinstance(e["start"], str)
+                    or e["end"][:10] < TODAY.isoformat()
+                    or (re.sub(r"\W+", "", e["title"].lower()), (e.get("venue") or "").lower()) in found):
+                continue
+            # à côté de réponses : jamais une série déjà commencée (elle revient sous un autre numéro, parfois un autre titre)
+            if rates is not None and (e["start"][:10] < TODAY.isoformat()
+                                      or not any(_km(point, (e["lat"], e["lon"])) <= 62 for point in rates)):
+                continue
+            e = {k: v for k, v in e.items() if k != "sponsored"}     # la mise en avant est remise (ou non) par apply_sponsors
+            if e.pop("image_lieu", None):                            # photo du lieu : rechoisie à ce passage
+                e["image"] = None
+                e.pop("image_credit", None)
+            gardes.append(e)
+        except Exception:
+            continue
+    return gardes
+
+
 def ticketmaster():
+    """Les spectacles Ticketmaster. Quand il refuse, en tout ou en partie, ceux du passage précédent restent."""
     key = (os.environ.get("TICKETMASTER_KEY") or "").strip()   # un copier-coller ajoute parfois un saut de ligne
     if not key:
         raise RuntimeError("TICKETMASTER_KEY absente")
-    found, errors, answered = {}, [], 0
-    for city, lat, lon in TM_HUBS:
-        if temps_ecoule():                  # jamais atteint en temps normal (20 requêtes, ~10 s)
+    found, errors, vus, rates, repondu = {}, [], set(), [], []
+    try:
+        _tm_lire(key, found, errors, vus, rates, repondu)
+    except Exception as ex:               # une réponse de forme inattendue ne doit pas effacer les spectacles non plus
+        errors.append(f"réponse inattendue ({type(ex).__name__})")
+        rates.extend((lat, lon) for _, lat, lon in TM_HUBS)
+    if not errors:
+        return list(found.values())
+    why = " | ".join(sorted(set(errors))).replace(key, "***").replace(quote(key), "***")    # le journal du passage est public
+    depuis = _tm_erreurs_depuis()
+    ligne = {"source": "Ticketmaster", "ok": False, "erreur": ", ".join(sorted({_tm_cause(x) for x in errors})),
+             "requetes_ratees": len(errors), "erreurs_depuis": depuis.isoformat()}
+    garder = (TODAY - depuis).days <= TM_GARDE_JOURS
+    gardes = _tm_gardes(found, vus, rates if repondu else None) if garder else []
+    ligne["gardes_du_passage_precedent"] = len(gardes)
+    REPORT.append(ligne)
+    if not repondu and not gardes:       # toutes les requêtes refusées : on le dit clairement au lieu de « 0 événements »
+        raise RuntimeError(f"Ticketmaster refuse toutes les requêtes : {why}")
+    print(f"Ticketmaster : {len(errors)} requêtes refusées ({why}) ; {len(gardes)} spectacles du passage précédent gardés",
+          file=sys.stderr)
+    return list(found.values()) + gardes
+
+
+def _tm_lire(key, found, errors, vus, rates, repondu):
+    """Remplit found avec les réponses ; note les refus (errors), les points concernés (rates) et les spectacles revus (vus)."""
+    for rang, (city, lat, lon) in enumerate(TM_HUBS):
+        if temps_ecoule():                  # jamais atteint en temps normal (28 requêtes, ~15 s)
             errors.append("temps du robot écoulé")
+            rates.extend((la_hub, lo_hub) for _, la_hub, lo_hub in TM_HUBS[rang:])
             break
         for seg in TM_SEGMENTS:
             url = ("https://app.ticketmaster.com/discovery/v2/events.json?apikey=" + quote(key) +
@@ -2973,81 +3057,81 @@ def ticketmaster():
             try:
                 data = json.loads(raw)
             except Exception:
-                errors.append(f"réponse illisible : {raw[:120]!r}")
+                errors.append(f"réponse illisible : {raw.replace(key, '***')[:120]!r}")     # masquer AVANT de couper
+                rates.append((lat, lon))
                 continue
             # Ticketmaster répond par {"fault": {...}} ou {"errors": [...]} quand il refuse (clé invalide, limite atteinte…)
             fault = (data.get("fault") or {}).get("faultstring") or "; ".join(e.get("detail") or e.get("code") or "" for e in data.get("errors") or [])
             if fault:
                 errors.append(fault)
+                rates.append((lat, lon))
                 continue
-            answered += 1
+            repondu.append(city)
             items = data.get("_embedded", {}).get("events", [])
+            vus.update("tm-" + str(it.get("id")) for it in items if isinstance(it, dict))
             for it in items:
                 try:
-                    if str(((it.get("dates") or {}).get("status") or {}).get("code") or "").lower() == "cancelled":
-                        continue                    # annulé : pas dans l'app
-                    venue = it["_embedded"]["venues"][0]
-                    la, lo = float(venue["location"]["latitude"]), float(venue["location"]["longitude"])
-                    heure_tm = bool(it["dates"]["start"].get("dateTime")) and not it["dates"]["start"].get("timeTBA") \
-                        and not it["dates"]["start"].get("noSpecificTime")
-                    if heure_tm:
-                        sd = datetime.fromisoformat(it["dates"]["start"]["dateTime"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Brussels")).replace(tzinfo=None)
-                    else:                           # heure pas encore fixée : minuit = « horaire à confirmer » dans l'app (avant : 21 h inventé)
-                        sd = datetime.fromisoformat(it["dates"]["start"]["localDate"] + "T00:00:00")
-                except Exception:
-                    continue
-                if sd.date() < TODAY:
-                    continue
-                cl = (it.get("classifications") or [{}])[0]
-                # « fallback » : la photo par défaut de Ticketmaster (une scène, une foule), la même pour toute une catégorie,
-                # pas l'artiste (relecture du 3/12/2026 : Mojo Thunder et Guitars a Gogo avaient la même) → jamais
-                imgs = sorted((i for i in it.get("images") or [] if isinstance(i, dict) and not i.get("fallback")),
-                              key=lambda i: i.get("width") or 0)
-                big = [i for i in imgs if (i.get("width") or 0) >= 640]
-                img = (next((i for i in big if i.get("ratio") == "16_9"), None) or (big[0] if big else None) or (imgs[-1] if imgs else {})).get("url")
-                prices = [p["min"] for p in it.get("priceRanges") or [] if p.get("min") is not None]
-                maxis = [p["max"] for p in it.get("priceRanges") or [] if isinstance(p.get("max"), (int, float))]
-                rue = str((venue.get("address") or {}).get("line1") or "").strip()
-                adresse = fiches.nettoyer_adresse(f"{rue}, {venue.get('postalCode') or ''} {(venue.get('city') or {}).get('name') or ''}") if rue else None
-                title = it["name"].strip()
-                # « Westlife 25 | be•at Premium Comfort Experience » : un forfait VIP du même concert, pas un autre spectacle.
-                # On garde le nom du concert (la fusion des doublons le réunit à la vraie fiche quand elle existe).
-                parts = re.split(r"\s*\|\s*(?=be.at\b|premium\b|vip\b|hospitality\b)", title, maxsplit=1, flags=re.I)
-                title, forfait = parts[0].strip(), len(parts) > 1
-                base = title.split(" - ")[0].strip()
-                # pas de photo pour l'événement, ou un forfait VIP (sa photo est celle du salon « Mastercard Lounge », la même
-                # pour tous les concerts : relecture du 30/11) → la photo de l'artiste (même API officielle), ou rien
-                if not img or forfait:
-                    atts = [a for a in (it.get("_embedded") or {}).get("attractions") or [] if isinstance(a, dict)] or [{}]
-                    artiste = next((a for a in atts if _plain_tokens(a.get("name") or "") & _plain_tokens(base)), atts[0])
-                    att = sorted((i for i in artiste.get("images") or [] if isinstance(i, dict) and not i.get("fallback")),
-                                 key=lambda i: i.get("width") or 0)
-                    att_big = [i for i in att if (i.get("width") or 0) >= 640]
-                    img = (next((i for i in att_big if i.get("ratio") == "16_9"), None) or (att_big[0] if att_big else None) or (att[-1] if att else {})).get("url")
-                k = (re.sub(r"\W+", "", base.lower()), (venue.get("name") or "").lower())
-                ev = {
-                    "id": "tm-" + it["id"], "title": base, "category": _tm_category((cl.get("segment") or {}).get("name", ""), (cl.get("genre") or {}).get("name", "")),
-                    "venue": venue.get("name") or city, "city": (venue.get("city") or {}).get("name") or city, "lat": la, "lon": lo,
-                    "start": sd.isoformat(timespec="seconds"), "end": sd.isoformat(timespec="seconds"),
-                    "image": img, "url": it.get("url"), "summary": (it.get("info") or it.get("pleaseNote") or "")[:300],
-                    "price_from": min(prices) if prices else None, "free": None, "audience": [], "tags": [], "source": "Ticketmaster",
-                    "price_max": max(maxis) if prices and maxis and max(maxis) >= min(prices) else None,
-                    "tickets": fiches.lien_web(it.get("url")), "address": adresse, "time_known": heure_tm or None,
-                }
-                if k in found:                       # même spectacle sur plusieurs dates : une seule fiche, « jusqu'au » la dernière
-                    first = found[k]
-                    if ev["start"] < first["start"]:
-                        ev["end"] = max(first["end"], ev["end"]); found[k] = ev
+                    try:
+                        if str(((it.get("dates") or {}).get("status") or {}).get("code") or "").lower() == "cancelled":
+                            continue                    # annulé : pas dans l'app
+                        venue = it["_embedded"]["venues"][0]
+                        la, lo = float(venue["location"]["latitude"]), float(venue["location"]["longitude"])
+                        heure_tm = bool(it["dates"]["start"].get("dateTime")) and not it["dates"]["start"].get("timeTBA") \
+                            and not it["dates"]["start"].get("noSpecificTime")
+                        if heure_tm:
+                            sd = datetime.fromisoformat(it["dates"]["start"]["dateTime"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Brussels")).replace(tzinfo=None)
+                        else:                           # heure pas encore fixée : minuit = « horaire à confirmer » dans l'app (avant : 21 h inventé)
+                            sd = datetime.fromisoformat(it["dates"]["start"]["localDate"] + "T00:00:00")
+                    except Exception:
+                        continue
+                    if sd.date() < TODAY:
+                        continue
+                    cl = (it.get("classifications") or [{}])[0]
+                    # « fallback » : la photo par défaut de Ticketmaster (une scène, une foule), la même pour toute une catégorie,
+                    # pas l'artiste (relecture du 3/12/2026 : Mojo Thunder et Guitars a Gogo avaient la même) → jamais
+                    imgs = sorted((i for i in it.get("images") or [] if isinstance(i, dict) and not i.get("fallback")),
+                                  key=lambda i: i.get("width") or 0)
+                    big = [i for i in imgs if (i.get("width") or 0) >= 640]
+                    img = (next((i for i in big if i.get("ratio") == "16_9"), None) or (big[0] if big else None) or (imgs[-1] if imgs else {})).get("url")
+                    prices = [p["min"] for p in it.get("priceRanges") or [] if p.get("min") is not None]
+                    maxis = [p["max"] for p in it.get("priceRanges") or [] if isinstance(p.get("max"), (int, float))]
+                    rue = str((venue.get("address") or {}).get("line1") or "").strip()
+                    adresse = fiches.nettoyer_adresse(f"{rue}, {venue.get('postalCode') or ''} {(venue.get('city') or {}).get('name') or ''}") if rue else None
+                    title = it["name"].strip()
+                    # « Westlife 25 | be•at Premium Comfort Experience » : un forfait VIP du même concert, pas un autre spectacle.
+                    # On garde le nom du concert (la fusion des doublons le réunit à la vraie fiche quand elle existe).
+                    parts = re.split(r"\s*\|\s*(?=be.at\b|premium\b|vip\b|hospitality\b)", title, maxsplit=1, flags=re.I)
+                    title, forfait = parts[0].strip(), len(parts) > 1
+                    base = title.split(" - ")[0].strip()
+                    # pas de photo pour l'événement, ou un forfait VIP (sa photo est celle du salon « Mastercard Lounge », la même
+                    # pour tous les concerts : relecture du 30/11) → la photo de l'artiste (même API officielle), ou rien
+                    if not img or forfait:
+                        atts = [a for a in (it.get("_embedded") or {}).get("attractions") or [] if isinstance(a, dict)] or [{}]
+                        artiste = next((a for a in atts if _plain_tokens(a.get("name") or "") & _plain_tokens(base)), atts[0])
+                        att = sorted((i for i in artiste.get("images") or [] if isinstance(i, dict) and not i.get("fallback")),
+                                     key=lambda i: i.get("width") or 0)
+                        att_big = [i for i in att if (i.get("width") or 0) >= 640]
+                        img = (next((i for i in att_big if i.get("ratio") == "16_9"), None) or (att_big[0] if att_big else None) or (att[-1] if att else {})).get("url")
+                    k = (re.sub(r"\W+", "", base.lower()), (venue.get("name") or "").lower())
+                    ev = {
+                        "id": "tm-" + it["id"], "title": base, "category": _tm_category((cl.get("segment") or {}).get("name", ""), (cl.get("genre") or {}).get("name", "")),
+                        "venue": venue.get("name") or city, "city": (venue.get("city") or {}).get("name") or city, "lat": la, "lon": lo,
+                        "start": sd.isoformat(timespec="seconds"), "end": sd.isoformat(timespec="seconds"),
+                        "image": img, "url": it.get("url"), "summary": (it.get("info") or it.get("pleaseNote") or "")[:300],
+                        "price_from": min(prices) if prices else None, "free": None, "audience": [], "tags": [], "source": "Ticketmaster",
+                        "price_max": max(maxis) if prices and maxis and max(maxis) >= min(prices) else None,
+                        "tickets": fiches.lien_web(it.get("url")), "address": adresse, "time_known": heure_tm or None,
+                    }
+                    if k in found:                       # même spectacle sur plusieurs dates : une seule fiche, « jusqu'au » la dernière
+                        first = found[k]
+                        if ev["start"] < first["start"]:
+                            ev["end"] = max(first["end"], ev["end"]); found[k] = ev
+                        else:
+                            first["end"] = max(first["end"], ev["end"])
                     else:
-                        first["end"] = max(first["end"], ev["end"])
-                else:
-                    found[k] = ev
-    if errors:
-        why = " | ".join(sorted(set(errors)))
-        if not answered:                     # toutes les requêtes refusées : on le dit clairement au lieu de « 0 événements »
-            raise RuntimeError(f"Ticketmaster refuse toutes les requêtes : {why}")
-        print(f"Ticketmaster : {len(errors)} requêtes refusées ({why})", file=sys.stderr)
-    return list(found.values())
+                        found[k] = ev
+                except Exception as ex:     # un spectacle de forme inattendue est sauté, les autres restent
+                    print(f"Ticketmaster : un spectacle illisible sauté ({type(ex).__name__})", file=sys.stderr)
 
 
 # ============================================================ une vraie photo pour chaque événement (30/11/2026)
