@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:49:54",
+ "generated": "2026-12-08T13:54:46",
  "events": [
   {
    "id": "dt-1ad23f50-a381-3029-ab46-7b00b2214567",
@@ -2462,8 +2462,8 @@
    "lon": 1.262136,
    "start": "2027-02-05T10:00:00",
    "end": "2027-02-05T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJb-s0OXfMrhIRAi_iSDHYwug/photos/AV-0GLfXntll2UFTW5rd04OZM-gTBgfImvqIcO0WjgiH9H0Z2LJsaRhAi9faJjN4COD7a2E_iPIJv2ak9PvZqzWkVpCA0ZeFgW61X8uE8yJStASC6QXZV0wU-Al0qlx8KVhGHNgZU33xSlxVHcfT6SvaUyu6-Pq6h2gTBncuG30UY8O8GcySdyipXnJ74Zf5IPTSYivtGxmtqpGOpig7xxJd_Ez29jIw9RDHjHzzu_xhBwCftSSO_TV_qKCyagduZEvMG9t_10IIGKyQCa0snGZklaln0VKPXu4JBDpJulHOJ4w9w3LxGt9FJOI54fLU9-YmIlk2jsvj1lE47FlR0Mt_16RBJQRge1Oc5gt0qGqqYPh0tF10TSOnFkwBThmblOOFPOW5AkSixlQsXf5Zy5hKG9WeICA",
+   "image_credit": "Photo : MÉDIA-LUDOTHÈQUE DE LAVERNOSE-LACASSE · Mediatheque-lavernose-lacass · Google Maps",
    "url": "https://www.mediatheque-lavernose-lacasse.fr/",
    "page_url": null,
    "summary": "Une session de jeux de société en famille animé par Mathieu Cassou ludothécaire de l'association Homo-Ludens",
@@ -2472,7 +2472,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-77588227",
@@ -2495,6 +2496,28 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Shotgun)"
+  },
+  {
+   "id": "dt-2196946c-e326-3064-95e7-c78e1f1e40b7",
+   "title": "Ego le Cachalot",
+   "category": "concert",
+   "venue": "Salle Jacques Brel",
+   "city": "Castanet-Tolosan",
+   "lat": 43.517692,
+   "lon": 1.504322,
+   "start": "2027-02-06T10:00:00",
+   "end": "2027-02-06T23:00:00",
+   "image": "https://cdt31.media.tourinsoft.eu/upload/14a384c734954830a2b540930afa262e.full.image.jpg",
+   "image_credit": "Laurent Guizard",
+   "url": null,
+   "page_url": null,
+   "summary": "Découvrez la comédie musicale Ego le Cachalot, dans le Cadre du Festival Détours de Chant",
+   "price_from": 6.0,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   }
  ]
 }

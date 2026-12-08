@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:49:52",
+ "generated": "2026-12-08T13:54:45",
  "events": [
   {
    "id": "dt-851034f4-e7cd-39aa-af68-de61a21c5d76",
@@ -55,8 +55,8 @@
    "lon": -1.0118795,
    "start": "2026-12-01T10:00:00",
    "end": "2026-12-31T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ9Rz3WUGXVA0RyPdggTF3XcQ/photos/Af18TIoqVTJjcPkCiYcVugS06h8DmaQOCy9I3OHAF_EjSrKAa8lY2_u3JsPBhG_yER9aoAHf4ZT3WMgRRAmSO_DSKOiUdAxNN-6UvXV3hcCu3PSeDGROrmMXR7m0OaRhaggGrYfL8F9vSvbyYnOK3jcMOX57Sv7TGaNmKQ2soGVnIby9Y332rRQu8R6i3mWaU0p-UKWERrtNx1hwZ4Nc8W5qH-EIiFQL4X4vHlsPjO8W22KJC-scVmrwB5d4M3Uu4oGw8cijuOW2CDlxGiet3yRiA2txRyudAJFtfQGi8bc3KPWPRslHT5BQR_Y52UKvBdpjqXF4ukyXmNk4OD7Jh4yFB59T_E2gbxdjNZw31qU6Q8fhoVEGUlXUG5gy2iy69fGrwBAtLal6FpK1f9wI2eTO8Z_frUSO7rFVRD2j-Rpn1RFNEw",
+   "image_credit": "Photo : La Petite Parenthèse · La Petite Parenthèse · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Plus qu’une librairie, La Petite Parenthèse est un véritable lieu de rencontre et de partage dans un univers doux et chaleureux. Un endroit qui incite petits et grands rêveurs à vagabonder de livre en livre. Vous pourrez y prendre un livre, tout en mangeant un cookie ou en sirotant votre thé. Novembre, le plaisir de lire et la magie des fêtes qui approchent ! Les journées raccourcissent, les températures baissent... C’est le moment idéal pour se mettre au chaud, venir boire un bon thé ou un",
@@ -65,7 +65,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-8b91d224-d57c-3e44-88ea-627f33eee249",
@@ -77,8 +78,8 @@
    "lon": -1.03905,
    "start": "2026-12-01T10:00:00",
    "end": "2026-12-31T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJmYOaxDW9VA0RBq6ufM22iMI/photos/AV-0GLfPBhRP1HPqwVsHesejuH9A4FKGQCljek0fr6JYW9JnzYTk2WQSnYOQr2BWd7mQ2lXhLgU3N4DZdPK64I42LkvnpHdOiK4bFDEclu91RsTnkVEcisJkClt3V9IH8LW0NVEA3soNnEpGnsUViyvPZlUr8KzUh6R800Y4hF_wu5xFGdZGNN3nPSC8xkEUysI0VjQB2MggThh-XbeHRi_T4PbtS7gdfmhMg-xfxUZ-ZGoA9CONDpZ3ElW0JquFy54hrNDuNkk-Lxvw31TMV15o-a14JskGFi2vBndpztGNVOWPFx7XGNFkhbjoQNQSKFZ0i16OiYRP3ax04AQvubRyeyR_jGKIWjLwsqTuvXuLzJ3sYZmiULbI39X5BkUXFcy7rnMz3uwRA8jvhXWY5MQlgQJsULk",
+   "image_credit": "Photo : Café Le Baryton · Café Le Baryton · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Le Café Le Baryton qui a ouvert ses portes en été 2008 est un lieu de rencontre, pour les artistes et tous ceux qui le fréquentent. Vous êtes les bienvenus pour participer à ces moments culturels et conviviaux. Le projet du café Le Baryton est de développer le lien social et l'accès de tous à la culture, favoriser l'expression des artistes de la région principalement, et participer ainsi à l'animation socio-culturelle du Nord-Bassin. Son programme constamment renouvelé comprend des concerts de",
@@ -87,7 +88,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-b11f0edc-a67b-34bd-9417-589c56e561f3",
@@ -995,6 +997,28 @@
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)",
    "image_lieu": true
+  },
+  {
+   "id": "dt-bdd3db97-c1ac-3c9e-b4a9-ba7272f5248c",
+   "title": "Les 20 ans du centre Shine",
+   "category": "culture",
+   "venue": "Arès",
+   "city": "Arès",
+   "lat": 44.7689433,
+   "lon": -1.1364075,
+   "start": "2026-12-18T10:00:00",
+   "end": "2026-12-19T23:00:00",
+   "image": "https://cdt24.media.tourinsoft.eu/upload/shine.png",
+   "image_credit": "@shine",
+   "url": null,
+   "page_url": null,
+   "summary": "20 ans que le centre Shine accompagne celles et ceux qui souhaitent se reconnecter à eux-mêmes. Pour célébrer ces belles années, nous vous ouvrons nos portes pendant deux jours : Vendredi 18 décembre dès 18 h & Samedi 19 décembre de 10 h 30 à 20 h 39 avenue de Bordeaux, 33740 Arès Au programme : boissons et petites gourmandises, découverte du jeu de cartes créé par Cécile, découverte de la yourte et des bols tibétains, ainsi que des moments musicaux en live avec handpan et gong. Entrée libre",
+   "price_from": 18.0,
+   "free": null,
+   "hours": "2 dates : ven. 18 et sam. 19 déc.",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-020d5e8f-0843-379b-80a9-2cac02e0fe0e",
@@ -1929,6 +1953,28 @@
    "tags": [],
    "source": "Ticketmaster",
    "image_lieu": true
+  },
+  {
+   "id": "dt-c16ddc94-1392-3d20-8fb1-b28e3c72a3b0",
+   "title": "Détenus à tout prix",
+   "category": "theatre",
+   "venue": "Salle des Fêtes",
+   "city": "Sanguinet",
+   "lat": 44.4838201,
+   "lon": -1.0763309,
+   "start": "2027-02-06T10:00:00",
+   "end": "2027-02-06T23:00:00",
+   "image": "https://cdt24.media.tourinsoft.eu/upload/Capture-d-ecran-2026-09-25-121811.png",
+   "image_credit": "Compagnie du Bistanclac",
+   "url": null,
+   "page_url": null,
+   "summary": "Eddy et Max ne se connaissent pas et leurs vies sont loin d'être semblables. Leur seul point commun : avoir eu l'idée d'être incarcérés pour se faire des amis. Entre mensonges, absurdités et rumeurs ambiguës, la compagnie du Bistanclac vous propose de vous évader dans ce huis clos irrésistible",
+   "price_from": 8.0,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   }
  ]
 }

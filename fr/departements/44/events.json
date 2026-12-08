@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:51:05",
+ "generated": "2026-12-08T13:55:32",
  "events": [
   {
    "id": "pdl-780491715e8eafcf",
@@ -144,8 +144,8 @@
    "lon": -1.1803741,
    "start": "2026-12-08T20:30:00",
    "end": "2026-12-08T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJiblttDavCEgRWhhqPCOgaEU/photos/AV-0GLdwUbfnVy7tcpWbu4lK_5vYpR0_jloWBIlcZN6xzU2svP32r9qaV2_PG-QxZt_VCd4TUkNJ8ETFR0gRqmI4OC7dyJXhjChxWUnrYzfOXI1FiQLMaWU4y2HPlV0FBcdxbDpM6hVQPb3N2qdzdy2BCv3wKm3-1T4rhUiQxrOhaG68C8Mg-L-pypgk6iJcaU4KKzQ5HkhMcGNZ_oH1acsuewDpFGKYxF68n_Awz8QAwAVJcuAVe4MlIhoUUeDm8Yiqvf3-RTKqloU9D1hdocAbvpIWnh3G-9ToakonY9a-gnHYarwn0DN6oPhEcXebpK7PLZlfqb_ugNT68MVGj0SNIIho8lj8G57uBjryOh3TMiwgjIH2pR782zjrGQqWC6i9E_f103x15Vxy-CQEvl9hw1rVSCROQ28",
+   "image_credit": "Photo : Espace Paul GUIMARD · Xavier BEUNARDEAU · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Théâtre du Passant à Vallons-de-l'Erdre",
@@ -154,7 +154,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+   "source": "Pays de la Loire (offices de tourisme, ODbL)",
+   "image_lieu": true
   },
   {
    "id": "dt-0b82b718-8d30-336b-bdb8-2b1b1fbc07b6",
@@ -179,26 +180,26 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "dt-90ddb0a5-38f8-30b0-a3ad-27326bda6f83",
+   "id": "pdl-b246b5f9629acdc0",
    "title": "Atelier Créatif de Noël",
-   "category": "workshop",
+   "category": "fair",
    "venue": "Bibliothèque La Parenthèse",
    "city": "Corsept",
    "lat": 47.24497,
    "lon": -1.93354,
-   "start": "2026-12-09T10:00:00",
+   "start": "2026-12-09T15:30:00",
    "end": "2026-12-09T23:00:00",
    "image": null,
    "image_credit": null,
    "url": null,
    "page_url": null,
-   "summary": "Atelier Bricolage et décorations de Noël ! Une petite demi-heure d'activité pour le jeune public. Inscription : ou",
+   "summary": "ATELIER CRÉATIF DE NOËL à Corsept",
    "price_from": null,
    "free": null,
-   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "Pays de la Loire (offices de tourisme, ODbL)"
   },
   {
    "id": "oa-93583109",
@@ -312,6 +313,28 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "dt-61566448-b977-3501-a0d2-28c624f69aa7",
+   "title": "Marché de Noël à Frossay",
+   "category": "food",
+   "venue": "Ecole Alexis Maneyrol",
+   "city": "Frossay",
+   "lat": 47.24416,
+   "lon": -1.93251,
+   "start": "2026-12-12T10:00:00",
+   "end": "2026-12-12T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Marché de Noël avec artisans, créateurs et producteurs locaux",
+   "price_from": null,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
    "id": "dt-678c7549-7c48-34a4-baac-3e880e958249",
    "title": "Bulles d'histoires : Comptines et histoires pour les petites oreilles",
    "category": "culture",
@@ -398,28 +421,6 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "pdl-17c272df8f078aa6",
-   "title": "Marché de Noël à Frossay",
-   "category": "fair",
-   "venue": "Ecole Alexis Maneyrol",
-   "city": "Frossay",
-   "lat": 47.24416,
-   "lon": -1.93251,
-   "start": "2026-12-12T10:00:00",
-   "end": "2026-12-12T18:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "MARCHÉ DE NOËL À FROSSAY à Frossay",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
   },
   {
    "id": "pdl-5e23f319aa332611",
@@ -894,8 +895,8 @@
    "lon": -1.8330988,
    "start": "2026-12-19T10:00:00",
    "end": "2026-12-19T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJHQFagNRvD0gRqiZTCNAbbMM/photos/AV-0GLfBVLl4XwggCxKlF6-igM3Isd4ledqUNmG4v2bplkC1VlW6_GBdAGLVcEoHI-XnZnO0uK8XNfy71lRMOqfal5T4WC0rmduu7JtTjvM9J4UNBtTjBcXJB6Im0emKb1mBTqc7w3UTYdSDewtrbbV3fSguOnQvPW8htGQc-_cRN39ne1MQPpxf8IF9i5i5o6CZZ0Y-pI1JwLeay_kSFnVNX5uul9n1FES4V3hyauuKBduYt9gUvdW3zpm2ES3yJZnfJ40lg-pDe5l7bVk0uPYLwC0nV5G9B5ttoNQv0-lLy3fxfrNgf-4xwG5vpFUgjAzdaWVctgISH-_JhEyzzojBc0YboM7jBJ7Ha8oByUDth42AxYo42e_SoRpwEUq803pbtCg6qJWah6lnJfJLAeRxqFLvbo0",
+   "image_credit": "Photo : Le Tempo · Jenha Perekhrest · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Marché de Noël au Tempo à Guémené-Penfao",
@@ -904,7 +905,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+   "source": "Pays de la Loire (offices de tourisme, ODbL)",
+   "image_lieu": true
   },
   {
    "id": "pdl-7fa82e0c86bea7c3",
@@ -1174,6 +1176,28 @@
    "image_lieu": true
   },
   {
+   "id": "pdl-d42b7dd4ae222034",
+   "title": "La Charlotte en Lumière",
+   "category": "culture",
+   "venue": "Vallons-de-l'Erdre",
+   "city": "Vallons-de-l'Erdre",
+   "lat": 47.5277209,
+   "lon": -1.1761279,
+   "start": "2026-12-28T17:30:00",
+   "end": "2026-12-30T20:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "La Charlotte en Lumière à Vallons-de-l'Erdre",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+  },
+  {
    "id": "pdl-2445b076b775f4b0",
    "title": "Atelier Photophore d'Hiver",
    "category": "workshop",
@@ -1315,8 +1339,8 @@
    "lon": -1.86008,
    "start": "2027-01-08T20:30:00",
    "end": "2027-01-08T20:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJbSGUg3GZBUgRP0pQ1nH6dtM/photos/AV-0GLehr1w_rdNMFxFIIznKgb4Z4YgW5BPIIsNLJ_nxY4oD0BJ42tk-qDwykjuG7bOGq7AOEmaiWAlkZeG-4f3iRRa8Zruu4so0CjihGfT1YECq11sONtZ4OXNz0EfNGR3O9KFC-6HW9Oj8vJJPlXycOFy5Y1H_wbgS2mhnwBjzBkeI_0xXL8SnbcQ42xIv-cISo73oukYsNDU0EDr5dh9Zkn4DsQm8V-MeW8wmT99zaaIEbJ8cS0ad5Ix1QZY-5YzxvrmnQtigxJqcn2kQM4qxZGob9WN16z3bzRxxLVMA-fmHDm522cBBcPEjsK4MFHJxcUS0L0eRT8gWxq9SQZ4_H3fDGwGJiiJXUvZRi7Ih62jETeFwGWTIur2OWKVrrRWetJ2ToiBRdzqBoyTqXOclGQVEqgdB71o",
+   "image_credit": "Photo : Espace Coeur en Scène · jeff triart · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "La guerre des émeus à Rouans",
@@ -1325,7 +1349,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+   "source": "Pays de la Loire (offices de tourisme, ODbL)",
+   "image_lieu": true
   },
   {
    "id": "dt-0114782b-a290-3ccc-bdd1-06893d980808",
@@ -1628,8 +1653,8 @@
    "lon": -1.86008,
    "start": "2027-02-05T10:00:00",
    "end": "2027-02-05T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJbSGUg3GZBUgRP0pQ1nH6dtM/photos/AV-0GLehr1w_rdNMFxFIIznKgb4Z4YgW5BPIIsNLJ_nxY4oD0BJ42tk-qDwykjuG7bOGq7AOEmaiWAlkZeG-4f3iRRa8Zruu4so0CjihGfT1YECq11sONtZ4OXNz0EfNGR3O9KFC-6HW9Oj8vJJPlXycOFy5Y1H_wbgS2mhnwBjzBkeI_0xXL8SnbcQ42xIv-cISo73oukYsNDU0EDr5dh9Zkn4DsQm8V-MeW8wmT99zaaIEbJ8cS0ad5Ix1QZY-5YzxvrmnQtigxJqcn2kQM4qxZGob9WN16z3bzRxxLVMA-fmHDm522cBBcPEjsK4MFHJxcUS0L0eRT8gWxq9SQZ4_H3fDGwGJiiJXUvZRi7Ih62jETeFwGWTIur2OWKVrrRWetJ2ToiBRdzqBoyTqXOclGQVEqgdB71o",
+   "image_credit": "Photo : Espace Coeur en Scène · jeff triart · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Après Tularosa en 2025, il m’était impossible de ne pas retrouver ces artistes : la fusion du dessin à l’aquarelle et de la musique en direct crée ici une expérience d’une rare beauté, au service d’un récit aussi remarquable que bouleversant. Rendez-vous à l'espace Cœur en Scène de Rouans pour la sa",
@@ -1638,7 +1663,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   }
  ]
 }

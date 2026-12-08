@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:49:34",
+ "generated": "2026-12-08T13:54:33",
  "events": [
   {
    "id": "dt-214abdd7-9b85-32a4-a0d9-9a4141a69226",
@@ -655,8 +655,8 @@
    "lon": -0.88099,
    "start": "2026-12-12T10:00:00",
    "end": "2026-12-12T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJm6yqqhpEBkgRTSo4ykw7hxU/photos/AV-0GLfK8NAW60Eb2IfMxemr369rwGjTcLiy4wPx0VgmJzh-WjaCk2Pq-eITEGMhNVrFipu4tu6sbBCFe4uu9jffYRP7ifpV8_MSOGgjEWiJSFOKIRjP-6D4Yz8IJyneUix_DWDaWV5ykwBm0rTlXoavsOXr91Liy7qmEoEGug4vxo9TF2KBdTadtri9PpoeBcUI4JIgduMaJi6HOVQB2xx7LZj8JMgEgGUunZCpNEdtalexVedkTxAcgq0uuZ748LLEIyiMQ9W9_X9pi8mE14LKVC34_9hmObkvXpgcINnYPGhxz7oVf7oyO0Z-e9jwn4nBgSJFyHZnTLYm3tjcSbtp_w12Ub4iLAsUurfR9UA13KTRczthAxdfVoVHHY1_HAEQdQ9PmOwa9UDxiZYG2X1EVg2bYZ6aN_Ce8fHtcE9aQOI0CA",
+   "image_credit": "Photo : Église Notre Dame · I A (Izzy) · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Concert de Noël du Chœur des Mauges à Cholet",
@@ -665,7 +665,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+   "source": "Pays de la Loire (offices de tourisme, ODbL)",
+   "image_lieu": true
   },
   {
    "id": "pdl-a1a5eacc0a41e969",
@@ -1297,8 +1298,8 @@
    "lon": -0.6992813,
    "start": "2026-12-20T15:00:00",
    "end": "2027-08-29T16:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJPbG6a4U1BkgRmi_eGwPFlaA/photos/AV-0GLf5O4U_uGxxIJqFMyKHHa-b1CQGU0jxvrhjgSxF45D5GNOsjFi1IdhtsXm7hZ9mVPQNnwJJwEj78CX0r5gl0UFTy9NSm71504B15sK-Y3LrQdDWpQnTJA1q5RXcmoOL4XbcR75vmFs09YT3-ZWwWbp7gup36l6xxyvrLykx93z0guuaFTbdMJpqk31OFKsUEM4_phfMlBsBWSrRlRaXnxHdmMhCBAOMGBehgmelKSF3CZJ4Vc5hxSF3hVNS9HNt_7VZo_fzt8NtnoxRRbGYztg8DsFnVv5Us7I2jfgzAZcE3OxWtxQqiJO9dKgIgQoWfr4Ty6SpjzIx24Y1W_pbppi9HD2_Qbwh1MYfbGJkbMIHDfiJOnWbRvEytChYgK6bIoVjIQ6UQKPqIY8hxYSfBEExgzI",
+   "image_credit": "Photo : La Tourlandry · Paul Pérucaud (Chaktori Chaktori) · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Visites conférences au Château de La Tourlandry à Chemillé-en-Anjou",
@@ -1307,7 +1308,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+   "source": "Pays de la Loire (offices de tourisme, ODbL)",
+   "image_lieu": true
   },
   {
    "id": "pdl-e3947abb229cf131",
@@ -1887,6 +1889,28 @@
    "image_lieu": true
   },
   {
+   "id": "dt-a9186ad8-ea46-375f-97a6-f34ba9e77a21",
+   "title": "24h Chaud les Jeux ! ;-)",
+   "category": "festival",
+   "venue": "Cholet",
+   "city": "Cholet",
+   "lat": 47.04604,
+   "lon": -0.84569,
+   "start": "2027-01-16T10:00:00",
+   "end": "2027-01-17T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "24h Chaud les Jeux ! ;-) à Cholet",
+   "price_from": null,
+   "free": null,
+   "hours": "2 dates : sam. 16 et dim. 17 janv.",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
    "id": "pdl-2844d68cbbe0cc41",
    "title": "Stage Rythme & Percussions Capharnaüm Suave",
    "category": "workshop",
@@ -1904,28 +1928,6 @@
    "price_from": null,
    "free": null,
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
-  },
-  {
-   "id": "pdl-4d4fc32a7330e5ec",
-   "title": "24h Chaud les Jeux ! ;-)",
-   "category": "culture",
-   "venue": "Cholet",
-   "city": "Cholet",
-   "lat": 47.04604,
-   "lon": -0.84569,
-   "start": "2027-01-16T14:00:00",
-   "end": "2027-01-17T18:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "24h Chaud les Jeux ! ;-) à Cholet",
-   "price_from": null,
-   "free": null,
-   "hours": "2 dates : sam. 16 et dim. 17 janv.",
    "audience": [],
    "tags": [],
    "source": "Pays de la Loire (offices de tourisme, ODbL)"
@@ -2030,8 +2032,8 @@
    "lon": -0.88351,
    "start": "2027-01-27T20:30:00",
    "end": "2027-01-27T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJXUN33KhGBkgR4HykK-MBdMU/photos/AV-0GLdjL9EVPjStT4lKliOquMX3uTW25yXcJw4LIexibQeYVLiy7jxa7Y6a4KqOBpN-uPpYdaLvMSDl4ExCFKyQdwZNUvdGij0o1w1Osq4UC6iCUnKtBB6eDWvrkSqSE_3bWYK1yns7IKvBCHn7IBqVBY9YYs9SnjndXPOz8aN0dtiLvEVuZJBMtCFIa1qwQtCa6CkYsAyzo4XsE6bNK6oFMZuVAeV32doirT31ltolKDcb9jMSPpIwviBiUnhZnmGUyQR11F3J0-2JK7nlcUL3HTdAeAdwScefKO_YB26TPwQItpu9Hn3kBerX1FuSqAPmwMfzYy_yjzQ4zihmxsTBNCx4YMIRho39OKfJuxHKvCji5HlVrtROVWNxknzg7j1XH8Od63slsKPX7bu8dJX2PnjhVG9gBYM",
+   "image_credit": "Photo : Théâtre Saint Louis · Théâtre Saint-Louis · Google Maps",
    "url": "https://www.cholet.fr/welcome/theatre_saint_louis.php",
    "page_url": null,
    "summary": "CARMEN - Ballet de l Opéra de Tunis à Cholet",
@@ -2040,7 +2042,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+   "source": "Pays de la Loire (offices de tourisme, ODbL)",
+   "image_lieu": true
   },
   {
    "id": "dt-6a674eab-b79e-305a-a88b-8f4ccb604920",
@@ -2154,28 +2157,6 @@
    "source": "Ticketmaster"
   },
   {
-   "id": "pdl-f69ab88f2ec05e76",
-   "title": "Trail Le free go",
-   "category": "sport",
-   "venue": "Montfaucon-Montigné",
-   "city": "Sèvremoine",
-   "lat": 47.09413,
-   "lon": -1.12628,
-   "start": "2027-01-31T09:30:00",
-   "end": "2027-01-31T12:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Trail Le free go à Sèvremoine",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
-  },
-  {
    "id": "pdl-c374184a86160da6",
    "title": "Joachim Horsley",
    "category": "concert",
@@ -2185,8 +2166,8 @@
    "lon": -0.88351,
    "start": "2027-02-03T20:30:00",
    "end": "2027-02-03T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJXUN33KhGBkgR4HykK-MBdMU/photos/AV-0GLdjL9EVPjStT4lKliOquMX3uTW25yXcJw4LIexibQeYVLiy7jxa7Y6a4KqOBpN-uPpYdaLvMSDl4ExCFKyQdwZNUvdGij0o1w1Osq4UC6iCUnKtBB6eDWvrkSqSE_3bWYK1yns7IKvBCHn7IBqVBY9YYs9SnjndXPOz8aN0dtiLvEVuZJBMtCFIa1qwQtCa6CkYsAyzo4XsE6bNK6oFMZuVAeV32doirT31ltolKDcb9jMSPpIwviBiUnhZnmGUyQR11F3J0-2JK7nlcUL3HTdAeAdwScefKO_YB26TPwQItpu9Hn3kBerX1FuSqAPmwMfzYy_yjzQ4zihmxsTBNCx4YMIRho39OKfJuxHKvCji5HlVrtROVWNxknzg7j1XH8Od63slsKPX7bu8dJX2PnjhVG9gBYM",
+   "image_credit": "Photo : Théâtre Saint Louis · Théâtre Saint-Louis · Google Maps",
    "url": "https://www.cholet.fr/welcome/theatre_saint_louis.php",
    "page_url": null,
    "summary": "JOACHIM HORSLEY à Cholet",
@@ -2195,7 +2176,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+   "source": "Pays de la Loire (offices de tourisme, ODbL)",
+   "image_lieu": true
   },
   {
    "id": "dt-239b61e7-31cf-31b9-bcd9-b2a82d9e4441",
@@ -2212,6 +2194,28 @@
    "url": null,
    "page_url": null,
    "summary": "Un parcours musical dans des lieux emblématiques de petite jauge, en coeur de ville",
+   "price_from": null,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "dt-ce85f9c3-555f-33d1-bc47-63085d81f5c9",
+   "title": "13ème Trophée du Choletais",
+   "category": "theatre",
+   "venue": "",
+   "city": "",
+   "lat": 47.08936,
+   "lon": -0.90643,
+   "start": "2027-02-06T10:00:00",
+   "end": "2027-02-06T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "13ème Trophée du Choletais",
    "price_from": null,
    "free": null,
    "hours": "Heure non précisée (voir l'office de tourisme)",

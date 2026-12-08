@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:50:27",
+ "generated": "2026-12-08T13:55:08",
  "events": [
   {
    "id": "pdl-43078fe565cfd945",
@@ -122,8 +122,8 @@
    "lon": -0.20675,
    "start": "2026-12-09T10:00:00",
    "end": "2026-12-16T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ05iJZJoRCEgRXUttRzWIE6U/photos/AV-0GLegEnIOJx8XMf_cRtiu9I7h2oHbtaIQNtL7Dzr4Xu4vqW_2AdrkhWcPDCt5NKkkcJiPIrMHEBWt74sthDxngLOF36P5Iw4uEHWOHxfXzTTaRLxt_eBNm46C7K_qNz5zcOMH5GVesvnRK14T0AagbdDxck0_QYg6iOjR4ao1I5_fJdRDfa60V-KNSpC4sHiR88psKq_ZGEg5Pv7iC53O17vZbQb9CReL0otofAJtbZDT9BU33A-OvFukYLDATqbRC2I5z0hxHa2-pkI8J5VhO04IMYIFpLlqP3jOe5hGMr6byxdft_Wv3Cv9_Q_z1dZvwZimRIfjrJqKHJXDHQtNBxL1rDG-mPRoD7FccjeXgQ1M7wlyuycdRL28H6Y9FB75Ax0T0JTHpai-fBz4erJuxFIF76M",
+   "image_credit": "Photo : Bibliothèque · Bibliothèque des Rairies · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Atelier décoration de Noël à Les Rairies",
@@ -132,7 +132,8 @@
    "hours": "2 dates : mer. 9 et mer. 16 déc.",
    "audience": [],
    "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+   "source": "Pays de la Loire (offices de tourisme, ODbL)",
+   "image_lieu": true
   },
   {
    "id": "dt-0cab1768-53fc-3ab3-87f0-230ef6d60e19",
@@ -585,8 +586,8 @@
    "lon": -0.2336401,
    "start": "2026-12-12T20:00:00",
    "end": "2026-12-13T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJax4ArUURCEgRCXpUPb3k6Qk/photos/AV-0GLc6K7SzrnhYBNOmjzu7CCzD736f58JSW1klD8diJJSac3PfoXfhkm8rDHuQu40PutcUYgmoiPLqAKt97KjsyJjsuSoUGcRM4NumiQUQxO6lKtuD7hs2J3e-npimunPZg_6molmfF4AC234NaADHVM0Bl2AW1CIJVmYpTMPv6kJ7TOf6b_aSZR04ACMoqfWQbZKj7LvQO-c2YklY1BNoYzzHLulUKsgaCyPuTN53MZwZSv1gda4144vNiR9nkSLGb0P26dxskuB9Zjyc1Rc0BkH8V7RGCK8QANutliY53nsjf0bhxKkKbHlVeyH_W_v1pzgTEycgJ7YbWiHD9eLOpLH8UsuRy3IFNT7IImDdXlArMUZov3Snq2z2dG2KbXVQQtTCmt_Aw2dVW952dJF43uMgmTGaj8E",
+   "image_credit": "Photo : Salle Odyssée · Mairie Durtal · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "L' Aventure Musicale présente Choc de générations à Durtal",
@@ -595,7 +596,8 @@
    "hours": "2 dates : sam. 12 et dim. 13 déc.",
    "audience": [],
    "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+   "source": "Pays de la Loire (offices de tourisme, ODbL)",
+   "image_lieu": true
   },
   {
    "id": "pdl-bfabe8f4e4a280a6",
@@ -726,6 +728,28 @@
    "price_from": null,
    "free": true,
    "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+  },
+  {
+   "id": "pdl-b67ba4dc8bf4603f",
+   "title": "Croc'Histoires à la bibliothèque",
+   "category": "family",
+   "venue": "Bibliothèque Harmonia",
+   "city": "Étriché",
+   "lat": 47.64969,
+   "lon": -0.44028,
+   "start": "2026-12-16T16:30:00",
+   "end": "2027-02-17T17:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Croc'Histoires à la bibliothèque à Étriché",
+   "price_from": null,
+   "free": true,
+   "hours": "2 dates : mer. 16 déc. et mer. 17 févr.",
    "audience": [],
    "tags": [],
    "source": "Pays de la Loire (offices de tourisme, ODbL)"
@@ -951,6 +975,28 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "pdl-e6ec2754e98980e9",
+   "title": "Après-midi jeux et chocolat chaud !",
+   "category": "family",
+   "venue": "Sablé-sur-Sarthe",
+   "city": "Sablé-sur-Sarthe",
+   "lat": 47.8387752,
+   "lon": -0.3387558,
+   "start": "2026-12-21T15:30:00",
+   "end": "2026-12-21T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Après-midi jeux et chocolat chaud ! à Sablé-sur-Sarthe",
+   "price_from": null,
+   "free": true,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+  },
+  {
    "id": "dt-2ee44131-98ab-353c-b4dd-b15282638fab",
    "title": "Heure du conte de Noël",
    "category": "family",
@@ -1172,26 +1218,26 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "pdl-944f660510e38308",
+   "id": "dt-9e1de299-4f7a-326f-aa79-f8e448609420",
    "title": "Ma Bulle Créative",
-   "category": "workshop",
+   "category": "sport",
    "venue": "Sablé-sur-Sarthe",
    "city": "Sablé-sur-Sarthe",
    "lat": 47.83936,
    "lon": -0.32185,
-   "start": "2027-01-08T14:30:00",
-   "end": "2027-01-08T20:30:00",
+   "start": "2027-01-08T10:00:00",
+   "end": "2027-01-08T23:00:00",
    "image": null,
    "image_credit": null,
    "url": null,
    "page_url": null,
-   "summary": "Ma Bulle Créative à Sablé-sur-Sarthe",
+   "summary": "Le 2ème vendredi du mois de 14h30 à 17h et de 18h à 20h30",
    "price_from": null,
    "free": null,
-   "hours": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "pdl-8a1043f140d3c04b",

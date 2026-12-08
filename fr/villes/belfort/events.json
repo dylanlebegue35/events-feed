@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:49:39",
+ "generated": "2026-12-08T13:54:36",
  "events": [
   {
    "id": "dt-e3cf8dfa-bb4d-31ec-823d-d1d300dea335",
@@ -1152,8 +1152,8 @@
    "lon": 6.68432639,
    "start": "2026-12-16T10:00:00",
    "end": "2026-12-16T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJMUypjCJHkkcRmTqTbcoqMEM/photos/AV-0GLegmPHdbp9YE6BNFcIOTqU6F9H1EuISsbtM5eFwR05j_uCH9O3-S7vQtQ7OSDu2kDLKWEtP2sRs2pXwodrNCnbg3DWvzTC_E5FoHo0MM0GXB3_OC0QBkhzolsrNjCh1iNQOPd64HPii33A7OF_3gZwI0CZrVRlsWh272pnq6m-YEwVdXqn2W1GY_969AM7olD6X1HZysaIsgUXP06wPX8YW_XW4p55bOcfIcoUez6_jJcjSugV9BPgkSpMZnm73gnvdXYzKsxQQyPPy-PCV8zCNa3ze7Q753cetPtCDE48yaE6n3yKKm02tSEaP3bWpr0OCtdQ-hKMSW4PnRJkRyY5Brr5LJwxNBLp2xHFJ3rn35Y4IkTQjR5_Mm6Pj48unItOk7PWiwUnZg_akAFQ4s9LXTd4",
+   "image_credit": "Photo : Médiathèque · Brico Stuff · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Le réseau intercommunal des médiathèques Rahin et Chérimont vous propose de nombreuses activités tout au long de l'année. Le mercredi, venez profiter d'un moment câlin avec vos bambins lors d'une séance de lecture dans les médiathèques Rahin et Chérimont. Mercredi 9 décembre - 10h à Ronchamp Mercredi 16 décembre - 10h à Champagney - 10h/11h à Plancher-Bas",
@@ -1162,7 +1162,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-82fee19e-d864-302a-b068-8d9d1131eb31",
@@ -1356,6 +1357,28 @@
    "url": null,
    "page_url": null,
    "summary": "Une course festive de fin d'année qui célèbre l'esprit des fêtes dans les rues pittoresques de Masevaux. La Ronde des Crèches est l'occasion idéale de clôturer l'année en beauté en partageant des moments de convivialité, de sport et de célébration. Une course joyeuse et festive qui marquera le début des festivités de fin d'année dans une ambiance chaleureuse et amicale. Sur réservation sur le site",
+   "price_from": null,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "dt-c7e9d451-3cf4-3017-bb91-38e5bd01851e",
+   "title": "Ouverture exceptionnelle de la Damassine",
+   "category": "geek",
+   "venue": "La Damassine",
+   "city": "Vandoncourt",
+   "lat": 47.46819,
+   "lon": 6.9043,
+   "start": "2026-12-19T10:00:00",
+   "end": "2026-12-23T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Ouverture exceptionnelle du samedi 19 au mercredi 23 décembre, de 10h à 18h. Profitez des derniers jours pour voir les expos lynx avant la fermeture hivernale - également en libre accès de nombreux jeux de société, coin lecture, coin dessins pour les enfants et parc extérieur aménagé avec aires de jeux. Pour les achats de Noël de dernière minute - paniers cadeaux de produits locaux confectionnés par Vergers Vivants. A déguster au bar éco boutique: crêpes, jus de pommes chaud, etc",
    "price_from": null,
    "free": null,
    "hours": "Heure non précisée (voir l'office de tourisme)",
@@ -1966,6 +1989,28 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "dt-cc551bec-8b36-34e0-88dd-ecaace7d3dfb",
+   "title": "Histoires contées",
+   "category": "culture",
+   "venue": "Masevaux-Niederbruck",
+   "city": "Masevaux-Niederbruck",
+   "lat": 47.772907,
+   "lon": 6.995271,
+   "start": "2027-01-27T10:00:00",
+   "end": "2027-01-27T23:00:00",
+   "image": "https://opendata.tourisme-alsace.info/photos/masevaux/photos/241009757_1_800x600.jpg",
+   "image_credit": "©Cnv Studio",
+   "url": null,
+   "page_url": null,
+   "summary": "Un rendez-vous convivial autour du plaisir d'écouter des histoires. Petits et grands sont invités à partager un moment d'imaginaire, de rêve et de découverte. Les histoires sont choisies et adaptées en fonction des enfants présents et de leurs envies. Pas de limite d'âge : chacun vient avec sa curiosité et son envie d'écouter !",
+   "price_from": null,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
    "id": "oa-24687880",
    "title": "Du tableau à la photographie de paysage, comment cadrer un morceau de nature ?",
    "category": "expo",
@@ -2065,8 +2110,8 @@
    "lon": 6.81087,
    "start": "2027-02-05T10:00:00",
    "end": "2027-02-05T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJX-rYTAMXkkcRPgGG8HcdgqM/photos/AV-0GLeQX3YPxxZBZKY-3qv962MEAU0CZdoLevOBBoVMKLLYuSIZCnvJyLWGYE5TBJErUJDNStIatzhz8nMgc4EVg2i_A0ieUizRVwnpn8xAsHRob-UDbkQAIy03jkLGq9DGyvpknkyxi4NYEgLIXsX1xDvlcKR8GQAkwUQeH1cW3heycL1jDJIkEogX4p8pDaqG-y5T1A1RFHT1VZaEakHAEPLMT-EW4mRHy1bzAvIsb4N0RlliPxVYlqLtuhvHkmgVNgJZ1ogbSoXGScVqg4QUV1Ss5Z73tx_ckw2NzAwiR6MsqS2lfElufjeAlJQFLIMt6zxUjg_Ct5cwd-NLP0Vtj9BsEkFVcYdyNRH5OAw3Aro4-puhYzd5HP2cOwsqeTjqbhb2ohU-YuQwJ8rRBvpMqt1fSA",
+   "image_credit": "Photo : Stade Auguste-Bonal · Stade Bonal · Google Maps",
    "url": "https://www.fcsochaux.fr/",
    "page_url": null,
    "summary": "Le FC Sochaux-Montbéliard recevra le Pau FC le vendredi 5 février au stade Auguste Bonal. Les billets seront en vente sur billetterie. et à la boutique du Stade Bonal",
@@ -2075,7 +2120,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7Cd7N",
