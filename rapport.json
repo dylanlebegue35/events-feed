@@ -1,15 +1,15 @@
 {
-  "genere": "2026-12-08T21:23:06",
+  "genere": "2026-12-08T22:15:24",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
       "page_caracteres": 14752,
-      "ia_a_trouve": 37,
-      "gardes": 37,
+      "ia_a_trouve": 31,
+      "gardes": 31,
       "ecartes": 0,
       "morceaux": 3,
-      "reponses_coupees": 0,
+      "reponses_coupees": 1,
       "extrait_reponse_ia": ""
     },
     {
@@ -19,9 +19,7 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Tourisme Spa",
@@ -48,19 +46,15 @@
       "ia_a_trouve": 17,
       "gardes": 17,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41134,
+      "page_caracteres": 41133,
       "ia_a_trouve": 121,
       "gardes": 121,
       "ecartes": 0,
-      "morceaux": 4,
-      "reponses_coupees": 1,
       "extrait_reponse_ia": ""
     },
     {
@@ -70,8 +64,6 @@
       "ia_a_trouve": 4,
       "gardes": 4,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -81,8 +73,6 @@
       "ia_a_trouve": 5,
       "gardes": 5,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -92,8 +82,6 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -101,8 +89,8 @@
       "ok": true,
       "page_caracteres": 12729,
       "ia_a_trouve": 4,
-      "gardes": 2,
-      "ecartes": 2,
+      "gardes": 1,
+      "ecartes": 3,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -141,8 +129,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -161,8 +147,6 @@
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -172,8 +156,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -192,14 +174,12 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6393,
+      "page_caracteres": 6367,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
@@ -223,20 +203,14 @@
       "ia_a_trouve": 23,
       "gardes": 23,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Het Depot (Louvain)",
-      "ok": true,
-      "page_caracteres": 8864,
-      "ia_a_trouve": 14,
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://www.hetdepot.be",
       "gardes": 14,
-      "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": ""
+      "ecartes": 0
     },
     {
       "source": "Mars – Mons arts de la scène",
@@ -245,8 +219,6 @@
       "ia_a_trouve": 16,
       "gardes": 16,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -269,7 +241,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 49
+      "fusionnes": 48
     },
     {
       "source": "Fiches Facebook",
@@ -286,7 +258,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 30,
+      "pages_lues": 3,
       "pages_lues_par_ia": 25
     },
     {
@@ -302,13 +274,7 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Louvain-la-Neuve, Louvain, Bruges, Hasselt, Bruxelles"
-    },
-    {
-      "source": "Google : photos des lieux (rattrapage)",
-      "ok": true,
-      "cherches": 145,
-      "restent": 0
+      "erreur": "villes gardées du passage précédent : Mons, Verviers, Huy, Arlon, Tournai, Anvers, Louvain, Bruges"
     },
     {
       "source": "Google : notes des restos et bars",
@@ -317,8 +283,8 @@
       "lues": 0,
       "lectures_du_mois": 2000,
       "plafond": 2000,
-      "notes_publiees": 7700,
-      "retires": 119,
+      "notes_publiees": 7711,
+      "retires": 196,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -336,42 +302,42 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1684
+      "a_lire": 1698
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 51,
-      "cartes": 2659,
-      "reservations": 310
+      "sites_lus": 46,
+      "cartes": 2669,
+      "reservations": 311
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 25
+      "fusionnes": 30
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 6830,
-      "fichiers_ecrits": 44,
+      "references": 6829,
+      "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 1911,
-      "total": 1926,
-      "copiees_dans_posters": 44,
-      "grandes_versions": 74,
+      "avec_photo": 1905,
+      "total": 1920,
+      "copiees_dans_posters": 2,
+      "grandes_versions": 73,
       "photos_du_lieu": 56,
       "copies_effacees": 0,
-      "pages_relues": 13,
-      "secondes": 54
+      "pages_relues": 0,
+      "secondes": 0
     }
   ],
-  "avec_image": 1911,
-  "total": 1926,
+  "avec_image": 1905,
+  "total": 1920,
   "photos": {
     "sans_photo": 15,
     "raisons": {
@@ -485,8 +451,8 @@
         "raison": "aucune image"
       },
       {
-        "id": "web-pays-de-herve-escape-game-du-pays-de-herve-s-ance-10h30-2027-01-03",
-        "titre": "Escape Game du Pays de Herve (séance 10h30)",
+        "id": "web-pays-de-herve-escape-game-du-pays-de-herve-2027-01-03",
+        "titre": "Escape Game du Pays de Herve",
         "lieu": "Maison du Tourisme du Pays de Herve",
         "ville": "Herve",
         "source": "Pays de Herve",
@@ -503,27 +469,27 @@
     ]
   },
   "fiches": {
-    "total": 1926,
-    "photo": 1911,
-    "debut": 1705,
-    "fin": 854,
-    "prix": 445,
-    "reservation": 1162,
-    "adresse": 1850
+    "total": 1920,
+    "photo": 1905,
+    "debut": 1708,
+    "fin": 857,
+    "prix": 451,
+    "reservation": 1156,
+    "adresse": 1844
   },
-  "minutes": 19.8,
+  "minutes": 12.3,
   "durees": {
-    "Spa-Francorchamps": 8,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 460,
-    "Agendas WordPress": 2,
+    "Pages web (IA)": 171,
+    "Agendas WordPress": 1,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 25,
+    "Ticketmaster": 24,
     "Doublons": 0,
-    "Pages des billetteries": 136,
-    "Lieux": 503,
-    "Photos des événements": 54
+    "Pages des billetteries": 112,
+    "Lieux": 422,
+    "Photos des événements": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T21:23:06",
+  "generated": "2026-12-08T22:15:24",
   "events": [
     {
       "id": "web-visithuy-l-invention-cach-e-2026-05-25",
@@ -459,7 +459,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d912bb29c1dbb86ecfd5.jpg",
       "page_url": "https://www.welkenraedt.be/actualites/la-patinoire-revient-du-novembre-2026-au-3-janvier-2027",
       "url": "https://www.welkenraedt.be/actualites/la-patinoire-revient-du-novembre-2026-au-3-janvier-2027",
-      "summary": "Patinoire en plein air pour les fêtes, Place des Combattants. Horaires sur le site officiel.",
+      "summary": "La patinoire de Noël de Welkenraedt revient du 27 novembre 2026 au 3 janvier 2027. La page ne précise ni le programme détaillé ni les tarifs.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -830,12 +830,13 @@
       "image": null,
       "page_url": "https://www.keerbergenschaatst.be/",
       "url": "https://www.keerbergenschaatst.be/",
-      "summary": "Patinoire en plein air pour les fêtes, Gemeenteplein. Horaires sur le site officiel.",
-      "price_from": null,
-      "free": null,
+      "summary": "Patinoire en plein air sur le gemeenteplein de Keerbergen, ouverte à tous du 5 décembre 2026 au 3 janvier 2027, avec winterbar et foodtrucks. Une séance de patinage d'une heure coûte 4,50 €, la location de patins 3 € ; des animations sont prévues certains jours.",
+      "price_from": 4.5,
+      "free": false,
       "audience": [],
       "tags": [],
-      "source": "Site officiel (8/12)"
+      "source": "Site officiel (8/12)",
+      "price_max": 4.5
     },
     {
       "id": "web-visithuy-hivernales-au-jardin-du-cur-2026-12-05",
@@ -983,32 +984,6 @@
       "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
-      "time_known": true
-    },
-    {
-      "id": "web-ancienne-belgique-bruxelles-blondshell-ttssfu-2026-12-08",
-      "title": "Blondshell + TTSSFU",
-      "category": "concert",
-      "venue": "Ancienne Belgique",
-      "city": "Bruxelles",
-      "lat": 50.8470454,
-      "lon": 4.3492674,
-      "start": "2026-12-08T20:00:00",
-      "end": "2026-12-08T22:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5b6a55bd2c9976d47939.jpg",
-      "page_url": "https://www.abconcerts.be/fr/agenda/blondshell/a10Qw00000E4RXrIAN",
-      "url": "https://www.abconcerts.be/fr/agenda/blondshell/a10Qw00000E4RXrIAN",
-      "summary": "Blondshell, le projet de Sabrina Teitelbaum, joue son rock alternatif incisif aux guitares crunchy, avec TTSSFU en première partie. Un concert à l'AB Grande salle, où défilent les morceaux de ses albums.",
-      "price_from": 16.8,
-      "free": false,
-      "audience": [
-        "young"
-      ],
-      "tags": [],
-      "source": "Ancienne Belgique (Bruxelles)",
-      "end_known": true,
-      "address": "AB Anspachlaan 110 1000 Bruxelles",
-      "price_max": 21.0,
       "time_known": true
     },
     {
@@ -1685,28 +1660,6 @@
       "classified": true,
       "time_known": true,
       "end_known": true
-    },
-    {
-      "id": "tm-Z698xZG2Z16vZyPp_O",
-      "title": "FORTUNE CHILD (usa)",
-      "category": "concert",
-      "venue": "Spirit of 66",
-      "city": "Verviers",
-      "lat": 50.59353,
-      "lon": 5.86109,
-      "start": "2026-12-08T20:00:00",
-      "end": "2026-12-08T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-90dc9d0e65d01bd45896.jpg",
-      "url": "https://www.ticketmaster.be/event/fortune-child-usa--tickets/1039956660",
-      "summary": "Fortune Child is a power trio featuring Christian Powers (from legendary Nashville band All Them Witches) on drums & vocals, Buddy Crump on guitar, and Jon Ward on bass. An incredibly strong band bursting with musical talent.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/fortune-child-usa--tickets/1039956660",
-      "address": "Place du Martyr, 16, 4800 Verviers",
-      "time_known": true
     },
     {
       "id": "tm-Z698xZG2Z16v4aONP3",
@@ -3396,18 +3349,23 @@
       "city": "Bruxelles",
       "lat": 50.8470454,
       "lon": 4.3492674,
-      "start": "2026-12-10T10:00:00",
-      "end": "2026-12-10T10:00:00",
+      "start": "2026-12-10T20:15:00",
+      "end": "2026-12-10T22:15:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9b0e15ddc00a64bbc8a0.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/channel-zero/a10Qw000003bNiLIAU",
       "url": "https://www.abconcerts.be/fr/agenda/channel-zero/a10Qw000003bNiLIAU",
-      "summary": "The End of an Era!",
-      "price_from": null,
-      "free": null,
-      "audience": [],
+      "summary": "Concert de Channel Zero, dans le cadre de la tournée « The End of an Era! », en Grande salle de l'AB. Le public y est debout, avec un nombre limité de places assises, et le groupe s'adresse aux fans de Machine Head, Pantera, Sepultura ou Lamb of God.",
+      "price_from": 31.2,
+      "free": false,
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Bruxelles"
+      "end_known": true,
+      "address": "AB Anspachlaan 110 1000 Bruxelles",
+      "price_max": 40.0,
+      "time_known": true
     },
     {
       "id": "web-ancienne-belgique-bruxelles-brux-2026-12-10",
@@ -5481,7 +5439,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6e63f0aa9c7438d8f617.jpg",
       "page_url": null,
       "url": "https://shop.paylogic.com/e6ac28615e3c4541a8d72b90d5f62ad9",
-      "summary": "Concert de Mentissa + Tarik à OM, derniers tickets disponibles.",
+      "summary": "Concert de Mentissa + Tarik à OM le 11 décembre 2026 (derniers tickets).",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -5589,18 +5547,25 @@
       "city": "Bruxelles",
       "lat": 50.8470454,
       "lon": 4.3492674,
-      "start": "2026-12-11T10:00:00",
-      "end": "2026-12-11T10:00:00",
+      "start": "2026-12-11T20:15:00",
+      "end": "2026-12-11T22:15:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9b0e15ddc00a64bbc8a0.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/channel-zero/a10Qw000003bNiMIAU",
       "url": "https://www.abconcerts.be/fr/agenda/channel-zero/a10Qw000003bNiMIAU",
-      "summary": "The End of an Era!",
-      "price_from": null,
-      "free": null,
-      "audience": [],
+      "summary": "Channel Zero, fleuron du metal belge, donne son concert d'adieu à l'AB Grande salle, où le groupe a commencé. Le set est mené par le chanteur Franky De Smet-Van Damme, avec ses morceaux les plus marquants.",
+      "price_from": 7.8,
+      "free": false,
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Bruxelles"
+      "end_known": true,
+      "address": "AB Anspachlaan 110 1000 Bruxelles",
+      "price_max": 40.0,
+      "price_presale": 39.0,
+      "price_door": 40.0,
+      "time_known": true
     },
     {
       "id": "web-trix-anvers-a-tribute-to-the-kids-releaseshow-2026-12-11",
@@ -9229,18 +9194,23 @@
       "city": "Bruxelles",
       "lat": 50.8470454,
       "lon": 4.3492674,
-      "start": "2026-12-12T10:00:00",
-      "end": "2026-12-12T10:00:00",
+      "start": "2026-12-12T20:15:00",
+      "end": "2026-12-12T22:15:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9b0e15ddc00a64bbc8a0.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/channel-zero/a10Qw000003bNiNIAU",
       "url": "https://www.abconcerts.be/fr/agenda/channel-zero/a10Qw000003bNiNIAU",
-      "summary": "The End of an Era!",
-      "price_from": null,
-      "free": null,
-      "audience": [],
+      "summary": "Channel Zero joue son concert d'adieu à l'AB Grande salle, après plus de trente ans de metal belge. Le groupe, emmené par Franky De Smet-Van Damme, parcourt ses albums, de Unsafe à Feed 'em With A Brick.",
+      "price_from": 31.2,
+      "free": false,
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Bruxelles"
+      "end_known": true,
+      "address": "AB Anspachlaan 110 1000 Bruxelles",
+      "price_max": 40.0,
+      "time_known": true
     },
     {
       "id": "web-ancienne-belgique-bruxelles-deux-chevaux-2026-12-12",
@@ -12301,13 +12271,40 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1cace79ec77c54ac9c1e.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/sunday-morning-concert-catharina-evens/a10Qw00000Iiw17IAB",
       "url": "https://www.abconcerts.be/fr/agenda/sunday-morning-concert-catharina-evens/a10Qw00000Iiw17IAB",
-      "summary": "Un mélange envoûtant de classique contemporain et d'électronique",
-      "price_from": null,
-      "free": null,
+      "summary": "La pianiste belge Catharina Evens propose un concert expérimental mêlant piano acoustique, électronique et improvisation. Elle amplifie et manipule en direct les sons de son piano pour créer un univers sonore singulier, fait de textures granulaires et de fragments narratifs.",
+      "price_from": 8.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Steenstraat 11 1000 Brussel"
+      "address": "AB Steenstraat 11 1000 Brussel",
+      "price_max": 10.0
+    },
+    {
+      "id": "web-ancienne-belgique-bruxelles-accept-dynazty-enforcer-2026-12-13",
+      "title": "Accept + Dynazty, Enforcer",
+      "category": "concert",
+      "venue": "Ancienne Belgique",
+      "city": "Bruxelles",
+      "lat": 50.8470454,
+      "lon": 4.3492674,
+      "start": "2026-12-13T18:50:00",
+      "end": "2026-12-13T22:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ce32b586368bb2117c2a.jpg",
+      "page_url": "https://www.abconcerts.be/fr/agenda/accept/a10Qw00000Acyv8IAB",
+      "url": "https://www.abconcerts.be/fr/agenda/accept/a10Qw00000Acyv8IAB",
+      "summary": "Le groupe de heavy metal allemand Accept fête ses 50 ans à l'AB Grande salle lors de sa 50th Anniversary Tour 2026, avec les premières parties Dynazty et Enforcer. Le concert présente le heavy metal de la formation, qui a marqué l'histoire avec des albums comme « Breaker » ou « Metal Heart ».",
+      "price_from": 39.2,
+      "free": false,
+      "audience": [
+        "young"
+      ],
+      "tags": [],
+      "source": "Ancienne Belgique (Bruxelles)",
+      "end_known": true,
+      "address": "AB Anspachlaan 110 1000 Brussel",
+      "price_max": 49.0,
+      "time_known": true
     },
     {
       "id": "web-mars-mons-arts-de-la-sc-ne-here-and-now-2026-12-13",
@@ -16301,12 +16298,10 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d10a6deda23fae4c9fca.jpg",
       "page_url": null,
       "url": "https://shop.paylogic.com/ead758da39554f3fb7e92fca14d3f5c4/",
-      "summary": "Concert de BEN plg à OM, annoncé sur l'agenda de Reflektor.",
+      "summary": "Concert de BEN plg à OM le 17 décembre 2026.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/ead758da39554f3fb7e92fca14d3f5c4/"
@@ -17703,14 +17698,14 @@
       "end": "2026-12-18T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-575cda63e6d8730a2ee0.jpg",
       "page_url": "https://reflektor.be/concert/the-jazz-room-un-hommage-a-frank-sinatra-et-a-louis-armstrong-12-2026/",
-      "url": "https://feverup.com/m/650639",
+      "url": "https://feverup.com/m/650639?srsltid=AfmBOopFNWbf75ZR_zcQxaoJ4WyCG2vMSVWrYadWhqoW9f-i3SKHlZ0H",
       "summary": "Hommage musical à Frank Sinatra et Louis Armstrong : un groupe réinterprète leurs chansons emblématiques (Fly Me to the Moon, My Way, What a Wonderful World, When You're Smiling) dans un cadre intimiste au Reflektor à Liège. Le concert dure 1h et est réservé aux 18 ans et plus.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://feverup.com/m/650639"
+      "tickets": "https://feverup.com/m/650639?srsltid=AfmBOopFNWbf75ZR_zcQxaoJ4WyCG2vMSVWrYadWhqoW9f-i3SKHlZ0H"
     },
     {
       "id": "web-ville-de-huy-duo-mv-ceol-concert-la-bougie-maison-du-p-re-no-l-2026-12-18",
@@ -20248,15 +20243,17 @@
       "end": "2026-12-19T16:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a9b5bfad8505a0d02420.jpg",
       "page_url": "https://reflektor.be/concert/cookie-festival/",
-      "url": "https://www.livecafe.be/billetterie/cookie-collectif",
+      "url": "https://www.livecafe.be/billetterie/cookie-collectif?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=IwY2xjawVG-B1leHRuA2FlbQIxMABwZG9mAWJyaWQRMWNDVTNWZTJwajd3TDRCVDhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEemeG1mmRUc5KVTw84Xppq0htijKTDX3pvMlu1ir0jrSTjRuUP3-ZxBI_XjmE_aem_V0hjqwWZysIzCUfokW5kpw",
       "summary": "Le Cookie Festival revient le 19 décembre 2026 au Reflektor à Liège pour une édition axée sur le partage, la culture hip-hop et la convivialité. Au programme : stands, concerts et DJs de 16h à 1h30.",
       "price_from": 10.0,
       "free": false,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
       "time_known": true,
-      "tickets": "https://www.livecafe.be/billetterie/cookie-collectif"
+      "tickets": "https://www.livecafe.be/billetterie/cookie-collectif?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=IwY2xjawVG-B1leHRuA2FlbQIxMABwZG9mAWJyaWQRMWNDVTNWZTJwajd3TDRCVDhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEemeG1mmRUc5KVTw84Xppq0htijKTDX3pvMlu1ir0jrSTjRuUP3-ZxBI_XjmE_aem_V0hjqwWZysIzCUfokW5kpw"
     },
     {
       "id": "web-les-grignoux-cin-ma-li-ge-carmen-l-oiseau-rebelle-avant-premi-re-2026-12-19",
@@ -26113,7 +26110,9 @@
       "summary": "Soirée du Nouvel An au Reflektor, organisée avec Mopao, de 23h à 6h : une nuit de fête aux sonorités afro, latino, caribéennes et brésiliennes, mêlant R&B, hip-hop, house et eurodance. Au programme : Cozy, Tari, Tala, Mopao, Major Mathilde, Riisloo et Labok.",
       "price_from": 12.0,
       "free": false,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [
         "soirée"
       ],
@@ -26155,14 +26154,14 @@
       "city": "Bruxelles",
       "lat": 50.8353591,
       "lon": 4.3447628,
-      "start": "2026-12-31T10:00:00",
-      "end": "2026-12-31T10:00:00",
+      "start": "2026-12-31T23:00:00",
+      "end": "2027-01-01T07:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-19aa7fc5b0fed3145f12.jpg",
       "page_url": "https://www.fuse.be/events/fuse-presents-nye-w-len-faki-steffi",
       "url": "https://tickets.fuse.be/daafaa1a23ce4acb9c11a6e2b291ecb9",
-      "summary": "Soirée du Nouvel An en Room 01 avec Len Faki, Steffi, Altinbas, Marie-Julie, Motion, DC Salas et Innershades.",
-      "price_from": null,
-      "free": null,
+      "summary": "Soirée du Nouvel An au Fuse Brussels (Room 01) avec Len Faki, Steffi, Altinbas, Marie-Julie, Motion, DC Salas et Innershades, de 23h00 à 07h00. Billets à 25 € en prévente et 30 € à l'entrée (portes).",
+      "price_from": 25.0,
+      "free": false,
       "audience": [
         "young"
       ],
@@ -26170,6 +26169,11 @@
         "soirée"
       ],
       "source": "Fuse (Bruxelles)",
+      "end_known": true,
+      "price_max": 30.0,
+      "price_presale": 25.0,
+      "price_door": 30.0,
+      "time_known": true,
       "tickets": "https://tickets.fuse.be/daafaa1a23ce4acb9c11a6e2b291ecb9"
     },
     {
@@ -27220,8 +27224,8 @@
       "time_known": true
     },
     {
-      "id": "web-pays-de-herve-escape-game-du-pays-de-herve-s-ance-10h30-2027-01-03",
-      "title": "Escape Game du Pays de Herve (séance 10h30)",
+      "id": "web-pays-de-herve-escape-game-du-pays-de-herve-2027-01-03",
+      "title": "Escape Game du Pays de Herve",
       "category": "family",
       "venue": "Maison du Tourisme du Pays de Herve",
       "city": "Herve",
@@ -27232,16 +27236,13 @@
       "image": null,
       "page_url": null,
       "url": "https://www.paysdeherve.be",
-      "summary": "Escape game de 90 minutes dès 10 ans, en équipes de 4 à 6 personnes, avec visite d'Herviscope incluse. Inscription obligatoire.",
+      "summary": "Escape game de 90 minutes par équipes de 4 à 6 personnes, dès 10 ans, deux séances (10h30 et 14h). Inscription obligatoire.",
       "price_from": 6,
       "free": false,
       "audience": [
         "family"
       ],
-      "tags": [
-        "entre potes",
-        "découverte"
-      ],
+      "tags": [],
       "source": "Pays de Herve"
     },
     {
@@ -28228,14 +28229,14 @@
       "end": "2027-01-09T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-575cda63e6d8730a2ee0.jpg",
       "page_url": "https://reflektor.be/concert/the-jazz-room-un-voyage-au-coeur-de-la-nouvelle-orleans/",
-      "url": "https://feverup.com/m/563650",
+      "url": "https://feverup.com/m/563650?srsltid=AY6E963ewOn0US3nIzRElyGhTsVDY0N4E-mynWRT6cEOl7J8g-H4s3kJ",
       "summary": "Spectacle de jazz en direct au Reflektor à Liège, avec musiciens et chanteurs, mêlant tubes classiques et improvisations spontanées. Le public voyage vers La Nouvelle-Orléans, berceau du jazz, pendant environ une heure, dans un bar d'ambiance des années 1920.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://feverup.com/m/563650"
+      "tickets": "https://feverup.com/m/563650?srsltid=AY6E963ewOn0US3nIzRElyGhTsVDY0N4E-mynWRT6cEOl7J8g-H4s3kJ"
     },
     {
       "id": "fbx-1022273754259231",
@@ -35462,13 +35463,14 @@
       "end": "2027-02-18T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d70e416186f72ffbc930.jpg",
       "page_url": "https://reflektor.be/concert/sam-bettens/",
-      "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fshop.paylogic.com%2F339752fbb7534d6ab2858c66698909c5&data=05%7C02%7Clea%402stations.be%7Cec1362e245624d8af73408dec0771c14%7Cfac9bd292709468684f679246922c969%7C0%7C0%7C639159814971118814%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=cSMAtEL%2FiMcMW9Gg30zPw%2F08Jjd0hlBbLl9zty3Eaig%3D&reserved=0",
+      "url": "https://shop.paylogic.com/339752fbb7534d6ab2858c66698909c5",
       "summary": "Sam Bettens, artiste multi-platine et membre de K's Choice, se produit au Reflektor le 18 février 2027 pour présenter son nouvel album country-Americana, enregistré à Nashville avec Tom Bukovac. Les billets sont en vente en ligne.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Reflektor (Liège)"
+      "source": "Reflektor (Liège)",
+      "tickets": "https://shop.paylogic.com/339752fbb7534d6ab2858c66698909c5"
     },
     {
       "id": "tm-Z698xZG2Z1A3rZZa",
@@ -39960,27 +39962,6 @@
       "time_known": true
     },
     {
-      "id": "web-reflektor-li-ge-gail-ann-dorsey-2027-04-19",
-      "title": "Gail Ann Dorsey",
-      "category": "concert",
-      "venue": "OM",
-      "city": "Liège",
-      "lat": 50.6073612,
-      "lon": 5.5364634,
-      "start": "2027-04-19T10:00:00",
-      "end": "2027-04-19T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-23b278a1c72fbbe66544.jpg",
-      "page_url": "https://reflektor.be/concert/gail-ann-dorsey/",
-      "url": "https://shop.paylogic.com/66d50d2e3d264745be97cdeed49826d0",
-      "summary": "Gail Ann Dorsey, chanteuse et bassiste ayant accompagné David Bowie de 1995 à 2004, y interprète le répertoire de Bowie dans Blackstar Symphony, aux côtés d'un orchestre de 65 musiciens. Le concert a été déplacé du Reflektor à l'OM.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/66d50d2e3d264745be97cdeed49826d0"
-    },
-    {
       "id": "tm-Z698xZG2Z16v4e0svv",
       "title": "La Couleur des Souvenirs",
       "category": "theatre",
@@ -40196,27 +40177,6 @@
       "tickets": "https://www.ticketmaster.be/event/de-draaischijf-tickets/795252719",
       "address": "Graaf van Vlaanderenplein 5, 9000 Ghent",
       "time_known": true
-    },
-    {
-      "id": "web-reflektor-li-ge-bilal-hassani-2027-04-24",
-      "title": "Bilal Hassani",
-      "category": "concert",
-      "venue": "Reflektor",
-      "city": "Liège",
-      "lat": 50.6432641,
-      "lon": 5.5679468,
-      "start": "2027-04-24T10:00:00",
-      "end": "2027-04-24T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-44e7114b7313af26e2bf.jpg",
-      "page_url": "https://reflektor.be/concert/bilal-hassani/",
-      "url": "https://shop.paylogic.com/23aab40727664cd9a172d19b64de7350/",
-      "summary": "Bilal Hassani présente son nouvel album « Bonsoir Paris », une pop dansante mêlant house des années 90 et électro, au Reflektor le 24 avril 2027. Le concert promet une soirée festive autour de la fête, de la nuit et de la liberté d'être soi.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/23aab40727664cd9a172d19b64de7350/"
     },
     {
       "id": "tm-Z698xZG2Z1k3vP9oN",
@@ -40502,27 +40462,6 @@
       "time_known": true
     },
     {
-      "id": "web-reflektor-li-ge-birdpen-2027-05-05",
-      "title": "BirdPen",
-      "category": "concert",
-      "venue": "Reflektor",
-      "city": "Liège",
-      "lat": 50.6432641,
-      "lon": 5.5679468,
-      "start": "2027-05-05T10:00:00",
-      "end": "2027-05-05T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c1bbbcd3265a229ca94e.jpg",
-      "page_url": "https://reflektor.be/concert/birdpen/",
-      "url": "https://shop.paylogic.com/9e104cc2df4746b489345ed3aa37a06b",
-      "summary": "Concert de rock psychédélique du groupe BirdPen, avec des rythmes krautrock, des basses marquées et des guitares psychédéliques. Le groupe revient avec Think Of Nice Things, son septième album, attendu au printemps 2027.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/9e104cc2df4746b489345ed3aa37a06b"
-    },
-    {
       "id": "tm-Z698xZG2Z16v8NeKZ_",
       "title": "Le Lac des cygnes - Ballet et orchestre",
       "category": "theatre",
@@ -40584,14 +40523,14 @@
       "end": "2027-05-06T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6d051ffbf3f4ca0ad6df.jpg",
       "page_url": "https://reflektor.be/concert/the-wildwoods/",
-      "url": "https://shop.paylogic.com/52e8942f69e9483ebaacc9bc1d0df0ad",
-      "summary": "Concert de The Wildwoods au Regina Club le 6 mai 2027.",
+      "url": "https://shop.paylogic.com/63cfcc413b7d40b2b48494d4ee5ee22b/",
+      "summary": "Le trio américain The Wildwoods, originaire de Lincoln (Nebraska), joue du folk et de l'americana à sensibilité indie, dans l'esprit de Nickel Creek et Gillian Welch, autour de son album Dear Meadowlark (2025). Le concert a lieu au Regina Club.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/52e8942f69e9483ebaacc9bc1d0df0ad"
+      "tickets": "https://shop.paylogic.com/63cfcc413b7d40b2b48494d4ee5ee22b/"
     },
     {
       "id": "fb-2085225445538525",
@@ -40696,14 +40635,14 @@
       "end": "2027-05-08T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f0e2665fe704ff5fb9b2.jpg",
       "page_url": "https://reflektor.be/concert/sunn-o/",
-      "url": "https://shop.paylogic.com/63cfcc413b7d40b2b48494d4ee5ee22b/",
+      "url": "https://my.weezevent.com/pleymo",
       "summary": "Concert de SUNN O))) le 8 mai 2027 à l'OM. Deux expériences VIP sont proposées en plus des billets standard : accès aux 20 dernières minutes des balances, avec accès prioritaire ou poster dédicacé, pass laminé et tote bag selon la formule.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/63cfcc413b7d40b2b48494d4ee5ee22b/"
+      "tickets": "https://my.weezevent.com/pleymo"
     },
     {
       "id": "tm-Z698xZG2Z1kqt8Jq_",
@@ -40817,27 +40756,6 @@
       "address": "Route du Circuit, 55, 4970 Francorchamps"
     },
     {
-      "id": "web-reflektor-li-ge-feldup-the-showerheads-2027-05-13",
-      "title": "Feldup & The Showerheads",
-      "category": "concert",
-      "venue": "Reflektor",
-      "city": "Liège",
-      "lat": 50.6432641,
-      "lon": 5.5679468,
-      "start": "2027-05-13T10:00:00",
-      "end": "2027-05-13T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-897cbd7e81dc5aa80d1c.jpg",
-      "page_url": "https://reflektor.be/concert/feldup-the-showerheads/",
-      "url": "https://shop.paylogic.com/882e7700ceea44eba0878628fd45d5ee",
-      "summary": "Concert de rock alternatif de Feldup accompagné de son groupe The Showerheads, pour présenter l'album « Towards Happiness » (septembre 2026), premier album enregistré en groupe. Le set mêle guitares abrasives et mélodies plus apaisées autour des épreuves personnelles du musicien.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/882e7700ceea44eba0878628fd45d5ee"
-    },
-    {
       "id": "local-marni-4266-20270513-2000",
       "title": "Manicomio",
       "category": "theatre",
@@ -40900,27 +40818,6 @@
       "source": "Ticketmaster",
       "tickets": "https://www.ticketmaster.be/event/2027-totalenergies-6h-of-spa-%7C-friday-pitwalk--autograph-session-tickets/1161066011",
       "address": "Route du Circuit, 55, 4970 Francorchamps"
-    },
-    {
-      "id": "web-reflektor-li-ge-melissa-2027-05-14",
-      "title": "Melissa",
-      "category": "concert",
-      "venue": "Reflektor",
-      "city": "Liège",
-      "lat": 50.6432641,
-      "lon": 5.5679468,
-      "start": "2027-05-14T10:00:00",
-      "end": "2027-05-14T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-da175899ba0f6e38f129.jpg",
-      "page_url": "https://reflektor.be/concert/melissa/",
-      "url": "https://shop.paylogic.com/ddd236c905a444638e776f1f14fb4d8c",
-      "summary": "Melissa présente une pop vibrante, entre énergie électrique et sensibilité douce, inspirée du design et de la tendance Y2K. Le concert de cette tournée mêle émotion pure et énergie fulgurante, autour de son premier EP « Tout va bien (jcrois) ».",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/ddd236c905a444638e776f1f14fb4d8c"
     },
     {
       "id": "local-marni-4266-20270514-2000",
@@ -41051,6 +40948,28 @@
       "source": "Ticketmaster",
       "tickets": "https://www.ticketmaster.be/event/2027-totalenergies-6h-of-spa-%7C-saturday-tickets/1530222412",
       "address": "Route du Circuit, 55, 4970 Francorchamps"
+    },
+    {
+      "id": "tm-Z698xZG2Z16vu-8f0A",
+      "title": "Ryan McGARVEY (usa)",
+      "category": "concert",
+      "venue": "Spirit of 66",
+      "city": "Verviers",
+      "lat": 50.59353,
+      "lon": 5.86109,
+      "start": "2027-05-18T20:00:00",
+      "end": "2027-05-18T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-88445d7f0422c41dc17b.jpg",
+      "url": "https://www.ticketmaster.be/event/ryan-mcgarvey-usa--tickets/1361414905",
+      "summary": "",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/ryan-mcgarvey-usa--tickets/1361414905",
+      "address": "Place du Martyr, 16, 4800 Verviers",
+      "time_known": true
     },
     {
       "id": "tm-Z698xZG2Z16vA9Zy4d",
@@ -42089,27 +42008,6 @@
       "address": "Avenue d'Ecolys, 5000 Namur"
     },
     {
-      "id": "web-reflektor-li-ge-the-mission-2027-09-24",
-      "title": "The Mission",
-      "category": "concert",
-      "venue": "Reflektor",
-      "city": "Liège",
-      "lat": 50.6432641,
-      "lon": 5.5679468,
-      "start": "2027-09-24T10:00:00",
-      "end": "2027-09-24T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-92097dccaccef566aa88.jpg",
-      "page_url": "https://reflektor.be/concert/the-mission/",
-      "url": "https://shop.paylogic.com/96bb79d9b0974510a9d7bf25d0010bc0/",
-      "summary": "Concert du groupe de rock britannique The Mission, formé en 1985 et auteur de titres comme « Wasteland » et « Tower of Strength ». Reformé en 2011, le groupe a vendu plus de cinq millions d’albums dans le monde.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/96bb79d9b0974510a9d7bf25d0010bc0/"
-    },
-    {
       "id": "web-le-forum-li-ge-bernard-lavilliers-tour-2027-2027-10-02",
       "title": "Bernard Lavilliers Tour 2027",
       "category": "concert",
@@ -42393,20 +42291,18 @@
       "city": "Liège",
       "lat": 50.6073612,
       "lon": 5.5364634,
-      "start": "2027-11-14T20:00:00",
-      "end": "2027-11-14T22:30:00",
+      "start": "2027-11-14T10:00:00",
+      "end": "2027-11-14T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8e3e20ba6e594856ca0d.jpg",
       "page_url": "https://reflektor.be/concert/pleymo/",
-      "url": "https://my.weezevent.com/pleymo",
-      "summary": "Pleymo est un groupe français de nu metal formé en 1997, connu pour son énergie brute et ses influences mêlant rock, métal et hip-hop. 250 000 albums vendus dans le monde entier, des nominations aux Victoires de la Musique et aux MTV Music Awards ont fait de Pleymo un groupe majeur sur la scène rock",
+      "url": "https://shop.paylogic.com/3a6937ce153b4d91bd98dd9419eb8ed1",
+      "summary": "Concert du groupe français de nu metal Pleymo, formé en 1997, qui mêle rock, metal et hip-hop. Le groupe est réputé pour ses concerts explosifs et son lien direct avec le public.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "end_known": true,
-      "time_known": true,
-      "tickets": "https://my.weezevent.com/pleymo"
+      "tickets": "https://shop.paylogic.com/3a6937ce153b4d91bd98dd9419eb8ed1"
     },
     {
       "id": "tm-Z698xZG2Z16eZJ8SQo",
@@ -42907,12 +42803,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-55b5e6eef426fb844fc6.jpg",
       "page_url": "https://www.leforum.be/spectacle_202802052000.html",
       "url": "https://www.leforum.be/spectacle_202802052000.html",
-      "summary": "Spectacle « Piaf ! Le spectacle », présenté par Directo Prod et Gil Marsalla.",
+      "summary": "Spectacle musical en hommage à Édith Piaf, avec Nathalie Lermitte dans le rôle de la chanteuse, mêlant musique live, images d'archives inédites et technologies scéniques. Mis en scène et produit par Gil Marsalla et Directo Prod, il retrace l'amour de Piaf pour son public.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     },
     {
       "id": "tm-Z698xZG2Z1k0E_abp",
@@ -42949,12 +42846,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d8697bf2045de8a033f9.png",
       "page_url": "https://www.leforum.be/spectacle_202802102000.html",
       "url": "https://www.leforum.be/spectacle_202802102000.html",
-      "summary": "Spectacle de Thomas Angelvy « Être ici », présenté par FKP Scorpio.",
+      "summary": "Thomas Angelvy interroge ses contradictions et la question de trouver sa place, entre réflexion et autodérision. Il improvise aussi avec le public, en rebondissant sur les réactions des spectateurs.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     },
     {
       "id": "web-le-forum-li-ge-le-festival-mondial-de-la-magie-2028-02-26",
@@ -42969,12 +42867,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c9782e75d5ac85eb3d9b.jpg",
       "page_url": "https://www.leforum.be/spectacle_202802261500.html",
       "url": "https://www.leforum.be/spectacle_202802261500.html",
-      "summary": "Séance de l'après-midi du Festival mondial de la magie, présentée par Magic World Diffusion.",
+      "summary": "Le Festival mondial de la magie présente un spectacle sans entracte d'environ 1h50 réunissant plusieurs magiciens : grandes illusions, magie comique, mentalisme, magie digitale, manipulation de cartes et magie des lumières. Des écrans géants sont installés de chaque côté de la scène, et le spectacle",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     },
     {
       "id": "fb-1869657027332218",
@@ -43014,12 +42913,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-157f6a68aee13d415ef5.png",
       "page_url": "https://www.leforum.be/spectacle_202803232000.html",
       "url": "https://www.leforum.be/spectacle_202803232000.html",
-      "summary": "Spectacle « 50 ans de comédies musicales » présenté par Voices Harmony.",
+      "summary": "Les plus belles voix françaises, accompagnées du chœur Voices Harmony, interprètent les grands succès des comédies musicales, du Roi Lion aux Misérables en passant par Starmania. Un spectacle à vivre et à chanter ensemble, qui célèbre 50 ans de comédies musicales.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     },
     {
       "id": "web-le-forum-li-ge-c-est-d-cid-je-deviens-une-connasse-2028-03-24",
@@ -43034,12 +42934,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-cb43c57f7ff9e4cf80a0.jpg",
       "page_url": "https://www.leforum.be/spectacle_202803242000.html",
       "url": "https://www.leforum.be/spectacle_202803242000.html",
-      "summary": "Spectacle « C'est décidé je deviens une connasse », présenté par Cœur de Scène Productions.",
+      "summary": "Dolorès, coincée et timide, décide de devenir une femme imbuvable avec l'aide de son ami Alex pour attirer l'attention des hommes. Le spectacle s'adresse aussi aux femmes qui veulent apprendre à mettre un homme dans leur poche.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     },
     {
       "id": "web-le-forum-li-ge-le-d-ner-de-cons-2028-03-31",
@@ -43054,12 +42955,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-abb46e993b969426dbca.png",
       "page_url": "https://www.leforum.be/spectacle_202803312000.html",
       "url": "https://www.leforum.be/spectacle_202803312000.html",
-      "summary": "Spectacle « Le Dîner de cons », présenté par Kiss Kiss Prod en accord avec Les Grands Théâtres.",
+      "summary": "Pierre Brochant organise chaque mercredi un dîner où chaque invité amène un « con », le plus distingué gagnant. Ce soir, il invite François Pignon, comptable passionné de modèles réduits en allumettes, porteur de guigne qui déclenche des catastrophes.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     },
     {
       "id": "web-le-forum-li-ge-pietragalla-barbara-2028-04-01",
@@ -43074,12 +42976,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2824cbbf14badb71397d.jpg",
       "page_url": "https://www.leforum.be/spectacle_202804012000.html",
       "url": "https://www.leforum.be/spectacle_202804012000.html",
-      "summary": "Spectacle de danse de Barbara Pietragalla, présenté par Le Théâtre du Corps Pietragalla-Derouault.",
+      "summary": "Marie-Claude Pietragalla, danseuse et chorégraphe, incarne la chanteuse Barbara à travers la danse, sur les musiques et chansons de l'artiste. Le spectacle restitue la poésie et la mélancolie de son univers, à travers mouvements, gestes et expressions.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     },
     {
       "id": "web-le-forum-li-ge-this-is-tina-turner-2028-04-08",
@@ -43094,12 +42997,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-dc5a255da59ab2dc9eca.jpg",
       "page_url": "https://www.leforum.be/spectacle_202804082000.html",
       "url": "https://www.leforum.be/spectacle_202804082000.html",
-      "summary": "Spectacle « This is Tina Turner », présenté par Show-Time.be.",
+      "summary": "Spectacle hommage à Tina Turner, interprété par la chanteuse Maureen Alberg et ses deux choristes. Le show retrace les plus grands classiques de la « Reine du Rock ’n Roll » dans une ambiance nostalgique.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     },
     {
       "id": "web-le-forum-li-ge-yann-guillarme-dans-libre-2028-04-15",
@@ -43114,12 +43018,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-dccfdb21938d75a9f4ce.jpg",
       "page_url": "https://www.leforum.be/spectacle_202804152000.html",
       "url": "https://www.leforum.be/spectacle_202804152000.html",
-      "summary": "Spectacle de Yann Guillarme « Libre ! », présenté par Kiss Kiss Prod en accord avec Borderline Production.",
+      "summary": "Yann Guillarme présente « Libre ! », un spectacle où il partage ses pensées, ses paradoxes et sa vision de la liberté avec humour. Le public est invité à venir rire, déconner et profiter de la vie au Forum de Liège.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     },
     {
       "id": "web-le-forum-li-ge-rodrigue-2028-04-22",
@@ -43134,12 +43039,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0d78a21aed69b01f5de5.png",
       "page_url": "https://www.leforum.be/spectacle_202804222000.html",
       "url": "https://www.leforum.be/spectacle_202804222000.html",
-      "summary": "Spectacle de Rodrigue présenté par Kiss Kiss Prod en accord avec Juicy Production et Hijo del Tigre.",
+      "summary": "Rodrigue présente un spectacle d'humour où il observe avec dérision le travail, le stress, les hiérarchies et les petites absurdités du quotidien. Il aborde aussi les grands bouleversements de notre époque avec un humour léger.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     },
     {
       "id": "web-le-forum-li-ge-covertramp-hommage-supertramp-2028-06-09",
@@ -43154,12 +43060,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3634038e17d9f26bc64a.jpg",
       "page_url": "https://www.leforum.be/spectacle_202806092000.html",
       "url": "https://www.leforum.be/spectacle_202806092000.html",
-      "summary": "Hommage à Supertramp « Covertramp », présenté par Tours Arts Productions.",
+      "summary": "Hommage à Supertramp par le groupe Covertramp, avec deux heures de concert 100 % live par six musiciens multi-instrumentistes et le chanteur Philippe Tailleferd. Au programme : des titres rares et les tubes comme School, Dreamer, Goodbye Stranger et Breakfast in America.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     },
     {
       "id": "web-le-forum-li-ge-nora-hamzawi-nouveau-spectacle-2028-12-08",
@@ -43174,12 +43081,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d928447d9b54d6c23d37.jpg",
       "page_url": "https://www.leforum.be/spectacle_202812082000.html",
       "url": "https://www.leforum.be/spectacle_202812082000.html",
-      "summary": "Nouveau spectacle de Nora Hamzawi, présenté par OD Live en accord avec Dark Smile.",
+      "summary": "Après trois spectacles et plus de 500 000 spectateurs, la stand-uppeuse française Nora Hamzawi présente son quatrième spectacle. Sincère et hilarante, elle transforme ses obsessions intimes en sujets universels, dans un show vivant, humain et joyeux.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     },
     {
       "id": "web-le-forum-li-ge-zeppelin-s-resurrection-letz-zep-2028-12-16",
@@ -43194,12 +43102,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-06d4602cee4fa2f655e5.png",
       "page_url": "https://www.leforum.be/spectacle_202812162000.html",
       "url": "https://www.leforum.be/spectacle_202812162000.html",
-      "summary": "Hommage à Led Zeppelin « Zeppelin's Resurrection - Letz-Zep », présenté par Etoile Productions et Kultopolis.",
+      "summary": "Le tribute band LETZ ZEP, actif depuis près de deux décennies, reprend les grands succès de Led Zeppelin comme Stairway to Heaven, Whole Lotta Love ou Kashmir. Au programme : du rock de haut niveau joué par des musiciens expérimentés.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Forum (Liège)"
+      "source": "Le Forum (Liège)",
+      "time_known": true
     }
   ]
 }
