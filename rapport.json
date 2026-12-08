@@ -1,15 +1,15 @@
 {
-  "genere": "2026-12-08T22:15:24",
+  "genere": "2026-12-08T23:23:50",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
       "page_caracteres": 14752,
-      "ia_a_trouve": 31,
-      "gardes": 31,
+      "ia_a_trouve": 37,
+      "gardes": 37,
       "ecartes": 0,
       "morceaux": 3,
-      "reponses_coupees": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -41,17 +41,15 @@
     },
     {
       "source": "Les Grignoux – cinéma (Liège)",
-      "ok": true,
-      "page_caracteres": 46359,
-      "ia_a_trouve": 17,
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 7 pour https://www.grignoux.be",
       "gardes": 17,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "ecartes": 0
     },
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41133,
+      "page_caracteres": 41132,
       "ia_a_trouve": 121,
       "gardes": 121,
       "ecartes": 0,
@@ -88,9 +86,9 @@
       "source": "Pays de Herve",
       "ok": true,
       "page_caracteres": 12729,
-      "ia_a_trouve": 4,
+      "ia_a_trouve": 1,
       "gardes": 1,
-      "ecartes": 3,
+      "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -179,7 +177,7 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6367,
+      "page_caracteres": 6379,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
@@ -207,10 +205,14 @@
     },
     {
       "source": "Het Depot (Louvain)",
-      "ok": false,
-      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://www.hetdepot.be",
+      "ok": true,
+      "page_caracteres": 8788,
+      "ia_a_trouve": 14,
       "gardes": 14,
-      "ecartes": 0
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Mars – Mons arts de la scène",
@@ -241,7 +243,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 48
+      "fusionnes": 49
     },
     {
       "source": "Fiches Facebook",
@@ -258,7 +260,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 3,
+      "pages_lues": 2,
       "pages_lues_par_ia": 25
     },
     {
@@ -274,7 +276,19 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Mons, Verviers, Huy, Arlon, Tournai, Anvers, Louvain, Bruges"
+      "erreur": "villes gardées du passage précédent : Charleroi, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers, Gand, Louvain, Bruges, Namur, Mons"
+    },
+    {
+      "source": "Google : photos des lieux (gratuit)",
+      "ok": true,
+      "erreur": null,
+      "a_relire": 0,
+      "jamais_cherches": 18,
+      "a_rechercher": 0,
+      "cherches": 18,
+      "trouvees": 4,
+      "appels_gratuits": 33,
+      "restent": 0
     },
     {
       "source": "Google : notes des restos et bars",
@@ -283,8 +297,8 @@
       "lues": 0,
       "lectures_du_mois": 2000,
       "plafond": 2000,
-      "notes_publiees": 7711,
-      "retires": 196,
+      "notes_publiees": 7692,
+      "retires": 169,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -302,42 +316,57 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1698
+      "a_lire": 1697
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 46,
-      "cartes": 2669,
+      "cartes": 2664,
       "reservations": 311
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 30
+      "fusionnes": 29
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 6829,
-      "fichiers_ecrits": 0,
+      "references": 6832,
+      "fichiers_ecrits": 3,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 1905,
-      "total": 1920,
-      "copiees_dans_posters": 2,
-      "grandes_versions": 73,
+      "avec_photo": 1911,
+      "total": 1926,
+      "copiees_dans_posters": 7,
+      "grandes_versions": 68,
       "photos_du_lieu": 56,
       "copies_effacees": 0,
-      "pages_relues": 0,
-      "secondes": 0
+      "pages_relues": 1,
+      "secondes": 4
+    },
+    {
+      "source": "Google : photos des hôtels (gratuit)",
+      "ok": true,
+      "erreur": null,
+      "cherches": 500,
+      "trouvees": 381,
+      "a_chercher": 3040,
+      "restent": 2540,
+      "appels_gratuits": 1342,
+      "proposables": 1162,
+      "proposables_avec_photo": 381,
+      "photos_mises": 381,
+      "fichier_reecrit": true,
+      "octets": 853052
     }
   ],
-  "avec_image": 1905,
-  "total": 1920,
+  "avec_image": 1911,
+  "total": 1926,
   "photos": {
     "sans_photo": 15,
     "raisons": {
@@ -469,27 +498,28 @@
     ]
   },
   "fiches": {
-    "total": 1920,
-    "photo": 1905,
-    "debut": 1708,
+    "total": 1926,
+    "photo": 1911,
+    "debut": 1703,
     "fin": 857,
-    "prix": 451,
-    "reservation": 1156,
-    "adresse": 1844
+    "prix": 460,
+    "reservation": 1162,
+    "adresse": 1850
   },
-  "minutes": 12.3,
+  "minutes": 11.9,
   "durees": {
     "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 171,
+    "Pages web (IA)": 132,
     "Agendas WordPress": 1,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
     "Ticketmaster": 24,
     "Doublons": 0,
-    "Pages des billetteries": 112,
-    "Lieux": 422,
-    "Photos des événements": 0
+    "Pages des billetteries": 115,
+    "Lieux": 207,
+    "Photos des événements": 4,
+    "Photos des hôtels": 224
   }
 }
