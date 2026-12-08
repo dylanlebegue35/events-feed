@@ -156,6 +156,22 @@ def construire(elements):
     return gardes, ecartes
 
 
+def garder_photos(lieux, anciens):
+    """9/12/2026 : les photos mises par le robot (build_events.py, photos_hebergements) restent sur la nouvelle liste : même
+    identifiant ET même nom (un hôtel renommé sur OpenStreetMap n'est plus le même commerce). Seulement des liens https.
+    Renvoie le nombre de photos gardées."""
+    avant = {p.get("id"): p for p in anciens if isinstance(p, dict)}
+    n = 0
+    for p in lieux:
+        a = avant.get(p["id"])
+        if (a and a.get("name") == p["name"] and isinstance(a.get("image"), str) and a["image"].startswith("https://")
+                and len(a["image"]) <= 2000 and not p.get("image")):
+            p["image"] = a["image"]
+            p["image_credit"] = a["image_credit"][:300] if isinstance(a.get("image_credit"), str) else None
+            n += 1
+    return n
+
+
 def texte(lieux):
     """Une ligne par lieu, sans espaces de mise en page ni champs vides (comme places.json)."""
     lignes = [json.dumps({k: v for k, v in p.items() if v is not None}, ensure_ascii=False, separators=(",", ":")) for p in lieux]
@@ -179,6 +195,11 @@ def main():
             avant = 0
         if avant and len(lieux) < 0.7 * avant:
             sys.exit(f"Liste bien plus courte qu'avant ({len(lieux)} contre {avant}) : hebergements.json n'est pas remplacé.")
+    try:                                            # les photos Google déjà mises par le robot ne sont pas perdues
+        gardees = garder_photos(lieux, json.loads(OUT.read_text())["places"]) if OUT.exists() else 0
+    except Exception:
+        gardees = 0
+    print(f"  photos gardées de la liste précédente : {gardees}")
     t = texte(lieux)
     json.loads(t)                                   # toujours un JSON valide
     if essai:

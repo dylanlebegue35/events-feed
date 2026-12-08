@@ -339,6 +339,75 @@ try:
     with contextlib.redirect_stdout(io.StringIO()):
         r = B.photos_hebergements([ev])
     verif("« photos_gratuites »: false = comme sans le réglage", r is None and envoyes == [] and B.HEBERGEMENTS.read_text() == fichier_main)
+    # ============================================================== 4. revue de sécurité du 9/12
+    # lieu renommé sur OpenStreetMap : un autre commerce (ni l'ancienne photo, ni « fermé ») ; entrée sans nom : inchangée
+    envoyes.clear()
+    config(photos_gratuites=True)
+    B._REVIEW = {"photo_google_refusee": []}
+    B.GOOGLE_STORE.write_text(json.dumps({"last_run": datetime.now().isoformat(timespec="seconds"), "bars": [], "photos": {
+        "osm-node-40": {"image": img("ChIJancien00001"), "image_credit": "X · Google Maps", "closed": True, "seen": il_y_a(3),
+                        "nom": "Ancien Café Truc"},
+        "osm-node-41": {"image": img("ChIJsansnom0001"), "image_credit": "Google Maps", "closed": True, "seen": il_y_a(3)},
+        "osm-node-42": {"image": img("ChIJmemenom0001"), "image_credit": "Google Maps", "closed": False, "seen": il_y_a(3),
+                        "nom": "Château Même"},
+        "osm-node-43": {"image": img("ChIJrenom000001"), "image_credit": "Y · Google Maps", "closed": False, "seen": il_y_a(3),
+                        "nom": "Vieux Nom Bidule"}}}))
+    lieux_r = [lieu(40, "Nouveau Resto Machin", "restaurant"), lieu(41, "Bar Sans Nom Noté", "bar"), lieu(42, "Château Même"),
+               lieu(43, "Le Fossile", "restaurant")]
+    with contextlib.redirect_stdout(io.StringIO()):
+        sortie_r = {p["id"]: p for p in B.google_places([dict(p) for p in lieux_r])}
+    st_r = json.loads(B.GOOGLE_STORE.read_text())["photos"]
+    verif("renommé : plus caché comme « fermé », sans l'ancienne photo, cherché comme un lieu neuf ; nom noté",
+          "osm-node-40" in sortie_r and not sortie_r["osm-node-40"].get("image") and st_r["osm-node-40"]["closed"] is False
+          and st_r["osm-node-40"]["nom"] == "Nouveau Resto Machin"
+          and any(e["corps"] and e["corps"]["textQuery"] == "Nouveau Resto Machin" for e in envoyes))
+    verif("renommé : la nouvelle fiche trouvée remplace l'ancienne photo (celle de l'autre commerce)",
+          sortie_r["osm-node-43"].get("image") == img("ChIJfossile0001", "PH1") and st_r["osm-node-43"]["nom"] == "Le Fossile")
+    verif("entrée notée sans nom : pas « renommée » (toujours fermée, pas recherchée) ; même nom : photo gardée",
+          "osm-node-41" not in sortie_r and st_r["osm-node-41"]["closed"] is True
+          and not any(e["corps"] and "Sans Nom" in e["corps"]["textQuery"] for e in envoyes)
+          and sortie_r["osm-node-42"].get("image") == img("ChIJmemenom0001"))
+    # hôtels renommés et noms génériques
+    envoyes.clear()
+    h_r = [{"id": "osm-node-300", "name": "Hôtel Nouveau Machin", "kind": "hotel", "kind_label": "Hôtel", "city": "Spa", "lat": 50.49, "lon": 5.86},
+           {"id": "osm-node-301", "name": "Bed & Breakfast", "kind": "guest_house", "kind_label": "Chambres d'hôtes", "city": "Spa", "lat": 50.49, "lon": 5.87},
+           {"id": "osm-node-302", "name": "Hôtel Spa", "kind": "hotel", "kind_label": "Hôtel", "city": "Spa", "lat": 50.49, "lon": 5.88},
+           {"id": "osm-node-303", "name": "L'Auberge", "kind": "hostel", "kind_label": "Auberge de jeunesse", "city": "Spa", "lat": 50.49, "lon": 5.89}]
+    B.HEBERGEMENTS.write_text(tete + ",\n".join(json.dumps(h, ensure_ascii=False, separators=(",", ":")) for h in h_r) + "\n]}\n", encoding="utf-8")
+    B._ecrire_memoire_hebergements({"osm-node-300": {"statut": "ok", "nom": "Ancien Hôtel Truc", "ref": "places/ChIJancienH0001/photos/A",
+                                                     "credit": "Google Maps", "seen": il_y_a(3)}})
+    with contextlib.redirect_stdout(io.StringIO()):
+        B.photos_hebergements([])
+    lus = {p["id"]: p for p in json.loads(B.HEBERGEMENTS.read_text())["places"]}
+    mem = B._lire_memoire_hebergements()
+    textes = [e["corps"]["textQuery"] for e in envoyes if e["corps"]]
+    verif("hôtel renommé : pas l'ancienne photo, cherché de nouveau, nouveau nom noté",
+          not lus["osm-node-300"].get("image") and "Hôtel Nouveau Machin" in textes and mem["osm-node-300"]["nom"] == "Hôtel Nouveau Machin"
+          and mem["osm-node-300"]["statut"] != "ok")
+    verif("hôtels au nom générique (« Bed & Breakfast », « Hôtel Spa » à Spa, « L'Auberge ») jamais cherchés",
+          not any(x.split(",")[0] in ("Bed & Breakfast", "Hôtel Spa", "L'Auberge") for x in textes)
+          and not B.nom_hotel_cherchable("Hôtel Liège", "Liège") and not B.nom_hotel_cherchable("Chambres d'hôtes", "")
+          and B.nom_hotel_cherchable("Hotel Ibis", "Liège") and B.nom_hotel_cherchable("B&B Les Tilleuls", "Spa"))
+    # lecture coupée (http.client) : arrêt propre, mémoire sauvegardée
+    import http.client
+
+    class _Coupee(_Rep):
+        def read(self, n=-1): raise http.client.IncompleteRead(b"{")
+
+    vrai_faux = urllib.request.urlopen
+    urllib.request.urlopen = lambda req, timeout=None: (envoyes.append({"url": req.full_url}), _Coupee({}))[1]
+    B._ecrire_memoire_hebergements({})
+    rep_av = len(B.REPORT)
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            B.photos_hebergements([])
+        plante = False
+    except Exception:
+        plante = True
+    urllib.request.urlopen = vrai_faux
+    verif("lecture coupée (IncompleteRead) : arrêt propre du lot, mémoire écrite, erreur notée",
+          not plante and json.loads(B.HEBERGEMENTS_PHOTOS.read_text())["photos"] == {}
+          and any("IncompleteRead" in str(r.get("erreur")) for r in B.REPORT[rep_av:]))
 finally:
     urllib.request.urlopen = _urlopen
     os.environ.pop("GOOGLE_PLACES_KEY", None)
@@ -369,6 +438,53 @@ verif("workflow : enregistre tout (git add -A), donc hebergements.json et heberg
       "git add -A" in w and "hebergements" not in gi)
 apres_depot = {p: p.read_bytes() for p in avant_depot}
 verif("les vrais fichiers du dépôt ne sont pas modifiés par ce test", apres_depot == avant_depot)
+import re as _re, subprocess as _sp   # noqa: E402
+src_b = pathlib.Path(B.__file__).read_text(encoding="utf-8")
+verif("clé masquée AVANT de couper un message d'erreur (jamais « [:200].replace(clé…) »)",
+      not _re.search(r"\)\[:\d+\]\.replace\(", src_b))
+verif("workflow : pilote « garder » déclaré avant l'enregistrement, et .gitattributes le donne à hebergements.json",
+      "git config merge.garder.driver true" in w and w.index("git config merge.garder.driver true") < w.index("git pull --rebase")
+      and "hebergements.json merge=garder" in (FEED / ".gitattributes").read_text(encoding="utf-8"))
+# dépôt d'essai : Dylan pousse une liste régénérée pendant que le robot tourne
+D = TMP / "git"
+D.mkdir(parents=True, exist_ok=True)
+g = lambda dossier, *a: _sp.run(["git", "-C", str(dossier), *a], capture_output=True, text=True)
+try:
+    nu, dylan, robot = D / "origine.git", D / "dylan", D / "robot"
+    _sp.run(["git", "init", "-q", "--bare", "-b", "main", str(nu)], check=True)
+    _sp.run(["git", "clone", "-q", str(nu), str(dylan)], check=True, capture_output=True)
+    for d_ in (dylan,):
+        g(d_, "config", "user.name", "essai"); g(d_, "config", "user.email", "essai@example.invalid")
+    shutil.copy2(FEED / ".gitattributes", dylan / ".gitattributes")
+    (dylan / "hebergements.json").write_text('{"places":[\n{"id":"a","name":"A"}\n]}\n')
+    (dylan / "events.json").write_text('{"events":[]}\n')
+    g(dylan, "add", "-A"); g(dylan, "commit", "-qm", "départ"); g(dylan, "push", "-q", "origin", "main")
+    _sp.run(["git", "clone", "-q", str(nu), str(robot)], check=True, capture_output=True)
+    g(robot, "config", "user.name", "events-bot"); g(robot, "config", "user.email", "bot@example.invalid")
+    g(robot, "config", "merge.garder.driver", "true")
+    (robot / "hebergements.json").write_text('{"places":[\n{"id":"a","name":"A","image":"https://x/photo?ref=places/p/photos/q"}\n]}\n')
+    (robot / "events.json").write_text('{"events":[{"id":"robot"}]}\n')
+    g(robot, "add", "-A"); g(robot, "commit", "-qm", "passage du robot")
+    (dylan / "hebergements.json").write_text('{"places":[\n{"id":"a","name":"A"},\n{"id":"b","name":"B"}\n]}\n')
+    g(dylan, "add", "-A"); g(dylan, "commit", "-qm", "liste régénérée"); g(dylan, "push", "-q", "origin", "main")
+    premier = g(robot, "push", "-q")
+    tire = g(robot, "pull", "--rebase", "origin", "main")
+    pousse = g(robot, "push", "-q")
+    g(dylan, "pull", "-q")
+    verif("dépôt d'essai : liste poussée pendant le passage → le passage est enregistré, la liste de Dylan reste",
+          premier.returncode != 0 and tire.returncode == 0 and pousse.returncode == 0
+          and '"id":"robot"' in (dylan / "events.json").read_text() and '"id":"b"' in (dylan / "hebergements.json").read_text())
+except (OSError, _sp.CalledProcessError) as ex:
+    verif(f"dépôt d'essai : git indisponible ({type(ex).__name__})", False)
+# build_hebergements.py garde les photos du robot (même identifiant et même nom)
+import build_hebergements as H   # noqa: E402
+neufs = [{"id": "a", "name": "A"}, {"id": "b", "name": "B renommé"}, {"id": "c", "name": "C"}]
+anciens = [{"id": "a", "name": "A", "image": "https://w/photo?ref=places/p/photos/q", "image_credit": "Marie · Google Maps"},
+           {"id": "b", "name": "B", "image": "https://w/photo?ref=places/p2/photos/q", "image_credit": "Google Maps"},
+           {"id": "c", "name": "C", "image": "javascript:alert(1)"}]
+verif("build_hebergements.py : photos gardées pour le même hôtel (même nom), jamais pour un renommé ni un lien douteux",
+      H.garder_photos(neufs, anciens) == 1 and neufs[0]["image"].startswith("https://") and neufs[0]["image_credit"] == "Marie · Google Maps"
+      and not neufs[1].get("image") and not neufs[2].get("image"))
 shutil.rmtree(TMP, ignore_errors=True)
 print(f"\n{ok} OK / {ko} échec(s)")
 sys.exit(1 if ko else 0)

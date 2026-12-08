@@ -1,0 +1,5 @@
+# 9/12/2026 : hebergements.json est régénéré à la main (build_hebergements.py) ET reçoit ses photos à chaque passage du
+# robot. Si les deux changent en même temps, l'enregistrement du robot garde la liste déjà en ligne (celle de Dylan) au
+# lieu d'échouer et de perdre tout le passage ; les photos y sont remises au passage suivant (hebergements_photos.json).
+# Le pilote « garder » (= ne rien changer à la version déjà en ligne) est déclaré dans .github/workflows/update.yml.
+hebergements.json merge=garder

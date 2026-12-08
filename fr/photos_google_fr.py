@@ -19,7 +19,7 @@ n'est jamais remplacée. Une photo Google refusée à la main : fr/lieux_revue.j
 La clé vient du secret GitHub GOOGLE_PLACES_KEY (jamais écrite, jamais affichée). Sans clé : on applique seulement ce
 qui est déjà trouvé (c'est ce que fait lieux_fr.py sur le Mac).
 """
-import hashlib, json, math, os, re, sys, threading, time, urllib.error, urllib.request
+import hashlib, http.client, json, math, os, re, sys, threading, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -196,7 +196,7 @@ def appel(url, masque, corps=None, cle=None):
         if e.code == 400:
             raise Refus("HTTP 400")
         raise Panne(f"HTTP {e.code}")
-    except (urllib.error.URLError, TimeoutError, OSError, ValueError) as e:
+    except (urllib.error.URLError, http.client.HTTPException, TimeoutError, OSError, ValueError) as e:   # lecture coupée : Panne
         raise Panne(type(e).__name__)
     if not isinstance(data, dict) or "error" in data:
         raise Panne("réponse refusée")

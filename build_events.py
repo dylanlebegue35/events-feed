@@ -1152,6 +1152,8 @@ def google_places(lieux):
     for p in lieux:
         g = stock.get(p["id"])
         g = g if isinstance(g, dict) else {}
+        if _renomme(g, p.get("name")):
+            g = {}                                          # renommé sur OpenStreetMap : ni l'ancienne photo, ni « fermé »
         if g.get("closed") is True:
             continue                                        # fermé définitivement selon Google
         if (not p.get("image") and _google_ok(g.get("image")) and p["id"] not in refus_google
@@ -1252,6 +1254,12 @@ def _gid_photo(image, proxy):
     return None
 
 
+def _renomme(v, nom):
+    """L'entrée a-t-elle été notée sous un autre nom ? (le lieu a été renommé sur OpenStreetMap : un autre commerce).
+    Une entrée sans nom (notée avant le 9/12/2026, ou par la recherche payante) n'est pas « renommée »."""
+    return isinstance(v, dict) and isinstance(v.get("nom"), str) and v["nom"] != nom
+
+
 def _a_relire(trouvee, vu, essai, aujourd_hui):
     """Faut-il redemander à Google ? Photo trouvée : après 30 jours ; pas trouvée : après 90 ; jamais deux essais ratés
     à moins de 7 jours d'écart."""
@@ -1323,7 +1331,7 @@ def _photos_gratuites(key, cfg, lieux, store):
             continue
         vus.add(pid)
         v = photos.get(pid)
-        if not isinstance(v, dict):
+        if not isinstance(v, dict) or _renomme(v, p["name"]):       # jamais cherché, ou renommé : un autre lieu
             if distinctive_tokens(p["name"]):
                 nouveaux.append(p)
             continue
@@ -1345,14 +1353,16 @@ def _photos_gratuites(key, cfg, lieux, store):
 
     def noter(p, e):
         old = photos.get(p["id"]) if isinstance(photos.get(p["id"]), dict) else None
+        if old and _renomme(old, p["name"]):
+            old = None                                              # renommé : ni l'ancienne photo, ni « fermé »
         ferme = bool(old and old.get("closed") is True)             # la méthode gratuite ne dit rien des fermetures
         if e.get("statut") == "ok":
             photos[p["id"]] = {"image": f"{proxy}?ref={e['ref']}", "image_credit": e.get("credit") or "Google Maps",
-                               "closed": ferme, "seen": jour, "gid": e["gid"]}
+                               "closed": ferme, "seen": jour, "gid": e["gid"], "nom": p["name"]}
         elif old and old.get("image"):                              # une photo déjà trouvée n'est jamais perdue
-            photos[p["id"]] = dict(old, essai=jour)
+            photos[p["id"]] = dict(old, essai=jour, nom=p["name"])
         else:
-            photos[p["id"]] = dict({"image": None, "image_credit": None, "closed": ferme, "seen": jour},
+            photos[p["id"]] = dict({"image": None, "image_credit": None, "closed": ferme, "seen": jour, "nom": p["name"]},
                                    **({"gid": e["gid"]} if isinstance(e.get("gid"), str) else {}))
 
     def sauver():
@@ -1379,6 +1389,23 @@ HEBERGEMENTS_PHOTOS = HERE / "hebergements_photos.json"
 HEBERGEMENTS_MAX_OCTETS = 6_000_000     # l'app ne lit pas un fichier de 8 000 000 octets ou plus (BundledEvents.swift)
 HEBERGEMENTS_PRES, HEBERGEMENTS_KM = 5, 3.0
 HEBERGEMENTS_STATUTS = ("ok", "sans_photo", "introuvable", "pas_sur")
+
+
+# mots d'hôtellerie (sans accents, en minuscules) : « Bed & Breakfast », « L'Auberge », « Hôtel Liège » ne désignent aucun
+# hôtel précis, et Google renverrait n'importe lequel (9/12/2026, revue de sécurité)
+MOTS_HOTELLERIE = set("hotel hotels hostel hostels auberge auberges jeunesse youth bed breakfast chambre chambres hote hotes "
+                      "guest guests guesthouse house maison gite gites logies logement location vacances holiday holidays "
+                      "vakantiewoning vakantiehuis vakantiehuizen vakantie herberg jeugdherberg gastenkamer gastenkamers "
+                      "gastenverblijf kamers zimmer pension appartement appartements apartment apartments residence motel inn "
+                      "lodge lodges suite suites rooms room studios hospitality ferienwohnung".split())
+
+
+def nom_hotel_cherchable(nom, ville=""):
+    """Un hôtel n'est cherché sur Google que si son nom a au moins un mot à lui : ni générique, ni d'hôtellerie, ni le nom
+    de sa ville."""
+    mots_ville = {_plain(w) for w in re.findall(r"[a-zA-Zà-ÿ]{3,}", str(ville or "").lower())}
+    return any(_plain(w) not in MOTS_HOTELLERIE and _plain(w) not in mots_ville and _plain(w) not in GENERIC_WORDS
+               for w in distinctive_tokens(nom))
 
 
 def hebergements_prioritaires(hebergements, events):
@@ -1509,7 +1536,7 @@ def photos_hebergements(events):
         for p in hotels:
             pid, nom = p.get("id"), p.get("name")
             if (not isinstance(pid, str) or pid in vus or not isinstance(nom, str) or pid in refus
-                    or (p.get("image") and not str(p["image"]).startswith(proxy + "?ref=")) or not distinctive_tokens(nom)):
+                    or (p.get("image") and not str(p["image"]).startswith(proxy + "?ref=")) or not nom_hotel_cherchable(nom, p.get("city"))):
                 continue
             try:
                 float(p["lat"]), float(p["lon"])
@@ -2112,7 +2139,7 @@ def build_places():
         print(f"Notes Google : ÉCHEC ({ex}), on continue sans", file=sys.stderr)
         for p in lieux:                 # pas de note à moitié vérifiée
             p.pop("rating", None)
-        REPORT.append({"source": "Google : notes des restos et bars", "ok": False, "erreur": str(ex)[:200].replace(os.environ.get("GOOGLE_PLACES_KEY") or "\0", "***")})
+        REPORT.append({"source": "Google : notes des restos et bars", "ok": False, "erreur": str(ex).replace(os.environ.get("GOOGLE_PLACES_KEY") or "\0", "***")[:200]})
     try:
         restos_cartes(lieux)            # la carte et la réservation de chaque resto, depuis son site officiel
     except Exception as ex:
@@ -2629,7 +2656,7 @@ def facebook():
                  f"?token={token}&maxTotalChargeUsd={spent_cap}&timeout=280"], capture_output=True)
             items = json.loads(r.stdout.decode("utf-8", errors="ignore") or "[]")
             if not isinstance(items, list):
-                raise RuntimeError(str(items)[:200].replace(token, "***"))
+                raise RuntimeError(str(items).replace(token, "***")[:200])
             got = 0
             for it in items:
                 ev = _fb_event(it, q)
@@ -4324,7 +4351,7 @@ def main():
     except Exception as ex:                         # une erreur ici ne doit jamais bloquer la mise à jour des événements
         print(f"Photos des hôtels : ÉCHEC ({ex})", file=sys.stderr)
         REPORT.append({"source": "Google : photos des hôtels (gratuit)", "ok": False,
-                       "erreur": str(ex)[:200].replace(os.environ.get("GOOGLE_PLACES_KEY") or "\0", "***")})
+                       "erreur": str(ex).replace(os.environ.get("GOOGLE_PLACES_KEY") or "\0", "***")[:200]})
     note_duree("Photos des hôtels", t)
     for e in uniq:
         fiches.finir(e)                             # lien des billets, prix cohérents, pas de champ vide

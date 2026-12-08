@@ -62,6 +62,9 @@ jobs:
         run: |
           git config user.name "events-bot"
           git config user.email "events-bot@users.noreply.github.com"
+          # hebergements.json changé des deux côtés (liste régénérée par Dylan pendant le passage) : on garde celle déjà
+          # en ligne au lieu de perdre tout le passage (.gitattributes) ; les photos y reviennent au passage suivant
+          git config merge.garder.driver true
           git add -A
           git diff --staged --quiet && exit 0
           git commit -m "Mise à jour automatique des événements"
