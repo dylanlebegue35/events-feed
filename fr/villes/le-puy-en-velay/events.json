@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:54:54",
+ "generated": "2026-12-08T22:09:44",
  "events": [
   {
    "id": "dt-b8530de7-4858-3018-92d4-77ee8aad4c78",
@@ -123,8 +123,8 @@
    "lon": 4.123576,
    "start": "2026-12-05T10:00:00",
    "end": "2026-12-18T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ-ds8q2eT9UcRNYMp1C0PYlo/photos/AV-0GLeWVgvypncXmqdrklZyj2KvwvZnLfm1DV7OJfubE-63RutCsG4LpS_UJ7qc8k3DhmS0lb6aZ5_eZ_RSTvHJ8gmRwc_Tg881EwyQd2AylvOUOVqf4R91SdVtKtLm92I8Y55BI0-73lSF7NGy-xwECNukm9VkBMYWz5s_6ZcXEvNnB8yYOAjvqun7-7PJ9p4avCTeZG3xN81R94dPPZYFQ55mY70X7J6xnX1yLC44TLE5gzv18XFpPrxhCF5DnxSdkHe400i_J35zgrwlDAzA3I1sY-LF69yQOS6H7I-2InsTtH0PMj9Mk6YDFHzD-bExHdVdzCuWbcYA_jGsl4s5vruGKvJpDa-rTJKvea6LB110TRFuv6vHDrsFM5x69sDGYCCK0B2fl1kD61RGzdRpOglKkpbqdPM",
+   "image_credit": "Photo : Rues et Villages d'Yssingeaux · Anwar Bux · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Faites briller nos rues et nos villages pour les fêtes ! Passionné de décorations de Noël visibles depuis la voie publique (façade, jardin, fenêtre, balcon...), participez au concours organisé par la mairie et tentez de remporter l’un des lots mis en jeu !",
@@ -133,7 +133,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-30a3b9e7-22d4-3263-a31f-73cfe846210d",
@@ -1573,8 +1574,8 @@
    "lon": 4.1257,
    "start": "2026-12-20T10:00:00",
    "end": "2026-12-20T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJX_khl2aT9UcR84vEJ0yvM5w/photos/AV-0GLezuxvuWK27779FHK67UDBiztpShKwYVVijshaiGgVvRKzsLU1yy2VQkKNmLseHR6BrS3KQKWRbciB4XuoEGco6U0JFQKnSXuWCmZ4AUdByEiUQ-vKw_6P59acM8EpW61IFTf_39EDPfqSavGd2ClBkawVhXxIzY2uaTpz9PG0MAdppIr5kTZgmPYVoGWe0BmX0kIg87W6DzFLuypMYQcR6gwiJY14EgG2w4MqZYHT1PBSckbEeqCkUxjw0VkhRu3l3_Zk13ucisCfbfKi6Me_9856tyEVeP0wEntrWs44MtoIUPzlG13QRCKhTj6nrywrUCFbAzMEsc5h9TgXSkNhE9vd8E7FdqiENGyuhJXuue6kwnqEjC4ry2fjPK6UV8rLKyVbEg4tRVgYQhcBLNOECQsc",
+   "image_credit": "Photo : Chapelle des Pénitents · Happy Traveller · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Venez écouter Les voies de la voix : Concert « Chanter Noël » avec un chœur éphémère dirigé par Emmanuel Magat autour de chants de Noël traditionnels de différents pays. Durée : 60 min. Tout public. Contribution libre",
@@ -1583,7 +1584,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-8cbdea26-5538-3603-9fee-8b24eb52c416",
@@ -2009,6 +2011,28 @@
    "tags": [],
    "source": "Ticketmaster",
    "image_lieu": true
+  },
+  {
+   "id": "oa-41928233",
+   "title": "Winter Fest",
+   "category": "festival",
+   "venue": "Grande Hall",
+   "city": "Saint-Paulien",
+   "lat": 45.138055,
+   "lon": 3.819658,
+   "start": "2027-02-06T18:00:00",
+   "end": "2027-02-07T04:00:00",
+   "image": "https://img.openagenda.com/main/6a36d3f9ada844d3a0012d627197b4ef.full.image.jpg",
+   "image_credit": null,
+   "url": "https://openagenda.com/shotgun/events/winter-fest",
+   "page_url": "https://openagenda.com/shotgun/events/winter-fest",
+   "summary": "PELERITEK WINTER FEST La première édition du WINTER FEST arrive. 📍 Grande Halle de Saint-Paulien - Haute-Loire 43 📅 Samedi 6 février 2027 🕓 18H - 04H La line-up et toutes les infos arrivent très",
+   "price_from": 11.3,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Shotgun)"
   }
  ]
 }
