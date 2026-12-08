@@ -1038,6 +1038,7 @@ def google_places(lieux):
     cfg = json.loads(GOOGLE_CONFIG.read_text()) if GOOGLE_CONFIG.exists() else {}
     store = json.loads(GOOGLE_STORE.read_text()) if GOOGLE_STORE.exists() else {"last_run": None, "bars": [], "photos": {}}
     last = store.get("last_run")
+    gratuit = cfg.get("photos_gratuites") is True       # 8/12/2026 : photos des lieux par les appels gratuits
     due = not last or (datetime.now() - datetime.fromisoformat(last)) >= timedelta(days=cfg.get("min_days_between_runs", 7))
     # il faut ~10 min (communes : 8) : robot en retard, la lecture de la semaine attend le passage suivant (last_run
     # n'est pas touché). Si le temps manque quand même en route, les bars de la semaine précédente restent (_google_top).
@@ -1082,31 +1083,36 @@ def google_places(lieux):
             # 2) une photo pour les lieux qui n'en ont pas (et les lieux fermés pour de bon). D'abord ceux jamais cherchés,
             #    les bars de Liège en tête ; puis on relit les plus anciens (une référence de photo Google peut expirer).
             #    Les photos déjà trouvées sont gardées d'une semaine à l'autre.
-            sans = [p for p in lieux if not p.get("image")]
-            tous = {p["id"] for p in lieux}
-            today = datetime.now().date()
-            # mémoire : gardée pour tout lieu encore publié (ou vu il y a moins de 90 jours : OSM peut répondre à moitié)
-            photos = {k: v for k, v in store.get("photos", {}).items() if isinstance(v, dict)
-                      and (k in tous or str(v.get("seen", "")) >= (today - timedelta(days=90)).isoformat())}
-            jamais = sorted((p for p in sans if p["id"] not in photos), key=_ordre_photos_google)
-            # les restos (445 rien qu'à Liège) : au plus N par passage, pour que les autres lieux avancent aussi
-            cap_r, n_r, garde = int((cfg.get("restaurants") or {}).get("max_photo_lookups") or 60), 0, []
-            for p in jamais:
-                if p.get("kind") == "restaurant":
-                    if n_r >= cap_r:
-                        continue
-                    n_r += 1
-                garde.append(p)
-            jamais = garde
-            anciens = sorted((p for p in sans if p["id"] in photos), key=lambda p: str(photos[p["id"]].get("seen", "")))
-            budget = cfg.get("max_photo_lookups", 120)
-            relire = [p for p in anciens if str(photos[p["id"]].get("seen", "")) < (today - timedelta(days=21)).isoformat()][:30]
-            lot = jamais[:budget - len(relire)] + relire          # une part réservée à la relecture des plus anciennes
-            lot += [p for p in anciens if p not in lot][:budget - len(lot)]
-            _google_chercher_photos(key, proxy, lot, photos, store)
-            store["photos"] = photos
-            REPORT.append({"source": "Google : photos des lieux", "ok": True, "trouvees": sum(1 for x in photos.values() if x.get("image"))})
-            GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+            #    8/12/2026 : avec « photos_gratuites » (google_places.json), cette étape payante est sautée : les photos
+            #    passent par les appels gratuits, plus bas (_photos_gratuites), à chaque passage.
+            if not gratuit:
+                sans = [p for p in lieux if not p.get("image")]
+                tous = {p["id"] for p in lieux}
+                today = datetime.now().date()
+                # mémoire : gardée pour tout lieu encore publié (ou vu il y a moins de 90 jours : OSM peut répondre à moitié)
+                photos = {k: v for k, v in store.get("photos", {}).items() if isinstance(v, dict)
+                          and (k in tous or str(v.get("seen", "")) >= (today - timedelta(days=90)).isoformat())}
+                jamais = sorted((p for p in sans if p["id"] not in photos), key=_ordre_photos_google)
+                # les restos (445 rien qu'à Liège) : au plus N par passage, pour que les autres lieux avancent aussi
+                cap_r, n_r, garde = int((cfg.get("restaurants") or {}).get("max_photo_lookups") or 60), 0, []
+                for p in jamais:
+                    if p.get("kind") == "restaurant":
+                        if n_r >= cap_r:
+                            continue
+                        n_r += 1
+                    garde.append(p)
+                jamais = garde
+                anciens = sorted((p for p in sans if p["id"] in photos), key=lambda p: str(photos[p["id"]].get("seen", "")))
+                budget = cfg.get("max_photo_lookups", 120)
+                relire = [p for p in anciens if str(photos[p["id"]].get("seen", "")) < (today - timedelta(days=21)).isoformat()][:30]
+                lot = jamais[:budget - len(relire)] + relire          # une part réservée à la relecture des plus anciennes
+                lot += [p for p in anciens if p not in lot][:budget - len(lot)]
+                _google_chercher_photos(key, proxy, lot, photos, store)
+                store["photos"] = photos
+                REPORT.append({"source": "Google : photos des lieux", "ok": True, "trouvees": sum(1 for x in photos.values() if x.get("image"))})
+                GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+            else:                                   # les listes de la semaine (déjà payées) sont enregistrées tout de suite
+                GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
         except Exception as ex:
             REPORT.append({"source": "Google Maps", "ok": False, "erreur": str(ex).replace(key, "***")[:300]})
             if "photos" in locals():                       # garder ce qui a déjà été payé
@@ -1116,7 +1122,7 @@ def google_places(lieux):
     #    la semaine, chaque passage cherche aussi la photo de N lieux jamais cherchés, Liège d'abord, activités avant restos.
     #    Les restos aussi depuis le 2/12 (Dylan : « au 3e resto à Liège, il n'y a déjà plus d'image ») : ~4 800 lieux à
     #    chercher une seule fois, puis plus rien (essai gratuit de Google jusqu'à mi-février, choix de Dylan).
-    elif (cfg.get("enabled") and key and isinstance(cfg.get("photos_par_passage"), int) and cfg["photos_par_passage"] > 0
+    elif (not gratuit and cfg.get("enabled") and key and isinstance(cfg.get("photos_par_passage"), int) and cfg["photos_par_passage"] > 0
           and not temps_ecoule(FIN_ROBOT - 5 * 60)):
         try:
             photos = store.get("photos") if isinstance(store.get("photos"), dict) else {}
@@ -1127,6 +1133,14 @@ def google_places(lieux):
                 REPORT.append({"source": "Google : photos des lieux (rattrapage)", "ok": True, "cherches": n, "restent": len(jamais) - n})
         except Exception as ex:
             REPORT.append({"source": "Google : photos (rattrapage)", "ok": False, "erreur": str(ex).replace(key, "***")[:300]})
+    # 4) 8/12/2026 (Dylan : « Oui, gratuit ») : avec « photos_gratuites », à chaque passage, les photos des lieux passent par les
+    #    seuls appels gratuits de Google (identifiants seulement, fr/photos_google_fr.py) : les références les plus anciennes
+    #    relues, puis les lieux jamais cherchés. Les listes « top » et les notes, plus haut et plus bas, restent payantes.
+    if gratuit and cfg.get("enabled") and key and not temps_ecoule(FIN_ROBOT - 5 * 60):
+        try:
+            _photos_gratuites(key, cfg, lieux, store)
+        except Exception as ex:
+            REPORT.append({"source": "Google : photos des lieux (gratuit)", "ok": False, "erreur": str(ex).replace(key, "***")[:300]})
     # appliquer la dernière lecture de Google (même entre deux passages)
     out = []
     try:
@@ -1189,6 +1203,372 @@ def google_places(lieux):
     # restaurants : les mieux notés sur Google d'abord (dans l'ordre du classement), puis tous les autres de la ville
     out.sort(key=lambda p: top_order.get(p["id"], len(top_order)) if p.get("kind") == "restaurant" else 0)
     return out
+
+
+# ============================================================ Photos Google gratuites (8/12/2026)
+# Dylan, le 8/12/2026 : « Oui, gratuit ». Avec « photos_gratuites »: true dans google_places.json, les photos des lieux
+# (et des hôtels de hebergements.json) ne passent plus par la recherche payante (_google_chercher_photos : Text Search Pro,
+# 32 $ les 1 000) mais par la méthode de la France (fr/photos_google_fr.py) : deux recherches « identifiants seulement »
+# qui doivent désigner la même fiche, puis la liste de ses photos (« IDs Only » : gratuit et sans limite chez Google).
+# appel() de ce module refuse tout autre masque : aucun champ payant ne peut partir par ce chemin.
+# Ce que la méthode gratuite ne dit pas : si un lieu a fermé. Les valeurs « closed » déjà notées sont gardées telles quelles.
+# Une photo déjà trouvée n'est jamais effacée ni remplacée par celle d'un autre lieu : sa référence est seulement relue
+# (même fiche Google, 1 appel gratuit) ; une relecture ratée garde tout et note « essai » (nouvel essai 7 jours plus tard).
+# Sans le réglage, rien ne change (étape 2 et rattrapage payants, hebergements.json jamais touché).
+GRATUIT_PAR_SECONDE = 6             # appels par seconde (recherches et fiches confondues) : ~360 par minute, sous le quota
+                                    # par minute de Google, même si le passage photos de la France tourne en même temps (4/s)
+GRATUIT_RAFRAICHIR_JOURS = 30       # référence d'une photo trouvée relue après 30 jours (google_places ne l'applique plus après 45)
+GRATUIT_RECHERCHER_JOURS = 90       # lieu pas trouvé (ou sans photo) : cherché de nouveau après 90 jours
+GRATUIT_REESSAI_JOURS = 7           # relecture ratée : pas de nouvel essai avant 7 jours
+GRATUIT_FILS = 6
+GRATUIT_SAUVER = 100                # sauvegarde en route tous les 100 lieux : rien n'est perdu si le passage est coupé
+
+
+def _google_gratuit():
+    """Le module des appels gratuits de la France (fr/photos_google_fr.py), branché sur CE robot (et pas sur une 2e copie
+    de build_events.py quand il tourne en programme principal)."""
+    sys.modules.setdefault("build_events", sys.modules[__name__])
+    dossier = str(HERE / "fr")
+    if dossier not in sys.path:
+        sys.path.insert(0, dossier)
+    import photos_google_fr as G
+    G.APPELS_PAR_SECONDE = GRATUIT_PAR_SECONDE
+    return G
+
+
+def _refus_google():
+    """Photos Google refusées à la main (lieux_villes_revue.json → photo_google_refusee) : lieux ET hôtels."""
+    try:
+        return {r for r in _review().get("photo_google_refusee", []) if isinstance(r, str)}
+    except Exception:
+        return set()
+
+
+def _gid_photo(image, proxy):
+    """L'identifiant Google du lieu d'une photo du Worker (<proxy>?ref=places/<id>/photos/…), sinon None."""
+    if isinstance(image, str) and isinstance(proxy, str) and proxy and image.startswith(proxy + "?ref="):
+        m = REF_PHOTO.fullmatch(image[len(proxy) + 5:])
+        return m.group(1) if m else None
+    return None
+
+
+def _a_relire(trouvee, vu, essai, aujourd_hui):
+    """Faut-il redemander à Google ? Photo trouvée : après 30 jours ; pas trouvée : après 90 ; jamais deux essais ratés
+    à moins de 7 jours d'écart."""
+    jours = GRATUIT_RAFRAICHIR_JOURS if trouvee else GRATUIT_RECHERCHER_JOURS
+    if str(vu or "") >= (aujourd_hui - timedelta(days=jours)).isoformat():
+        return False
+    return str(essai or "") < (aujourd_hui - timedelta(days=GRATUIT_REESSAI_JOURS)).isoformat()
+
+
+def _lot_gratuit(G, key, taches, fin, noter, sauver):
+    """Cherche chaque (lieu, identifiant Google connu ou None, ville) avec les seuls appels gratuits, à plusieurs à la fois.
+    Identifiant connu : on relit seulement ses photos (1 appel) ; fiche disparue : on cherche de nouveau (2 recherches
+    d'accord). noter(lieu, résultat) et sauver() sont appelés sous verrou. Panne (clé, quota, réseau) : tout s'arrête,
+    ce qui est trouvé reste. Renvoie le résumé."""
+    import threading
+    from concurrent.futures import ThreadPoolExecutor
+    resume = {"cherches": 0, "trouves": 0, "arret": None}
+    sautes = []
+    arret, verrou = threading.Event(), threading.Lock()
+
+    def un(t):
+        p, gid, ville = t
+        if arret.is_set() or time.time() > fin or temps_ecoule():
+            return
+        try:
+            e = G.fiche(gid, cle=key) if gid else {"statut": "introuvable"}
+            if e.get("statut") in ("introuvable", "pas_sur"):
+                e = G.chercher(p, ville, cle=key, region="BE")
+        except G.Refus:
+            e = {"statut": "pas_sur"}
+        except G.Panne as err:
+            with verrou:
+                if not arret.is_set():
+                    resume["arret"] = str(err).replace(key, "***")[:80]
+                arret.set()
+            return
+        except (KeyError, TypeError, ValueError):             # lieu mal formé : sauté, les autres continuent
+            sautes.append(1)
+            return
+        with verrou:
+            noter(p, e)
+            resume["cherches"] += 1
+            resume["trouves"] += e.get("statut") == "ok"
+            if resume["cherches"] % GRATUIT_SAUVER == 0:
+                sauver()
+
+    with ThreadPoolExecutor(max_workers=GRATUIT_FILS) as pool:
+        list(pool.map(un, taches))
+    if not resume["arret"] and resume["cherches"] + len(sautes) < len(taches):
+        resume["arret"] = "temps du passage écoulé (la suite au prochain)"
+    return resume
+
+
+def _photos_gratuites(key, cfg, lieux, store):
+    """Photos Google des lieux sans photo à eux, par les appels gratuits : d'abord les références trouvées les plus
+    anciennes (relues avant qu'elles n'expirent), puis les lieux jamais cherchés (Liège d'abord, restos en dernier), puis
+    ceux pas trouvés il y a plus de 90 jours. Mémoire : google_store.json → photos, au même format qu'avant
+    ({image, image_credit, closed, seen}, plus « gid » et « essai »). Renvoie le résumé."""
+    G = _google_gratuit()
+    proxy = cfg["photo_proxy"]
+    aujourd_hui = datetime.now().date()
+    jour = aujourd_hui.isoformat()
+    photos = store["photos"] = store.get("photos") if isinstance(store.get("photos"), dict) else {}
+    refus = _refus_google()
+    relire, nouveaux, rechercher, vus = [], [], [], set()
+    for p in lieux:
+        pid = p.get("id")
+        if not isinstance(pid, str) or pid in vus or p.get("image") or pid in refus or not isinstance(p.get("name"), str):
+            continue
+        vus.add(pid)
+        v = photos.get(pid)
+        if not isinstance(v, dict):
+            if distinctive_tokens(p["name"]):
+                nouveaux.append(p)
+            continue
+        if v.get("closed") is True:                       # fermé selon Google : jamais publié, rien à relire
+            continue
+        gid = _gid_photo(v.get("image"), proxy)
+        if gid and _a_relire(True, v.get("seen"), v.get("essai"), aujourd_hui):
+            relire.append((p, gid))
+        elif not gid and not v.get("image") and _a_relire(False, v.get("seen"), v.get("essai"), aujourd_hui) and distinctive_tokens(p["name"]):
+            g2 = v.get("gid") if isinstance(v.get("gid"), str) and G.ID_GOOGLE.fullmatch(v["gid"]) else None
+            rechercher.append((p, g2))
+    relire.sort(key=lambda x: str(photos[x[0]["id"]].get("seen", "")))
+    nouveaux.sort(key=_ordre_photos_google)
+    rechercher.sort(key=lambda x: str(photos[x[0]["id"]].get("seen", "")))
+    plafond = max(0, min(int(cfg.get("photos_gratuites_par_passage") or 1500), 5000))
+    taches = ([(p, g, p.get("city") or "Belgique") for p, g in relire] + [(p, None, p.get("city") or "Belgique") for p in nouveaux]
+              + [(p, g, p.get("city") or "Belgique") for p, g in rechercher])[:plafond]
+    fin = min(time.time() + float(cfg.get("photos_gratuites_minutes") or 5) * 60, DEBUT_ROBOT + FIN_ROBOT - 5 * 60)
+
+    def noter(p, e):
+        old = photos.get(p["id"]) if isinstance(photos.get(p["id"]), dict) else None
+        ferme = bool(old and old.get("closed") is True)             # la méthode gratuite ne dit rien des fermetures
+        if e.get("statut") == "ok":
+            photos[p["id"]] = {"image": f"{proxy}?ref={e['ref']}", "image_credit": e.get("credit") or "Google Maps",
+                               "closed": ferme, "seen": jour, "gid": e["gid"]}
+        elif old and old.get("image"):                              # une photo déjà trouvée n'est jamais perdue
+            photos[p["id"]] = dict(old, essai=jour)
+        else:
+            photos[p["id"]] = dict({"image": None, "image_credit": None, "closed": ferme, "seen": jour},
+                                   **({"gid": e["gid"]} if isinstance(e.get("gid"), str) else {}))
+
+    def sauver():
+        GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    appels = G.COMPTEUR.n
+    resume = _lot_gratuit(G, key, taches, fin, noter, sauver) if taches else {"cherches": 0, "trouves": 0, "arret": None}
+    sauver()
+    REPORT.append({"source": "Google : photos des lieux (gratuit)", "ok": resume["arret"] is None or "temps" in resume["arret"],
+                   "erreur": resume["arret"], "a_relire": len(relire), "jamais_cherches": len(nouveaux), "a_rechercher": len(rechercher),
+                   "cherches": resume["cherches"], "trouvees": resume["trouves"], "appels_gratuits": G.COMPTEUR.n - appels,
+                   "restent": len(relire) + len(nouveaux) + len(rechercher) - resume["cherches"]})
+    return resume
+
+
+# ------------------------------------------------------------ Photos des hôtels (hebergements.json, 8/12/2026)
+# hebergements.json est réécrit à la main par build_hebergements.py (OpenStreetMap) : les photos sont gardées à part, dans
+# hebergements_photos.json, et remises à chaque passage. Le robot n'y change QUE les champs image et image_credit (ses
+# propres photos Google : refusées à la main ou plus confirmées, elles partent) ; aucun hôtel ni aucun autre champ ne bouge.
+# Les hôtels que l'app peut proposer passent d'abord : les 5 plus proches (à 3 km au plus) de chaque lieu d'événement
+# (Relier.swift, hebergementsPres). Seulement avec « photos_gratuites ».
+HEBERGEMENTS = HERE / "hebergements.json"
+HEBERGEMENTS_PHOTOS = HERE / "hebergements_photos.json"
+HEBERGEMENTS_MAX_OCTETS = 6_000_000     # l'app ne lit pas un fichier de 8 000 000 octets ou plus (BundledEvents.swift)
+HEBERGEMENTS_PRES, HEBERGEMENTS_KM = 5, 3.0
+HEBERGEMENTS_STATUTS = ("ok", "sans_photo", "introuvable", "pas_sur")
+
+
+def hebergements_prioritaires(hebergements, events):
+    """Les identifiants des hôtels que l'app peut proposer : les 5 plus proches, à 3 km au plus, de chaque lieu d'événement."""
+    grille = {}
+    for h in hebergements:
+        try:
+            la, lo = float(h["lat"]), float(h["lon"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        grille.setdefault((int(la // 0.05), int(lo // 0.05)), []).append((la, lo, h.get("id")))
+    points = set()
+    for e in events:
+        try:
+            points.add((round(float(e["lat"]), 5), round(float(e["lon"]), 5)))
+        except (KeyError, TypeError, ValueError):
+            continue
+    out = set()
+    for la, lo in points:
+        ci, cj = int(la // 0.05), int(lo // 0.05)           # une case fait plus de 3 km de côté en Belgique
+        proches = sorted((_km([la, lo], [a, b]), i) for di in (-1, 0, 1) for dj in (-1, 0, 1)
+                         for a, b, i in grille.get((ci + di, cj + dj), ()))
+        out.update(i for d, i in proches[:HEBERGEMENTS_PRES] if d <= HEBERGEMENTS_KM and isinstance(i, str))
+    return out
+
+
+def _lire_memoire_hebergements():
+    try:
+        d = json.loads(HEBERGEMENTS_PHOTOS.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    photos = d.get("photos") if isinstance(d, dict) else None
+    return {k: v for k, v in (photos or {}).items() if isinstance(k, str) and isinstance(v, dict)}
+
+
+def _ecrire_memoire_hebergements(memoire, resume=None):
+    """Une ligne par hôtel (changements lisibles sur GitHub) ; seulement des entrées propres."""
+    lignes = []
+    for k in sorted(memoire):
+        v = memoire[k]
+        if not re.fullmatch(r"[\w-]{1,80}", k) or v.get("statut") not in HEBERGEMENTS_STATUTS:
+            continue
+        if v["statut"] == "ok" and not (isinstance(v.get("ref"), str) and REF_PHOTO.fullmatch(v["ref"])):
+            continue
+        propre = {c: v[c] for c in ("statut", "nom", "gid", "ref", "credit", "seen", "essai") if isinstance(v.get(c), str)}
+        lignes.append(json.dumps(k) + ":" + json.dumps(propre, ensure_ascii=False, separators=(",", ":")))
+    aide = ("Photos Google des hôtels de hebergements.json (build_events.py, photos_hebergements, 8/12/2026) : fiche trouvée par "
+            "deux recherches d'accord, appels « identifiants seulement » (gratuits). Remises dans hebergements.json à chaque "
+            "passage (ce fichier-là est réécrit à la main par build_hebergements.py). statut ok / sans_photo / introuvable / "
+            "pas_sur ; photo relue après 30 jours, montrée 45 jours au plus après sa dernière lecture. Refuser une photo : "
+            "lieux_villes_revue.json → photo_google_refusee.")
+    texte = ('{"_aide":' + json.dumps(aide, ensure_ascii=False) + ',"_dernier_passage":' + json.dumps(resume or {}, ensure_ascii=False)
+             + ',"photos":{\n' + ",\n".join(lignes) + "\n}}\n")
+    tmp = HEBERGEMENTS_PHOTOS.with_suffix(".tmp")
+    tmp.write_text(texte, encoding="utf-8")
+    tmp.replace(HEBERGEMENTS_PHOTOS)
+
+
+def _texte_hebergements(data):
+    """Le texte de hebergements.json au format de build_hebergements.py (une ligne par hôtel), tous les champs gardés."""
+    tete = {k: v for k, v in data.items() if k != "places"}
+    debut = (json.dumps(tete, ensure_ascii=False, separators=(",", ":"))[:-1] + ",") if tete else "{"
+    lignes = [json.dumps(p, ensure_ascii=False, separators=(",", ":")) for p in data["places"]]
+    return debut + '"places":[\n' + ",\n".join(lignes) + "\n]}\n"
+
+
+def appliquer_photos_hebergements(data, memoire, refus, proxy, prioritaires=(), aujourd_hui=None, limite=HEBERGEMENTS_MAX_OCTETS):
+    """Remet dans data (hebergements.json lu) les photos trouvées : seulement image et image_credit, seulement nos photos
+    Google, les hôtels proposés par l'app d'abord, tant que le fichier reste sous la limite. Une photo relue à l'œil (pas
+    du Worker) n'est jamais touchée. Renvoie le nombre de photos mises."""
+    aujourd_hui = aujourd_hui or datetime.now().date()
+    vieux = (aujourd_hui - timedelta(days=45)).isoformat()   # même règle que google_places : référence peut-être expirée
+    lieux = [p for p in data["places"] if isinstance(p, dict)]
+    for p in lieux:
+        if isinstance(p.get("image"), str) and p["image"].startswith(proxy + "?ref="):
+            p.pop("image", None)
+            p.pop("image_credit", None)
+    taille = len(_texte_hebergements(data).encode("utf-8"))
+    n = 0
+    for p in sorted(lieux, key=lambda q: q.get("id") not in prioritaires):       # tri stable : l'ordre du fichier ensuite
+        v = memoire.get(p.get("id"))
+        if (p.get("image") or not isinstance(v, dict) or v.get("statut") != "ok" or v.get("nom") != p.get("name")
+                or p.get("id") in refus or str(v.get("seen", "")) < vieux
+                or not (isinstance(v.get("ref"), str) and REF_PHOTO.fullmatch(v["ref"]))):
+            continue
+        img = f"{proxy}?ref={v['ref']}"
+        credit = v.get("credit") if isinstance(v.get("credit"), str) and v["credit"] else "Google Maps"
+        ajout = len(',"image":,"image_credit":') + len(json.dumps(img).encode()) + len(json.dumps(credit, ensure_ascii=False).encode("utf-8"))
+        if taille + ajout > limite:
+            continue
+        p["image"], p["image_credit"] = img, credit
+        taille += ajout
+        n += 1
+    return n
+
+
+def photos_hebergements(events):
+    """Photos Google des hôtels (hebergements.json) par les appels gratuits, puis remises dans le fichier. Sans le réglage
+    « photos_gratuites » : rien (le fichier n'est pas touché). Sans clé : on remet seulement les photos déjà trouvées."""
+    try:
+        cfg = json.loads(GOOGLE_CONFIG.read_text())
+    except Exception:
+        return None
+    if cfg.get("photos_gratuites") is not True:
+        return None
+    proxy = cfg.get("photo_proxy")
+    if not _base_liens_courts(proxy):
+        REPORT.append({"source": "Google : photos des hôtels", "ok": False, "erreur": "photo_proxy illisible : rien fait"})
+        return None
+    try:
+        ancien = HEBERGEMENTS.read_text(encoding="utf-8")
+        data = json.loads(ancien)
+        assert isinstance(data, dict) and isinstance(data.get("places"), list)
+    except Exception:
+        REPORT.append({"source": "Google : photos des hôtels", "ok": False, "erreur": "hebergements.json illisible : rien fait"})
+        return None
+    hotels = [p for p in data["places"] if isinstance(p, dict)]
+    prio = hebergements_prioritaires(hotels, events)
+    memoire = _lire_memoire_hebergements()
+    refus = _refus_google()
+    aujourd_hui = datetime.now().date()
+    jour = aujourd_hui.isoformat()
+    key = os.environ.get("GOOGLE_PLACES_KEY")
+    resume = {"jour": jour, "cherches": 0, "trouves": 0, "arret": None}
+    if cfg.get("enabled") and key and not temps_ecoule(FIN_ROBOT - 3 * 60):
+        G = _google_gratuit()
+        lot, vus = [], set()
+        for p in hotels:
+            pid, nom = p.get("id"), p.get("name")
+            if (not isinstance(pid, str) or pid in vus or not isinstance(nom, str) or pid in refus
+                    or (p.get("image") and not str(p["image"]).startswith(proxy + "?ref=")) or not distinctive_tokens(nom)):
+                continue
+            try:
+                float(p["lat"]), float(p["lon"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            vus.add(pid)
+            v = memoire.get(pid)
+            if isinstance(v, dict) and v.get("nom") == nom:
+                ok = v.get("statut") == "ok"
+                if not _a_relire(ok, v.get("seen"), v.get("essai"), aujourd_hui):
+                    continue
+                gid = v.get("gid") if isinstance(v.get("gid"), str) and G.ID_GOOGLE.fullmatch(v["gid"]) else None
+                rang = 0 if ok else 2                    # relire les photos trouvées d'abord, rechercher les introuvables en dernier
+            else:
+                gid, rang = None, 1                      # jamais cherché (ou nom changé sur OpenStreetMap)
+            lot.append((pid not in prio, rang, p, gid))
+        lot.sort(key=lambda x: (x[0], x[1]))
+        plafond = max(0, min(int(cfg.get("hebergements_par_passage") or 500), 5000))
+        taches = [(p, gid, p.get("city") or "Belgique") for _, _, p, gid in lot[:plafond]]
+        fin = min(time.time() + float(cfg.get("hebergements_minutes") or 4) * 60, DEBUT_ROBOT + FIN_ROBOT - 60)
+
+        def noter(p, e):
+            old = memoire.get(p["id"]) if isinstance(memoire.get(p["id"]), dict) else None
+            if e.get("statut") == "ok":
+                memoire[p["id"]] = {"statut": "ok", "nom": p["name"], "gid": e["gid"], "ref": e["ref"],
+                                    "credit": e.get("credit") or "Google Maps", "seen": jour}
+            elif old and old.get("statut") == "ok" and old.get("nom") == p["name"]:
+                memoire[p["id"]] = dict(old, essai=jour)              # une photo déjà trouvée n'est jamais perdue
+            else:
+                memoire[p["id"]] = dict({"statut": e.get("statut") if e.get("statut") in HEBERGEMENTS_STATUTS else "pas_sur",
+                                         "nom": p["name"], "seen": jour}, **({"gid": e["gid"]} if isinstance(e.get("gid"), str) else {}))
+
+        appels = G.COMPTEUR.n
+        if taches:
+            resume.update(_lot_gratuit(G, key, taches, fin, noter, lambda: _ecrire_memoire_hebergements(memoire, resume)))
+        resume.update(a_chercher=len(lot), restent=len(lot) - resume["cherches"], appels_gratuits=G.COMPTEUR.n - appels)
+    elif not key:
+        resume["arret"] = "pas de clé : photos déjà trouvées seulement"
+    _ecrire_memoire_hebergements(memoire, resume)
+    mises = appliquer_photos_hebergements(data, memoire, refus, proxy, prio, aujourd_hui)
+    texte = _texte_hebergements(data)
+    ecrit = False
+    try:
+        relu = json.loads(texte)
+        if (texte != ancien and len(texte.encode("utf-8")) <= HEBERGEMENTS_MAX_OCTETS
+                and len(relu["places"]) == len(json.loads(ancien)["places"])):
+            tmp = HEBERGEMENTS.with_suffix(".tmp")
+            tmp.write_text(texte, encoding="utf-8")
+            tmp.replace(HEBERGEMENTS)
+            ecrit = True
+    except Exception as ex:
+        resume["arret"] = f"hebergements.json pas réécrit ({type(ex).__name__})"
+    REPORT.append({"source": "Google : photos des hôtels (gratuit)", "ok": resume["arret"] is None or "temps" in str(resume["arret"])
+                   or "clé" in str(resume["arret"]), "erreur": resume["arret"], "cherches": resume["cherches"],
+                   "trouvees": resume["trouves"], "a_chercher": resume.get("a_chercher"), "restent": resume.get("restent"),
+                   "appels_gratuits": resume.get("appels_gratuits", 0), "proposables": len(prio),
+                   "proposables_avec_photo": sum(1 for p in hotels if p.get("id") in prio and p.get("image")),
+                   "photos_mises": mises, "fichier_reecrit": ecrit, "octets": len(texte.encode("utf-8"))})
+    return resume
 
 
 # ============================================================ Notes Google de tous les restos et bars (24/11/2026)
@@ -3938,6 +4318,14 @@ def main():
         REPORT.append({"source": "Photos des événements", "ok": False, "erreur": str(ex)[:300]})
         photos = None
     note_duree("Photos des événements", t)
+    t = time.time()
+    try:                                            # 8/12/2026 : photos des hôtels (appels gratuits), seulement avec « photos_gratuites »
+        photos_hebergements(uniq)
+    except Exception as ex:                         # une erreur ici ne doit jamais bloquer la mise à jour des événements
+        print(f"Photos des hôtels : ÉCHEC ({ex})", file=sys.stderr)
+        REPORT.append({"source": "Google : photos des hôtels (gratuit)", "ok": False,
+                       "erreur": str(ex)[:200].replace(os.environ.get("GOOGLE_PLACES_KEY") or "\0", "***")})
+    note_duree("Photos des hôtels", t)
     for e in uniq:
         fiches.finir(e)                             # lien des billets, prix cohérents, pas de champ vide
     try:                                            # combien de fiches complètes, champ par champ (fiches_completes.py)

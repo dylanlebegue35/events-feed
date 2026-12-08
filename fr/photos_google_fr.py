@@ -222,20 +222,23 @@ def fiche(gid, cle=None):
     return {"statut": "ok", "gid": gid, "ref": img.split("?ref=", 1)[1], "credit": credit}
 
 
-def chercher(p, nom_ville, cle=None):
-    """Le lieu sur Google, s'il y est sûrement (deux recherches d'accord), puis ses photos."""
+def chercher(p, nom_ville, cle=None, region="FR"):
+    """Le lieu sur Google, s'il y est sûrement (deux recherches d'accord), puis ses photos.
+    region : « FR » (ce robot) ou « BE » (8/12/2026 : le robot belge, build_events.py, s'en sert aussi pour ses lieux et
+    ses hôtels, avec les mêmes appels gratuits) ; toute autre valeur redevient « FR »."""
+    region = region if region in ("FR", "BE") else "FR"
     lat, lon = float(p["lat"]), float(p["lon"])
     dlat = 0.00135                                           # ~150 m de chaque côté
     dlon = dlat / max(0.2, math.cos(math.radians(lat)))
     a = appel(URL_RECHERCHE, MASQUE_RECHERCHE, {
-        "textQuery": p["name"], "languageCode": "fr", "regionCode": "FR", "pageSize": 1,
+        "textQuery": p["name"], "languageCode": "fr", "regionCode": region, "pageSize": 1,
         "locationRestriction": {"rectangle": {"low": {"latitude": lat - dlat, "longitude": lon - dlon},
                                               "high": {"latitude": lat + dlat, "longitude": lon + dlon}}}}, cle=cle)
     ida = premier_id(a)
     if not ida:
         return {"statut": "introuvable"}
     b = appel(URL_RECHERCHE, MASQUE_RECHERCHE, {
-        "textQuery": f"{p['name']}, {p.get('city') or nom_ville}", "languageCode": "fr", "regionCode": "FR", "pageSize": 1},
+        "textQuery": f"{p['name']}, {p.get('city') or nom_ville}", "languageCode": "fr", "regionCode": region, "pageSize": 1},
         cle=cle)
     if premier_id(b) != ida:
         return {"statut": "pas_sur"}

@@ -15,6 +15,12 @@
  "max_photo_lookups": 180,
  "_aide_photos_par_passage": "1/12/2026 : entre deux lectures de la semaine, chaque passage cherche aussi la photo de ce nombre de lieux jamais cherchés (Liège d'abord, activités « À faire autour » avant les restos ; les restos aussi depuis le 2/12) : ~4 800 lieux une seule fois, puis plus rien. Un peu au-delà du gratuit de Google (5 000 recherches par mois) le premier mois : payé par le crédit d'essai (choix de Dylan du 2/12 : « on ouvre en grand pendant l'essai, puis on se ressaisit »). 400 par passage depuis le 2/12 au soir (Dylan : « accélère ») : le plus que le robot accepte ; à redescendre après l'essai.",
  "photos_par_passage": 400,
+ "_aide_photos_gratuites": "8/12/2026, Dylan : « Oui, gratuit ». true = les photos Google des lieux ne passent plus par la recherche payante (Text Search Pro, 32 $ les 1 000 : étape de la semaine et rattrapage photos_par_passage, alors sautés) mais par les appels gratuits de la France (fr/photos_google_fr.py : deux recherches « identifiants seulement » d'accord, puis la liste des photos ; gratuit et sans limite, tout autre masque refusé avant de partir). À chaque passage : les références trouvées depuis plus de 30 jours relues (1 appel), puis les lieux jamais cherchés, au plus photos_gratuites_par_passage lieux et photos_gratuites_minutes minutes. Les hôtels de hebergements.json aussi (hebergements_par_passage, hebergements_minutes ; ceux que l'app propose d'abord), mémoire dans hebergements_photos.json. Les listes « top » (bars, restos, brunchs, communes) et les notes restent payantes. false = l'ancien fonctionnement.",
+ "photos_gratuites": true,
+ "photos_gratuites_par_passage": 1500,
+ "photos_gratuites_minutes": 5,
+ "hebergements_par_passage": 500,
+ "hebergements_minutes": 4,
  "cities": [
   {
    "name": "Liège",
