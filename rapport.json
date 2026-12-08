@@ -1,10 +1,10 @@
 {
-  "genere": "2026-12-08T05:37:23",
+  "genere": "2026-12-08T21:23:06",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
-      "page_caracteres": 14663,
+      "page_caracteres": 14752,
       "ia_a_trouve": 37,
       "gardes": 37,
       "ecartes": 0,
@@ -15,11 +15,13 @@
     {
       "source": "Les Ardentes (Liège)",
       "ok": true,
-      "page_caracteres": 7654,
+      "page_caracteres": 8548,
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "Tourisme Spa",
@@ -42,54 +44,64 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 51019,
+      "page_caracteres": 46359,
       "ia_a_trouve": 17,
       "gardes": 17,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40423,
-      "ia_a_trouve": 119,
-      "gardes": 119,
+      "page_caracteres": 41134,
+      "ia_a_trouve": 121,
+      "gardes": 121,
       "ecartes": 0,
+      "morceaux": 4,
+      "reponses_coupees": 1,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7427,
+      "page_caracteres": 7385,
       "ia_a_trouve": 4,
       "gardes": 4,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Province de Liège",
       "ok": true,
-      "page_caracteres": 14592,
+      "page_caracteres": 14642,
       "ia_a_trouve": 5,
       "gardes": 5,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Stavelot",
       "ok": true,
-      "page_caracteres": 38730,
+      "page_caracteres": 38383,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 12304,
-      "ia_a_trouve": 2,
-      "gardes": 0,
+      "page_caracteres": 12729,
+      "ia_a_trouve": 4,
+      "gardes": 2,
       "ecartes": 2,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -111,8 +123,6 @@
       "ia_a_trouve": 11,
       "gardes": 9,
       "ecartes": 2,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -127,10 +137,12 @@
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 6283,
+      "page_caracteres": 6245,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -145,19 +157,23 @@
     {
       "source": "Rockerill (Charleroi)",
       "ok": true,
-      "page_caracteres": 9667,
-      "ia_a_trouve": 7,
-      "gardes": 7,
+      "page_caracteres": 12432,
+      "ia_a_trouve": 12,
+      "gardes": 12,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Fuse (Bruxelles)",
       "ok": true,
-      "page_caracteres": 12329,
+      "page_caracteres": 12362,
       "ia_a_trouve": 6,
-      "gardes": 5,
-      "ecartes": 1,
+      "gardes": 6,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -172,19 +188,23 @@
     {
       "source": "Recyclart (Bruxelles)",
       "ok": true,
-      "page_caracteres": 2547,
+      "page_caracteres": 2805,
       "ia_a_trouve": 7,
-      "gardes": 6,
-      "ecartes": 1,
+      "gardes": 7,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6510,
+      "page_caracteres": 6393,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -199,25 +219,29 @@
     {
       "source": "Trix (Anvers)",
       "ok": true,
-      "page_caracteres": 10149,
-      "ia_a_trouve": 26,
-      "gardes": 26,
+      "page_caracteres": 10326,
+      "ia_a_trouve": 23,
+      "gardes": 23,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Het Depot (Louvain)",
       "ok": true,
-      "page_caracteres": 9106,
-      "ia_a_trouve": 15,
-      "gardes": 15,
+      "page_caracteres": 8864,
+      "ia_a_trouve": 14,
+      "gardes": 14,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Mars – Mons arts de la scène",
       "ok": true,
-      "page_caracteres": 13555,
+      "page_caracteres": 13534,
       "ia_a_trouve": 16,
       "gardes": 16,
       "ecartes": 0,
@@ -243,17 +267,9 @@
       "gardes": 116
     },
     {
-      "source": "Ticketmaster",
-      "ok": false,
-      "erreur": "quota du jour atteint",
-      "requetes_ratees": 28,
-      "erreurs_depuis": "2026-12-08",
-      "gardes_du_passage_precedent": 370
-    },
-    {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 25
+      "fusionnes": 49
     },
     {
       "source": "Fiches Facebook",
@@ -270,13 +286,13 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 1,
+      "pages_lues": 30,
       "pages_lues_par_ia": 25
     },
     {
       "source": "Images refusées à la relecture",
       "ok": true,
-      "retirees": 5
+      "retirees": 21
     },
     {
       "source": "Images choisies à la main",
@@ -286,7 +302,13 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Charleroi, Verviers, Arlon, Tournai, Anvers, Gand, Louvain, Bruges"
+      "erreur": "villes gardées du passage précédent : Liège, Louvain-la-Neuve, Louvain, Bruges, Hasselt, Bruxelles"
+    },
+    {
+      "source": "Google : photos des lieux (rattrapage)",
+      "ok": true,
+      "cherches": 145,
+      "restent": 0
     },
     {
       "source": "Google : notes des restos et bars",
@@ -295,8 +317,8 @@
       "lues": 0,
       "lectures_du_mois": 2000,
       "plafond": 2000,
-      "notes_publiees": 7711,
-      "retires": 154,
+      "notes_publiees": 7700,
+      "retires": 119,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -314,58 +336,57 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1682
+      "a_lire": 1684
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 40,
-      "cartes": 2667,
-      "reservations": 311
+      "sites_lus": 51,
+      "cartes": 2659,
+      "reservations": 310
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 30
+      "fusionnes": 25
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 6780,
-      "fichiers_ecrits": 0,
+      "references": 6830,
+      "fichiers_ecrits": 44,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 1900,
-      "total": 1911,
-      "copiees_dans_posters": 0,
-      "grandes_versions": 66,
-      "photos_du_lieu": 55,
+      "avec_photo": 1911,
+      "total": 1926,
+      "copiees_dans_posters": 44,
+      "grandes_versions": 74,
+      "photos_du_lieu": 56,
       "copies_effacees": 0,
-      "pages_relues": 0,
-      "secondes": 0
+      "pages_relues": 13,
+      "secondes": 54
     }
   ],
-  "avec_image": 1900,
-  "total": 1911,
+  "avec_image": 1911,
+  "total": 1926,
   "photos": {
-    "sans_photo": 11,
+    "sans_photo": 15,
     "raisons": {
-      "trop petite (334×272)": 1,
-      "aucune image": 8,
+      "aucune image": 13,
       "trop petite (414×414)": 1,
       "trop petite (430×226)": 1
     },
     "liste": [
       {
-        "id": "web-recyclart-bruxelles-reports-stadpluraal-the-non-ableist-city-2026-07-01",
-        "titre": "Reports: STADPLURAAL – The Non-Ableist City",
+        "id": "web-recyclart-bruxelles-stadpluraal-the-non-ableist-city-2026-07-01",
+        "titre": "STADPLURAAL – The Non-Ableist City",
         "lieu": "Recyclart",
         "ville": "Bruxelles",
         "source": "Recyclart (Bruxelles)",
-        "raison": "trop petite (334×272)"
+        "raison": "aucune image"
       },
       {
         "id": "web-visithuy-la-maison-du-p-re-no-l-2026-11-20",
@@ -373,6 +394,30 @@
         "lieu": "Huy",
         "ville": "Huy",
         "source": "VisitHuy",
+        "raison": "aucune image"
+      },
+      {
+        "id": "local-patinoire-arlon-2026",
+        "titre": "Patinoire de Noël d'Arlon (Arlon On Ice)",
+        "lieu": "Place Léopold",
+        "ville": "Arlon",
+        "source": "Site officiel (8/12)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "local-patinoire-anvers-2026",
+        "titre": "Patinoire de Winter in Antwerpen",
+        "lieu": "Groenplaats",
+        "ville": "Anvers",
+        "source": "Site officiel (8/12)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "local-patinoire-keerbergen-2026",
+        "titre": "Patinoire Keerbergen Schaatst",
+        "lieu": "Gemeenteplein",
+        "ville": "Keerbergen",
+        "source": "Site officiel (8/12)",
         "raison": "aucune image"
       },
       {
@@ -392,10 +437,10 @@
         "raison": "trop petite (414×414)"
       },
       {
-        "id": "web-standard-de-li-ge-sl16-fc-rsc-habay-la-neuve-2026-12-13",
-        "titre": "SL16 FC - RSC Habay-La-Neuve",
-        "lieu": "Terrain P3",
-        "ville": "Seraing",
+        "id": "web-standard-de-li-ge-zulte-waregem-standard-de-li-ge-2026-12-12",
+        "titre": "Zulte Waregem - Standard de Liège",
+        "lieu": "Elindus Arena",
+        "ville": "Waregem",
         "source": "Standard de Liège",
         "raison": "aucune image"
       },
@@ -440,6 +485,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "web-pays-de-herve-escape-game-du-pays-de-herve-s-ance-10h30-2027-01-03",
+        "titre": "Escape Game du Pays de Herve (séance 10h30)",
+        "lieu": "Maison du Tourisme du Pays de Herve",
+        "ville": "Herve",
+        "source": "Pays de Herve",
+        "raison": "aucune image"
+      },
+      {
         "id": "fb-1856752628653821",
         "titre": "Soirée fax x old rams",
         "lieu": "Chez Fax Verviers",
@@ -450,27 +503,27 @@
     ]
   },
   "fiches": {
-    "total": 1911,
-    "photo": 1900,
-    "debut": 1696,
-    "fin": 844,
-    "prix": 450,
-    "reservation": 1148,
-    "adresse": 1835
+    "total": 1926,
+    "photo": 1911,
+    "debut": 1705,
+    "fin": 854,
+    "prix": 445,
+    "reservation": 1162,
+    "adresse": 1850
   },
-  "minutes": 13.7,
+  "minutes": 19.8,
   "durees": {
-    "Spa-Francorchamps": 10,
+    "Spa-Francorchamps": 8,
     "Manuel": 0,
-    "Pages web (IA)": 156,
+    "Pages web (IA)": 460,
     "Agendas WordPress": 2,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 15,
+    "Ticketmaster": 25,
     "Doublons": 0,
     "Pages des billetteries": 136,
-    "Lieux": 502,
-    "Photos des événements": 0
+    "Lieux": 503,
+    "Photos des événements": 54
   }
 }
