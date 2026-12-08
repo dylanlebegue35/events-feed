@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-07T20:47:44",
+  "genere": "2026-12-08T00:40:29",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -8,6 +8,8 @@
       "ia_a_trouve": 37,
       "gardes": 37,
       "ecartes": 0,
+      "morceaux": 3,
+      "reponses_coupees": 1,
       "extrait_reponse_ia": ""
     },
     {
@@ -40,9 +42,9 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 44493,
-      "ia_a_trouve": 18,
-      "gardes": 18,
+      "page_caracteres": 51019,
+      "ia_a_trouve": 17,
+      "gardes": 17,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -51,7 +53,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40423,
+      "page_caracteres": 40426,
       "ia_a_trouve": 119,
       "gardes": 119,
       "ecartes": 0,
@@ -91,6 +93,8 @@
       "ia_a_trouve": 2,
       "gardes": 0,
       "ecartes": 2,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -114,10 +118,12 @@
     {
       "source": "Village de Noël (Liège)",
       "ok": true,
-      "page_caracteres": 17938,
+      "page_caracteres": 17483,
       "ia_a_trouve": 46,
       "gardes": 46,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -177,10 +183,12 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6371,
+      "page_caracteres": 6510,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -204,19 +212,23 @@
     {
       "source": "Het Depot (Louvain)",
       "ok": true,
-      "page_caracteres": 8979,
+      "page_caracteres": 9106,
       "ia_a_trouve": 15,
       "gardes": 15,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Mars – Mons arts de la scène",
       "ok": true,
       "page_caracteres": 14195,
-      "ia_a_trouve": 18,
-      "gardes": 18,
+      "ia_a_trouve": 15,
+      "gardes": 15,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -234,35 +246,43 @@
       "source": "Facebook (service tiers)",
       "ok": true,
       "etat": "pas encore l'heure",
-      "gardes": 118
+      "gardes": 116
+    },
+    {
+      "source": "Ticketmaster",
+      "ok": false,
+      "erreur": "quota du jour atteint",
+      "requetes_ratees": 28,
+      "erreurs_depuis": "2026-12-08",
+      "gardes_du_passage_precedent": 378
     },
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 49
+      "fusionnes": 24
     },
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 1097,
+      "fiches": 1084,
       "annules": 5,
-      "heures": 1085,
-      "fins": 617,
-      "billets": 361,
-      "adresses": 508,
-      "positions": 707,
-      "prix": 184
+      "heures": 1072,
+      "fins": 611,
+      "billets": 358,
+      "adresses": 500,
+      "positions": 699,
+      "prix": 182
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 1,
+      "pages_lues": 9,
       "pages_lues_par_ia": 25
     },
     {
       "source": "Images refusées à la relecture",
       "ok": true,
-      "retirees": 21
+      "retirees": 5
     },
     {
       "source": "Images choisies à la main",
@@ -272,13 +292,7 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Verviers, Tournai, Anvers, Gand, Bruges, Bruxelles, Namur, Mons, Charleroi"
-    },
-    {
-      "source": "Google : photos des lieux (rattrapage)",
-      "ok": true,
-      "cherches": 1,
-      "restent": 0
+      "erreur": "villes gardées du passage précédent : Liège, Tournai, Anvers, Gand, Louvain, Charleroi, Verviers, Huy, Arlon"
     },
     {
       "source": "Google : notes des restos et bars",
@@ -287,8 +301,8 @@
       "lues": 0,
       "lectures_du_mois": 2000,
       "plafond": 2000,
-      "notes_publiees": 5231,
-      "retires": 36,
+      "notes_publiees": 7712,
+      "retires": 168,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -306,42 +320,42 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 841
+      "a_lire": 1682
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 44,
-      "cartes": 1718,
-      "reservations": 191
+      "sites_lus": 40,
+      "cartes": 2670,
+      "reservations": 312
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 24
+      "fusionnes": 31
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 6781,
-      "fichiers_ecrits": 256,
+      "references": 6780,
+      "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 1916,
-      "total": 1927,
-      "copiees_dans_posters": 0,
-      "grandes_versions": 67,
-      "photos_du_lieu": 61,
+      "avec_photo": 1898,
+      "total": 1909,
+      "copiees_dans_posters": 13,
+      "grandes_versions": 66,
+      "photos_du_lieu": 55,
       "copies_effacees": 0,
-      "pages_relues": 0,
-      "secondes": 0
+      "pages_relues": 2,
+      "secondes": 6
     }
   ],
-  "avec_image": 1916,
-  "total": 1927,
+  "avec_image": 1898,
+  "total": 1909,
   "photos": {
     "sans_photo": 11,
     "raisons": {
@@ -442,27 +456,27 @@
     ]
   },
   "fiches": {
-    "total": 1927,
-    "photo": 1916,
-    "debut": 1712,
-    "fin": 852,
-    "prix": 426,
-    "reservation": 1154,
-    "adresse": 1851
+    "total": 1909,
+    "photo": 1898,
+    "debut": 1696,
+    "fin": 844,
+    "prix": 433,
+    "reservation": 1146,
+    "adresse": 1834
   },
-  "minutes": 11.0,
+  "minutes": 13.0,
   "durees": {
     "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 57,
+    "Pages web (IA)": 233,
     "Agendas WordPress": 1,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
-    "Doublons": 1,
-    "Pages des billetteries": 98,
-    "Lieux": 474,
-    "Photos des événements": 0
+    "Ticketmaster": 15,
+    "Doublons": 0,
+    "Pages des billetteries": 111,
+    "Lieux": 407,
+    "Photos des événements": 6
   }
 }
