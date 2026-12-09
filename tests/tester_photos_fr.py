@@ -277,6 +277,11 @@ q1 = R.propre(dict(_p, image_credit="Photo : X · vl-media / https://vl-media.fr
 q2 = R.propre(dict(_p, image_credit="Photo : X · Auteur / Wikimedia Commons, CC BY 3.0"))
 verif("propre : une image ne sort jamais avec un crédit vidé (lien dans le crédit → ni crédit ni image) ; crédit propre gardé",
       q1 and q1["image"] is None and q1["image_credit"] is None and q2 and q2["image"] == IMG_A and q2["image_credit"])
+AFF = "https://cdt66.tourinsoft.com/upload/affiche.jpg"
+q3 = R.propre(dict(_p, image=AFF, image_credit="Mairie, réservations au 06 12 34 56 78"))
+q4 = R.propre(dict(_p, image="https://exemple.fr/salle.jpg", image_lieu=True, image_credit="Photo : Salle · www.arnaque.top"))
+verif("propre : l'affiche propre d'un événement (sa source) reste si son crédit est vidé ; une photo de lieu, non",
+      q3 and q3["image"] == AFF and q3["image_credit"] is None and q4 and q4["image"] is None)
 R.REFUS_FILE.write_text(json.dumps({"images": [IMG_S]}), encoding="utf-8")
 R._choisies = None
 verif("relues : une photo refusée à la main ne revient pas", choisie() is None)

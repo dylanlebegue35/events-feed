@@ -1805,7 +1805,10 @@ def propre(e):
                or any(m.group(0).rsplit(".", 1)[-1].split("/")[0].lower() not in ("com", "fr", "org", "net", "be", "eu")
                       for m in LIEN_NU.finditer(c_))):
         e["image_credit"] = None
-        e["image"] = None            # 9/12 : une image ne sort jamais sans le crédit qu'elle avait (licence, auteur)
+        # 9/12 : une photo dont la licence exige le crédit (Wikimedia Commons, photo de lieu) ne sort jamais sans lui ;
+        # l'affiche propre d'un événement, donnée par sa source, reste
+        if e.get("image_lieu") or "wikimedia.org/" in str(e.get("image") or ""):
+            e["image"] = None
     # « source » montre le nom de l'agenda (libre sur OpenAgenda) : piégé, on ne garde que le nom de la source
     if e.get("source") and piege(str(e["source"])):
         e["source"] = str(e["source"]).split(" (")[0][:40]
