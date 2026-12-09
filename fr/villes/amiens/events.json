@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T15:25:48",
+ "generated": "2026-12-09T19:33:31",
  "events": [
   {
    "id": "dt-3c80eb6e-0b82-3de3-a932-e10f0904c815",
@@ -783,8 +783,8 @@
    "lon": 2.272155,
    "start": "2027-01-08T20:30:00",
    "end": "2027-01-08T20:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Amiens-France-Z%C3%A9nith-d-Amiens-01.jpg/1280px-Amiens-France-Z%C3%A9nith-d-Amiens-01.jpg",
+   "image_credit": "Photo : Zénith d'Amiens · CEphoto, Uwe Aranas / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/de-michel-berger-a-france-gall-tribute-billet/idmanif/657321/idseance/4321290",
    "page_url": null,
    "summary": "DE MICHEL BERGER A FRANCE GALL-TRIBUTE à Amiens, ZENITH D'AMIENS",
@@ -793,7 +793,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "dt-8113601c-09a4-3690-a92c-05ff879b8ee5",
@@ -959,8 +960,8 @@
    "lon": 2.272155,
    "start": "2027-01-17T18:00:00",
    "end": "2027-01-17T18:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Amiens-France-Z%C3%A9nith-d-Amiens-01.jpg/1280px-Amiens-France-Z%C3%A9nith-d-Amiens-01.jpg",
+   "image_credit": "Photo : Zénith d'Amiens · CEphoto, Uwe Aranas / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/500-voix-pour-johnny-billet/idmanif/652700/idseance/4294383",
    "page_url": null,
    "summary": "500 VOIX POUR JOHNNY à Amiens, ZENITH D'AMIENS",
@@ -969,7 +970,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7kkav",
@@ -1443,8 +1445,8 @@
    "lon": 2.272155,
    "start": "2027-02-05T20:00:00",
    "end": "2027-02-05T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Amiens-France-Z%C3%A9nith-d-Amiens-01.jpg/1280px-Amiens-France-Z%C3%A9nith-d-Amiens-01.jpg",
+   "image_credit": "Photo : Zénith d'Amiens · CEphoto, Uwe Aranas / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/magic-system-billet/idmanif/656269/idseance/4317057",
    "page_url": null,
    "summary": "MAGIC SYSTEM à Amiens, ZENITH D'AMIENS",
@@ -1453,7 +1455,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "dt-323f6fcd-8192-388a-ac1f-ed08dcff2547",
@@ -1493,6 +1496,50 @@
    "page_url": null,
    "summary": "Après la tournée triomphale d’Adieu Hier, Fabrice Eboué revient avec un Nouveau Spectacle",
    "price_from": 42.0,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Ticketmaster"
+  },
+  {
+   "id": "dt-9f599228-d896-34be-8099-21e85fee505b",
+   "title": "Le Carnaval des Lanternes",
+   "category": "fair",
+   "venue": "Amiens",
+   "city": "Amiens",
+   "lat": 49.8986189,
+   "lon": 2.3006933,
+   "start": "2027-02-07T16:00:00",
+   "end": "2027-02-07T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Ce quartier comme un village où court la rumeur d’une fête à venir et ches nazus d’San Leu nous y invitent pour célébrer la vie, le côte à côte, le temps, la poésie, la fierté d’être de là et d’ouvrir grandes les rues pour toustes autour d’un feu de joie. Il y aura du bleu des lumières, des masques effigies et costumes, mascarade, ramdam, charivari ... et vous, des nazus, loups, lanternes, ourse et sirène, Sami Hallyday le cousin electroyéyé ...mais surtout vous ! c’est carnaval et c’est à vous !",
+   "price_from": null,
+   "free": true,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "tm-ZkyMmBwZ1A78Pa0",
+   "title": "La Légende d'Auria",
+   "category": "theatre",
+   "venue": "AUDITORIUM DE MEGACITE",
+   "city": "Amiens",
+   "lat": 49.896826,
+   "lon": 2.272155,
+   "start": "2027-02-07T18:00:00",
+   "end": "2027-02-07T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/la-legende-d-auria-billet/idmanif/651379/idseance/4425264",
+   "page_url": null,
+   "summary": "LA LÉGENDE D'AURIA à Amiens, AUDITORIUM DE MEGACITE",
+   "price_from": null,
    "free": null,
    "hours": null,
    "audience": [],
