@@ -1945,6 +1945,66 @@ def restos_cartes(lieux, max_reads=150):
 PLACE_TEXT = {"name": 120, "kind": 30, "kind_label": 40, "city": 60, "address": 200, "hours": 400, "pitch": 300,
               "offer": 160, "image_credit": 120}
 
+SLUG_LIEU = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+
+
+def slug_texte(s):
+    """« Café l'Œil » → « cafe-l-oeil » : lettres sans accents, chiffres et tirets."""
+    s = unicodedata.normalize("NFKD", s if isinstance(s, str) else "")
+    for a, b in (("œ", "oe"), ("Œ", "oe"), ("æ", "ae"), ("Æ", "ae"), ("ß", "ss"), ("ø", "o"), ("Ø", "o"), ("ł", "l"), ("Ł", "l")):
+        s = s.replace(a, b)
+    s = "".join(ch for ch in s if not unicodedata.combining(ch)).lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def _couper_slug(s, n):
+    """Coupe une adresse à n caractères au plus, entre deux mots si possible."""
+    if len(s) <= n:
+        return s
+    coupe = s[:n]
+    if s[n] != "-" and "-" in coupe:
+        coupe = coupe.rsplit("-", 1)[0]
+    return coupe.strip("-")
+
+
+def slug_auto(nom, ville):
+    """L'adresse proposée pour un lieu : « nom-ville » (« magic-pasta-tubize »), 40 caractères au plus.
+    La ville n'est pas répétée si elle est déjà dans le nom (« grand-curtius-liege »)."""
+    n, v = slug_texte(nom) or "lieu", slug_texte(ville)
+    if not v or f"-{v}-" in f"-{n}-":
+        return _couper_slug(n, 40)
+    if len(v) > 20:
+        return _couper_slug(f"{n}-{v}", 40)
+    return f"{_couper_slug(n, 39 - len(v))}-{v}"
+
+
+def attribuer_slugs(lieux, prev):
+    """Donne à chaque lieu son adresse vivyo.app/lieu/<slug> (9/12/2026 : un lien par lieu pour les pubs Instagram).
+    Une adresse publiée ne change plus : celle du passage précédent est gardée, même si le lieu change de nom. Les
+    adresses fixées à la main (lieux_choisis.json, QR imprimés) sont déjà posées et passent avant tout. Les autres
+    lieux reçoivent « nom-ville », puis « nom-ville-2 », « -3 »… si elle est prise, dans l'ordre des identifiants
+    (toujours le même résultat d'un passage à l'autre). Renvoie (nouvelles adresses, adresses gardées)."""
+    pris = {q["slug"] for q in lieux if q.get("slug")}
+    avant = {p.get("id"): p.get("slug") for p in prev if isinstance(p, dict) and isinstance(p.get("slug"), str)}
+    reprises = 0
+    for q in lieux:
+        s = avant.get(q["id"])
+        if not q.get("slug") and s and SLUG_LIEU.fullmatch(s) and len(s) <= 40 and s not in pris:
+            q["slug"] = s
+            pris.add(s)
+            reprises += 1
+    nouvelles = 0
+    for q in sorted((q for q in lieux if not q.get("slug")), key=lambda q: q["id"]):
+        base = slug_auto(q.get("name"), q.get("city"))
+        s, k = base, 2
+        while s in pris:
+            s = f"{_couper_slug(base, 40 - len(str(k)) - 1)}-{k}"
+            k += 1
+        q["slug"] = s
+        pris.add(s)
+        nouvelles += 1
+    return nouvelles, reprises
+
 
 def _safe_place(p):
     """Dernier contrôle avant places.json, que l'app télécharge : un seul lieu mal formé (nom manquant, latitude en
@@ -2210,11 +2270,21 @@ def build_places():
     REPORT.append({"source": "Lieux en double (même site, moins de 150 m)", "ok": True, "fusionnes": len(fusions)})
     seen = set()
     lieux = [q for q in (_safe_place(p) for p in lieux) if q and not (q["id"] in seen or seen.add(q["id"]))]
+    # seules les adresses fixées à la main (lieux_choisis.json) viennent des fiches : une fiche reprise de la liste
+    # précédente porte déjà son adresse automatique, redonnée plus bas (attribuer_slugs) avec les mêmes règles pour tous
+    manuels = {c.get("id"): c.get("slug") for c in chosen if isinstance(c.get("slug"), str)}
+    for q in lieux:
+        if q.get("slug") and manuels.get(q["id"]) != q["slug"]:
+            q["slug"] = None
     slugs = set()      # une adresse vivyo.app/lieu/<slug> = un seul lieu : le premier la garde
     for q in lieux:
         if q.get("slug") and (q["slug"] in slugs or slugs.add(q["slug"])):
             REPORT.append({"source": "Lieux", "ok": False, "erreur": f"adresse /lieu/{q['slug']} en double : gardée pour un seul lieu"})
             q["slug"] = None
+    # 9/12/2026 : chaque lieu a son adresse vivyo.app/lieu/<slug> (liens des pubs et stories Instagram)
+    nouvelles, reprises = attribuer_slugs(lieux, prev)
+    REPORT.append({"source": "Adresses des lieux (vivyo.app/lieu/…)", "ok": True, "fixees_a_la_main": len(slugs),
+                   "gardees": reprises, "nouvelles": nouvelles})
     # liens photo tels qu'ils seront publiés (courts si « photo_liens_courts » vaut true) : l'allègement mesure le vrai fichier
     table_photos = _lire_table_photos()           # la table telle qu'elle est en ligne (passages précédents)
     lieux, refs_photos = liens_photos_publies(lieux, table_photos, court=liens_courts_actifs())

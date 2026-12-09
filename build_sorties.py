@@ -56,6 +56,10 @@ NAVIGATEUR = "Mozilla/5.0 (compatible; VivyoBot/1.0; +https://vivyo.app)"
 HEURE_INCONNUE = "T10:00:00"   # le robot met 10 h quand la page ne donne pas l'heure
 MAX_PAR_PAGE = 60
 LIEUX = ICI / "places.json"     # les lieux qui ont une adresse courte (« slug ») ont leur page vivyo.app/lieu/<slug>
+# 9/12/2026 : tous les lieux ont maintenant une adresse (liens des pubs Instagram), mais seuls ceux dont l'adresse est
+# fixée à la main ici (partenaires, QR imprimés) ont une page fabriquée par le robot, avec leurs dates. Les autres :
+# petite page faite à la volée par le Worker vivyo-sorties à partir de places.json (rien de plus dans le dépôt).
+CHOISIS = ICI / "lieux_choisis.json"
 APP_ID = "6833678212"
 APP_STORE = f"https://apps.apple.com/be/app/id{APP_ID}"
 MAX_PAR_LIEU = 40
@@ -588,18 +592,28 @@ def evenements_du_lieu(lieu, evenements, maintenant):
     return garde[:MAX_PAR_LIEU]
 
 
-def lieux_avec_page(chemin=LIEUX):
+def slugs_choisis(chemin=CHOISIS):
+    """Les adresses fixées à la main dans lieux_choisis.json. Fichier illisible : aucune (jamais 9 000 pages d'un coup)."""
+    try:
+        donnees = json.loads(Path(chemin).read_text(encoding="utf-8"))
+        return {c["slug"] for c in donnees.get("lieux", []) if isinstance(c, dict) and isinstance(c.get("slug"), str)}
+    except (OSError, ValueError, AttributeError, TypeError):
+        return set()
+
+
+def lieux_avec_page(chemin=LIEUX, choisis=CHOISIS):
     try:
         donnees = json.loads(Path(chemin).read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return []
+    a_la_main = slugs_choisis(choisis)
     lieux = []
     for p in donnees.get("places", []) if isinstance(donnees, dict) else []:
         if not isinstance(p, dict):
             continue
         slug = p.get("slug")
         lat, lon = nombre(p.get("lat"), -90, 90), nombre(p.get("lon"), -180, 180)
-        if isinstance(slug, str) and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) and len(slug) <= 40 \
+        if isinstance(slug, str) and slug in a_la_main and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) and len(slug) <= 40 \
                 and lat is not None and lon is not None and texte(p.get("name"), 120):
             lieux.append({"slug": slug, "name": texte(p.get("name"), 120), "lat": lat, "lon": lon,
                           "kind_label": texte(p.get("kind_label"), 40), "city": texte(p.get("city"), 60),
@@ -746,6 +760,7 @@ def main():
     p.add_argument("--events", default=str(ICI / "events.json"))
     p.add_argument("--sortie", default=str(SORTIE))
     p.add_argument("--lieux", default=str(LIEUX))
+    p.add_argument("--choisis", default=str(CHOISIS), help="lieux_choisis.json : les adresses qui ont une page")
     p.add_argument("--sans-verification", action="store_true", help="ne pas vérifier que les photos s'affichent (tests)")
     a = p.parse_args()
     maintenant = lire_date(a.maintenant) if a.maintenant else datetime.now(BRUXELLES)
@@ -758,7 +773,7 @@ def main():
             choix[ville] = choisir(evenements, ville, maintenant)
         except Exception as erreur:
             ratees.append(f"{ville} ({type(erreur).__name__}: {erreur})")
-    lieux, du_lieu = lieux_avec_page(a.lieux), {}
+    lieux, du_lieu = lieux_avec_page(a.lieux, a.choisis), {}
     for lieu in lieux:
         try:
             du_lieu[lieu["slug"]] = evenements_du_lieu(lieu, evenements, maintenant)
