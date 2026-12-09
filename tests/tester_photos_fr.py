@@ -6,7 +6,8 @@ Utilisation : python3 tests/tester_photos_fr.py [dossier d'events-feed]
 Ce qui est testé (faux réseau : aucune image n'est téléchargée, rien ne sort de la machine) :
 - DATAtourisme : une adresse d'image donnée en liste est lue ; la grande version (Aveyron, 1 200 px) est essayée d'abord,
   la taille d'origine ensuite ; une photo de banque d'images (crédit) n'est jamais prise ;
-- serveurs d'images ajoutés (Pyrénées-Orientales, Aveyron, Tourism System, Constellation) acceptés, leurs imitations refusées ;
+- serveurs d'images ajoutés (Pyrénées-Orientales, Tourism System) acceptés, leurs imitations refusées ; Aveyron et
+  Constellation refusés (relecture du 9/12 : 49 % et 40 % d'images refusées) ; « Chemin des crèches » sans vraie affiche ;
 - banque d'images reconnue au nom du fichier (Unsplash, Pexels, Pixabay « market-3860952_960_720.jpg »), sans fausse alerte ;
 - une affiche refusée à la main l'est sous toutes ses tailles ;
 - photo du lieu : une salle Ticketmaster placée à 390 m de son lieu relu, ou écrite autrement (« ZENITH - SAINT ETIENNE »),
@@ -100,9 +101,13 @@ verif("DATAtourisme : une photo créditée « Adobe Stock » n'est jamais prise"
 
 # ------------------------------------------------------------------ 2. serveurs d'images et banques d'images
 H = lambda u: bool(R.HOTES_IMAGES.match(u))
-verif("serveurs ajoutés acceptés (Pyrénées-Orientales, Aveyron, Tourism System, Constellation)",
-      all(H(u) for u in ("https://cdt66.tourinsoft.com/upload/a.jpg", AV, "https://medias.tourism-system.com/d/d/1_a.jpg",
-                         "https://cnstlltn.com/1024x768/x/a.jpg")))
+verif("serveurs ajoutés acceptés (Pyrénées-Orientales, Tourism System)",
+      all(H(u) for u in ("https://cdt66.tourinsoft.com/upload/a.jpg", "https://medias.tourism-system.com/d/d/1_a.jpg")))
+verif("serveurs retirés après relecture (Aveyron 49 %, Constellation 40 % d'images refusées) : jamais acceptés",
+      not H(AV) and not H("https://cnstlltn.com/1024x768/x/a.jpg"))
+_sa = R._titres_sans_affiche()
+verif("« Chemin des crèches » : l'illustration commune à toutes les communes n'est jamais prise pour une affiche",
+      bool(_sa and _sa.search(R.plat("Chemin des Crèches - Boulzicourt"))))
 verif("imitations de ces serveurs refusées",
       not any(H(u) for u in ("https://cdt66.tourinsoft.com.piege.example/a.jpg", "https://medias.hit.enaveyron.fr.evil.example/a.jpg",
                              "https://faux-cnstlltn.com/a.jpg", "http://cdt66.tourinsoft.com/upload/a.jpg", "https://tourinsoft.com/a.jpg")))
@@ -131,6 +136,9 @@ def faux_verifier(u):
 
 
 R.verifier_image = faux_verifier
+# le mécanisme des grandes versions reste (si un serveur de ce genre revient) : essayé avec l'Aveyron réautorisé pour le test
+_hotes = R.HOTES_IMAGES
+R.HOTES_IMAGES = __import__("re").compile(_hotes.pattern.replace("medias\\.tourism-system", "medias\\.hit\\.enaveyron\\.fr|medias\\.tourism-system"), _hotes.flags)
 ev = lambda i, imgs, src="DATAtourisme (offices de tourisme)": {"id": f"dt-{i}", "title": f"Fête {i}", "source": src,
                                                                   "_images": list(imgs), "image_credit": "Mairie"}
 R._cache_images.clear()
@@ -150,6 +158,7 @@ reponses.clear()
 e1 = ev(1, [GRAND, AV])
 R.choisir_images([e1], {R.cle_image(GRAND)})
 verif("choix : une affiche refusée à la main l'est sous toutes ses tailles (la petite ne revient pas)", e1.get("image") is None)
+R.HOTES_IMAGES = _hotes
 
 # ------------------------------------------------------------------ 4. photo du lieu : même salle, écrite autrement ou placée à côté
 import math   # noqa: E402

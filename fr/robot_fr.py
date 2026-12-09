@@ -1425,8 +1425,10 @@ HOTES_IMAGES = re.compile(r"^https://([a-z0-9-]+\.)*(img\.openagenda\.com|cdn\.o
                           r"cdn\.paris\.fr|static\.apidae-tourisme\.com|[a-z0-9-]+\.media\.tourinsoft\.eu|"
                           r"opendata\.tourisme-alsace\.info|opendata\.sitlor\.fr|[a-z0-9-]+\.decibelles-data\.media|"
                           # 9/12 : les serveurs d'images d'autres offices de tourisme de DATAtourisme (Pyrénées-Orientales,
-                          # Aveyron, Tourism System, Constellation) : 330 affiches jetées parce que leur serveur manquait
-                          r"cdt[0-9]{2,3}\.tourinsoft\.com|medias\.hit\.enaveyron\.fr|medias\.tourism-system\.com|cnstlltn\.com|"
+                          # Tourism System). Relecture de toutes leurs images le 9/12 : Aveyron (medias.hit.enaveyron.fr, 49 %
+                          # refusées) et Constellation (cnstlltn.com, 40 %) donnent trop d'affiches de texte, de logos et de
+                          # clipart : pas autorisés ; Pyrénées-Orientales 19 %, Tourism System 31 %, refus notés un par un
+                          r"cdt[0-9]{2,3}\.tourinsoft\.com|medias\.tourism-system\.com|"
                           r"s1\.ticketm\.net|media\.ticketmaster\.[a-z.]+|upload\.wikimedia\.org|thumb\.wikimedia\.org)/|"
                           r"^https://raw\.githubusercontent\.com/dylanlebegue35/events-feed/main/(fr|posters|photos_lieux)/", re.I)
 IMG_PAR_DEFAUT = re.compile(r"/(?:[^/?#]*[-_])?(?:default|placeholder|fallback|logo|og[-_]?image|share|sharing|social)"
