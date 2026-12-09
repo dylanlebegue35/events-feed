@@ -2698,12 +2698,17 @@ def wordpress_agendas():
         try:
             api = s["url"].rstrip("/") + f"/wp-json/tribe/events/v1/events?per_page=50&start_date={TODAY.isoformat()}"
             items = json.loads(fetch(api, timeout=25)).get("events", [])
+            limite, vus = s.get("max_dates_par_titre"), {}     # spectacle rejoué sans cesse : seulement les prochaines dates
             for it in items:
                 title = html.unescape(it.get("title") or "").strip()
                 sd = datetime.fromisoformat(it["start_date"].replace(" ", "T"))
                 ed = datetime.fromisoformat((it.get("end_date") or it["start_date"]).replace(" ", "T"))
                 if not title or ed.date() < TODAY or re.match(r"(ferm[ée]|fermeture|closed)\b", title, re.I):
                     continue                # « Fermé » : un jour de fermeture, pas un événement
+                if limite:
+                    vus[title.casefold()] = vus.get(title.casefold(), 0) + 1
+                    if vus[title.casefold()] > limite:
+                        continue
                 v = it.get("venue") or {}
                 venue, city = html.unescape(v.get("venue") or s["venue"]), v.get("city") or s["city"]
                 pos = [float(v["geo_lat"]), float(v["geo_lng"])] if v.get("geo_lat") and v.get("geo_lng") else geocode(venue, city)
