@@ -630,6 +630,28 @@ DT_FICHIER = Path(tempfile.gettempdir()) / "vivyo_datatourisme_evenements.json.g
 # l'outil qui a servi à faire la vraie affiche ; ces visuels-là se jugent sur planche.
 BANQUE_IMAGES = re.compile(r"pixabay|unsplash|freepi[ck]|shutterstock|ado[bn]e ?stock|istock|getty|pexels|123rf|"
                            r"depositphotos|dreamstime|fotolia|stock ?photo|\bstock\b|alamy|bigstock|envato|vecteezy|rawpixel", re.I)
+# 9/12 : le crédit ne suffit pas, le nom du fichier trahit aussi la banque d'images (« …-unsplash.jpg »,
+# « christmas-market-6879085-1280.jpg » de Pixabay, « pexels-… ») : 30 photos de banque étaient dans les fichiers du 9/12
+BANQUE_FICHIER = re.compile(r"(^|[^a-z])(pixabay|unsplash|freepik|shutterstock|adobestock|istock|getty|pexels|123rf|depositphotos|"
+                            r"dreamstime|fotolia|alamy|bigstock|envato|vecteezy|rawpixel)([^a-z]|$)|"
+                            r"^[a-z]+(-[a-z]+)*-\d{6,8}[-_](1280|1920|960|640)([-_]\d+)*\.(jpe?g|png|webp)$", re.I)
+
+
+def image_de_banque(u):
+    """Le nom du fichier d'une image dit qu'elle vient d'une banque d'images (Unsplash, Pixabay, Pexels…)."""
+    nom = str(u or "").split("?", 1)[0].rstrip("/").rsplit("/", 1)[-1]
+    return bool(BANQUE_FICHIER.search(nom))
+
+
+# 9/12 : certains offices de tourisme servent la même photo en plusieurs tailles ; la plus grande d'abord, la taille
+# donnée par la source ensuite (si la grande n'existe pas, l'image d'origine est vérifiée au tour suivant)
+GRANDES_VERSIONS = [(re.compile(r"^(https?://medias\.hit\.enaveyron\.fr/fiches/\d+/images/[\w-]+/)(?:[1-9]\d{2}|1[01]\d{2})\.webp$"),
+                     r"\g<1>1200.webp")]
+
+
+def grandes_versions(u):
+    out = [rx.sub(rep, u) for rx, rep in GRANDES_VERSIONS if rx.match(u)]
+    return list(dict.fromkeys(out + [u]))
 DT_TYPES = [("Festival", "festival"), ("ScreeningEvent", "cinema"), ("MusicEvent", "concert"), ("Concert", "concert"),
             ("TheaterEvent", "theatre"), ("ShowEvent", "theatre"), ("DanceEvent", "theatre"), ("ComedyEvent", "theatre"),
             ("ExhibitionEvent", "expo"), ("Exhibition", "expo"), ("SportsEvent", "sport"), ("SportsCompetition", "sport"),
@@ -882,10 +904,12 @@ def datatourisme(vs, maintenant, horizon):
                 credit = " ".join(str(c) for c in _trouve(r_, "credits"))
                 if BANQUE_IMAGES.search(credit):
                     continue
+                # un « locator » peut être une liste d'adresses (9/12 : « [{'@value': …}, …] » était lu comme un texte)
                 for loc in _trouve(r_, "ebucore:locator"):
-                    u = str(_val(loc) or "")
-                    if u.startswith(("https://", "http://")):
-                        images.append((u, texte(credit, 100) or None))
+                    for v_ in _liste(loc):
+                        u = str(_val(v_) or "")
+                        if u.startswith(("https://", "http://")) and not any(u == x for x, _ in images):
+                            images.append((u, texte(credit, 100) or None))
         if not images:
             sans_image += 1                    # gardé : photo du lieu, sinon carte Vivyo
         cat = next((c for t, c in DT_TYPES if re.search(r"(^|[\s:#])" + t + r"\b", types)), None) or categorie(titre, (), desc)
@@ -906,7 +930,8 @@ def datatourisme(vs, maintenant, horizon):
         out.append({
             "id": "dt-" + ident, "title": titre, "category": cat, "venue": lieu or commune, "city": commune,
             "lat": lat, "lon": lon, "start": debut.isoformat(), "end": fin.isoformat(),
-            "_images": [u for u, _ in images][:2], "image": None, "image_credit": images[0][1] if images else None,
+            "_images": [g for u, _ in images[:2] for g in grandes_versions(u)], "image": None,
+            "image_credit": images[0][1] if images else None,
             "url": site, "page_url": None, "summary": desc or (f"{titre} à {commune}." if commune else titre),
             "price_from": prix, "free": gratuit, "hours": dates, "audience": [], "tags": [],
             "source": "DATAtourisme (offices de tourisme)",
@@ -1399,6 +1424,9 @@ CHEMIN_PIEGE = re.compile(r"/\.\.?(/|$)|%2e|%2f|//|\\\\", re.I)
 HOTES_IMAGES = re.compile(r"^https://([a-z0-9-]+\.)*(img\.openagenda\.com|cdn\.openagenda\.com|cibul\.s3\.amazonaws\.com|"
                           r"cdn\.paris\.fr|static\.apidae-tourisme\.com|[a-z0-9-]+\.media\.tourinsoft\.eu|"
                           r"opendata\.tourisme-alsace\.info|opendata\.sitlor\.fr|[a-z0-9-]+\.decibelles-data\.media|"
+                          # 9/12 : les serveurs d'images d'autres offices de tourisme de DATAtourisme (Pyrénées-Orientales,
+                          # Aveyron, Tourism System, Constellation) : 330 affiches jetées parce que leur serveur manquait
+                          r"cdt[0-9]{2,3}\.tourinsoft\.com|medias\.hit\.enaveyron\.fr|medias\.tourism-system\.com|cnstlltn\.com|"
                           r"s1\.ticketm\.net|media\.ticketmaster\.[a-z.]+|upload\.wikimedia\.org|thumb\.wikimedia\.org)/|"
                           r"^https://raw\.githubusercontent\.com/dylanlebegue35/events-feed/main/(fr|posters|photos_lieux)/", re.I)
 IMG_PAR_DEFAUT = re.compile(r"/(?:[^/?#]*[-_])?(?:default|placeholder|fallback|logo|og[-_]?image|share|sharing|social)"
@@ -1414,7 +1442,8 @@ def _titres_sans_affiche():
 
 def cle_image(u):
     """La même image sous ses différentes tailles (OpenAgenda : « .full.image. », « .base.image. ») : un refus vaut pour toutes."""
-    return re.sub(r"\.(full|base|thumb)\.image\.", ".image.", str(u or ""))
+    u = re.sub(r"\.(full|base|thumb)\.image\.", ".image.", str(u or ""))
+    return re.sub(r"^(https?://medias\.hit\.enaveyron\.fr/fiches/\d+/images/[\w-]+/)\d{3,4}\.webp$", r"\g<1>taille.webp", u)
 
 
 def choisir_images(evenements, refusees):
@@ -1438,7 +1467,7 @@ def choisir_images(evenements, refusees):
                  and not CHEMIN_PIEGE.search(be._adresse_https(u).split("://", 1)[1])
                  and cle_image(be._adresse_https(u)) not in generiques
                  and cle_image(u) not in refusees and cle_image(be._adresse_https(u)) not in refusees  # refus noté en https
-                 and not IMG_PAR_DEFAUT.search(u) and not be.FB_FAKE_IMG.search(u)]
+                 and not IMG_PAR_DEFAUT.search(u) and not be.FB_FAKE_IMG.search(u) and not image_de_banque(u)]
         e["_cands"] = [be._adresse_https(u) for u in cands]
     frais = lambda u: isinstance(_cache_images.get(u), dict) and _cache_images[u].get("jour", "") >= \
         (date.today() - timedelta(days=14 if _cache_images[u].get("ok") else 3)).isoformat()
@@ -1475,24 +1504,143 @@ def choisir_images(evenements, refusees):
     return generiques
 
 
-def photos_des_lieux(evenements, lieux):
-    """Sans affiche : la vraie photo de son lieu (même nom, à moins de 300 m), relue dans les lieux de la ville.
-    Jamais pour une adresse de rue, jamais une photo de catégorie."""
-    index = {}
-    for p in lieux:
-        if p.get("image") and p.get("name"):
-            index.setdefault(re.sub(r"\W+", "", plat(p["name"])), []).append(p)
+# 9/12/2026 : rapprocher une salle de spectacle et son lieu relu malgré une écriture différente. Ticketmaster place ses
+# salles à 300-400 m du point OpenStreetMap (« COMEDIE TRIOMPHE » à 390 m de « Comédie Triomphe », « BOURSE DU TRAVAIL »
+# à Lyon : 330 m) et les écrit autrement (« ZENITH - SAINT ETIENNE » / « Zénith Saint-Étienne Métropole »). Seulement pour
+# les lieux qui sont des salles, des musées ou des monuments (jamais un bar ou un resto qui porte un nom voisin : « Le
+# Montorgueil » resto n'est pas « LE MONTORGUEIL - SCENE DES HALLES ») ; le nom de la commune seul ne compte jamais.
+KINDS_SALLES = {"theatre", "concert", "cinema", "museum", "sight", "zoo", "club"}
+ARTICLE = re.compile(r"^(le|la|les|l|the)\s+")
+MOTS_VIDES = {"de", "du", "des", "la", "le", "les", "l", "d", "et", "a", "au", "aux", "en", "sur", "the", "of", "and", "salle",
+              "espace", "theatre", "centre", "center", "scene", "scenes", "complexe", "auditorium", "metropole", "ville"}
+
+
+def _nom_court(s):
+    """« LE CADRAN - PALAIS DES CONGRES » → « cadran » ; « L'Embarcadère » → « embarcadere » (sans article ni précision)."""
+    t = re.split(r"\s+[-–—/|]\s+|\s*[,(]", plat(s or ""))[0]
+    t = re.sub(r"[’'`]", " ", t)
+    t = ARTICLE.sub("", re.sub(r"[^\w\s]+", " ", t).strip())
+    return re.sub(r"\W+", "", t)
+
+
+def _mots(s):
+    return {w[:-1] if len(w) > 4 and w.endswith("s") else w
+            for w in re.findall(r"[a-z0-9]+", be._plain(plat(s or "")).replace("'", " ")) if w not in MOTS_VIDES and len(w) >= 2}
+
+
+def meme_salle(venue, ville, p, distance):
+    """Le lieu relu p est-il la salle « venue » d'un événement, à distance km ? Garanti par le nom ET la position."""
+    if distance >= 0.7:
+        return False
+    nv, np_ = re.sub(r"\W+", "", plat(venue)), re.sub(r"\W+", "", plat(p.get("name")))
+    if nv == np_:
+        return distance < (0.7 if p.get("kind") in KINDS_SALLES else 0.3)
+    if p.get("kind") not in KINDS_SALLES or distance >= 0.5:
+        return False
+    mv, mp, mville = _mots(venue), _mots(p.get("name")), _mots(ville)
+    propres = mv - mville
+    if not propres:                        # « Baugé » n'est pas le « Château de Baugé »
+        return False
+    if _nom_court(venue) and len(_nom_court(venue)) >= 4 and _nom_court(venue) == _nom_court(p.get("name")):
+        return True
+    return len(propres) >= 2 and mv <= mp          # tous les mots de la salle sont dans le nom du lieu
+
+
+# 9/12/2026 (Dylan : « tu dois me trouver des photos… on reste strict ») : des photos de Wikimedia Commons (licence libre,
+# auteur et licence dans le crédit), choisies sur planche, une à une :
+#  - « salles » : la salle exacte (Zénith, Transbordeur…), reconnue par Wikidata à sa position, pour les événements dont la
+#    salle porte exactement un des noms notés (« noms », tels que les sources l'écrivent) et à moins de 1 km de la salle ;
+#  - « artistes » : l'artiste précis (Wikidata : une personne ou un groupe, du spectacle), pour les concerts et spectacles
+#    dont le titre est son nom (« ROMAN DODUIK - PREMIÈRE DAME » → Roman Doduik), jamais pour un autre genre d'événement.
+# Jamais à la place d'une vraie affiche ; un refus à la main se note dans fr/images_refusees.json (« images »).
+CHOISIES_FILE = FR / "photos_choisies.json"
+COMMONS = re.compile(r"^https://(upload|thumb)\.wikimedia\.org/wikipedia/commons/[\w%./()~,'!*+-]+$")
+CATEGORIES_ARTISTES = {"concert", "theatre", "festival", "party"}
+_choisies = None
+
+
+def _nom_plat(s):
+    return re.sub(r"\W+", "", plat(s or ""))
+
+
+def lire_choisies():
+    """Les photos relues, vérifiées (adresse Commons, crédit, position) ; un fichier abîmé ne donne rien."""
+    global _choisies
+    if _choisies is None:
+        d = lire_json(CHOISIES_FILE, {}) if CHOISIES_FILE.exists() else {}
+        d = d if isinstance(d, dict) else {}
+        refus = {cle_image(u) for u in (lire_json(REFUS_FILE, {}) or {}).get("images", []) if isinstance(u, str)} \
+            if REFUS_FILE.exists() else set()
+        valable = lambda x: (isinstance(x, dict) and isinstance(x.get("image"), str) and COMMONS.match(x["image"])
+                             and not CHEMIN_PIEGE.search(x["image"].split("://", 1)[1]) and cle_image(x["image"]) not in refus
+                             and isinstance(x.get("image_credit"), str) and 3 <= len(x["image_credit"]) <= 160)
+        salles, artistes = {}, {}
+        for x in d.get("salles") or []:
+            if valable(x) and isinstance(x.get("lat"), (int, float)) and isinstance(x.get("lon"), (int, float)):
+                for nom in x.get("noms") or []:
+                    if isinstance(nom, str) and len(_nom_plat(nom)) >= 4:
+                        salles.setdefault(_nom_plat(nom), []).append(x)
+        for x in d.get("artistes") or []:
+            if valable(x) and isinstance(x.get("nom"), str) and len(_nom_plat(x["nom"])) >= 4:
+                artistes[_nom_plat(x["nom"])] = x
+        _choisies = (salles, artistes)
+    return _choisies
+
+
+def artiste_du_titre(titre):
+    """« ROMAN DODUIK - PREMIÈRE DAME » → « romandoduik » ; « Vianney (supplémentaire) » → « vianney »."""
+    t = re.split(r"\s+[-–—|:/]\s+|\s*[:(\[]|\s+[-–—]\s*$", str(titre or ""))[0]
+    return _nom_plat(t)
+
+
+def photos_choisies(evenements):
+    salles, artistes = lire_choisies()
     n = 0
     for e in evenements:
-        if e.get("image") or be.VENUE_RUE.match(e.get("venue") or ""):
+        if e.get("image"):
             continue
-        for p in index.get(re.sub(r"\W+", "", plat(e.get("venue"))), []):
-            if km(e["lat"], e["lon"], p["lat"], p["lon"]) < 0.3:
+        a = artistes.get(artiste_du_titre(e.get("title"))) if e.get("category") in CATEGORIES_ARTISTES else None
+        if a:
+            e["image"] = a["image"]
+            e["image_credit"] = f"Photo : {a['nom']} · {a['image_credit']}"
+            n += 1
+            continue
+        if not isinstance(e.get("venue"), str) or be.VENUE_RUE.match(e["venue"]):
+            continue
+        for s in salles.get(_nom_plat(e["venue"]), []):
+            if km(e["lat"], e["lon"], s["lat"], s["lon"]) < 1.0:
+                e["image"], e["image_lieu"] = s["image"], True
+                e["image_credit"] = f"Photo : {s.get('nom') or e['venue'].strip()} · {s['image_credit']}"
+                n += 1
+                break
+    return n
+
+
+def photos_des_lieux(evenements, lieux):
+    """Sans affiche : la vraie photo de son lieu (même nom, à moins de 300 m ; une salle : même nom à moins de 700 m, ou
+    nom voisin à moins de 500 m, voir meme_salle), relue dans les lieux de la ville.
+    Jamais pour une adresse de rue, jamais une photo de catégorie."""
+    grille = {}
+    for p in lieux:
+        if p.get("image") and p.get("name") and isinstance(p.get("lat"), (int, float)) and isinstance(p.get("lon"), (int, float)):
+            grille.setdefault((round(p["lat"], 2), round(p["lon"], 2)), []).append(p)
+    n = 0
+    for e in evenements:
+        if e.get("image") or be.VENUE_RUE.match(e.get("venue") or "") or not (e.get("venue") or "").strip():
+            continue
+        proches = sorted(((km(e["lat"], e["lon"], p["lat"], p["lon"]), i, p) for dx in (-0.01, 0, 0.01) for dy in (-0.01, 0, 0.01)
+                          for i, p in enumerate(grille.get((round(e["lat"] + dx, 2), round(e["lon"] + dy, 2)), []))),
+                         key=lambda x: (x[0], x[1]))
+        exacts = [x for x in proches if re.sub(r"\W+", "", plat(x[2]["name"])) == re.sub(r"\W+", "", plat(e["venue"]))]
+        for d, _, p in exacts + [x for x in proches if x not in exacts]:      # le même nom d'abord, puis le plus proche
+            if meme_salle(e["venue"], e.get("city") or "", p, d):
                 e["image"], e["image_lieu"] = p["image"], True
                 credit = p.get("image_credit") or ""
                 e["image_credit"] = f"Photo : {p['name']}" + (f" · {credit}" if credit else "")
                 n += 1
                 break
+    # sinon la photo de l'artiste (concert, spectacle) ou de la salle, relue à l'œil (fr/photos_choisies.json, 9/12/2026)
+    n += photos_choisies(evenements)
     # sinon la photo Google de sa salle, trouvée par fr/photos_google_fr.py avec des appels gratuits (2/12/2026)
     try:
         import photos_google_fr as pg

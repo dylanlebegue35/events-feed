@@ -20,6 +20,7 @@ passage belge (`update.yml`) ne se relance pas quand `fr/` change.
 | `villes/<ville>/places.json` | Lieux de la ville, **format de `places.json`** | `lieux_fr.py` |
 | `lieux.json` | Tous les lieux avant découpage (pour relire et comparer) | `lieux_fr.py` |
 | `images_refusees.json` | Affiches refusées à la relecture ; débuts de titres sans vraie affiche | à la main |
+| `photos_choisies.json` | Photos Wikimedia Commons relues sur planche (9/12) : salles exactes (« noms » + moins de 1 km) et artistes (concerts et spectacles dont le titre est leur nom), pour les événements sans affiche | à la main |
 | `lieux_revue.json` | Photos de lieux refusées, lieux exclus, clubs et saunas relus (`clubs_ok`, `saunas_ok`) | à la main |
 | `photos_google_fr.py` | Photos Google des lieux sans photo, avec seulement des appels gratuits (« identifiants seulement ») ; GitHub, `.github/workflows/photos-fr.yml`, 4 fois par jour ; refus à la main : `lieux_revue.json` → `google_refusee` | GitHub |
 | `rapport.json` | Ce qu'a fait le dernier passage | robot |

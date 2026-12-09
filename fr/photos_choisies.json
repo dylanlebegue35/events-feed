@@ -1,0 +1,783 @@
+{
+ "_aide": "Photos de Wikimedia Commons (licence libre, auteur et licence dans le crédit) choisies une à une sur planche le 9/12/2026 pour les événements de France sans affiche (fr/robot_fr.py, photos_choisies). « salles » : la salle exacte, reconnue par Wikidata à sa position ; appliquée seulement aux événements dont la salle porte exactement un des « noms » et à moins de 1 km. « artistes » : l'artiste précis (Wikidata : personne ou groupe de la scène, un seul homonyme) ; appliquée seulement aux concerts et spectacles dont le titre est son nom. Jamais à la place d'une vraie affiche. Refuser une photo : fr/images_refusees.json → « images ».",
+ "salles": [
+  {
+   "nom": "Arkéa Arena",
+   "noms": [
+    "ARKEA ARENA"
+   ],
+   "wikidata": "Q3113504",
+   "lat": 44.825,
+   "lon": -0.531111,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Arkea_Arena.jpg/1280px-Arkea_Arena.jpg",
+   "image_credit": "Marcel Roblin / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Arkea_Arena.jpg"
+  },
+  {
+   "nom": "Le Transbordeur",
+   "noms": [
+    "LE TRANSBORDEUR"
+   ],
+   "wikidata": "Q3227778",
+   "lat": 45.783889,
+   "lon": 4.860833,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Transbordeur_%28Lyon%29.JPG/1280px-Transbordeur_%28Lyon%29.JPG",
+   "image_credit": "Nouill / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Transbordeur_(Lyon).JPG"
+  },
+  {
+   "nom": "Bourse du travail de Lyon",
+   "noms": [
+    "BOURSE DU TRAVAIL"
+   ],
+   "wikidata": "Q2922453",
+   "lat": 45.75929,
+   "lon": 4.848232,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Bourse_du_travail_de_Lyon_%285%29.jpg/1280px-Bourse_du_travail_de_Lyon_%285%29.jpg",
+   "image_credit": "Nouill / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bourse_du_travail_de_Lyon_(5).jpg"
+  },
+  {
+   "nom": "Galaxie",
+   "noms": [
+    "GALAXIE"
+   ],
+   "wikidata": "Q937938",
+   "lat": 49.2457,
+   "lon": 6.12856,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Amn%C3%A9ville_-_Galaxie_-_4.jpg/1280px-Amn%C3%A9ville_-_Galaxie_-_4.jpg",
+   "image_credit": "Benjism89 / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Amn%C3%A9ville_-_Galaxie_-_4.jpg"
+  },
+  {
+   "nom": "L'Autre Canal",
+   "noms": [
+    "L'AUTRE CANAL"
+   ],
+   "wikidata": "Q3202638",
+   "lat": 48.6942,
+   "lon": 6.19861,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/L%27Autre_Canal.jpg/1280px-L%27Autre_Canal.jpg",
+   "image_credit": "Ske / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:L%27Autre_Canal.jpg"
+  },
+  {
+   "nom": "Zénith de Saint-Étienne",
+   "noms": [
+    "ZENITH - SAINT ETIENNE"
+   ],
+   "wikidata": "Q3576488",
+   "lat": 45.4546,
+   "lon": 4.39262,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Saint_%C3%89tienne-Le_Z%C3%A9nith-20110111.jpg/1280px-Saint_%C3%89tienne-Le_Z%C3%A9nith-20110111.jpg",
+   "image_credit": "Daniel VILLAFRUELA / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_%C3%89tienne-Le_Z%C3%A9nith-20110111.jpg"
+  },
+  {
+   "nom": "Zénith Limoges Métropole",
+   "noms": [
+    "ZENITH LIMOGES METROPOLE"
+   ],
+   "wikidata": "Q3576485",
+   "lat": 45.862296,
+   "lon": 1.279328,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Limoges_zenith_%283864886466%29.jpg/1280px-Limoges_zenith_%283864886466%29.jpg",
+   "image_credit": "Damien / Wikimedia Commons, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Limoges_zenith_(3864886466).jpg"
+  },
+  {
+   "nom": "Zénith d'Amiens",
+   "noms": [
+    "ZENITH D'AMIENS"
+   ],
+   "wikidata": "Q3576477",
+   "lat": 49.8958,
+   "lon": 2.2681,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Amiens-France-Z%C3%A9nith-d-Amiens-01.jpg/1280px-Amiens-France-Z%C3%A9nith-d-Amiens-01.jpg",
+   "image_credit": "CEphoto, Uwe Aranas / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Amiens-France-Z%C3%A9nith-d-Amiens-01.jpg"
+  },
+  {
+   "nom": "Rhénus Sport",
+   "noms": [
+    "RHENUS SPORT"
+   ],
+   "wikidata": "Q3429929",
+   "lat": 48.600278,
+   "lon": 7.764722,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Rhenus_Sport_2013.jpg/1280px-Rhenus_Sport_2013.jpg",
+   "image_credit": "Tux 67 / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rhenus_Sport_2013.jpg"
+  },
+  {
+   "nom": "Cité des sciences et de l'industrie",
+   "noms": [
+    "Cité des sciences et de l'industrie"
+   ],
+   "wikidata": "Q1094338",
+   "lat": 48.895556,
+   "lon": 2.388056,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Radio_telescope_de_la_Villette.jpg/1280px-Radio_telescope_de_la_Villette.jpg",
+   "image_credit": "Aliva Sahoo / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Radio_telescope_de_la_Villette.jpg"
+  },
+  {
+   "nom": "Le Trabendo",
+   "noms": [
+    "LE TRABENDO (Parc de la Villette)"
+   ],
+   "wikidata": "Q3227748",
+   "lat": 48.892578,
+   "lon": 2.393893,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Dinosaur_jr_trabendo_20221022.jpg/1280px-Dinosaur_jr_trabendo_20221022.jpg",
+   "image_credit": "Joecuba / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinosaur_jr_trabendo_20221022.jpg"
+  },
+  {
+   "nom": "Krakatoa",
+   "noms": [
+    "KRAKATOA"
+   ],
+   "wikidata": "Q20714668",
+   "lat": 44.823656,
+   "lon": -0.6271,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Krakatoa3.JPG/1280px-Krakatoa3.JPG",
+   "image_credit": "3Bjulesferry / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Krakatoa3.JPG"
+  },
+  {
+   "nom": "Casino des Palmiers",
+   "noms": [
+    "AUDITORIUM DU CASINO DES PALMIERS"
+   ],
+   "wikidata": "Q63835290",
+   "lat": 43.11877,
+   "lon": 6.13213,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Casino_Hy%C3%A8res_les_Palmiers.jpg/1280px-Casino_Hy%C3%A8res_les_Palmiers.jpg",
+   "image_credit": "Baptiste Rossi / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Casino_Hy%C3%A8res_les_Palmiers.jpg"
+  },
+  {
+   "nom": "Théâtre Beaulieu",
+   "noms": [
+    "THEATRE BEAULIEU"
+   ],
+   "wikidata": "Q127656950",
+   "lat": 47.20398,
+   "lon": -1.53396,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Th%C3%A9%C3%A2tre_Beaulieu.jpg/1280px-Th%C3%A9%C3%A2tre_Beaulieu.jpg",
+   "image_credit": "Kalepom / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_Beaulieu.jpg"
+  },
+  {
+   "nom": "Château de Sully",
+   "noms": [
+    "Château de Sully"
+   ],
+   "wikidata": "Q2243666",
+   "lat": 47.010833,
+   "lon": 4.473472,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/ChateaudeSully18deskewed.jpg/1280px-ChateaudeSully18deskewed.jpg",
+   "image_credit": "Christophe.Finot, revised by Sir Gawain / Wikimedia Commons, CC BY-SA 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:ChateaudeSully18deskewed.jpg"
+  },
+  {
+   "nom": "Opéra royal du château de Versailles",
+   "noms": [
+    "OPERA ROYAL"
+   ],
+   "wikidata": "Q1796145",
+   "lat": 48.805973,
+   "lon": 2.122722,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Op%C3%A9ra_Versailles_-_Salle_Colonnade_-_vue_scene_et_salle.jpg/1280px-Op%C3%A9ra_Versailles_-_Salle_Colonnade_-_vue_scene_et_salle.jpg",
+   "image_credit": "AlSepPhoenix / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Op%C3%A9ra_Versailles_-_Salle_Colonnade_-_vue_scene_et_salle.jpg"
+  },
+  {
+   "nom": "Église Saint-Germain-des-Prés",
+   "noms": [
+    "EGLISE SAINT GERMAIN DES PRES"
+   ],
+   "wikidata": "Q22924488",
+   "lat": 48.853933,
+   "lon": 2.333908,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/St_Germain_des_Pres.jpg/1280px-St_Germain_des_Pres.jpg",
+   "image_credit": "HowardMorland / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:St_Germain_des_Pres.jpg"
+  },
+  {
+   "nom": "Château des ducs de Bretagne",
+   "noms": [
+    "Château des ducs de bretagne - musée d'histoire de Nantes"
+   ],
+   "wikidata": "Q1289258",
+   "lat": 47.21614,
+   "lon": -1.54914,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/NantesChateau_01.jpg/1280px-NantesChateau_01.jpg",
+   "image_credit": "Selbymay / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NantesChateau_01.jpg"
+  }
+ ],
+ "artistes": [
+  {
+   "nom": "Roman Doduik",
+   "wikidata": "Q124397225",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Roman_Doduik.jpg/1280px-Roman_Doduik.jpg",
+   "image_credit": "MisterDorli / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_Doduik.jpg"
+  },
+  {
+   "nom": "La Bajon",
+   "wikidata": "Q60334688",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2019-02-22_18-05-53_GJ-LaBajon.jpg/1280px-2019-02-22_18-05-53_GJ-LaBajon.jpg",
+   "image_credit": "Thomas Bresson / Wikimedia Commons, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-02-22_18-05-53_GJ-LaBajon.jpg"
+  },
+  {
+   "nom": "Booder",
+   "wikidata": "Q2910406",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Booder_au_festival_de_Cannes_2011.jpg/1280px-Booder_au_festival_de_Cannes_2011.jpg",
+   "image_credit": "YanRB / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Booder_au_festival_de_Cannes_2011.jpg"
+  },
+  {
+   "nom": "Benjamin Biolay",
+   "wikidata": "Q182991",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Benjamin_Biolay_at_Berlinale_2022_%28cropped%29.jpg/1280px-Benjamin_Biolay_at_Berlinale_2022_%28cropped%29.jpg",
+   "image_credit": "Elena Ternovaja / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Biolay_at_Berlinale_2022_(cropped).jpg"
+  },
+  {
+   "nom": "Sarah Schwab",
+   "wikidata": "Q125871325",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sarah_Schwab_in_Wissous_in_February_2026_%2850%29_%28cropped%29.jpg",
+   "image_credit": "Like tears in rain / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sarah_Schwab_in_Wissous_in_February_2026_(50)_(cropped).jpg"
+  },
+  {
+   "nom": "Sam Sauvage",
+   "wikidata": "Q137916526",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Sam_Sauvage_2026_2.jpg/1280px-Sam_Sauvage_2026_2.jpg",
+   "image_credit": "ManoSolo13241324 / Wikimedia Commons, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sam_Sauvage_2026_2.jpg"
+  },
+  {
+   "nom": "La Maison Tellier",
+   "wikidata": "Q3210332",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/La_Maison_Tellier_2008.jpg/1280px-La_Maison_Tellier_2008.jpg",
+   "image_credit": "theyuped / Wikimedia Commons, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Maison_Tellier_2008.jpg"
+  },
+  {
+   "nom": "Laura Calu",
+   "wikidata": "Q134272113",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Laura_Calu_assise_sur_sc%C3%A8ne_pour_son_spectacle_%27SENK%27.jpg/1280px-Laura_Calu_assise_sur_sc%C3%A8ne_pour_son_spectacle_%27SENK%27.jpg",
+   "image_credit": "Thisisyde / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Laura_Calu_assise_sur_sc%C3%A8ne_pour_son_spectacle_%27SENK%27.jpg"
+  },
+  {
+   "nom": "Geoffrey Secco",
+   "wikidata": "Q118174080",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Geoffrey_Secco.jpg/1280px-Geoffrey_Secco.jpg",
+   "image_credit": "Elodie Venevongsos / Wikimedia Commons, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Geoffrey_Secco.jpg"
+  },
+  {
+   "nom": "Verino",
+   "wikidata": "Q3564241",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Casino_de_Paris_2013_-_V%C3%A9rino.jpg/1280px-Casino_de_Paris_2013_-_V%C3%A9rino.jpg",
+   "image_credit": "Starus / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Casino_de_Paris_2013_-_V%C3%A9rino.jpg"
+  },
+  {
+   "nom": "Paul de Saint Sernin",
+   "wikidata": "Q117839031",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Paul_de_Saint_Sernin_%282018%29.jpg",
+   "image_credit": "vl-media / https://vl-media.fr/ / Wikimedia Commons, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_de_Saint_Sernin_(2018).jpg"
+  },
+  {
+   "nom": "Skip the Use",
+   "wikidata": "Q3486312",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Festival_des_Vieilles_Charrues_2014_-_Skip_The_Use_-_033.jpg/1280px-Festival_des_Vieilles_Charrues_2014_-_Skip_The_Use_-_033.jpg",
+   "image_credit": "Thesupermat / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Festival_des_Vieilles_Charrues_2014_-_Skip_The_Use_-_033.jpg"
+  },
+  {
+   "nom": "David Hallyday",
+   "wikidata": "Q722660",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/David_Hallyday_2.jpg/1280px-David_Hallyday_2.jpg",
+   "image_credit": "Gilzetbase / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Hallyday_2.jpg"
+  },
+  {
+   "nom": "Claudio Capeo",
+   "wikidata": "Q26214490",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Claudio_Capeo%2C_Saverne_2023_-_3.jpg/1280px-Claudio_Capeo%2C_Saverne_2023_-_3.jpg",
+   "image_credit": "Le Commissaire / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Claudio_Capeo,_Saverne_2023_-_3.jpg"
+  },
+  {
+   "nom": "Clement Viktorovitch",
+   "wikidata": "Q47118715",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cl%C3%A9ment_Viktorovitch_lors_du_ZEVENT_2025.jpg/1280px-Cl%C3%A9ment_Viktorovitch_lors_du_ZEVENT_2025.jpg",
+   "image_credit": "Mickaël Schauli / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cl%C3%A9ment_Viktorovitch_lors_du_ZEVENT_2025.jpg"
+  },
+  {
+   "nom": "Les Mecanos",
+   "wikidata": "Q131450412",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Les_M%C3%A9canos.jpg/1280px-Les_M%C3%A9canos.jpg",
+   "image_credit": "VerTdeTerre / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_M%C3%A9canos.jpg"
+  },
+  {
+   "nom": "D'Jal",
+   "wikidata": "Q22248306",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/D%27jal_%28humoriste%29.jpg",
+   "image_credit": "Bastoche* / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%27jal_(humoriste).jpg"
+  },
+  {
+   "nom": "Grand Corps Malade",
+   "wikidata": "Q738880",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Festival_du_Bout_du_Monde_2018_-_Grand_Corps_Malade_-_009.jpg/1280px-Festival_du_Bout_du_Monde_2018_-_Grand_Corps_Malade_-_009.jpg",
+   "image_credit": "Thesupermat / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Festival_du_Bout_du_Monde_2018_-_Grand_Corps_Malade_-_009.jpg"
+  },
+  {
+   "nom": "Oldelaf",
+   "wikidata": "Q3350231",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Oldelaf-Comic-Con-2013.JPG/1280px-Oldelaf-Comic-Con-2013.JPG",
+   "image_credit": "NocK / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oldelaf-Comic-Con-2013.JPG"
+  },
+  {
+   "nom": "Akim Omiri",
+   "wikidata": "Q61951075",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Akim_Omiri.jpg/1280px-Akim_Omiri.jpg",
+   "image_credit": "Thesealyman / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Akim_Omiri.jpg"
+  },
+  {
+   "nom": "Laurent Voulzy",
+   "wikidata": "Q1363146",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Voulzy_Concert_Belle-Ile_%282%29.jpg/1280px-Voulzy_Concert_Belle-Ile_%282%29.jpg",
+   "image_credit": "CaptainHaddock / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Voulzy_Concert_Belle-Ile_(2).jpg"
+  },
+  {
+   "nom": "Souad Massi",
+   "wikidata": "Q236370",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Souad-Massi.jpg",
+   "image_credit": "Merkur Beqiri / Wikimedia Commons, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Souad-Massi.jpg"
+  },
+  {
+   "nom": "Berengere Krief",
+   "wikidata": "Q2929989",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/B%C3%A9reng%C3%A8re_Krief_f%C3%AAte_du_cin%C3%A9ma_2019.jpg",
+   "image_credit": "Georges Biard / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%A9reng%C3%A8re_Krief_f%C3%AAte_du_cin%C3%A9ma_2019.jpg"
+  },
+  {
+   "nom": "Blandine Lehout",
+   "wikidata": "Q138036357",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Blandine_Lehout_8213.jpg/1280px-Blandine_Lehout_8213.jpg",
+   "image_credit": "Lasagna4ever / Wikimedia Commons, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Blandine_Lehout_8213.jpg"
+  },
+  {
+   "nom": "Miossec",
+   "wikidata": "Q718501",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Christophe_Miossec_20070721_Auxerre_1.jpg/1280px-Christophe_Miossec_20070721_Auxerre_1.jpg",
+   "image_credit": "Benoît Derrier / Wikimedia Commons, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christophe_Miossec_20070721_Auxerre_1.jpg"
+  },
+  {
+   "nom": "Andre Manoukian",
+   "wikidata": "Q350600",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Portrait_de_Andr%C3%A9_Manoukian_-_ZEVENT_2026_par_Micka%C3%ABl_Schauli.jpg/1280px-Portrait_de_Andr%C3%A9_Manoukian_-_ZEVENT_2026_par_Micka%C3%ABl_Schauli.jpg",
+   "image_credit": "Mickaël Schauli / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_de_Andr%C3%A9_Manoukian_-_ZEVENT_2026_par_Micka%C3%ABl_Schauli.jpg"
+  },
+  {
+   "nom": "Feu! Chatterton",
+   "wikidata": "Q21426156",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Les_Rendez-Vous_Soniques_2015_-_Feu%21_Chatterton.JPG/1280px-Les_Rendez-Vous_Soniques_2015_-_Feu%21_Chatterton.JPG",
+   "image_credit": "Xfigpower / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_Rendez-Vous_Soniques_2015_-_Feu!_Chatterton.JPG"
+  },
+  {
+   "nom": "La Rue Ketanou",
+   "wikidata": "Q1799105",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/La_rue_ketanou3-21032009.jpg/1280px-La_rue_ketanou3-21032009.jpg",
+   "image_credit": "KoS / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:La_rue_ketanou3-21032009.jpg"
+  },
+  {
+   "nom": "Nicolas Peyrac",
+   "wikidata": "Q3340675",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Nicolas_Peyrac_20131014-03.JPG/1280px-Nicolas_Peyrac_20131014-03.JPG",
+   "image_credit": "Pymouss / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Peyrac_20131014-03.JPG"
+  },
+  {
+   "nom": "Marion Rampal",
+   "wikidata": "Q70598151",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Marion_Rampal_Kongsberg_Jazzfestival_2019_%28173855%29.jpg",
+   "image_credit": "Tore Sætre / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marion_Rampal_Kongsberg_Jazzfestival_2019_(173855).jpg"
+  },
+  {
+   "nom": "Melissa Laveaux",
+   "wikidata": "Q3332950",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/M%C3%A9lissa_Laveaux_MFHNWM.png/1280px-M%C3%A9lissa_Laveaux_MFHNWM.png",
+   "image_credit": "Mélissa Laveaux / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lissa_Laveaux_MFHNWM.png"
+  },
+  {
+   "nom": "Chantal Goya",
+   "wikidata": "Q448508",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Chantal_Goya_%28cropped%29.jpg",
+   "image_credit": "Jupacri / Wikimedia Commons, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chantal_Goya_(cropped).jpg"
+  },
+  {
+   "nom": "Orchestre National de Jazz",
+   "wikidata": "Q770364",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/ONJ_Fr%C3%A9d%C3%A9ric_Maurin_2019.jpg/1280px-ONJ_Fr%C3%A9d%C3%A9ric_Maurin_2019.jpg",
+   "image_credit": "Topfive / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ONJ_Fr%C3%A9d%C3%A9ric_Maurin_2019.jpg"
+  },
+  {
+   "nom": "Ary Abittan",
+   "wikidata": "Q2866088",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ary_Abittan_avp_2014.jpg",
+   "image_credit": "Georges Biard / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ary_Abittan_avp_2014.jpg"
+  },
+  {
+   "nom": "Ben Mazue",
+   "wikidata": "Q2895516",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NDLE2025BenMazue_1.jpg/1280px-NDLE2025BenMazue_1.jpg",
+   "image_credit": "Selbymay / Wikimedia Commons, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NDLE2025BenMazue_1.jpg"
+  },
+  {
+   "nom": "Habib Fatako",
+   "wikidata": "Q98411833",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Habib_Fatako.jpg/1280px-Habib_Fatako.jpg",
+   "image_credit": "Mouctel / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Habib_Fatako.jpg"
+  },
+  {
+   "nom": "Holly Humberstone",
+   "wikidata": "Q96217225",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Holly_Humberstone_%40_The_Roxy_10_06_2021_%2851782666067%29_%28cropped%29.jpg/1280px-Holly_Humberstone_%40_The_Roxy_10_06_2021_%2851782666067%29_%28cropped%29.jpg",
+   "image_credit": "Justin Higuchi / Wikimedia Commons, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Holly_Humberstone_@_The_Roxy_10_06_2021_(51782666067)_(cropped).jpg"
+  },
+  {
+   "nom": "Gilla Band",
+   "wikidata": "Q28453446",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Girl_Band_supporting_Metz_at_the_Horn.jpg/1280px-Girl_Band_supporting_Metz_at_the_Horn.jpg",
+   "image_credit": "Paul Hudson from United Kingdom / Wikimedia Commons, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Girl_Band_supporting_Metz_at_the_Horn.jpg"
+  },
+  {
+   "nom": "Ben PLG",
+   "wikidata": "Q124513009",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ben_PLG_%C3%A0_l%27Olympia.jpg",
+   "image_credit": "Cielombre / Wikimedia Commons, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_PLG_%C3%A0_l%27Olympia.jpg"
+  },
+  {
+   "nom": "Lambert Wilson",
+   "wikidata": "Q115735",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lambert-Wilson-20081003-09344.jpg",
+   "image_credit": "Smdl Stephane Mace de Lepinay / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lambert-Wilson-20081003-09344.jpg"
+  },
+  {
+   "nom": "Alexis le Rossignol",
+   "wikidata": "Q86456045",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Alexis_Le_Rossignol.jpg",
+   "image_credit": "Le Paragone / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexis_Le_Rossignol.jpg"
+  },
+  {
+   "nom": "Magic System",
+   "wikidata": "Q1663028",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Magic_System_1.jpg/1280px-Magic_System_1.jpg",
+   "image_credit": "Aristidek5maya / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Magic_System_1.jpg"
+  },
+  {
+   "nom": "Axel Bauer",
+   "wikidata": "Q2597731",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Axel_Bauer_en_concert.jpg/1280px-Axel_Bauer_en_concert.jpg",
+   "image_credit": "Ericasimeone / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Axel_Bauer_en_concert.jpg"
+  },
+  {
+   "nom": "Chantal Ladesou",
+   "wikidata": "Q2956296",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Chantal_Ladesou_Cannes_2016_2.jpg",
+   "image_credit": "Georges Biard / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chantal_Ladesou_Cannes_2016_2.jpg"
+  },
+  {
+   "nom": "Isabelle Aubret",
+   "wikidata": "Q229359",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Eurovisie_Songfestival_1962_te_Luxemburg%2C_voor_Frankrijk_Isabella_Aubret%2C_Bestanddeelnr_913-6612.jpg/1280px-Eurovisie_Songfestival_1962_te_Luxemburg%2C_voor_Frankrijk_Isabella_Aubret%2C_Bestanddeelnr_913-6612.jpg",
+   "image_credit": "Harry Pot for Anefo / Wikimedia Commons, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eurovisie_Songfestival_1962_te_Luxemburg,_voor_Frankrijk_Isabella_Aubret,_Bestanddeelnr_913-6612.jpg"
+  },
+  {
+   "nom": "Giedre",
+   "wikidata": "Q3105415",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/GiedR%C3%A9_20_04_2013_Cuizines2_-_cropped.JPG/1280px-GiedR%C3%A9_20_04_2013_Cuizines2_-_cropped.JPG",
+   "image_credit": "Rémih / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:GiedR%C3%A9_20_04_2013_Cuizines2_-_cropped.JPG"
+  },
+  {
+   "nom": "Philippe Caveriviere",
+   "wikidata": "Q114669707",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Philippe_Caveriviere_1515932.jpg/1280px-Philippe_Caveriviere_1515932.jpg",
+   "image_credit": "Gérald Garitan / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Philippe_Caveriviere_1515932.jpg"
+  },
+  {
+   "nom": "Zaoui",
+   "wikidata": "Q106414863",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Festival_des_Vieilles_Charrues_2018_-_Th%C3%A9rapie_Taxi_-_029.jpg/1280px-Festival_des_Vieilles_Charrues_2018_-_Th%C3%A9rapie_Taxi_-_029.jpg",
+   "image_credit": "Thesupermat / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Festival_des_Vieilles_Charrues_2018_-_Th%C3%A9rapie_Taxi_-_029.jpg"
+  },
+  {
+   "nom": "Aloïse Sauvage",
+   "wikidata": "Q70437467",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/P2N2023AloiseSauvage_2.jpg/1280px-P2N2023AloiseSauvage_2.jpg",
+   "image_credit": "Selbymay / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:P2N2023AloiseSauvage_2.jpg"
+  },
+  {
+   "nom": "Jean-Francois Pauze",
+   "wikidata": "Q3165808",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/2024-06-14_Jean-Fran%C3%A7ois_Pauz%C3%A9_lors_du_spectacle_de_Marie-Annick_L%C3%A9pine_aux_Francos_de_Montr%C3%A9al.jpg",
+   "image_credit": "Pierre5018 / Wikimedia Commons, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-06-14_Jean-Fran%C3%A7ois_Pauz%C3%A9_lors_du_spectacle_de_Marie-Annick_L%C3%A9pine_aux_Francos_de_Montr%C3%A9al.jpg"
+  },
+  {
+   "nom": "Svinkels",
+   "wikidata": "Q3506360",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Svinkels-2008-06-26.JPG",
+   "image_credit": "Remieh / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Svinkels-2008-06-26.JPG"
+  },
+  {
+   "nom": "Arnaud Tsamere",
+   "wikidata": "Q2863227",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Casino_de_Paris_2013_-_Arnaud_Tsamere.jpg",
+   "image_credit": "Starus / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Casino_de_Paris_2013_-_Arnaud_Tsamere.jpg"
+  },
+  {
+   "nom": "Antonia de Rendinger",
+   "wikidata": "Q2857089",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Casino_de_Paris_2013_-_Antonia.jpg/1280px-Casino_de_Paris_2013_-_Antonia.jpg",
+   "image_credit": "Starus / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Casino_de_Paris_2013_-_Antonia.jpg"
+  },
+  {
+   "nom": "Maelle",
+   "wikidata": "Q72326804",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ma%C3%ABlle_2019.jpg",
+   "image_credit": "Mirliz / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ma%C3%ABlle_2019.jpg"
+  },
+  {
+   "nom": "Alex Ramires",
+   "wikidata": "Q125307531",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Quiz_des_savoirs_inutiles_avec_ALEX_RAMIRES.jpg",
+   "image_credit": "Les Savoirs Inutiles / Wikimedia Commons, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Quiz_des_savoirs_inutiles_avec_ALEX_RAMIRES.jpg"
+  },
+  {
+   "nom": "Beatrice de la Boulaye",
+   "wikidata": "Q65137473",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/B%C3%A9atrice_de_La_Boulaye.png",
+   "image_credit": "Cindy Doutres / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%A9atrice_de_La_Boulaye.png"
+  },
+  {
+   "nom": "Brodinski",
+   "wikidata": "Q8702317",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Brodinski%26Gesaffelstein.jpg",
+   "image_credit": "Amnesia Ibiza / Wikimedia Commons, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brodinski%26Gesaffelstein.jpg"
+  },
+  {
+   "nom": "Jason Brokerss",
+   "wikidata": "Q124289981",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Jason_Brokerss_en_2025.png",
+   "image_credit": "Zack Nani / Wikimedia Commons, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Brokerss_en_2025.png"
+  },
+  {
+   "nom": "Alexis Tramoni",
+   "wikidata": "Q130288884",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Alexis_Tramoni.jpg",
+   "image_credit": "Aloexis Tramoni / Wikimedia Commons, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexis_Tramoni.jpg"
+  },
+  {
+   "nom": "Eric Fraticelli",
+   "wikidata": "Q3591136",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Eric_Fraticelli_2021.jpg/1280px-Eric_Fraticelli_2021.jpg",
+   "image_credit": "YanRB / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eric_Fraticelli_2021.jpg"
+  },
+  {
+   "nom": "Charlelie Couture",
+   "wikidata": "Q2961093",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/CharlElie_Couture_en_concert_%C3%A0_Montbard_le_30_juin_2018..jpg/1280px-CharlElie_Couture_en_concert_%C3%A0_Montbard_le_30_juin_2018..jpg",
+   "image_credit": "Claude Humbert / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CharlElie_Couture_en_concert_%C3%A0_Montbard_le_30_juin_2018..jpg"
+  },
+  {
+   "nom": "Joseph Kamel",
+   "wikidata": "Q124219242",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Joseph_Kamel_En_concert.jpg",
+   "image_credit": "Michel Kamel / Wikimedia Commons, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Joseph_Kamel_En_concert.jpg"
+  },
+  {
+   "nom": "Cascadeur",
+   "wikidata": "Q2940879",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Cascadeur_-_Le_Confort_Moderne%2C_Poitiers_%282011-03-25_22.51.44_by_Xi_WEG%29.jpg",
+   "image_credit": "Xi WEG from Poitiers, France / Wikimedia Commons, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cascadeur_-_Le_Confort_Moderne,_Poitiers_(2011-03-25_22.51.44_by_Xi_WEG).jpg"
+  },
+  {
+   "nom": "Abd Al Malik",
+   "wikidata": "Q2420980",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Festival_de_Cine_Franc%C3%A9s_2025_-_Abd_Al_Malik-2_%28cropped%29.jpg/1280px-Festival_de_Cine_Franc%C3%A9s_2025_-_Abd_Al_Malik-2_%28cropped%29.jpg",
+   "image_credit": "Pedro J Pacheco / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Festival_de_Cine_Franc%C3%A9s_2025_-_Abd_Al_Malik-2_(cropped).jpg"
+  },
+  {
+   "nom": "GUY2BEZBAR",
+   "wikidata": "Q111522310",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Guy2Bezbar.jpg/1280px-Guy2Bezbar.jpg",
+   "image_credit": "Genydeal / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Guy2Bezbar.jpg"
+  },
+  {
+   "nom": "Elmer Food Beat",
+   "wikidata": "Q3051556",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/ElmerLive.jpg",
+   "image_credit": "ElmerFoodBeat / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ElmerLive.jpg"
+  },
+  {
+   "nom": "Ino Casablanca",
+   "wikidata": "Q138007309",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ino_Casablanca_en_concert_%282026%29.jpg/1280px-Ino_Casablanca_en_concert_%282026%29.jpg",
+   "image_credit": "LISONJES / Wikimedia Commons, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ino_Casablanca_en_concert_(2026).jpg"
+  },
+  {
+   "nom": "Pablo Mira",
+   "wikidata": "Q50376445",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Pablo_Mira.jpg",
+   "image_credit": "Librairie Mollat / Wikimedia Commons, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pablo_Mira.jpg"
+  },
+  {
+   "nom": "Bernard Mabille",
+   "wikidata": "Q2898261",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Portrait_Bernard_Mabille_2013.jpg/1280px-Portrait_Bernard_Mabille_2013.jpg",
+   "image_credit": "Pascal Mabille / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_Bernard_Mabille_2013.jpg"
+  },
+  {
+   "nom": "Alex Lutz",
+   "wikidata": "Q2832982",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Alex_Lutz_par_Claude_Truong-Ngoc_avril_2015.jpg/1280px-Alex_Lutz_par_Claude_Truong-Ngoc_avril_2015.jpg",
+   "image_credit": "Photo Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Lutz_par_Claude_Truong-Ngoc_avril_2015.jpg"
+  },
+  {
+   "nom": "Superbus",
+   "wikidata": "Q691657",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Superbus_Dome_Marseille.jpg",
+   "image_credit": "Olarcadia / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Superbus_Dome_Marseille.jpg"
+  },
+  {
+   "nom": "Red Cardell",
+   "wikidata": "Q3422677",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Red_Cardell_au_Mondo_Bizarro_07.jpg/1280px-Red_Cardell_au_Mondo_Bizarro_07.jpg",
+   "image_credit": "Kergourlay / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Cardell_au_Mondo_Bizarro_07.jpg"
+  },
+  {
+   "nom": "Amine Radi",
+   "wikidata": "Q111905065",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Amine_radi.jpg",
+   "image_credit": "Gaynakop / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_radi.jpg"
+  },
+  {
+   "nom": "Piche",
+   "wikidata": "Q121913241",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Piche_Bastille_concert_of_Paris_Pride_2026_01.jpg/1280px-Piche_Bastille_concert_of_Paris_Pride_2026_01.jpg",
+   "image_credit": "Caroline Léna Becker / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Piche_Bastille_concert_of_Paris_Pride_2026_01.jpg"
+  },
+  {
+   "nom": "Ladaniva",
+   "wikidata": "Q110818920",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ladaniva_01.jpg/1280px-Ladaniva_01.jpg",
+   "image_credit": "Pedro J Pacheco / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ladaniva_01.jpg"
+  },
+  {
+   "nom": "Gaëtan Roussel",
+   "wikidata": "Q1496734",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ga%C3%ABtan_Roussel.jpg",
+   "image_credit": "Sylvain lasco / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ga%C3%ABtan_Roussel.jpg"
+  },
+  {
+   "nom": "La Zarra",
+   "wikidata": "Q111269595",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/La_Zarra_%282023%29.jpg",
+   "image_credit": "Serecki / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Zarra_(2023).jpg"
+  },
+  {
+   "nom": "Les Innocents",
+   "wikidata": "Q3233347",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Les_Innocents_-_Festival_du_Bout_du_Monde_2016_-_015.jpg/1280px-Les_Innocents_-_Festival_du_Bout_du_Monde_2016_-_015.jpg",
+   "image_credit": "Thesupermat / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_Innocents_-_Festival_du_Bout_du_Monde_2016_-_015.jpg"
+  },
+  {
+   "nom": "Suzane",
+   "wikidata": "Q83610427",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/P2NSuzane_3.jpg/1280px-P2NSuzane_3.jpg",
+   "image_credit": "Selbymay / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:P2NSuzane_3.jpg"
+  },
+  {
+   "nom": "Hugues Aufray",
+   "wikidata": "Q50034",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Hugues_Aufray_20091009_Aix-en-Provence_013_cropped.jpg",
+   "image_credit": "Georges Seguin (Okki) / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugues_Aufray_20091009_Aix-en-Provence_013_cropped.jpg"
+  }
+ ]
+}
