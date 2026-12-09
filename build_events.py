@@ -1967,10 +1967,31 @@ def _couper_slug(s, n):
     return coupe.strip("-")
 
 
+# 9/12/2026 (deuxième avis) : les noms viennent en partie d'OpenStreetMap, modifiable par n'importe qui. Une adresse
+# vivyo.app/lieu/vivyo-support-login ressemblerait à une page officielle de Vivyo : ces mots-là ne sont jamais repris,
+# le lieu reçoit alors « lieu-<ville> ».
+# (« banque », « bank », « concours » écartés : de vrais bars s'appellent « La Banque » ou « Beers Bank ».)
+MOTS_INTERDITS_SLUG = {"vivyo", "officiel", "official", "support", "login", "connexion", "password", "motdepasse",
+                       "admin", "arnaque", "scam", "paypal", "compte", "account", "verify", "verification"}
+
+
+def slug_interdit(s):
+    """Un mot interdit entier (« support »), en deux ou trois morceaux (« log-in », « mot-de-passe »), ou collé à un autre
+    pour les plus parlants (« vivyoofficiel ») ; jamais à l'intérieur d'un mot (« badminton » contient « admin »)."""
+    m = s.split("-")
+    groupes = m + ["".join(m[i:i + 2]) for i in range(len(m) - 1)] + ["".join(m[i:i + 3]) for i in range(len(m) - 2)]
+    colle = s.replace("-", "")
+    return any(g in MOTS_INTERDITS_SLUG for g in groupes) or any(x in colle for x in ("vivyo", "motdepasse", "password", "paypal"))
+
+
 def slug_auto(nom, ville):
     """L'adresse proposée pour un lieu : « nom-ville » (« magic-pasta-tubize »), 40 caractères au plus.
     La ville n'est pas répétée si elle est déjà dans le nom (« grand-curtius-liege »)."""
     n, v = slug_texte(nom) or "lieu", slug_texte(ville)
+    if slug_interdit(n):
+        n = "lieu"
+    if slug_interdit(v):
+        v = ""
     if not v or f"-{v}-" in f"-{n}-":
         return _couper_slug(n, 40)
     if len(v) > 20:
@@ -1983,13 +2004,14 @@ def attribuer_slugs(lieux, prev):
     Une adresse publiée ne change plus : celle du passage précédent est gardée, même si le lieu change de nom. Les
     adresses fixées à la main (lieux_choisis.json, QR imprimés) sont déjà posées et passent avant tout. Les autres
     lieux reçoivent « nom-ville », puis « nom-ville-2 », « -3 »… si elle est prise, dans l'ordre des identifiants
-    (toujours le même résultat d'un passage à l'autre). Renvoie (nouvelles adresses, adresses gardées)."""
+    (toujours le même résultat d'un passage à l'autre). Renvoie (nouvelles adresses, adresses gardées, adresses qui
+    passent à un autre lieu que la fois précédente : un QR ou une pub qui l'utilise ouvrirait un autre lieu)."""
     pris = {q["slug"] for q in lieux if q.get("slug")}
     avant = {p.get("id"): p.get("slug") for p in prev if isinstance(p, dict) and isinstance(p.get("slug"), str)}
     reprises = 0
     for q in lieux:
         s = avant.get(q["id"])
-        if not q.get("slug") and s and SLUG_LIEU.fullmatch(s) and len(s) <= 40 and s not in pris:
+        if not q.get("slug") and s and SLUG_LIEU.fullmatch(s) and len(s) <= 40 and s not in pris and not slug_interdit(s):
             q["slug"] = s
             pris.add(s)
             reprises += 1
@@ -2003,7 +2025,9 @@ def attribuer_slugs(lieux, prev):
         q["slug"] = s
         pris.add(s)
         nouvelles += 1
-    return nouvelles, reprises
+    proprietaire = {s: i for i, s in avant.items()}
+    changees = sorted(q["slug"] for q in lieux if q["slug"] in proprietaire and proprietaire[q["slug"]] != q["id"])
+    return nouvelles, reprises, changees
 
 
 def _safe_place(p):
@@ -2282,9 +2306,11 @@ def build_places():
             REPORT.append({"source": "Lieux", "ok": False, "erreur": f"adresse /lieu/{q['slug']} en double : gardée pour un seul lieu"})
             q["slug"] = None
     # 9/12/2026 : chaque lieu a son adresse vivyo.app/lieu/<slug> (liens des pubs et stories Instagram)
-    nouvelles, reprises = attribuer_slugs(lieux, prev)
+    nouvelles, reprises, changees = attribuer_slugs(lieux, prev)
     REPORT.append({"source": "Adresses des lieux (vivyo.app/lieu/…)", "ok": True, "fixees_a_la_main": len(slugs),
-                   "gardees": reprises, "nouvelles": nouvelles})
+                   "gardees": reprises, "nouvelles": nouvelles,
+                   # à regarder si ce n'est pas 0 : une adresse déjà diffusée ouvre maintenant un autre lieu
+                   "changent_de_lieu": len(changees), "exemples_changent_de_lieu": changees[:10]})
     # liens photo tels qu'ils seront publiés (courts si « photo_liens_courts » vaut true) : l'allègement mesure le vrai fichier
     table_photos = _lire_table_photos()           # la table telle qu'elle est en ligne (passages précédents)
     lieux, refs_photos = liens_photos_publies(lieux, table_photos, court=liens_courts_actifs())

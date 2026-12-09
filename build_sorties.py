@@ -593,10 +593,11 @@ def evenements_du_lieu(lieu, evenements, maintenant):
 
 
 def slugs_choisis(chemin=CHOISIS):
-    """Les adresses fixées à la main dans lieux_choisis.json. Fichier illisible : aucune (jamais 9 000 pages d'un coup)."""
+    """Les adresses fixées à la main dans lieux_choisis.json, avec l'identifiant du lieu choisi ({slug: id}).
+    Fichier illisible : aucune (jamais 9 000 pages d'un coup)."""
     try:
         donnees = json.loads(Path(chemin).read_text(encoding="utf-8"))
-        return {c["slug"] for c in donnees.get("lieux", []) if isinstance(c, dict) and isinstance(c.get("slug"), str)}
+        return {c["slug"]: c.get("id") for c in donnees.get("lieux", []) if isinstance(c, dict) and isinstance(c.get("slug"), str)}
     except (OSError, ValueError, AttributeError, TypeError):
         return set()
 
@@ -613,7 +614,8 @@ def lieux_avec_page(chemin=LIEUX, choisis=CHOISIS):
             continue
         slug = p.get("slug")
         lat, lon = nombre(p.get("lat"), -90, 90), nombre(p.get("lon"), -180, 180)
-        if isinstance(slug, str) and slug in a_la_main and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) and len(slug) <= 40 \
+        # l'adresse ET l'identifiant du lieu choisi à la main (9/12 : jamais une page partenaire pour un autre lieu)
+        if isinstance(slug, str) and slug in a_la_main and a_la_main[slug] == p.get("id") and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) and len(slug) <= 40 \
                 and lat is not None and lon is not None and texte(p.get("name"), 120):
             lieux.append({"slug": slug, "name": texte(p.get("name"), 120), "lat": lat, "lon": lon,
                           "kind_label": texte(p.get("kind_label"), 40), "city": texte(p.get("city"), 60),
