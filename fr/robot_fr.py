@@ -1528,6 +1528,33 @@ def _mots(s):
             for w in re.findall(r"[a-z0-9]+", be._plain(plat(s or "")).replace("'", " ")) if w not in MOTS_VIDES and len(w) >= 2}
 
 
+# 9/12 (relecture) : un nom voisin ne suffit pas quand le lieu dit autre chose que la salle : « Vieux-Saint-Vincent » n'est
+# pas la cathédrale Saint-Vincent, le « CGR Saint-Louis » n'est pas le théâtre Saint-Louis, l'église Saint-Pierre n'est pas
+# le bar « Le Saint-Pierre ». Un mot de genre (église, cinéma, bar…) ou une précision (vieux, petit…) du lieu doit être
+# aussi dans le nom de la salle.
+QUALIFS = {"vieux", "vieil", "vieille", "ancien", "ancienne", "nouveau", "nouvel", "nouvelle", "petit", "petite", "grand", "grande"}
+GENRES = {"culte": {"eglise", "cathedrale", "basilique", "chapelle", "abbaye", "abbatiale", "temple", "collegiale", "prieure"},
+          "musee": {"musee", "museum", "museo"},
+          "cinema": {"cinema", "cine", "cgr", "pathe", "gaumont", "megarama", "kinepolis", "ugc", "mk2", "cineville", "cinemas"},
+          "theatre": {"theatre", "opera", "comedie"},
+          "bar": {"bar", "pub", "brasserie", "cafe", "bistrot", "bistro", "restaurant", "resto", "taverne", "cave"},
+          "chateau": {"chateau", "manoir", "palais"},
+          "sport": {"stade", "piscine", "gymnase", "patinoire"}}
+
+
+def _tous_mots(s):
+    return set(re.findall(r"[a-z0-9]+", be._plain(plat(s or "")).replace("'", " ")))
+
+
+def nom_contradictoire(venue, lieu):
+    """Le nom du lieu porte une précision ou un genre que la salle n'a pas."""
+    mv, ml = _tous_mots(venue), _tous_mots(lieu)
+    if (ml & QUALIFS) - mv:
+        return True
+    genres = lambda m: {g for g, mots in GENRES.items() if m & mots}
+    return bool(genres(ml) - genres(mv))
+
+
 def meme_salle(venue, ville, p, distance):
     """Le lieu relu p est-il la salle « venue » d'un événement, à distance km ? Garanti par le nom ET la position."""
     if distance >= 0.7:
@@ -1536,6 +1563,8 @@ def meme_salle(venue, ville, p, distance):
     if nv == np_:
         return distance < (0.7 if p.get("kind") in KINDS_SALLES else 0.3)
     if p.get("kind") not in KINDS_SALLES or distance >= 0.5:
+        return False
+    if nom_contradictoire(venue, p.get("name")):
         return False
     mv, mp, mville = _mots(venue), _mots(p.get("name")), _mots(ville)
     propres = mv - mville
@@ -1556,6 +1585,12 @@ def meme_salle(venue, ville, p, distance):
 CHOISIES_FILE = FR / "photos_choisies.json"
 COMMONS = re.compile(r"^https://(upload|thumb)\.wikimedia\.org/wikipedia/commons/[\w%./()~,'!*+-]+$")
 CATEGORIES_ARTISTES = {"concert", "theatre", "festival", "party"}
+# relecture du 9/12 : « Laurent Voulzy - Tribute », « Booder: hommage », « Les plus grandes chansons de… » ne sont pas
+# l'artiste lui-même : jamais sa photo
+HOMMAGE = re.compile(r"\b(tributes?|tribut|hommages?|homages?|covers?|reprises?|revival|chante|chantent|chantera|"
+                     r"story|stories|exp[eé]riences?|sosies?)\b", re.I)
+# un crédit Commons : auteur et licence libre, jamais un lien, un numéro ou une messagerie (propre() le viderait)
+LICENCE_LIBRE = re.compile(r"(\bCC0\b|\bCC BY(-SA)? \d(\.\d)?\b|domaine public|public domain)", re.I)
 _choisies = None
 
 
@@ -1573,7 +1608,8 @@ def lire_choisies():
             if REFUS_FILE.exists() else set()
         valable = lambda x: (isinstance(x, dict) and isinstance(x.get("image"), str) and COMMONS.match(x["image"])
                              and not CHEMIN_PIEGE.search(x["image"].split("://", 1)[1]) and cle_image(x["image"]) not in refus
-                             and isinstance(x.get("image_credit"), str) and 3 <= len(x["image_credit"]) <= 160)
+                             and isinstance(x.get("image_credit"), str) and 3 <= len(x["image_credit"]) <= 110
+                             and LICENCE_LIBRE.search(x["image_credit"]) and not credit_piege(x["image_credit"]))
         salles, artistes = {}, {}
         for x in d.get("salles") or []:
             if valable(x) and isinstance(x.get("lat"), (int, float)) and isinstance(x.get("lon"), (int, float)):
@@ -1585,6 +1621,12 @@ def lire_choisies():
                 artistes[_nom_plat(x["nom"])] = x
         _choisies = (salles, artistes)
     return _choisies
+
+
+def credit_piege(c):
+    """Un crédit que propre() viderait (lien, numéro, messagerie) : la photo n'est alors jamais prise."""
+    c = unicodedata.normalize("NFKC", c or "")
+    return bool(LIEN_OU_NUMERO.search(c) or LIEN_NU.search(c) or CONTACT.search(c))
 
 
 def artiste_du_titre(titre):
@@ -1599,7 +1641,8 @@ def photos_choisies(evenements):
     for e in evenements:
         if e.get("image"):
             continue
-        a = artistes.get(artiste_du_titre(e.get("title"))) if e.get("category") in CATEGORIES_ARTISTES else None
+        a = artistes.get(artiste_du_titre(e.get("title"))) if (e.get("category") in CATEGORIES_ARTISTES
+                                                               and not HOMMAGE.search(plat(e.get("title")))) else None
         if a:
             e["image"] = a["image"]
             e["image_credit"] = f"Photo : {a['nom']} · {a['image_credit']}"
@@ -1620,11 +1663,15 @@ def photos_des_lieux(evenements, lieux):
     """Sans affiche : la vraie photo de son lieu (même nom, à moins de 300 m ; une salle : même nom à moins de 700 m, ou
     nom voisin à moins de 500 m, voir meme_salle), relue dans les lieux de la ville.
     Jamais pour une adresse de rue, jamais une photo de catégorie."""
+    # d'abord la photo de l'artiste ou de la salle relue à l'œil (fr/photos_choisies.json, 9/12/2026)
+    n = photos_choisies(evenements)
+    refus = {cle_image(u) for u in (lire_json(REFUS_FILE, {}) or {}).get("images", []) if isinstance(u, str)} \
+        if REFUS_FILE.exists() else set()
     grille = {}
     for p in lieux:
-        if p.get("image") and p.get("name") and isinstance(p.get("lat"), (int, float)) and isinstance(p.get("lon"), (int, float)):
+        if (p.get("image") and p.get("name") and isinstance(p.get("lat"), (int, float)) and isinstance(p.get("lon"), (int, float))
+                and cle_image(p["image"]) not in refus):
             grille.setdefault((round(p["lat"], 2), round(p["lon"], 2)), []).append(p)
-    n = 0
     for e in evenements:
         if e.get("image") or be.VENUE_RUE.match(e.get("venue") or "") or not (e.get("venue") or "").strip():
             continue
@@ -1633,14 +1680,16 @@ def photos_des_lieux(evenements, lieux):
                          key=lambda x: (x[0], x[1]))
         exacts = [x for x in proches if re.sub(r"\W+", "", plat(x[2]["name"])) == re.sub(r"\W+", "", plat(e["venue"]))]
         for d, _, p in exacts + [x for x in proches if x not in exacts]:      # le même nom d'abord, puis le plus proche
+            # au-delà du même nom à moins de 300 m (la règle d'avant), seulement une photo relue : jamais une photo Google
+            elargi = not (re.sub(r"\W+", "", plat(p["name"])) == re.sub(r"\W+", "", plat(e["venue"])) and d < 0.3)
+            if elargi and "workers.dev/photo" in str(p["image"]):
+                continue
             if meme_salle(e["venue"], e.get("city") or "", p, d):
                 e["image"], e["image_lieu"] = p["image"], True
                 credit = p.get("image_credit") or ""
                 e["image_credit"] = f"Photo : {p['name']}" + (f" · {credit}" if credit else "")
                 n += 1
                 break
-    # sinon la photo de l'artiste (concert, spectacle) ou de la salle, relue à l'œil (fr/photos_choisies.json, 9/12/2026)
-    n += photos_choisies(evenements)
     # sinon la photo Google de sa salle, trouvée par fr/photos_google_fr.py avec des appels gratuits (2/12/2026)
     try:
         import photos_google_fr as pg
@@ -1756,6 +1805,7 @@ def propre(e):
                or any(m.group(0).rsplit(".", 1)[-1].split("/")[0].lower() not in ("com", "fr", "org", "net", "be", "eu")
                       for m in LIEN_NU.finditer(c_))):
         e["image_credit"] = None
+        e["image"] = None            # 9/12 : une image ne sort jamais sans le crédit qu'elle avait (licence, auteur)
     # « source » montre le nom de l'agenda (libre sur OpenAgenda) : piégé, on ne garde que le nom de la source
     if e.get("source") and piege(str(e["source"])):
         e["source"] = str(e["source"]).split(" (")[0][:40]

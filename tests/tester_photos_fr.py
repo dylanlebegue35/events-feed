@@ -14,7 +14,11 @@ Ce qui est testé (faux réseau : aucune image n'est téléchargée, rien ne sor
   700 m, jamais un centre commercial pour le cinéma du même nom ;
 - photos relues (fr/photos_choisies.json) : la salle seulement sous un nom noté et à moins de 1 km ; l'artiste seulement
   pour un concert ou un spectacle dont le titre est son nom ; adresse Wikimedia Commons seulement ; jamais à la place
-  d'une vraie affiche ; refus à la main respectés ; fichier abîmé sans effet.
+  d'une vraie affiche ; refus à la main respectés ; fichier abîmé sans effet ; jamais pour un hommage (tribute, reprise,
+  story, experience…) ; crédit avec licence libre et sans lien, sinon rien ; une image ne sort jamais avec un crédit vidé ;
+- relecture du 9/12 : « Vieux-Saint-Vincent », « CGR Saint-Louis », église Saint-Pierre jamais pris pour la salle voisine ;
+  le rapprochement élargi ne diffuse jamais une photo Google ; photo de lieu refusée à la main jamais donnée ; la photo
+  Commons relue d'une salle passe avant une photo de lieu jamais relue.
 Les vrais fichiers du dépôt ne sont jamais modifiés (le robot est copié dans un dossier temporaire).
 """
 import gzip, json, pathlib, shutil, sys, tempfile, types
@@ -187,6 +191,31 @@ verif("lieu : un seul mot en commun ne suffit pas (« LE PALACE DE MONTATAIRE »
       not essai("LE PALACE DE MONTATAIRE", "Le Palace", 100, city="Montataire"))
 verif("lieu : nom voisin mais à 600 m → rien", not essai("ZENITH - SAINT ETIENNE", "Zénith Saint-Étienne Métropole", 600, city="St Etienne"))
 verif("lieu : une adresse de rue n'est jamais une salle", not essai("12 rue de la Comédie", "Comédie Triomphe", 50))
+verif("lieu : la cathédrale Saint-Vincent n'est pas le « Vieux-Saint-Vincent »",
+      not essai("Cathédrale Saint-Vincent", "Vieux-Saint-Vincent", 150, kind="sight", city="Mâcon")
+      and not essai("Saint-Vincent", "Vieux-Saint-Vincent", 150, kind="sight", city="Mâcon"))
+verif("lieu : le théâtre Saint-Louis n'est pas le cinéma « CGR Saint-Louis » voisin",
+      not essai("Théâtre Saint-Louis", "CGR Saint-Louis", 150, kind="cinema", city="Pau"))
+verif("lieu : le bar « Le Saint-Pierre » n'est pas l'église Saint-Pierre",
+      not essai("Le Saint-Pierre", "Église Saint-Pierre", 100, kind="sight", city="Toulouse"))
+
+
+def essai_img(venue, lieu, metres, image, kind="theatre"):
+    la, lo = a_cote(*BASE, metres, 45)
+    e = {"id": "tm-2", "title": "Spectacle", "venue": venue, "city": "Saint-Étienne", "lat": BASE[0], "lon": BASE[1], "image": None,
+         "source": "Ticketmaster"}
+    R.photos_des_lieux([e], [{"name": lieu, "kind": kind, "lat": la, "lon": lo, "image": image, "image_credit": "X"}])
+    return e.get("image")
+
+
+GOOGLE = "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/abc/photos/def"
+verif("lieu : le rapprochement élargi ne diffuse jamais une photo Google (jamais relue) ; à moins de 300 m, comme avant",
+      essai_img("COMEDIE TRIOMPHE", "Comédie Triomphe", 390, GOOGLE) is None
+      and essai_img("ZENITH - SAINT ETIENNE", "Zénith Saint-Étienne Métropole", 200, GOOGLE) is None
+      and essai_img("COMEDIE TRIOMPHE", "Comédie Triomphe", 200, GOOGLE) == GOOGLE)
+REFUSEE = "https://www.le-fil.com/wp-content/uploads/2026/09/web_baratin.jpg"
+verif("lieu : une photo de lieu refusée à la main (atelier d'enfants du Fil) n'est jamais donnée à un événement",
+      essai_img("LE FIL", "Le Fil", 100, REFUSEE) is None)
 
 # ------------------------------------------------------------------ 5. photos relues (fr/photos_choisies.json)
 IMG_S = "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Transbordeur.jpg/1280px-Transbordeur.jpg"
@@ -223,6 +252,31 @@ verif("relues : jamais l'artiste pour un autre genre (atelier « Vianney ») ni 
       choisie(title="Vianney", category="workshop") == IMG_S and choisie(title="Vianney et ses amis") == IMG_S)
 verif("relues : une adresse hors de Wikimedia Commons ou avec « .. » n'est jamais prise",
       choisie(venue="LA SALLE PIEGE", lat=45.0, lon=4.0) is None and choisie(venue="LA SALLE PIEGE 2", lat=45.0, lon=4.0) is None)
+verif("relues : jamais la photo de l'artiste pour un hommage, une reprise, une « story » ou une « experience »",
+      all(choisie(title=t) == IMG_S for t in ("Vianney - Tribute", "VIANNEY : HOMMAGE", "Vianney (hommage)", "Vianney Cover Band",
+                                              "Vianney - Reprises", "Vianney Story", "Vianney Experience", "Vianney - L'Expérience")))
+lieu_relu = {"name": "Le Transbordeur", "kind": "concert", "lat": 45.7791, "lon": 4.8601, "image": "https://exemple.fr/jamais-relue.jpg"}
+e_ = dict(base)
+R.photos_des_lieux([e_], [lieu_relu])
+verif("relues : la photo Commons relue de la salle passe avant une photo de lieu jamais relue", e_.get("image") == IMG_S)
+mauvais = {"salles": [], "artistes": [
+    {"nom": "Avec Lien", "image": IMG_A, "image_credit": "vl-media / https://vl-media.fr/ / Wikimedia Commons, CC BY 3.0"},
+    {"nom": "Sans Licence", "image": IMG_A, "image_credit": "Auteur / Wikimedia Commons"},
+    {"nom": "Licence Non Libre", "image": IMG_A, "image_credit": "Auteur / Wikimedia Commons, tous droits réservés"},
+    {"nom": "Bon Credit", "image": IMG_A, "image_credit": "Auteur / Wikimedia Commons, CC0"}]}
+R.CHOISIES_FILE.write_text(json.dumps(mauvais), encoding="utf-8")
+R._choisies = None
+verif("relues : crédit avec un lien, sans licence ou licence non libre → photo jamais prise ; CC0 accepté",
+      choisie(title="Avec Lien") is None and choisie(title="Sans Licence") is None and choisie(title="Licence Non Libre") is None
+      and choisie(title="Bon Credit") == IMG_A)
+R.CHOISIES_FILE.write_text(json.dumps(choisies), encoding="utf-8")
+R._choisies = None
+_p = {"id": "tm-9", "title": "Concert", "category": "concert", "venue": "Salle", "city": "Lyon", "lat": 45.7, "lon": 4.8,
+      "start": "2026-12-20T20:00:00", "end": "2026-12-20T23:00:00", "summary": "ok", "source": "Ticketmaster", "image": IMG_A}
+q1 = R.propre(dict(_p, image_credit="Photo : X · vl-media / https://vl-media.fr/, CC BY 3.0"))
+q2 = R.propre(dict(_p, image_credit="Photo : X · Auteur / Wikimedia Commons, CC BY 3.0"))
+verif("propre : une image ne sort jamais avec un crédit vidé (lien dans le crédit → ni crédit ni image) ; crédit propre gardé",
+      q1 and q1["image"] is None and q1["image_credit"] is None and q2 and q2["image"] == IMG_A and q2["image_credit"])
 R.REFUS_FILE.write_text(json.dumps({"images": [IMG_S]}), encoding="utf-8")
 R._choisies = None
 verif("relues : une photo refusée à la main ne revient pas", choisie() is None)
