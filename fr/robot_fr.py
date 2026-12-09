@@ -719,6 +719,108 @@ def _fr(v):
     return None
 
 
+# DATAtourisme est un graphe JSON-LD : un nœud (point GPS, adresse, horaires, photo, contact) n'est détaillé qu'à sa
+# première apparition, ensuite il ne reste que {"@id": …}. Lu objet par objet, près d'un événement sur deux n'avait pas de
+# coordonnées et était sauté sans être compté (9/12). Une première passe retient les nœuds détaillés, la seconde les remet.
+DT_BRANCHES = ("isLocatedAt", "hasMainRepresentation", "hasRepresentation", "schema:offers", "hasContact")
+# Tailles comptées en clés, éléments de liste et paquets de 50 caractères (deuxième avis du 9/12 : un nombre de nœuds ne
+# protégeait ni la mémoire ni le temps). Vrai fichier : plus gros nœud 4 800, tous les nœuds 7 millions.
+DT_POIDS_NOEUD = 20_000
+DT_POIDS_TOTAL = 21_000_000
+DT_BUDGET = 60_000          # ce qu'un seul événement peut recopier
+DT_PROFONDEUR = 30
+
+
+def _dt_poids(x, limite):
+    """La taille d'une valeur, sans récursion ; on arrête de compter dès que la limite est dépassée."""
+    n, pile = 0, [x]
+    while pile and n <= limite:
+        y = pile.pop()
+        if isinstance(y, str):
+            n += len(y) // 50
+        elif isinstance(y, (dict, list)):
+            n += len(y)
+            if n <= limite:
+                pile.extend(y)
+                if isinstance(y, dict):
+                    pile.extend(y.values())
+    return n
+
+
+def _dt_noeuds(path):
+    """Les nœuds détaillés du fichier, par « @id ». Un « @id » détaillé deux fois de façon différente n'est jamais utilisé :
+    aucun dans le vrai fichier, ce serait une fiche qui cherche à déplacer ou réécrire celles des autres."""
+    noeuds, ambigus, total = {}, set(), 0
+    for n_obj, o in enumerate(_dt_objets(path)):
+        if n_obj % 500 == 0 and ecoule(FIN_SOURCES + 5 * 60):
+            raise RuntimeError("temps écoulé en lisant DATAtourisme")
+        pile = [o[k] for k in DT_BRANCHES if k in o]
+        while pile:
+            x = pile.pop()
+            if isinstance(x, dict):
+                i = x.get("@id")
+                if isinstance(i, str) and len(x) > 1 and len(i) <= 300:
+                    if i in noeuds:
+                        if noeuds[i] != x:
+                            ambigus.add(i)
+                    elif total <= DT_POIDS_TOTAL:
+                        poids = _dt_poids(x, DT_POIDS_NOEUD)
+                        if poids <= DT_POIDS_NOEUD:
+                            noeuds[i] = x
+                            total += poids
+                pile.extend(v for v in x.values() if isinstance(v, (dict, list)))
+            elif isinstance(x, list):
+                pile.extend(v for v in x if isinstance(v, (dict, list)))
+    for i in ambigus:
+        del noeuds[i]
+    return noeuds, total > DT_POIDS_TOTAL
+
+
+def _dt_complet(x, noeuds, budget, vus=(), prof=0):
+    """La branche avec ses références remplacées par le détail ; bornée (boucles, profondeur, quantité recopiée)."""
+    if budget[0] <= 0 or prof > DT_PROFONDEUR or not isinstance(x, (dict, list)):
+        return x
+    if isinstance(x, dict):
+        i = x.get("@id")
+        if isinstance(i, str):
+            if len(x) == 1:
+                if i in vus or i not in noeuds:
+                    return x
+                x = noeuds[i]
+            vus = vus + (i,)
+    if len(x) >= budget[0]:                       # trop gros pour ce qui reste : pas recopié du tout
+        budget[0] = 0
+        return x
+    budget[0] -= 1 + len(x) + sum(len(v) // 50 for v in (x.values() if isinstance(x, dict) else x) if isinstance(v, str))
+    if isinstance(x, list):
+        return [_dt_complet(v, noeuds, budget, vus, prof + 1) for v in x]
+    return {k: _dt_complet(v, noeuds, budget, vus, prof + 1) for k, v in x.items()}
+
+
+def _dt_tarif(offres):
+    """(prix à partir de, gratuit). « Gratuit » seulement s'il n'y a aucun prix au-dessus de 0 : un tarif gratuit pour les
+    enfants ne rend pas l'événement gratuit (deuxième avis du 9/12 : « La Clinique du Docteur Gérard », 6 €)."""
+    def nombres(cle):
+        for m in _trouve(offres, cle):
+            try:
+                n = float(_val(m))
+            except Exception:
+                continue
+            if 0 <= n < 100_000:
+                yield n
+    bas = list(nombres("schema:minPrice")) + list(nombres("schema:price"))
+    payants = [n for n in bas if n > 0]
+    if payants:
+        return min(payants), None
+    if any(n > 0 for n in nombres("schema:maxPrice")):
+        return None, None
+    tout = json.dumps(offres or {})
+    # un tarif réduit ou enfant, ou un plein tarif sans montant, annonce une entrée payante
+    if "kb:ReducedRate" in tout or "kb:ChildRate" in tout or ("kb:BaseRateFullRate" in tout and 0 not in bas):
+        return None, None
+    return None, (True if "kb:Free" in tout or 0 in bas else None)
+
+
 def datatourisme(vs, maintenant, horizon):
     r = subprocess.run(["curl", "-sfL", "--proto", "=https", "--proto-redir", "=https", "--max-redirs", "3", "--max-time", "300",
                         "--max-filesize", "300000000",
@@ -726,13 +828,22 @@ def datatourisme(vs, maintenant, horizon):
     if r.returncode != 0 or not DT_FICHIER.exists() or DT_FICHIER.stat().st_size < 10_000_000:
         raise RuntimeError(f"téléchargement impossible (curl {r.returncode})")
     out, ecartes, sans_image = [], 0, 0
+    noeuds, plein = _dt_noeuds(DT_FICHIER)
+    lus, sans_point, coupes = 0, 0, 0
     for n_obj, o in enumerate(_dt_objets(DT_FICHIER)):
         if n_obj % 2000 == 0 and ecoule(FIN_SOURCES + 5 * 60):
             raise RuntimeError("temps écoulé en lisant DATAtourisme")   # le passage précédent est gardé
+        budget = [DT_BUDGET]
+        for k in DT_BRANCHES:
+            if k in o:
+                o[k] = _dt_complet(o[k], noeuds, budget)
+        lus += 1
+        coupes += budget[0] <= 0
         try:
             lat = float(_val(_trouve(o.get("isLocatedAt"), "schema:latitude")[0]))
             lon = float(_val(_trouve(o.get("isLocatedAt"), "schema:longitude")[0]))
         except Exception:
+            sans_point += 1
             continue
         ville = ville_la_plus_proche(lat, lon, vs)
         if not ville:
@@ -788,13 +899,7 @@ def datatourisme(vs, maintenant, horizon):
         if site and not any(be.own_site(nom, site) for nom in (titre, lieu, commune) if nom) and not re.match(
                 r"https://([a-z0-9-]+\.)*([a-z0-9-]*(tourisme|tourism|mairie|ville|metropole|agglo)[a-z0-9-]*\.fr|[a-z0-9-]+\.gouv\.fr)/", site, re.I):
             site = None              # un lien vers n'importe quel autre site n'est pas publié
-        prix = None
-        for m in _trouve(o.get("schema:offers"), "schema:minPrice") + _trouve(o.get("schema:offers"), "schema:price"):
-            try:
-                prix = float(_val(m)) if prix is None else min(prix, float(_val(m)))
-            except Exception:
-                pass
-        gratuit = True if "kb:Free" in json.dumps(o.get("schema:offers") or {}) or prix == 0 else None
+        prix, gratuit = _dt_tarif(o.get("schema:offers"))
         debut, fin, dates = q
         if not heure and not dates:
             dates = "Heure non précisée (voir l'office de tourisme)"   # sinon l'app affiche un « 10:00 » inventé
@@ -803,10 +908,14 @@ def datatourisme(vs, maintenant, horizon):
             "lat": lat, "lon": lon, "start": debut.isoformat(), "end": fin.isoformat(),
             "_images": [u for u, _ in images][:2], "image": None, "image_credit": images[0][1] if images else None,
             "url": site, "page_url": None, "summary": desc or (f"{titre} à {commune}." if commune else titre),
-            "price_from": None if gratuit else prix, "free": gratuit, "hours": dates, "audience": [], "tags": [],
+            "price_from": prix, "free": gratuit, "hours": dates, "audience": [], "tags": [],
             "source": "DATAtourisme (offices de tourisme)",
             "_dep": code_departement(None, cp),
         })
+    # un défaut de forme du fichier ne doit plus passer inaperçu (la moitié des fiches sautées sans une ligne, jusqu'au 9/12)
+    if plein or coupes or (lus > 1000 and sans_point > lus // 5):
+        note("Offices de tourisme : forme du fichier à regarder", fiches=lus, sans_point_gps=sans_point,
+             references_pas_toutes_lues=coupes, memoire_des_references_pleine=plein)
     return out, ecartes, sans_image
 
 
