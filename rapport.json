@@ -1,10 +1,10 @@
 {
-  "genere": "2026-12-08T23:23:50",
+  "genere": "2026-12-09T07:23:27",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
-      "page_caracteres": 14752,
+      "page_caracteres": 14779,
       "ia_a_trouve": 37,
       "gardes": 37,
       "ecartes": 0,
@@ -43,13 +43,13 @@
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": false,
       "erreur": "lecture indisponible, dernière lecture réutilisée : curl 7 pour https://www.grignoux.be",
-      "gardes": 17,
-      "ecartes": 0
+      "gardes": 16,
+      "ecartes": 1
     },
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41132,
+      "page_caracteres": 41130,
       "ia_a_trouve": 121,
       "gardes": 121,
       "ecartes": 0,
@@ -85,10 +85,10 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 12729,
-      "ia_a_trouve": 1,
+      "page_caracteres": 12754,
+      "ia_a_trouve": 3,
       "gardes": 1,
-      "ecartes": 0,
+      "ecartes": 2,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -116,17 +116,19 @@
       "ok": true,
       "page_caracteres": 17483,
       "ia_a_trouve": 46,
-      "gardes": 46,
-      "ecartes": 0,
+      "gardes": 44,
+      "ecartes": 2,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 6245,
+      "page_caracteres": 6283,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -181,17 +183,17 @@
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Botanique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 3945,
+      "page_caracteres": 3903,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -210,17 +212,17 @@
       "ia_a_trouve": 14,
       "gardes": 14,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Mars – Mons arts de la scène",
       "ok": true,
-      "page_caracteres": 13534,
-      "ia_a_trouve": 16,
-      "gardes": 16,
+      "page_caracteres": 12989,
+      "ia_a_trouve": 15,
+      "gardes": 15,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -238,29 +240,29 @@
       "source": "Facebook (service tiers)",
       "ok": true,
       "etat": "pas encore l'heure",
-      "gardes": 116
+      "gardes": 112
     },
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 49
+      "fusionnes": 48
     },
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 1083,
+      "fiches": 1065,
       "annules": 5,
-      "heures": 1071,
-      "fins": 611,
-      "billets": 357,
-      "adresses": 499,
-      "positions": 698,
-      "prix": 181
+      "heures": 1053,
+      "fins": 602,
+      "billets": 349,
+      "adresses": 490,
+      "positions": 687,
+      "prix": 180
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 2,
+      "pages_lues": 102,
       "pages_lues_par_ia": 25
     },
     {
@@ -271,23 +273,23 @@
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 38
+      "appliquees": 36
     },
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Charleroi, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers, Gand, Louvain, Bruges, Namur, Mons"
+      "erreur": "villes gardées du passage précédent : Hasselt, Bruxelles, Huy, Arlon, Tournai, Anvers, Gand"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 18,
+      "jamais_cherches": 0,
       "a_rechercher": 0,
-      "cherches": 18,
-      "trouvees": 4,
-      "appels_gratuits": 33,
+      "cherches": 0,
+      "trouvees": 0,
+      "appels_gratuits": 0,
       "restent": 0
     },
     {
@@ -297,8 +299,8 @@
       "lues": 0,
       "lectures_du_mois": 2000,
       "plafond": 2000,
-      "notes_publiees": 7692,
-      "retires": 169,
+      "notes_publiees": 7715,
+      "retires": 106,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -316,38 +318,38 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1697
+      "a_lire": 1695
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 46,
-      "cartes": 2664,
-      "reservations": 311
+      "sites_lus": 41,
+      "cartes": 2668,
+      "reservations": 309
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 29
+      "fusionnes": 28
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 6832,
-      "fichiers_ecrits": 3,
+      "references": 6833,
+      "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 1911,
-      "total": 1926,
-      "copiees_dans_posters": 7,
-      "grandes_versions": 68,
-      "photos_du_lieu": 56,
+      "avec_photo": 1888,
+      "total": 1902,
+      "copiees_dans_posters": 1,
+      "grandes_versions": 67,
+      "photos_du_lieu": 53,
       "copies_effacees": 0,
       "pages_relues": 1,
-      "secondes": 4
+      "secondes": 20
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -355,23 +357,22 @@
       "erreur": null,
       "cherches": 500,
       "trouvees": 381,
-      "a_chercher": 3040,
-      "restent": 2540,
-      "appels_gratuits": 1342,
-      "proposables": 1162,
-      "proposables_avec_photo": 381,
-      "photos_mises": 381,
+      "a_chercher": 2540,
+      "restent": 2040,
+      "appels_gratuits": 1333,
+      "proposables": 1157,
+      "proposables_avec_photo": 756,
+      "photos_mises": 757,
       "fichier_reecrit": true,
-      "octets": 853052
+      "octets": 1072848
     }
   ],
-  "avec_image": 1911,
-  "total": 1926,
+  "avec_image": 1888,
+  "total": 1902,
   "photos": {
-    "sans_photo": 15,
+    "sans_photo": 14,
     "raisons": {
       "aucune image": 13,
-      "trop petite (414×414)": 1,
       "trop petite (430×226)": 1
     },
     "liste": [
@@ -422,14 +423,6 @@
         "ville": "Huy",
         "source": "VisitHuy",
         "raison": "aucune image"
-      },
-      {
-        "id": "fb-4680016352232850",
-        "titre": "Cours de Yoga à Louvain-la-Neuve",
-        "lieu": "Porte de Lauzelle, rue des Mespelliers, 2 à Louvain-La-Neuve",
-        "ville": "Louvain-la-Neuve",
-        "source": "Facebook (événement public)",
-        "raison": "trop petite (414×414)"
       },
       {
         "id": "web-standard-de-li-ge-zulte-waregem-standard-de-li-ge-2026-12-12",
@@ -498,28 +491,28 @@
     ]
   },
   "fiches": {
-    "total": 1926,
-    "photo": 1911,
-    "debut": 1703,
-    "fin": 857,
-    "prix": 460,
-    "reservation": 1162,
-    "adresse": 1850
+    "total": 1902,
+    "photo": 1888,
+    "debut": 1681,
+    "fin": 846,
+    "prix": 461,
+    "reservation": 1149,
+    "adresse": 1828
   },
-  "minutes": 11.9,
+  "minutes": 19.0,
   "durees": {
-    "Spa-Francorchamps": 5,
+    "Spa-Francorchamps": 7,
     "Manuel": 0,
-    "Pages web (IA)": 132,
+    "Pages web (IA)": 162,
     "Agendas WordPress": 1,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
+    "Ticketmaster": 30,
     "Doublons": 0,
-    "Pages des billetteries": 115,
-    "Lieux": 207,
-    "Photos des événements": 4,
-    "Photos des hôtels": 224
+    "Pages des billetteries": 296,
+    "Lieux": 400,
+    "Photos des événements": 20,
+    "Photos des hôtels": 222
   }
 }
