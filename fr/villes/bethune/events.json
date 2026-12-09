@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:35:10",
+ "generated": "2026-12-09T15:26:20",
  "events": [
   {
    "id": "dt-88c2fcb0-3854-311d-9109-9d53299fa783",
@@ -901,8 +901,8 @@
    "lon": 2.81797,
    "start": "2026-12-16T10:00:00",
    "end": "2026-12-16T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJYZI5Bfsw3UcRn7DQno6sIbs/photos/Af18TIqLHF2Zc9kklabygdc3ih5ZlJTuxHn6dcMiJI50bA0C718xDlCHb9VnHmacTXiNTtZo2dd5JqCyuhtGN2d2q_5YkJxAevxJxmGbYwmbMTiHPFQoXtFwHxsYZMHlvIQ2WBlogBXfXiMMnK5BKZpNRbmg1lDKof73o47nomipvV8FLHQXDKYcnIGhpZsjBjdjh3EEBquEwkA1-seyvcpLUinhcjfRNRbEdo4Nzgz_1lBnbtuSmkwu_kiHunBXzRLDYpmu0Uhl3iTA-nWT5o6N_R2J9WqAa6eEiyw3marjHoDoHC3td4uTJZBVHmVekMeencLROrg2rP_0uohMN24mhq8twjAueNTj62Cq0Og2CmUpU1eXqvPmf7VIneijqAtinFBYSErnyoy_Jvk68IuQD9HI8mfvIcs",
+   "image_credit": "Photo : Boutique Emotion Foot Rue Maurice Carton · Greg R. · Google Maps",
    "url": "https://tourisme-lens.fr/billetterie/",
    "page_url": null,
    "summary": "Le RC Lens et Lens Tourisme vous proposent des visites du stade immersives",
@@ -911,7 +911,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-16816021",
@@ -928,28 +929,6 @@
    "url": "https://openagenda.com/ville-dhazebrouck/events/lectures-pour-enfants-4048",
    "page_url": "https://openagenda.com/ville-dhazebrouck/events/lectures-pour-enfants-4048",
    "summary": "Venez écouter les histoires et contes de la médiathèque dans une ambiance chaleureuse !",
-   "price_from": null,
-   "free": true,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Ville d'Hazebrouck)"
-  },
-  {
-   "id": "oa-77589319",
-   "title": "Après-midi jeux",
-   "category": "geek",
-   "venue": "Médiathèque Hazebrouck",
-   "city": "Hazebrouck",
-   "lat": 50.721227,
-   "lon": 2.534223,
-   "start": "2026-12-16T14:00:00",
-   "end": "2026-12-16T16:00:00",
-   "image": "https://img.openagenda.com/main/34c9e6c5cd04420a813605318479c73c.full.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/ville-dhazebrouck/events/apres-midi-jeux-9694361",
-   "page_url": "https://openagenda.com/ville-dhazebrouck/events/apres-midi-jeux-9694361",
-   "summary": "Venez découvrir des sélections de jeux vidéo et de jeux de société pour partager un moment convivial !",
    "price_from": null,
    "free": true,
    "hours": null,
@@ -2113,6 +2092,28 @@
    "tags": [],
    "source": "Ticketmaster",
    "image_lieu": true
+  },
+  {
+   "id": "tm-ZkyMmBwZ1A78MfP",
+   "title": "Nelson Monfort Raconte Jean Ferrat",
+   "category": "theatre",
+   "venue": "GRAND CABARET Hauts-de-France",
+   "city": "Vieux Berquin",
+   "lat": 50.694959,
+   "lon": 2.644341,
+   "start": "2027-02-07T15:00:00",
+   "end": "2027-02-07T15:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/nelson-monfort-raconte-jean-ferrat-billet/idmanif/675149/idseance/4437525",
+   "page_url": null,
+   "summary": "NELSON MONFORT RACONTE JEAN FERRAT à Hazebrouck, GRAND CABARET Hauts-de-France",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Ticketmaster"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:35:43",
+ "generated": "2026-12-09T15:26:46",
  "events": [
   {
    "id": "dt-5d02002c-5397-355b-8056-4dfe57445209",
@@ -144,8 +144,8 @@
    "lon": -3.0768598,
    "start": "2026-12-08T10:00:00",
    "end": "2026-12-19T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJp8tZ2RJtEEgRi1ulyMmC-Sg/photos/Af18TIqCtRRlIOhu5Tdq78GanJXgCph1j_ToqhDNT-GkwA0wQAJrrSHvaxF3ZtHaqlcuB_GYXinLURhrTFZV5bKXYZwhzg7lTGxGUcfYYnTanapKKoDFXEFn1Q6y5K9EKPy2CbWRB0rEp0PktJS-HI8WVVkhyDO8sj5z2_slb7FFnaTb6yJgtvzUd4aJibe8IaFOE0bvtC8JIf1IV7FvNVyLGIt30xST1U1hslY1ufVkpYT3Iasac9tfuO2CqQAv3GT3sKU_oHs9CPxZSEBacCZcitr2O4PDZlz_9Ii5Bw7wrDSL9rHFNtKcC3glwxJzWHv-H9RvVnOViNMw-ijsc4IxYp735wTBwuFSXRgTdN8UdOMy4V5ZCNYtoNdNVNSvObgj4TVLko4c8QFyiceXEuLxugAWv6c--ABtVNsqlWY9ffqk",
+   "image_credit": "Photo : Médiathèque Terraqué · Espace Culturel Terraqué · Google Maps",
    "url": "https://mediatheques-terre-atlantique.fr/carnac?&page=3&nidPagination=544026&nidPagi=544026",
    "page_url": null,
    "summary": "Issue des Arts Décoratifs de Nice, les livres dans les mains de Marie Reneaud deviennent des objets en 3 dimensions. Ces architectures de papier sont une autre lecture que nous vous proposons de découvrir à travers cette exposition. \"J'aime l'idée que les livres, une fois lus, poursuivent leur vie. Entre mes mains, ils deviennent des objets en trois dimensions, des volumes à voir. » Gratuit - tout public Aux horaires d'ouverture de la médiathèque: mardi, jeudi, vendredi : 15h - 18h / mercredi",
@@ -154,7 +154,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-aa1ad6c2-bc14-32df-af6c-451525c7ea69",
@@ -270,50 +271,6 @@
    "image_lieu": true
   },
   {
-   "id": "oa-3426731",
-   "title": "Grave ton menhir ! Encre, couleurs et Préhistoire",
-   "category": "expo",
-   "venue": "Alignements de Carnac",
-   "city": "Carnac",
-   "lat": 47.604369,
-   "lon": -3.048398,
-   "start": "2026-12-09T11:00:00",
-   "end": "2027-06-30T20:00:00",
-   "image": "https://img.openagenda.com/main/5d13850276944d5e92a5580650da1fe1.full.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/morbihan-tourisme/events/grave-ton-menhir-encre-couleurs-et-prehistoire",
-   "page_url": "https://openagenda.com/morbihan-tourisme/events/grave-ton-menhir-encre-couleurs-et-prehistoire",
-   "summary": "Une nouvelle exposition présentée à la Maison des mégalithes !",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Alignements de Carnac)"
-  },
-  {
-   "id": "oa-79619032",
-   "title": "Raconte-moi les menhirs",
-   "category": "expo",
-   "venue": "Alignements de Carnac",
-   "city": "Carnac",
-   "lat": 47.604369,
-   "lon": -3.048398,
-   "start": "2026-12-09T11:00:00",
-   "end": "2028-06-30T20:00:00",
-   "image": "https://img.openagenda.com/main/f8672a2beec846bba6916b10e85042a0.full.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/morbihan-tourisme/events/raconte-moi-les-menhirs",
-   "page_url": "https://openagenda.com/morbihan-tourisme/events/raconte-moi-les-menhirs",
-   "summary": "Une nouvelle exposition à découvrir à la Maison des mégalithes",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Alignements de Carnac)"
-  },
-  {
    "id": "dt-3ebbe573-9139-346c-9e62-785c47b67d63",
    "title": "Audition de Noël",
    "category": "culture",
@@ -425,6 +382,50 @@
    "image_lieu": true
   },
   {
+   "id": "oa-3426731",
+   "title": "Grave ton menhir ! Encre, couleurs et Préhistoire",
+   "category": "expo",
+   "venue": "Alignements de Carnac",
+   "city": "Carnac",
+   "lat": 47.604369,
+   "lon": -3.048398,
+   "start": "2026-12-09T15:00:00",
+   "end": "2027-06-30T20:00:00",
+   "image": "https://img.openagenda.com/main/5d13850276944d5e92a5580650da1fe1.full.image.jpg",
+   "image_credit": null,
+   "url": "https://openagenda.com/morbihan-tourisme/events/grave-ton-menhir-encre-couleurs-et-prehistoire",
+   "page_url": "https://openagenda.com/morbihan-tourisme/events/grave-ton-menhir-encre-couleurs-et-prehistoire",
+   "summary": "Une nouvelle exposition présentée à la Maison des mégalithes !",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Alignements de Carnac)"
+  },
+  {
+   "id": "oa-79619032",
+   "title": "Raconte-moi les menhirs",
+   "category": "expo",
+   "venue": "Alignements de Carnac",
+   "city": "Carnac",
+   "lat": 47.604369,
+   "lon": -3.048398,
+   "start": "2026-12-09T15:00:00",
+   "end": "2028-06-30T20:00:00",
+   "image": "https://img.openagenda.com/main/f8672a2beec846bba6916b10e85042a0.full.image.jpg",
+   "image_credit": null,
+   "url": "https://openagenda.com/morbihan-tourisme/events/raconte-moi-les-menhirs",
+   "page_url": "https://openagenda.com/morbihan-tourisme/events/raconte-moi-les-menhirs",
+   "summary": "Une nouvelle exposition à découvrir à la Maison des mégalithes",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Alignements de Carnac)"
+  },
+  {
    "id": "dt-aeb71c0c-4d37-305f-a483-0298eb9d6319",
    "title": "Café polyglotte",
    "category": "culture",
@@ -479,8 +480,8 @@
    "lon": -2.98944,
    "start": "2026-12-10T12:30:00",
    "end": "2026-12-10T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJUV-bBD4UEEgRqItchTObXKc/photos/Af18TIphvMEmFKggJufmn21vsupji4-tn2bO8P_CNot9THOBYtKWRNusbjJEm1BIcbO79teVmLc5awo0k_SAMXaZVv9lpmEJ05YX9XCd7BkCXleifFCQ-EZT6NYvt9v-HYCRn8kGaM_Da_mci7V5Gpm1mZ7pns9nSHTj8k0KhVSZpAHCqockfcy_qQaLfP8uobB0pfiTXcYMRW1Nvrzt0_Y0tT-TxDZf6dkH8wbRHkiNfYUlUZz-V6-XCwq4IR-VZqquknJoMEuKoEEExIe8Y4Pp_sDrV42m8Ky3f29IICuxfuYJ6az4aNMneG0fvg_kSBSdwxo_6ejvgoxwqMTMBiRPtz-pOW1AwQRK1P5dXXK8eRhCNQkUnWD60e6Cz_p1_wH-Wkn-UIrRiYgx29FQGrI4f-_AGwSkeFg",
+   "image_credit": "Photo : Espace Athéna · Amelie Kerjean · Google Maps",
    "url": "https://www.auray.fr/culture-loisirs/archives-et-patrimoine/il-y-250-ans-benjamin-franklin-auray",
    "page_url": null,
    "summary": "Il y a 250 ans... Benjamin Franklin à Auray Au gré d'un parcours au sein de l'Espace Athéna, découvrez l'envers du décor et les missions du service Archives et Patrimoine. Vous aurez l'occasion de découvrir une sélection de documents d'archives liés à Benjamin Franklin. Sur inscription en ligne",
@@ -489,7 +490,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-c7b74716-b6b9-3393-b22e-2aa29e6199b2",
@@ -679,8 +681,8 @@
    "lon": -2.98249,
    "start": "2026-12-12T10:00:00",
    "end": "2026-12-20T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJIaNTMD4UEEgR93krP4IfpCQ/photos/Af18TIoMvj3509YK_X4VXYdbN63us2qVJ74E3hUfmkniItUIPdQylpgmJMWD9e3_4Wn7Kss19krgkbSbJTKnWK1tf0Weif4spv6fMY8Fd83FPV7bapguINYKy52L7fHRDEpx6uLEDRCznUB5EqLUTWc1EPDKmcF-xIM9d9G5boksQdwG4ifKQeKimhrFt0wyCGGjzQmyQNV7k-WLtQ2Dh-sCclfJ6jhsctcizEmiFMzsBenhxj6sFOYrEqrk9bUbPgRKjsdH_0jRPswTOJ-jZ_hCZEYxoUe_TLq1yXCsWMq8fZlKq65uRoiYkrfdYHwEr9TsKPLGtMltYJjfOLmQRfgAemStGN8xN_zh9WrxGVwU3wXR9RG5LL5TQc8TwqwEpbXbDDmAeoCcB5DWC81Ef-g9tjfPCoctBFI",
+   "image_credit": "Photo : Le petit théâtre · Benjamin Issner · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Pour le plaisir des petits et grands. - 11h15/14h30/16h30 : Construction et défilé de chapeaux (inscriptions sur place 15 min avant le début de l'animation) - Animations jeux de société - Ateliers constructions libres DUPLO et LEGO - Boutique Vin chaud & goûter le dimanche 20 décembre à 16h Venez partager le traditionnel goûter et vin chaud offerts par la Ville d'Auray",
@@ -689,7 +691,8 @@
    "hours": "4 dates : sam. 12, dim. 13, sam. 19 et dim. 20 déc.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-e89222e6-a3df-3d15-aea5-55208b3f4bb8",
@@ -701,8 +704,8 @@
    "lon": -3.0768598,
    "start": "2026-12-12T10:00:00",
    "end": "2027-01-05T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJp8tZ2RJtEEgRi1ulyMmC-Sg/photos/Af18TIr7y0-F_tDSoUeUryIIBKVH2wQSEPKeE-So9-nMRffAdVcnHfhCfueTjwYmyOuuMowhCMxiWSpLH47YLQCScErU5BwTiRKTxfQqOeZ7YFb-lQQ0PB3SSUzGc1-P-yT2bEH-ToVS576yX1jv1jAHAGu-zqFKMAB9ciee_niZij1GH6NvWE_jUjVyRuY9Bxe62bVrq3IMC0raH4AuCgpjU8GrjGrygT_J7y4257a3fDuSCE2uUdF7U0RKOUwfRmiHyy8vgF5t6-YLUC6zy6TwmJPOfI2FlIaX9OEczTaSvSFm-Zez0K2_0NhpZDAGcLuV9mX0rMJ-snXbqeIcWxyi5JnXSKEUvWSrG_9AbHbugRQY9Q4X0SngYGQC6qKm4mXwzVhzMGTj4rIayAAKFhMQDe9gbzWYX4IU8FUBdL1RJij0",
+   "image_credit": "Photo : Espace culturel Terraqué · Espace Culturel Terraqué · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Du 12 décembre au 5 janvier à l'espace Terraqué Exposition gratuite « Zacharie Le Rouzic, archéologue et photographe » Dans le cadre du centenaire de donation du fonds archéologique Zacharie Le Rouzic pour le musée de Carnac",
@@ -711,7 +714,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-ea4d773d-66dd-3bf1-a359-3b29cbdfe705",
@@ -1305,8 +1309,8 @@
    "lon": -3.0768598,
    "start": "2026-12-16T18:30:00",
    "end": "2026-12-16T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJp8tZ2RJtEEgRi1ulyMmC-Sg/photos/Af18TIokW6lmahO3H2N-YDOZhcXroUUOtwwSo3Ua52stCjZX7UVTjGQVzF02p_hfOi2ZmGR1qt0VlicLgYLZgMgWFuqfb2ch7snrldlZeQ1QiOHVnTWlBnS-WmyaeQA5RDaFPsfJihfnlIUZe_h7JFO5CMdi2bOXWTGLECafPHH7dQTY7jB4md8c1tRfwRkAu_v5bY1rU4eO2PY4NBaG2UgSHQ_MpRMguPm7otX8XmJPVwdnA5oGJ96H4Zl7P5gcPbD__YmT9bL5EhigKruQQ5SZIdvbzSDwY_Ok0Ekbn7Qwcjrlm7I1i-svThc3a_CyoYxp_NeCPwx3xqlFscOjoav7DOdbHg-BeLZedGB0w7vvSb8Z5vRFj7UIZaL4e7DjLvptJbznuyzNsXF23YkmmWBinGaQiCme5j4NmLNRV0aqX8vh",
+   "image_credit": "Photo : Espace culturel Terraqué - Auditorium · Espace Culturel Terraqué · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Le réalisateur, présent dans la salle, nous fera découvrir un pays que se disputent la terre et l’eau, un jardin de tulipes et de jacinthes. C’est l’autre pays du fromage et les villes se nomment Édam ou Gouda. C’est une nation de Marins, avec une flotte de navires chargés d’histoire, quand ses trois mâts dominaient les océans. Dans ses villages de pêcheurs on continue à fumer l’anguille et les fêtes populaires font résonner les chants des marins. Rembrandt et Van Gogh nous y donnent",
@@ -1315,7 +1319,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7CAbg",
@@ -1618,8 +1623,8 @@
    "lon": -3.0768598,
    "start": "2026-12-19T11:00:00",
    "end": "2026-12-19T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJp8tZ2RJtEEgRi1ulyMmC-Sg/photos/Af18TIqCtRRlIOhu5Tdq78GanJXgCph1j_ToqhDNT-GkwA0wQAJrrSHvaxF3ZtHaqlcuB_GYXinLURhrTFZV5bKXYZwhzg7lTGxGUcfYYnTanapKKoDFXEFn1Q6y5K9EKPy2CbWRB0rEp0PktJS-HI8WVVkhyDO8sj5z2_slb7FFnaTb6yJgtvzUd4aJibe8IaFOE0bvtC8JIf1IV7FvNVyLGIt30xST1U1hslY1ufVkpYT3Iasac9tfuO2CqQAv3GT3sKU_oHs9CPxZSEBacCZcitr2O4PDZlz_9Ii5Bw7wrDSL9rHFNtKcC3glwxJzWHv-H9RvVnOViNMw-ijsc4IxYp735wTBwuFSXRgTdN8UdOMy4V5ZCNYtoNdNVNSvObgj4TVLko4c8QFyiceXEuLxugAWv6c--ABtVNsqlWY9ffqk",
+   "image_credit": "Photo : Médiathèque Terraqué · Espace Culturel Terraqué · Google Maps",
    "url": "https://mediatheques-terre-atlantique.fr/carnac?&page=3&nidPagination=544026&nidPagi=544026",
    "page_url": null,
    "summary": "À 11h Spectacle de Noël \"Mimo et Tuf, la chasse au Père-Noël\" Le Père-Noël a disparu ! C'est du moins ce que croient Mimo et Tuf, qui s'improvisent agents secrets et partent à la recherche du gros bonhomme au bonnet rouge. Ils investissent alors le dernier endroit où le Père-Noël a été vu, un supermarché... Rythmé par des chansons, des improvisations et des interactions avec le public, Mimo et Tuf est une enquête captivante dans un univers de supermarché onirique, bricolé dans l'imaginaire des",
@@ -1628,7 +1633,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-5b3e5020-9584-30bf-a963-2762d9b78cb2",
@@ -1884,8 +1890,8 @@
    "lon": -3.0782866,
    "start": "2026-12-21T10:00:00",
    "end": "2026-12-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJbUrcyXJtEEgRsmCeGYqRqsE/photos/Af18TIrt7M79TvJ6CEf0xnIVjHnwjP_YjDOM9O8U8JKZU386-if7oqSJI1Voz6qEa7OfM1CLyTdjMcta3Wh52GlHspl_ldstdJvpM1e0OCT1CQw1z8SOQbLreMrqYCMur7jMl9Vy8Z6xmLx5Y4zwGbXI6lSKlaUNo8lY_BbjQmggtBfv2jv9eDCQV2oKmSTW7YqHHl6qo_Q83Br8ua_j562fxPhAmpRGorkk7CpMdedaD8R8ypqE9rKMHNR0JBy4deu6mIV5jWH3OsJSgdW6RFuGrIEJbP2lziLiZ3ayERwUfmxsrSm6btrtto7s814JKmPYc3Y0C9Z3HjsiA1RSyqBhqIqMUIYhQCvqd09D2UjV7zxw6cBrIxoQcjZJR15ikbHE-AbRo1xkzJY7bX2piWNZNgJxNrVC4Kyg2CSKykyF9DjACQ",
+   "image_credit": "Photo : Musée de Préhistoire · Musée de Préhistoire de Carnac · Google Maps",
    "url": "https://www.museedecarnac.com/",
    "page_url": null,
    "summary": "À la Préhistoire le feu rassemble. Partagez un moment convivial et créez un photophore en argile inspiré d'un brûle-parfum préhistorique. Création unique ! Atelier en famille à partir de 6 ans, durée 2h, réservation sur",
@@ -1894,7 +1900,8 @@
    "hours": "4 dates : lun. 21, mer. 23, lun. 28 et mer. 30 déc.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-9e2cfe7b-0406-3590-9893-90bc4c7819f6",
@@ -1928,8 +1935,8 @@
    "lon": -2.98249,
    "start": "2026-12-21T14:00:00",
    "end": "2026-12-23T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJIaNTMD4UEEgR93krP4IfpCQ/photos/Af18TIoMvj3509YK_X4VXYdbN63us2qVJ74E3hUfmkniItUIPdQylpgmJMWD9e3_4Wn7Kss19krgkbSbJTKnWK1tf0Weif4spv6fMY8Fd83FPV7bapguINYKy52L7fHRDEpx6uLEDRCznUB5EqLUTWc1EPDKmcF-xIM9d9G5boksQdwG4ifKQeKimhrFt0wyCGGjzQmyQNV7k-WLtQ2Dh-sCclfJ6jhsctcizEmiFMzsBenhxj6sFOYrEqrk9bUbPgRKjsdH_0jRPswTOJ-jZ_hCZEYxoUe_TLq1yXCsWMq8fZlKq65uRoiYkrfdYHwEr9TsKPLGtMltYJjfOLmQRfgAemStGN8xN_zh9WrxGVwU3wXR9RG5LL5TQc8TwqwEpbXbDDmAeoCcB5DWC81Ef-g9tjfPCoctBFI",
+   "image_credit": "Photo : Le petit théâtre · Benjamin Issner · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Venez partager en famille un moment ludique autour des jeux de société. Et aussi Les 12, 13, 19, et 20 décembre à partir de 14h : - Manège l'OcéaNote, Cie La Caravane Ludique. \"Sous la surface des flots l'imagination et la musique se rencontrent pour une plongée inoubliable dans les abysses\". Les 19 et 20 décembre à partir de 15h : - Galadrhim, Cie \"Azelle avec 2 ailes\" \"Azelle invite petits et grands à se faire grimer par un elfe sur échasses\". Vin chaud & goûter le dimanche 20 décembre à 16h",
@@ -1938,7 +1945,8 @@
    "hours": "3 dates : lun. 21, mar. 22 et mer. 23 déc.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-6c922c40-3ab1-3a0e-8f74-668f2103dffc",
@@ -2107,8 +2115,8 @@
    "lon": -3.07766,
    "start": "2026-12-22T15:30:00",
    "end": "2026-12-22T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJp8tZ2RJtEEgRi1ulyMmC-Sg/photos/Af18TIqZdI_IZzvZ78TvCWR2vYIdByAcU8PgOL9HGzWNgKHGgZxvq3rOKnLP9UoYgqwdzlJUHEWd_ZlnrkXCKiiYO29nvst1ysRKbKphQYm0s-wfZNwFJZoPxmtyRloGFhJwDMg7Z9w4br3YyeZ_jA-CDlYbzYKaApciWKx6H0M_4dwc3KAUn_iNdjfJDO86O7rD83-r_OHMEUVfms7gE3RvR4RABl5ZSFWcoq_-O_RFOLqPJCcftKL-VhH84el9iSoXvlYviqdadmQtZmpDa0wLE5AOChGyXyYowyq3CuPhVfQf3drhKoL-Ik6TgHZzcNiHdta8LM5vG6pWfoXHkNIOQmSiepegn0peBsMJ4OET9BaHPGsgMFrWr9-b2YQny82GWr7Gg-m6objJUWJUs3gTLiW2SigB5kTnklkVSmCTobuE",
+   "image_credit": "Photo : Médiathèque Terraqué · Espace Culturel Terraqué · Google Maps",
    "url": "https://mediatheques-terre-atlantique.fr/node/content/nid/564003",
    "page_url": null,
    "summary": "Mardi 22 décembre – 15h30 – 16h30 Le rendez-vous des amoureux des contes, pour petites et grandes oreilles. Offert par l’association Contes d’ici et d’ailleurs Gratuit – inscription conseillée – tout public",
@@ -2117,7 +2125,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-5036aaad-b1ce-3aad-ac0c-727b8f92ee1b",
@@ -2285,8 +2294,8 @@
    "lon": -2.862788,
    "start": "2026-12-24T19:00:00",
    "end": "2026-12-25T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJKe4-WQoZEEgRf-PIfArDAnM/photos/Af18TIpOqrb0TxjymtVdvDlHxFjbJl7fNWNy5Q9UpasHfGEzturLwLjJJ9kBMaP43oFAVLyBrIoZhVsRtl2PESS5PV0CXBIWx69yeEaB77Gsb0O2APRCYKOP4ZEfRGgVQxbIXv6uvB52PeyZB3V9Xly3uf-dYgijuIDROPXzkQBNdWX4bq69ipO5jdKzJC2k-Ws3MDnICXiCrsO-hp_8ubVSQ8mQxIOnHshy8AF51sf9Eb8XrR9aO3qu1cEl5aBpS8xeE2lB628n9VT4EcaOkVGj8JtCcs-AjtKT5r_xOZFZQLPRtV6vSxMOFLiVZuR6eW193Y_HooFPW0qsFuyN3Bx9xGCWfMOAwnl5sej8WXCXenpdWiBfxzH_jjlPhSIRHGHtyTdWwpattg_eCHDnPFk_Re-DZgrgkiDJvgB4z_8eBl9Jog",
+   "image_credit": "Photo : domaine le mezo · Domaine Le Mezo · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Pour Noël, le Domaine Le Mezo vous invite à vivre une parenthèse chaleureuse au cœur du domaine, entre gastronomie, musique et esprit de fête. L’expérience réunit un dîner musical de Noël et un brunch gourmand le lendemain, pour prolonger le plaisir dans une ambiance conviviale et raffinée. Une expérience pensée pour partager un moment précieux en famille ou entre proches, dans un cadre naturel et élégant. LE REVEILLON DE NOËL • Cocktail & Dîner Musical, 250€ par personne Jeudi 24 décembre 2026",
@@ -2295,7 +2304,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-cf65b467-705b-3611-bbfd-47fc29202ede",
@@ -2373,8 +2383,8 @@
    "lon": -3.08074,
    "start": "2026-12-30T15:00:00",
    "end": "2026-12-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJF9hLI75tEEgRV13bt2f4XQM/photos/Af18TIo3_7L6rnhwwQcArY0zgIUnDSB2q1KYJr0_5PL6y6Dv-wc2Px4_oQnn7NBUZdTmeO01oo0BhuUYJBXdvWHtoe9un1ggtK2QwkFCxjffqItI30KxkEbhNZoQ-B5vDqHm8xfcAoihScBKxoT2LZVNQQUODd65ML1syAg-ZEci6HDSxOJg1OxrsEnGIJq964FQGTjHfO6rSJMNQDxdy07HNMJk0PbylW85z85GjeF1hQiEd0EqqK3n-kuL4W65u9H4KhBmk8UBL9DV2-lQfpcF4smsOMupBbUG6_bVCTxzA1vxyeuU22FUXMgNxpmd3JtlDW4IUaNvUQlENSaFHgn9EKurR51cX4Zk4hwb2EMhIEdbfhFtZwAopygmf5oziAQbih-ihi_RS8H7QIHaSFild1QKjSM",
+   "image_credit": "Photo : Le p'tit Monde de Zabelle · Jean-luc Servais · Google Maps",
    "url": "https://le-ptitmonde-de-zabelle.bzh/",
    "page_url": null,
    "summary": "À 15h « L'hiver est là » Enfants à partir de 4 ans. Sur inscription. Tarif : 4 € (remboursés sur achat le jour même)",
@@ -2383,7 +2393,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-f0b14885-4037-3cd3-9bcb-cb4cc216fa88",
@@ -2395,8 +2406,8 @@
    "lon": -2.862788,
    "start": "2026-12-31T19:30:00",
    "end": "2027-01-01T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJKe4-WQoZEEgRf-PIfArDAnM/photos/Af18TIqVt0icnH4ECkoWF9hiIIyDbB75kyRP_bB6aWZ6lhCaFKLh1-Nc4yMB_F89pwStS17DftIZ_kxIJReMc_HfOjK9r4q4uu1IWCpj5sIZS9TKNUbKIEfatlvnKRfudIPWDWi6tnNLOph_sCCpnMYoGtfk-EBDfk15EAshCN6zeh-DCZKNE2tilui7pRAlJEvZxTDzwbBEkgiQ1oz_rFHOPa4bmpkatAWanOpzqPKIu4MEk_rlw6D_dh7mPxiGxT0jk5xWns-blqKqfEaquzrgvfCTalxqTd_OqlqzeOpv1HrILUI8mroB4BZLCoqoAwJMdNe1Ay8ktyNj3Pr9dO3clI_JYNNGqqCFEZ1BPHPFLSYUmhSjGKcA9bg4tT0L3oGy1VUGTMM7S5WRZkpwTeDeRFRH3bxxgyeoVMf_kau3EyX_6w",
-   "image_credit": "Photo : Domaine le mezo · Domaine Le Mezo · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": null,
    "page_url": null,
    "summary": "Pour célébrer le passage à la nouvelle année, le Domaine Le Mezo vous accueille pour un réveillon festif et élégant, suivi d’un brunch le lendemain. La soirée débute par un cocktail dans la Serre, avant de se poursuivre autour d’un dîner musical puis d’une soirée dansante pour accueillir 2027 dans une atmosphère joyeuse et soignée. Le lendemain, le brunch poursuit la célébration en douceur, pour commencer l’année dans un esprit de partage et de gourmandise. Profitez du weekend, pour prolonger",
@@ -2405,8 +2416,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-752e4fe4-f7f0-33af-b1bf-036bad85f93e",
@@ -2507,8 +2517,8 @@
    "lon": -2.862788,
    "start": "2027-01-13T19:00:00",
    "end": "2027-01-13T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJKe4-WQoZEEgRf-PIfArDAnM/photos/Af18TIqVt0icnH4ECkoWF9hiIIyDbB75kyRP_bB6aWZ6lhCaFKLh1-Nc4yMB_F89pwStS17DftIZ_kxIJReMc_HfOjK9r4q4uu1IWCpj5sIZS9TKNUbKIEfatlvnKRfudIPWDWi6tnNLOph_sCCpnMYoGtfk-EBDfk15EAshCN6zeh-DCZKNE2tilui7pRAlJEvZxTDzwbBEkgiQ1oz_rFHOPa4bmpkatAWanOpzqPKIu4MEk_rlw6D_dh7mPxiGxT0jk5xWns-blqKqfEaquzrgvfCTalxqTd_OqlqzeOpv1HrILUI8mroB4BZLCoqoAwJMdNe1Ay8ktyNj3Pr9dO3clI_JYNNGqqCFEZ1BPHPFLSYUmhSjGKcA9bg4tT0L3oGy1VUGTMM7S5WRZkpwTeDeRFRH3bxxgyeoVMf_kau3EyX_6w",
-   "image_credit": "Photo : Domaine le mezo · Domaine Le Mezo · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": null,
    "page_url": null,
    "summary": "Le 13 janvier 2027, la Scène du Mezo accueille Margot Rivaille dévoile « Immersion » son premier album de son grand ensemble Fragrance. Originaire de Vannes, la pianiste, autrice, compositrice et arrangeuse présentera en exclusivité ce répertoire soutenu par la Région Île-de-France, dans une formule ample et immersive portée par un ensemble de 8 musicien·nes, dont Lou Rivaille, sa soeur, une tête montante dans l’univers du Jazz. Une soirée de jazz contemplatif, poétique et profondément",
@@ -2517,8 +2527,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-79348a1f-8162-31ac-a65a-1e432c6a2902",
@@ -2574,8 +2583,8 @@
    "lon": -3.0002,
    "start": "2027-01-17T14:30:00",
    "end": "2027-01-17T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJQW6pSPUSEEgRZKwzN156faI/photos/Af18TIpCi3arKXq38HW3qvdz9dFS6LwCksxaVc4ozasZ1QGAk8RlK70xaZ1bRpgxGslWR4fSi7HtZaQ2StF1Qyc3mi6sc8BqIQ6K8BHRjzusouiUBSGhSuYQvC007jQRGvYl1f13opZ5ogBvKu3lF97rocto5B7gCEcgvtafxCf-endkU3MGWL5teBkBjp1WWCvBy34ZviHhbz2cDwWkERwor-9uXsJgbFDU9d_8LPhmYRXYLngHY70YEek452JN6MUPCyOZoSsQ60ceBl03n4F_3nYdtlv2eGipz7hRAVop3VCrsE3e4QVPAKT10Wm86u9cRnfbrDv5pzpF9bgeqTe7OqIMPnMzuLmQISwojLkPD1RjRQxT9G6LVYuDcVxeK0HHA9vnpN2MkB5x6x3kgdswP6Akb149iPw",
+   "image_credit": "Photo : Salle du Mousker · Nathalie Poupeau · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "L'association de danse bretonne de Saint-Philibert, Korollerion Sant Filiber, propose un Fest deiz à la salle du Mousker de Saint-Philibert avec les groupes Diskuizh et Harold Kotri",
@@ -2584,7 +2593,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-2e8ca716-3db6-35ed-8db2-9f5d46af4951",
@@ -2706,8 +2716,8 @@
    "lon": -2.862788,
    "start": "2027-01-23T21:00:00",
    "end": "2027-01-23T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJKe4-WQoZEEgRf-PIfArDAnM/photos/Af18TIqVt0icnH4ECkoWF9hiIIyDbB75kyRP_bB6aWZ6lhCaFKLh1-Nc4yMB_F89pwStS17DftIZ_kxIJReMc_HfOjK9r4q4uu1IWCpj5sIZS9TKNUbKIEfatlvnKRfudIPWDWi6tnNLOph_sCCpnMYoGtfk-EBDfk15EAshCN6zeh-DCZKNE2tilui7pRAlJEvZxTDzwbBEkgiQ1oz_rFHOPa4bmpkatAWanOpzqPKIu4MEk_rlw6D_dh7mPxiGxT0jk5xWns-blqKqfEaquzrgvfCTalxqTd_OqlqzeOpv1HrILUI8mroB4BZLCoqoAwJMdNe1Ay8ktyNj3Pr9dO3clI_JYNNGqqCFEZ1BPHPFLSYUmhSjGKcA9bg4tT0L3oGy1VUGTMM7S5WRZkpwTeDeRFRH3bxxgyeoVMf_kau3EyX_6w",
-   "image_credit": "Photo : Domaine le mezo · Domaine Le Mezo · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": null,
    "page_url": null,
    "summary": "Le Mezo accueille Michael Jones Trio pour un concert intimiste et chaleureux. Figure incontournable de la chanson française et du pop-rock, Michael Jones revient dans une formule acoustique épurée, pensée pour créer un moment de proximité rare avec le public",
@@ -2716,8 +2726,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-59a260df-6715-3e65-b0ef-75b7538d59e3",
@@ -2796,8 +2805,8 @@
    "lon": -2.862788,
    "start": "2027-01-29T20:00:00",
    "end": "2027-01-29T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJKe4-WQoZEEgRf-PIfArDAnM/photos/Af18TIqVt0icnH4ECkoWF9hiIIyDbB75kyRP_bB6aWZ6lhCaFKLh1-Nc4yMB_F89pwStS17DftIZ_kxIJReMc_HfOjK9r4q4uu1IWCpj5sIZS9TKNUbKIEfatlvnKRfudIPWDWi6tnNLOph_sCCpnMYoGtfk-EBDfk15EAshCN6zeh-DCZKNE2tilui7pRAlJEvZxTDzwbBEkgiQ1oz_rFHOPa4bmpkatAWanOpzqPKIu4MEk_rlw6D_dh7mPxiGxT0jk5xWns-blqKqfEaquzrgvfCTalxqTd_OqlqzeOpv1HrILUI8mroB4BZLCoqoAwJMdNe1Ay8ktyNj3Pr9dO3clI_JYNNGqqCFEZ1BPHPFLSYUmhSjGKcA9bg4tT0L3oGy1VUGTMM7S5WRZkpwTeDeRFRH3bxxgyeoVMf_kau3EyX_6w",
-   "image_credit": "Photo : Domaine le mezo · Domaine Le Mezo · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": null,
    "page_url": null,
    "summary": "Le vendredi 29 janvier 2027, le Domaine Le Mezo vous invite à un nouveau dîner jazz dans une atmosphère chaleureuse et feutrée. Pour cette soirée, le Trio SelecT accompagnera le dîner avec un répertoire élégant et intemporel, entre grands standards du jazz, swing et chanson française. Sélection du sommelier : accords au verre vins & Champagne ou accords sans alcool ou Grands vins à la bouteille avec coupe de Champagne. ??Domaine le Mezo, route d’Arradon, Ploeren, Morbihan ?? 10 minutes de la",
@@ -2806,8 +2815,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-a36cf0d9-7405-3060-84b9-71b080bd2a60",

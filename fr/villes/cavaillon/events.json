@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:35:09",
+ "generated": "2026-12-09T15:26:19",
  "events": [
   {
    "id": "dt-a1c53920-1911-3117-8322-587790bce7d1",
@@ -33,8 +33,8 @@
    "lon": 5.039338,
    "start": "2026-11-21T10:00:00",
    "end": "2026-12-18T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJL9eJSYv4tRIR37fy0F9SGqM/photos/Af18TIoyd5bbppBopCOvsZBz5QW4cGQx3UMIcfjPceCJ6Didf2Al1Wo2FG_yu6f_8yyD9-yRLx4lAu9ZBZjNnd71v_W_qOI0xjcZXsoFWI4jt7uYVy_7e50nRl-5bUFd7Jwkw-XAFd7eOESiSFBUGNnkQvCMhJvmEop3zpWjGGyWrW379bMYPlRVpZjOPJxOHdLS6KOfnc-zyRpOE1Z3GWDYrB4d9JifxJbk4qU8FT-i-Vscip93-zw8sgfT8eatRgfaH_kCRUXMZr6BqdhrKxKP-chimdbH-XhalnEnSGbKk028DLd-J3dsm5FQsvt8JYAkJd_waBzlE98Lbzoydi8UiOSStVObIYXWFaSCP-3bhEfdmkNOOjqAsDo_v2mcX1iJFvW-KExtDj0ZE8l9f_xCVRo6moqI",
+   "image_credit": "Photo : Médiathèque Edmond Rostand · Médiathèque Edmond Rostand · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Exposition temporaire \"Par le pouvoir du Manga\" à la Médiathèque Edmond Rostand",
@@ -43,7 +43,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-1cb183ec-90ee-3487-afcd-278fdf05f394",
@@ -442,28 +443,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "dt-9b8069e4-01fc-3c66-a5f5-ffa46994100a",
-   "title": "Noël à l'hôtel de Lagoy à Saint-Rémy-de-Provence",
-   "category": "food",
-   "venue": "Boutique Domaine de Lagoy",
-   "city": "Saint-Rémy-de-Provence",
-   "lat": 43.789579,
-   "lon": 4.830399,
-   "start": "2026-12-12T10:00:00",
-   "end": "2026-12-12T23:00:00",
-   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/124/200/43894908.jpg",
-   "image_credit": "Boutique du domaine de Lagoy",
-   "url": null,
-   "page_url": null,
-   "summary": "L'Hôtel de Lagoy vous donne rendez-vous pour son marché de Noël",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
    "id": "dt-b9cf8844-89ee-3ce0-a2f8-afd114311467",
    "title": "Rencontre - Signature Brandon Dehan à Saint-Rémy-de-Provence",
    "category": "talks",
@@ -517,8 +496,8 @@
    "lon": 5.039412,
    "start": "2026-12-12T10:30:00",
    "end": "2026-12-12T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJL9eJSYv4tRIR37fy0F9SGqM/photos/Af18TIoyd5bbppBopCOvsZBz5QW4cGQx3UMIcfjPceCJ6Didf2Al1Wo2FG_yu6f_8yyD9-yRLx4lAu9ZBZjNnd71v_W_qOI0xjcZXsoFWI4jt7uYVy_7e50nRl-5bUFd7Jwkw-XAFd7eOESiSFBUGNnkQvCMhJvmEop3zpWjGGyWrW379bMYPlRVpZjOPJxOHdLS6KOfnc-zyRpOE1Z3GWDYrB4d9JifxJbk4qU8FT-i-Vscip93-zw8sgfT8eatRgfaH_kCRUXMZr6BqdhrKxKP-chimdbH-XhalnEnSGbKk028DLd-J3dsm5FQsvt8JYAkJd_waBzlE98Lbzoydi8UiOSStVObIYXWFaSCP-3bhEfdmkNOOjqAsDo_v2mcX1iJFvW-KExtDj0ZE8l9f_xCVRo6moqI",
+   "image_credit": "Photo : Médiathèque Edmond Rostand · Médiathèque Edmond Rostand · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Spectacle « Kinoko » pour les enfants de 0 à 6 ans à la Médiathèque",
@@ -527,7 +506,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-1232effc-0485-3beb-bd3a-7f7b188dd03a",
@@ -2187,6 +2167,28 @@
    "tags": [],
    "source": "Ticketmaster",
    "image_lieu": true
+  },
+  {
+   "id": "tm-ZkyMmBwZ1A780ZO",
+   "title": "La Reine des Neiges",
+   "category": "theatre",
+   "venue": "SALLE POLYVALENTE MONTFAVET",
+   "city": "Avignon",
+   "lat": 43.917539,
+   "lon": 4.888528,
+   "start": "2027-02-07T15:00:00",
+   "end": "2027-02-07T15:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/la-reine-des-neiges-billet/idmanif/672835/idseance/4424020",
+   "page_url": null,
+   "summary": "LA REINE DES NEIGES à Avignon, SALLE POLYVALENTE MONTFAVET",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Ticketmaster"
   }
  ]
 }
