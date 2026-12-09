@@ -1,5 +1,5 @@
 {
- "_aide": "Photos de Wikimedia Commons (licence libre, auteur et licence dans le crédit) choisies une à une sur planche le 9/12/2026 pour les événements de France sans affiche (fr/robot_fr.py, photos_choisies). « salles » : la salle exacte, reconnue par Wikidata à sa position ; appliquée seulement aux événements dont la salle porte exactement un des « noms » et à moins de 1 km. « artistes » : l'artiste précis (Wikidata : personne ou groupe de la scène, un seul homonyme) ; appliquée seulement aux concerts et spectacles dont le titre est son nom. Jamais à la place d'une vraie affiche. Refuser une photo : fr/images_refusees.json → « images ».",
+ "_aide": "Photos de Wikimedia Commons (licence libre, auteur et licence dans le crédit) choisies une à une sur planche le 9/12/2026 pour les événements de France sans affiche (fr/robot_fr.py, photos_choisies). « salles » : la salle exacte, reconnue par Wikidata à sa position (ou, sans fiche Wikidata, par OpenStreetMap ; ajouts du 9/12 au soir : les lieux qui reviennent le plus dans les événements sans affiche) ; appliquée seulement aux événements dont la salle porte exactement un des « noms » et à moins de 1 km. « artistes » : l'artiste précis (Wikidata : personne ou groupe de la scène, un seul homonyme) ; appliquée seulement aux concerts et spectacles dont le titre est son nom. Jamais à la place d'une vraie affiche. Refuser une photo : fr/images_refusees.json → « images ».",
  "salles": [
   {
    "nom": "Arkéa Arena",
@@ -204,6 +204,384 @@
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/NantesChateau_01.jpg/1280px-NantesChateau_01.jpg",
    "image_credit": "Selbymay / Wikimedia Commons, CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:NantesChateau_01.jpg"
+  },
+  {
+   "nom": "Manufacture des tabacs de Morlaix",
+   "noms": [
+    "La Manufacture des tabacs"
+   ],
+   "wikidata": "Q3287056",
+   "lat": 48.5836,
+   "lon": -3.83509,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Morlaix_%2829%29_Manufacture_des_tabacs_28.JPG",
+   "image_credit": "GO69 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Morlaix_(29)_Manufacture_des_tabacs_28.JPG"
+  },
+  {
+   "nom": "La Mongie",
+   "noms": [
+    "LA MONGIE"
+   ],
+   "wikidata": "Q356665",
+   "lat": 42.91,
+   "lon": 0.179167,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/La_Mongie_ski_resort_-_The_village.jpg/1280px-La_Mongie_ski_resort_-_The_village.jpg",
+   "image_credit": "Christophe Jacquet / Wikimedia Commons, CC BY-SA 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Mongie_ski_resort_-_The_village.jpg"
+  },
+  {
+   "nom": "Domaine de Bayssan",
+   "noms": [
+    "Domaine de Bayssan"
+   ],
+   "lat": 43.307601,
+   "lon": 3.208088,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Eglise_Saint-F%C3%A9lix_de_Bayssan_-_01.JPG/1280px-Eglise_Saint-F%C3%A9lix_de_Bayssan_-_01.JPG",
+   "image_credit": "EmDee / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eglise_Saint-F%C3%A9lix_de_Bayssan_-_01.JPG"
+  },
+  {
+   "nom": "Le Silo",
+   "noms": [
+    "LE CEPAC SILO",
+    "Le Cepac Silo"
+   ],
+   "lat": 43.310866,
+   "lon": 5.366521,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Marseille_-_Le_Silo_%2816250361529%29.jpg/1280px-Marseille_-_Le_Silo_%2816250361529%29.jpg",
+   "image_credit": "Fred Romero / Wikimedia Commons, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marseille_-_Le_Silo_(16250361529).jpg"
+  },
+  {
+   "nom": "Zénith de Nantes Métropole",
+   "noms": [
+    "ZENITH NANTES METROPOLE",
+    "Zénith Nantes Métropole"
+   ],
+   "wikidata": "Q3576484",
+   "lat": 47.2285,
+   "lon": -1.62769,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Z%C3%A9nith_de_Nantes_M%C3%A9tropole.jpg/1280px-Z%C3%A9nith_de_Nantes_M%C3%A9tropole.jpg",
+   "image_credit": "Kalepom / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Z%C3%A9nith_de_Nantes_M%C3%A9tropole.jpg"
+  },
+  {
+   "nom": "Maison du Pilier-Rouge",
+   "noms": [
+    "Pilier Rouge"
+   ],
+   "wikidata": "Q22962586",
+   "lat": 48.00833,
+   "lon": 0.19703,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Le_Mans_-_Maison_Pilier_Rouge_01.jpg/1280px-Le_Mans_-_Maison_Pilier_Rouge_01.jpg",
+   "image_credit": "Selbymay / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Mans_-_Maison_Pilier_Rouge_01.jpg"
+  },
+  {
+   "nom": "La Rotonde",
+   "noms": [
+    "Cinéma La Rotonde"
+   ],
+   "lat": 48.590836,
+   "lon": -2.553044,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Pl%C3%A9neuf-Val-Andr%C3%A9_-_Casino_La_Rotonde_02.jpg/1280px-Pl%C3%A9neuf-Val-Andr%C3%A9_-_Casino_La_Rotonde_02.jpg",
+   "image_credit": "Kev22 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pl%C3%A9neuf-Val-Andr%C3%A9_-_Casino_La_Rotonde_02.jpg"
+  },
+  {
+   "nom": "Musée de Grenoble",
+   "noms": [
+    "AUDITORIUM - MUSEE DE GRENOBLE"
+   ],
+   "wikidata": "Q1952944",
+   "lat": 45.1945,
+   "lon": 5.7324,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Museum_of_Grenoble_-_Mus%C3%A9e_de_Grenoble.jpg/1280px-Museum_of_Grenoble_-_Mus%C3%A9e_de_Grenoble.jpg",
+   "image_credit": "Sami Mlouhi / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Grenoble_-_Mus%C3%A9e_de_Grenoble.jpg"
+  },
+  {
+   "nom": "Espace des mondes polaires",
+   "noms": [
+    "Espace des Mondes Polaires",
+    "Espace des mondes Polaires"
+   ],
+   "wikidata": "Q24940461",
+   "lat": 46.461344,
+   "lon": 6.028834,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Espace_des_mondes_polaires%2C_parvis_-_img_47387.jpg/1280px-Espace_des_mondes_polaires%2C_parvis_-_img_47387.jpg",
+   "image_credit": "Pmau / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Espace_des_mondes_polaires,_parvis_-_img_47387.jpg"
+  },
+  {
+   "nom": "Zénith de Strasbourg",
+   "noms": [
+    "ZENITH EUROPE STRASBOURG",
+    "Zénith Europe Strasbourg"
+   ],
+   "wikidata": "Q3576491",
+   "lat": 48.593211,
+   "lon": 7.68712,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Z%C3%A9nith_de_Strasbourg_Europe_f%C3%A9vrier_2015-1.jpg/1280px-Z%C3%A9nith_de_Strasbourg_Europe_f%C3%A9vrier_2015-1.jpg",
+   "image_credit": "Claude Truong-Ngoc / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Z%C3%A9nith_de_Strasbourg_Europe_f%C3%A9vrier_2015-1.jpg"
+  },
+  {
+   "nom": "Zénith Sud",
+   "noms": [
+    "ZENITH SUD MONTPELLIER"
+   ],
+   "wikidata": "Q3576476",
+   "lat": 43.61281,
+   "lon": 3.93093,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Montpellier_Grammont-Zenith.JPG/1280px-Montpellier_Grammont-Zenith.JPG",
+   "image_credit": "34 super héros / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Montpellier_Grammont-Zenith.JPG"
+  },
+  {
+   "nom": "Micropolis",
+   "noms": [
+    "MICROPOLIS",
+    "Micropolis"
+   ],
+   "wikidata": "Q3312265",
+   "lat": 47.2252,
+   "lon": 5.97995,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Besan%C3%A7on%2C_le_hall_E_du_parc_des_expositions_Micropolis.jpg/1280px-Besan%C3%A7on%2C_le_hall_E_du_parc_des_expositions_Micropolis.jpg",
+   "image_credit": "Wikipedro / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Besan%C3%A7on,_le_hall_E_du_parc_des_expositions_Micropolis.jpg"
+  },
+  {
+   "nom": "L'Oppidum",
+   "noms": [
+    "L'Oppidum"
+   ],
+   "lat": 46.747411,
+   "lon": 5.91018,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Champagnole%2C_la_salle_de_l%27Oppidum.jpg/1280px-Champagnole%2C_la_salle_de_l%27Oppidum.jpg",
+   "image_credit": "Wikipedro / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Champagnole,_la_salle_de_l%27Oppidum.jpg"
+  },
+  {
+   "nom": "Abbaye Saint-Germain d'Auxerre",
+   "noms": [
+    "Abbaye Saint-Germain"
+   ],
+   "wikidata": "Q1935662",
+   "lat": 47.80045,
+   "lon": 3.573014,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Auxerre_St._Germain_viewed_from_Pont_Paul_Bert_2.jpg/1280px-Auxerre_St._Germain_viewed_from_Pont_Paul_Bert_2.jpg",
+   "image_credit": "Zairon / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Auxerre_St._Germain_viewed_from_Pont_Paul_Bert_2.jpg"
+  },
+  {
+   "nom": "Jardin botanique Jean-Marie Pelt",
+   "noms": [
+    "Jardin botanique Jean-Marie Pelt"
+   ],
+   "wikidata": "Q3162424",
+   "lat": 48.659444,
+   "lon": 6.153611,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Jardin_botanique_du_Montet_-_chapelle_Sainte-Val%C3%A9rie_et_alpinum.jpg/1280px-Jardin_botanique_du_Montet_-_chapelle_Sainte-Val%C3%A9rie_et_alpinum.jpg",
+   "image_credit": "Alexandre Prévot / Wikimedia Commons, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jardin_botanique_du_Montet_-_chapelle_Sainte-Val%C3%A9rie_et_alpinum.jpg"
+  },
+  {
+   "nom": "Théâtre du Casino d'Évian",
+   "noms": [
+    "CASINO D'EVIAN-LES-BAINS - THEATRE"
+   ],
+   "lat": 46.401193,
+   "lon": 6.590055,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Th%C3%A9%C3%A2tre_municipal_d%27%C3%89vian-les-Bains.jpg/1280px-Th%C3%A9%C3%A2tre_municipal_d%27%C3%89vian-les-Bains.jpg",
+   "image_credit": "Abxbay / Wikimedia Commons, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_municipal_d%27%C3%89vian-les-Bains.jpg"
+  },
+  {
+   "nom": "Halle Tony-Garnier",
+   "noms": [
+    "HALLE TONY GARNIER",
+    "Halle Tony Garnier"
+   ],
+   "wikidata": "Q4233",
+   "lat": 45.72984,
+   "lon": 4.82493,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Halle_Tony_Garnier_-_Lyon.JPG/1280px-Halle_Tony_Garnier_-_Lyon.JPG",
+   "image_credit": "Myrelingues / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Halle_Tony_Garnier_-_Lyon.JPG"
+  },
+  {
+   "nom": "Théâtre Sorano",
+   "noms": [
+    "THEATRE SORANO",
+    "THÉÂTRE SORANO"
+   ],
+   "wikidata": "Q3527560",
+   "lat": 43.5939,
+   "lon": 1.44925,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sorano_theatre_01.JPG/1280px-Sorano_theatre_01.JPG",
+   "image_credit": "Traumrune / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sorano_theatre_01.JPG"
+  },
+  {
+   "nom": "Zénith de Nancy",
+   "noms": [
+    "ZENITH DE NANCY",
+    "Zénith du Grand Nancy"
+   ],
+   "wikidata": "Q3576483",
+   "lat": 48.7102,
+   "lon": 6.13912,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Z%C3%A9nith_de_Nancy_-_Open_Air.jpg/1280px-Z%C3%A9nith_de_Nancy_-_Open_Air.jpg",
+   "image_credit": "Arnaud.scherer / Wikimedia Commons, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Z%C3%A9nith_de_Nancy_-_Open_Air.jpg"
+  },
+  {
+   "nom": "Palais d'Auron",
+   "noms": [
+    "LE PALAIS D'AURON DANIEL COLLING"
+   ],
+   "lat": 47.078026,
+   "lon": 2.391505,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Printemps_de_Bourges_2019-34%2C_palais_d%27Auron.jpg/1280px-Printemps_de_Bourges_2019-34%2C_palais_d%27Auron.jpg",
+   "image_credit": "Cjp24 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Printemps_de_Bourges_2019-34,_palais_d%27Auron.jpg"
+  },
+  {
+   "nom": "La Seine musicale",
+   "noms": [
+    "LA SEINE MUSICALE - GRANDE SEINE",
+    "SEINE MUSICALE - AUDITORIUM P.DEVEDJIAN"
+   ],
+   "wikidata": "Q19944990",
+   "lat": 48.8257,
+   "lon": 2.23,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/La_Seine_musicale_at_night.jpg/1280px-La_Seine_musicale_at_night.jpg",
+   "image_credit": "Gerda Arendt / Wikimedia Commons, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Seine_musicale_at_night.jpg"
+  },
+  {
+   "nom": "Centre de congrès de Lyon",
+   "noms": [
+    "L'AMPHITHEATRE"
+   ],
+   "wikidata": "Q3361106",
+   "lat": 45.785278,
+   "lon": 4.854444,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Centre_de_Congr%C3%A8s_-_Lyon.JPG/1280px-Centre_de_Congr%C3%A8s_-_Lyon.JPG",
+   "image_credit": "Jean-Marc Brivet / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Centre_de_Congr%C3%A8s_-_Lyon.JPG"
+  },
+  {
+   "nom": "Espace culturel de la Fleuriaye",
+   "noms": [
+    "THEATRE DE LA FLEURIAYE",
+    "Théâtre de la Fleuriaye"
+   ],
+   "wikidata": "Q106224665",
+   "lat": 47.299824,
+   "lon": -1.501114,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Espace_culturel_et_de_loisirs_de_la_Fleuriaye%2C_Carquefou_-_01.jpg/1280px-Espace_culturel_et_de_loisirs_de_la_Fleuriaye%2C_Carquefou_-_01.jpg",
+   "image_credit": "Koreller / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Espace_culturel_et_de_loisirs_de_la_Fleuriaye,_Carquefou_-_01.jpg"
+  },
+  {
+   "nom": "Le Prisme",
+   "noms": [
+    "LE PRISME",
+    "Le Prisme"
+   ],
+   "lat": 45.166615,
+   "lon": 5.691205,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Prisme_de_Seyssins%2C_Is%C3%A8re.JPG/1280px-Prisme_de_Seyssins%2C_Is%C3%A8re.JPG",
+   "image_credit": "Milky / Wikimedia Commons, domaine public",
+   "page": "https://commons.wikimedia.org/wiki/File:Prisme_de_Seyssins,_Is%C3%A8re.JPG"
+  },
+  {
+   "nom": "La Luciole",
+   "noms": [
+    "LA LUCIOLE"
+   ],
+   "lat": 48.432327,
+   "lon": 0.067439,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Alen%C3%A7on_La_Luciole_3.jpg/1280px-Alen%C3%A7on_La_Luciole_3.jpg",
+   "image_credit": "Zairon / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alen%C3%A7on_La_Luciole_3.jpg"
+  },
+  {
+   "nom": "Abbaye de Luxeuil",
+   "noms": [
+    "Abbaye de Luxeuil"
+   ],
+   "wikidata": "Q1232116",
+   "lat": 47.816389,
+   "lon": 6.381389,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2020-08_-_Monast%C3%A8re_de_Luxeuil_-_06.jpg/1280px-2020-08_-_Monast%C3%A8re_de_Luxeuil_-_06.jpg",
+   "image_credit": "A.BourgeoisP / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-08_-_Monast%C3%A8re_de_Luxeuil_-_06.jpg"
+  },
+  {
+   "nom": "Le Kursaal",
+   "noms": [
+    "GRAND KURSAAL",
+    "Grand Kursaal",
+    "Grand kursaal",
+    "Petit Kursaal",
+    "petit kursaal"
+   ],
+   "lat": 47.23469,
+   "lon": 6.026924,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Besan%C3%A7on%2C_le_Kursaal.jpg/1280px-Besan%C3%A7on%2C_le_Kursaal.jpg",
+   "image_credit": "Wikipedro / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Besan%C3%A7on,_le_Kursaal.jpg"
+  },
+  {
+   "nom": "Château du Tertre",
+   "noms": [
+    "Chateau du Tertre"
+   ],
+   "wikidata": "Q22963633",
+   "lat": 48.388056,
+   "lon": 0.579167,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/S%C3%A9rigy%2C_Orne%2C_ch%C3%A2teau_du_Tertre_bu_07170007.jpg/1280px-S%C3%A9rigy%2C_Orne%2C_ch%C3%A2teau_du_Tertre_bu_07170007.jpg",
+   "image_credit": "Unozoe / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9rigy,_Orne,_ch%C3%A2teau_du_Tertre_bu_07170007.jpg"
+  },
+  {
+   "nom": "Palais Nikaïa",
+   "noms": [
+    "PALAIS NIKAIA DE NICE"
+   ],
+   "wikidata": "Q1033364",
+   "lat": 43.678611,
+   "lon": 7.198889,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Palais_Nikaia_P1010083.JPG/1280px-Palais_Nikaia_P1010083.JPG",
+   "image_credit": "Jesmar / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Palais_Nikaia_P1010083.JPG"
+  },
+  {
+   "nom": "Musée des Ursulines",
+   "noms": [
+    "Musée des Ursulines"
+   ],
+   "wikidata": "Q28843765",
+   "lat": 46.3074,
+   "lon": 4.83285,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Mus%C3%A9e_Ursulines_M%C3%A2con_4.jpg/1280px-Mus%C3%A9e_Ursulines_M%C3%A2con_4.jpg",
+   "image_credit": "Chabe01 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Ursulines_M%C3%A2con_4.jpg"
+  },
+  {
+   "nom": "Maison du Charolais",
+   "noms": [
+    "La Maison du Charolais"
+   ],
+   "wikidata": "Q16303822",
+   "lat": 46.4403,
+   "lon": 4.30034,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Maison_du_Charolais.jpg/1280px-Maison_du_Charolais.jpg",
+   "image_credit": "Maison du Charolais / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Maison_du_Charolais.jpg"
   }
  ],
  "artistes": [
