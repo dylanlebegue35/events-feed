@@ -2688,9 +2688,36 @@ WP_CATEGORY = [(r"concert|live|jam|blues|rock|jazz|\brap\b", "concert"), (r"soir
                (r"atelier|workshop", "workshop"), (r"march[ée]|brocante", "flea")]
 
 
+WP_MAX_PAR_SOURCE = 60      # un site ne peut pas remplir le fichier à lui seul
+WP_MAX_SITUER = 8           # adresses sans position à chercher, par site et par passage
+
+
+def _wp_texte(v, n):
+    """Champ d'un agenda tiers : du texte seulement, sans balise ni caractère invisible, de longueur bornée."""
+    if not isinstance(v, str):
+        return ""
+    v = html.unescape(re.sub(r"<[^>]+>", " ", v[:5000]))
+    v = "".join(" " if unicodedata.category(c) in ("Cc", "Zl", "Zp") else "" if unicodedata.category(c) in ("Cf", "Cs") else c for c in v)
+    return re.sub(r"\s+", " ", v).strip()[:n]
+
+
+def _wp_lien(v, schema=r"https?"):
+    return v if isinstance(v, str) and len(v) <= 500 and re.fullmatch(schema + r"://[^\s\"'<>\\]+", v) else None
+
+
+def _wp_en_belgique(pos):
+    """Faux pour une position absente, infinie, « nan » ou hors de Belgique (marge comprise)."""
+    try:
+        return 49.4 <= float(pos[0]) <= 51.6 and 2.4 <= float(pos[1]) <= 6.5
+    except (TypeError, ValueError, IndexError, OverflowError):
+        return False
+
+
 def wordpress_agendas():
     """Agendas des sites WordPress qui utilisent « The Events Calendar » (ex. Le Hangar à Liège) :
-    une liste propre, lue sans IA et sans frais. À brancher dans sources.json, « agendas_wordpress »."""
+    une liste propre, lue sans IA et sans frais. À brancher dans sources.json, « agendas_wordpress ».
+    Le site est un tiers (il peut être piraté) : chaque champ est vérifié et borné, et un événement mal formé
+    est sauté seul (revue du 9/12 : un champ piégé pouvait faire planter tout le passage ou rendre events.json illisible)."""
     out = []
     for s in json.loads((HERE / "sources.json").read_text()).get("agendas_wordpress", []):
         if not s.get("enabled", True):
@@ -2699,38 +2726,59 @@ def wordpress_agendas():
             api = s["url"].rstrip("/") + f"/wp-json/tribe/events/v1/events?per_page=50&start_date={TODAY.isoformat()}"
             items = json.loads(fetch(api, timeout=25)).get("events", [])
             limite, vus = s.get("max_dates_par_titre"), {}     # spectacle rejoué sans cesse : seulement les prochaines dates
-            for it in items:
-                title = html.unescape(it.get("title") or "").strip()
-                sd = datetime.fromisoformat(it["start_date"].replace(" ", "T"))
-                ed = datetime.fromisoformat((it.get("end_date") or it["start_date"]).replace(" ", "T"))
-                if not title or ed.date() < TODAY or re.match(r"(ferm[ée]|fermeture|closed)\b", title, re.I):
-                    continue                # « Fermé » : un jour de fermeture, pas un événement
-                if limite:
-                    vus[title.casefold()] = vus.get(title.casefold(), 0) + 1
-                    if vus[title.casefold()] > limite:
+            situes, gardes, ignores = {}, 0, 0
+            for it in items[:200]:
+                if gardes >= WP_MAX_PAR_SOURCE:
+                    break
+                try:
+                    title = _wp_texte(it.get("title"), 160)
+                    sd = datetime.fromisoformat(str(it["start_date"]).replace(" ", "T")).replace(tzinfo=None)
+                    ed = datetime.fromisoformat(str(it.get("end_date") or it["start_date"]).replace(" ", "T")).replace(tzinfo=None)
+                    if not title or re.match(r"(ferm[ée]|fermeture|closed)\b", title, re.I):
+                        continue            # « Fermé » : un jour de fermeture, pas un événement
+                    if ed.date() < TODAY or ed < sd or sd.date() > TODAY + timedelta(days=550) or (ed - sd).days > 200:
+                        continue            # passé, à l'envers, trop lointain ou « éternel »
+                    if limite:
+                        vus[title.casefold()] = vus.get(title.casefold(), 0) + 1
+                        if vus[title.casefold()] > limite:
+                            continue
+                    v = it.get("venue") if isinstance(it.get("venue"), dict) else {}
+                    venue = _wp_texte(v.get("venue"), 90) or s["venue"]
+                    city = _wp_texte(v.get("city"), 60) or s["city"]
+                    pos = [v.get("geo_lat"), v.get("geo_lng")]
+                    if not _wp_en_belgique(pos):
+                        if (venue, city) not in situes:
+                            situes[(venue, city)] = geocode(venue, city) if len(situes) < WP_MAX_SITUER else None
+                        pos = situes[(venue, city)]
+                    if not _wp_en_belgique(pos):
                         continue
-                v = it.get("venue") or {}
-                venue, city = html.unescape(v.get("venue") or s["venue"]), v.get("city") or s["city"]
-                pos = [float(v["geo_lat"]), float(v["geo_lng"])] if v.get("geo_lat") and v.get("geo_lng") else geocode(venue, city)
-                if not pos:
-                    continue
-                cats = " ".join(c.get("name", "") for c in it.get("categories", []))
-                category = next((c for pat, c in WP_CATEGORY if re.search(pat, f"{title} {cats}", re.I)), s.get("category_hint", "culture"))
-                cost = html.unescape(it.get("cost") or "")
-                free = bool(re.search(r"gratuit|free|libre", cost, re.I))
-                price = re.search(r"\d+(?:[.,]\d+)?", cost)
-                summary = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", it.get("description") or ""))).strip()
-                out.append({
-                    "id": "wp-" + re.sub(r"[^a-z0-9]+", "-", f"{s['name']}-{title}-{sd.date()}".lower())[:80],
-                    "title": title, "category": category, "venue": venue, "city": city, "lat": pos[0], "lon": pos[1],
-                    "start": sd.isoformat(timespec="seconds"), "end": ed.isoformat(timespec="seconds"),
-                    "image": (it.get("image") or {}).get("url") or None, "page_url": it.get("url"),
-                    "url": it.get("website") or it.get("url"), "summary": summary[:300],
-                    "price_from": None if free or not price else float(price.group().replace(",", ".")), "free": free or None,
-                    "audience": [], "tags": [c.get("name") for c in it.get("categories", []) if c.get("name")][:4],
-                    "source": s["name"],
-                })
-            REPORT.append({"source": s["name"], "ok": True, "recus": len(items)})
+                    cats = it.get("categories") if isinstance(it.get("categories"), list) else []
+                    noms = [n for n in (_wp_texte(c.get("name"), 40) for c in cats[:10] if isinstance(c, dict)) if n]
+                    category = next((c for pat, c in WP_CATEGORY if re.search(pat, f"{title} {' '.join(noms)}", re.I)), s.get("category_hint", "culture"))
+                    cost = _wp_texte(it.get("cost"), 60)
+                    free = bool(re.search(r"gratuit|free|libre", cost, re.I))
+                    price = re.search(r"(?<!\d)\d{1,4}(?:[.,]\d{1,2})?(?!\d)", cost)
+                    image = it.get("image") if isinstance(it.get("image"), dict) else {}
+                    page = _wp_lien(it.get("url"))
+                    base = re.sub(r"[^a-z0-9]+", "-", f"{s['name']}-{title}".lower()).strip("-")[:56]
+                    empreinte = hashlib.sha256(f"{title}|{sd.isoformat()}|{venue}".encode()).hexdigest()[:8]   # deux dates ne partagent jamais le même identifiant
+                    identifiant = f"wp-{base}-{sd.date()}-{empreinte}"
+                    if any(e["id"] == identifiant for e in out):
+                        continue            # la même séance annoncée deux fois
+                    out.append({
+                        "id": identifiant,
+                        "title": title, "category": category, "venue": venue, "city": city, "lat": float(pos[0]), "lon": float(pos[1]),
+                        "start": sd.isoformat(timespec="seconds"), "end": ed.isoformat(timespec="seconds"),
+                        "image": _wp_lien(image.get("url"), "https"), "page_url": page,
+                        "url": _wp_lien(it.get("website")) or page, "summary": _wp_texte(it.get("description"), 300),
+                        "price_from": None if free or not price else float(price.group().replace(",", ".")), "free": free or None,
+                        "audience": [], "tags": noms[:4],
+                        "source": s["name"],
+                    })
+                    gardes += 1
+                except Exception:
+                    ignores += 1
+            REPORT.append({"source": s["name"], "ok": True, "recus": len(items), "gardes": gardes, "mal_formes": ignores})
         except Exception as ex:
             REPORT.append({"source": s["name"], "ok": False, "erreur": str(ex)[:300]})
     return out
