@@ -1,10 +1,10 @@
 {
-  "genere": "2026-12-09T22:18:39",
+  "genere": "2026-12-10T01:32:06",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
-      "page_caracteres": 14920,
+      "page_caracteres": 14908,
       "ia_a_trouve": 36,
       "gardes": 36,
       "ecartes": 0,
@@ -33,18 +33,20 @@
     {
       "source": "VisitHuy",
       "ok": true,
-      "page_caracteres": 6106,
+      "page_caracteres": 6081,
       "ia_a_trouve": 8,
       "gardes": 7,
       "ecartes": 1,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 46414,
-      "ia_a_trouve": 17,
-      "gardes": 17,
+      "page_caracteres": 46450,
+      "ia_a_trouve": 15,
+      "gardes": 15,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -53,7 +55,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40829,
+      "page_caracteres": 40836,
       "ia_a_trouve": 120,
       "gardes": 120,
       "ecartes": 0,
@@ -89,9 +91,9 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13671,
-      "ia_a_trouve": 4,
-      "gardes": 2,
+      "page_caracteres": 13672,
+      "ia_a_trouve": 3,
+      "gardes": 1,
       "ecartes": 2,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -118,10 +120,12 @@
     {
       "source": "Village de Noël (Liège)",
       "ok": true,
-      "page_caracteres": 17483,
-      "ia_a_trouve": 46,
-      "gardes": 44,
-      "ecartes": 2,
+      "page_caracteres": 17212,
+      "ia_a_trouve": 43,
+      "gardes": 43,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -140,8 +144,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -160,8 +162,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -185,7 +185,7 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6491,
+      "page_caracteres": 6503,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
@@ -200,8 +200,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -211,16 +209,14 @@
       "ia_a_trouve": 24,
       "gardes": 24,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Het Depot (Louvain)",
       "ok": true,
-      "page_caracteres": 8759,
-      "ia_a_trouve": 15,
-      "gardes": 15,
+      "page_caracteres": 8610,
+      "ia_a_trouve": 16,
+      "gardes": 16,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -229,9 +225,9 @@
     {
       "source": "Mars – Mons arts de la scène",
       "ok": true,
-      "page_caracteres": 13587,
-      "ia_a_trouve": 15,
-      "gardes": 15,
+      "page_caracteres": 13101,
+      "ia_a_trouve": 14,
+      "gardes": 14,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -248,21 +244,21 @@
       "source": "Le Comedy Ket (Bruxelles)",
       "ok": true,
       "recus": 50,
-      "gardes": 21,
+      "gardes": 22,
       "mal_formes": 0
     },
     {
       "source": "Le King's Comedy Club (Bruxelles)",
       "ok": true,
       "recus": 50,
-      "gardes": 31,
+      "gardes": 30,
       "mal_formes": 0
     },
     {
       "source": "Cohop (Etterbeek)",
       "ok": true,
-      "recus": 36,
-      "gardes": 12,
+      "recus": 35,
+      "gardes": 11,
       "mal_formes": 0
     },
     {
@@ -289,7 +285,7 @@
       "source": "Facebook (service tiers)",
       "ok": true,
       "etat": "pas encore l'heure",
-      "gardes": 112
+      "gardes": 109
     },
     {
       "source": "Doublons fusionnés",
@@ -299,19 +295,19 @@
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 1065,
+      "fiches": 1030,
       "annules": 5,
-      "heures": 1053,
-      "fins": 602,
-      "billets": 349,
-      "adresses": 490,
-      "positions": 687,
-      "prix": 180
+      "heures": 1018,
+      "fins": 577,
+      "billets": 332,
+      "adresses": 472,
+      "positions": 659,
+      "prix": 173
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 16,
+      "pages_lues": 33,
       "pages_lues_par_ia": 25
     },
     {
@@ -322,23 +318,283 @@
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 43
+      "appliquees": 42
     },
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Bruges, Bruxelles, Arlon, Tournai, Anvers, Gand, Louvain"
+      "erreur": "villes gardées du passage précédent : Liège, Namur, Verviers, Huy, Tournai, Bruges, Hasselt, Bruxelles"
+    },
+    {
+      "source": "Google : bars de Liège",
+      "ok": true,
+      "trouves": 83,
+      "gardes": 40
+    },
+    {
+      "source": "Google : bars de Bruxelles",
+      "ok": true,
+      "trouves": 145,
+      "gardes": 60
+    },
+    {
+      "source": "Google : bars de Namur",
+      "ok": true,
+      "trouves": 61,
+      "gardes": 25
+    },
+    {
+      "source": "Google : bars de Mons",
+      "ok": true,
+      "trouves": 58,
+      "gardes": 25
+    },
+    {
+      "source": "Google : bars de Louvain-la-Neuve",
+      "ok": true,
+      "trouves": 45,
+      "gardes": 17
+    },
+    {
+      "source": "Google : bars de Gand",
+      "ok": true,
+      "trouves": 119,
+      "gardes": 50
+    },
+    {
+      "source": "Google : bars de Anvers",
+      "ok": true,
+      "trouves": 142,
+      "gardes": 50
+    },
+    {
+      "source": "Google : bars de Louvain",
+      "ok": true,
+      "trouves": 66,
+      "gardes": 37
+    },
+    {
+      "source": "Google : bars de Bruges",
+      "ok": true,
+      "trouves": 81,
+      "gardes": 25
+    },
+    {
+      "source": "Google : bars de Charleroi",
+      "ok": true,
+      "trouves": 54,
+      "gardes": 17
+    },
+    {
+      "source": "Google : restaurants de Liège",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 40
+    },
+    {
+      "source": "Google : restaurants de Bruxelles",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 52
+    },
+    {
+      "source": "Google : restaurants de Namur",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 30
+    },
+    {
+      "source": "Google : restaurants de Mons",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 25
+    },
+    {
+      "source": "Google : restaurants de Louvain-la-Neuve",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 15
+    },
+    {
+      "source": "Google : restaurants de Gand",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 40
+    },
+    {
+      "source": "Google : restaurants de Anvers",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 40
+    },
+    {
+      "source": "Google : restaurants de Bruges",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 30
+    },
+    {
+      "source": "Google : restaurants de Charleroi",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 20
+    },
+    {
+      "source": "Google : restaurants de Louvain",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 30
+    },
+    {
+      "source": "Google : brunchs de Liège",
+      "ok": true,
+      "trouves": 23,
+      "gardes": 21
+    },
+    {
+      "source": "Google : brunchs de Bruxelles",
+      "ok": true,
+      "trouves": 31,
+      "gardes": 20
+    },
+    {
+      "source": "Google : brunchs de Gand",
+      "ok": true,
+      "trouves": 31,
+      "gardes": 25
+    },
+    {
+      "source": "Google : brunchs de Anvers",
+      "ok": true,
+      "trouves": 32,
+      "gardes": 25
+    },
+    {
+      "source": "Google : brunchs de Namur",
+      "ok": true,
+      "trouves": 14,
+      "gardes": 8
+    },
+    {
+      "source": "Google : brunchs de Mons",
+      "ok": true,
+      "trouves": 8,
+      "gardes": 5
+    },
+    {
+      "source": "Google : brunchs de Louvain-la-Neuve",
+      "ok": true,
+      "trouves": 5,
+      "gardes": 3
+    },
+    {
+      "source": "Google : brunchs de Louvain",
+      "ok": true,
+      "trouves": 19,
+      "gardes": 15
+    },
+    {
+      "source": "Google : brunchs de Bruges",
+      "ok": true,
+      "trouves": 30,
+      "gardes": 15
+    },
+    {
+      "source": "Google : brunchs de Charleroi",
+      "ok": true,
+      "trouves": 8,
+      "gardes": 4
+    },
+    {
+      "source": "Google : brunchs de Hasselt",
+      "ok": true,
+      "trouves": 19,
+      "gardes": 12
+    },
+    {
+      "source": "Google : brunchs de Courtrai",
+      "ok": true,
+      "trouves": 15,
+      "gardes": 10
+    },
+    {
+      "source": "Google : brunchs de Malines",
+      "ok": true,
+      "trouves": 14,
+      "gardes": 8
+    },
+    {
+      "source": "Google : brunchs de Ostende",
+      "ok": true,
+      "trouves": 10,
+      "gardes": 8
+    },
+    {
+      "source": "Google : brunchs de Tournai",
+      "ok": true,
+      "trouves": 4,
+      "gardes": 2
+    },
+    {
+      "source": "Google : brunchs de Verviers",
+      "ok": true,
+      "trouves": 3,
+      "gardes": 1
+    },
+    {
+      "source": "Google : brunchs de Wavre",
+      "ok": true,
+      "trouves": 2,
+      "gardes": 1
+    },
+    {
+      "source": "Google : brunchs de Waterloo",
+      "ok": true,
+      "trouves": 9,
+      "gardes": 6
+    },
+    {
+      "source": "Google : brunchs de Genk",
+      "ok": true,
+      "trouves": 11,
+      "gardes": 6
+    },
+    {
+      "source": "Google : brunchs de Alost",
+      "ok": true,
+      "trouves": 7,
+      "gardes": 4
+    },
+    {
+      "source": "Google : brunchs de Saint-Nicolas",
+      "ok": true,
+      "trouves": 7,
+      "gardes": 5
+    },
+    {
+      "source": "Google : brunchs de Arlon",
+      "ok": true,
+      "trouves": 1,
+      "gardes": 1
+    },
+    {
+      "source": "Google : restos et bars des communes",
+      "ok": true,
+      "erreur": null,
+      "communes_lues": 145,
+      "communes_connues": 556,
+      "lieux": 4505
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 1,
+      "jamais_cherches": 3,
       "a_rechercher": 0,
-      "cherches": 1,
-      "trouvees": 1,
-      "appels_gratuits": 3,
+      "cherches": 3,
+      "trouvees": 3,
+      "appels_gratuits": 9,
       "restent": 0
     },
     {
@@ -348,8 +604,8 @@
       "lues": 0,
       "lectures_du_mois": 2000,
       "plafond": 2000,
-      "notes_publiees": 7717,
-      "retires": 54,
+      "notes_publiees": 9739,
+      "retires": 97,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -367,66 +623,70 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1693
+      "a_lire": 1576
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 42,
-      "cartes": 2667,
-      "reservations": 308
+      "sites_lus": 81,
+      "cartes": 2707,
+      "reservations": 313
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 24
+      "fusionnes": 43
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "fixees_a_la_main": 2,
-      "gardees": 0,
-      "nouvelles": 9289,
-      "changent_de_lieu": 0,
-      "exemples_changent_de_lieu": []
+      "gardees": 9264,
+      "nouvelles": 1906,
+      "changent_de_lieu": 3,
+      "exemples_changent_de_lieu": [
+        "mamaye-louvain",
+        "ombra-gand",
+        "pazzo-anvers"
+      ]
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 6833,
-      "fichiers_ecrits": 1,
+      "references": 8711,
+      "fichiers_ecrits": 255,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2323,
-      "total": 2363,
-      "copiees_dans_posters": 13,
-      "grandes_versions": 73,
+      "avec_photo": 2271,
+      "total": 2311,
+      "copiees_dans_posters": 9,
+      "grandes_versions": 75,
       "photos_du_lieu": 53,
       "copies_effacees": 0,
-      "pages_relues": 2,
-      "secondes": 5
+      "pages_relues": 8,
+      "secondes": 11
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
       "ok": true,
       "erreur": null,
       "cherches": 500,
-      "trouvees": 368,
-      "a_chercher": 1540,
-      "restent": 1040,
+      "trouvees": 376,
+      "a_chercher": 1040,
+      "restent": 540,
       "appels_gratuits": 1315,
-      "proposables": 1289,
-      "proposables_avec_photo": 952,
-      "photos_mises": 1502,
+      "proposables": 1282,
+      "proposables_avec_photo": 948,
+      "photos_mises": 1878,
       "fichier_reecrit": true,
-      "octets": 1505632
+      "octets": 1724320
     }
   ],
-  "avec_image": 2323,
-  "total": 2363,
+  "avec_image": 2271,
+  "total": 2311,
   "photos": {
     "sans_photo": 40,
     "raisons": {
@@ -487,6 +747,14 @@
         "lieu": "Einestraat 3, Oudenaarde, België",
         "ville": "Audenarde",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "web-visithuy-exposition-de-ch-teau-en-galerie-2026-12-12",
+        "titre": "Exposition : de château en galerie",
+        "lieu": "Huy",
+        "ville": "Huy",
+        "source": "VisitHuy",
         "raison": "aucune image"
       },
       {
@@ -666,19 +934,11 @@
         "raison": "aucune image"
       },
       {
-        "id": "web-pays-de-herve-escape-game-du-pays-de-herve-s-ance-10h30-2027-01-03",
-        "titre": "Escape Game du Pays de Herve (séance 10h30)",
+        "id": "web-pays-de-herve-escape-game-du-pays-de-herve-2027-01-03",
+        "titre": "Escape Game du Pays de Herve",
         "lieu": "Maison du Tourisme du Pays de Herve",
         "ville": "Herve",
         "source": "Pays de Herve",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1792535785187322",
-        "titre": "Initiation à la littérature russe, causerie de Gaëtan Plein",
-        "lieu": "La Villa Sauvage",
-        "ville": "Verviers",
-        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -756,28 +1016,28 @@
     ]
   },
   "fiches": {
-    "total": 2363,
-    "photo": 2323,
-    "debut": 2093,
-    "fin": 908,
-    "prix": 507,
-    "reservation": 1233,
-    "adresse": 2268
+    "total": 2311,
+    "photo": 2271,
+    "debut": 2039,
+    "fin": 882,
+    "prix": 497,
+    "reservation": 1213,
+    "adresse": 2219
   },
-  "minutes": 18.7,
+  "minutes": 26.9,
   "durees": {
-    "Spa-Francorchamps": 9,
+    "Spa-Francorchamps": 6,
     "Manuel": 0,
-    "Pages web (IA)": 254,
-    "Agendas WordPress": 21,
+    "Pages web (IA)": 238,
+    "Agendas WordPress": 18,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 25,
+    "Ticketmaster": 27,
     "Doublons": 1,
-    "Pages des billetteries": 161,
-    "Lieux": 423,
-    "Photos des événements": 5,
+    "Pages des billetteries": 156,
+    "Lieux": 934,
+    "Photos des événements": 11,
     "Photos des hôtels": 219
   }
 }
