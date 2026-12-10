@@ -20,6 +20,7 @@ from urllib.parse import quote
 from page_text import fetch, to_text
 import fiches                     # 2/12/2026 : fiches complètes (prix détaillés, horaires, billets, adresse)
 from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons, remplace_par_choisi   # 30/11/2026 : libellés des restos, doublons
+import salles_sport                 # salles de sport : salles_sport.json, jamais de recherche de photo
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "events.json"
@@ -2111,7 +2112,7 @@ PLACES_MAX_OCTETS = 7_500_000
 
 
 def alleger_places(lieux, limite=PLACES_MAX_OCTETS):
-    """Retire les restos, bars et brunchs les moins sûrs jusqu'à ce que places.json tienne sous la limite : d'abord ceux
+    """Retire les restos, bars, brunchs et salles de sport les moins sûrs jusqu'à ce que places.json tienne sous la limite : d'abord ceux
     sans photo ni note, puis sans photo, puis sans note, puis les moins bien notés (à note égale : les restos d'abord).
     Jamais un lieu choisi à la main (vivyo-, ajout-), un partenaire, ni un autre type de lieu. Renvoie (lieux, nombre retiré)."""
     def taille(q):
@@ -2120,7 +2121,7 @@ def alleger_places(lieux, limite=PLACES_MAX_OCTETS):
     total = sum(taille(q) for q in lieux) + 200
     if total <= limite:
         return lieux, 0
-    ordre = {"restaurant": 0, "bar": 1, "brunch": 2}
+    ordre = {"restaurant": 0, "bar": 1, "brunch": 2, "fitness": 3}      # salles de sport : ni photo ni note, elles partent aussi
 
     def nombre(v, f):
         try:
@@ -2171,7 +2172,7 @@ def build_places():
         except Exception:
             guides = set()
         osm = [dict(p, image=None, image_credit=None) if _google_ok(p.get("image")) else p
-               for p in prev if p["id"].startswith("osm-") and p["id"] not in guides]   # photo Google : relue par google_places
+               for p in prev if p["id"].startswith("osm-") and p["id"] not in guides and p.get("kind") != "fitness"]   # photo Google : relue par google_places
     osm = [p for p in osm if in_belgium(p["lat"], p["lon"])]
     try:
         restos = restos_osm(prev)
@@ -2270,6 +2271,13 @@ def build_places():
             got = venue_photo(p["name"], p.get("city", ""))
             if got:
                 p["image"], p["image_credit"] = got
+    # 10/12/2026 : les salles de sport. Ajoutées APRÈS Google et les photos des sites : on ne cherche jamais de photo pour
+    # une salle (l'app montre une carte Vivyo), elles ne coûtent donc rien.
+    salles = salles_sport.charger("BE")
+    if len(salles) < salles_sport.MINIMUM["BE"]:      # fichier absent ou abîmé : on garde les salles déjà publiées, et on le dit
+        REPORT.append({"source": "Salles de sport", "ok": False, "erreur": "salles_sport.json absent ou incomplet : salles précédentes gardées"})
+        salles = [p for p in prev if p.get("kind") == "fitness"]
+    lieux += salles_sport.a_ajouter(salles, lieux, own_site)
     if not restos_published():          # rubrique Restos : seulement avec l'app v1.1 (google_places.json, restaurants.publier)
         lieux = [p for p in lieux if p.get("kind") != "restaurant"]
     # 30/11/2026 : un libellé précis pour les restos « Restaurant » (le nom, sinon ce que dit leur site), comme sur TheFork

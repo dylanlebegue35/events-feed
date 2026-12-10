@@ -1336,7 +1336,7 @@ def _ips_publiques(hote):
         return None
 
 
-def telecharger_sur(url, n, plage=False, timeout=20, sauts=3):
+def telecharger_sur(url, n, plage=False, timeout=20, sauts=3, trace=None):
     """(code HTTP, premiers octets, en-têtes) d'une adresse https, sans jamais atteindre le réseau interne :
     chaque redirection est suivie à la main et revérifiée, l'adresse IP contrôlée est figée (--resolve) pour que le nom
     de domaine ne puisse pas changer d'adresse entre le contrôle et la lecture, et « [1-999] » n'est jamais développé (-g).
@@ -1348,6 +1348,8 @@ def telecharger_sur(url, n, plage=False, timeout=20, sauts=3):
         url = be._adresse_https(url)
         if not url or re.search(r"[\[\]{}]", url):
             return "adresse refusée", b"", ""
+        if trace is not None:
+            trace.append(url)               # les adresses vraiment visitées (salles_sport.py : où mène une redirection)
         hote = urlsplit(url).hostname
         ips = _ips_publiques(hote)
         if not ips:

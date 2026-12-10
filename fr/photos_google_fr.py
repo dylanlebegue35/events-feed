@@ -28,6 +28,7 @@ FR = Path(__file__).resolve().parent
 RACINE = FR.parent
 sys.path.insert(0, str(RACINE))
 import build_events as be            # noqa: E402  (_google_photo, _safe_place, places_texte : les mêmes règles qu'en Belgique)
+import salles_sport                  # noqa: E402  (taille maximale d'un fichier de ville)
 
 URL_RECHERCHE = "https://places.googleapis.com/v1/places:searchText"
 URL_FICHE = "https://places.googleapis.com/v1/places/"
@@ -39,7 +40,7 @@ PROXY_DEFAUT = "https://vivyo-inbox.dylanlebegue35.workers.dev/photo"
 CACHE_FILE = FR / "cache" / "google_photos.json"
 REVUE_FILE = FR / "lieux_revue.json"
 VILLES_FILE = FR / "villes.json"
-TAILLE_MAX = 6_800_000               # les apps ne lisent pas un places.json de plus de 8 Mo (lieux_fr.py refuse à 7 Mo)
+TAILLE_MAX = salles_sport.TAILLE_MAX_VILLE - 50_000   # les photos s'arrêtent un peu avant la taille maximale d'un fichier de ville
 MINUTES = float(os.environ.get("PHOTOS_GOOGLE_MINUTES", "50"))
 MAX_APPELS = 20_000                  # par passage, quoi qu'il arrive (gratuit, mais on reste raisonnable)
 APPELS_PAR_SECONDE = 4               # 240 par minute : loin du quota par minute de Google (partagé avec la Belgique)
@@ -313,7 +314,8 @@ def appliquer(lieux, cache=None, refus=None, taille_max=TAILLE_MAX):
     n = 0
     for p in sorted(lieux, key=lambda q: RANG.get(q.get("kind"), 0)):         # tri stable : l'ordre du fichier ensuite
         v = cache.get(p.get("id"))
-        if p.get("image") or not v or v.get("statut") != "ok" or v.get("nom") != p.get("name") or p.get("id") in refus:
+        if (p.get("image") or p.get("kind") == "fitness" or not v or v.get("statut") != "ok" or v.get("nom") != p.get("name")
+                or p.get("id") in refus):
             continue
         img = f"{px}?ref={v['ref']}"
         credit = v.get("credit") or "Google Maps"
@@ -342,7 +344,7 @@ def ecrire_ville(dossier, lieux):
             vus.add(q["id"])
             ok.append(q)
     texte = be.places_texte(ok, genere if isinstance(genere, str) else None)
-    if texte == ancien or len(texte.encode("utf-8")) > 7_000_000:
+    if texte == ancien or len(texte.encode("utf-8")) > salles_sport.TAILLE_MAX_VILLE:
         return False
     f.write_text(texte, encoding="utf-8")
     return True
@@ -375,6 +377,7 @@ def main():
             for p in par_ville[v["slug"]][1]:
                 pid, nom = p.get("id"), p.get("name")
                 if (not isinstance(pid, str) or pid in vus or not nom or (p.get("image") and not est_google(p["image"]))
+                        or p.get("kind") == "fitness"          # salle de sport : jamais de recherche de photo (carte Vivyo)
                         or pid in refus or not be.distinctive_tokens(nom) or not a_relire(cache.get(pid), nom, aujourd_hui)):
                     continue
                 vus.add(pid)
