@@ -1,12 +1,12 @@
 {
-  "genere": "2026-12-10T15:54:33",
+  "genere": "2026-12-10T20:23:03",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
-      "page_caracteres": 14646,
-      "ia_a_trouve": 35,
-      "gardes": 35,
+      "page_caracteres": 14564,
+      "ia_a_trouve": 36,
+      "gardes": 36,
       "ecartes": 0,
       "morceaux": 3,
       "reponses_coupees": 0,
@@ -42,9 +42,9 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 49457,
-      "ia_a_trouve": 33,
-      "gardes": 33,
+      "page_caracteres": 47336,
+      "ia_a_trouve": 31,
+      "gardes": 31,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -53,9 +53,9 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40833,
-      "ia_a_trouve": 120,
-      "gardes": 120,
+      "page_caracteres": 40493,
+      "ia_a_trouve": 119,
+      "gardes": 119,
       "ecartes": 0,
       "extrait_reponse_ia": ""
     },
@@ -75,8 +75,6 @@
       "ia_a_trouve": 5,
       "gardes": 5,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -92,8 +90,8 @@
       "source": "Pays de Herve",
       "ok": true,
       "page_caracteres": 13869,
-      "ia_a_trouve": 2,
-      "gardes": 2,
+      "ia_a_trouve": 1,
+      "gardes": 1,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -111,10 +109,12 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 11940,
+      "page_caracteres": 12454,
       "ia_a_trouve": 12,
-      "gardes": 9,
-      "ecartes": 3,
+      "gardes": 8,
+      "ecartes": 4,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -187,8 +187,6 @@
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -203,7 +201,7 @@
     {
       "source": "Trix (Anvers)",
       "ok": true,
-      "page_caracteres": 9907,
+      "page_caracteres": 9878,
       "ia_a_trouve": 24,
       "gardes": 24,
       "ecartes": 0,
@@ -218,8 +216,6 @@
       "ia_a_trouve": 15,
       "gardes": 15,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -229,8 +225,6 @@
       "ia_a_trouve": 14,
       "gardes": 14,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -290,24 +284,24 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 50
+      "fusionnes": 49
     },
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 1030,
+      "fiches": 1031,
       "annules": 5,
-      "heures": 1018,
+      "heures": 1019,
       "fins": 577,
-      "billets": 332,
-      "adresses": 472,
-      "positions": 659,
-      "prix": 173
+      "billets": 333,
+      "adresses": 473,
+      "positions": 660,
+      "prix": 174
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 21,
+      "pages_lues": 3,
       "pages_lues_par_ia": 25
     },
     {
@@ -323,18 +317,18 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Namur, Louvain-la-Neuve, Verviers, Arlon, Tournai, Anvers, Gand, Louvain, Bruges, Hasselt, Bruxelles"
+      "erreur": "villes gardées du passage précédent : Huy, Arlon, Louvain, Bruges, Bruxelles, Mons, Charleroi, Louvain-la-Neuve"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 0,
+      "jamais_cherches": 3,
       "a_rechercher": 0,
-      "cherches": 0,
-      "trouvees": 0,
-      "appels_gratuits": 0,
+      "cherches": 3,
+      "trouvees": 2,
+      "appels_gratuits": 7,
       "restent": 0
     },
     {
@@ -344,8 +338,8 @@
       "lues": 0,
       "lectures_du_mois": 2000,
       "plafond": 2000,
-      "notes_publiees": 9727,
-      "retires": 62,
+      "notes_publiees": 7179,
+      "retires": 147,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -363,70 +357,72 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1583
+      "a_lire": 795
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 150,
-      "cartes": 2778,
-      "reservations": 316
+      "sites_lus": 146,
+      "cartes": 1903,
+      "reservations": 204
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 35
+      "fusionnes": 40
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "fixees_a_la_main": 2,
-      "gardees": 11170,
-      "nouvelles": 0,
-      "changent_de_lieu": 0,
-      "exemples_changent_de_lieu": []
+      "gardees": 11141,
+      "nouvelles": 7,
+      "changent_de_lieu": 1,
+      "exemples_changent_de_lieu": [
+        "mero-anvers"
+      ]
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 8702,
-      "fichiers_ecrits": 1,
+      "references": 8683,
+      "fichiers_ecrits": 5,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2332,
-      "total": 2659,
-      "copiees_dans_posters": 29,
-      "grandes_versions": 78,
-      "photos_du_lieu": 88,
+      "avec_photo": 2598,
+      "total": 2655,
+      "copiees_dans_posters": 4,
+      "grandes_versions": 74,
+      "photos_du_lieu": 52,
       "copies_effacees": 0,
-      "pages_relues": 4,
-      "secondes": 8
+      "pages_relues": 1,
+      "secondes": 2
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
       "ok": true,
       "erreur": null,
-      "cherches": 500,
-      "trouvees": 353,
-      "a_chercher": 540,
-      "restent": 40,
-      "appels_gratuits": 1304,
+      "cherches": 40,
+      "trouvees": 26,
+      "a_chercher": 40,
+      "restent": 0,
+      "appels_gratuits": 101,
       "proposables": 1310,
       "proposables_avec_photo": 971,
-      "photos_mises": 2231,
+      "photos_mises": 2257,
       "fichier_reecrit": true,
-      "octets": 1930190
+      "octets": 1945340
     }
   ],
-  "avec_image": 2332,
-  "total": 2659,
+  "avec_image": 2598,
+  "total": 2655,
   "photos": {
-    "sans_photo": 327,
+    "sans_photo": 57,
     "raisons": {
-      "aucune image": 327
+      "aucune image": 57
     },
     "liste": [
       {
@@ -670,8 +666,8 @@
         "raison": "aucune image"
       },
       {
-        "id": "web-pays-de-herve-escape-game-du-pays-de-herve-s-ance-10h30-2027-01-03",
-        "titre": "Escape Game du Pays de Herve (séance 10h30)",
+        "id": "web-pays-de-herve-escape-game-du-pays-de-herve-2027-01-03",
+        "titre": "Escape Game du Pays de Herve",
         "lieu": "Maison du Tourisme du Pays de Herve",
         "ville": "Herve",
         "source": "Pays de Herve",
@@ -742,138 +738,10 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-1538814641485535",
-        "titre": "Atelier de cuisine thaïlandaise",
-        "lieu": "3 rue Bihet 4020 Jupille",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-26813778148283016",
-        "titre": "SiM | De Casino",
-        "lieu": "De Casino Concertzaal",
-        "ville": "Saint-Nicolas",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1049096061347796",
-        "titre": "The Tallest Man On Earth • De Vooruit",
-        "lieu": "Kunstencentrum VIERNULVIER",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1330987582196178",
-        "titre": "OLTCLUB • De Mens – Late night",
-        "lieu": "Arenberg",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1453914569964045",
-        "titre": "Black Box Revelation + Youniss x Petite Noir • De Vooruit",
-        "lieu": "Kunstencentrum VIERNULVIER",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2533252800528565",
-        "titre": "Comedy Oostende @ De klisse - Pieter Verelst",
-        "lieu": "De Klisse Oostende",
-        "ville": "Ostende",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-970702979318927",
-        "titre": "DE NACHT VAN DE VERTRAGING - 24 HOURS OF SLOWING DOWN",
-        "lieu": "Desguinlei 25, 2018 Antwerp, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-4483356998580973",
-        "titre": "Atelier : les différentes méthodes de conservation",
-        "lieu": "Rue Tahon 41, 6041 Gosselies, Belgium",
-        "ville": "Charleroi",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1552329790259967",
-        "titre": "Corrida de Saint-Jo' 2027 - 3e édition",
-        "lieu": "rue mazy 20, 5100 Jambes, Belgium",
-        "ville": "Namur",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1421091842856682",
-        "titre": "Polly@De Legendarische Dinsdagclub",
-        "lieu": "30CC",
-        "ville": "Louvain",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2279671689521102",
-        "titre": "Easy Lover au Centre Culturel de Seraing",
-        "lieu": "Centre Culturel de Seraing",
-        "ville": "Seraing",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1047610247888979",
-        "titre": "Forellen in de Ardennen",
-        "lieu": "Sint Godelievestraat 59, Wondelgem, België",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-690896100513815",
-        "titre": "CORALIEN - Le Grand Coup De Coeur",
-        "lieu": "Cirque Royal - Koninklijk Circus",
-        "ville": "Bruxelles",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2300345984140464",
-        "titre": "De Bonoblok Quiz",
-        "lieu": "Rerum Novarum",
-        "ville": "Malines",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1710095536720040",
-        "titre": "SATURDAY BOOGIE NIGHT | TI AMO II | Balzaal de Vooruit",
-        "lieu": "Kunstencentrum VIERNULVIER",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-2312297932900950",
         "titre": "JEROEN LEENDERS & Ariane Van Hasselt @ TC De Mol, Leuven",
         "lieu": "Oude Baan 282, 3000 Leuven, Belgium",
         "ville": "Louvain",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-877769478693151",
-        "titre": "Iskander Moon in De Casino!",
-        "lieu": "De Casino Concertzaal",
-        "ville": "Saint-Nicolas",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -886,154 +754,10 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-1529082295531545",
-        "titre": "Vrouwen zingen Tura: Als de muren konden praten (Nostalgia)",
-        "lieu": "Stadsschouwburg",
-        "ville": "Bruges",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1835894237752114",
-        "titre": "Forellen in de Ardennen",
-        "lieu": "Sint Godelievestraat 59, Wondelgem, België",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1563963505057971",
-        "titre": "Arnout Van den Bossche - 'De Relatiefluisteraar' - Gent",
-        "lieu": "Capitole Gent",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1014143037623830",
-        "titre": "Gala d'Humour de la FBPH 2027",
-        "lieu": "Cirque Royal - Koninklijk Circus",
-        "ville": "Bruxelles",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1144437748460672",
-        "titre": "Mensen & Wetenschap: Voordracht Khalid Benhaddou \"De monsters van onze tijd\"",
-        "lieu": "Overleiestraat 15a, 8500 Kortrijk, Belgium",
-        "ville": "Courtrai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1680271423818809",
-        "titre": "De verenigde steden van Europa | Eric Corijn & Hendrik Vos | Gent",
-        "lieu": "Blandijnberg, 9000 Gent, België",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1883612912984946",
-        "titre": "de volksjury \\ De millennium case (première)",
-        "lieu": "Kunstencentrum VIERNULVIER",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2236003936958822",
-        "titre": "De oma van mijn oma: kinderliedjes uit de oude doos",
-        "lieu": "Uitbreidingsstraat 251, 2600 Berchem",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2404422827000282",
-        "titre": "Conférence - Être quelqu'un de bien avec Laurence Devillairs",
-        "lieu": "42, avenue Franklin Roosevelt 1050 Bruxelles",
-        "ville": "Bruxelles",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1660378228983948",
-        "titre": "de volksjury \\ De millennium case (première)",
-        "lieu": "Kunstencentrum VIERNULVIER",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-914420655032162",
-        "titre": "Festival van de Gelijkheid 2027",
-        "lieu": "Kunstencentrum VIERNULVIER",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-29733385553019023",
-        "titre": "Thé dansant de Saint-Valentin",
-        "lieu": "Maison Communale De Montignies sur Sambre",
-        "ville": "Charleroi",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1085832173841104",
-        "titre": "Arnout Van den Bossche - 'De Relatiefluisteraar' - Gent",
-        "lieu": "Capitole Gent",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-1497661801564827",
         "titre": "Kurt Defrancq & Innerwoud - Het leven en de dood in den Ast",
         "lieu": "Lagaeplein 24, 8501 Heule, 8501 Heule, Belgium",
         "ville": "Courtrai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1010097491598580",
-        "titre": "ZINDR // Festival van de Gelijkheid - Kiemsignalen spotten",
-        "lieu": "Sint-Pietersnieuwstraat 23, 9000 Gent, België",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1078419854524857",
-        "titre": "🔥 Voorbij de Woede (#6)",
-        "lieu": "Pudroma, Nieuwe Prinsstraat 11, 3012 Leuven",
-        "ville": "Louvain",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1450409516548334",
-        "titre": "De Eilandquiz",
-        "lieu": "Kempischdok-Westkaai 61, 2000 Antwerp, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1150891090685655",
-        "titre": "Forellen in de Ardennen",
-        "lieu": "Sint Godelievestraat 59, Wondelgem, België",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1873528100318333",
-        "titre": "De Grote Torpedo Quiz",
-        "lieu": "Coensbroekwegel 7, 9200 Dendermonde, België",
-        "ville": "Termonde",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1043,70 +767,6 @@
         "lieu": "Chez Fax Verviers",
         "ville": "Verviers",
         "source": "Facebook (événement public)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1440433384726606",
-        "titre": "Kookworkshop: Proef de smaken van Marokko ! Middags !!!",
-        "lieu": "Kookateljee Zjatte & Taloere",
-        "ville": "Malines",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-860948053725670",
-        "titre": "De magie van de seizoenen / Les Talens Lyriques & Grégoire Pont",
-        "lieu": "'t Zand 34, 8000 Brugge, Belgium",
-        "ville": "Bruges",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1394371042656877",
-        "titre": "«La milonga de los Milongueros» avec DJ Burbuja @ La Louvière!",
-        "lieu": "rue Augustin Mathy, 16, 7100 La Louvière, Belgium",
-        "ville": "La Louvière",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1352771696890987",
-        "titre": "Maternité(s) - par Les Fameuses - L'invit de L'impro Café",
-        "lieu": "Vol(e) au-dessus - Pl. Émile-Dupont 1, 4000 Liège, 4000 Lièg",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-896150373525999",
-        "titre": "Bal Masque @ De Keirk",
-        "lieu": "De Keirk",
-        "ville": "Alost",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1475393334137664",
-        "titre": "Concert voor de zintuigen",
-        "lieu": "Koningin Elisabethzaal",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1425573315986542",
-        "titre": "Hans Cools - 'Zolang de voorraad strekt' - Gent (EXTRA SHOW)",
-        "lieu": "Capitole Gent",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2292364744921210",
-        "titre": "L'EAU DE VIE 2027 INDOOR",
-        "lieu": "Douaneplein 6, 2800 Mechelen, België",
-        "ville": "Malines",
-        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -1126,338 +786,10 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-2192392961489718",
-        "titre": "EXPO Objets rituels. Art, magie et fabrique de liens.",
-        "lieu": "Réduit des Sions 36, 7500 Tournai, Belgium",
-        "ville": "Tournai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1166290755949549",
-        "titre": "Forellen in de Ardennen",
-        "lieu": "Sint Godelievestraat 59, Wondelgem, België",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1856223188853846",
-        "titre": "Klassiek met De Keere: Van Beethoven 200! | Ancienne Belgique",
-        "lieu": "AB Salon",
-        "ville": "Bruxelles",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1602184244713419",
-        "titre": "Serge Simonart - Rock 'n' Roll Stories in De Casino!",
-        "lieu": "De Casino Concertzaal",
-        "ville": "Saint-Nicolas",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1852940805924151",
-        "titre": "Mattias De Craene ft. Black Koyo | Ancienne Belgique",
-        "lieu": "AB - Ancienne Belgique",
-        "ville": "Bruxelles",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1382875163757431",
-        "titre": "Sulaf in De Roma",
-        "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1701223750912145",
-        "titre": "Lisa Ostermann | De Baas | Gent",
-        "lieu": "Minard",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-1287031290215457",
         "titre": "19e Salon du vin et de la gastronomie de Huy",
         "lieu": "Rue de la Campagne n°81, 4500 Huy, Belgium",
         "ville": "Huy",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1121278067281184",
-        "titre": "Grand Quizz (XIV ème édition) et blind test des scouts de Dottignies",
-        "lieu": "Foyer de Dottignies, rue Julien Mullie 33, 7711 Dottignies",
-        "ville": "Mouscron",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1956935221936770",
-        "titre": "DE KIFT in muziekclub N9",
-        "lieu": "muziekclub N9",
-        "ville": "Eeklo",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-28513736748318373",
-        "titre": "Mattias De Craene ft. Black Koyo in De Roma",
-        "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1592649385950904",
-        "titre": "GLA55 - 10 Movements to the Music of Philip Glass | Anne Teresa De Keersmaeker /",
-        "lieu": "Schouwburg Kortrijk",
-        "ville": "Courtrai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1695802505476828",
-        "titre": "Forellen in de Ardennen",
-        "lieu": "Sint Godelievestraat 59, Wondelgem, België",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1027992880226300",
-        "titre": "La Tournée Royale de Sttellla – Namur 👑🎉",
-        "lieu": "Le Delta",
-        "ville": "Namur",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1959403625025169",
-        "titre": "De millennium case | de volksjury | Halle",
-        "lieu": "CC 't Vondel",
-        "ville": "Hal",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1729674215664951",
-        "titre": "GLA55 - 10 Movements to the Music of Philip Glass | Anne Teresa De Keersmaeker /",
-        "lieu": "Schouwburg Kortrijk",
-        "ville": "Courtrai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1661297388918260",
-        "titre": "OCEAN GROVE + UNITYTX + DIAMOND CONSTRUCT | De Klinker, Aarschot",
-        "lieu": "Jeugdcentrum De Klinker",
-        "ville": "Aarschot",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1072513305659327",
-        "titre": "De Grote vzw Durme Quiz",
-        "lieu": "De Tilde, poststraat 6, Lokeren",
-        "ville": "Lokeren",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1636471621198947",
-        "titre": "Arnout Van den Bossche - 'De Relatiefluisteraar' - Gent",
-        "lieu": "Capitole Gent",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1779957836415754",
-        "titre": "Forellen in de Ardennen",
-        "lieu": "Sint Godelievestraat 59, Wondelgem, België",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1449414697307492",
-        "titre": "Le cabaret des voix - 120 choristes et 5 artistes de cabaret !",
-        "lieu": "Centre Culturel de Nivelles - Waux-Hall",
-        "ville": "Nivelles",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1364094985695750",
-        "titre": "De Aterstaose Avondquiz",
-        "lieu": "Sint-Lutgart Tongeren",
-        "ville": "Tongres",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-27932832003011298",
-        "titre": "DC Rocks! / The Monsters + The Misterioso No-Stars in De Casino!",
-        "lieu": "De Casino Concertzaal",
-        "ville": "Saint-Nicolas",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2391273278278171",
-        "titre": "Peaches • Concertzaal, De Vooruit",
-        "lieu": "Kunstencentrum VIERNULVIER",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2158512538035356",
-        "titre": "De TCG Ruilbeurs van de Kust",
-        "lieu": "Stuiverstraat 108b, 8400 Oostende, België",
-        "ville": "Ostende",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1139062622254711",
-        "titre": "Bezield concert \"Lover of My soul\" in het hoogkoor van de Sint Romboutskathedraa",
-        "lieu": "Sint-Romboutskathedraal (Mechelen)",
-        "ville": "Malines",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1158561110363607",
-        "titre": "Forellen in de Ardennen",
-        "lieu": "Sint Godelievestraat 59, Wondelgem, België",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1907426673229387",
-        "titre": "Marcel de Groot zingt Boudewijn",
-        "lieu": "Kursaal-Westhelling 12, 8400 Oostende, Belgium",
-        "ville": "Ostende",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-972016602408886",
-        "titre": "Katleen Scheir & Tom De Poorter in concert",
-        "lieu": "Bruanestraat 1, 8800 Roeselare, Belgium",
-        "ville": "Roulers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1701431501352752",
-        "titre": "Le cabaret des voix - 120 choristes et 5 artistes de cabaret !",
-        "lieu": "Centre Culturel de Nivelles - Waux-Hall",
-        "ville": "Nivelles",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1896440375112507",
-        "titre": "Broadway aan de Leie",
-        "lieu": "Leietheater Deinze",
-        "ville": "Deinze",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-4469026190003188",
-        "titre": "Isolde Lasoen in De Casino!",
-        "lieu": "De Casino Concertzaal",
-        "ville": "Saint-Nicolas",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1869754077485479",
-        "titre": "de volksjury \\ De millennium case",
-        "lieu": "Stadsschouwburg Mechelen",
-        "ville": "Malines",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-859185420171193",
-        "titre": "The Scene - De Tijd Is Nu",
-        "lieu": "Kerkstraat 24, 9200 Dendermonde, Belgium",
-        "ville": "Termonde",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2177879352789765",
-        "titre": "de volksjury \\ De millennium case",
-        "lieu": "Stadsschouwburg Mechelen",
-        "ville": "Malines",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1715190369709973",
-        "titre": "Els Dottermans, Barbara Dex & Andrea Croonenberghs - Als de muren konden praten",
-        "lieu": "Paul Snoekstraat 1, 9100 Sint-Niklaas, Belgium",
-        "ville": "Saint-Nicolas",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1715266116808818",
-        "titre": "Benefietconcert Huyse Nestelt | Mathias Sercu & De Opportuniteiten",
-        "lieu": "Cultuurhuis Herbakker",
-        "ville": "Eeklo",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1800766524471226",
-        "titre": "Seun Kuti & Egypt 80 in De Roma",
-        "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1706406173677972",
-        "titre": "De Mens - Late night | CCHA",
-        "lieu": "Kunstlaan 5, 3500 Hasselt, Belgium",
-        "ville": "Hasselt",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-966544036279166",
-        "titre": "Het Nieuwstedelijk • Voordeel van de Twijfel",
-        "lieu": "Schakelstraat 8, 8790 Waregem, Belgium",
-        "ville": "Waregem",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2782408682156954",
-        "titre": "Daft Funk Live in De Casino!",
-        "lieu": "De Casino Concertzaal",
-        "ville": "Saint-Nicolas",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2308977503016537",
-        "titre": "33ème Salon de La Louvière",
-        "lieu": "Louvexpo",
-        "ville": "La Louvière",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1470,50 +802,10 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-1190374853847259",
-        "titre": "Forellen in de Ardennen",
-        "lieu": "Sint Godelievestraat 59, Wondelgem, België",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1400531896474490",
-        "titre": "Afspraak met de Toekomst | Bart Schols & Karel Van Mileghem | Leuven",
-        "lieu": "30CC",
-        "ville": "Louvain",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-29407164255566460",
         "titre": "NACHT VAN DE LEERKRACHT: Spring edition ☀️@ Madelon Turnhout",
         "lieu": "Zegeplein 12, 2300 Turnhout, Belgium",
         "ville": "Turnhout",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2661203484335910",
-        "titre": "de volksjury \\ De millennium case",
-        "lieu": "Kortrijk Xpo",
-        "ville": "Courtrai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1869833787788139",
-        "titre": "SURPLACE @ DE HOGE KOUTER",
-        "lieu": "Bad Godesberglaan 21, 8531 Kortrijk, Belgium",
-        "ville": "Courtrai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1170837788845002",
-        "titre": "4de editie Indoor Bierfestival Mechelen",
-        "lieu": "De Loods",
-        "ville": "Malines",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1526,210 +818,10 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-1631107671956982",
-        "titre": "«La milonga de los Milongueros» avec DJ El Huracán @ La Louvière!",
-        "lieu": "rue Augustin Mathy, 16, 7100 La Louvière, Belgium",
-        "ville": "La Louvière",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-3443569035804910",
-        "titre": "Soirée de la Chasse",
-        "lieu": "Hoeve De Blauwpoorte",
-        "ville": "Courtrai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1898321441354473",
-        "titre": "3de eetfestijn en voorstelling SJ Rallyteam",
-        "lieu": "Expo Roeselare",
-        "ville": "Roulers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1433571828734444",
-        "titre": "Palace in De Roma",
-        "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1612404390337224",
-        "titre": "10de Apolloon Spurs Quiz",
-        "lieu": "OC Lange Munte",
-        "ville": "Courtrai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1741071013657485",
-        "titre": "Nacht van de Hasseltse Jeugd",
-        "lieu": "Capucienenplein",
-        "ville": "Hasselt",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1215487067345006",
-        "titre": "Xander De Rycke \\ Back to the Beginning",
-        "lieu": "Kortrijk Xpo",
-        "ville": "Courtrai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1367500821991060",
-        "titre": "MATTIAS DE CRAENE / PETER VERHELST - ZINAY!",
-        "lieu": "Desguinlei 25, 2018 Antwerp, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2514884222342527",
-        "titre": "Mooi voor Morgen 4 - de duurzame beurs in de Kempen",
-        "lieu": "De Waai",
-        "ville": "Geel",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1061616563616310",
-        "titre": "Forellen in de Ardennen",
-        "lieu": "Sint Godelievestraat 59, Wondelgem, België",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1490099562975225",
-        "titre": "We Are Stardust - Oko Yono invites in De Roma",
-        "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-4369900379939734",
-        "titre": "ORCHESTRE TOUT PUISSANT MARCEL DUCHAMP • De Grote Post",
-        "lieu": "De Grote Post",
-        "ville": "Ostende",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-1572870614638293",
         "titre": "Conférence : De Pirenne à Le Brun. À propos de l’école de Verviers",
         "lieu": "rue Renier 17, 4800 Verviers, Belgium",
         "ville": "Verviers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-899995659586500",
-        "titre": "Hans Cools - 'Zolang de voorraad strekt' - Genk",
-        "lieu": "C-Mine, 3600 Genk, België",
-        "ville": "Genk",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1084985804385684",
-        "titre": "Black Box Revelation + Youniss & Petite Noir in De Casino!",
-        "lieu": "De Casino Concertzaal",
-        "ville": "Saint-Nicolas",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2056219121692968",
-        "titre": "de volksjury live - De millennium case | CCHA",
-        "lieu": "Kunstlaan 5, 3500 Hasselt, Belgium",
-        "ville": "Hasselt",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1637834204065637",
-        "titre": "Jeremy Moriau au Centre Culturel de Mouscron",
-        "lieu": "Centre Culturel de Mouscron",
-        "ville": "Mouscron",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1554972909650896",
-        "titre": "Wij gaan naar de Poesje",
-        "lieu": "Grote Markt, 2000 Antwerpen, België",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1778617320051272",
-        "titre": "Black Box Revelation in De Roma",
-        "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2239464679952081",
-        "titre": "de volksjury live - De millennium case | CCHA",
-        "lieu": "Kunstlaan 5, 3500 Hasselt, Belgium",
-        "ville": "Hasselt",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1421245749466820",
-        "titre": "Chic Vide Dressing - Calva de Ghlin",
-        "lieu": "Salle Calva De Ghlin",
-        "ville": "Mons",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1086723287755894",
-        "titre": "Visite de l'exposition Pierre Tombal en présence de l'auteur & séance de dédicac",
-        "lieu": "124 rue Warocqué, 7100 La Louvière, Belgium",
-        "ville": "La Louvière",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2944313905909836",
-        "titre": "Le nouveau ballet de l'Europa Danse Company - CARMEN - à Ath",
-        "lieu": "Rue de Brantignies 4, 7800 Ath, Belgium",
-        "ville": "Ath",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2132879650646190",
-        "titre": "De Slimste Mechelaar 2027",
-        "lieu": "De Loods",
-        "ville": "Malines",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1460165942915368",
-        "titre": "Bingo de luxe",
-        "lieu": "Grand Place 11, Huy, Belgique",
-        "ville": "Huy",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-948866704784856",
-        "titre": "De Johannespassie",
-        "lieu": "Koningin Elisabethzaal",
-        "ville": "Anvers",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1742,170 +834,10 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-920644587576238",
-        "titre": "10 Miles de Charleroi",
-        "lieu": "Place Verte, 6000 Charleroi, Belgique",
-        "ville": "Charleroi",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-968192995917654",
-        "titre": "Danças Ocultas in De Roma",
-        "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1106697552313399",
-        "titre": "De boekenclub bespreekt: de trias economica",
-        "lieu": "Dampoortstraat 81, 9000 Ghent, Belgium",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2375742096513024",
-        "titre": "Nits • De Vooruit",
-        "lieu": "Kunstencentrum VIERNULVIER",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2151356575727010",
-        "titre": "NKV-lezing: To have or not to have? Porphyrius over de rationaliteit en morele s",
-        "lieu": "MSI 00.20, Erasmusplein 2, 3000 Leuven, Belgium",
-        "ville": "Louvain",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1353307813335372",
-        "titre": "Rudi Vranckx • De wereld in chaos",
-        "lieu": "Schakelstraat 8, 8790 Waregem, Belgium",
-        "ville": "Waregem",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-1840699187097899",
         "titre": "3de speeldag 1ste & 2de divisie België - Powerchair Hockey",
         "lieu": "KOC Sint-Gregorius",
         "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-26769509329355831",
-        "titre": "TRUPU ROI de THIERRY PIRON",
-        "lieu": "avenue Marius Meurée,1, 6001 Charleroi, Belgium",
-        "ville": "Charleroi",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1375351151478581",
-        "titre": "de volksjury live - De Millennium case",
-        "lieu": "Cultuurhuis Herbakker",
-        "ville": "Eeklo",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1729625258604670",
-        "titre": "Théâtre - Joyeuses Pâques – Comédie de Bruxelles",
-        "lieu": "Avenue Delchambre, 7a, 4500 Huy, Belgium",
-        "ville": "Huy",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1038658365862702",
-        "titre": "Lenny Lenny in De Casino!",
-        "lieu": "De Casino Concertzaal",
-        "ville": "Saint-Nicolas",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1537333874533256",
-        "titre": "HIVERNALES DE LA DANSE - 15e anniversaire",
-        "lieu": "Rue Ransonnet 2, 4020 Liège, Belgium",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1751825566032806",
-        "titre": "Wende in De Roma - Er Is Nog Tijd",
-        "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2066857673863251",
-        "titre": "Heideroosjes + TAXITAXI • De Vooruit",
-        "lieu": "Kunstencentrum VIERNULVIER",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2331264304071796",
-        "titre": "Hans Cools - 'Zolang de voorraad strekt' - Mechelen",
-        "lieu": "Stadsschouwburg Mechelen",
-        "ville": "Malines",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-985435940853222",
-        "titre": "De Onvoltooiden in concert",
-        "lieu": "Bruanestraat 1, 8800 Roeselare, Belgium",
-        "ville": "Roulers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-990579436968646",
-        "titre": "DE ZWAARSTE BAND - Sint-Niklaas",
-        "lieu": "De Casino Concertzaal",
-        "ville": "Saint-Nicolas",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1921519818734715",
-        "titre": "Xander De Rycke - Back to the Beginning",
-        "lieu": "Warandestraat 42, 2300 Turnhout, Belgium",
-        "ville": "Turnhout",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1611456410270632",
-        "titre": "Workshop Honingdesembrood bakken in De kleine Zuidkant Bakkerij",
-        "lieu": "Frederik Burvenichstraat 156, 9050 Gentbrugge, Belgium",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-798262660022591",
-        "titre": "2de Vlaamse Beurs 'Lode Van Dessel'",
-        "lieu": "Hof ten Rode 29, 9200 Dendermonde, België",
-        "ville": "Termonde",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1128146646654646",
-        "titre": "De Kerkomse Smaaktocht",
-        "lieu": "Kerkom-Dorp, 3800 Sint-Truiden, België",
-        "ville": "Saint-Trond",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1918,142 +850,62 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-1009751442058863",
-        "titre": "«La milonga de los Milongueros» avec DJ Mila (Milagros Herrera) @ La Louvière!",
+        "id": "fbx-2549003302244199",
+        "titre": "MOHSIN ABBAS & Kjen Descheemaeker @ TC De Mol, Leuven",
+        "lieu": "Oude Baan 282, 3000 Leuven, Belgium",
+        "ville": "Louvain",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1376493407783520",
+        "titre": "VGT in de kijker",
+        "lieu": "Sint-Jacobsmarkt 48, Antwerpen, België",
+        "ville": "Anvers",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2397732931054039",
+        "titre": "Compagnie Tartaren - De Blijvers",
+        "lieu": "Grote Markt Aarschot",
+        "ville": "Aarschot",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-949501788177720",
+        "titre": "«La milonga de los Milongueros» & Anniversaire d’Elma avec DJ El Huracan (Joe Sw",
         "lieu": "rue Augustin Mathy, 16, 7100 La Louvière, Belgium",
         "ville": "La Louvière",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1668914434841938",
-        "titre": "Souad Massi in De Roma",
-        "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1904634144301702",
-        "titre": "LA PISTE AUX ESPOIRS 2027 – Festival de cirque | Tournai",
-        "lieu": "Maison Culture de Tournai",
-        "ville": "Tournai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2199118193966683",
-        "titre": "Merol • De Vooruit",
-        "lieu": "Kunstencentrum VIERNULVIER",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1319106183741534",
-        "titre": "Stacey Kent in De Roma",
-        "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-990070136910908",
-        "titre": "BLUAI in De Roma",
-        "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1054534176963867",
-        "titre": "Het Farcetheater - De Tante Van Charlie",
-        "lieu": "Dorpsstraat 31, 9052 Zwijnaarde, Belgium",
-        "ville": "Gand",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1194955249639403",
-        "titre": "Ultra Tour des Forts de Namur 2027",
-        "lieu": "Citadelle, 5000 Namur, Belgium",
-        "ville": "Namur",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1121044537582943",
-        "titre": "EnergyVision Crêtes de Spa - RUN",
-        "lieu": "CENTRE SPORTIF WARFAAZ, 4900 Spa, Belgium",
-        "ville": "Spa",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-933891742766756",
-        "titre": "4de eetfestijn M8tchb8x Racing met show",
-        "lieu": "De Kiem Roeselare",
-        "ville": "Roulers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-992135403751326",
-        "titre": "Stacey Kent @ De Spil Roeselare",
-        "lieu": "Hippoliet Spilleboutdreef 1, 8800 Roeselare, Belgium",
-        "ville": "Roulers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2181198593273156",
-        "titre": "Spelletjesnamiddag in de paasvakantie",
-        "lieu": "Weverijstraat 9, 8900 Ieper, Belgium",
-        "ville": "Ypres",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-903724422122584",
-        "titre": "Op de koffie met Garry Hagger & The Diamonds",
-        "lieu": "Lagaeplein 24, 8501 Heule, 8501 Heule, Belgium",
-        "ville": "Courtrai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2515847375615095",
-        "titre": "Bombataz • De Centrale",
-        "lieu": "De Centrale",
-        "ville": "Gand",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 2659,
-    "photo": 2332,
-    "debut": 2357,
+    "total": 2655,
+    "photo": 2598,
+    "debut": 2353,
     "fin": 902,
-    "prix": 507,
-    "reservation": 1237,
-    "adresse": 2551
+    "prix": 520,
+    "reservation": 1233,
+    "adresse": 2546
   },
-  "minutes": 18.9,
+  "minutes": 17.2,
   "durees": {
-    "Spa-Francorchamps": 5,
+    "Spa-Francorchamps": 7,
     "Manuel": 0,
-    "Pages web (IA)": 209,
-    "Agendas WordPress": 17,
+    "Pages web (IA)": 170,
+    "Agendas WordPress": 19,
     "Dépôt": 0,
-    "Propositions de l'app": 1,
+    "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 25,
-    "Doublons": 1,
-    "Pages des billetteries": 124,
-    "Lieux": 528,
-    "Photos des événements": 8,
-    "Photos des hôtels": 218
+    "Ticketmaster": 30,
+    "Doublons": 0,
+    "Pages des billetteries": 120,
+    "Lieux": 662,
+    "Photos des événements": 2,
+    "Photos des hôtels": 17
   }
 }
