@@ -2,210 +2,210 @@
  "sources": [
   {
    "source": "OpenAgenda (France)",
-   "evenements": 5401,
-   "ranges": 5380,
-   "pas_des_sorties": 4996,
-   "secondes": 15
+   "evenements": 5350,
+   "ranges": 5329,
+   "pas_des_sorties": 5234,
+   "secondes": 16
   },
   {
    "source": "Que faire à Paris",
-   "evenements": 2158,
+   "evenements": 2207,
    "pas_des_sorties": 323,
-   "secondes": 4
+   "secondes": 3
   },
   {
    "source": "DATAtourisme",
-   "evenements": 27599,
-   "ranges": 27572,
-   "pas_des_sorties": 2005,
-   "dont_sans_affiche": 16082,
-   "secondes": 90
+   "evenements": 27205,
+   "ranges": 27179,
+   "pas_des_sorties": 1977,
+   "dont_sans_affiche": 15946,
+   "secondes": 68
   },
   {
    "source": "Pays de la Loire",
-   "evenements": 2163,
-   "ranges": 2163,
-   "pas_des_sorties": 219,
-   "secondes": 4
+   "evenements": 2160,
+   "ranges": 2160,
+   "pas_des_sorties": 218,
+   "secondes": 3
   },
   {
    "source": "Facebook (relevé)",
-   "evenements": 197,
-   "ranges": 197
+   "evenements": 191,
+   "ranges": 191
   },
   {
    "source": "Ticketmaster",
-   "evenements": 3914,
-   "requetes": 490,
+   "evenements": 3877,
+   "requetes": 489,
    "villes_pas_lues": 0,
    "causes": {},
-   "secondes": 158
+   "secondes": 169
   },
   {
    "source": "Petites villes complétées jusqu'à 25 km",
-   "villes": 304,
-   "evenements": 10647
+   "villes": 306,
+   "evenements": 10695
   }
  ],
  "villes": {
   "lille": {
-   "evenements": 529,
-   "avec_photo": 435,
-   "photo_du_lieu": 145,
-   "sans_photo": 94,
+   "evenements": 507,
+   "avec_photo": 414,
+   "photo_du_lieu": 141,
+   "sans_photo": 93,
    "lieux": 1097,
    "sources": {
-    "OpenAgenda": 295,
+    "OpenAgenda": 278,
     "Que faire à Paris": 0,
-    "DATAtourisme": 91,
+    "DATAtourisme": 90,
     "Pays de la Loire": 0,
-    "Ticketmaster": 143,
+    "Ticketmaster": 139,
     "Facebook": 0
    }
   },
   "paris": {
-   "evenements": 3465,
-   "avec_photo": 3345,
-   "photo_du_lieu": 752,
-   "sans_photo": 120,
+   "evenements": 3496,
+   "avec_photo": 3378,
+   "photo_du_lieu": 759,
+   "sans_photo": 118,
    "lieux": 12748,
    "sources": {
-    "OpenAgenda": 655,
-    "Que faire à Paris": 2071,
+    "OpenAgenda": 642,
+    "Que faire à Paris": 2113,
     "DATAtourisme": 5,
     "Pays de la Loire": 0,
-    "Ticketmaster": 734,
+    "Ticketmaster": 736,
     "Facebook": 0
    }
   },
   "marseille": {
-   "evenements": 547,
-   "avec_photo": 519,
-   "photo_du_lieu": 94,
-   "sans_photo": 28,
+   "evenements": 531,
+   "avec_photo": 507,
+   "photo_du_lieu": 95,
+   "sans_photo": 24,
    "lieux": 1325,
    "sources": {
-    "OpenAgenda": 103,
+    "OpenAgenda": 102,
     "Que faire à Paris": 0,
-    "DATAtourisme": 368,
+    "DATAtourisme": 354,
     "Pays de la Loire": 0,
-    "Ticketmaster": 76,
+    "Ticketmaster": 75,
     "Facebook": 0
    }
   },
   "lyon": {
    "evenements": 268,
-   "avec_photo": 222,
-   "photo_du_lieu": 141,
-   "sans_photo": 46,
+   "avec_photo": 223,
+   "photo_du_lieu": 144,
+   "sans_photo": 45,
    "lieux": 2493,
    "sources": {
-    "OpenAgenda": 66,
+    "OpenAgenda": 65,
     "Que faire à Paris": 0,
-    "DATAtourisme": 12,
+    "DATAtourisme": 11,
     "Pays de la Loire": 0,
-    "Ticketmaster": 148,
-    "Facebook": 42
+    "Ticketmaster": 153,
+    "Facebook": 39
    }
   },
   "toulouse": {
-   "evenements": 652,
-   "avec_photo": 585,
-   "photo_du_lieu": 275,
-   "sans_photo": 67,
+   "evenements": 650,
+   "avec_photo": 579,
+   "photo_du_lieu": 274,
+   "sans_photo": 71,
    "lieux": 1182,
    "sources": {
-    "OpenAgenda": 299,
+    "OpenAgenda": 295,
     "Que faire à Paris": 0,
     "DATAtourisme": 220,
     "Pays de la Loire": 0,
-    "Ticketmaster": 133,
+    "Ticketmaster": 135,
     "Facebook": 0
    }
   },
   "nice": {
    "evenements": 100,
    "avec_photo": 60,
-   "photo_du_lieu": 39,
+   "photo_du_lieu": 38,
    "sans_photo": 40,
    "lieux": 1022,
    "sources": {
-    "OpenAgenda": 18,
+    "OpenAgenda": 19,
     "Que faire à Paris": 0,
-    "DATAtourisme": 28,
+    "DATAtourisme": 26,
     "Pays de la Loire": 0,
-    "Ticketmaster": 37,
+    "Ticketmaster": 38,
     "Facebook": 17
    }
   },
   "nantes": {
-   "evenements": 713,
-   "avec_photo": 674,
-   "photo_du_lieu": 124,
+   "evenements": 704,
+   "avec_photo": 665,
+   "photo_du_lieu": 121,
    "sans_photo": 39,
    "lieux": 910,
    "sources": {
-    "OpenAgenda": 572,
+    "OpenAgenda": 565,
     "Que faire à Paris": 0,
     "DATAtourisme": 24,
     "Pays de la Loire": 2,
-    "Ticketmaster": 115,
+    "Ticketmaster": 113,
     "Facebook": 0
    }
   },
   "montpellier": {
-   "evenements": 399,
-   "avec_photo": 79,
-   "photo_du_lieu": 50,
-   "sans_photo": 320,
+   "evenements": 412,
+   "avec_photo": 80,
+   "photo_du_lieu": 51,
+   "sans_photo": 332,
    "lieux": 903,
    "sources": {
     "OpenAgenda": 22,
     "Que faire à Paris": 0,
-    "DATAtourisme": 324,
+    "DATAtourisme": 337,
     "Pays de la Loire": 0,
     "Ticketmaster": 53,
     "Facebook": 0
    }
   },
   "strasbourg": {
-   "evenements": 173,
-   "avec_photo": 106,
+   "evenements": 188,
+   "avec_photo": 107,
    "photo_du_lieu": 30,
-   "sans_photo": 67,
+   "sans_photo": 81,
    "lieux": 938,
    "sources": {
     "OpenAgenda": 39,
     "Que faire à Paris": 0,
-    "DATAtourisme": 71,
+    "DATAtourisme": 87,
     "Pays de la Loire": 0,
-    "Ticketmaster": 63,
+    "Ticketmaster": 62,
     "Facebook": 0
    }
   },
   "bordeaux": {
-   "evenements": 556,
-   "avec_photo": 542,
-   "photo_du_lieu": 168,
+   "evenements": 547,
+   "avec_photo": 533,
+   "photo_du_lieu": 163,
    "sans_photo": 14,
    "lieux": 1255,
    "sources": {
-    "OpenAgenda": 386,
+    "OpenAgenda": 383,
     "Que faire à Paris": 0,
-    "DATAtourisme": 31,
+    "DATAtourisme": 29,
     "Pays de la Loire": 0,
-    "Ticketmaster": 139,
+    "Ticketmaster": 135,
     "Facebook": 0
    }
   },
   "rennes": {
-   "evenements": 330,
-   "avec_photo": 292,
-   "photo_du_lieu": 99,
+   "evenements": 326,
+   "avec_photo": 288,
+   "photo_du_lieu": 97,
    "sans_photo": 38,
    "lieux": 636,
    "sources": {
-    "OpenAgenda": 253,
+    "OpenAgenda": 249,
     "Que faire à Paris": 0,
     "DATAtourisme": 8,
     "Pays de la Loire": 0,
@@ -214,103 +214,103 @@
    }
   },
   "toulon": {
-   "evenements": 100,
-   "avec_photo": 67,
-   "photo_du_lieu": 57,
-   "sans_photo": 33,
+   "evenements": 99,
+   "avec_photo": 64,
+   "photo_du_lieu": 55,
+   "sans_photo": 35,
    "lieux": 318,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 12,
+    "DATAtourisme": 13,
     "Pays de la Loire": 0,
-    "Ticketmaster": 76,
+    "Ticketmaster": 74,
     "Facebook": 11
    }
   },
   "reims": {
-   "evenements": 146,
-   "avec_photo": 112,
-   "photo_du_lieu": 90,
-   "sans_photo": 34,
+   "evenements": 143,
+   "avec_photo": 113,
+   "photo_du_lieu": 91,
+   "sans_photo": 30,
    "lieux": 343,
    "sources": {
     "OpenAgenda": 13,
     "Que faire à Paris": 0,
-    "DATAtourisme": 105,
+    "DATAtourisme": 103,
     "Pays de la Loire": 0,
-    "Ticketmaster": 28,
+    "Ticketmaster": 27,
     "Facebook": 0
    }
   },
   "saint-etienne": {
    "evenements": 94,
    "avec_photo": 51,
-   "photo_du_lieu": 33,
+   "photo_du_lieu": 34,
    "sans_photo": 43,
    "lieux": 368,
    "sources": {
     "OpenAgenda": 16,
     "Que faire à Paris": 0,
-    "DATAtourisme": 19,
+    "DATAtourisme": 20,
     "Pays de la Loire": 0,
     "Ticketmaster": 45,
-    "Facebook": 14
+    "Facebook": 13
    }
   },
   "le-havre": {
-   "evenements": 270,
-   "avec_photo": 198,
-   "photo_du_lieu": 159,
-   "sans_photo": 72,
+   "evenements": 266,
+   "avec_photo": 195,
+   "photo_du_lieu": 157,
+   "sans_photo": 71,
    "lieux": 333,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 257,
+    "DATAtourisme": 254,
     "Pays de la Loire": 0,
-    "Ticketmaster": 11,
+    "Ticketmaster": 10,
     "Facebook": 0
    }
   },
   "dijon": {
-   "evenements": 121,
+   "evenements": 120,
    "avec_photo": 66,
    "photo_du_lieu": 42,
-   "sans_photo": 55,
+   "sans_photo": 54,
    "lieux": 498,
    "sources": {
     "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 66,
+    "DATAtourisme": 65,
     "Pays de la Loire": 0,
     "Ticketmaster": 45,
     "Facebook": 0
    }
   },
   "angers": {
-   "evenements": 105,
+   "evenements": 104,
    "avec_photo": 27,
    "photo_du_lieu": 17,
-   "sans_photo": 78,
+   "sans_photo": 77,
    "lieux": 437,
    "sources": {
     "OpenAgenda": 8,
     "Que faire à Paris": 0,
-    "DATAtourisme": 71,
+    "DATAtourisme": 70,
     "Pays de la Loire": 6,
     "Ticketmaster": 20,
     "Facebook": 0
    }
   },
   "grenoble": {
-   "evenements": 70,
-   "avec_photo": 52,
+   "evenements": 68,
+   "avec_photo": 50,
    "photo_du_lieu": 27,
    "sans_photo": 18,
    "lieux": 785,
    "sources": {
-    "OpenAgenda": 18,
+    "OpenAgenda": 16,
     "Que faire à Paris": 0,
     "DATAtourisme": 1,
     "Pays de la Loire": 0,
@@ -319,90 +319,90 @@
    }
   },
   "nimes": {
-   "evenements": 38,
-   "avec_photo": 21,
+   "evenements": 37,
+   "avec_photo": 20,
    "photo_du_lieu": 11,
    "sans_photo": 17,
    "lieux": 307,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 22,
+    "DATAtourisme": 21,
     "Pays de la Loire": 0,
     "Ticketmaster": 5,
     "Facebook": 10
    }
   },
   "aix-en-provence": {
-   "evenements": 245,
-   "avec_photo": 227,
+   "evenements": 240,
+   "avec_photo": 224,
    "photo_du_lieu": 34,
-   "sans_photo": 18,
+   "sans_photo": 16,
    "lieux": 410,
    "sources": {
     "OpenAgenda": 8,
     "Que faire à Paris": 0,
-    "DATAtourisme": 200,
+    "DATAtourisme": 196,
     "Pays de la Loire": 0,
-    "Ticketmaster": 37,
+    "Ticketmaster": 36,
     "Facebook": 0
    }
   },
   "clermont-ferrand": {
-   "evenements": 101,
-   "avec_photo": 87,
-   "photo_du_lieu": 58,
-   "sans_photo": 14,
+   "evenements": 98,
+   "avec_photo": 86,
+   "photo_du_lieu": 57,
+   "sans_photo": 12,
    "lieux": 426,
    "sources": {
-    "OpenAgenda": 15,
+    "OpenAgenda": 16,
     "Que faire à Paris": 0,
-    "DATAtourisme": 25,
+    "DATAtourisme": 23,
     "Pays de la Loire": 0,
-    "Ticketmaster": 61,
+    "Ticketmaster": 59,
     "Facebook": 0
    }
   },
   "le-mans": {
-   "evenements": 350,
-   "avec_photo": 196,
-   "photo_du_lieu": 177,
-   "sans_photo": 154,
+   "evenements": 351,
+   "avec_photo": 193,
+   "photo_du_lieu": 174,
+   "sans_photo": 158,
    "lieux": 254,
    "sources": {
     "OpenAgenda": 15,
     "Que faire à Paris": 0,
-    "DATAtourisme": 239,
-    "Pays de la Loire": 73,
+    "DATAtourisme": 241,
+    "Pays de la Loire": 72,
     "Ticketmaster": 23,
     "Facebook": 0
    }
   },
   "brest": {
-   "evenements": 231,
-   "avec_photo": 172,
-   "photo_du_lieu": 113,
-   "sans_photo": 59,
+   "evenements": 219,
+   "avec_photo": 165,
+   "photo_du_lieu": 107,
+   "sans_photo": 54,
    "lieux": 375,
    "sources": {
     "OpenAgenda": 55,
     "Que faire à Paris": 0,
-    "DATAtourisme": 145,
+    "DATAtourisme": 136,
     "Pays de la Loire": 0,
-    "Ticketmaster": 31,
+    "Ticketmaster": 28,
     "Facebook": 0
    }
   },
   "tours": {
-   "evenements": 134,
-   "avec_photo": 96,
+   "evenements": 130,
+   "avec_photo": 93,
    "photo_du_lieu": 21,
-   "sans_photo": 38,
+   "sans_photo": 37,
    "lieux": 498,
    "sources": {
     "OpenAgenda": 13,
     "Que faire à Paris": 0,
-    "DATAtourisme": 73,
+    "DATAtourisme": 69,
     "Pays de la Loire": 0,
     "Ticketmaster": 48,
     "Facebook": 0
@@ -424,58 +424,58 @@
    }
   },
   "annecy": {
-   "evenements": 46,
+   "evenements": 47,
    "avec_photo": 30,
    "photo_du_lieu": 14,
-   "sans_photo": 16,
+   "sans_photo": 17,
    "lieux": 432,
    "sources": {
     "OpenAgenda": 15,
     "Que faire à Paris": 0,
     "DATAtourisme": 5,
     "Pays de la Loire": 0,
-    "Ticketmaster": 26,
+    "Ticketmaster": 27,
     "Facebook": 0
    }
   },
   "limoges": {
-   "evenements": 215,
-   "avec_photo": 201,
-   "photo_du_lieu": 38,
+   "evenements": 210,
+   "avec_photo": 196,
+   "photo_du_lieu": 37,
    "sans_photo": 14,
    "lieux": 328,
    "sources": {
-    "OpenAgenda": 10,
+    "OpenAgenda": 8,
     "Que faire à Paris": 0,
-    "DATAtourisme": 195,
+    "DATAtourisme": 192,
     "Pays de la Loire": 0,
     "Ticketmaster": 10,
     "Facebook": 0
    }
   },
   "metz": {
-   "evenements": 256,
-   "avec_photo": 217,
-   "photo_du_lieu": 145,
-   "sans_photo": 39,
+   "evenements": 269,
+   "avec_photo": 227,
+   "photo_du_lieu": 152,
+   "sans_photo": 42,
    "lieux": 410,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 234,
+    "DATAtourisme": 247,
     "Pays de la Loire": 0,
     "Ticketmaster": 20,
     "Facebook": 0
    }
   },
   "perpignan": {
-   "evenements": 250,
-   "avec_photo": 179,
-   "photo_du_lieu": 40,
-   "sans_photo": 71,
+   "evenements": 249,
+   "avec_photo": 182,
+   "photo_du_lieu": 37,
+   "sans_photo": 67,
    "lieux": 318,
    "sources": {
-    "OpenAgenda": 11,
+    "OpenAgenda": 10,
     "Que faire à Paris": 0,
     "DATAtourisme": 217,
     "Pays de la Loire": 0,
@@ -484,8 +484,8 @@
    }
   },
   "besancon": {
-   "evenements": 129,
-   "avec_photo": 92,
+   "evenements": 128,
+   "avec_photo": 91,
    "photo_du_lieu": 68,
    "sans_photo": 37,
    "lieux": 248,
@@ -494,33 +494,33 @@
     "Que faire à Paris": 0,
     "DATAtourisme": 86,
     "Pays de la Loire": 0,
-    "Ticketmaster": 38,
+    "Ticketmaster": 37,
     "Facebook": 0
    }
   },
   "rouen": {
-   "evenements": 278,
-   "avec_photo": 169,
-   "photo_du_lieu": 96,
-   "sans_photo": 109,
+   "evenements": 276,
+   "avec_photo": 168,
+   "photo_du_lieu": 95,
+   "sans_photo": 108,
    "lieux": 556,
    "sources": {
     "OpenAgenda": 106,
     "Que faire à Paris": 0,
-    "DATAtourisme": 102,
+    "DATAtourisme": 101,
     "Pays de la Loire": 0,
-    "Ticketmaster": 70,
+    "Ticketmaster": 69,
     "Facebook": 0
    }
   },
   "orleans": {
-   "evenements": 99,
-   "avec_photo": 81,
+   "evenements": 105,
+   "avec_photo": 87,
    "photo_du_lieu": 12,
    "sans_photo": 18,
    "lieux": 327,
    "sources": {
-    "OpenAgenda": 64,
+    "OpenAgenda": 70,
     "Que faire à Paris": 0,
     "DATAtourisme": 16,
     "Pays de la Loire": 0,
@@ -529,90 +529,90 @@
    }
   },
   "caen": {
-   "evenements": 279,
-   "avec_photo": 184,
-   "photo_du_lieu": 101,
-   "sans_photo": 95,
+   "evenements": 274,
+   "avec_photo": 180,
+   "photo_du_lieu": 98,
+   "sans_photo": 94,
    "lieux": 459,
    "sources": {
-    "OpenAgenda": 39,
+    "OpenAgenda": 40,
     "Que faire à Paris": 0,
-    "DATAtourisme": 209,
+    "DATAtourisme": 203,
     "Pays de la Loire": 0,
     "Ticketmaster": 31,
     "Facebook": 0
    }
   },
   "mulhouse": {
-   "evenements": 160,
-   "avec_photo": 77,
-   "photo_du_lieu": 22,
-   "sans_photo": 83,
+   "evenements": 154,
+   "avec_photo": 73,
+   "photo_du_lieu": 20,
+   "sans_photo": 81,
    "lieux": 213,
    "sources": {
-    "OpenAgenda": 5,
+    "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 128,
+    "DATAtourisme": 125,
     "Pays de la Loire": 0,
-    "Ticketmaster": 27,
+    "Ticketmaster": 25,
     "Facebook": 0
    }
   },
   "nancy": {
-   "evenements": 149,
-   "avec_photo": 96,
-   "photo_du_lieu": 76,
-   "sans_photo": 53,
+   "evenements": 141,
+   "avec_photo": 91,
+   "photo_du_lieu": 71,
+   "sans_photo": 50,
    "lieux": 472,
    "sources": {
     "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 97,
+    "DATAtourisme": 90,
     "Pays de la Loire": 0,
-    "Ticketmaster": 42,
+    "Ticketmaster": 41,
     "Facebook": 0
    }
   },
   "avignon": {
-   "evenements": 111,
-   "avec_photo": 89,
-   "photo_du_lieu": 43,
+   "evenements": 116,
+   "avec_photo": 94,
+   "photo_du_lieu": 41,
    "sans_photo": 22,
    "lieux": 409,
    "sources": {
-    "OpenAgenda": 27,
+    "OpenAgenda": 24,
     "Que faire à Paris": 0,
-    "DATAtourisme": 46,
+    "DATAtourisme": 55,
     "Pays de la Loire": 0,
-    "Ticketmaster": 38,
+    "Ticketmaster": 37,
     "Facebook": 0
    }
   },
   "poitiers": {
-   "evenements": 70,
-   "avec_photo": 60,
-   "photo_du_lieu": 11,
-   "sans_photo": 10,
+   "evenements": 65,
+   "avec_photo": 56,
+   "photo_du_lieu": 10,
+   "sans_photo": 9,
    "lieux": 197,
    "sources": {
     "OpenAgenda": 8,
     "Que faire à Paris": 0,
-    "DATAtourisme": 43,
+    "DATAtourisme": 39,
     "Pays de la Loire": 0,
-    "Ticketmaster": 19,
+    "Ticketmaster": 18,
     "Facebook": 0
    }
   },
   "dunkerque": {
-   "evenements": 23,
+   "evenements": 24,
    "avec_photo": 19,
    "photo_du_lieu": 3,
-   "sans_photo": 4,
+   "sans_photo": 5,
    "lieux": 246,
    "sources": {
     "OpenAgenda": 14,
     "Que faire à Paris": 0,
-    "DATAtourisme": 6,
+    "DATAtourisme": 7,
     "Pays de la Loire": 0,
     "Ticketmaster": 3,
     "Facebook": 0
@@ -620,74 +620,74 @@
   },
   "versailles": {
    "evenements": 628,
-   "avec_photo": 591,
-   "photo_du_lieu": 128,
-   "sans_photo": 37,
+   "avec_photo": 594,
+   "photo_du_lieu": 129,
+   "sans_photo": 34,
    "lieux": 512,
    "sources": {
     "OpenAgenda": 192,
-    "Que faire à Paris": 307,
+    "Que faire à Paris": 311,
     "DATAtourisme": 6,
     "Pays de la Loire": 0,
-    "Ticketmaster": 123,
+    "Ticketmaster": 119,
     "Facebook": 0
    }
   },
   "beziers": {
-   "evenements": 284,
+   "evenements": 277,
    "avec_photo": 29,
    "photo_du_lieu": 22,
-   "sans_photo": 255,
+   "sans_photo": 248,
    "lieux": 145,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 264,
+    "DATAtourisme": 257,
     "Pays de la Loire": 0,
     "Ticketmaster": 17,
     "Facebook": 0
    }
   },
   "pau": {
-   "evenements": 367,
-   "avec_photo": 301,
-   "photo_du_lieu": 57,
-   "sans_photo": 66,
+   "evenements": 349,
+   "avec_photo": 286,
+   "photo_du_lieu": 54,
+   "sans_photo": 63,
    "lieux": 261,
    "sources": {
-    "OpenAgenda": 11,
+    "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 331,
+    "DATAtourisme": 315,
+    "Pays de la Loire": 0,
+    "Ticketmaster": 24,
+    "Facebook": 0
+   }
+  },
+  "la-rochelle": {
+   "evenements": 145,
+   "avec_photo": 96,
+   "photo_du_lieu": 87,
+   "sans_photo": 49,
+   "lieux": 375,
+   "sources": {
+    "OpenAgenda": 6,
+    "Que faire à Paris": 0,
+    "DATAtourisme": 114,
     "Pays de la Loire": 0,
     "Ticketmaster": 25,
     "Facebook": 0
    }
   },
-  "la-rochelle": {
-   "evenements": 154,
-   "avec_photo": 103,
-   "photo_du_lieu": 94,
-   "sans_photo": 51,
-   "lieux": 375,
-   "sources": {
-    "OpenAgenda": 6,
-    "Que faire à Paris": 0,
-    "DATAtourisme": 122,
-    "Pays de la Loire": 0,
-    "Ticketmaster": 26,
-    "Facebook": 0
-   }
-  },
   "cherbourg-en-cotentin": {
-   "evenements": 72,
-   "avec_photo": 58,
+   "evenements": 68,
+   "avec_photo": 55,
    "photo_du_lieu": 3,
-   "sans_photo": 14,
+   "sans_photo": 13,
    "lieux": 153,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 70,
+    "DATAtourisme": 66,
     "Pays de la Loire": 0,
     "Ticketmaster": 2,
     "Facebook": 0
@@ -696,16 +696,16 @@
   "antibes": {
    "evenements": 100,
    "avec_photo": 62,
-   "photo_du_lieu": 43,
+   "photo_du_lieu": 41,
    "sans_photo": 38,
    "lieux": 354,
    "sources": {
-    "OpenAgenda": 14,
+    "OpenAgenda": 16,
     "Que faire à Paris": 0,
-    "DATAtourisme": 27,
+    "DATAtourisme": 24,
     "Pays de la Loire": 0,
     "Ticketmaster": 46,
-    "Facebook": 13
+    "Facebook": 14
    }
   },
   "ajaccio": {
@@ -724,88 +724,88 @@
    }
   },
   "saint-nazaire": {
-   "evenements": 190,
-   "avec_photo": 90,
-   "photo_du_lieu": 84,
-   "sans_photo": 100,
+   "evenements": 184,
+   "avec_photo": 88,
+   "photo_du_lieu": 83,
+   "sans_photo": 96,
    "lieux": 168,
    "sources": {
-    "OpenAgenda": 4,
+    "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 152,
-    "Pays de la Loire": 23,
+    "DATAtourisme": 153,
+    "Pays de la Loire": 17,
     "Ticketmaster": 11,
     "Facebook": 0
    }
   },
   "noisy-le-grand": {
-   "evenements": 1776,
-   "avec_photo": 1724,
-   "photo_du_lieu": 358,
-   "sans_photo": 52,
+   "evenements": 1802,
+   "avec_photo": 1752,
+   "photo_du_lieu": 363,
+   "sans_photo": 50,
    "lieux": 445,
    "sources": {
-    "OpenAgenda": 359,
-    "Que faire à Paris": 1105,
+    "OpenAgenda": 351,
+    "Que faire à Paris": 1138,
     "DATAtourisme": 1,
     "Pays de la Loire": 0,
-    "Ticketmaster": 311,
+    "Ticketmaster": 312,
     "Facebook": 0
    }
   },
   "cergy": {
    "evenements": 98,
-   "avec_photo": 93,
-   "photo_du_lieu": 18,
-   "sans_photo": 5,
+   "avec_photo": 94,
+   "photo_du_lieu": 17,
+   "sans_photo": 4,
    "lieux": 118,
    "sources": {
-    "OpenAgenda": 61,
+    "OpenAgenda": 62,
     "Que faire à Paris": 7,
     "DATAtourisme": 13,
     "Pays de la Loire": 0,
-    "Ticketmaster": 17,
+    "Ticketmaster": 16,
     "Facebook": 0
    }
   },
   "calais": {
-   "evenements": 37,
+   "evenements": 44,
    "avec_photo": 19,
    "photo_du_lieu": 14,
-   "sans_photo": 18,
+   "sans_photo": 25,
    "lieux": 92,
    "sources": {
     "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 7,
+    "DATAtourisme": 14,
     "Pays de la Loire": 0,
     "Ticketmaster": 11,
     "Facebook": 15
    }
   },
   "colmar": {
-   "evenements": 254,
-   "avec_photo": 89,
+   "evenements": 248,
+   "avec_photo": 87,
    "photo_du_lieu": 0,
-   "sans_photo": 165,
+   "sans_photo": 161,
    "lieux": 201,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 242,
+    "DATAtourisme": 237,
     "Pays de la Loire": 0,
-    "Ticketmaster": 9,
+    "Ticketmaster": 8,
     "Facebook": 0
    }
   },
   "evry-courcouronnes": {
-   "evenements": 94,
-   "avec_photo": 80,
+   "evenements": 95,
+   "avec_photo": 81,
    "photo_du_lieu": 18,
    "sans_photo": 14,
    "lieux": 160,
    "sources": {
-    "OpenAgenda": 55,
+    "OpenAgenda": 56,
     "Que faire à Paris": 2,
     "DATAtourisme": 4,
     "Pays de la Loire": 0,
@@ -814,15 +814,15 @@
    }
   },
   "valence": {
-   "evenements": 184,
-   "avec_photo": 130,
-   "photo_du_lieu": 114,
+   "evenements": 177,
+   "avec_photo": 123,
+   "photo_du_lieu": 107,
    "sans_photo": 54,
    "lieux": 192,
    "sources": {
     "OpenAgenda": 15,
     "Que faire à Paris": 0,
-    "DATAtourisme": 152,
+    "DATAtourisme": 145,
     "Pays de la Loire": 0,
     "Ticketmaster": 17,
     "Facebook": 0
@@ -830,9 +830,9 @@
   },
   "quimper": {
    "evenements": 98,
-   "avec_photo": 41,
-   "photo_du_lieu": 34,
-   "sans_photo": 57,
+   "avec_photo": 42,
+   "photo_du_lieu": 35,
+   "sans_photo": 56,
    "lieux": 215,
    "sources": {
     "OpenAgenda": 9,
@@ -844,47 +844,47 @@
    }
   },
   "bourges": {
-   "evenements": 67,
-   "avec_photo": 45,
+   "evenements": 64,
+   "avec_photo": 42,
    "photo_du_lieu": 9,
    "sans_photo": 22,
    "lieux": 150,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 54,
+    "DATAtourisme": 51,
     "Pays de la Loire": 0,
     "Ticketmaster": 12,
     "Facebook": 0
    }
   },
   "montauban": {
-   "evenements": 35,
+   "evenements": 36,
    "avec_photo": 29,
    "photo_du_lieu": 22,
-   "sans_photo": 6,
+   "sans_photo": 7,
    "lieux": 105,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 18,
+    "DATAtourisme": 19,
     "Pays de la Loire": 0,
     "Ticketmaster": 14,
     "Facebook": 0
    }
   },
   "troyes": {
-   "evenements": 189,
-   "avec_photo": 185,
-   "photo_du_lieu": 12,
-   "sans_photo": 4,
+   "evenements": 180,
+   "avec_photo": 179,
+   "photo_du_lieu": 15,
+   "sans_photo": 1,
    "lieux": 174,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 176,
+    "DATAtourisme": 168,
     "Pays de la Loire": 0,
-    "Ticketmaster": 13,
+    "Ticketmaster": 12,
     "Facebook": 0
    }
   },
@@ -904,24 +904,24 @@
    }
   },
   "niort": {
-   "evenements": 98,
-   "avec_photo": 81,
+   "evenements": 97,
+   "avec_photo": 80,
    "photo_du_lieu": 3,
    "sans_photo": 17,
    "lieux": 121,
    "sources": {
     "OpenAgenda": 7,
     "Que faire à Paris": 0,
-    "DATAtourisme": 79,
+    "DATAtourisme": 78,
     "Pays de la Loire": 0,
     "Ticketmaster": 12,
     "Facebook": 0
    }
   },
   "frejus": {
-   "evenements": 46,
-   "avec_photo": 37,
-   "photo_du_lieu": 25,
+   "evenements": 45,
+   "avec_photo": 36,
+   "photo_du_lieu": 24,
    "sans_photo": 9,
    "lieux": 164,
    "sources": {
@@ -929,30 +929,30 @@
     "Que faire à Paris": 0,
     "DATAtourisme": 2,
     "Pays de la Loire": 0,
-    "Ticketmaster": 20,
+    "Ticketmaster": 19,
     "Facebook": 0
    }
   },
   "sarcelles": {
-   "evenements": 1511,
-   "avec_photo": 1441,
-   "photo_du_lieu": 463,
-   "sans_photo": 70,
+   "evenements": 1515,
+   "avec_photo": 1446,
+   "photo_du_lieu": 468,
+   "sans_photo": 69,
    "lieux": 286,
    "sources": {
-    "OpenAgenda": 294,
-    "Que faire à Paris": 703,
+    "OpenAgenda": 283,
+    "Que faire à Paris": 712,
     "DATAtourisme": 2,
     "Pays de la Loire": 0,
-    "Ticketmaster": 512,
+    "Ticketmaster": 518,
     "Facebook": 0
    }
   },
   "lorient": {
    "evenements": 98,
-   "avec_photo": 67,
-   "photo_du_lieu": 61,
-   "sans_photo": 31,
+   "avec_photo": 66,
+   "photo_du_lieu": 60,
+   "sans_photo": 32,
    "lieux": 208,
    "sources": {
     "OpenAgenda": 5,
@@ -965,9 +965,9 @@
   },
   "narbonne": {
    "evenements": 99,
-   "avec_photo": 65,
+   "avec_photo": 64,
    "photo_du_lieu": 14,
-   "sans_photo": 34,
+   "sans_photo": 35,
    "lieux": 113,
    "sources": {
     "OpenAgenda": 1,
@@ -979,24 +979,24 @@
    }
   },
   "meaux": {
-   "evenements": 41,
-   "avec_photo": 24,
+   "evenements": 39,
+   "avec_photo": 23,
    "photo_du_lieu": 12,
-   "sans_photo": 17,
+   "sans_photo": 16,
    "lieux": 81,
    "sources": {
-    "OpenAgenda": 11,
+    "OpenAgenda": 10,
     "Que faire à Paris": 2,
-    "DATAtourisme": 8,
+    "DATAtourisme": 7,
     "Pays de la Loire": 0,
     "Ticketmaster": 19,
     "Facebook": 1
    }
   },
   "hyeres": {
-   "evenements": 83,
-   "avec_photo": 63,
-   "photo_du_lieu": 53,
+   "evenements": 80,
+   "avec_photo": 60,
+   "photo_du_lieu": 51,
    "sans_photo": 20,
    "lieux": 132,
    "sources": {
@@ -1004,18 +1004,18 @@
     "Que faire à Paris": 0,
     "DATAtourisme": 10,
     "Pays de la Loire": 0,
-    "Ticketmaster": 60,
-    "Facebook": 12
+    "Ticketmaster": 58,
+    "Facebook": 11
    }
   },
   "vannes": {
-   "evenements": 98,
-   "avec_photo": 45,
+   "evenements": 99,
+   "avec_photo": 46,
    "photo_du_lieu": 22,
    "sans_photo": 53,
    "lieux": 228,
    "sources": {
-    "OpenAgenda": 23,
+    "OpenAgenda": 24,
     "Que faire à Paris": 0,
     "DATAtourisme": 70,
     "Pays de la Loire": 0,
@@ -1039,15 +1039,15 @@
    }
   },
   "la-roche-sur-yon": {
-   "evenements": 95,
-   "avec_photo": 41,
-   "photo_du_lieu": 37,
-   "sans_photo": 54,
+   "evenements": 90,
+   "avec_photo": 38,
+   "photo_du_lieu": 34,
+   "sans_photo": 52,
    "lieux": 122,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 79,
+    "DATAtourisme": 74,
     "Pays de la Loire": 0,
     "Ticketmaster": 14,
     "Facebook": 0
@@ -1055,9 +1055,9 @@
   },
   "cholet": {
    "evenements": 99,
-   "avec_photo": 33,
-   "photo_du_lieu": 27,
-   "sans_photo": 66,
+   "avec_photo": 32,
+   "photo_du_lieu": 26,
+   "sans_photo": 67,
    "lieux": 60,
    "sources": {
     "OpenAgenda": 0,
@@ -1069,30 +1069,30 @@
    }
   },
   "bayonne": {
-   "evenements": 380,
-   "avec_photo": 370,
-   "photo_du_lieu": 51,
-   "sans_photo": 10,
+   "evenements": 370,
+   "avec_photo": 362,
+   "photo_du_lieu": 48,
+   "sans_photo": 8,
    "lieux": 316,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 346,
+    "DATAtourisme": 337,
     "Pays de la Loire": 0,
-    "Ticketmaster": 31,
+    "Ticketmaster": 30,
     "Facebook": 0
    }
   },
   "saint-quentin": {
    "evenements": 31,
-   "avec_photo": 9,
+   "avec_photo": 10,
    "photo_du_lieu": 4,
-   "sans_photo": 22,
+   "sans_photo": 21,
    "lieux": 100,
    "sources": {
-    "OpenAgenda": 5,
+    "OpenAgenda": 6,
     "Que faire à Paris": 0,
-    "DATAtourisme": 19,
+    "DATAtourisme": 18,
     "Pays de la Loire": 0,
     "Ticketmaster": 7,
     "Facebook": 0
@@ -1129,105 +1129,105 @@
    }
   },
   "grasse": {
-   "evenements": 84,
-   "avec_photo": 53,
-   "photo_du_lieu": 31,
+   "evenements": 81,
+   "avec_photo": 50,
+   "photo_du_lieu": 28,
    "sans_photo": 31,
    "lieux": 88,
    "sources": {
     "OpenAgenda": 17,
     "Que faire à Paris": 0,
-    "DATAtourisme": 25,
+    "DATAtourisme": 22,
     "Pays de la Loire": 0,
     "Ticketmaster": 41,
     "Facebook": 1
    }
   },
   "les-sables-d-olonne": {
-   "evenements": 85,
-   "avec_photo": 37,
-   "photo_du_lieu": 33,
-   "sans_photo": 48,
+   "evenements": 81,
+   "avec_photo": 34,
+   "photo_du_lieu": 30,
+   "sans_photo": 47,
    "lieux": 171,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 79,
+    "DATAtourisme": 75,
     "Pays de la Loire": 0,
     "Ticketmaster": 3,
     "Facebook": 0
    }
   },
   "laval": {
-   "evenements": 94,
+   "evenements": 90,
    "avec_photo": 20,
    "photo_du_lieu": 20,
-   "sans_photo": 74,
+   "sans_photo": 70,
    "lieux": 137,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 68,
-    "Pays de la Loire": 21,
+    "DATAtourisme": 69,
+    "Pays de la Loire": 16,
     "Ticketmaster": 5,
     "Facebook": 0
    }
   },
   "evreux": {
-   "evenements": 50,
+   "evenements": 49,
    "avec_photo": 34,
    "photo_du_lieu": 26,
-   "sans_photo": 16,
+   "sans_photo": 15,
    "lieux": 76,
    "sources": {
     "OpenAgenda": 7,
     "Que faire à Paris": 0,
-    "DATAtourisme": 39,
+    "DATAtourisme": 38,
     "Pays de la Loire": 0,
     "Ticketmaster": 4,
     "Facebook": 0
    }
   },
   "martigues": {
-   "evenements": 184,
-   "avec_photo": 164,
-   "photo_du_lieu": 16,
-   "sans_photo": 20,
+   "evenements": 178,
+   "avec_photo": 162,
+   "photo_du_lieu": 18,
+   "sans_photo": 16,
    "lieux": 87,
    "sources": {
-    "OpenAgenda": 11,
+    "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 161,
+    "DATAtourisme": 156,
     "Pays de la Loire": 0,
     "Ticketmaster": 12,
     "Facebook": 0
    }
   },
   "aubagne": {
-   "evenements": 327,
-   "avec_photo": 311,
-   "photo_du_lieu": 63,
-   "sans_photo": 16,
+   "evenements": 325,
+   "avec_photo": 312,
+   "photo_du_lieu": 65,
+   "sans_photo": 13,
    "lieux": 153,
    "sources": {
     "OpenAgenda": 36,
     "Que faire à Paris": 0,
-    "DATAtourisme": 242,
+    "DATAtourisme": 240,
     "Pays de la Loire": 0,
     "Ticketmaster": 49,
     "Facebook": 0
    }
   },
   "saint-malo": {
-   "evenements": 197,
-   "avec_photo": 82,
-   "photo_du_lieu": 83,
-   "sans_photo": 115,
+   "evenements": 192,
+   "avec_photo": 79,
+   "photo_du_lieu": 80,
+   "sans_photo": 113,
    "lieux": 306,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 192,
+    "DATAtourisme": 187,
     "Pays de la Loire": 0,
     "Ticketmaster": 5,
     "Facebook": 0
@@ -1249,15 +1249,15 @@
    }
   },
   "brive-la-gaillarde": {
-   "evenements": 154,
-   "avec_photo": 77,
+   "evenements": 144,
+   "avec_photo": 71,
    "photo_du_lieu": 2,
-   "sans_photo": 77,
+   "sans_photo": 73,
    "lieux": 89,
    "sources": {
     "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 149,
+    "DATAtourisme": 139,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -1279,17 +1279,17 @@
    }
   },
   "ales": {
-   "evenements": 80,
-   "avec_photo": 67,
-   "photo_du_lieu": 30,
-   "sans_photo": 13,
+   "evenements": 82,
+   "avec_photo": 70,
+   "photo_du_lieu": 31,
+   "sans_photo": 12,
    "lieux": 120,
    "sources": {
-    "OpenAgenda": 46,
+    "OpenAgenda": 45,
     "Que faire à Paris": 0,
-    "DATAtourisme": 21,
+    "DATAtourisme": 23,
     "Pays de la Loire": 0,
-    "Ticketmaster": 13,
+    "Ticketmaster": 14,
     "Facebook": 0
    }
   },
@@ -1325,44 +1325,44 @@
   },
   "belfort": {
    "evenements": 100,
-   "avec_photo": 53,
-   "photo_du_lieu": 48,
-   "sans_photo": 47,
+   "avec_photo": 54,
+   "photo_du_lieu": 49,
+   "sans_photo": 46,
    "lieux": 152,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 79,
+    "DATAtourisme": 78,
     "Pays de la Loire": 0,
-    "Ticketmaster": 19,
+    "Ticketmaster": 20,
     "Facebook": 0
    }
   },
   "charleville-mezieres": {
-   "evenements": 79,
-   "avec_photo": 41,
-   "photo_du_lieu": 31,
-   "sans_photo": 38,
+   "evenements": 77,
+   "avec_photo": 40,
+   "photo_du_lieu": 30,
+   "sans_photo": 37,
    "lieux": 107,
    "sources": {
     "OpenAgenda": 14,
     "Que faire à Paris": 0,
-    "DATAtourisme": 65,
+    "DATAtourisme": 63,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "sete": {
-   "evenements": 128,
+   "evenements": 132,
    "avec_photo": 4,
    "photo_du_lieu": 3,
-   "sans_photo": 124,
+   "sans_photo": 128,
    "lieux": 197,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 126,
+    "DATAtourisme": 130,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -1370,9 +1370,9 @@
   },
   "chalon-sur-saone": {
    "evenements": 100,
-   "avec_photo": 66,
-   "photo_du_lieu": 50,
-   "sans_photo": 34,
+   "avec_photo": 63,
+   "photo_du_lieu": 47,
+   "sans_photo": 37,
    "lieux": 177,
    "sources": {
     "OpenAgenda": 8,
@@ -1385,9 +1385,9 @@
   },
   "tarbes": {
    "evenements": 99,
-   "avec_photo": 17,
-   "photo_du_lieu": 10,
-   "sans_photo": 82,
+   "avec_photo": 18,
+   "photo_du_lieu": 11,
+   "sans_photo": 81,
    "lieux": 115,
    "sources": {
     "OpenAgenda": 1,
@@ -1399,30 +1399,30 @@
    }
   },
   "saint-brieuc": {
-   "evenements": 118,
+   "evenements": 117,
    "avec_photo": 69,
-   "photo_du_lieu": 65,
-   "sans_photo": 49,
+   "photo_du_lieu": 64,
+   "sans_photo": 48,
    "lieux": 148,
    "sources": {
-    "OpenAgenda": 2,
+    "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 108,
+    "DATAtourisme": 106,
     "Pays de la Loire": 0,
     "Ticketmaster": 8,
     "Facebook": 0
    }
   },
   "istres": {
-   "evenements": 153,
-   "avec_photo": 136,
-   "photo_du_lieu": 13,
+   "evenements": 150,
+   "avec_photo": 133,
+   "photo_du_lieu": 11,
    "sans_photo": 17,
    "lieux": 39,
    "sources": {
-    "OpenAgenda": 11,
+    "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 128,
+    "DATAtourisme": 126,
     "Pays de la Loire": 0,
     "Ticketmaster": 14,
     "Facebook": 0
@@ -1444,45 +1444,45 @@
    }
   },
   "valenciennes": {
-   "evenements": 32,
+   "evenements": 31,
    "avec_photo": 24,
    "photo_du_lieu": 6,
-   "sans_photo": 8,
+   "sans_photo": 7,
    "lieux": 194,
    "sources": {
     "OpenAgenda": 20,
     "Que faire à Paris": 0,
     "DATAtourisme": 4,
     "Pays de la Loire": 0,
-    "Ticketmaster": 8,
+    "Ticketmaster": 7,
     "Facebook": 0
    }
   },
   "chalons-en-champagne": {
-   "evenements": 45,
+   "evenements": 46,
    "avec_photo": 33,
    "photo_du_lieu": 28,
-   "sans_photo": 12,
+   "sans_photo": 13,
    "lieux": 62,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 39,
+    "DATAtourisme": 40,
     "Pays de la Loire": 0,
     "Ticketmaster": 4,
     "Facebook": 0
    }
   },
   "chateauroux": {
-   "evenements": 100,
-   "avec_photo": 81,
+   "evenements": 94,
+   "avec_photo": 77,
    "photo_du_lieu": 2,
-   "sans_photo": 19,
+   "sans_photo": 17,
    "lieux": 90,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 88,
+    "DATAtourisme": 82,
     "Pays de la Loire": 0,
     "Ticketmaster": 11,
     "Facebook": 0
@@ -1490,14 +1490,14 @@
   },
   "arras": {
    "evenements": 79,
-   "avec_photo": 45,
-   "photo_du_lieu": 19,
-   "sans_photo": 34,
+   "avec_photo": 43,
+   "photo_du_lieu": 20,
+   "sans_photo": 36,
    "lieux": 153,
    "sources": {
-    "OpenAgenda": 20,
+    "OpenAgenda": 18,
     "Que faire à Paris": 0,
-    "DATAtourisme": 33,
+    "DATAtourisme": 35,
     "Pays de la Loire": 0,
     "Ticketmaster": 26,
     "Facebook": 0
@@ -1505,9 +1505,9 @@
   },
   "thionville": {
    "evenements": 153,
-   "avec_photo": 83,
-   "photo_du_lieu": 34,
-   "sans_photo": 70,
+   "avec_photo": 81,
+   "photo_du_lieu": 33,
+   "sans_photo": 72,
    "lieux": 94,
    "sources": {
     "OpenAgenda": 1,
@@ -1519,17 +1519,17 @@
    }
   },
   "castres": {
-   "evenements": 50,
-   "avec_photo": 23,
-   "photo_du_lieu": 17,
-   "sans_photo": 27,
+   "evenements": 48,
+   "avec_photo": 22,
+   "photo_du_lieu": 16,
+   "sans_photo": 26,
    "lieux": 64,
    "sources": {
     "OpenAgenda": 6,
     "Que faire à Paris": 0,
-    "DATAtourisme": 35,
+    "DATAtourisme": 34,
     "Pays de la Loire": 0,
-    "Ticketmaster": 4,
+    "Ticketmaster": 3,
     "Facebook": 5
    }
   },
@@ -1549,60 +1549,60 @@
    }
   },
   "sartrouville": {
-   "evenements": 956,
-   "avec_photo": 914,
-   "photo_du_lieu": 241,
-   "sans_photo": 42,
+   "evenements": 958,
+   "avec_photo": 918,
+   "photo_du_lieu": 247,
+   "sans_photo": 40,
    "lieux": 331,
    "sources": {
-    "OpenAgenda": 206,
-    "Que faire à Paris": 475,
+    "OpenAgenda": 201,
+    "Que faire à Paris": 477,
     "DATAtourisme": 7,
     "Pays de la Loire": 0,
-    "Ticketmaster": 268,
+    "Ticketmaster": 273,
     "Facebook": 0
    }
   },
   "salon-de-provence": {
-   "evenements": 109,
-   "avec_photo": 92,
-   "photo_du_lieu": 14,
-   "sans_photo": 17,
+   "evenements": 110,
+   "avec_photo": 94,
+   "photo_du_lieu": 13,
+   "sans_photo": 16,
    "lieux": 111,
    "sources": {
     "OpenAgenda": 14,
     "Que faire à Paris": 0,
-    "DATAtourisme": 91,
+    "DATAtourisme": 92,
     "Pays de la Loire": 0,
     "Ticketmaster": 4,
     "Facebook": 0
    }
   },
   "angouleme": {
-   "evenements": 112,
-   "avec_photo": 57,
-   "photo_du_lieu": 52,
+   "evenements": 106,
+   "avec_photo": 51,
+   "photo_du_lieu": 48,
    "sans_photo": 55,
    "lieux": 156,
    "sources": {
-    "OpenAgenda": 3,
+    "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 102,
+    "DATAtourisme": 97,
     "Pays de la Loire": 0,
     "Ticketmaster": 7,
     "Facebook": 0
    }
   },
   "gap": {
-   "evenements": 20,
+   "evenements": 21,
    "avec_photo": 15,
    "photo_du_lieu": 3,
-   "sans_photo": 5,
+   "sans_photo": 6,
    "lieux": 97,
    "sources": {
     "OpenAgenda": 12,
     "Que faire à Paris": 0,
-    "DATAtourisme": 1,
+    "DATAtourisme": 2,
     "Pays de la Loire": 0,
     "Ticketmaster": 7,
     "Facebook": 0
@@ -1624,13 +1624,13 @@
    }
   },
   "compiegne": {
-   "evenements": 52,
-   "avec_photo": 21,
+   "evenements": 54,
+   "avec_photo": 23,
    "photo_du_lieu": 1,
    "sans_photo": 31,
    "lieux": 119,
    "sources": {
-    "OpenAgenda": 18,
+    "OpenAgenda": 20,
     "Que faire à Paris": 0,
     "DATAtourisme": 28,
     "Pays de la Loire": 0,
@@ -1640,59 +1640,59 @@
   },
   "montelimar": {
    "evenements": 97,
-   "avec_photo": 58,
-   "photo_du_lieu": 57,
-   "sans_photo": 39,
+   "avec_photo": 56,
+   "photo_du_lieu": 55,
+   "sans_photo": 41,
    "lieux": 116,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 89,
+    "DATAtourisme": 90,
     "Pays de la Loire": 0,
-    "Ticketmaster": 8,
+    "Ticketmaster": 7,
     "Facebook": 0
    }
   },
   "boulogne-sur-mer": {
-   "evenements": 96,
-   "avec_photo": 28,
-   "photo_du_lieu": 13,
-   "sans_photo": 68,
+   "evenements": 122,
+   "avec_photo": 24,
+   "photo_du_lieu": 9,
+   "sans_photo": 98,
    "lieux": 134,
    "sources": {
     "OpenAgenda": 16,
     "Que faire à Paris": 0,
-    "DATAtourisme": 79,
+    "DATAtourisme": 105,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "douai": {
-   "evenements": 93,
-   "avec_photo": 65,
-   "photo_du_lieu": 18,
-   "sans_photo": 28,
+   "evenements": 94,
+   "avec_photo": 63,
+   "photo_du_lieu": 19,
+   "sans_photo": 31,
    "lieux": 98,
    "sources": {
-    "OpenAgenda": 46,
+    "OpenAgenda": 44,
     "Que faire à Paris": 0,
-    "DATAtourisme": 25,
+    "DATAtourisme": 28,
     "Pays de la Loire": 0,
     "Ticketmaster": 22,
     "Facebook": 0
    }
   },
   "chartres": {
-   "evenements": 63,
-   "avec_photo": 56,
+   "evenements": 60,
+   "avec_photo": 53,
    "photo_du_lieu": 2,
    "sans_photo": 7,
    "lieux": 121,
    "sources": {
     "OpenAgenda": 6,
     "Que faire à Paris": 0,
-    "DATAtourisme": 56,
+    "DATAtourisme": 53,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
@@ -1714,15 +1714,15 @@
    }
   },
   "annemasse": {
-   "evenements": 51,
-   "avec_photo": 30,
-   "photo_du_lieu": 25,
-   "sans_photo": 21,
+   "evenements": 48,
+   "avec_photo": 28,
+   "photo_du_lieu": 23,
+   "sans_photo": 20,
    "lieux": 153,
    "sources": {
     "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 43,
+    "DATAtourisme": 40,
     "Pays de la Loire": 0,
     "Ticketmaster": 3,
     "Facebook": 0
@@ -1730,9 +1730,9 @@
   },
   "vitrolles": {
    "evenements": 99,
-   "avec_photo": 82,
-   "photo_du_lieu": 13,
-   "sans_photo": 17,
+   "avec_photo": 85,
+   "photo_du_lieu": 17,
+   "sans_photo": 14,
    "lieux": 86,
    "sources": {
     "OpenAgenda": 21,
@@ -1744,15 +1744,15 @@
    }
   },
   "haguenau": {
-   "evenements": 171,
+   "evenements": 168,
    "avec_photo": 39,
    "photo_du_lieu": 1,
-   "sans_photo": 132,
+   "sans_photo": 129,
    "lieux": 74,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 171,
+    "DATAtourisme": 168,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -1761,7 +1761,7 @@
   "creil": {
    "evenements": 78,
    "avec_photo": 53,
-   "photo_du_lieu": 18,
+   "photo_du_lieu": 17,
    "sans_photo": 25,
    "lieux": 97,
    "sources": {
@@ -1790,87 +1790,87 @@
   },
   "roanne": {
    "evenements": 25,
-   "avec_photo": 14,
-   "photo_du_lieu": 11,
-   "sans_photo": 11,
+   "avec_photo": 13,
+   "photo_du_lieu": 10,
+   "sans_photo": 12,
    "lieux": 100,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 14,
+    "DATAtourisme": 15,
     "Pays de la Loire": 0,
-    "Ticketmaster": 8,
+    "Ticketmaster": 7,
     "Facebook": 2
    }
   },
   "macon": {
-   "evenements": 100,
-   "avec_photo": 42,
-   "photo_du_lieu": 34,
-   "sans_photo": 58,
+   "evenements": 109,
+   "avec_photo": 43,
+   "photo_du_lieu": 36,
+   "sans_photo": 66,
    "lieux": 94,
    "sources": {
-    "OpenAgenda": 3,
+    "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 92,
+    "DATAtourisme": 103,
     "Pays de la Loire": 0,
-    "Ticketmaster": 5,
+    "Ticketmaster": 4,
     "Facebook": 0
    }
   },
   "auxerre": {
-   "evenements": 81,
-   "avec_photo": 53,
-   "photo_du_lieu": 40,
-   "sans_photo": 28,
+   "evenements": 82,
+   "avec_photo": 52,
+   "photo_du_lieu": 39,
+   "sans_photo": 30,
    "lieux": 144,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 69,
+    "DATAtourisme": 70,
     "Pays de la Loire": 0,
     "Ticketmaster": 11,
     "Facebook": 0
    }
   },
   "romans-sur-isere": {
-   "evenements": 139,
-   "avec_photo": 90,
-   "photo_du_lieu": 83,
-   "sans_photo": 49,
+   "evenements": 143,
+   "avec_photo": 89,
+   "photo_du_lieu": 82,
+   "sans_photo": 54,
    "lieux": 84,
    "sources": {
     "OpenAgenda": 6,
     "Que faire à Paris": 0,
-    "DATAtourisme": 117,
+    "DATAtourisme": 121,
     "Pays de la Loire": 0,
     "Ticketmaster": 16,
     "Facebook": 0
    }
   },
   "montlucon": {
-   "evenements": 97,
-   "avec_photo": 58,
-   "photo_du_lieu": 58,
-   "sans_photo": 39,
+   "evenements": 98,
+   "avec_photo": 57,
+   "photo_du_lieu": 56,
+   "sans_photo": 41,
    "lieux": 70,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 92,
+    "DATAtourisme": 93,
     "Pays de la Loire": 0,
     "Ticketmaster": 5,
     "Facebook": 0
    }
   },
   "nevers": {
-   "evenements": 91,
-   "avec_photo": 73,
-   "photo_du_lieu": 38,
-   "sans_photo": 18,
+   "evenements": 89,
+   "avec_photo": 68,
+   "photo_du_lieu": 35,
+   "sans_photo": 21,
    "lieux": 93,
    "sources": {
-    "OpenAgenda": 27,
+    "OpenAgenda": 25,
     "Que faire à Paris": 0,
     "DATAtourisme": 63,
     "Pays de la Loire": 0,
@@ -1879,15 +1879,15 @@
    }
   },
   "lens": {
-   "evenements": 93,
-   "avec_photo": 58,
-   "photo_du_lieu": 28,
-   "sans_photo": 35,
+   "evenements": 94,
+   "avec_photo": 57,
+   "photo_du_lieu": 29,
+   "sans_photo": 37,
    "lieux": 65,
    "sources": {
-    "OpenAgenda": 30,
+    "OpenAgenda": 29,
     "Que faire à Paris": 0,
-    "DATAtourisme": 33,
+    "DATAtourisme": 35,
     "Pays de la Loire": 0,
     "Ticketmaster": 30,
     "Facebook": 0
@@ -1896,7 +1896,7 @@
   "agen": {
    "evenements": 98,
    "avec_photo": 88,
-   "photo_du_lieu": 13,
+   "photo_du_lieu": 12,
    "sans_photo": 10,
    "lieux": 152,
    "sources": {
@@ -1909,24 +1909,24 @@
    }
   },
   "epinal": {
-   "evenements": 98,
-   "avec_photo": 81,
+   "evenements": 97,
+   "avec_photo": 82,
    "photo_du_lieu": 18,
-   "sans_photo": 17,
+   "sans_photo": 15,
    "lieux": 109,
    "sources": {
-    "OpenAgenda": 16,
+    "OpenAgenda": 17,
     "Que faire à Paris": 0,
-    "DATAtourisme": 73,
+    "DATAtourisme": 71,
     "Pays de la Loire": 0,
     "Ticketmaster": 9,
     "Facebook": 0
    }
   },
   "vienne": {
-   "evenements": 52,
-   "avec_photo": 33,
-   "photo_du_lieu": 15,
+   "evenements": 54,
+   "avec_photo": 35,
+   "photo_du_lieu": 17,
    "sans_photo": 19,
    "lieux": 118,
    "sources": {
@@ -1934,30 +1934,30 @@
     "Que faire à Paris": 0,
     "DATAtourisme": 5,
     "Pays de la Loire": 0,
-    "Ticketmaster": 22,
-    "Facebook": 11
+    "Ticketmaster": 25,
+    "Facebook": 10
    }
   },
   "carpentras": {
-   "evenements": 97,
-   "avec_photo": 75,
-   "photo_du_lieu": 45,
-   "sans_photo": 22,
+   "evenements": 100,
+   "avec_photo": 80,
+   "photo_du_lieu": 46,
+   "sans_photo": 20,
    "lieux": 59,
    "sources": {
-    "OpenAgenda": 27,
+    "OpenAgenda": 26,
     "Que faire à Paris": 0,
-    "DATAtourisme": 25,
+    "DATAtourisme": 30,
     "Pays de la Loire": 0,
-    "Ticketmaster": 44,
+    "Ticketmaster": 43,
     "Facebook": 1
    }
   },
   "mont-de-marsan": {
    "evenements": 99,
-   "avec_photo": 92,
-   "photo_du_lieu": 3,
-   "sans_photo": 7,
+   "avec_photo": 95,
+   "photo_du_lieu": 6,
+   "sans_photo": 4,
    "lieux": 85,
    "sources": {
     "OpenAgenda": 0,
@@ -1984,13 +1984,13 @@
    }
   },
   "cambrai": {
-   "evenements": 21,
-   "avec_photo": 16,
+   "evenements": 20,
+   "avec_photo": 15,
    "photo_du_lieu": 7,
    "sans_photo": 5,
    "lieux": 94,
    "sources": {
-    "OpenAgenda": 15,
+    "OpenAgenda": 14,
     "Que faire à Paris": 0,
     "DATAtourisme": 3,
     "Pays de la Loire": 0,
@@ -2000,9 +2000,9 @@
   },
   "chatellerault": {
    "evenements": 99,
-   "avec_photo": 96,
+   "avec_photo": 97,
    "photo_du_lieu": 2,
-   "sans_photo": 3,
+   "sans_photo": 2,
    "lieux": 78,
    "sources": {
     "OpenAgenda": 1,
@@ -2029,15 +2029,15 @@
    }
   },
   "bourgoin-jallieu": {
-   "evenements": 23,
-   "avec_photo": 16,
-   "photo_du_lieu": 10,
+   "evenements": 22,
+   "avec_photo": 15,
+   "photo_du_lieu": 9,
    "sans_photo": 7,
    "lieux": 111,
    "sources": {
     "OpenAgenda": 7,
     "Que faire à Paris": 0,
-    "DATAtourisme": 4,
+    "DATAtourisme": 3,
     "Pays de la Loire": 0,
     "Ticketmaster": 10,
     "Facebook": 2
@@ -2074,15 +2074,15 @@
    }
   },
   "perigueux": {
-   "evenements": 112,
-   "avec_photo": 105,
+   "evenements": 110,
+   "avec_photo": 103,
    "photo_du_lieu": 8,
    "sans_photo": 7,
    "lieux": 134,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 107,
+    "DATAtourisme": 105,
     "Pays de la Loire": 0,
     "Ticketmaster": 4,
     "Facebook": 0
@@ -2104,15 +2104,15 @@
    }
   },
   "dieppe": {
-   "evenements": 111,
-   "avec_photo": 24,
-   "photo_du_lieu": 24,
-   "sans_photo": 87,
+   "evenements": 107,
+   "avec_photo": 22,
+   "photo_du_lieu": 22,
+   "sans_photo": 85,
    "lieux": 114,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 111,
+    "DATAtourisme": 107,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -2149,30 +2149,30 @@
    }
   },
   "la-teste-de-buch": {
-   "evenements": 134,
-   "avec_photo": 114,
-   "photo_du_lieu": 16,
-   "sans_photo": 20,
+   "evenements": 129,
+   "avec_photo": 112,
+   "photo_du_lieu": 17,
+   "sans_photo": 17,
    "lieux": 93,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 127,
+    "DATAtourisme": 121,
     "Pays de la Loire": 0,
-    "Ticketmaster": 5,
+    "Ticketmaster": 6,
     "Facebook": 0
    }
   },
   "bergerac": {
-   "evenements": 116,
-   "avec_photo": 98,
+   "evenements": 113,
+   "avec_photo": 95,
    "photo_du_lieu": 5,
    "sans_photo": 18,
    "lieux": 92,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 114,
+    "DATAtourisme": 111,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -2194,15 +2194,15 @@
    }
   },
   "etampes": {
-   "evenements": 13,
-   "avec_photo": 12,
+   "evenements": 12,
+   "avec_photo": 11,
    "photo_du_lieu": 0,
    "sans_photo": 1,
    "lieux": 39,
    "sources": {
     "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 8,
+    "DATAtourisme": 7,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -2210,37 +2210,37 @@
   },
   "lunel": {
    "evenements": 98,
-   "avec_photo": 20,
-   "photo_du_lieu": 13,
-   "sans_photo": 78,
+   "avec_photo": 21,
+   "photo_du_lieu": 14,
+   "sans_photo": 77,
    "lieux": 93,
    "sources": {
     "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 73,
+    "DATAtourisme": 72,
     "Pays de la Loire": 0,
-    "Ticketmaster": 21,
+    "Ticketmaster": 22,
     "Facebook": 0
    }
   },
   "saumur": {
-   "evenements": 100,
-   "avec_photo": 8,
-   "photo_du_lieu": 4,
+   "evenements": 99,
+   "avec_photo": 7,
+   "photo_du_lieu": 3,
    "sans_photo": 92,
    "lieux": 84,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 79,
+    "DATAtourisme": 78,
     "Pays de la Loire": 20,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "aurillac": {
-   "evenements": 16,
-   "avec_photo": 3,
+   "evenements": 15,
+   "avec_photo": 2,
    "photo_du_lieu": 1,
    "sans_photo": 13,
    "lieux": 69,
@@ -2249,20 +2249,20 @@
     "Que faire à Paris": 0,
     "DATAtourisme": 9,
     "Pays de la Loire": 0,
-    "Ticketmaster": 4,
+    "Ticketmaster": 3,
     "Facebook": 3
    }
   },
   "muret": {
-   "evenements": 111,
-   "avec_photo": 98,
-   "photo_du_lieu": 35,
+   "evenements": 108,
+   "avec_photo": 95,
+   "photo_du_lieu": 34,
    "sans_photo": 13,
    "lieux": 70,
    "sources": {
     "OpenAgenda": 29,
     "Que faire à Paris": 0,
-    "DATAtourisme": 65,
+    "DATAtourisme": 62,
     "Pays de la Loire": 0,
     "Ticketmaster": 17,
     "Facebook": 0
@@ -2270,29 +2270,29 @@
   },
   "cavaillon": {
    "evenements": 99,
-   "avec_photo": 91,
-   "photo_du_lieu": 11,
-   "sans_photo": 8,
+   "avec_photo": 95,
+   "photo_du_lieu": 12,
+   "sans_photo": 4,
    "lieux": 42,
    "sources": {
     "OpenAgenda": 18,
     "Que faire à Paris": 0,
-    "DATAtourisme": 67,
+    "DATAtourisme": 68,
     "Pays de la Loire": 0,
-    "Ticketmaster": 14,
+    "Ticketmaster": 13,
     "Facebook": 0
    }
   },
   "alencon": {
-   "evenements": 89,
-   "avec_photo": 21,
-   "photo_du_lieu": 16,
-   "sans_photo": 68,
+   "evenements": 86,
+   "avec_photo": 20,
+   "photo_du_lieu": 15,
+   "sans_photo": 66,
    "lieux": 73,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 66,
+    "DATAtourisme": 63,
     "Pays de la Loire": 8,
     "Ticketmaster": 12,
     "Facebook": 0
@@ -2300,9 +2300,9 @@
   },
   "saintes": {
    "evenements": 100,
-   "avec_photo": 52,
-   "photo_du_lieu": 50,
-   "sans_photo": 48,
+   "avec_photo": 50,
+   "photo_du_lieu": 48,
+   "sans_photo": 50,
    "lieux": 91,
    "sources": {
     "OpenAgenda": 1,
@@ -2314,40 +2314,40 @@
    }
   },
   "vernon": {
-   "evenements": 40,
+   "evenements": 38,
    "avec_photo": 24,
    "photo_du_lieu": 22,
-   "sans_photo": 16,
+   "sans_photo": 14,
    "lieux": 74,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 38,
+    "DATAtourisme": 36,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "bethune": {
-   "evenements": 95,
+   "evenements": 96,
    "avec_photo": 61,
-   "photo_du_lieu": 21,
-   "sans_photo": 34,
+   "photo_du_lieu": 20,
+   "sans_photo": 35,
    "lieux": 69,
    "sources": {
-    "OpenAgenda": 44,
+    "OpenAgenda": 45,
     "Que faire à Paris": 0,
-    "DATAtourisme": 33,
+    "DATAtourisme": 34,
     "Pays de la Loire": 0,
-    "Ticketmaster": 18,
+    "Ticketmaster": 17,
     "Facebook": 0
    }
   },
   "vichy": {
    "evenements": 99,
-   "avec_photo": 67,
-   "photo_du_lieu": 67,
-   "sans_photo": 32,
+   "avec_photo": 64,
+   "photo_du_lieu": 64,
+   "sans_photo": 35,
    "lieux": 220,
    "sources": {
     "OpenAgenda": 0,
@@ -2359,9 +2359,9 @@
    }
   },
   "vierzon": {
-   "evenements": 34,
-   "avec_photo": 34,
-   "photo_du_lieu": 6,
+   "evenements": 33,
+   "avec_photo": 33,
+   "photo_du_lieu": 5,
    "sans_photo": 0,
    "lieux": 46,
    "sources": {
@@ -2369,7 +2369,7 @@
     "Que faire à Paris": 0,
     "DATAtourisme": 28,
     "Pays de la Loire": 0,
-    "Ticketmaster": 6,
+    "Ticketmaster": 5,
     "Facebook": 0
    }
   },
@@ -2380,9 +2380,9 @@
    "sans_photo": 3,
    "lieux": 86,
    "sources": {
-    "OpenAgenda": 13,
+    "OpenAgenda": 14,
     "Que faire à Paris": 0,
-    "DATAtourisme": 80,
+    "DATAtourisme": 79,
     "Pays de la Loire": 0,
     "Ticketmaster": 5,
     "Facebook": 0
@@ -2405,24 +2405,24 @@
   },
   "beaupreau-en-mauges": {
    "evenements": 99,
-   "avec_photo": 20,
-   "photo_du_lieu": 19,
-   "sans_photo": 79,
+   "avec_photo": 22,
+   "photo_du_lieu": 21,
+   "sans_photo": 77,
    "lieux": 24,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 87,
-    "Pays de la Loire": 10,
+    "DATAtourisme": 89,
+    "Pays de la Loire": 8,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "rodez": {
    "evenements": 97,
-   "avec_photo": 8,
-   "photo_du_lieu": 6,
-   "sans_photo": 89,
+   "avec_photo": 9,
+   "photo_du_lieu": 7,
+   "sans_photo": 88,
    "lieux": 138,
    "sources": {
     "OpenAgenda": 1,
@@ -2434,15 +2434,15 @@
    }
   },
   "dole": {
-   "evenements": 56,
-   "avec_photo": 42,
-   "photo_du_lieu": 18,
-   "sans_photo": 14,
+   "evenements": 59,
+   "avec_photo": 44,
+   "photo_du_lieu": 19,
+   "sans_photo": 15,
    "lieux": 78,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 46,
+    "DATAtourisme": 49,
     "Pays de la Loire": 0,
     "Ticketmaster": 8,
     "Facebook": 0
@@ -2450,9 +2450,9 @@
   },
   "rochefort": {
    "evenements": 99,
-   "avec_photo": 73,
-   "photo_du_lieu": 71,
-   "sans_photo": 26,
+   "avec_photo": 71,
+   "photo_du_lieu": 69,
+   "sans_photo": 28,
    "lieux": 120,
    "sources": {
     "OpenAgenda": 2,
@@ -2464,15 +2464,15 @@
    }
   },
   "challans": {
-   "evenements": 91,
-   "avec_photo": 39,
-   "photo_du_lieu": 36,
-   "sans_photo": 52,
+   "evenements": 88,
+   "avec_photo": 40,
+   "photo_du_lieu": 37,
+   "sans_photo": 48,
    "lieux": 51,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 83,
+    "DATAtourisme": 80,
     "Pays de la Loire": 4,
     "Ticketmaster": 1,
     "Facebook": 0
@@ -2481,7 +2481,7 @@
   "saint-dizier": {
    "evenements": 87,
    "avec_photo": 79,
-   "photo_du_lieu": 29,
+   "photo_du_lieu": 26,
    "sans_photo": 8,
    "lieux": 32,
    "sources": {
@@ -2495,16 +2495,16 @@
   },
   "saint-louis": {
    "evenements": 98,
-   "avec_photo": 30,
-   "photo_du_lieu": 4,
-   "sans_photo": 68,
+   "avec_photo": 31,
+   "photo_du_lieu": 3,
+   "sans_photo": 67,
    "lieux": 64,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 89,
+    "DATAtourisme": 90,
     "Pays de la Loire": 0,
-    "Ticketmaster": 6,
+    "Ticketmaster": 5,
     "Facebook": 0
    }
   },
@@ -2524,15 +2524,15 @@
    }
   },
   "oyonnax": {
-   "evenements": 67,
+   "evenements": 72,
    "avec_photo": 33,
    "photo_du_lieu": 28,
-   "sans_photo": 34,
+   "sans_photo": 39,
    "lieux": 31,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 65,
+    "DATAtourisme": 70,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -2554,15 +2554,15 @@
    }
   },
   "abbeville": {
-   "evenements": 51,
+   "evenements": 50,
    "avec_photo": 5,
    "photo_du_lieu": 2,
-   "sans_photo": 46,
+   "sans_photo": 45,
    "lieux": 44,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 48,
+    "DATAtourisme": 47,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -2571,7 +2571,7 @@
   "villeneuve-sur-lot": {
    "evenements": 99,
    "avec_photo": 83,
-   "photo_du_lieu": 24,
+   "photo_du_lieu": 22,
    "sans_photo": 16,
    "lieux": 43,
    "sources": {
@@ -2599,45 +2599,45 @@
    }
   },
   "epernay": {
-   "evenements": 98,
-   "avec_photo": 63,
-   "photo_du_lieu": 44,
+   "evenements": 97,
+   "avec_photo": 62,
+   "photo_du_lieu": 43,
    "sans_photo": 35,
    "lieux": 71,
    "sources": {
     "OpenAgenda": 8,
     "Que faire à Paris": 0,
-    "DATAtourisme": 64,
+    "DATAtourisme": 63,
     "Pays de la Loire": 0,
     "Ticketmaster": 26,
     "Facebook": 0
    }
   },
   "dax": {
-   "evenements": 100,
+   "evenements": 99,
    "avec_photo": 87,
-   "photo_du_lieu": 11,
-   "sans_photo": 13,
+   "photo_du_lieu": 8,
+   "sans_photo": 12,
    "lieux": 124,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 97,
+    "DATAtourisme": 96,
     "Pays de la Loire": 0,
     "Ticketmaster": 3,
     "Facebook": 0
    }
   },
   "millau": {
-   "evenements": 80,
-   "avec_photo": 28,
-   "photo_du_lieu": 27,
-   "sans_photo": 52,
+   "evenements": 82,
+   "avec_photo": 27,
+   "photo_du_lieu": 26,
+   "sans_photo": 55,
    "lieux": 90,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 74,
+    "DATAtourisme": 76,
     "Pays de la Loire": 0,
     "Ticketmaster": 6,
     "Facebook": 0
@@ -2645,9 +2645,9 @@
   },
   "chemille-en-anjou": {
    "evenements": 100,
-   "avec_photo": 24,
-   "photo_du_lieu": 24,
-   "sans_photo": 76,
+   "avec_photo": 28,
+   "photo_du_lieu": 28,
+   "sans_photo": 72,
    "lieux": 16,
    "sources": {
     "OpenAgenda": 0,
@@ -2659,28 +2659,28 @@
    }
   },
   "hazebrouck": {
-   "evenements": 70,
-   "avec_photo": 60,
-   "photo_du_lieu": 16,
-   "sans_photo": 10,
+   "evenements": 68,
+   "avec_photo": 59,
+   "photo_du_lieu": 15,
+   "sans_photo": 9,
    "lieux": 37,
    "sources": {
     "OpenAgenda": 42,
     "Que faire à Paris": 0,
     "DATAtourisme": 2,
     "Pays de la Loire": 0,
-    "Ticketmaster": 26,
+    "Ticketmaster": 24,
     "Facebook": 0
    }
   },
   "voiron": {
-   "evenements": 55,
-   "avec_photo": 39,
+   "evenements": 53,
+   "avec_photo": 37,
    "photo_du_lieu": 18,
    "sans_photo": 16,
    "lieux": 85,
    "sources": {
-    "OpenAgenda": 18,
+    "OpenAgenda": 16,
     "Que faire à Paris": 0,
     "DATAtourisme": 0,
     "Pays de la Loire": 0,
@@ -2712,37 +2712,37 @@
    "sources": {
     "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 94,
+    "DATAtourisme": 93,
     "Pays de la Loire": 0,
-    "Ticketmaster": 0,
+    "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "chaumont": {
-   "evenements": 34,
-   "avec_photo": 32,
+   "evenements": 33,
+   "avec_photo": 31,
    "photo_du_lieu": 4,
    "sans_photo": 2,
    "lieux": 46,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 31,
+    "DATAtourisme": 30,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "halluin": {
-   "evenements": 154,
-   "avec_photo": 93,
+   "evenements": 148,
+   "avec_photo": 88,
    "photo_du_lieu": 15,
-   "sans_photo": 61,
+   "sans_photo": 60,
    "lieux": 59,
    "sources": {
-    "OpenAgenda": 86,
+    "OpenAgenda": 81,
     "Que faire à Paris": 0,
-    "DATAtourisme": 61,
+    "DATAtourisme": 60,
     "Pays de la Loire": 0,
     "Ticketmaster": 7,
     "Facebook": 0
@@ -2751,7 +2751,7 @@
   "le-creusot": {
    "evenements": 99,
    "avec_photo": 53,
-   "photo_du_lieu": 40,
+   "photo_du_lieu": 41,
    "sans_photo": 46,
    "lieux": 49,
    "sources": {
@@ -2764,15 +2764,15 @@
    }
   },
   "forbach": {
-   "evenements": 91,
+   "evenements": 90,
    "avec_photo": 63,
-   "photo_du_lieu": 8,
-   "sans_photo": 28,
+   "photo_du_lieu": 9,
+   "sans_photo": 27,
    "lieux": 31,
    "sources": {
     "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 77,
+    "DATAtourisme": 76,
     "Pays de la Loire": 0,
     "Ticketmaster": 10,
     "Facebook": 0
@@ -2785,92 +2785,92 @@
    "sans_photo": 16,
    "lieux": 65,
    "sources": {
-    "OpenAgenda": 46,
+    "OpenAgenda": 47,
     "Que faire à Paris": 10,
     "DATAtourisme": 8,
     "Pays de la Loire": 0,
-    "Ticketmaster": 35,
+    "Ticketmaster": 34,
     "Facebook": 0
    }
   },
   "beaune": {
-   "evenements": 63,
+   "evenements": 65,
    "avec_photo": 32,
    "photo_du_lieu": 23,
-   "sans_photo": 31,
+   "sans_photo": 33,
    "lieux": 129,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 62,
+    "DATAtourisme": 64,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "lannion": {
-   "evenements": 122,
-   "avec_photo": 55,
-   "photo_du_lieu": 55,
-   "sans_photo": 67,
+   "evenements": 117,
+   "avec_photo": 52,
+   "photo_du_lieu": 52,
+   "sans_photo": 65,
    "lieux": 82,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 122,
+    "DATAtourisme": 117,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "fougeres": {
-   "evenements": 61,
+   "evenements": 60,
    "avec_photo": 23,
    "photo_du_lieu": 20,
-   "sans_photo": 38,
+   "sans_photo": 37,
    "lieux": 78,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 53,
+    "DATAtourisme": 52,
     "Pays de la Loire": 3,
     "Ticketmaster": 4,
     "Facebook": 0
    }
   },
   "sarreguemines": {
-   "evenements": 84,
+   "evenements": 83,
    "avec_photo": 55,
-   "photo_du_lieu": 8,
-   "sans_photo": 29,
+   "photo_du_lieu": 9,
+   "sans_photo": 28,
    "lieux": 31,
    "sources": {
     "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 78,
+    "DATAtourisme": 77,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "cahors": {
-   "evenements": 120,
+   "evenements": 118,
    "avec_photo": 82,
    "photo_du_lieu": 1,
-   "sans_photo": 38,
+   "sans_photo": 36,
    "lieux": 64,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 119,
+    "DATAtourisme": 117,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "albertville": {
-   "evenements": 11,
-   "avec_photo": 2,
+   "evenements": 10,
+   "avec_photo": 1,
    "photo_du_lieu": 0,
    "sans_photo": 9,
    "lieux": 69,
@@ -2879,15 +2879,15 @@
     "Que faire à Paris": 0,
     "DATAtourisme": 7,
     "Pays de la Loire": 0,
-    "Ticketmaster": 4,
+    "Ticketmaster": 3,
     "Facebook": 0
    }
   },
   "bressuire": {
    "evenements": 99,
-   "avec_photo": 87,
+   "avec_photo": 86,
    "photo_du_lieu": 17,
-   "sans_photo": 12,
+   "sans_photo": 13,
    "lieux": 32,
    "sources": {
     "OpenAgenda": 1,
@@ -2900,9 +2900,9 @@
   },
   "lisieux": {
    "evenements": 100,
-   "avec_photo": 52,
-   "photo_du_lieu": 46,
-   "sans_photo": 48,
+   "avec_photo": 51,
+   "photo_du_lieu": 45,
+   "sans_photo": 49,
    "lieux": 70,
    "sources": {
     "OpenAgenda": 3,
@@ -2914,15 +2914,15 @@
    }
   },
   "selestat": {
-   "evenements": 178,
-   "avec_photo": 53,
+   "evenements": 177,
+   "avec_photo": 54,
    "photo_du_lieu": 0,
-   "sans_photo": 125,
+   "sans_photo": 123,
    "lieux": 70,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 176,
+    "DATAtourisme": 175,
     "Pays de la Loire": 0,
     "Ticketmaster": 2,
     "Facebook": 0
@@ -2930,24 +2930,24 @@
   },
   "pertuis": {
    "evenements": 98,
-   "avec_photo": 96,
+   "avec_photo": 97,
    "photo_du_lieu": 21,
-   "sans_photo": 2,
+   "sans_photo": 1,
    "lieux": 48,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 80,
+    "DATAtourisme": 81,
     "Pays de la Loire": 0,
-    "Ticketmaster": 17,
+    "Ticketmaster": 16,
     "Facebook": 0
    }
   },
   "saint-lo": {
    "evenements": 97,
-   "avec_photo": 68,
+   "avec_photo": 70,
    "photo_du_lieu": 4,
-   "sans_photo": 29,
+   "sans_photo": 27,
    "lieux": 52,
    "sources": {
     "OpenAgenda": 4,
@@ -2959,30 +2959,30 @@
    }
   },
   "royan": {
-   "evenements": 137,
-   "avec_photo": 91,
-   "photo_du_lieu": 91,
-   "sans_photo": 46,
+   "evenements": 135,
+   "avec_photo": 88,
+   "photo_du_lieu": 88,
+   "sans_photo": 47,
    "lieux": 126,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 136,
+    "DATAtourisme": 134,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "vitre": {
-   "evenements": 58,
+   "evenements": 56,
    "avec_photo": 19,
    "photo_du_lieu": 16,
-   "sans_photo": 39,
+   "sans_photo": 37,
    "lieux": 67,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 45,
+    "DATAtourisme": 43,
     "Pays de la Loire": 1,
     "Ticketmaster": 9,
     "Facebook": 0
@@ -2990,43 +2990,43 @@
   },
   "saint-die-des-vosges": {
    "evenements": 100,
-   "avec_photo": 49,
+   "avec_photo": 47,
    "photo_du_lieu": 10,
-   "sans_photo": 51,
+   "sans_photo": 53,
    "lieux": 63,
    "sources": {
-    "OpenAgenda": 10,
+    "OpenAgenda": 7,
     "Que faire à Paris": 0,
-    "DATAtourisme": 89,
+    "DATAtourisme": 92,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "moulins": {
-   "evenements": 91,
-   "avec_photo": 43,
-   "photo_du_lieu": 41,
-   "sans_photo": 48,
+   "evenements": 94,
+   "avec_photo": 40,
+   "photo_du_lieu": 39,
+   "sans_photo": 54,
    "lieux": 86,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 90,
+    "DATAtourisme": 93,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "brie-comte-robert": {
-   "evenements": 98,
-   "avec_photo": 86,
+   "evenements": 99,
+   "avec_photo": 87,
    "photo_du_lieu": 17,
    "sans_photo": 12,
    "lieux": 110,
    "sources": {
-    "OpenAgenda": 59,
-    "Que faire à Paris": 12,
+    "OpenAgenda": 58,
+    "Que faire à Paris": 14,
     "DATAtourisme": 3,
     "Pays de la Loire": 0,
     "Ticketmaster": 24,
@@ -3034,16 +3034,16 @@
    }
   },
   "pornic": {
-   "evenements": 254,
-   "avec_photo": 93,
-   "photo_du_lieu": 90,
-   "sans_photo": 161,
+   "evenements": 243,
+   "avec_photo": 90,
+   "photo_du_lieu": 87,
+   "sans_photo": 153,
    "lieux": 97,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 200,
-    "Pays de la Loire": 51,
+    "DATAtourisme": 201,
+    "Pays de la Loire": 39,
     "Ticketmaster": 2,
     "Facebook": 0
    }
@@ -3065,24 +3065,24 @@
   },
   "mauges-sur-loire": {
    "evenements": 99,
-   "avec_photo": 33,
-   "photo_du_lieu": 33,
-   "sans_photo": 66,
+   "avec_photo": 32,
+   "photo_du_lieu": 32,
+   "sans_photo": 67,
    "lieux": 47,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 81,
-    "Pays de la Loire": 17,
+    "DATAtourisme": 80,
+    "Pays de la Loire": 18,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "le-puy-en-velay": {
    "evenements": 99,
-   "avec_photo": 58,
-   "photo_du_lieu": 56,
-   "sans_photo": 41,
+   "avec_photo": 57,
+   "photo_du_lieu": 55,
+   "sans_photo": 42,
    "lieux": 118,
    "sources": {
     "OpenAgenda": 2,
@@ -3095,16 +3095,16 @@
   },
   "cognac": {
    "evenements": 95,
-   "avec_photo": 55,
-   "photo_du_lieu": 53,
-   "sans_photo": 40,
+   "avec_photo": 53,
+   "photo_du_lieu": 51,
+   "sans_photo": 42,
    "lieux": 69,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 92,
+    "DATAtourisme": 91,
     "Pays de la Loire": 0,
-    "Ticketmaster": 2,
+    "Ticketmaster": 3,
     "Facebook": 0
    }
   },
@@ -3124,45 +3124,45 @@
    }
   },
   "luneville": {
-   "evenements": 85,
-   "avec_photo": 58,
-   "photo_du_lieu": 37,
-   "sans_photo": 27,
+   "evenements": 83,
+   "avec_photo": 57,
+   "photo_du_lieu": 36,
+   "sans_photo": 26,
    "lieux": 33,
    "sources": {
     "OpenAgenda": 8,
     "Que faire à Paris": 0,
-    "DATAtourisme": 58,
+    "DATAtourisme": 57,
     "Pays de la Loire": 0,
-    "Ticketmaster": 19,
+    "Ticketmaster": 18,
     "Facebook": 0
    }
   },
   "bagnols-sur-ceze": {
-   "evenements": 19,
-   "avec_photo": 11,
-   "photo_du_lieu": 11,
+   "evenements": 18,
+   "avec_photo": 10,
+   "photo_du_lieu": 10,
    "sans_photo": 8,
    "lieux": 42,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 15,
+    "DATAtourisme": 14,
     "Pays de la Loire": 0,
     "Ticketmaster": 2,
     "Facebook": 2
    }
   },
   "hendaye": {
-   "evenements": 198,
-   "avec_photo": 172,
+   "evenements": 191,
+   "avec_photo": 166,
    "photo_du_lieu": 13,
-   "sans_photo": 26,
+   "sans_photo": 25,
    "lieux": 72,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 197,
+    "DATAtourisme": 190,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -3170,9 +3170,9 @@
   },
   "pontarlier": {
    "evenements": 100,
-   "avec_photo": 66,
-   "photo_du_lieu": 63,
-   "sans_photo": 34,
+   "avec_photo": 65,
+   "photo_du_lieu": 62,
+   "sans_photo": 35,
    "lieux": 87,
    "sources": {
     "OpenAgenda": 0,
@@ -3184,30 +3184,30 @@
    }
   },
   "digne-les-bains": {
-   "evenements": 13,
-   "avec_photo": 11,
-   "photo_du_lieu": 8,
+   "evenements": 12,
+   "avec_photo": 10,
+   "photo_du_lieu": 7,
    "sans_photo": 2,
    "lieux": 47,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 6,
+    "DATAtourisme": 5,
     "Pays de la Loire": 0,
     "Ticketmaster": 3,
     "Facebook": 1
    }
   },
   "saint-maximin-la-sainte-baume": {
-   "evenements": 24,
-   "avec_photo": 23,
+   "evenements": 25,
+   "avec_photo": 24,
    "photo_du_lieu": 2,
    "sans_photo": 1,
    "lieux": 30,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 21,
+    "DATAtourisme": 22,
     "Pays de la Loire": 0,
     "Ticketmaster": 2,
     "Facebook": 0
@@ -3244,16 +3244,16 @@
    }
   },
   "segre-en-anjou-bleu": {
-   "evenements": 97,
-   "avec_photo": 37,
-   "photo_du_lieu": 35,
-   "sans_photo": 60,
+   "evenements": 95,
+   "avec_photo": 36,
+   "photo_du_lieu": 34,
+   "sans_photo": 59,
    "lieux": 34,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 70,
-    "Pays de la Loire": 24,
+    "DATAtourisme": 69,
+    "Pays de la Loire": 23,
     "Ticketmaster": 0,
     "Facebook": 0
    }
@@ -3289,150 +3289,150 @@
    }
   },
   "fecamp": {
-   "evenements": 68,
-   "avec_photo": 46,
-   "photo_du_lieu": 46,
-   "sans_photo": 22,
+   "evenements": 64,
+   "avec_photo": 43,
+   "photo_du_lieu": 43,
+   "sans_photo": 21,
    "lieux": 54,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 68,
+    "DATAtourisme": 64,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "annonay": {
-   "evenements": 48,
+   "evenements": 46,
    "avec_photo": 20,
    "photo_du_lieu": 15,
-   "sans_photo": 28,
+   "sans_photo": 26,
    "lieux": 35,
    "sources": {
     "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 42,
+    "DATAtourisme": 40,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "lamballe-armor": {
-   "evenements": 111,
-   "avec_photo": 64,
-   "photo_du_lieu": 63,
+   "evenements": 107,
+   "avec_photo": 60,
+   "photo_du_lieu": 59,
    "sans_photo": 47,
    "lieux": 42,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 110,
+    "DATAtourisme": 106,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "oree-d-anjou": {
-   "evenements": 129,
-   "avec_photo": 75,
-   "photo_du_lieu": 73,
-   "sans_photo": 54,
+   "evenements": 118,
+   "avec_photo": 69,
+   "photo_du_lieu": 67,
+   "sans_photo": 49,
    "lieux": 68,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 102,
-    "Pays de la Loire": 22,
+    "DATAtourisme": 101,
+    "Pays de la Loire": 12,
     "Ticketmaster": 3,
     "Facebook": 0
    }
   },
   "montceau-les-mines": {
-   "evenements": 83,
+   "evenements": 82,
    "avec_photo": 39,
    "photo_du_lieu": 28,
-   "sans_photo": 44,
+   "sans_photo": 43,
    "lieux": 53,
    "sources": {
-    "OpenAgenda": 3,
+    "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 76,
+    "DATAtourisme": 74,
     "Pays de la Loire": 0,
     "Ticketmaster": 4,
     "Facebook": 0
    }
   },
   "verdun": {
-   "evenements": 29,
-   "avec_photo": 14,
+   "evenements": 28,
+   "avec_photo": 13,
    "photo_du_lieu": 3,
    "sans_photo": 15,
    "lieux": 43,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 16,
+    "DATAtourisme": 15,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 13
    }
   },
   "guerande": {
-   "evenements": 311,
-   "avec_photo": 156,
-   "photo_du_lieu": 140,
-   "sans_photo": 155,
+   "evenements": 297,
+   "avec_photo": 148,
+   "photo_du_lieu": 133,
+   "sans_photo": 149,
    "lieux": 75,
    "sources": {
-    "OpenAgenda": 16,
+    "OpenAgenda": 15,
     "Que faire à Paris": 0,
-    "DATAtourisme": 258,
-    "Pays de la Loire": 31,
+    "DATAtourisme": 253,
+    "Pays de la Loire": 23,
     "Ticketmaster": 6,
     "Facebook": 0
    }
   },
   "loire-authion": {
    "evenements": 99,
-   "avec_photo": 39,
-   "photo_du_lieu": 28,
-   "sans_photo": 60,
+   "avec_photo": 38,
+   "photo_du_lieu": 27,
+   "sans_photo": 61,
    "lieux": 40,
    "sources": {
     "OpenAgenda": 9,
     "Que faire à Paris": 0,
-    "DATAtourisme": 57,
-    "Pays de la Loire": 14,
+    "DATAtourisme": 59,
+    "Pays de la Loire": 12,
     "Ticketmaster": 19,
     "Facebook": 0
    }
   },
   "valserhone": {
-   "evenements": 35,
+   "evenements": 36,
    "avec_photo": 14,
    "photo_du_lieu": 12,
-   "sans_photo": 21,
+   "sans_photo": 22,
    "lieux": 49,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 33,
+    "DATAtourisme": 34,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "sedan": {
-   "evenements": 62,
-   "avec_photo": 36,
-   "photo_du_lieu": 26,
+   "evenements": 61,
+   "avec_photo": 35,
+   "photo_du_lieu": 25,
    "sans_photo": 26,
    "lieux": 45,
    "sources": {
     "OpenAgenda": 14,
     "Que faire à Paris": 0,
-    "DATAtourisme": 48,
+    "DATAtourisme": 47,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -3440,30 +3440,30 @@
   },
   "lons-le-saunier": {
    "evenements": 100,
-   "avec_photo": 50,
-   "photo_du_lieu": 36,
-   "sans_photo": 50,
+   "avec_photo": 44,
+   "photo_du_lieu": 31,
+   "sans_photo": 56,
    "lieux": 86,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 96,
+    "DATAtourisme": 97,
     "Pays de la Loire": 0,
-    "Ticketmaster": 4,
+    "Ticketmaster": 3,
     "Facebook": 0
    }
   },
   "chateau-gontier-sur-mayenne": {
-   "evenements": 100,
+   "evenements": 99,
    "avec_photo": 34,
    "photo_du_lieu": 32,
-   "sans_photo": 66,
+   "sans_photo": 65,
    "lieux": 31,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 71,
-    "Pays de la Loire": 26,
+    "DATAtourisme": 73,
+    "Pays de la Loire": 23,
     "Ticketmaster": 0,
     "Facebook": 0
    }
@@ -3477,8 +3477,8 @@
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 89,
-    "Pays de la Loire": 5,
+    "DATAtourisme": 90,
+    "Pays de la Loire": 4,
     "Ticketmaster": 1,
     "Facebook": 0
    }
@@ -3499,13 +3499,13 @@
    }
   },
   "coulommiers": {
-   "evenements": 19,
-   "avec_photo": 11,
+   "evenements": 18,
+   "avec_photo": 10,
    "photo_du_lieu": 6,
    "sans_photo": 8,
    "lieux": 27,
    "sources": {
-    "OpenAgenda": 3,
+    "OpenAgenda": 2,
     "Que faire à Paris": 3,
     "DATAtourisme": 0,
     "Pays de la Loire": 0,
@@ -3514,17 +3514,17 @@
    }
   },
   "landerneau": {
-   "evenements": 122,
-   "avec_photo": 70,
-   "photo_du_lieu": 67,
-   "sans_photo": 52,
+   "evenements": 115,
+   "avec_photo": 66,
+   "photo_du_lieu": 63,
+   "sans_photo": 49,
    "lieux": 63,
    "sources": {
     "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 102,
+    "DATAtourisme": 96,
     "Pays de la Loire": 0,
-    "Ticketmaster": 15,
+    "Ticketmaster": 14,
     "Facebook": 0
    }
   },
@@ -3589,9 +3589,9 @@
    }
   },
   "toul": {
-   "evenements": 97,
-   "avec_photo": 73,
-   "photo_du_lieu": 38,
+   "evenements": 96,
+   "avec_photo": 72,
+   "photo_du_lieu": 37,
    "sans_photo": 24,
    "lieux": 49,
    "sources": {
@@ -3599,20 +3599,20 @@
     "Que faire à Paris": 0,
     "DATAtourisme": 72,
     "Pays de la Loire": 0,
-    "Ticketmaster": 18,
+    "Ticketmaster": 17,
     "Facebook": 0
    }
   },
   "vendome": {
-   "evenements": 32,
-   "avec_photo": 22,
-   "photo_du_lieu": 6,
-   "sans_photo": 10,
+   "evenements": 29,
+   "avec_photo": 20,
+   "photo_du_lieu": 7,
+   "sans_photo": 9,
    "lieux": 51,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 24,
+    "DATAtourisme": 21,
     "Pays de la Loire": 0,
     "Ticketmaster": 6,
     "Facebook": 0
@@ -3649,8 +3649,8 @@
    }
   },
   "rive-de-gier": {
-   "evenements": 79,
-   "avec_photo": 43,
+   "evenements": 78,
+   "avec_photo": 42,
    "photo_du_lieu": 22,
    "sans_photo": 36,
    "lieux": 45,
@@ -3660,28 +3660,28 @@
     "DATAtourisme": 4,
     "Pays de la Loire": 0,
     "Ticketmaster": 42,
-    "Facebook": 14
+    "Facebook": 13
    }
   },
   "morlaix": {
-   "evenements": 153,
-   "avec_photo": 107,
-   "photo_du_lieu": 106,
-   "sans_photo": 46,
+   "evenements": 147,
+   "avec_photo": 104,
+   "photo_du_lieu": 103,
+   "sans_photo": 43,
    "lieux": 64,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 151,
+    "DATAtourisme": 145,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "issoire": {
-   "evenements": 24,
-   "avec_photo": 13,
-   "photo_du_lieu": 7,
+   "evenements": 23,
+   "avec_photo": 12,
+   "photo_du_lieu": 6,
    "sans_photo": 11,
    "lieux": 43,
    "sources": {
@@ -3689,7 +3689,7 @@
     "Que faire à Paris": 0,
     "DATAtourisme": 4,
     "Pays de la Loire": 0,
-    "Ticketmaster": 18,
+    "Ticketmaster": 17,
     "Facebook": 0
    }
   },
@@ -3709,15 +3709,15 @@
    }
   },
   "vesoul": {
-   "evenements": 48,
-   "avec_photo": 22,
+   "evenements": 49,
+   "avec_photo": 23,
    "photo_du_lieu": 9,
    "sans_photo": 26,
    "lieux": 48,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 47,
+    "DATAtourisme": 48,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
@@ -3739,15 +3739,15 @@
    }
   },
   "la-fleche": {
-   "evenements": 61,
+   "evenements": 60,
    "avec_photo": 15,
    "photo_du_lieu": 14,
-   "sans_photo": 46,
+   "sans_photo": 45,
    "lieux": 36,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 31,
+    "DATAtourisme": 30,
     "Pays de la Loire": 29,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -3769,15 +3769,15 @@
    }
   },
   "dinan": {
-   "evenements": 104,
-   "avec_photo": 66,
-   "photo_du_lieu": 66,
-   "sans_photo": 38,
+   "evenements": 102,
+   "avec_photo": 67,
+   "photo_du_lieu": 67,
+   "sans_photo": 35,
    "lieux": 134,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 103,
+    "DATAtourisme": 101,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -3814,15 +3814,15 @@
    }
   },
   "pontivy": {
-   "evenements": 72,
-   "avec_photo": 46,
-   "photo_du_lieu": 46,
+   "evenements": 71,
+   "avec_photo": 45,
+   "photo_du_lieu": 45,
    "sans_photo": 26,
    "lieux": 35,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 71,
+    "DATAtourisme": 70,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
@@ -3831,7 +3831,7 @@
   "bar-le-duc": {
    "evenements": 87,
    "avec_photo": 83,
-   "photo_du_lieu": 20,
+   "photo_du_lieu": 21,
    "sans_photo": 4,
    "lieux": 37,
    "sources": {
@@ -3845,9 +3845,9 @@
   },
   "saint-genis-pouilly": {
    "evenements": 99,
-   "avec_photo": 58,
-   "photo_du_lieu": 48,
-   "sans_photo": 41,
+   "avec_photo": 57,
+   "photo_du_lieu": 46,
+   "sans_photo": 42,
    "lieux": 50,
    "sources": {
     "OpenAgenda": 2,
@@ -3859,90 +3859,90 @@
    }
   },
   "flers": {
-   "evenements": 71,
-   "avec_photo": 31,
-   "photo_du_lieu": 23,
-   "sans_photo": 40,
+   "evenements": 69,
+   "avec_photo": 30,
+   "photo_du_lieu": 22,
+   "sans_photo": 39,
    "lieux": 49,
    "sources": {
     "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 61,
+    "DATAtourisme": 59,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "saint-omer": {
-   "evenements": 51,
+   "evenements": 55,
    "avec_photo": 38,
    "photo_du_lieu": 6,
-   "sans_photo": 13,
+   "sans_photo": 17,
    "lieux": 75,
    "sources": {
     "OpenAgenda": 30,
     "Que faire à Paris": 0,
-    "DATAtourisme": 6,
+    "DATAtourisme": 11,
     "Pays de la Loire": 0,
-    "Ticketmaster": 15,
+    "Ticketmaster": 14,
     "Facebook": 0
    }
   },
   "persan": {
    "evenements": 99,
    "avec_photo": 78,
-   "photo_du_lieu": 24,
+   "photo_du_lieu": 23,
    "sans_photo": 21,
    "lieux": 62,
    "sources": {
-    "OpenAgenda": 52,
+    "OpenAgenda": 53,
     "Que faire à Paris": 2,
     "DATAtourisme": 32,
     "Pays de la Loire": 0,
-    "Ticketmaster": 13,
+    "Ticketmaster": 12,
     "Facebook": 0
    }
   },
   "crepy-en-valois": {
-   "evenements": 89,
+   "evenements": 88,
    "avec_photo": 45,
    "photo_du_lieu": 5,
-   "sans_photo": 44,
+   "sans_photo": 43,
    "lieux": 41,
    "sources": {
     "OpenAgenda": 45,
     "Que faire à Paris": 0,
-    "DATAtourisme": 38,
+    "DATAtourisme": 37,
     "Pays de la Loire": 0,
     "Ticketmaster": 6,
     "Facebook": 0
    }
   },
   "castelsarrasin": {
-   "evenements": 34,
+   "evenements": 35,
    "avec_photo": 29,
    "photo_du_lieu": 26,
-   "sans_photo": 5,
+   "sans_photo": 6,
    "lieux": 43,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 18,
+    "DATAtourisme": 19,
     "Pays de la Loire": 0,
     "Ticketmaster": 14,
     "Facebook": 0
    }
   },
   "auray": {
-   "evenements": 135,
-   "avec_photo": 55,
-   "photo_du_lieu": 48,
-   "sans_photo": 80,
+   "evenements": 128,
+   "avec_photo": 52,
+   "photo_du_lieu": 45,
+   "sans_photo": 76,
    "lieux": 84,
    "sources": {
     "OpenAgenda": 7,
     "Que faire à Paris": 0,
-    "DATAtourisme": 126,
+    "DATAtourisme": 119,
     "Pays de la Loire": 0,
     "Ticketmaster": 2,
     "Facebook": 0
@@ -3950,9 +3950,9 @@
   },
   "pont-a-mousson": {
    "evenements": 96,
-   "avec_photo": 71,
-   "photo_du_lieu": 45,
-   "sans_photo": 25,
+   "avec_photo": 69,
+   "photo_du_lieu": 44,
+   "sans_photo": 27,
    "lieux": 40,
    "sources": {
     "OpenAgenda": 6,
@@ -3965,23 +3965,23 @@
   },
   "saint-martin-de-crau": {
    "evenements": 99,
-   "avec_photo": 95,
-   "photo_du_lieu": 5,
-   "sans_photo": 4,
+   "avec_photo": 96,
+   "photo_du_lieu": 4,
+   "sans_photo": 3,
    "lieux": 41,
    "sources": {
-    "OpenAgenda": 5,
+    "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 94,
+    "DATAtourisme": 95,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "sainte-maxime": {
-   "evenements": 31,
-   "avec_photo": 18,
-   "photo_du_lieu": 17,
+   "evenements": 30,
+   "avec_photo": 17,
+   "photo_du_lieu": 16,
    "sans_photo": 13,
    "lieux": 64,
    "sources": {
@@ -3989,15 +3989,15 @@
     "Que faire à Paris": 0,
     "DATAtourisme": 12,
     "Pays de la Loire": 0,
-    "Ticketmaster": 15,
+    "Ticketmaster": 14,
     "Facebook": 0
    }
   },
   "audincourt": {
    "evenements": 98,
-   "avec_photo": 56,
-   "photo_du_lieu": 51,
-   "sans_photo": 42,
+   "avec_photo": 57,
+   "photo_du_lieu": 52,
+   "sans_photo": 41,
    "lieux": 48,
    "sources": {
     "OpenAgenda": 2,
@@ -4010,44 +4010,44 @@
   },
   "douarnenez": {
    "evenements": 100,
-   "avec_photo": 50,
-   "photo_du_lieu": 44,
-   "sans_photo": 50,
+   "avec_photo": 51,
+   "photo_du_lieu": 45,
+   "sans_photo": 49,
    "lieux": 75,
    "sources": {
     "OpenAgenda": 8,
     "Que faire à Paris": 0,
-    "DATAtourisme": 90,
+    "DATAtourisme": 89,
     "Pays de la Loire": 0,
-    "Ticketmaster": 2,
+    "Ticketmaster": 3,
     "Facebook": 0
    }
   },
   "fontenay-le-comte": {
-   "evenements": 99,
+   "evenements": 100,
    "avec_photo": 52,
    "photo_du_lieu": 33,
-   "sans_photo": 47,
+   "sans_photo": 48,
    "lieux": 42,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 97,
+    "DATAtourisme": 98,
     "Pays de la Loire": 0,
     "Ticketmaster": 2,
     "Facebook": 0
    }
   },
   "bollene": {
-   "evenements": 68,
-   "avec_photo": 37,
-   "photo_du_lieu": 37,
-   "sans_photo": 31,
+   "evenements": 64,
+   "avec_photo": 34,
+   "photo_du_lieu": 34,
+   "sans_photo": 30,
    "lieux": 39,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 64,
+    "DATAtourisme": 60,
     "Pays de la Loire": 0,
     "Ticketmaster": 2,
     "Facebook": 2
@@ -4055,29 +4055,29 @@
   },
   "thouars": {
    "evenements": 99,
-   "avec_photo": 70,
+   "avec_photo": 65,
    "photo_du_lieu": 7,
-   "sans_photo": 29,
+   "sans_photo": 34,
    "lieux": 31,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 85,
-    "Pays de la Loire": 7,
+    "DATAtourisme": 84,
+    "Pays de la Loire": 8,
     "Ticketmaster": 6,
     "Facebook": 0
    }
   },
   "argentan": {
-   "evenements": 77,
-   "avec_photo": 44,
-   "photo_du_lieu": 31,
-   "sans_photo": 33,
+   "evenements": 72,
+   "avec_photo": 40,
+   "photo_du_lieu": 29,
+   "sans_photo": 32,
    "lieux": 31,
    "sources": {
     "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 73,
+    "DATAtourisme": 68,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -4090,54 +4090,54 @@
    "sans_photo": 17,
    "lieux": 45,
    "sources": {
-    "OpenAgenda": 22,
+    "OpenAgenda": 25,
     "Que faire à Paris": 0,
-    "DATAtourisme": 77,
+    "DATAtourisme": 74,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "tulle": {
-   "evenements": 96,
-   "avec_photo": 75,
+   "evenements": 95,
+   "avec_photo": 72,
    "photo_du_lieu": 3,
-   "sans_photo": 21,
+   "sans_photo": 23,
    "lieux": 39,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 91,
+    "DATAtourisme": 90,
     "Pays de la Loire": 0,
     "Ticketmaster": 4,
     "Facebook": 0
    }
   },
   "lourdes": {
-   "evenements": 141,
+   "evenements": 139,
    "avec_photo": 16,
    "photo_du_lieu": 10,
-   "sans_photo": 125,
+   "sans_photo": 123,
    "lieux": 69,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 141,
+    "DATAtourisme": 139,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "autun": {
-   "evenements": 67,
+   "evenements": 65,
    "avec_photo": 34,
    "photo_du_lieu": 25,
-   "sans_photo": 33,
+   "sans_photo": 31,
    "lieux": 60,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 64,
+    "DATAtourisme": 62,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -4159,28 +4159,28 @@
    }
   },
   "tergnier": {
-   "evenements": 43,
+   "evenements": 42,
    "avec_photo": 15,
    "photo_du_lieu": 5,
-   "sans_photo": 28,
+   "sans_photo": 27,
    "lieux": 51,
    "sources": {
     "OpenAgenda": 9,
     "Que faire à Paris": 0,
-    "DATAtourisme": 25,
+    "DATAtourisme": 24,
     "Pays de la Loire": 0,
     "Ticketmaster": 9,
     "Facebook": 0
    }
   },
   "noyon": {
-   "evenements": 43,
-   "avec_photo": 22,
+   "evenements": 45,
+   "avec_photo": 24,
    "photo_du_lieu": 2,
    "sans_photo": 21,
    "lieux": 40,
    "sources": {
-    "OpenAgenda": 15,
+    "OpenAgenda": 17,
     "Que faire à Paris": 0,
     "DATAtourisme": 20,
     "Pays de la Loire": 0,
@@ -4204,15 +4204,15 @@
    }
   },
   "berck": {
-   "evenements": 99,
-   "avec_photo": 38,
-   "photo_du_lieu": 33,
-   "sans_photo": 61,
+   "evenements": 134,
+   "avec_photo": 36,
+   "photo_du_lieu": 32,
+   "sans_photo": 98,
    "lieux": 79,
    "sources": {
-    "OpenAgenda": 3,
+    "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 89,
+    "DATAtourisme": 125,
     "Pays de la Loire": 0,
     "Ticketmaster": 7,
     "Facebook": 0
@@ -4220,29 +4220,29 @@
   },
   "amboise": {
    "evenements": 98,
-   "avec_photo": 54,
+   "avec_photo": 55,
    "photo_du_lieu": 3,
-   "sans_photo": 44,
+   "sans_photo": 43,
    "lieux": 89,
    "sources": {
-    "OpenAgenda": 4,
+    "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 82,
+    "DATAtourisme": 81,
     "Pays de la Loire": 0,
     "Ticketmaster": 12,
     "Facebook": 0
    }
   },
   "nemours": {
-   "evenements": 49,
-   "avec_photo": 47,
+   "evenements": 47,
+   "avec_photo": 45,
    "photo_du_lieu": 8,
    "sans_photo": 2,
    "lieux": 34,
    "sources": {
-    "OpenAgenda": 21,
+    "OpenAgenda": 22,
     "Que faire à Paris": 0,
-    "DATAtourisme": 27,
+    "DATAtourisme": 24,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
@@ -4250,29 +4250,29 @@
   },
   "mayenne": {
    "evenements": 100,
-   "avec_photo": 51,
-   "photo_du_lieu": 51,
-   "sans_photo": 49,
+   "avec_photo": 50,
+   "photo_du_lieu": 50,
+   "sans_photo": 50,
    "lieux": 39,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 84,
-    "Pays de la Loire": 16,
+    "DATAtourisme": 88,
+    "Pays de la Loire": 12,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "chateaudun": {
-   "evenements": 50,
-   "avec_photo": 42,
-   "photo_du_lieu": 8,
-   "sans_photo": 8,
+   "evenements": 48,
+   "avec_photo": 41,
+   "photo_du_lieu": 9,
+   "sans_photo": 7,
    "lieux": 23,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 48,
+    "DATAtourisme": 46,
     "Pays de la Loire": 0,
     "Ticketmaster": 2,
     "Facebook": 0
@@ -4280,9 +4280,9 @@
   },
   "bayeux": {
    "evenements": 94,
-   "avec_photo": 78,
-   "photo_du_lieu": 24,
-   "sans_photo": 16,
+   "avec_photo": 76,
+   "photo_du_lieu": 23,
+   "sans_photo": 18,
    "lieux": 78,
    "sources": {
     "OpenAgenda": 2,
@@ -4309,15 +4309,15 @@
    }
   },
   "obernai": {
-   "evenements": 186,
+   "evenements": 184,
    "avec_photo": 35,
    "photo_du_lieu": 4,
-   "sans_photo": 151,
+   "sans_photo": 149,
    "lieux": 57,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 180,
+    "DATAtourisme": 178,
     "Pays de la Loire": 0,
     "Ticketmaster": 6,
     "Facebook": 0
@@ -4339,15 +4339,15 @@
    }
   },
   "quimperle": {
-   "evenements": 149,
-   "avec_photo": 94,
-   "photo_du_lieu": 90,
-   "sans_photo": 55,
+   "evenements": 145,
+   "avec_photo": 92,
+   "photo_du_lieu": 88,
+   "sans_photo": 53,
    "lieux": 56,
    "sources": {
     "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 142,
+    "DATAtourisme": 138,
     "Pays de la Loire": 0,
     "Ticketmaster": 3,
     "Facebook": 0
@@ -4355,9 +4355,9 @@
   },
   "mende": {
    "evenements": 99,
-   "avec_photo": 75,
+   "avec_photo": 74,
    "photo_du_lieu": 5,
-   "sans_photo": 24,
+   "sans_photo": 25,
    "lieux": 30,
    "sources": {
     "OpenAgenda": 1,
@@ -4385,9 +4385,9 @@
   },
   "gisors": {
    "evenements": 47,
-   "avec_photo": 15,
-   "photo_du_lieu": 11,
-   "sans_photo": 32,
+   "avec_photo": 14,
+   "photo_du_lieu": 10,
+   "sans_photo": 33,
    "lieux": 35,
    "sources": {
     "OpenAgenda": 1,
@@ -4399,30 +4399,30 @@
    }
   },
   "sable-sur-sarthe": {
-   "evenements": 77,
+   "evenements": 76,
    "avec_photo": 9,
    "photo_du_lieu": 9,
-   "sans_photo": 68,
+   "sans_photo": 67,
    "lieux": 45,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 47,
-    "Pays de la Loire": 30,
+    "DATAtourisme": 48,
+    "Pays de la Loire": 28,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "chateaubriant": {
-   "evenements": 24,
+   "evenements": 22,
    "avec_photo": 8,
    "photo_du_lieu": 8,
-   "sans_photo": 16,
+   "sans_photo": 14,
    "lieux": 42,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 19,
+    "DATAtourisme": 17,
     "Pays de la Loire": 3,
     "Ticketmaster": 0,
     "Facebook": 2
@@ -4444,15 +4444,15 @@
    }
   },
   "castelnaudary": {
-   "evenements": 83,
-   "avec_photo": 52,
-   "photo_du_lieu": 26,
-   "sans_photo": 31,
+   "evenements": 80,
+   "avec_photo": 50,
+   "photo_du_lieu": 24,
+   "sans_photo": 30,
    "lieux": 41,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 82,
+    "DATAtourisme": 79,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -4460,14 +4460,14 @@
   },
   "saint-gaudens": {
    "evenements": 99,
-   "avec_photo": 70,
-   "photo_du_lieu": 22,
-   "sans_photo": 29,
+   "avec_photo": 69,
+   "photo_du_lieu": 21,
+   "sans_photo": 30,
    "lieux": 38,
    "sources": {
-    "OpenAgenda": 13,
+    "OpenAgenda": 12,
     "Que faire à Paris": 0,
-    "DATAtourisme": 86,
+    "DATAtourisme": 87,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -4475,16 +4475,16 @@
   },
   "mios": {
    "evenements": 97,
-   "avec_photo": 77,
-   "photo_du_lieu": 14,
-   "sans_photo": 20,
+   "avec_photo": 79,
+   "photo_du_lieu": 15,
+   "sans_photo": 18,
    "lieux": 54,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 88,
+    "DATAtourisme": 87,
     "Pays de la Loire": 0,
-    "Ticketmaster": 8,
+    "Ticketmaster": 9,
     "Facebook": 0
    }
   },
@@ -4497,32 +4497,32 @@
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 58,
+    "DATAtourisme": 59,
     "Pays de la Loire": 0,
-    "Ticketmaster": 42,
+    "Ticketmaster": 41,
     "Facebook": 0
    }
   },
   "bauge-en-anjou": {
-   "evenements": 71,
-   "avec_photo": 26,
-   "photo_du_lieu": 24,
-   "sans_photo": 45,
+   "evenements": 69,
+   "avec_photo": 25,
+   "photo_du_lieu": 23,
+   "sans_photo": 44,
    "lieux": 16,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
     "DATAtourisme": 42,
-    "Pays de la Loire": 27,
+    "Pays de la Loire": 25,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "saint-cyr-sur-mer": {
    "evenements": 100,
-   "avec_photo": 74,
+   "avec_photo": 75,
    "photo_du_lieu": 26,
-   "sans_photo": 26,
+   "sans_photo": 25,
    "lieux": 65,
    "sources": {
     "OpenAgenda": 1,
@@ -4572,37 +4572,37 @@
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 95,
+    "DATAtourisme": 96,
     "Pays de la Loire": 0,
-    "Ticketmaster": 2,
+    "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "pontchateau": {
    "evenements": 98,
-   "avec_photo": 46,
-   "photo_du_lieu": 44,
-   "sans_photo": 52,
+   "avec_photo": 43,
+   "photo_du_lieu": 41,
+   "sans_photo": 55,
    "lieux": 44,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 86,
-    "Pays de la Loire": 10,
+    "DATAtourisme": 84,
+    "Pays de la Loire": 12,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "saverne": {
-   "evenements": 106,
-   "avec_photo": 51,
-   "photo_du_lieu": 26,
-   "sans_photo": 55,
+   "evenements": 104,
+   "avec_photo": 50,
+   "photo_du_lieu": 25,
+   "sans_photo": 54,
    "lieux": 49,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 106,
+    "DATAtourisme": 104,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -4625,29 +4625,29 @@
   },
   "yvetot": {
    "evenements": 99,
-   "avec_photo": 42,
-   "photo_du_lieu": 40,
-   "sans_photo": 57,
+   "avec_photo": 41,
+   "photo_du_lieu": 39,
+   "sans_photo": 58,
    "lieux": 44,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 93,
+    "DATAtourisme": 94,
     "Pays de la Loire": 0,
-    "Ticketmaster": 4,
+    "Ticketmaster": 3,
     "Facebook": 0
    }
   },
   "gravelines": {
-   "evenements": 51,
+   "evenements": 57,
    "avec_photo": 32,
    "photo_du_lieu": 14,
-   "sans_photo": 19,
+   "sans_photo": 25,
    "lieux": 43,
    "sources": {
     "OpenAgenda": 15,
     "Que faire à Paris": 0,
-    "DATAtourisme": 8,
+    "DATAtourisme": 14,
     "Pays de la Loire": 0,
     "Ticketmaster": 13,
     "Facebook": 15
@@ -4655,9 +4655,9 @@
   },
   "saint-junien": {
    "evenements": 99,
-   "avec_photo": 65,
-   "photo_du_lieu": 28,
-   "sans_photo": 34,
+   "avec_photo": 67,
+   "photo_du_lieu": 29,
+   "sans_photo": 32,
    "lieux": 32,
    "sources": {
     "OpenAgenda": 1,
@@ -4699,17 +4699,17 @@
    }
   },
   "la-roche-sur-foron": {
-   "evenements": 40,
+   "evenements": 41,
    "avec_photo": 31,
    "photo_du_lieu": 20,
-   "sans_photo": 9,
+   "sans_photo": 10,
    "lieux": 48,
    "sources": {
     "OpenAgenda": 10,
     "Que faire à Paris": 0,
     "DATAtourisme": 8,
     "Pays de la Loire": 0,
-    "Ticketmaster": 22,
+    "Ticketmaster": 23,
     "Facebook": 0
    }
   },
@@ -4730,9 +4730,9 @@
   },
   "tournon-sur-rhone": {
    "evenements": 98,
-   "avec_photo": 66,
-   "photo_du_lieu": 58,
-   "sans_photo": 32,
+   "avec_photo": 65,
+   "photo_du_lieu": 57,
+   "sans_photo": 33,
    "lieux": 83,
    "sources": {
     "OpenAgenda": 8,
@@ -4759,15 +4759,15 @@
    }
   },
   "guebwiller": {
-   "evenements": 178,
-   "avec_photo": 59,
+   "evenements": 175,
+   "avec_photo": 57,
    "photo_du_lieu": 3,
-   "sans_photo": 119,
+   "sans_photo": 118,
    "lieux": 47,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 175,
+    "DATAtourisme": 172,
     "Pays de la Loire": 0,
     "Ticketmaster": 3,
     "Facebook": 0
@@ -4789,30 +4789,30 @@
    }
   },
   "issoudun": {
-   "evenements": 42,
-   "avec_photo": 34,
+   "evenements": 40,
+   "avec_photo": 32,
    "photo_du_lieu": 0,
    "sans_photo": 8,
    "lieux": 33,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 41,
+    "DATAtourisme": 39,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "doue-en-anjou": {
-   "evenements": 100,
-   "avec_photo": 3,
+   "evenements": 99,
+   "avec_photo": 2,
    "photo_du_lieu": 2,
    "sans_photo": 97,
    "lieux": 33,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 76,
+    "DATAtourisme": 75,
     "Pays de la Loire": 23,
     "Ticketmaster": 1,
     "Facebook": 0
@@ -4834,28 +4834,28 @@
    }
   },
   "lavaur": {
-   "evenements": 22,
+   "evenements": 21,
    "avec_photo": 20,
    "photo_du_lieu": 2,
-   "sans_photo": 2,
+   "sans_photo": 1,
    "lieux": 23,
    "sources": {
     "OpenAgenda": 12,
     "Que faire à Paris": 0,
-    "DATAtourisme": 9,
+    "DATAtourisme": 8,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "tarare": {
-   "evenements": 18,
-   "avec_photo": 9,
+   "evenements": 17,
+   "avec_photo": 8,
    "photo_du_lieu": 3,
    "sans_photo": 9,
    "lieux": 36,
    "sources": {
-    "OpenAgenda": 13,
+    "OpenAgenda": 12,
     "Que faire à Paris": 0,
     "DATAtourisme": 2,
     "Pays de la Loire": 0,
@@ -4866,7 +4866,7 @@
   "orthez": {
    "evenements": 100,
    "avec_photo": 86,
-   "photo_du_lieu": 8,
+   "photo_du_lieu": 9,
    "sans_photo": 14,
    "lieux": 37,
    "sources": {
@@ -4895,9 +4895,9 @@
   },
   "oloron-sainte-marie": {
    "evenements": 100,
-   "avec_photo": 85,
-   "photo_du_lieu": 38,
-   "sans_photo": 15,
+   "avec_photo": 86,
+   "photo_du_lieu": 35,
+   "sans_photo": 14,
    "lieux": 47,
    "sources": {
     "OpenAgenda": 0,
@@ -4910,9 +4910,9 @@
   },
   "argeles-sur-mer": {
    "evenements": 99,
-   "avec_photo": 71,
+   "avec_photo": 72,
    "photo_du_lieu": 0,
-   "sans_photo": 28,
+   "sans_photo": 27,
    "lieux": 123,
    "sources": {
     "OpenAgenda": 0,
@@ -4924,18 +4924,18 @@
    }
   },
   "charvieu-chavagneux": {
-   "evenements": 95,
-   "avec_photo": 74,
-   "photo_du_lieu": 48,
-   "sans_photo": 21,
+   "evenements": 97,
+   "avec_photo": 75,
+   "photo_du_lieu": 49,
+   "sans_photo": 22,
    "lieux": 54,
    "sources": {
     "OpenAgenda": 24,
     "Que faire à Paris": 0,
-    "DATAtourisme": 11,
+    "DATAtourisme": 12,
     "Pays de la Loire": 0,
-    "Ticketmaster": 51,
-    "Facebook": 9
+    "Ticketmaster": 50,
+    "Facebook": 11
    }
   },
   "limoux": {
@@ -4955,9 +4955,9 @@
   },
   "divonne-les-bains": {
    "evenements": 99,
-   "avec_photo": 52,
+   "avec_photo": 53,
    "photo_du_lieu": 41,
-   "sans_photo": 47,
+   "sans_photo": 46,
    "lieux": 39,
    "sources": {
     "OpenAgenda": 1,
@@ -4970,14 +4970,14 @@
   },
   "auterive": {
    "evenements": 100,
-   "avec_photo": 94,
+   "avec_photo": 95,
    "photo_du_lieu": 9,
-   "sans_photo": 6,
+   "sans_photo": 5,
    "lieux": 27,
    "sources": {
-    "OpenAgenda": 15,
+    "OpenAgenda": 16,
     "Que faire à Paris": 0,
-    "DATAtourisme": 85,
+    "DATAtourisme": 84,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -4985,24 +4985,24 @@
   },
   "blain": {
    "evenements": 99,
-   "avec_photo": 40,
-   "photo_du_lieu": 40,
-   "sans_photo": 59,
+   "avec_photo": 42,
+   "photo_du_lieu": 42,
+   "sans_photo": 57,
    "lieux": 36,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 76,
-    "Pays de la Loire": 23,
+    "DATAtourisme": 78,
+    "Pays de la Loire": 21,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "aizenay": {
    "evenements": 99,
-   "avec_photo": 49,
-   "photo_du_lieu": 43,
-   "sans_photo": 50,
+   "avec_photo": 51,
+   "photo_du_lieu": 45,
+   "sans_photo": 48,
    "lieux": 25,
    "sources": {
     "OpenAgenda": 4,
@@ -5044,13 +5044,13 @@
    }
   },
   "la-ferte-sous-jouarre": {
-   "evenements": 10,
-   "avec_photo": 8,
+   "evenements": 9,
+   "avec_photo": 7,
    "photo_du_lieu": 4,
    "sans_photo": 2,
    "lieux": 29,
    "sources": {
-    "OpenAgenda": 3,
+    "OpenAgenda": 2,
     "Que faire à Paris": 2,
     "DATAtourisme": 0,
     "Pays de la Loire": 0,
@@ -5060,9 +5060,9 @@
   },
   "carentan-les-marais": {
    "evenements": 99,
-   "avec_photo": 72,
-   "photo_du_lieu": 6,
-   "sans_photo": 27,
+   "avec_photo": 76,
+   "photo_du_lieu": 7,
+   "sans_photo": 23,
    "lieux": 24,
    "sources": {
     "OpenAgenda": 3,
@@ -5074,15 +5074,15 @@
    }
   },
   "ploermel": {
-   "evenements": 62,
-   "avec_photo": 27,
-   "photo_du_lieu": 27,
-   "sans_photo": 35,
+   "evenements": 58,
+   "avec_photo": 25,
+   "photo_du_lieu": 25,
+   "sans_photo": 33,
    "lieux": 38,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 62,
+    "DATAtourisme": 58,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -5119,24 +5119,24 @@
    }
   },
   "parthenay": {
-   "evenements": 93,
-   "avec_photo": 90,
+   "evenements": 86,
+   "avec_photo": 83,
    "photo_du_lieu": 5,
    "sans_photo": 3,
    "lieux": 40,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 93,
+    "DATAtourisme": 86,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "mazamet": {
-   "evenements": 20,
-   "avec_photo": 13,
-   "photo_du_lieu": 4,
+   "evenements": 19,
+   "avec_photo": 12,
+   "photo_du_lieu": 3,
    "sans_photo": 7,
    "lieux": 18,
    "sources": {
@@ -5144,52 +5144,52 @@
     "Que faire à Paris": 0,
     "DATAtourisme": 6,
     "Pays de la Loire": 0,
-    "Ticketmaster": 4,
+    "Ticketmaster": 3,
     "Facebook": 5
    }
   },
   "pont-audemer": {
-   "evenements": 99,
-   "avec_photo": 65,
-   "photo_du_lieu": 57,
+   "evenements": 100,
+   "avec_photo": 66,
+   "photo_du_lieu": 59,
    "sans_photo": 34,
    "lieux": 38,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 97,
+    "DATAtourisme": 98,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "loudeac": {
-   "evenements": 66,
-   "avec_photo": 39,
-   "photo_du_lieu": 39,
-   "sans_photo": 27,
+   "evenements": 64,
+   "avec_photo": 38,
+   "photo_du_lieu": 38,
+   "sans_photo": 26,
    "lieux": 31,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 65,
+    "DATAtourisme": 63,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "leguevin": {
-   "evenements": 130,
-   "avec_photo": 111,
+   "evenements": 129,
+   "avec_photo": 109,
    "photo_du_lieu": 45,
-   "sans_photo": 19,
+   "sans_photo": 20,
    "lieux": 59,
    "sources": {
     "OpenAgenda": 36,
     "Que faire à Paris": 0,
-    "DATAtourisme": 64,
+    "DATAtourisme": 62,
     "Pays de la Loire": 0,
-    "Ticketmaster": 30,
+    "Ticketmaster": 31,
     "Facebook": 0
    }
   },
@@ -5209,30 +5209,30 @@
    }
   },
   "saint-amand-montrond": {
-   "evenements": 52,
-   "avec_photo": 37,
+   "evenements": 51,
+   "avec_photo": 36,
    "photo_du_lieu": 2,
    "sans_photo": 15,
    "lieux": 43,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 52,
+    "DATAtourisme": 51,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "figeac": {
-   "evenements": 100,
-   "avec_photo": 55,
-   "photo_du_lieu": 3,
-   "sans_photo": 45,
+   "evenements": 99,
+   "avec_photo": 53,
+   "photo_du_lieu": 2,
+   "sans_photo": 46,
    "lieux": 51,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 100,
+    "DATAtourisme": 99,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -5240,14 +5240,14 @@
   },
   "mezidon-vallee-d-auge": {
    "evenements": 100,
-   "avec_photo": 67,
+   "avec_photo": 66,
    "photo_du_lieu": 31,
-   "sans_photo": 33,
+   "sans_photo": 34,
    "lieux": 62,
    "sources": {
-    "OpenAgenda": 6,
+    "OpenAgenda": 8,
     "Que faire à Paris": 0,
-    "DATAtourisme": 91,
+    "DATAtourisme": 89,
     "Pays de la Loire": 0,
     "Ticketmaster": 3,
     "Facebook": 0
@@ -5269,85 +5269,85 @@
    }
   },
   "revel": {
-   "evenements": 77,
-   "avec_photo": 45,
-   "photo_du_lieu": 26,
-   "sans_photo": 32,
+   "evenements": 74,
+   "avec_photo": 43,
+   "photo_du_lieu": 24,
+   "sans_photo": 31,
    "lieux": 32,
    "sources": {
     "OpenAgenda": 6,
     "Que faire à Paris": 0,
-    "DATAtourisme": 68,
+    "DATAtourisme": 65,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 3
    }
   },
   "cosne-cours-sur-loire": {
-   "evenements": 67,
-   "avec_photo": 48,
-   "photo_du_lieu": 19,
-   "sans_photo": 19,
+   "evenements": 63,
+   "avec_photo": 46,
+   "photo_du_lieu": 18,
+   "sans_photo": 17,
    "lieux": 39,
    "sources": {
     "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 62,
+    "DATAtourisme": 58,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "saint-jean-d-illac": {
-   "evenements": 91,
-   "avec_photo": 86,
-   "photo_du_lieu": 25,
+   "evenements": 89,
+   "avec_photo": 84,
+   "photo_du_lieu": 24,
    "sans_photo": 5,
    "lieux": 36,
    "sources": {
-    "OpenAgenda": 70,
+    "OpenAgenda": 69,
     "Que faire à Paris": 0,
-    "DATAtourisme": 3,
+    "DATAtourisme": 2,
     "Pays de la Loire": 0,
     "Ticketmaster": 18,
     "Facebook": 0
    }
   },
   "saint-remy-de-provence": {
-   "evenements": 146,
-   "avec_photo": 138,
+   "evenements": 154,
+   "avec_photo": 147,
    "photo_du_lieu": 6,
-   "sans_photo": 8,
+   "sans_photo": 7,
    "lieux": 62,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 137,
+    "DATAtourisme": 146,
     "Pays de la Loire": 0,
-    "Ticketmaster": 8,
+    "Ticketmaster": 7,
     "Facebook": 0
    }
   },
   "nort-sur-erdre": {
-   "evenements": 98,
-   "avec_photo": 66,
-   "photo_du_lieu": 50,
-   "sans_photo": 32,
+   "evenements": 97,
+   "avec_photo": 64,
+   "photo_du_lieu": 48,
+   "sans_photo": 33,
    "lieux": 37,
    "sources": {
     "OpenAgenda": 16,
     "Que faire à Paris": 0,
-    "DATAtourisme": 67,
-    "Pays de la Loire": 9,
-    "Ticketmaster": 6,
+    "DATAtourisme": 65,
+    "Pays de la Loire": 11,
+    "Ticketmaster": 5,
     "Facebook": 0
    }
   },
   "redon": {
    "evenements": 99,
-   "avec_photo": 38,
-   "photo_du_lieu": 37,
-   "sans_photo": 61,
+   "avec_photo": 39,
+   "photo_du_lieu": 38,
+   "sans_photo": 60,
    "lieux": 59,
    "sources": {
     "OpenAgenda": 1,
@@ -5359,13 +5359,13 @@
    }
   },
   "albert": {
-   "evenements": 4,
-   "avec_photo": 2,
+   "evenements": 3,
+   "avec_photo": 1,
    "photo_du_lieu": 1,
    "sans_photo": 2,
    "lieux": 31,
    "sources": {
-    "OpenAgenda": 1,
+    "OpenAgenda": 0,
     "Que faire à Paris": 0,
     "DATAtourisme": 2,
     "Pays de la Loire": 0,
@@ -5374,45 +5374,45 @@
    }
   },
   "vallet": {
-   "evenements": 91,
+   "evenements": 90,
    "avec_photo": 51,
-   "photo_du_lieu": 24,
-   "sans_photo": 40,
+   "photo_du_lieu": 23,
+   "sans_photo": 39,
    "lieux": 34,
    "sources": {
-    "OpenAgenda": 30,
+    "OpenAgenda": 31,
     "Que faire à Paris": 0,
     "DATAtourisme": 45,
-    "Pays de la Loire": 5,
+    "Pays de la Loire": 3,
     "Ticketmaster": 11,
     "Facebook": 0
    }
   },
   "clermont-l-herault": {
-   "evenements": 148,
-   "avec_photo": 52,
+   "evenements": 143,
+   "avec_photo": 54,
    "photo_du_lieu": 1,
-   "sans_photo": 96,
+   "sans_photo": 89,
    "lieux": 31,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 148,
+    "DATAtourisme": 143,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "tonneins": {
-   "evenements": 99,
-   "avec_photo": 94,
+   "evenements": 98,
+   "avec_photo": 93,
    "photo_du_lieu": 10,
    "sans_photo": 5,
    "lieux": 45,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 98,
+    "DATAtourisme": 97,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -5420,9 +5420,9 @@
   },
   "lucon": {
    "evenements": 100,
-   "avec_photo": 51,
-   "photo_du_lieu": 51,
-   "sans_photo": 49,
+   "avec_photo": 50,
+   "photo_du_lieu": 50,
+   "sans_photo": 50,
    "lieux": 33,
    "sources": {
     "OpenAgenda": 0,
@@ -5435,31 +5435,31 @@
   },
   "guichen": {
    "evenements": 95,
-   "avec_photo": 86,
-   "photo_du_lieu": 23,
-   "sans_photo": 9,
+   "avec_photo": 84,
+   "photo_du_lieu": 20,
+   "sans_photo": 11,
    "lieux": 75,
    "sources": {
     "OpenAgenda": 86,
     "Que faire à Paris": 0,
-    "DATAtourisme": 4,
+    "DATAtourisme": 3,
     "Pays de la Loire": 0,
-    "Ticketmaster": 5,
+    "Ticketmaster": 6,
     "Facebook": 0
    }
   },
   "saint-philbert-de-grand-lieu": {
    "evenements": 98,
-   "avec_photo": 74,
-   "photo_du_lieu": 40,
-   "sans_photo": 24,
+   "avec_photo": 77,
+   "photo_du_lieu": 43,
+   "sans_photo": 21,
    "lieux": 37,
    "sources": {
-    "OpenAgenda": 34,
+    "OpenAgenda": 33,
     "Que faire à Paris": 0,
-    "DATAtourisme": 41,
-    "Pays de la Loire": 1,
-    "Ticketmaster": 22,
+    "DATAtourisme": 37,
+    "Pays de la Loire": 2,
+    "Ticketmaster": 26,
     "Facebook": 0
    }
   },
@@ -5480,29 +5480,29 @@
   },
   "liffre": {
    "evenements": 97,
-   "avec_photo": 86,
+   "avec_photo": 87,
    "photo_du_lieu": 26,
-   "sans_photo": 11,
+   "sans_photo": 10,
    "lieux": 36,
    "sources": {
-    "OpenAgenda": 75,
+    "OpenAgenda": 76,
     "Que faire à Paris": 0,
-    "DATAtourisme": 10,
+    "DATAtourisme": 9,
     "Pays de la Loire": 0,
     "Ticketmaster": 12,
     "Facebook": 0
    }
   },
   "livron-sur-drome": {
-   "evenements": 99,
+   "evenements": 98,
    "avec_photo": 57,
    "photo_du_lieu": 50,
-   "sans_photo": 42,
+   "sans_photo": 41,
    "lieux": 35,
    "sources": {
     "OpenAgenda": 7,
     "Que faire à Paris": 0,
-    "DATAtourisme": 92,
+    "DATAtourisme": 91,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -5510,9 +5510,9 @@
   },
   "nogent-le-rotrou": {
    "evenements": 100,
-   "avec_photo": 50,
-   "photo_du_lieu": 38,
-   "sans_photo": 50,
+   "avec_photo": 52,
+   "photo_du_lieu": 40,
+   "sans_photo": 48,
    "lieux": 21,
    "sources": {
     "OpenAgenda": 0,
@@ -5525,14 +5525,14 @@
   },
   "paray-le-monial": {
    "evenements": 70,
-   "avec_photo": 29,
+   "avec_photo": 30,
    "photo_du_lieu": 25,
-   "sans_photo": 41,
+   "sans_photo": 40,
    "lieux": 52,
    "sources": {
-    "OpenAgenda": 2,
+    "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 68,
+    "DATAtourisme": 67,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -5540,9 +5540,9 @@
   },
   "valreas": {
    "evenements": 97,
-   "avec_photo": 50,
-   "photo_du_lieu": 50,
-   "sans_photo": 47,
+   "avec_photo": 46,
+   "photo_du_lieu": 46,
+   "sans_photo": 51,
    "lieux": 46,
    "sources": {
     "OpenAgenda": 0,
@@ -5554,30 +5554,30 @@
    }
   },
   "ussel": {
-   "evenements": 51,
-   "avec_photo": 39,
+   "evenements": 50,
+   "avec_photo": 38,
    "photo_du_lieu": 1,
    "sans_photo": 12,
    "lieux": 27,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 50,
+    "DATAtourisme": 49,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "capbreton": {
-   "evenements": 195,
-   "avec_photo": 183,
-   "photo_du_lieu": 12,
-   "sans_photo": 12,
+   "evenements": 190,
+   "avec_photo": 179,
+   "photo_du_lieu": 13,
+   "sans_photo": 11,
    "lieux": 179,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 192,
+    "DATAtourisme": 187,
     "Pays de la Loire": 0,
     "Ticketmaster": 2,
     "Facebook": 0
@@ -5599,15 +5599,15 @@
    }
   },
   "joigny": {
-   "evenements": 80,
-   "avec_photo": 52,
-   "photo_du_lieu": 41,
+   "evenements": 79,
+   "avec_photo": 51,
+   "photo_du_lieu": 40,
    "sans_photo": 28,
    "lieux": 31,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 75,
+    "DATAtourisme": 74,
     "Pays de la Loire": 0,
     "Ticketmaster": 3,
     "Facebook": 0
@@ -5616,28 +5616,28 @@
   "veauche": {
    "evenements": 94,
    "avec_photo": 54,
-   "photo_du_lieu": 35,
+   "photo_du_lieu": 36,
    "sans_photo": 40,
    "lieux": 30,
    "sources": {
     "OpenAgenda": 17,
     "Que faire à Paris": 0,
-    "DATAtourisme": 14,
+    "DATAtourisme": 15,
     "Pays de la Loire": 0,
     "Ticketmaster": 48,
-    "Facebook": 15
+    "Facebook": 14
    }
   },
   "saint-jean-de-monts": {
-   "evenements": 56,
-   "avec_photo": 32,
-   "photo_du_lieu": 29,
-   "sans_photo": 24,
+   "evenements": 55,
+   "avec_photo": 33,
+   "photo_du_lieu": 30,
+   "sans_photo": 22,
    "lieux": 92,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 52,
+    "DATAtourisme": 51,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
@@ -5659,15 +5659,15 @@
    }
   },
   "pithiviers": {
-   "evenements": 41,
-   "avec_photo": 34,
+   "evenements": 38,
+   "avec_photo": 32,
    "photo_du_lieu": 0,
-   "sans_photo": 7,
+   "sans_photo": 6,
    "lieux": 15,
    "sources": {
-    "OpenAgenda": 11,
+    "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 30,
+    "DATAtourisme": 28,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -5675,9 +5675,9 @@
   },
   "monistrol-sur-loire": {
    "evenements": 100,
-   "avec_photo": 51,
-   "photo_du_lieu": 50,
-   "sans_photo": 49,
+   "avec_photo": 52,
+   "photo_du_lieu": 51,
+   "sans_photo": 48,
    "lieux": 45,
    "sources": {
     "OpenAgenda": 1,
@@ -5689,16 +5689,16 @@
    }
   },
   "ombree-d-anjou": {
-   "evenements": 60,
+   "evenements": 62,
    "avec_photo": 17,
    "photo_du_lieu": 15,
-   "sans_photo": 43,
+   "sans_photo": 45,
    "lieux": 42,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
     "DATAtourisme": 38,
-    "Pays de la Loire": 18,
+    "Pays de la Loire": 20,
     "Ticketmaster": 0,
     "Facebook": 2
    }
@@ -5719,16 +5719,16 @@
    }
   },
   "les-hauts-d-anjou": {
-   "evenements": 100,
-   "avec_photo": 27,
-   "photo_du_lieu": 23,
+   "evenements": 99,
+   "avec_photo": 26,
+   "photo_du_lieu": 22,
    "sans_photo": 73,
    "lieux": 39,
    "sources": {
     "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 55,
-    "Pays de la Loire": 36,
+    "DATAtourisme": 57,
+    "Pays de la Loire": 33,
     "Ticketmaster": 4,
     "Facebook": 0
    }
@@ -5742,22 +5742,22 @@
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 89,
-    "Pays de la Loire": 10,
+    "DATAtourisme": 88,
+    "Pays de la Loire": 11,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "soustons": {
-   "evenements": 134,
-   "avec_photo": 122,
-   "photo_du_lieu": 11,
+   "evenements": 130,
+   "avec_photo": 118,
+   "photo_du_lieu": 10,
    "sans_photo": 12,
    "lieux": 72,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 132,
+    "DATAtourisme": 128,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
@@ -5779,15 +5779,15 @@
    }
   },
   "crest": {
-   "evenements": 99,
-   "avec_photo": 43,
-   "photo_du_lieu": 37,
-   "sans_photo": 56,
+   "evenements": 98,
+   "avec_photo": 44,
+   "photo_du_lieu": 36,
+   "sans_photo": 54,
    "lieux": 45,
    "sources": {
-    "OpenAgenda": 7,
+    "OpenAgenda": 8,
     "Que faire à Paris": 0,
-    "DATAtourisme": 92,
+    "DATAtourisme": 90,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -5795,27 +5795,27 @@
   },
   "janze": {
    "evenements": 97,
-   "avec_photo": 67,
-   "photo_du_lieu": 24,
-   "sans_photo": 30,
+   "avec_photo": 68,
+   "photo_du_lieu": 26,
+   "sans_photo": 29,
    "lieux": 35,
    "sources": {
-    "OpenAgenda": 57,
+    "OpenAgenda": 58,
     "Que faire à Paris": 0,
-    "DATAtourisme": 33,
+    "DATAtourisme": 32,
     "Pays de la Loire": 0,
     "Ticketmaster": 7,
     "Facebook": 0
    }
   },
   "crolles": {
-   "evenements": 72,
-   "avec_photo": 55,
+   "evenements": 70,
+   "avec_photo": 53,
    "photo_du_lieu": 29,
    "sans_photo": 17,
    "lieux": 67,
    "sources": {
-    "OpenAgenda": 19,
+    "OpenAgenda": 17,
     "Que faire à Paris": 0,
     "DATAtourisme": 2,
     "Pays de la Loire": 0,
@@ -5824,15 +5824,15 @@
    }
   },
   "roussillon": {
-   "evenements": 52,
+   "evenements": 50,
    "avec_photo": 28,
    "photo_du_lieu": 15,
-   "sans_photo": 24,
+   "sans_photo": 22,
    "lieux": 30,
    "sources": {
     "OpenAgenda": 13,
     "Que faire à Paris": 0,
-    "DATAtourisme": 38,
+    "DATAtourisme": 36,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
@@ -5856,13 +5856,13 @@
   "port-saint-louis-du-rhone": {
    "evenements": 98,
    "avec_photo": 85,
-   "photo_du_lieu": 9,
+   "photo_du_lieu": 7,
    "sans_photo": 13,
    "lieux": 25,
    "sources": {
-    "OpenAgenda": 11,
+    "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 77,
+    "DATAtourisme": 78,
     "Pays de la Loire": 0,
     "Ticketmaster": 10,
     "Facebook": 0
@@ -5870,53 +5870,53 @@
   },
   "mauleon": {
    "evenements": 98,
-   "avec_photo": 54,
+   "avec_photo": 53,
    "photo_du_lieu": 38,
-   "sans_photo": 44,
+   "sans_photo": 45,
    "lieux": 75,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 87,
-    "Pays de la Loire": 4,
+    "DATAtourisme": 88,
+    "Pays de la Loire": 3,
     "Ticketmaster": 7,
     "Facebook": 0
    }
   },
   "chantonnay": {
-   "evenements": 49,
-   "avec_photo": 26,
-   "photo_du_lieu": 26,
+   "evenements": 48,
+   "avec_photo": 25,
+   "photo_du_lieu": 25,
    "sans_photo": 23,
    "lieux": 22,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 46,
+    "DATAtourisme": 45,
     "Pays de la Loire": 0,
     "Ticketmaster": 1,
     "Facebook": 0
    }
   },
   "chateauneuf-sur-loire": {
-   "evenements": 97,
-   "avec_photo": 73,
+   "evenements": 96,
+   "avec_photo": 74,
    "photo_du_lieu": 13,
-   "sans_photo": 24,
+   "sans_photo": 22,
    "lieux": 42,
    "sources": {
     "OpenAgenda": 53,
     "Que faire à Paris": 0,
-    "DATAtourisme": 44,
+    "DATAtourisme": 43,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "bormes-les-mimosas": {
-   "evenements": 31,
-   "avec_photo": 16,
-   "photo_du_lieu": 15,
+   "evenements": 30,
+   "avec_photo": 15,
+   "photo_du_lieu": 14,
    "sans_photo": 15,
    "lieux": 49,
    "sources": {
@@ -5924,33 +5924,33 @@
     "Que faire à Paris": 0,
     "DATAtourisme": 17,
     "Pays de la Loire": 0,
-    "Ticketmaster": 11,
+    "Ticketmaster": 10,
     "Facebook": 3
    }
   },
   "privas": {
-   "evenements": 71,
-   "avec_photo": 46,
-   "photo_du_lieu": 45,
+   "evenements": 68,
+   "avec_photo": 43,
+   "photo_du_lieu": 42,
    "sans_photo": 25,
    "lieux": 35,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 61,
+    "DATAtourisme": 59,
     "Pays de la Loire": 0,
-    "Ticketmaster": 6,
+    "Ticketmaster": 5,
     "Facebook": 4
    }
   },
   "vif": {
-   "evenements": 75,
-   "avec_photo": 50,
+   "evenements": 73,
+   "avec_photo": 48,
    "photo_du_lieu": 28,
    "sans_photo": 25,
    "lieux": 68,
    "sources": {
-    "OpenAgenda": 18,
+    "OpenAgenda": 16,
     "Que faire à Paris": 0,
     "DATAtourisme": 11,
     "Pays de la Loire": 0,
@@ -5975,29 +5975,29 @@
   },
   "pont-l-abbe": {
    "evenements": 97,
-   "avec_photo": 27,
-   "photo_du_lieu": 25,
-   "sans_photo": 70,
+   "avec_photo": 29,
+   "photo_du_lieu": 24,
+   "sans_photo": 68,
    "lieux": 39,
    "sources": {
-    "OpenAgenda": 3,
+    "OpenAgenda": 6,
     "Que faire à Paris": 0,
-    "DATAtourisme": 93,
+    "DATAtourisme": 89,
     "Pays de la Loire": 0,
-    "Ticketmaster": 1,
+    "Ticketmaster": 2,
     "Facebook": 0
    }
   },
   "orchies": {
-   "evenements": 95,
-   "avec_photo": 77,
-   "photo_du_lieu": 5,
-   "sans_photo": 18,
+   "evenements": 96,
+   "avec_photo": 76,
+   "photo_du_lieu": 6,
+   "sans_photo": 20,
    "lieux": 31,
    "sources": {
     "OpenAgenda": 66,
     "Que faire à Paris": 0,
-    "DATAtourisme": 15,
+    "DATAtourisme": 16,
     "Pays de la Loire": 0,
     "Ticketmaster": 14,
     "Facebook": 0
@@ -6005,9 +6005,9 @@
   },
   "saint-claude": {
    "evenements": 100,
-   "avec_photo": 51,
-   "photo_du_lieu": 40,
-   "sans_photo": 49,
+   "avec_photo": 50,
+   "photo_du_lieu": 39,
+   "sans_photo": 50,
    "lieux": 39,
    "sources": {
     "OpenAgenda": 0,
@@ -6036,7 +6036,7 @@
   "coutances": {
    "evenements": 100,
    "avec_photo": 68,
-   "photo_du_lieu": 19,
+   "photo_du_lieu": 18,
    "sans_photo": 32,
    "lieux": 40,
    "sources": {
@@ -6081,15 +6081,15 @@
    }
   },
   "03": {
-   "evenements": 93,
-   "avec_photo": 34,
-   "photo_du_lieu": 34,
-   "sans_photo": 59,
+   "evenements": 95,
+   "avec_photo": 31,
+   "photo_du_lieu": 31,
+   "sans_photo": 64,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 93,
+    "DATAtourisme": 95,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -6097,9 +6097,9 @@
   },
   "04": {
    "evenements": 19,
-   "avec_photo": 16,
+   "avec_photo": 17,
    "photo_du_lieu": 6,
-   "sans_photo": 3,
+   "sans_photo": 2,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 13,
@@ -6171,30 +6171,30 @@
    }
   },
   "09": {
-   "evenements": 5,
-   "avec_photo": 5,
-   "photo_du_lieu": 1,
+   "evenements": 4,
+   "avec_photo": 4,
+   "photo_du_lieu": 0,
    "sans_photo": 0,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 1,
+    "DATAtourisme": 0,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "10": {
-   "evenements": 63,
+   "evenements": 62,
    "avec_photo": 40,
    "photo_du_lieu": 7,
-   "sans_photo": 23,
+   "sans_photo": 22,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 62,
+    "DATAtourisme": 61,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -6216,45 +6216,45 @@
    }
   },
   "12": {
-   "evenements": 235,
+   "evenements": 239,
    "avec_photo": 21,
    "photo_du_lieu": 21,
-   "sans_photo": 214,
+   "sans_photo": 218,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 235,
+    "DATAtourisme": 239,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "13": {
-   "evenements": 20,
-   "avec_photo": 20,
+   "evenements": 19,
+   "avec_photo": 19,
    "photo_du_lieu": 0,
    "sans_photo": 0,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 19,
+    "DATAtourisme": 18,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "14": {
-   "evenements": 268,
-   "avec_photo": 167,
-   "photo_du_lieu": 129,
+   "evenements": 264,
+   "avec_photo": 163,
+   "photo_du_lieu": 127,
    "sans_photo": 101,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 6,
     "Que faire à Paris": 0,
-    "DATAtourisme": 262,
+    "DATAtourisme": 258,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -6276,133 +6276,103 @@
    }
   },
   "16": {
-   "evenements": 94,
-   "avec_photo": 50,
-   "photo_du_lieu": 42,
-   "sans_photo": 44,
+   "evenements": 93,
+   "avec_photo": 48,
+   "photo_du_lieu": 40,
+   "sans_photo": 45,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 10,
     "Que faire à Paris": 0,
-    "DATAtourisme": 84,
+    "DATAtourisme": 83,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "17": {
-   "evenements": 228,
-   "avec_photo": 123,
-   "photo_du_lieu": 123,
+   "evenements": 222,
+   "avec_photo": 117,
+   "photo_du_lieu": 117,
    "sans_photo": 105,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 228,
+    "DATAtourisme": 222,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "18": {
-   "evenements": 75,
-   "avec_photo": 50,
+   "evenements": 71,
+   "avec_photo": 46,
    "photo_du_lieu": 2,
    "sans_photo": 25,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 75,
+    "DATAtourisme": 71,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "19": {
-   "evenements": 116,
-   "avec_photo": 96,
+   "evenements": 112,
+   "avec_photo": 93,
    "photo_du_lieu": 5,
-   "sans_photo": 20,
+   "sans_photo": 19,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 12,
     "Que faire à Paris": 0,
-    "DATAtourisme": 104,
+    "DATAtourisme": 100,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "21": {
-   "evenements": 109,
-   "avec_photo": 42,
+   "evenements": 111,
+   "avec_photo": 44,
    "photo_du_lieu": 21,
    "sans_photo": 67,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 106,
+    "DATAtourisme": 108,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "22": {
-   "evenements": 308,
-   "avec_photo": 150,
-   "photo_du_lieu": 150,
-   "sans_photo": 158,
+   "evenements": 293,
+   "avec_photo": 142,
+   "photo_du_lieu": 142,
+   "sans_photo": 151,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 307,
+    "DATAtourisme": 292,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "23": {
-   "evenements": 156,
+   "evenements": 149,
    "avec_photo": 125,
-   "photo_du_lieu": 3,
-   "sans_photo": 31,
+   "photo_du_lieu": 6,
+   "sans_photo": 24,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 4,
-    "Que faire à Paris": 0,
-    "DATAtourisme": 152,
-    "Pays de la Loire": 0,
-    "Ticketmaster": 0,
-    "Facebook": 0
-   }
-  },
-  "24": {
-   "evenements": 407,
-   "avec_photo": 322,
-   "photo_du_lieu": 32,
-   "sans_photo": 85,
-   "lieux": 0,
-   "sources": {
-    "OpenAgenda": 3,
-    "Que faire à Paris": 0,
-    "DATAtourisme": 404,
-    "Pays de la Loire": 0,
-    "Ticketmaster": 0,
-    "Facebook": 0
-   }
-  },
-  "25": {
-   "evenements": 147,
-   "avec_photo": 62,
-   "photo_du_lieu": 32,
-   "sans_photo": 85,
-   "lieux": 0,
-   "sources": {
-    "OpenAgenda": 2,
     "Que faire à Paris": 0,
     "DATAtourisme": 145,
     "Pays de la Loire": 0,
@@ -6410,61 +6380,91 @@
     "Facebook": 0
    }
   },
+  "24": {
+   "evenements": 395,
+   "avec_photo": 313,
+   "photo_du_lieu": 33,
+   "sans_photo": 82,
+   "lieux": 0,
+   "sources": {
+    "OpenAgenda": 3,
+    "Que faire à Paris": 0,
+    "DATAtourisme": 392,
+    "Pays de la Loire": 0,
+    "Ticketmaster": 0,
+    "Facebook": 0
+   }
+  },
+  "25": {
+   "evenements": 150,
+   "avec_photo": 60,
+   "photo_du_lieu": 31,
+   "sans_photo": 90,
+   "lieux": 0,
+   "sources": {
+    "OpenAgenda": 2,
+    "Que faire à Paris": 0,
+    "DATAtourisme": 148,
+    "Pays de la Loire": 0,
+    "Ticketmaster": 0,
+    "Facebook": 0
+   }
+  },
   "26": {
-   "evenements": 131,
-   "avec_photo": 76,
-   "photo_du_lieu": 75,
-   "sans_photo": 55,
+   "evenements": 132,
+   "avec_photo": 71,
+   "photo_du_lieu": 70,
+   "sans_photo": 61,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 130,
+    "DATAtourisme": 131,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "27": {
-   "evenements": 44,
+   "evenements": 40,
    "avec_photo": 9,
    "photo_du_lieu": 9,
-   "sans_photo": 35,
+   "sans_photo": 31,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 44,
+    "DATAtourisme": 40,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "28": {
-   "evenements": 19,
-   "avec_photo": 17,
+   "evenements": 16,
+   "avec_photo": 14,
    "photo_du_lieu": 0,
    "sans_photo": 2,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 18,
+    "DATAtourisme": 15,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "29": {
-   "evenements": 353,
-   "avec_photo": 172,
-   "photo_du_lieu": 170,
-   "sans_photo": 181,
+   "evenements": 341,
+   "avec_photo": 162,
+   "photo_du_lieu": 160,
+   "sans_photo": 179,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 351,
+    "DATAtourisme": 339,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -6501,13 +6501,13 @@
    }
   },
   "30": {
-   "evenements": 7,
-   "avec_photo": 7,
+   "evenements": 6,
+   "avec_photo": 6,
    "photo_du_lieu": 3,
    "sans_photo": 0,
    "lieux": 0,
    "sources": {
-    "OpenAgenda": 4,
+    "OpenAgenda": 3,
     "Que faire à Paris": 0,
     "DATAtourisme": 3,
     "Pays de la Loire": 0,
@@ -6516,105 +6516,105 @@
    }
   },
   "31": {
-   "evenements": 124,
-   "avec_photo": 110,
-   "photo_du_lieu": 14,
-   "sans_photo": 14,
+   "evenements": 127,
+   "avec_photo": 111,
+   "photo_du_lieu": 15,
+   "sans_photo": 16,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 25,
     "Que faire à Paris": 0,
-    "DATAtourisme": 99,
+    "DATAtourisme": 102,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "32": {
-   "evenements": 48,
+   "evenements": 50,
    "avec_photo": 28,
    "photo_du_lieu": 17,
-   "sans_photo": 20,
+   "sans_photo": 22,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 21,
     "Que faire à Paris": 0,
-    "DATAtourisme": 27,
+    "DATAtourisme": 29,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "33": {
-   "evenements": 265,
-   "avec_photo": 238,
-   "photo_du_lieu": 36,
-   "sans_photo": 27,
+   "evenements": 255,
+   "avec_photo": 232,
+   "photo_du_lieu": 34,
+   "sans_photo": 23,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 264,
+    "DATAtourisme": 254,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "34": {
-   "evenements": 221,
+   "evenements": 216,
    "avec_photo": 14,
    "photo_du_lieu": 12,
-   "sans_photo": 207,
+   "sans_photo": 202,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 218,
+    "DATAtourisme": 213,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "35": {
-   "evenements": 81,
-   "avec_photo": 7,
-   "photo_du_lieu": 7,
-   "sans_photo": 74,
+   "evenements": 78,
+   "avec_photo": 5,
+   "photo_du_lieu": 5,
+   "sans_photo": 73,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 81,
+    "DATAtourisme": 78,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "36": {
-   "evenements": 145,
-   "avec_photo": 119,
+   "evenements": 140,
+   "avec_photo": 117,
    "photo_du_lieu": 0,
-   "sans_photo": 26,
+   "sans_photo": 23,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 145,
+    "DATAtourisme": 140,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "37": {
-   "evenements": 175,
+   "evenements": 174,
    "avec_photo": 143,
    "photo_du_lieu": 2,
-   "sans_photo": 32,
+   "sans_photo": 31,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 171,
+    "DATAtourisme": 170,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -6636,45 +6636,45 @@
    }
   },
   "39": {
-   "evenements": 196,
-   "avec_photo": 109,
+   "evenements": 203,
+   "avec_photo": 110,
    "photo_du_lieu": 75,
-   "sans_photo": 87,
+   "sans_photo": 93,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 196,
+    "DATAtourisme": 203,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "40": {
-   "evenements": 219,
-   "avec_photo": 185,
-   "photo_du_lieu": 10,
-   "sans_photo": 34,
+   "evenements": 211,
+   "avec_photo": 179,
+   "photo_du_lieu": 11,
+   "sans_photo": 32,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 218,
+    "DATAtourisme": 210,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "41": {
-   "evenements": 33,
-   "avec_photo": 30,
+   "evenements": 30,
+   "avec_photo": 27,
    "photo_du_lieu": 0,
    "sans_photo": 3,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 31,
+    "DATAtourisme": 28,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -6696,120 +6696,120 @@
    }
   },
   "43": {
-   "evenements": 194,
-   "avec_photo": 100,
-   "photo_du_lieu": 96,
+   "evenements": 190,
+   "avec_photo": 96,
+   "photo_du_lieu": 92,
    "sans_photo": 94,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 189,
+    "DATAtourisme": 185,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "44": {
-   "evenements": 78,
-   "avec_photo": 20,
-   "photo_du_lieu": 20,
-   "sans_photo": 58,
+   "evenements": 74,
+   "avec_photo": 19,
+   "photo_du_lieu": 19,
+   "sans_photo": 55,
    "lieux": 0,
    "sources": {
-    "OpenAgenda": 1,
+    "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 60,
-    "Pays de la Loire": 17,
+    "DATAtourisme": 59,
+    "Pays de la Loire": 15,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "45": {
-   "evenements": 167,
-   "avec_photo": 150,
+   "evenements": 158,
+   "avec_photo": 143,
    "photo_du_lieu": 1,
-   "sans_photo": 17,
+   "sans_photo": 15,
    "lieux": 0,
    "sources": {
-    "OpenAgenda": 30,
+    "OpenAgenda": 29,
     "Que faire à Paris": 0,
-    "DATAtourisme": 137,
+    "DATAtourisme": 129,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "46": {
-   "evenements": 179,
-   "avec_photo": 129,
-   "photo_du_lieu": 31,
-   "sans_photo": 50,
+   "evenements": 186,
+   "avec_photo": 140,
+   "photo_du_lieu": 33,
+   "sans_photo": 46,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 178,
+    "DATAtourisme": 185,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "47": {
-   "evenements": 158,
-   "avec_photo": 133,
-   "photo_du_lieu": 25,
-   "sans_photo": 25,
+   "evenements": 154,
+   "avec_photo": 130,
+   "photo_du_lieu": 23,
+   "sans_photo": 24,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 3,
     "Que faire à Paris": 0,
-    "DATAtourisme": 155,
+    "DATAtourisme": 151,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "48": {
-   "evenements": 205,
-   "avec_photo": 161,
+   "evenements": 212,
+   "avec_photo": 162,
    "photo_du_lieu": 10,
-   "sans_photo": 44,
+   "sans_photo": 50,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 204,
+    "DATAtourisme": 211,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "49": {
-   "evenements": 23,
+   "evenements": 24,
    "avec_photo": 3,
    "photo_du_lieu": 3,
-   "sans_photo": 20,
+   "sans_photo": 21,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
     "DATAtourisme": 18,
-    "Pays de la Loire": 5,
+    "Pays de la Loire": 6,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "50": {
-   "evenements": 121,
-   "avec_photo": 98,
+   "evenements": 117,
+   "avec_photo": 95,
    "photo_du_lieu": 14,
-   "sans_photo": 23,
+   "sans_photo": 22,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 121,
+    "DATAtourisme": 117,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -6831,31 +6831,31 @@
    }
   },
   "52": {
-   "evenements": 69,
-   "avec_photo": 51,
-   "photo_du_lieu": 15,
-   "sans_photo": 18,
+   "evenements": 68,
+   "avec_photo": 49,
+   "photo_du_lieu": 14,
+   "sans_photo": 19,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 11,
     "Que faire à Paris": 0,
-    "DATAtourisme": 58,
+    "DATAtourisme": 57,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "53": {
-   "evenements": 116,
-   "avec_photo": 37,
-   "photo_du_lieu": 36,
-   "sans_photo": 79,
+   "evenements": 108,
+   "avec_photo": 33,
+   "photo_du_lieu": 32,
+   "sans_photo": 75,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 97,
-    "Pays de la Loire": 18,
+    "DATAtourisme": 91,
+    "Pays de la Loire": 16,
     "Ticketmaster": 0,
     "Facebook": 0
    }
@@ -6876,60 +6876,60 @@
    }
   },
   "55": {
-   "evenements": 46,
-   "avec_photo": 33,
-   "photo_du_lieu": 8,
+   "evenements": 45,
+   "avec_photo": 32,
+   "photo_du_lieu": 7,
    "sans_photo": 13,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 45,
+    "DATAtourisme": 44,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "56": {
-   "evenements": 101,
-   "avec_photo": 53,
-   "photo_du_lieu": 49,
-   "sans_photo": 48,
+   "evenements": 96,
+   "avec_photo": 50,
+   "photo_du_lieu": 46,
+   "sans_photo": 46,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 97,
+    "DATAtourisme": 92,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "57": {
-   "evenements": 66,
-   "avec_photo": 43,
-   "photo_du_lieu": 18,
+   "evenements": 62,
+   "avec_photo": 39,
+   "photo_du_lieu": 16,
    "sans_photo": 23,
    "lieux": 0,
    "sources": {
-    "OpenAgenda": 15,
+    "OpenAgenda": 14,
     "Que faire à Paris": 0,
-    "DATAtourisme": 51,
+    "DATAtourisme": 48,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "58": {
-   "evenements": 133,
-   "avec_photo": 88,
-   "photo_du_lieu": 37,
-   "sans_photo": 45,
+   "evenements": 125,
+   "avec_photo": 81,
+   "photo_du_lieu": 32,
+   "sans_photo": 44,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 133,
+    "DATAtourisme": 125,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -6966,30 +6966,30 @@
    }
   },
   "61": {
-   "evenements": 128,
-   "avec_photo": 50,
-   "photo_du_lieu": 49,
-   "sans_photo": 78,
+   "evenements": 126,
+   "avec_photo": 49,
+   "photo_du_lieu": 48,
+   "sans_photo": 77,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 123,
+    "DATAtourisme": 121,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "62": {
-   "evenements": 15,
+   "evenements": 26,
    "avec_photo": 2,
    "photo_du_lieu": 0,
-   "sans_photo": 13,
+   "sans_photo": 24,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 2,
     "Que faire à Paris": 0,
-    "DATAtourisme": 13,
+    "DATAtourisme": 24,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -7011,88 +7011,88 @@
    }
   },
   "64": {
-   "evenements": 398,
-   "avec_photo": 336,
-   "photo_du_lieu": 38,
-   "sans_photo": 62,
+   "evenements": 379,
+   "avec_photo": 326,
+   "photo_du_lieu": 37,
+   "sans_photo": 53,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 397,
+    "DATAtourisme": 378,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "65": {
-   "evenements": 418,
-   "avec_photo": 88,
-   "photo_du_lieu": 87,
-   "sans_photo": 330,
+   "evenements": 414,
+   "avec_photo": 83,
+   "photo_du_lieu": 82,
+   "sans_photo": 331,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 417,
+    "DATAtourisme": 413,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "66": {
-   "evenements": 133,
+   "evenements": 130,
    "avec_photo": 75,
    "photo_du_lieu": 4,
-   "sans_photo": 58,
+   "sans_photo": 55,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 129,
+    "DATAtourisme": 126,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "67": {
-   "evenements": 182,
-   "avec_photo": 57,
+   "evenements": 178,
+   "avec_photo": 58,
    "photo_du_lieu": 1,
-   "sans_photo": 125,
+   "sans_photo": 120,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 182,
+    "DATAtourisme": 178,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "68": {
-   "evenements": 202,
-   "avec_photo": 101,
+   "evenements": 200,
+   "avec_photo": 98,
    "photo_du_lieu": 6,
-   "sans_photo": 101,
+   "sans_photo": 102,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 202,
+    "DATAtourisme": 200,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "69": {
-   "evenements": 13,
-   "avec_photo": 5,
+   "evenements": 12,
+   "avec_photo": 4,
    "photo_du_lieu": 0,
    "sans_photo": 8,
    "lieux": 0,
    "sources": {
-    "OpenAgenda": 12,
+    "OpenAgenda": 11,
     "Que faire à Paris": 0,
     "DATAtourisme": 1,
     "Pays de la Loire": 0,
@@ -7101,28 +7101,28 @@
    }
   },
   "70": {
-   "evenements": 103,
-   "avec_photo": 53,
-   "photo_du_lieu": 48,
-   "sans_photo": 50,
+   "evenements": 97,
+   "avec_photo": 52,
+   "photo_du_lieu": 46,
+   "sans_photo": 45,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 102,
+    "DATAtourisme": 96,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "71": {
-   "evenements": 162,
+   "evenements": 163,
    "avec_photo": 82,
-   "photo_du_lieu": 67,
-   "sans_photo": 80,
+   "photo_du_lieu": 66,
+   "sans_photo": 81,
    "lieux": 0,
    "sources": {
-    "OpenAgenda": 5,
+    "OpenAgenda": 6,
     "Que faire à Paris": 0,
     "DATAtourisme": 157,
     "Pays de la Loire": 0,
@@ -7131,16 +7131,16 @@
    }
   },
   "72": {
-   "evenements": 115,
-   "avec_photo": 44,
-   "photo_du_lieu": 42,
-   "sans_photo": 71,
+   "evenements": 114,
+   "avec_photo": 42,
+   "photo_du_lieu": 41,
+   "sans_photo": 72,
    "lieux": 0,
    "sources": {
-    "OpenAgenda": 2,
+    "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 100,
-    "Pays de la Loire": 13,
+    "DATAtourisme": 99,
+    "Pays de la Loire": 14,
     "Ticketmaster": 0,
     "Facebook": 0
    }
@@ -7161,15 +7161,15 @@
    }
   },
   "74": {
-   "evenements": 9,
+   "evenements": 10,
    "avec_photo": 0,
    "photo_du_lieu": 0,
-   "sans_photo": 9,
+   "sans_photo": 10,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 9,
+    "DATAtourisme": 10,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -7191,15 +7191,15 @@
    }
   },
   "76": {
-   "evenements": 173,
-   "avec_photo": 78,
-   "photo_du_lieu": 78,
-   "sans_photo": 95,
+   "evenements": 166,
+   "avec_photo": 74,
+   "photo_du_lieu": 74,
+   "sans_photo": 92,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 173,
+    "DATAtourisme": 166,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -7236,30 +7236,30 @@
    }
   },
   "79": {
-   "evenements": 125,
-   "avec_photo": 97,
+   "evenements": 121,
+   "avec_photo": 94,
    "photo_du_lieu": 9,
-   "sans_photo": 28,
+   "sans_photo": 27,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 0,
     "Que faire à Paris": 0,
-    "DATAtourisme": 125,
+    "DATAtourisme": 121,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "80": {
-   "evenements": 57,
-   "avec_photo": 5,
+   "evenements": 58,
+   "avec_photo": 7,
    "photo_du_lieu": 0,
-   "sans_photo": 52,
+   "sans_photo": 51,
    "lieux": 0,
    "sources": {
-    "OpenAgenda": 3,
+    "OpenAgenda": 5,
     "Que faire à Paris": 0,
-    "DATAtourisme": 54,
+    "DATAtourisme": 53,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -7327,9 +7327,9 @@
   },
   "85": {
    "evenements": 90,
-   "avec_photo": 33,
-   "photo_du_lieu": 32,
-   "sans_photo": 57,
+   "avec_photo": 32,
+   "photo_du_lieu": 31,
+   "sans_photo": 58,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
@@ -7341,60 +7341,60 @@
    }
   },
   "86": {
-   "evenements": 88,
-   "avec_photo": 82,
-   "photo_du_lieu": 8,
-   "sans_photo": 6,
+   "evenements": 80,
+   "avec_photo": 75,
+   "photo_du_lieu": 7,
+   "sans_photo": 5,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 87,
+    "DATAtourisme": 79,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "87": {
-   "evenements": 164,
-   "avec_photo": 116,
-   "photo_du_lieu": 32,
-   "sans_photo": 48,
+   "evenements": 158,
+   "avec_photo": 112,
+   "photo_du_lieu": 29,
+   "sans_photo": 46,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 4,
     "Que faire à Paris": 0,
-    "DATAtourisme": 160,
+    "DATAtourisme": 154,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "88": {
-   "evenements": 126,
-   "avec_photo": 94,
+   "evenements": 129,
+   "avec_photo": 97,
    "photo_du_lieu": 7,
    "sans_photo": 32,
    "lieux": 0,
    "sources": {
-    "OpenAgenda": 17,
+    "OpenAgenda": 18,
     "Que faire à Paris": 0,
-    "DATAtourisme": 109,
+    "DATAtourisme": 111,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
    }
   },
   "89": {
-   "evenements": 96,
-   "avec_photo": 37,
-   "photo_du_lieu": 24,
-   "sans_photo": 59,
+   "evenements": 98,
+   "avec_photo": 34,
+   "photo_du_lieu": 20,
+   "sans_photo": 64,
    "lieux": 0,
    "sources": {
     "OpenAgenda": 1,
     "Que faire à Paris": 0,
-    "DATAtourisme": 95,
+    "DATAtourisme": 97,
     "Pays de la Loire": 0,
     "Ticketmaster": 0,
     "Facebook": 0
@@ -7492,11 +7492,11 @@
   }
  },
  "images": {
-  "verifiees_ce_passage": 57,
-  "generiques_ecartees": 210,
-  "avec_affiche": 24933,
-  "total": 60565
+  "verifiees_ce_passage": 242,
+  "generiques_ecartees": 205,
+  "avec_affiche": 24800,
+  "total": 60187
  },
- "genere": "2026-12-09T21:58:57",
- "minutes": 7.5
+ "genere": "2026-12-10T17:35:07",
+ "minutes": 7.2
 }
