@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:35:07",
+ "generated": "2026-12-11T18:52:53",
  "pays": "FR",
  "_aide": "Villes et départements de France de Vivyo (pas encore ouverts dans l'app : REPRISE/13-france.md). Chaque ville a ses fichiers, au format de events.json et places.json. Un département contient les événements qui ne sont près d'aucune ville ouverte (à moins de son « rayon_km »). Une ville peu fournie est complétée jusqu'à « complete_jusqu_a_km » : un événement peut alors être aussi dans un autre fichier, avec le même « id ».",
  "villes": [
@@ -9,7 +9,7 @@
    "lat": 50.6372,
    "lon": 3.0633,
    "rayon_km": 15,
-   "evenements": 507,
+   "evenements": 496,
    "lieux": 1097,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lille/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lille/places.json"
@@ -20,7 +20,7 @@
    "lat": 48.8566,
    "lon": 2.3522,
    "rayon_km": 15,
-   "evenements": 3496,
+   "evenements": 3481,
    "lieux": 12748,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/paris/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/paris/places.json"
@@ -31,7 +31,7 @@
    "lat": 43.2965,
    "lon": 5.3698,
    "rayon_km": 15,
-   "evenements": 531,
+   "evenements": 547,
    "lieux": 1325,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/marseille/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/marseille/places.json"
@@ -53,7 +53,7 @@
    "lat": 43.6045,
    "lon": 1.444,
    "rayon_km": 15,
-   "evenements": 650,
+   "evenements": 635,
    "lieux": 1182,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/toulouse/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/toulouse/places.json"
@@ -64,7 +64,7 @@
    "lat": 43.7009,
    "lon": 7.2683,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 101,
    "lieux": 1022,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nice/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nice/places.json",
@@ -76,7 +76,7 @@
    "lat": 47.2184,
    "lon": -1.5536,
    "rayon_km": 15,
-   "evenements": 704,
+   "evenements": 684,
    "lieux": 910,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nantes/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nantes/places.json"
@@ -87,10 +87,11 @@
    "lat": 43.6108,
    "lon": 3.8767,
    "rayon_km": 15,
-   "evenements": 412,
+   "evenements": 411,
    "lieux": 903,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montpellier/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montpellier/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montpellier/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "strasbourg",
@@ -109,7 +110,7 @@
    "lat": 44.8412,
    "lon": -0.58,
    "rayon_km": 15,
-   "evenements": 547,
+   "evenements": 525,
    "lieux": 1255,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bordeaux/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bordeaux/places.json"
@@ -120,7 +121,7 @@
    "lat": 48.1114,
    "lon": -1.6801,
    "rayon_km": 15,
-   "evenements": 326,
+   "evenements": 319,
    "lieux": 636,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/rennes/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/rennes/places.json"
@@ -131,7 +132,7 @@
    "lat": 43.1204,
    "lon": 5.9325,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 97,
    "lieux": 318,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/toulon/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/toulon/places.json",
@@ -143,10 +144,11 @@
    "lat": 49.2583,
    "lon": 4.0315,
    "rayon_km": 15,
-   "evenements": 143,
+   "evenements": 139,
    "lieux": 343,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/reims/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/reims/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/reims/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "saint-etienne",
@@ -166,10 +168,11 @@
    "lat": 49.4943,
    "lon": 0.1078,
    "rayon_km": 15,
-   "evenements": 266,
+   "evenements": 268,
    "lieux": 333,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-havre/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-havre/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-havre/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "dijon",
@@ -177,7 +180,7 @@
    "lat": 47.3218,
    "lon": 5.0416,
    "rayon_km": 15,
-   "evenements": 120,
+   "evenements": 119,
    "lieux": 498,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/dijon/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/dijon/places.json"
@@ -188,10 +191,11 @@
    "lat": 47.4712,
    "lon": -0.548,
    "rayon_km": 15,
-   "evenements": 104,
+   "evenements": 115,
    "lieux": 437,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/angers/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/angers/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/angers/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "grenoble",
@@ -199,7 +203,7 @@
    "lat": 45.1864,
    "lon": 5.7364,
    "rayon_km": 15,
-   "evenements": 68,
+   "evenements": 70,
    "lieux": 785,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/grenoble/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/grenoble/places.json",
@@ -211,7 +215,7 @@
    "lat": 43.8367,
    "lon": 4.3602,
    "rayon_km": 15,
-   "evenements": 37,
+   "evenements": 33,
    "lieux": 307,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nimes/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nimes/places.json",
@@ -223,10 +227,11 @@
    "lat": 43.5298,
    "lon": 5.4474,
    "rayon_km": 15,
-   "evenements": 240,
+   "evenements": 287,
    "lieux": 410,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aix-en-provence/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aix-en-provence/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aix-en-provence/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "clermont-ferrand",
@@ -234,7 +239,7 @@
    "lat": 45.7797,
    "lon": 3.0865,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 92,
    "lieux": 426,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/clermont-ferrand/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/clermont-ferrand/places.json",
@@ -246,7 +251,7 @@
    "lat": 48.0075,
    "lon": 0.1974,
    "rayon_km": 15,
-   "evenements": 351,
+   "evenements": 354,
    "lieux": 254,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-mans/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-mans/places.json"
@@ -257,10 +262,11 @@
    "lat": 48.3913,
    "lon": -4.485,
    "rayon_km": 15,
-   "evenements": 219,
+   "evenements": 220,
    "lieux": 375,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/brest/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/brest/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/brest/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "tours",
@@ -268,10 +274,11 @@
    "lat": 47.3908,
    "lon": 0.6894,
    "rayon_km": 15,
-   "evenements": 130,
+   "evenements": 129,
    "lieux": 498,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/tours/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/tours/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/tours/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "amiens",
@@ -279,11 +286,10 @@
    "lat": 49.8941,
    "lon": 2.2957,
    "rayon_km": 15,
-   "evenements": 70,
+   "evenements": 68,
    "lieux": 302,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/amiens/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/amiens/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/amiens/places.json"
   },
   {
    "slug": "annecy",
@@ -291,7 +297,7 @@
    "lat": 45.8993,
    "lon": 6.1294,
    "rayon_km": 15,
-   "evenements": 47,
+   "evenements": 43,
    "lieux": 432,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/annecy/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/annecy/places.json",
@@ -303,10 +309,11 @@
    "lat": 45.8263,
    "lon": 1.2605,
    "rayon_km": 15,
-   "evenements": 210,
+   "evenements": 211,
    "lieux": 328,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/limoges/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/limoges/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/limoges/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "metz",
@@ -314,10 +321,11 @@
    "lat": 49.1196,
    "lon": 6.1764,
    "rayon_km": 15,
-   "evenements": 269,
+   "evenements": 276,
    "lieux": 410,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/metz/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/metz/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/metz/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "perpignan",
@@ -325,7 +333,7 @@
    "lat": 42.6994,
    "lon": 2.8947,
    "rayon_km": 15,
-   "evenements": 249,
+   "evenements": 242,
    "lieux": 318,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/perpignan/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/perpignan/places.json"
@@ -336,7 +344,7 @@
    "lat": 47.2377,
    "lon": 6.0239,
    "rayon_km": 15,
-   "evenements": 128,
+   "evenements": 126,
    "lieux": 248,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/besancon/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/besancon/places.json"
@@ -347,7 +355,7 @@
    "lat": 49.4434,
    "lon": 1.1,
    "rayon_km": 15,
-   "evenements": 276,
+   "evenements": 271,
    "lieux": 556,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/rouen/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/rouen/places.json"
@@ -358,10 +366,11 @@
    "lat": 47.9028,
    "lon": 1.9093,
    "rayon_km": 15,
-   "evenements": 105,
+   "evenements": 109,
    "lieux": 327,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/orleans/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/orleans/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/orleans/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "caen",
@@ -369,10 +378,11 @@
    "lat": 49.1811,
    "lon": -0.3731,
    "rayon_km": 15,
-   "evenements": 274,
+   "evenements": 273,
    "lieux": 459,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/caen/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/caen/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/caen/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "mulhouse",
@@ -380,10 +390,11 @@
    "lat": 47.7505,
    "lon": 7.336,
    "rayon_km": 15,
-   "evenements": 154,
+   "evenements": 164,
    "lieux": 213,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mulhouse/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mulhouse/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mulhouse/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "nancy",
@@ -391,10 +402,11 @@
    "lat": 48.6929,
    "lon": 6.1837,
    "rayon_km": 15,
-   "evenements": 141,
+   "evenements": 140,
    "lieux": 472,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nancy/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nancy/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nancy/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "avignon",
@@ -402,10 +414,11 @@
    "lat": 43.9493,
    "lon": 4.8053,
    "rayon_km": 15,
-   "evenements": 116,
+   "evenements": 129,
    "lieux": 409,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/avignon/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/avignon/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/avignon/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "poitiers",
@@ -416,8 +429,7 @@
    "evenements": 65,
    "lieux": 197,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/poitiers/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/poitiers/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/poitiers/places.json"
   },
   {
    "slug": "dunkerque",
@@ -425,7 +437,7 @@
    "lat": 51.0377,
    "lon": 2.3764,
    "rayon_km": 15,
-   "evenements": 24,
+   "evenements": 23,
    "lieux": 246,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/dunkerque/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/dunkerque/places.json",
@@ -437,7 +449,7 @@
    "lat": 48.8012,
    "lon": 2.1301,
    "rayon_km": 15,
-   "evenements": 628,
+   "evenements": 612,
    "lieux": 512,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/versailles/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/versailles/places.json"
@@ -448,10 +460,11 @@
    "lat": 43.343,
    "lon": 3.2138,
    "rayon_km": 15,
-   "evenements": 277,
+   "evenements": 274,
    "lieux": 145,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/beziers/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/beziers/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/beziers/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "pau",
@@ -459,7 +472,7 @@
    "lat": 43.2948,
    "lon": -0.3708,
    "rayon_km": 15,
-   "evenements": 349,
+   "evenements": 343,
    "lieux": 261,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pau/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pau/places.json"
@@ -470,7 +483,7 @@
    "lat": 46.1596,
    "lon": -1.1513,
    "rayon_km": 15,
-   "evenements": 145,
+   "evenements": 143,
    "lieux": 375,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-rochelle/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-rochelle/places.json"
@@ -481,11 +494,10 @@
    "lat": 49.6424,
    "lon": -1.6244,
    "rayon_km": 15,
-   "evenements": 68,
+   "evenements": 66,
    "lieux": 153,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cherbourg-en-cotentin/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cherbourg-en-cotentin/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cherbourg-en-cotentin/places.json"
   },
   {
    "slug": "antibes",
@@ -493,7 +505,7 @@
    "lat": 43.5813,
    "lon": 7.1279,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 123,
    "lieux": 354,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/antibes/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/antibes/places.json",
@@ -516,7 +528,7 @@
    "lat": 47.2733,
    "lon": -2.2139,
    "rayon_km": 15,
-   "evenements": 184,
+   "evenements": 203,
    "lieux": 168,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-nazaire/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-nazaire/places.json"
@@ -527,7 +539,7 @@
    "lat": 48.8496,
    "lon": 2.5524,
    "rayon_km": 15,
-   "evenements": 1802,
+   "evenements": 1805,
    "lieux": 445,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/noisy-le-grand/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/noisy-le-grand/places.json"
@@ -538,7 +550,7 @@
    "lat": 49.0525,
    "lon": 2.0353,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 95,
    "lieux": 118,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cergy/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cergy/places.json",
@@ -550,7 +562,7 @@
    "lat": 50.9526,
    "lon": 1.8546,
    "rayon_km": 15,
-   "evenements": 44,
+   "evenements": 42,
    "lieux": 92,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/calais/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/calais/places.json",
@@ -565,7 +577,8 @@
    "evenements": 248,
    "lieux": 201,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/colmar/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/colmar/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/colmar/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "evry-courcouronnes",
@@ -573,7 +586,7 @@
    "lat": 48.6238,
    "lon": 2.4295,
    "rayon_km": 15,
-   "evenements": 95,
+   "evenements": 98,
    "lieux": 160,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/evry-courcouronnes/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/evry-courcouronnes/places.json",
@@ -585,10 +598,11 @@
    "lat": 44.9333,
    "lon": 4.8921,
    "rayon_km": 15,
-   "evenements": 177,
+   "evenements": 175,
    "lieux": 192,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/valence/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/valence/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/valence/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "quimper",
@@ -596,7 +610,7 @@
    "lat": 47.9965,
    "lon": -4.1019,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 97,
    "lieux": 215,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/quimper/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/quimper/places.json",
@@ -611,8 +625,7 @@
    "evenements": 64,
    "lieux": 150,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bourges/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bourges/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bourges/places.json"
   },
   {
    "slug": "montauban",
@@ -620,7 +633,7 @@
    "lat": 44.0162,
    "lon": 1.3526,
    "rayon_km": 15,
-   "evenements": 36,
+   "evenements": 33,
    "lieux": 105,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montauban/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montauban/places.json",
@@ -632,7 +645,7 @@
    "lat": 48.2977,
    "lon": 4.074,
    "rayon_km": 15,
-   "evenements": 180,
+   "evenements": 174,
    "lieux": 174,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/troyes/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/troyes/places.json"
@@ -655,7 +668,7 @@
    "lat": 46.3237,
    "lon": -0.4648,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 95,
    "lieux": 121,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/niort/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/niort/places.json"
@@ -678,7 +691,7 @@
    "lat": 48.9974,
    "lon": 2.3783,
    "rayon_km": 15,
-   "evenements": 1515,
+   "evenements": 1493,
    "lieux": 286,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sarcelles/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sarcelles/places.json"
@@ -701,7 +714,7 @@
    "lat": 43.1839,
    "lon": 3.0038,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 109,
    "lieux": 113,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/narbonne/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/narbonne/places.json",
@@ -725,7 +738,7 @@
    "lat": 43.1197,
    "lon": 6.1301,
    "rayon_km": 15,
-   "evenements": 80,
+   "evenements": 78,
    "lieux": 132,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/hyeres/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/hyeres/places.json",
@@ -737,7 +750,7 @@
    "lat": 47.6584,
    "lon": -2.7609,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 95,
    "lieux": 228,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vannes/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vannes/places.json",
@@ -749,11 +762,10 @@
    "lat": 49.4296,
    "lon": 2.0818,
    "rayon_km": 15,
-   "evenements": 36,
+   "evenements": 35,
    "lieux": 103,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/beauvais/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/beauvais/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/beauvais/places.json"
   },
   {
    "slug": "la-roche-sur-yon",
@@ -761,11 +773,10 @@
    "lat": 46.6704,
    "lon": -1.4291,
    "rayon_km": 15,
-   "evenements": 90,
+   "evenements": 88,
    "lieux": 122,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-roche-sur-yon/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-roche-sur-yon/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-roche-sur-yon/places.json"
   },
   {
    "slug": "cholet",
@@ -773,7 +784,7 @@
    "lat": 47.0592,
    "lon": -0.8793,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 120,
    "lieux": 60,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cholet/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cholet/places.json",
@@ -785,10 +796,11 @@
    "lat": 43.4934,
    "lon": -1.4752,
    "rayon_km": 15,
-   "evenements": 370,
+   "evenements": 361,
    "lieux": 316,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bayonne/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bayonne/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bayonne/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "saint-quentin",
@@ -843,7 +855,7 @@
    "lat": 46.4969,
    "lon": -1.7844,
    "rayon_km": 15,
-   "evenements": 81,
+   "evenements": 80,
    "lieux": 171,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/les-sables-d-olonne/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/les-sables-d-olonne/places.json",
@@ -855,7 +867,7 @@
    "lat": 48.0706,
    "lon": -0.7737,
    "rayon_km": 15,
-   "evenements": 90,
+   "evenements": 91,
    "lieux": 137,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/laval/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/laval/places.json",
@@ -867,7 +879,7 @@
    "lat": 49.027,
    "lon": 1.1515,
    "rayon_km": 15,
-   "evenements": 49,
+   "evenements": 48,
    "lieux": 76,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/evreux/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/evreux/places.json",
@@ -879,10 +891,11 @@
    "lat": 43.4055,
    "lon": 5.0487,
    "rayon_km": 15,
-   "evenements": 178,
+   "evenements": 202,
    "lieux": 87,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/martigues/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/martigues/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/martigues/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "aubagne",
@@ -890,10 +903,11 @@
    "lat": 43.2924,
    "lon": 5.5695,
    "rayon_km": 15,
-   "evenements": 325,
+   "evenements": 328,
    "lieux": 153,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aubagne/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aubagne/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aubagne/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "saint-malo",
@@ -901,10 +915,11 @@
    "lat": 48.6515,
    "lon": -2.0228,
    "rayon_km": 15,
-   "evenements": 192,
+   "evenements": 189,
    "lieux": 306,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-malo/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-malo/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-malo/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "blois",
@@ -924,10 +939,11 @@
    "lat": 45.1595,
    "lon": 1.5341,
    "rayon_km": 15,
-   "evenements": 144,
+   "evenements": 149,
    "lieux": 89,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/brive-la-gaillarde/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/brive-la-gaillarde/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/brive-la-gaillarde/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "bastia",
@@ -958,11 +974,10 @@
    "lat": 43.2121,
    "lon": 2.3529,
    "rayon_km": 15,
-   "evenements": 63,
+   "evenements": 62,
    "lieux": 150,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/carcassonne/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/carcassonne/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/carcassonne/places.json"
   },
   {
    "slug": "melun",
@@ -970,7 +985,7 @@
    "lat": 48.5398,
    "lon": 2.6608,
    "rayon_km": 15,
-   "evenements": 63,
+   "evenements": 64,
    "lieux": 93,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/melun/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/melun/places.json",
@@ -982,7 +997,7 @@
    "lat": 47.6377,
    "lon": 6.8629,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 99,
    "lieux": 152,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/belfort/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/belfort/places.json",
@@ -994,7 +1009,7 @@
    "lat": 49.7601,
    "lon": 4.7194,
    "rayon_km": 15,
-   "evenements": 77,
+   "evenements": 74,
    "lieux": 107,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/charleville-mezieres/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/charleville-mezieres/places.json",
@@ -1006,10 +1021,11 @@
    "lat": 43.402,
    "lon": 3.6958,
    "rayon_km": 15,
-   "evenements": 132,
+   "evenements": 148,
    "lieux": 197,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sete/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sete/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sete/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "chalon-sur-saone",
@@ -1017,11 +1033,10 @@
    "lat": 46.7806,
    "lon": 4.8538,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 99,
    "lieux": 177,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chalon-sur-saone/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chalon-sur-saone/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chalon-sur-saone/places.json"
   },
   {
    "slug": "tarbes",
@@ -1029,7 +1044,7 @@
    "lat": 43.2331,
    "lon": 0.0781,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 97,
    "lieux": 115,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/tarbes/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/tarbes/places.json",
@@ -1041,10 +1056,11 @@
    "lat": 48.5137,
    "lon": -2.7641,
    "rayon_km": 15,
-   "evenements": 117,
+   "evenements": 115,
    "lieux": 148,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-brieuc/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-brieuc/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-brieuc/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "istres",
@@ -1052,10 +1068,11 @@
    "lat": 43.517,
    "lon": 4.9898,
    "rayon_km": 15,
-   "evenements": 150,
+   "evenements": 168,
    "lieux": 39,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/istres/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/istres/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/istres/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "mantes-la-jolie",
@@ -1063,7 +1080,7 @@
    "lat": 48.9889,
    "lon": 1.7153,
    "rayon_km": 15,
-   "evenements": 45,
+   "evenements": 44,
    "lieux": 70,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mantes-la-jolie/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mantes-la-jolie/places.json",
@@ -1075,7 +1092,7 @@
    "lat": 50.3578,
    "lon": 3.5241,
    "rayon_km": 15,
-   "evenements": 31,
+   "evenements": 28,
    "lieux": 194,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/valenciennes/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/valenciennes/places.json",
@@ -1087,11 +1104,10 @@
    "lat": 48.9566,
    "lon": 4.3631,
    "rayon_km": 15,
-   "evenements": 46,
+   "evenements": 45,
    "lieux": 62,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chalons-en-champagne/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chalons-en-champagne/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chalons-en-champagne/places.json"
   },
   {
    "slug": "chateauroux",
@@ -1099,11 +1115,10 @@
    "lat": 46.8111,
    "lon": 1.6914,
    "rayon_km": 15,
-   "evenements": 94,
+   "evenements": 91,
    "lieux": 90,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chateauroux/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chateauroux/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chateauroux/places.json"
   },
   {
    "slug": "arras",
@@ -1111,7 +1126,7 @@
    "lat": 50.2936,
    "lon": 2.7788,
    "rayon_km": 15,
-   "evenements": 79,
+   "evenements": 75,
    "lieux": 153,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/arras/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/arras/places.json",
@@ -1123,10 +1138,11 @@
    "lat": 49.3577,
    "lon": 6.1682,
    "rayon_km": 15,
-   "evenements": 153,
+   "evenements": 151,
    "lieux": 94,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/thionville/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/thionville/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/thionville/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "castres",
@@ -1158,7 +1174,7 @@
    "lat": 48.9411,
    "lon": 2.1583,
    "rayon_km": 15,
-   "evenements": 958,
+   "evenements": 935,
    "lieux": 331,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sartrouville/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sartrouville/places.json"
@@ -1169,10 +1185,11 @@
    "lat": 43.6407,
    "lon": 5.099,
    "rayon_km": 15,
-   "evenements": 110,
+   "evenements": 127,
    "lieux": 111,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/salon-de-provence/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/salon-de-provence/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/salon-de-provence/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "angouleme",
@@ -1180,10 +1197,11 @@
    "lat": 45.6485,
    "lon": 0.1561,
    "rayon_km": 15,
-   "evenements": 106,
+   "evenements": 105,
    "lieux": 156,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/angouleme/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/angouleme/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/angouleme/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "gap",
@@ -1203,7 +1221,7 @@
    "lat": 43.5381,
    "lon": 6.4632,
    "rayon_km": 15,
-   "evenements": 66,
+   "evenements": 64,
    "lieux": 77,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/draguignan/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/draguignan/places.json",
@@ -1215,7 +1233,7 @@
    "lat": 49.418,
    "lon": 2.8263,
    "rayon_km": 15,
-   "evenements": 54,
+   "evenements": 52,
    "lieux": 119,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/compiegne/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/compiegne/places.json",
@@ -1227,7 +1245,7 @@
    "lat": 44.5568,
    "lon": 4.7496,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 91,
    "lieux": 116,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montelimar/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montelimar/places.json",
@@ -1239,10 +1257,11 @@
    "lat": 50.7252,
    "lon": 1.6134,
    "rayon_km": 15,
-   "evenements": 122,
+   "evenements": 131,
    "lieux": 134,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/boulogne-sur-mer/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/boulogne-sur-mer/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/boulogne-sur-mer/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "douai",
@@ -1250,7 +1269,7 @@
    "lat": 50.3678,
    "lon": 3.0805,
    "rayon_km": 15,
-   "evenements": 94,
+   "evenements": 122,
    "lieux": 98,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/douai/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/douai/places.json",
@@ -1262,11 +1281,10 @@
    "lat": 48.4439,
    "lon": 1.4891,
    "rayon_km": 15,
-   "evenements": 60,
+   "evenements": 58,
    "lieux": 121,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chartres/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chartres/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chartres/places.json"
   },
   {
    "slug": "thonon-les-bains",
@@ -1285,7 +1303,7 @@
    "lat": 46.1933,
    "lon": 6.2341,
    "rayon_km": 15,
-   "evenements": 48,
+   "evenements": 44,
    "lieux": 153,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/annemasse/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/annemasse/places.json",
@@ -1297,7 +1315,7 @@
    "lat": 43.448,
    "lon": 5.2498,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 161,
    "lieux": 86,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vitrolles/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vitrolles/places.json",
@@ -1309,10 +1327,11 @@
    "lat": 48.8172,
    "lon": 7.7876,
    "rayon_km": 15,
-   "evenements": 168,
+   "evenements": 185,
    "lieux": 74,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/haguenau/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/haguenau/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/haguenau/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "creil",
@@ -1320,7 +1339,7 @@
    "lat": 49.2606,
    "lon": 2.4728,
    "rayon_km": 15,
-   "evenements": 78,
+   "evenements": 77,
    "lieux": 97,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/creil/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/creil/places.json",
@@ -1332,7 +1351,7 @@
    "lat": 45.9888,
    "lon": 4.7153,
    "rayon_km": 15,
-   "evenements": 70,
+   "evenements": 72,
    "lieux": 123,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/villefranche-sur-saone/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/villefranche-sur-saone/places.json",
@@ -1347,8 +1366,7 @@
    "evenements": 25,
    "lieux": 100,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/roanne/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/roanne/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/roanne/places.json"
   },
   {
    "slug": "macon",
@@ -1356,10 +1374,11 @@
    "lat": 46.3033,
    "lon": 4.8326,
    "rayon_km": 15,
-   "evenements": 109,
+   "evenements": 113,
    "lieux": 94,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/macon/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/macon/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/macon/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "auxerre",
@@ -1367,11 +1386,10 @@
    "lat": 47.796,
    "lon": 3.5705,
    "rayon_km": 15,
-   "evenements": 82,
+   "evenements": 80,
    "lieux": 144,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/auxerre/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/auxerre/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/auxerre/places.json"
   },
   {
    "slug": "romans-sur-isere",
@@ -1379,10 +1397,11 @@
    "lat": 45.0447,
    "lon": 5.0524,
    "rayon_km": 15,
-   "evenements": 143,
+   "evenements": 158,
    "lieux": 84,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/romans-sur-isere/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/romans-sur-isere/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/romans-sur-isere/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "montlucon",
@@ -1390,11 +1409,10 @@
    "lat": 46.3399,
    "lon": 2.6066,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 97,
    "lieux": 70,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montlucon/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montlucon/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montlucon/places.json"
   },
   {
    "slug": "nevers",
@@ -1402,11 +1420,10 @@
    "lat": 46.9879,
    "lon": 3.1576,
    "rayon_km": 15,
-   "evenements": 89,
+   "evenements": 88,
    "lieux": 93,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nevers/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nevers/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nevers/places.json"
   },
   {
    "slug": "lens",
@@ -1414,7 +1431,7 @@
    "lat": 50.4288,
    "lon": 2.8319,
    "rayon_km": 15,
-   "evenements": 94,
+   "evenements": 127,
    "lieux": 65,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lens/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lens/places.json",
@@ -1426,7 +1443,7 @@
    "lat": 44.2031,
    "lon": 0.6164,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 97,
    "lieux": 152,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/agen/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/agen/places.json",
@@ -1438,7 +1455,7 @@
    "lat": 48.1754,
    "lon": 6.4502,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 95,
    "lieux": 109,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/epinal/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/epinal/places.json",
@@ -1450,7 +1467,7 @@
    "lat": 45.5262,
    "lon": 4.8753,
    "rayon_km": 15,
-   "evenements": 54,
+   "evenements": 53,
    "lieux": 118,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vienne/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vienne/places.json",
@@ -1474,11 +1491,10 @@
    "lat": 43.8908,
    "lon": -0.5009,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 97,
    "lieux": 85,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mont-de-marsan/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mont-de-marsan/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mont-de-marsan/places.json"
   },
   {
    "slug": "dreux",
@@ -1498,7 +1514,7 @@
    "lat": 50.1762,
    "lon": 3.2349,
    "rayon_km": 15,
-   "evenements": 20,
+   "evenements": 19,
    "lieux": 94,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cambrai/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cambrai/places.json",
@@ -1510,7 +1526,7 @@
    "lat": 46.818,
    "lon": 0.5466,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 113,
    "lieux": 78,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chatellerault/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chatellerault/places.json",
@@ -1522,7 +1538,7 @@
    "lat": 43.7757,
    "lon": 7.5029,
    "rayon_km": 15,
-   "evenements": 52,
+   "evenements": 50,
    "lieux": 90,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/menton/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/menton/places.json",
@@ -1546,7 +1562,7 @@
    "lat": 43.3134,
    "lon": 3.4777,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 115,
    "lieux": 75,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/agde/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/agde/places.json",
@@ -1570,7 +1586,7 @@
    "lat": 45.1838,
    "lon": 0.7157,
    "rayon_km": 15,
-   "evenements": 110,
+   "evenements": 108,
    "lieux": 134,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/perigueux/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/perigueux/places.json"
@@ -1593,7 +1609,7 @@
    "lat": 49.9229,
    "lon": 1.0777,
    "rayon_km": 15,
-   "evenements": 107,
+   "evenements": 106,
    "lieux": 114,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/dieppe/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/dieppe/places.json"
@@ -1628,10 +1644,11 @@
    "lat": 44.6314,
    "lon": -1.1486,
    "rayon_km": 15,
-   "evenements": 129,
+   "evenements": 131,
    "lieux": 93,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-teste-de-buch/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-teste-de-buch/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-teste-de-buch/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "bergerac",
@@ -1639,7 +1656,7 @@
    "lat": 44.85,
    "lon": 0.4849,
    "rayon_km": 15,
-   "evenements": 113,
+   "evenements": 108,
    "lieux": 92,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bergerac/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bergerac/places.json"
@@ -1650,11 +1667,10 @@
    "lat": 48.1989,
    "lon": 3.2829,
    "rayon_km": 15,
-   "evenements": 79,
+   "evenements": 78,
    "lieux": 72,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sens/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sens/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sens/places.json"
   },
   {
    "slug": "etampes",
@@ -1674,7 +1690,7 @@
    "lat": 43.6787,
    "lon": 4.1322,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 144,
    "lieux": 93,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lunel/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lunel/places.json",
@@ -1686,7 +1702,7 @@
    "lat": 47.2601,
    "lon": -0.0756,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 105,
    "lieux": 84,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saumur/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saumur/places.json",
@@ -1698,11 +1714,10 @@
    "lat": 44.93,
    "lon": 2.4455,
    "rayon_km": 15,
-   "evenements": 15,
+   "evenements": 14,
    "lieux": 69,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aurillac/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aurillac/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aurillac/places.json"
   },
   {
    "slug": "muret",
@@ -1710,10 +1725,11 @@
    "lat": 43.4615,
    "lon": 1.3307,
    "rayon_km": 15,
-   "evenements": 108,
+   "evenements": 147,
    "lieux": 70,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/muret/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/muret/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/muret/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "cavaillon",
@@ -1721,7 +1737,7 @@
    "lat": 43.8355,
    "lon": 5.0375,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 152,
    "lieux": 42,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cavaillon/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cavaillon/places.json",
@@ -1733,7 +1749,7 @@
    "lat": 48.4302,
    "lon": 0.082,
    "rayon_km": 15,
-   "evenements": 86,
+   "evenements": 88,
    "lieux": 73,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/alencon/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/alencon/places.json",
@@ -1769,7 +1785,7 @@
    "lat": 50.5307,
    "lon": 2.6386,
    "rayon_km": 15,
-   "evenements": 96,
+   "evenements": 117,
    "lieux": 69,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bethune/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bethune/places.json",
@@ -1781,11 +1797,10 @@
    "lat": 46.1244,
    "lon": 3.4284,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 94,
    "lieux": 220,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vichy/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vichy/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vichy/places.json"
   },
   {
    "slug": "vierzon",
@@ -1796,8 +1811,7 @@
    "evenements": 33,
    "lieux": 46,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vierzon/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vierzon/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vierzon/places.json"
   },
   {
    "slug": "libourne",
@@ -1805,7 +1819,7 @@
    "lat": 44.9144,
    "lon": -0.2453,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 159,
    "lieux": 86,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/libourne/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/libourne/places.json",
@@ -1820,8 +1834,7 @@
    "evenements": 39,
    "lieux": 54,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/laon/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/laon/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/laon/places.json"
   },
   {
    "slug": "beaupreau-en-mauges",
@@ -1829,7 +1842,7 @@
    "lat": 47.2087,
    "lon": -0.982,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 109,
    "lieux": 24,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/beaupreau-en-mauges/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/beaupreau-en-mauges/places.json",
@@ -1841,11 +1854,10 @@
    "lat": 44.3494,
    "lon": 2.576,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 92,
    "lieux": 138,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/rodez/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/rodez/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/rodez/places.json"
   },
   {
    "slug": "dole",
@@ -1853,7 +1865,7 @@
    "lat": 47.0909,
    "lon": 5.4893,
    "rayon_km": 15,
-   "evenements": 59,
+   "evenements": 57,
    "lieux": 78,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/dole/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/dole/places.json",
@@ -1865,11 +1877,10 @@
    "lat": 45.9368,
    "lon": -0.9627,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 96,
    "lieux": 120,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/rochefort/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/rochefort/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/rochefort/places.json"
   },
   {
    "slug": "challans",
@@ -1877,7 +1888,7 @@
    "lat": 46.8448,
    "lon": -1.8792,
    "rayon_km": 15,
-   "evenements": 88,
+   "evenements": 87,
    "lieux": 51,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/challans/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/challans/places.json",
@@ -1889,7 +1900,7 @@
    "lat": 48.6376,
    "lon": 4.9475,
    "rayon_km": 15,
-   "evenements": 87,
+   "evenements": 84,
    "lieux": 32,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-dizier/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-dizier/places.json",
@@ -1901,7 +1912,7 @@
    "lat": 47.586,
    "lon": 7.5611,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 100,
    "lieux": 64,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-louis/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-louis/places.json",
@@ -1913,7 +1924,7 @@
    "lat": 43.8337,
    "lon": 5.7823,
    "rayon_km": 15,
-   "evenements": 10,
+   "evenements": 9,
    "lieux": 80,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/manosque/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/manosque/places.json",
@@ -1925,7 +1936,7 @@
    "lat": 46.2576,
    "lon": 5.6555,
    "rayon_km": 15,
-   "evenements": 72,
+   "evenements": 70,
    "lieux": 31,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/oyonnax/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/oyonnax/places.json",
@@ -1937,7 +1948,7 @@
    "lat": 43.6469,
    "lon": 0.5831,
    "rayon_km": 15,
-   "evenements": 13,
+   "evenements": 14,
    "lieux": 49,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/auch/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/auch/places.json"
@@ -1960,7 +1971,7 @@
    "lat": 44.4103,
    "lon": 0.706,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 100,
    "lieux": 43,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/villeneuve-sur-lot/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/villeneuve-sur-lot/places.json",
@@ -1972,7 +1983,7 @@
    "lat": 48.3848,
    "lon": 2.9562,
    "rayon_km": 15,
-   "evenements": 14,
+   "evenements": 15,
    "lieux": 35,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montereau-fault-yonne/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montereau-fault-yonne/places.json",
@@ -1984,7 +1995,7 @@
    "lat": 49.0438,
    "lon": 3.9587,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 101,
    "lieux": 71,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/epernay/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/epernay/places.json",
@@ -2008,11 +2019,10 @@
    "lat": 44.1006,
    "lon": 3.0776,
    "rayon_km": 15,
-   "evenements": 82,
+   "evenements": 80,
    "lieux": 90,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/millau/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/millau/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/millau/places.json"
   },
   {
    "slug": "chemille-en-anjou",
@@ -2020,7 +2030,7 @@
    "lat": 47.2147,
    "lon": -0.7328,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 111,
    "lieux": 16,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chemille-en-anjou/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chemille-en-anjou/places.json",
@@ -2032,7 +2042,7 @@
    "lat": 50.7228,
    "lon": 2.5369,
    "rayon_km": 15,
-   "evenements": 68,
+   "evenements": 65,
    "lieux": 37,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/hazebrouck/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/hazebrouck/places.json",
@@ -2044,7 +2054,7 @@
    "lat": 45.3627,
    "lon": 5.5915,
    "rayon_km": 15,
-   "evenements": 53,
+   "evenements": 55,
    "lieux": 85,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/voiron/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/voiron/places.json",
@@ -2056,7 +2066,7 @@
    "lat": 46.9743,
    "lon": -1.3138,
    "rayon_km": 15,
-   "evenements": 36,
+   "evenements": 35,
    "lieux": 35,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montaigu-vendee/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montaigu-vendee/places.json",
@@ -2068,7 +2078,7 @@
    "lat": 47.8709,
    "lon": -3.9195,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 107,
    "lieux": 85,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/concarneau/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/concarneau/places.json",
@@ -2080,7 +2090,7 @@
    "lat": 48.111,
    "lon": 5.1395,
    "rayon_km": 15,
-   "evenements": 33,
+   "evenements": 31,
    "lieux": 46,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chaumont/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chaumont/places.json",
@@ -2092,7 +2102,7 @@
    "lat": 50.7827,
    "lon": 3.1246,
    "rayon_km": 15,
-   "evenements": 148,
+   "evenements": 144,
    "lieux": 59,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/halluin/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/halluin/places.json"
@@ -2103,7 +2113,7 @@
    "lat": 46.8054,
    "lon": 4.4283,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 97,
    "lieux": 49,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-creusot/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-creusot/places.json",
@@ -2127,7 +2137,7 @@
    "lat": 48.9838,
    "lon": 2.6191,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 107,
    "lieux": 65,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mitry-mory/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mitry-mory/places.json",
@@ -2142,8 +2152,7 @@
    "evenements": 65,
    "lieux": 129,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/beaune/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/beaune/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/beaune/places.json"
   },
   {
    "slug": "lannion",
@@ -2151,7 +2160,7 @@
    "lat": 48.7321,
    "lon": -3.4593,
    "rayon_km": 15,
-   "evenements": 117,
+   "evenements": 110,
    "lieux": 82,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lannion/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lannion/places.json"
@@ -2162,7 +2171,7 @@
    "lat": 48.3515,
    "lon": -1.2045,
    "rayon_km": 15,
-   "evenements": 60,
+   "evenements": 58,
    "lieux": 78,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/fougeres/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/fougeres/places.json",
@@ -2186,10 +2195,11 @@
    "lat": 44.4468,
    "lon": 1.4411,
    "rayon_km": 15,
-   "evenements": 118,
+   "evenements": 114,
    "lieux": 64,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cahors/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cahors/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cahors/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "albertville",
@@ -2200,8 +2210,7 @@
    "evenements": 10,
    "lieux": 69,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/albertville/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/albertville/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/albertville/places.json"
   },
   {
    "slug": "bressuire",
@@ -2209,11 +2218,10 @@
    "lat": 46.8424,
    "lon": -0.493,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 96,
    "lieux": 32,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bressuire/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bressuire/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bressuire/places.json"
   },
   {
    "slug": "lisieux",
@@ -2221,7 +2229,7 @@
    "lat": 49.1459,
    "lon": 0.2279,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 99,
    "lieux": 70,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lisieux/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lisieux/places.json",
@@ -2233,10 +2241,11 @@
    "lat": 48.2592,
    "lon": 7.4541,
    "rayon_km": 15,
-   "evenements": 177,
+   "evenements": 190,
    "lieux": 70,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/selestat/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/selestat/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/selestat/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "pertuis",
@@ -2244,7 +2253,7 @@
    "lat": 43.6947,
    "lon": 5.5031,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 119,
    "lieux": 48,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pertuis/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pertuis/places.json",
@@ -2256,7 +2265,7 @@
    "lat": 49.1161,
    "lon": -1.0909,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 95,
    "lieux": 52,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-lo/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-lo/places.json",
@@ -2268,7 +2277,7 @@
    "lat": 45.6229,
    "lon": -1.0432,
    "rayon_km": 15,
-   "evenements": 135,
+   "evenements": 129,
    "lieux": 126,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/royan/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/royan/places.json"
@@ -2279,7 +2288,7 @@
    "lat": 48.1247,
    "lon": -1.2155,
    "rayon_km": 15,
-   "evenements": 56,
+   "evenements": 55,
    "lieux": 67,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vitre/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vitre/places.json",
@@ -2291,7 +2300,7 @@
    "lat": 48.2874,
    "lon": 6.9478,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 108,
    "lieux": 63,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-die-des-vosges/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-die-des-vosges/places.json",
@@ -2303,11 +2312,10 @@
    "lat": 46.5661,
    "lon": 3.3332,
    "rayon_km": 15,
-   "evenements": 94,
+   "evenements": 90,
    "lieux": 86,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/moulins/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/moulins/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/moulins/places.json"
   },
   {
    "slug": "brie-comte-robert",
@@ -2315,7 +2323,7 @@
    "lat": 48.6945,
    "lon": 2.6107,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 102,
    "lieux": 110,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/brie-comte-robert/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/brie-comte-robert/places.json",
@@ -2327,7 +2335,7 @@
    "lat": 47.1155,
    "lon": -2.1046,
    "rayon_km": 15,
-   "evenements": 243,
+   "evenements": 257,
    "lieux": 97,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pornic/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pornic/places.json"
@@ -2338,7 +2346,7 @@
    "lat": 49.2142,
    "lon": 1.1687,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 102,
    "lieux": 55,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/louviers/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/louviers/places.json",
@@ -2350,7 +2358,7 @@
    "lat": 47.3558,
    "lon": -0.8588,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 105,
    "lieux": 47,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mauges-sur-loire/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mauges-sur-loire/places.json",
@@ -2365,8 +2373,7 @@
    "evenements": 99,
    "lieux": 118,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-puy-en-velay/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-puy-en-velay/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-puy-en-velay/places.json"
   },
   {
    "slug": "cognac",
@@ -2374,7 +2381,7 @@
    "lat": 45.6978,
    "lon": -0.326,
    "rayon_km": 15,
-   "evenements": 95,
+   "evenements": 93,
    "lieux": 69,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cognac/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cognac/places.json",
@@ -2389,8 +2396,7 @@
    "evenements": 22,
    "lieux": 26,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/romorantin-lanthenay/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/romorantin-lanthenay/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/romorantin-lanthenay/places.json"
   },
   {
    "slug": "luneville",
@@ -2398,7 +2404,7 @@
    "lat": 48.5921,
    "lon": 6.4923,
    "rayon_km": 15,
-   "evenements": 83,
+   "evenements": 81,
    "lieux": 33,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/luneville/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/luneville/places.json",
@@ -2410,7 +2416,7 @@
    "lat": 44.1619,
    "lon": 4.6204,
    "rayon_km": 15,
-   "evenements": 18,
+   "evenements": 17,
    "lieux": 42,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bagnols-sur-ceze/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bagnols-sur-ceze/places.json",
@@ -2422,10 +2428,11 @@
    "lat": 43.3585,
    "lon": -1.7745,
    "rayon_km": 15,
-   "evenements": 191,
+   "evenements": 213,
    "lieux": 72,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/hendaye/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/hendaye/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/hendaye/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "pontarlier",
@@ -2433,11 +2440,10 @@
    "lat": 46.9041,
    "lon": 6.3542,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 98,
    "lieux": 87,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pontarlier/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pontarlier/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pontarlier/places.json"
   },
   {
    "slug": "digne-les-bains",
@@ -2445,11 +2451,10 @@
    "lat": 44.0935,
    "lon": 6.2353,
    "rayon_km": 15,
-   "evenements": 12,
+   "evenements": 10,
    "lieux": 47,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/digne-les-bains/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/digne-les-bains/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/digne-les-bains/places.json"
   },
   {
    "slug": "saint-maximin-la-sainte-baume",
@@ -2492,7 +2497,7 @@
    "lat": 47.6863,
    "lon": -0.874,
    "rayon_km": 15,
-   "evenements": 95,
+   "evenements": 93,
    "lieux": 34,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/segre-en-anjou-bleu/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/segre-en-anjou-bleu/places.json",
@@ -2504,7 +2509,7 @@
    "lat": 48.8378,
    "lon": -0.8884,
    "rayon_km": 15,
-   "evenements": 55,
+   "evenements": 54,
    "lieux": 46,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vire-normandie/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vire-normandie/places.json",
@@ -2516,7 +2521,7 @@
    "lat": 44.4992,
    "lon": 0.1664,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 95,
    "lieux": 37,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/marmande/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/marmande/places.json",
@@ -2528,7 +2533,7 @@
    "lat": 49.7556,
    "lon": 0.3811,
    "rayon_km": 15,
-   "evenements": 64,
+   "evenements": 62,
    "lieux": 54,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/fecamp/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/fecamp/places.json",
@@ -2552,10 +2557,11 @@
    "lat": 48.4687,
    "lon": -2.5171,
    "rayon_km": 15,
-   "evenements": 107,
+   "evenements": 116,
    "lieux": 42,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lamballe-armor/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lamballe-armor/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lamballe-armor/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "oree-d-anjou",
@@ -2563,7 +2569,7 @@
    "lat": 47.3345,
    "lon": -1.2068,
    "rayon_km": 15,
-   "evenements": 118,
+   "evenements": 116,
    "lieux": 68,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/oree-d-anjou/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/oree-d-anjou/places.json"
@@ -2574,7 +2580,7 @@
    "lat": 46.6741,
    "lon": 4.363,
    "rayon_km": 15,
-   "evenements": 82,
+   "evenements": 81,
    "lieux": 53,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montceau-les-mines/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montceau-les-mines/places.json",
@@ -2586,11 +2592,10 @@
    "lat": 49.1589,
    "lon": 5.3867,
    "rayon_km": 15,
-   "evenements": 28,
+   "evenements": 27,
    "lieux": 43,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/verdun/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/verdun/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/verdun/places.json"
   },
   {
    "slug": "guerande",
@@ -2598,7 +2603,7 @@
    "lat": 47.3275,
    "lon": -2.4261,
    "rayon_km": 15,
-   "evenements": 297,
+   "evenements": 331,
    "lieux": 75,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/guerande/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/guerande/places.json"
@@ -2609,7 +2614,7 @@
    "lat": 47.4088,
    "lon": -0.3186,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 107,
    "lieux": 40,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/loire-authion/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/loire-authion/places.json",
@@ -2621,7 +2626,7 @@
    "lat": 46.1076,
    "lon": 5.8262,
    "rayon_km": 15,
-   "evenements": 36,
+   "evenements": 34,
    "lieux": 49,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/valserhone/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/valserhone/places.json",
@@ -2633,7 +2638,7 @@
    "lat": 49.7034,
    "lon": 4.9433,
    "rayon_km": 15,
-   "evenements": 61,
+   "evenements": 58,
    "lieux": 45,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sedan/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sedan/places.json",
@@ -2645,11 +2650,10 @@
    "lat": 46.6717,
    "lon": 5.5586,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 99,
    "lieux": 86,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lons-le-saunier/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lons-le-saunier/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lons-le-saunier/places.json"
   },
   {
    "slug": "chateau-gontier-sur-mayenne",
@@ -2657,7 +2661,7 @@
    "lat": 47.8261,
    "lon": -0.7071,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 101,
    "lieux": 31,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chateau-gontier-sur-mayenne/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chateau-gontier-sur-mayenne/places.json",
@@ -2669,7 +2673,7 @@
    "lat": 46.8691,
    "lon": -1.0135,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 102,
    "lieux": 45,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/les-herbiers/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/les-herbiers/places.json",
@@ -2681,7 +2685,7 @@
    "lat": 43.1148,
    "lon": 1.6082,
    "rayon_km": 15,
-   "evenements": 23,
+   "evenements": 22,
    "lieux": 47,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pamiers/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pamiers/places.json",
@@ -2705,10 +2709,11 @@
    "lat": 48.4508,
    "lon": -4.2485,
    "rayon_km": 15,
-   "evenements": 115,
+   "evenements": 161,
    "lieux": 63,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/landerneau/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/landerneau/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/landerneau/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "gaillac",
@@ -2716,7 +2721,7 @@
    "lat": 43.9018,
    "lon": 1.8967,
    "rayon_km": 15,
-   "evenements": 12,
+   "evenements": 13,
    "lieux": 39,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/gaillac/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/gaillac/places.json",
@@ -2728,7 +2733,7 @@
    "lat": 45.6075,
    "lon": 4.063,
    "rayon_km": 15,
-   "evenements": 8,
+   "evenements": 7,
    "lieux": 49,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montbrison/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montbrison/places.json",
@@ -2740,11 +2745,10 @@
    "lat": 45.9584,
    "lon": 5.3596,
    "rayon_km": 15,
-   "evenements": 11,
+   "evenements": 10,
    "lieux": 33,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/amberieu-en-bugey/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/amberieu-en-bugey/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/amberieu-en-bugey/places.json"
   },
   {
    "slug": "biscarrosse",
@@ -2755,8 +2759,7 @@
    "evenements": 60,
    "lieux": 42,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/biscarrosse/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/biscarrosse/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/biscarrosse/places.json"
   },
   {
    "slug": "toul",
@@ -2764,7 +2767,7 @@
    "lat": 48.6761,
    "lon": 5.8944,
    "rayon_km": 15,
-   "evenements": 96,
+   "evenements": 125,
    "lieux": 49,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/toul/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/toul/places.json",
@@ -2791,8 +2794,7 @@
    "evenements": 14,
    "lieux": 49,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/longwy/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/longwy/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/longwy/places.json"
   },
   {
    "slug": "fontainebleau",
@@ -2800,7 +2802,7 @@
    "lat": 48.4047,
    "lon": 2.7016,
    "rayon_km": 15,
-   "evenements": 36,
+   "evenements": 37,
    "lieux": 101,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/fontainebleau/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/fontainebleau/places.json",
@@ -2812,7 +2814,7 @@
    "lat": 45.5296,
    "lon": 4.619,
    "rayon_km": 15,
-   "evenements": 78,
+   "evenements": 76,
    "lieux": 45,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/rive-de-gier/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/rive-de-gier/places.json",
@@ -2824,10 +2826,11 @@
    "lat": 48.5776,
    "lon": -3.8283,
    "rayon_km": 15,
-   "evenements": 147,
+   "evenements": 155,
    "lieux": 64,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/morlaix/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/morlaix/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/morlaix/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "issoire",
@@ -2835,7 +2838,7 @@
    "lat": 45.5451,
    "lon": 3.2516,
    "rayon_km": 15,
-   "evenements": 23,
+   "evenements": 22,
    "lieux": 43,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/issoire/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/issoire/places.json",
@@ -2859,11 +2862,10 @@
    "lat": 47.6198,
    "lon": 6.1543,
    "rayon_km": 15,
-   "evenements": 49,
+   "evenements": 48,
    "lieux": 48,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vesoul/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vesoul/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vesoul/places.json"
   },
   {
    "slug": "romilly-sur-seine",
@@ -2874,8 +2876,7 @@
    "evenements": 13,
    "lieux": 39,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/romilly-sur-seine/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/romilly-sur-seine/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/romilly-sur-seine/places.json"
   },
   {
    "slug": "la-fleche",
@@ -2883,7 +2884,7 @@
    "lat": 47.6959,
    "lon": -0.0747,
    "rayon_km": 15,
-   "evenements": 60,
+   "evenements": 59,
    "lieux": 36,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-fleche/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-fleche/places.json",
@@ -2895,7 +2896,7 @@
    "lat": 47.998,
    "lon": 2.7313,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 110,
    "lieux": 70,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montargis/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/montargis/places.json",
@@ -2907,10 +2908,11 @@
    "lat": 48.4541,
    "lon": -2.0474,
    "rayon_km": 15,
-   "evenements": 102,
+   "evenements": 107,
    "lieux": 134,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/dinan/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/dinan/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/dinan/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "saint-avold",
@@ -2918,7 +2920,7 @@
    "lat": 49.1043,
    "lon": 6.7059,
    "rayon_km": 15,
-   "evenements": 76,
+   "evenements": 77,
    "lieux": 49,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-avold/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-avold/places.json",
@@ -2930,7 +2932,7 @@
    "lat": 43.677,
    "lon": 4.4336,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 95,
    "lieux": 22,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-gilles/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-gilles/places.json",
@@ -2942,11 +2944,10 @@
    "lat": 48.0645,
    "lon": -2.9678,
    "rayon_km": 15,
-   "evenements": 71,
+   "evenements": 68,
    "lieux": 35,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pontivy/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pontivy/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pontivy/places.json"
   },
   {
    "slug": "bar-le-duc",
@@ -2954,7 +2955,7 @@
    "lat": 48.7712,
    "lon": 5.1623,
    "rayon_km": 15,
-   "evenements": 87,
+   "evenements": 88,
    "lieux": 37,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bar-le-duc/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bar-le-duc/places.json",
@@ -2966,7 +2967,7 @@
    "lat": 46.2437,
    "lon": 6.0253,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 94,
    "lieux": 50,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-genis-pouilly/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-genis-pouilly/places.json",
@@ -2978,7 +2979,7 @@
    "lat": 48.75,
    "lon": -0.5758,
    "rayon_km": 15,
-   "evenements": 69,
+   "evenements": 66,
    "lieux": 49,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/flers/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/flers/places.json",
@@ -2990,7 +2991,7 @@
    "lat": 50.7519,
    "lon": 2.2536,
    "rayon_km": 15,
-   "evenements": 55,
+   "evenements": 52,
    "lieux": 75,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-omer/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-omer/places.json",
@@ -3002,7 +3003,7 @@
    "lat": 49.1508,
    "lon": 2.276,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 115,
    "lieux": 62,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/persan/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/persan/places.json",
@@ -3014,7 +3015,7 @@
    "lat": 49.2362,
    "lon": 2.8901,
    "rayon_km": 15,
-   "evenements": 88,
+   "evenements": 86,
    "lieux": 41,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/crepy-en-valois/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/crepy-en-valois/places.json",
@@ -3026,7 +3027,7 @@
    "lat": 44.0398,
    "lon": 1.1071,
    "rayon_km": 15,
-   "evenements": 35,
+   "evenements": 31,
    "lieux": 43,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/castelsarrasin/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/castelsarrasin/places.json",
@@ -3038,10 +3039,11 @@
    "lat": 47.6665,
    "lon": -2.9836,
    "rayon_km": 15,
-   "evenements": 128,
+   "evenements": 145,
    "lieux": 84,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/auray/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/auray/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/auray/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "pont-a-mousson",
@@ -3049,7 +3051,7 @@
    "lat": 48.9031,
    "lon": 6.0548,
    "rayon_km": 15,
-   "evenements": 96,
+   "evenements": 108,
    "lieux": 40,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pont-a-mousson/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pont-a-mousson/places.json",
@@ -3061,7 +3063,7 @@
    "lat": 43.6387,
    "lon": 4.812,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 135,
    "lieux": 41,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-martin-de-crau/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-martin-de-crau/places.json",
@@ -3085,7 +3087,7 @@
    "lat": 47.4818,
    "lon": 6.8413,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 97,
    "lieux": 48,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/audincourt/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/audincourt/places.json",
@@ -3097,7 +3099,7 @@
    "lat": 48.0918,
    "lon": -4.3305,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 101,
    "lieux": 75,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/douarnenez/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/douarnenez/places.json",
@@ -3112,8 +3114,7 @@
    "evenements": 100,
    "lieux": 42,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/fontenay-le-comte/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/fontenay-le-comte/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/fontenay-le-comte/places.json"
   },
   {
    "slug": "bollene",
@@ -3121,7 +3122,7 @@
    "lat": 44.2804,
    "lon": 4.7484,
    "rayon_km": 15,
-   "evenements": 64,
+   "evenements": 62,
    "lieux": 39,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bollene/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bollene/places.json",
@@ -3133,7 +3134,7 @@
    "lat": 46.976,
    "lon": -0.2167,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 96,
    "lieux": 31,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/thouars/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/thouars/places.json",
@@ -3145,7 +3146,7 @@
    "lat": 48.744,
    "lon": -0.0164,
    "rayon_km": 15,
-   "evenements": 72,
+   "evenements": 70,
    "lieux": 31,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/argentan/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/argentan/places.json",
@@ -3157,7 +3158,7 @@
    "lat": 47.698,
    "lon": 2.6248,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 93,
    "lieux": 45,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/gien/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/gien/places.json",
@@ -3169,7 +3170,7 @@
    "lat": 45.2658,
    "lon": 1.7717,
    "rayon_km": 15,
-   "evenements": 95,
+   "evenements": 99,
    "lieux": 39,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/tulle/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/tulle/places.json",
@@ -3181,10 +3182,11 @@
    "lat": 43.0917,
    "lon": -0.0459,
    "rayon_km": 15,
-   "evenements": 139,
+   "evenements": 152,
    "lieux": 69,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lourdes/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lourdes/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lourdes/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "autun",
@@ -3192,7 +3194,7 @@
    "lat": 46.951,
    "lon": 4.2989,
    "rayon_km": 15,
-   "evenements": 65,
+   "evenements": 64,
    "lieux": 60,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/autun/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/autun/places.json",
@@ -3228,7 +3230,7 @@
    "lat": 49.5802,
    "lon": 3.0005,
    "rayon_km": 15,
-   "evenements": 45,
+   "evenements": 43,
    "lieux": 40,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/noyon/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/noyon/places.json",
@@ -3240,7 +3242,7 @@
    "lat": 46.1694,
    "lon": 1.8715,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 97,
    "lieux": 40,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/gueret/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/gueret/places.json",
@@ -3252,10 +3254,11 @@
    "lat": 50.4082,
    "lon": 1.5926,
    "rayon_km": 15,
-   "evenements": 134,
+   "evenements": 131,
    "lieux": 79,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/berck/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/berck/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/berck/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "amboise",
@@ -3263,7 +3266,7 @@
    "lat": 47.4132,
    "lon": 0.9843,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 139,
    "lieux": 89,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/amboise/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/amboise/places.json",
@@ -3275,7 +3278,7 @@
    "lat": 48.2667,
    "lon": 2.6935,
    "rayon_km": 15,
-   "evenements": 47,
+   "evenements": 48,
    "lieux": 34,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nemours/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nemours/places.json",
@@ -3287,7 +3290,7 @@
    "lat": 48.3063,
    "lon": -0.6208,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 109,
    "lieux": 39,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mayenne/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mayenne/places.json",
@@ -3302,8 +3305,7 @@
    "evenements": 48,
    "lieux": 23,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chateaudun/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chateaudun/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chateaudun/places.json"
   },
   {
    "slug": "bayeux",
@@ -3311,7 +3313,7 @@
    "lat": 49.2763,
    "lon": -0.7025,
    "rayon_km": 15,
-   "evenements": 94,
+   "evenements": 92,
    "lieux": 78,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bayeux/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bayeux/places.json",
@@ -3323,7 +3325,7 @@
    "lat": 44.9946,
    "lon": -0.4458,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 149,
    "lieux": 40,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-andre-de-cubzac/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-andre-de-cubzac/places.json",
@@ -3335,10 +3337,11 @@
    "lat": 48.4622,
    "lon": 7.4816,
    "rayon_km": 15,
-   "evenements": 184,
+   "evenements": 262,
    "lieux": 57,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/obernai/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/obernai/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/obernai/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "granville",
@@ -3346,11 +3349,10 @@
    "lat": 48.8376,
    "lon": -1.5971,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 99,
    "lieux": 89,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/granville/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/granville/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/granville/places.json"
   },
   {
    "slug": "quimperle",
@@ -3358,10 +3360,11 @@
    "lat": 47.8742,
    "lon": -3.5521,
    "rayon_km": 15,
-   "evenements": 145,
+   "evenements": 154,
    "lieux": 56,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/quimperle/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/quimperle/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/quimperle/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "mende",
@@ -3369,7 +3372,7 @@
    "lat": 44.5177,
    "lon": 3.5016,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 98,
    "lieux": 30,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mende/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mende/places.json",
@@ -3381,11 +3384,10 @@
    "lat": 44.6209,
    "lon": 4.39,
    "rayon_km": 15,
-   "evenements": 5,
+   "evenements": 4,
    "lieux": 68,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aubenas/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aubenas/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aubenas/places.json"
   },
   {
    "slug": "gisors",
@@ -3393,11 +3395,10 @@
    "lat": 49.2789,
    "lon": 1.7778,
    "rayon_km": 15,
-   "evenements": 47,
+   "evenements": 45,
    "lieux": 35,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/gisors/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/gisors/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/gisors/places.json"
   },
   {
    "slug": "sable-sur-sarthe",
@@ -3405,7 +3406,7 @@
    "lat": 47.8406,
    "lon": -0.3334,
    "rayon_km": 15,
-   "evenements": 76,
+   "evenements": 73,
    "lieux": 45,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sable-sur-sarthe/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sable-sur-sarthe/places.json",
@@ -3417,7 +3418,7 @@
    "lat": 47.7209,
    "lon": -1.3761,
    "rayon_km": 15,
-   "evenements": 22,
+   "evenements": 23,
    "lieux": 42,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chateaubriant/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chateaubriant/places.json",
@@ -3429,7 +3430,7 @@
    "lat": 48.734,
    "lon": 7.0564,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 100,
    "lieux": 45,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sarrebourg/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sarrebourg/places.json",
@@ -3441,7 +3442,7 @@
    "lat": 43.3173,
    "lon": 1.9531,
    "rayon_km": 15,
-   "evenements": 80,
+   "evenements": 79,
    "lieux": 41,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/castelnaudary/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/castelnaudary/places.json",
@@ -3453,7 +3454,7 @@
    "lat": 43.1069,
    "lon": 0.7236,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 98,
    "lieux": 38,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-gaudens/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-gaudens/places.json",
@@ -3465,7 +3466,7 @@
    "lat": 44.6055,
    "lon": -0.9393,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 100,
    "lieux": 54,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mios/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mios/places.json",
@@ -3477,7 +3478,7 @@
    "lat": 49.5455,
    "lon": 0.9526,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 156,
    "lieux": 45,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/barentin/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/barentin/places.json",
@@ -3489,7 +3490,7 @@
    "lat": 47.5403,
    "lon": -0.1011,
    "rayon_km": 15,
-   "evenements": 69,
+   "evenements": 68,
    "lieux": 16,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bauge-en-anjou/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bauge-en-anjou/places.json",
@@ -3501,7 +3502,7 @@
    "lat": 43.1805,
    "lon": 5.7116,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 139,
    "lieux": 65,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-cyr-sur-mer/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-cyr-sur-mer/places.json",
@@ -3516,8 +3517,7 @@
    "evenements": 2,
    "lieux": 38,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/thiers/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/thiers/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/thiers/places.json"
   },
   {
    "slug": "provins",
@@ -3528,8 +3528,7 @@
    "evenements": 7,
    "lieux": 35,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/provins/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/provins/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/provins/places.json"
   },
   {
    "slug": "bolbec",
@@ -3537,7 +3536,7 @@
    "lat": 49.574,
    "lon": 0.4743,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 97,
    "lieux": 41,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bolbec/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bolbec/places.json",
@@ -3549,7 +3548,7 @@
    "lat": 47.4368,
    "lon": -2.0896,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 106,
    "lieux": 44,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pontchateau/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pontchateau/places.json",
@@ -3561,10 +3560,11 @@
    "lat": 48.7411,
    "lon": 7.3624,
    "rayon_km": 15,
-   "evenements": 104,
+   "evenements": 110,
    "lieux": 49,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saverne/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saverne/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saverne/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "fourmies",
@@ -3575,8 +3575,7 @@
    "evenements": 19,
    "lieux": 30,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/fourmies/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/fourmies/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/fourmies/places.json"
   },
   {
    "slug": "yvetot",
@@ -3584,7 +3583,7 @@
    "lat": 49.6164,
    "lon": 0.7565,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 96,
    "lieux": 44,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/yvetot/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/yvetot/places.json",
@@ -3596,7 +3595,7 @@
    "lat": 50.9871,
    "lon": 2.1254,
    "rayon_km": 15,
-   "evenements": 57,
+   "evenements": 54,
    "lieux": 43,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/gravelines/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/gravelines/places.json",
@@ -3608,11 +3607,10 @@
    "lat": 45.8871,
    "lon": 0.9012,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 98,
    "lieux": 32,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-junien/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-junien/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-junien/places.json"
   },
   {
    "slug": "dourdan",
@@ -3632,7 +3630,7 @@
    "lat": 44.8982,
    "lon": 6.6436,
    "rayon_km": 15,
-   "evenements": 4,
+   "evenements": 3,
    "lieux": 88,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/briancon/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/briancon/places.json"
@@ -3643,7 +3641,7 @@
    "lat": 46.0669,
    "lon": 6.312,
    "rayon_km": 15,
-   "evenements": 41,
+   "evenements": 39,
    "lieux": 48,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-roche-sur-foron/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-roche-sur-foron/places.json",
@@ -3655,7 +3653,7 @@
    "lat": 43.3945,
    "lon": 6.3133,
    "rayon_km": 15,
-   "evenements": 37,
+   "evenements": 36,
    "lieux": 37,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-luc/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-luc/places.json",
@@ -3667,7 +3665,7 @@
    "lat": 45.068,
    "lon": 4.8322,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 113,
    "lieux": 83,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/tournon-sur-rhone/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/tournon-sur-rhone/places.json",
@@ -3679,11 +3677,10 @@
    "lat": 44.3498,
    "lon": 2.0354,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 97,
    "lieux": 32,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/villefranche-de-rouergue/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/villefranche-de-rouergue/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/villefranche-de-rouergue/places.json"
   },
   {
    "slug": "guebwiller",
@@ -3691,10 +3688,11 @@
    "lat": 47.9093,
    "lon": 7.2109,
    "rayon_km": 15,
-   "evenements": 175,
+   "evenements": 213,
    "lieux": 47,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/guebwiller/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/guebwiller/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/guebwiller/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "porto-vecchio",
@@ -3713,11 +3711,10 @@
    "lat": 46.9477,
    "lon": 1.9887,
    "rayon_km": 15,
-   "evenements": 40,
+   "evenements": 38,
    "lieux": 33,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/issoudun/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/issoudun/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/issoudun/places.json"
   },
   {
    "slug": "doue-en-anjou",
@@ -3725,7 +3722,7 @@
    "lat": 47.1935,
    "lon": -0.2753,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 105,
    "lieux": 33,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/doue-en-anjou/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/doue-en-anjou/places.json",
@@ -3740,8 +3737,7 @@
    "evenements": 27,
    "lieux": 30,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vitry-le-francois/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vitry-le-francois/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vitry-le-francois/places.json"
   },
   {
    "slug": "lavaur",
@@ -3749,7 +3745,7 @@
    "lat": 43.7004,
    "lon": 1.8206,
    "rayon_km": 15,
-   "evenements": 21,
+   "evenements": 22,
    "lieux": 23,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lavaur/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lavaur/places.json",
@@ -3773,11 +3769,10 @@
    "lat": 43.4876,
    "lon": -0.7741,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 99,
    "lieux": 37,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/orthez/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/orthez/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/orthez/places.json"
   },
   {
    "slug": "passy",
@@ -3785,7 +3780,7 @@
    "lat": 45.9232,
    "lon": 6.685,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 97,
    "lieux": 67,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/passy/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/passy/places.json",
@@ -3797,7 +3792,7 @@
    "lat": 43.1944,
    "lon": -0.6052,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 118,
    "lieux": 47,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/oloron-sainte-marie/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/oloron-sainte-marie/places.json",
@@ -3809,7 +3804,7 @@
    "lat": 42.5491,
    "lon": 3.021,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 139,
    "lieux": 123,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/argeles-sur-mer/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/argeles-sur-mer/places.json",
@@ -3821,7 +3816,7 @@
    "lat": 45.7463,
    "lon": 5.162,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 108,
    "lieux": 54,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/charvieu-chavagneux/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/charvieu-chavagneux/places.json",
@@ -3845,7 +3840,7 @@
    "lat": 46.3582,
    "lon": 6.1361,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 97,
    "lieux": 39,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/divonne-les-bains/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/divonne-les-bains/places.json",
@@ -3857,7 +3852,7 @@
    "lat": 43.3524,
    "lon": 1.4776,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 166,
    "lieux": 27,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/auterive/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/auterive/places.json",
@@ -3869,7 +3864,7 @@
    "lat": 47.4779,
    "lon": -1.7671,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 101,
    "lieux": 36,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/blain/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/blain/places.json",
@@ -3881,7 +3876,7 @@
    "lat": 46.7392,
    "lon": -1.6087,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 96,
    "lieux": 25,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aizenay/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/aizenay/places.json",
@@ -3893,11 +3888,10 @@
    "lat": 43.2005,
    "lon": 2.7578,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 98,
    "lieux": 31,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lezignan-corbieres/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lezignan-corbieres/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lezignan-corbieres/places.json"
   },
   {
    "slug": "borgo",
@@ -3941,11 +3935,10 @@
    "lat": 47.9292,
    "lon": -2.3968,
    "rayon_km": 15,
-   "evenements": 58,
+   "evenements": 57,
    "lieux": 38,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/ploermel/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/ploermel/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/ploermel/places.json"
   },
   {
    "slug": "avranches",
@@ -3953,11 +3946,10 @@
    "lat": 48.6869,
    "lon": -1.3616,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 98,
    "lieux": 42,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/avranches/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/avranches/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/avranches/places.json"
   },
   {
    "slug": "apt",
@@ -3977,11 +3969,10 @@
    "lat": 46.6488,
    "lon": -0.2514,
    "rayon_km": 15,
-   "evenements": 86,
+   "evenements": 83,
    "lieux": 40,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/parthenay/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/parthenay/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/parthenay/places.json"
   },
   {
    "slug": "mazamet",
@@ -4001,7 +3992,7 @@
    "lat": 49.3572,
    "lon": 0.5169,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 101,
    "lieux": 38,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pont-audemer/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pont-audemer/places.json",
@@ -4013,7 +4004,7 @@
    "lat": 48.1765,
    "lon": -2.752,
    "rayon_km": 15,
-   "evenements": 64,
+   "evenements": 61,
    "lieux": 31,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/loudeac/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/loudeac/places.json",
@@ -4025,10 +4016,11 @@
    "lat": 43.6003,
    "lon": 1.2345,
    "rayon_km": 15,
-   "evenements": 129,
+   "evenements": 158,
    "lieux": 59,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/leguevin/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/leguevin/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/leguevin/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "foix",
@@ -4051,8 +4043,7 @@
    "evenements": 51,
    "lieux": 43,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-amand-montrond/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-amand-montrond/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-amand-montrond/places.json"
   },
   {
    "slug": "figeac",
@@ -4060,11 +4051,10 @@
    "lat": 44.61,
    "lon": 2.0348,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 96,
    "lieux": 51,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/figeac/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/figeac/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/figeac/places.json"
   },
   {
    "slug": "mezidon-vallee-d-auge",
@@ -4072,7 +4062,7 @@
    "lat": 49.0715,
    "lon": -0.0655,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 131,
    "lieux": 62,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mezidon-vallee-d-auge/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mezidon-vallee-d-auge/places.json",
@@ -4087,8 +4077,7 @@
    "evenements": 12,
    "lieux": 26,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bernay/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bernay/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/bernay/places.json"
   },
   {
    "slug": "revel",
@@ -4096,7 +4085,7 @@
    "lat": 43.4581,
    "lon": 2.0059,
    "rayon_km": 15,
-   "evenements": 74,
+   "evenements": 73,
    "lieux": 32,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/revel/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/revel/places.json",
@@ -4108,7 +4097,7 @@
    "lat": 47.4103,
    "lon": 2.9248,
    "rayon_km": 15,
-   "evenements": 63,
+   "evenements": 62,
    "lieux": 39,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cosne-cours-sur-loire/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/cosne-cours-sur-loire/places.json",
@@ -4120,10 +4109,11 @@
    "lat": 44.8113,
    "lon": -0.7821,
    "rayon_km": 15,
-   "evenements": 89,
+   "evenements": 93,
    "lieux": 36,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-jean-d-illac/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-jean-d-illac/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-jean-d-illac/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "saint-remy-de-provence",
@@ -4131,10 +4121,11 @@
    "lat": 43.7887,
    "lon": 4.8315,
    "rayon_km": 15,
-   "evenements": 154,
+   "evenements": 239,
    "lieux": 62,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-remy-de-provence/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-remy-de-provence/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-remy-de-provence/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "nort-sur-erdre",
@@ -4142,7 +4133,7 @@
    "lat": 47.4396,
    "lon": -1.5011,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 98,
    "lieux": 37,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nort-sur-erdre/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nort-sur-erdre/places.json",
@@ -4154,7 +4145,7 @@
    "lat": 47.6507,
    "lon": -2.0838,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 105,
    "lieux": 59,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/redon/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/redon/places.json",
@@ -4166,11 +4157,10 @@
    "lat": 50.0012,
    "lon": 2.6518,
    "rayon_km": 15,
-   "evenements": 3,
+   "evenements": 2,
    "lieux": 31,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/albert/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/albert/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/albert/places.json"
   },
   {
    "slug": "vallet",
@@ -4178,7 +4168,7 @@
    "lat": 47.1615,
    "lon": -1.2664,
    "rayon_km": 15,
-   "evenements": 90,
+   "evenements": 104,
    "lieux": 34,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vallet/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vallet/places.json",
@@ -4190,10 +4180,11 @@
    "lat": 43.6276,
    "lon": 3.4295,
    "rayon_km": 15,
-   "evenements": 143,
+   "evenements": 145,
    "lieux": 31,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/clermont-l-herault/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/clermont-l-herault/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/clermont-l-herault/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "tonneins",
@@ -4201,7 +4192,7 @@
    "lat": 44.3913,
    "lon": 0.3081,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 93,
    "lieux": 45,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/tonneins/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/tonneins/places.json",
@@ -4213,11 +4204,10 @@
    "lat": 46.4555,
    "lon": -1.1702,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 99,
    "lieux": 33,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lucon/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lucon/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/lucon/places.json"
   },
   {
    "slug": "guichen",
@@ -4225,7 +4215,7 @@
    "lat": 47.9661,
    "lon": -1.7967,
    "rayon_km": 15,
-   "evenements": 95,
+   "evenements": 99,
    "lieux": 75,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/guichen/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/guichen/places.json",
@@ -4237,7 +4227,7 @@
    "lat": 47.0376,
    "lon": -1.6423,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 107,
    "lieux": 37,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-philbert-de-grand-lieu/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-philbert-de-grand-lieu/places.json",
@@ -4249,7 +4239,7 @@
    "lat": 45.7608,
    "lon": 5.6864,
    "rayon_km": 15,
-   "evenements": 30,
+   "evenements": 27,
    "lieux": 41,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/belley/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/belley/places.json",
@@ -4261,7 +4251,7 @@
    "lat": 48.214,
    "lon": -1.5054,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 106,
    "lieux": 36,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/liffre/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/liffre/places.json",
@@ -4273,7 +4263,7 @@
    "lat": 44.7681,
    "lon": 4.8405,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 117,
    "lieux": 35,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/livron-sur-drome/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/livron-sur-drome/places.json",
@@ -4285,7 +4275,7 @@
    "lat": 48.3217,
    "lon": 0.8217,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 103,
    "lieux": 21,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nogent-le-rotrou/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/nogent-le-rotrou/places.json",
@@ -4309,11 +4299,10 @@
    "lat": 44.3834,
    "lon": 4.9899,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 95,
    "lieux": 46,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/valreas/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/valreas/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/valreas/places.json"
   },
   {
    "slug": "ussel",
@@ -4321,7 +4310,7 @@
    "lat": 45.5456,
    "lon": 2.3119,
    "rayon_km": 15,
-   "evenements": 50,
+   "evenements": 47,
    "lieux": 27,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/ussel/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/ussel/places.json",
@@ -4333,10 +4322,11 @@
    "lat": 43.6399,
    "lon": -1.4316,
    "rayon_km": 15,
-   "evenements": 190,
+   "evenements": 223,
    "lieux": 179,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/capbreton/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/capbreton/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/capbreton/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "grenade",
@@ -4344,7 +4334,7 @@
    "lat": 43.77,
    "lon": 1.2955,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 164,
    "lieux": 30,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/grenade/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/grenade/places.json",
@@ -4356,7 +4346,7 @@
    "lat": 47.9811,
    "lon": 3.3996,
    "rayon_km": 15,
-   "evenements": 79,
+   "evenements": 77,
    "lieux": 31,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/joigny/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/joigny/places.json",
@@ -4368,7 +4358,7 @@
    "lat": 45.5614,
    "lon": 4.2779,
    "rayon_km": 15,
-   "evenements": 94,
+   "evenements": 89,
    "lieux": 30,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/veauche/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/veauche/places.json",
@@ -4380,7 +4370,7 @@
    "lat": 46.7915,
    "lon": -2.0645,
    "rayon_km": 15,
-   "evenements": 55,
+   "evenements": 52,
    "lieux": 92,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-jean-de-monts/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/saint-jean-de-monts/places.json",
@@ -4416,7 +4406,7 @@
    "lat": 45.2923,
    "lon": 4.1722,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 149,
    "lieux": 45,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/monistrol-sur-loire/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/monistrol-sur-loire/places.json",
@@ -4428,7 +4418,7 @@
    "lat": 47.7455,
    "lon": -1.1664,
    "rayon_km": 15,
-   "evenements": 62,
+   "evenements": 61,
    "lieux": 42,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/ombree-d-anjou/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/ombree-d-anjou/places.json",
@@ -4443,8 +4433,7 @@
    "evenements": 99,
    "lieux": 107,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sarlat-la-caneda/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sarlat-la-caneda/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/sarlat-la-caneda/places.json"
   },
   {
    "slug": "les-hauts-d-anjou",
@@ -4452,7 +4441,7 @@
    "lat": 47.681,
    "lon": -0.4883,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 100,
    "lieux": 39,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/les-hauts-d-anjou/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/les-hauts-d-anjou/places.json",
@@ -4464,7 +4453,7 @@
    "lat": 48.186,
    "lon": 0.656,
    "rayon_km": 15,
-   "evenements": 99,
+   "evenements": 100,
    "lieux": 33,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-ferte-bernard/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/la-ferte-bernard/places.json",
@@ -4476,10 +4465,11 @@
    "lat": 43.7556,
    "lon": -1.327,
    "rayon_km": 15,
-   "evenements": 130,
+   "evenements": 136,
    "lieux": 72,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/soustons/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/soustons/places.json"
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/soustons/places.json",
+   "complete_jusqu_a_km": 25
   },
   {
    "slug": "coutras",
@@ -4487,7 +4477,7 @@
    "lat": 45.0406,
    "lon": -0.1294,
    "rayon_km": 15,
-   "evenements": 85,
+   "evenements": 84,
    "lieux": 48,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/coutras/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/coutras/places.json",
@@ -4499,7 +4489,7 @@
    "lat": 44.7284,
    "lon": 5.024,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 104,
    "lieux": 45,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/crest/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/crest/places.json",
@@ -4511,7 +4501,7 @@
    "lat": 47.9594,
    "lon": -1.4982,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 130,
    "lieux": 35,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/janze/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/janze/places.json",
@@ -4523,7 +4513,7 @@
    "lat": 45.2849,
    "lon": 5.883,
    "rayon_km": 15,
-   "evenements": 70,
+   "evenements": 72,
    "lieux": 67,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/crolles/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/crolles/places.json",
@@ -4535,7 +4525,7 @@
    "lat": 45.3734,
    "lon": 4.8111,
    "rayon_km": 15,
-   "evenements": 50,
+   "evenements": 49,
    "lieux": 30,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/roussillon/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/roussillon/places.json",
@@ -4547,7 +4537,7 @@
    "lat": 43.5336,
    "lon": 4.138,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 160,
    "lieux": 125,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-grau-du-roi/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/le-grau-du-roi/places.json",
@@ -4559,7 +4549,7 @@
    "lat": 43.3879,
    "lon": 4.8032,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 96,
    "lieux": 25,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/port-saint-louis-du-rhone/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/port-saint-louis-du-rhone/places.json",
@@ -4571,7 +4561,7 @@
    "lat": 46.9225,
    "lon": -0.7508,
    "rayon_km": 15,
-   "evenements": 98,
+   "evenements": 119,
    "lieux": 75,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mauleon/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/mauleon/places.json",
@@ -4595,7 +4585,7 @@
    "lat": 47.8641,
    "lon": 2.2167,
    "rayon_km": 15,
-   "evenements": 96,
+   "evenements": 125,
    "lieux": 42,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chateauneuf-sur-loire/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/chateauneuf-sur-loire/places.json",
@@ -4619,7 +4609,7 @@
    "lat": 44.7352,
    "lon": 4.5991,
    "rayon_km": 15,
-   "evenements": 68,
+   "evenements": 64,
    "lieux": 35,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/privas/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/privas/places.json",
@@ -4631,7 +4621,7 @@
    "lat": 45.0563,
    "lon": 5.6691,
    "rayon_km": 15,
-   "evenements": 73,
+   "evenements": 75,
    "lieux": 68,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vif/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/vif/places.json",
@@ -4643,7 +4633,7 @@
    "lat": 44.0135,
    "lon": 4.4202,
    "rayon_km": 15,
-   "evenements": 25,
+   "evenements": 21,
    "lieux": 46,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/uzes/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/uzes/places.json",
@@ -4655,7 +4645,7 @@
    "lat": 47.8669,
    "lon": -4.2223,
    "rayon_km": 15,
-   "evenements": 97,
+   "evenements": 99,
    "lieux": 39,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pont-l-abbe/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/pont-l-abbe/places.json",
@@ -4667,7 +4657,7 @@
    "lat": 50.4746,
    "lon": 3.2425,
    "rayon_km": 15,
-   "evenements": 96,
+   "evenements": 108,
    "lieux": 31,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/orchies/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/orchies/places.json",
@@ -4691,7 +4681,7 @@
    "lat": 45.7441,
    "lon": 4.2214,
    "rayon_km": 15,
-   "evenements": 8,
+   "evenements": 7,
    "lieux": 29,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/feurs/events.json",
    "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/feurs/places.json",
@@ -4703,11 +4693,10 @@
    "lat": 49.0475,
    "lon": -1.4457,
    "rayon_km": 15,
-   "evenements": 100,
+   "evenements": 99,
    "lieux": 40,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/coutances/events.json",
-   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/coutances/places.json",
-   "complete_jusqu_a_km": 25
+   "places": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/villes/coutances/places.json"
   }
  ],
  "departements": [
@@ -4716,7 +4705,7 @@
    "nom": "Ain",
    "lat": 46.1084,
    "lon": 5.3593,
-   "evenements": 14,
+   "evenements": 13,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/01/events.json"
   },
   {
@@ -4732,7 +4721,7 @@
    "nom": "Allier",
    "lat": 46.3355,
    "lon": 3.1554,
-   "evenements": 95,
+   "evenements": 94,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/03/events.json"
   },
   {
@@ -4764,7 +4753,7 @@
    "nom": "Ardèche",
    "lat": 44.8092,
    "lon": 4.5726,
-   "evenements": 3,
+   "evenements": 2,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/07/events.json"
   },
   {
@@ -4804,7 +4793,7 @@
    "nom": "Aveyron",
    "lat": 44.3192,
    "lon": 2.5857,
-   "evenements": 239,
+   "evenements": 235,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/12/events.json"
   },
   {
@@ -4820,7 +4809,7 @@
    "nom": "Calvados",
    "lat": 49.1595,
    "lon": -0.3272,
-   "evenements": 264,
+   "evenements": 260,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/14/events.json"
   },
   {
@@ -4836,7 +4825,7 @@
    "nom": "Charente",
    "lat": 45.6914,
    "lon": 0.1172,
-   "evenements": 93,
+   "evenements": 89,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/16/events.json"
   },
   {
@@ -4844,7 +4833,7 @@
    "nom": "Charente-Maritime",
    "lat": 45.9038,
    "lon": -0.8914,
-   "evenements": 222,
+   "evenements": 219,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/17/events.json"
   },
   {
@@ -4860,7 +4849,7 @@
    "nom": "Corrèze",
    "lat": 45.2657,
    "lon": 1.7052,
-   "evenements": 112,
+   "evenements": 110,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/19/events.json"
   },
   {
@@ -4876,7 +4865,7 @@
    "nom": "Côtes-d'Armor",
    "lat": 48.5156,
    "lon": -2.8064,
-   "evenements": 293,
+   "evenements": 287,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/22/events.json"
   },
   {
@@ -4884,7 +4873,7 @@
    "nom": "Creuse",
    "lat": 46.1341,
    "lon": 1.951,
-   "evenements": 149,
+   "evenements": 147,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/23/events.json"
   },
   {
@@ -4892,7 +4881,7 @@
    "nom": "Dordogne",
    "lat": 45.0755,
    "lon": 0.6991,
-   "evenements": 395,
+   "evenements": 387,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/24/events.json"
   },
   {
@@ -4900,7 +4889,7 @@
    "nom": "Doubs",
    "lat": 47.2548,
    "lon": 6.3565,
-   "evenements": 150,
+   "evenements": 149,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/25/events.json"
   },
   {
@@ -4908,7 +4897,7 @@
    "nom": "Drôme",
    "lat": 44.8231,
    "lon": 4.9478,
-   "evenements": 132,
+   "evenements": 129,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/26/events.json"
   },
   {
@@ -4932,7 +4921,7 @@
    "nom": "Finistère",
    "lat": 48.2664,
    "lon": -4.2001,
-   "evenements": 341,
+   "evenements": 335,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/29/events.json"
   },
   {
@@ -4964,7 +4953,7 @@
    "nom": "Haute-Garonne",
    "lat": 43.5532,
    "lon": 1.375,
-   "evenements": 127,
+   "evenements": 126,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/31/events.json"
   },
   {
@@ -4972,7 +4961,7 @@
    "nom": "Gers",
    "lat": 43.693,
    "lon": 0.5173,
-   "evenements": 50,
+   "evenements": 49,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/32/events.json"
   },
   {
@@ -4988,7 +4977,7 @@
    "nom": "Hérault",
    "lat": 43.5456,
    "lon": 3.6688,
-   "evenements": 216,
+   "evenements": 210,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/34/events.json"
   },
   {
@@ -4996,7 +4985,7 @@
    "nom": "Ille-et-Vilaine",
    "lat": 48.1752,
    "lon": -1.6796,
-   "evenements": 78,
+   "evenements": 77,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/35/events.json"
   },
   {
@@ -5004,7 +4993,7 @@
    "nom": "Indre",
    "lat": 46.7881,
    "lon": 1.6366,
-   "evenements": 140,
+   "evenements": 138,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/36/events.json"
   },
   {
@@ -5012,7 +5001,7 @@
    "nom": "Indre-et-Loire",
    "lat": 47.3404,
    "lon": 0.6843,
-   "evenements": 174,
+   "evenements": 173,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/37/events.json"
   },
   {
@@ -5028,7 +5017,7 @@
    "nom": "Jura",
    "lat": 46.7744,
    "lon": 5.6541,
-   "evenements": 203,
+   "evenements": 199,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/39/events.json"
   },
   {
@@ -5036,7 +5025,7 @@
    "nom": "Landes",
    "lat": 43.825,
    "lon": -0.9434,
-   "evenements": 211,
+   "evenements": 208,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/40/events.json"
   },
   {
@@ -5060,7 +5049,7 @@
    "nom": "Haute-Loire",
    "lat": 45.1618,
    "lon": 3.9233,
-   "evenements": 190,
+   "evenements": 189,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/43/events.json"
   },
   {
@@ -5068,7 +5057,7 @@
    "nom": "Loire-Atlantique",
    "lat": 47.2717,
    "lon": -1.6963,
-   "evenements": 74,
+   "evenements": 76,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/44/events.json"
   },
   {
@@ -5076,7 +5065,7 @@
    "nom": "Loiret",
    "lat": 47.9154,
    "lon": 2.165,
-   "evenements": 158,
+   "evenements": 156,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/45/events.json"
   },
   {
@@ -5084,7 +5073,7 @@
    "nom": "Lot",
    "lat": 44.6262,
    "lon": 1.5971,
-   "evenements": 186,
+   "evenements": 183,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/46/events.json"
   },
   {
@@ -5092,7 +5081,7 @@
    "nom": "Lot-et-Garonne",
    "lat": 44.3449,
    "lon": 0.52,
-   "evenements": 154,
+   "evenements": 151,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/47/events.json"
   },
   {
@@ -5100,7 +5089,7 @@
    "nom": "Lozère",
    "lat": 44.5566,
    "lon": 3.4662,
-   "evenements": 212,
+   "evenements": 205,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/48/events.json"
   },
   {
@@ -5116,7 +5105,7 @@
    "nom": "Manche",
    "lat": 49.1701,
    "lon": -1.4095,
-   "evenements": 117,
+   "evenements": 114,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/50/events.json"
   },
   {
@@ -5132,7 +5121,7 @@
    "nom": "Haute-Marne",
    "lat": 48.2175,
    "lon": 5.1681,
-   "evenements": 68,
+   "evenements": 65,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/52/events.json"
   },
   {
@@ -5140,7 +5129,7 @@
    "nom": "Mayenne",
    "lat": 48.1072,
    "lon": -0.7114,
-   "evenements": 108,
+   "evenements": 109,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/53/events.json"
   },
   {
@@ -5156,7 +5145,7 @@
    "nom": "Meuse",
    "lat": 48.9735,
    "lon": 5.3634,
-   "evenements": 45,
+   "evenements": 44,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/55/events.json"
   },
   {
@@ -5164,7 +5153,7 @@
    "nom": "Morbihan",
    "lat": 47.7634,
    "lon": -2.9168,
-   "evenements": 96,
+   "evenements": 93,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/56/events.json"
   },
   {
@@ -5180,7 +5169,7 @@
    "nom": "Nièvre",
    "lat": 47.0889,
    "lon": 3.3049,
-   "evenements": 125,
+   "evenements": 122,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/58/events.json"
   },
   {
@@ -5188,7 +5177,7 @@
    "nom": "Nord",
    "lat": 50.555,
    "lon": 3.1398,
-   "evenements": 9,
+   "evenements": 8,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/59/events.json"
   },
   {
@@ -5204,7 +5193,7 @@
    "nom": "Orne",
    "lat": 48.6163,
    "lon": 0.0276,
-   "evenements": 126,
+   "evenements": 123,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/61/events.json"
   },
   {
@@ -5212,7 +5201,7 @@
    "nom": "Pas-de-Calais",
    "lat": 50.5351,
    "lon": 2.4227,
-   "evenements": 26,
+   "evenements": 23,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/62/events.json"
   },
   {
@@ -5228,7 +5217,7 @@
    "nom": "Pyrénées-Atlantiques",
    "lat": 43.3608,
    "lon": -0.9105,
-   "evenements": 379,
+   "evenements": 374,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/64/events.json"
   },
   {
@@ -5236,7 +5225,7 @@
    "nom": "Hautes-Pyrénées",
    "lat": 43.1776,
    "lon": 0.1117,
-   "evenements": 414,
+   "evenements": 409,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/65/events.json"
   },
   {
@@ -5244,7 +5233,7 @@
    "nom": "Pyrénées-Orientales",
    "lat": 42.6567,
    "lon": 2.8413,
-   "evenements": 130,
+   "evenements": 129,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/66/events.json"
   },
   {
@@ -5252,7 +5241,7 @@
    "nom": "Bas-Rhin",
    "lat": 48.6178,
    "lon": 7.6659,
-   "evenements": 178,
+   "evenements": 177,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/67/events.json"
   },
   {
@@ -5260,7 +5249,7 @@
    "nom": "Haut-Rhin",
    "lat": 47.8387,
    "lon": 7.3205,
-   "evenements": 200,
+   "evenements": 199,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/68/events.json"
   },
   {
@@ -5284,7 +5273,7 @@
    "nom": "Saône-et-Loire",
    "lat": 46.6291,
    "lon": 4.6455,
-   "evenements": 163,
+   "evenements": 162,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/71/events.json"
   },
   {
@@ -5292,7 +5281,7 @@
    "nom": "Sarthe",
    "lat": 47.9844,
    "lon": 0.2006,
-   "evenements": 114,
+   "evenements": 116,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/72/events.json"
   },
   {
@@ -5300,7 +5289,7 @@
    "nom": "Savoie",
    "lat": 45.5781,
    "lon": 6.1218,
-   "evenements": 45,
+   "evenements": 44,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/73/events.json"
   },
   {
@@ -5324,7 +5313,7 @@
    "nom": "Seine-Maritime",
    "lat": 49.5472,
    "lon": 0.8393,
-   "evenements": 166,
+   "evenements": 165,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/76/events.json"
   },
   {
@@ -5348,7 +5337,7 @@
    "nom": "Deux-Sèvres",
    "lat": 46.5282,
    "lon": -0.3741,
-   "evenements": 121,
+   "evenements": 116,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/79/events.json"
   },
   {
@@ -5356,7 +5345,7 @@
    "nom": "Somme",
    "lat": 49.9413,
    "lon": 2.2635,
-   "evenements": 58,
+   "evenements": 56,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/80/events.json"
   },
   {
@@ -5372,7 +5361,7 @@
    "nom": "Tarn-et-Garonne",
    "lat": 44.0382,
    "lon": 1.2856,
-   "evenements": 10,
+   "evenements": 9,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/82/events.json"
   },
   {
@@ -5396,7 +5385,7 @@
    "nom": "Vendée",
    "lat": 46.6982,
    "lon": -1.4085,
-   "evenements": 90,
+   "evenements": 89,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/85/events.json"
   },
   {
@@ -5404,7 +5393,7 @@
    "nom": "Vienne",
    "lat": 46.6152,
    "lon": 0.4026,
-   "evenements": 80,
+   "evenements": 78,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/86/events.json"
   },
   {
@@ -5412,7 +5401,7 @@
    "nom": "Haute-Vienne",
    "lat": 45.8556,
    "lon": 1.2204,
-   "evenements": 158,
+   "evenements": 156,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/87/events.json"
   },
   {
@@ -5420,7 +5409,7 @@
    "nom": "Vosges",
    "lat": 48.188,
    "lon": 6.518,
-   "evenements": 129,
+   "evenements": 128,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/88/events.json"
   },
   {
@@ -5428,7 +5417,7 @@
    "nom": "Yonne",
    "lat": 47.9382,
    "lon": 3.4808,
-   "evenements": 98,
+   "evenements": 97,
    "events": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/fr/departements/89/events.json"
   },
   {
