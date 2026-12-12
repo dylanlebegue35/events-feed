@@ -35,6 +35,7 @@ blv.REVIEW_FILE = FR / "lieux_revue.json"      # (build_lieux_villes ne s'en ser
 import robot_fr                      # noqa: E402  (lecture sûre des pages : page_sure, revue de sécurité du 1/12/2026)
 import photos_google_fr              # noqa: E402  (photos Google déjà trouvées sur GitHub, appels gratuits)
 import salles_sport                  # noqa: E402  (salles de sport : salles_sport.json, sans photo)
+import fastfood                      # noqa: E402  (friteries et burgers : fastfood.json)
 
 
 def _site_dit_sur(site):
@@ -709,6 +710,7 @@ def main(choix=()):
                                               for x in en_attente]}, ensure_ascii=False, indent=0), encoding="utf-8")
     # un fichier par ville, au format de places.json (be._safe_place : le même contrôle que la Belgique)
     salles = salles_sport.charger("FR")
+    rapides = fastfood.charger("FR")
     for v in json.loads(VILLES_FILE.read_text())["villes"]:
         les = [p for p in propres if p.get("_ville") == v["slug"]]
         if not les:
@@ -721,6 +723,10 @@ def main(choix=()):
         deja = salles if len(salles) >= salles_sport.MINIMUM["FR"] else salles_sport.deja_publiees(FR / "villes" / v["slug"] / "places.json")
         les = list(les) + salles_sport.pour_ville(v, les, deja, be.own_site)
         photos_google_fr.appliquer(les)
+        # friteries et burgers APRÈS les photos : ils ne font jamais perdre sa photo à un lieu déjà là (revue du 12/12)
+        connus = rapides if len(rapides) >= fastfood.MINIMUM["FR"] else fastfood.deja_publiees(FR / "villes" / v["slug"] / "places.json")
+        rapides_ville = fastfood.pour_ville(v, les, connus, be.own_site)
+        les = list(les) + rapides_ville
         # ordre : ceux qui ont une photo d'abord (l'app les montre avant les cartes Vivyo)
         les.sort(key=lambda p: (not p.get("image"),))
         vus, ok = set(), []
@@ -730,6 +736,11 @@ def main(choix=()):
                 vus.add(q["id"])
                 ok.append(q)
         txt = be.places_texte(ok)
+        en_trop = [r["id"] for r in rapides_ville]      # trop gros : les friteries et burgers les plus éloignés partent d'abord
+        while en_trop and len(txt.encode("utf-8")) > salles_sport.TAILLE_MAX_VILLE:
+            retires, en_trop = set(en_trop[int(len(en_trop) * 0.9):]), en_trop[:int(len(en_trop) * 0.9)]
+            ok = [p for p in ok if p["id"] not in retires]
+            txt = be.places_texte(ok)
         if len(txt.encode("utf-8")) > salles_sport.TAILLE_MAX_VILLE:
             print(f"  ! {v['nom']} : places.json trop gros ({len(txt.encode('utf-8')) // 1000} Ko), pas écrit", file=sys.stderr)
             continue

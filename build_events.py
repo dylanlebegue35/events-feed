@@ -21,6 +21,9 @@ from page_text import fetch, to_text
 import fiches                     # 2/12/2026 : fiches complètes (prix détaillés, horaires, billets, adresse)
 from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons, remplace_par_choisi   # 30/11/2026 : libellés des restos, doublons
 import salles_sport                 # salles de sport : salles_sport.json, jamais de recherche de photo
+import fastfood                     # friteries et burgers : fastfood.json (12/12/2026)
+AJOUTS_RAPIDES = set()              # leurs identifiants au passage en cours
+EN_ATTENTE = set()                  # ceux qui ne seront publiés qu'avec une bonne note
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "events.json"
@@ -1186,6 +1189,7 @@ def google_places(lieux):
         # restos : dans une rue, ils se suivent tous les 10 m ; le même nom est exigé, sinon la photo irait chez le voisin.
         # Un brunch déjà publié comme restaurant ou bar (même nom, même endroit) garde sa fiche : pas de doublon.
         twin = next((p for p in out if (p["kind"] == b["kind"] or (b["kind"] == "brunch" and p["kind"] in ("restaurant", "bar")))
+                     and p.get("id") not in AJOUTS_RAPIDES
                      and _km([p["lat"], p["lon"]], [b["lat"], b["lon"]]) < 0.08
                      and (b["kind"] not in ("restaurant", "brunch") or _meme_nom(p.get("name", ""), b.get("name", ""))
                           or _meme_nom(b.get("name", ""), p.get("name", "")))), None)
@@ -1693,7 +1697,7 @@ def google_notes(lieux):
     today = datetime.now().date()
     mois = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m")     # le mois de la facture Google
     if store.get("mois") != mois or not isinstance(store.get("details_mois"), int):
-        store.update(mois=mois, details_mois=0, recherches_mois=0)
+        store.update(mois=mois, details_mois=0, recherches_mois=0, candidats_mois=0)
     frais = (today - timedelta(days=30)).isoformat()                 # Google : rien de plus vieux que 30 jours
     relire = (today - timedelta(days=int(cfg.get("jours", 28)))).isoformat()
     vise = [p for p in lieux if p.get("kind") in kinds]
@@ -1723,9 +1727,23 @@ def google_notes(lieux):
 
     # 2) les autres : jamais lus d'abord (Liège en tête), puis les plus anciens
     lot = sorted((p for p in vise if str((memo.get(p["id"]) or {}).get("t", "")) < relire),
-                 key=lambda p: (p["id"] in memo, str((memo.get(p["id"]) or {}).get("t", "")), p.get("city") != "Liège"))
-    plafond = int(cfg.get("max_details_par_mois", 2000))
-    plafond_r = int(cfg.get("max_recherches_par_mois", 4000))
+                 key=lambda p: (p["id"] in AJOUTS_RAPIDES, p["id"] in memo, str((memo.get(p["id"]) or {}).get("t", "")),
+                                p.get("city") != "Liège"))
+    # candidats (kebabs, pizzas… publiés seulement bien notés) : quelques-uns en tête chaque mois, sinon le plafond serait
+    # mangé par les relectures et ils ne seraient jamais lus ; lus une fois, pas recherchés à nouveau avant 90 jours
+    # « rallonge » : des lectures EN PLUS, pour un seul mois, réservées aux candidats (friteries d'abord). Dépense : seulement
+    # avec l'accord de Dylan, écrite dans google_places.json ({"mois": "AAAA-MM", "lectures": N})
+    sup = cfg.get("rallonge") if isinstance(cfg.get("rallonge"), dict) else {}
+    extra = max(0, min(int(sup.get("lectures") or 0), 5000)) if sup.get("mois") == mois else 0
+    reste = max(0, int(cfg.get("max_candidats_par_mois", 300)) + extra - int(store.get("candidats_mois") or 0))
+    vieux = (today - timedelta(days=90)).isoformat()
+    tete = sorted((p for p in lot if p["id"] in EN_ATTENTE and (p["id"] not in memo or str(memo[p["id"]].get("t", "")) < vieux)),
+                  key=lambda p: p.get("kind_label") != "Friterie")[:reste]
+    normal = int(cfg.get("max_details_par_mois", 2000))
+    lot = tete + [p for p in lot if p["id"] not in EN_ATTENTE]
+    plafond = normal + extra
+    normal_r = int(cfg.get("max_recherches_par_mois", 4000))
+    plafond_r = min(normal_r + extra, max(normal_r, 5000))       # au-delà de 5 000 par mois, les recherches sont payantes
     lues, erreur, refus = 0, None, 0
     texte = lambda s: re.sub(r"[\x00-\x1f\x7f​-‏‪-‮]", " ", str(s or ""))[:150]
     if key and lot and _sauvegardes_en_panne():
@@ -1741,6 +1759,10 @@ def google_notes(lieux):
                 break
             if i and i % 20 == 0:
                 sauver()                                             # rien n'est payé deux fois si le robot s'arrête
+            if extra and p["id"] not in EN_ATTENTE and store["details_mois"] >= normal:
+                continue                                             # la rallonge ne sert qu'aux candidats
+            if p["id"] in EN_ATTENTE:
+                store["candidats_mois"] = int(store.get("candidats_mois") or 0) + 1
             old = memo.get(p["id"]) or {}
             gid = old.get("g") if "g" in old else p.get("google_id")    # identifiant déjà donné par la recherche des « tops »
             gid = gid if isinstance(gid, str) else None
@@ -1756,9 +1778,13 @@ def google_notes(lieux):
                                           "locationBias": {"circle": {"center": {"latitude": p["lat"], "longitude": p["lon"]}, "radius": 300}}})
                     g = ((data or {}).get("places") or [None])[0]
                     loc = (g or {}).get("location") or {}
-                    if (not g or not isinstance(g.get("id"), str) or loc.get("latitude") is None
+                    meme = fastfood.meme_nom if p["id"] in EN_ATTENTE else _meme_nom
+                    pris = p["id"] in EN_ATTENTE and g is not None and (
+                        any(m.get("g") == g.get("id") for k, m in memo.items() if k != p["id"])
+                        or any(q.get("google_id") == g.get("id") for q in vise if q["id"] != p["id"]))
+                    if (not g or not isinstance(g.get("id"), str) or loc.get("latitude") is None or pris
                             or _km([p["lat"], p["lon"]], [loc["latitude"], loc["longitude"]]) > 0.15
-                            or not _meme_nom(p["name"], ((g.get("displayName") or {}).get("text")) or "")):
+                            or not meme(p["name"], ((g.get("displayName") or {}).get("text")) or "")):
                         memo[p["id"]] = {"g": None, "t": today.isoformat()}     # pas sûr que ce soit lui : aucune note
                         continue
                     if g.get("businessStatus") == "CLOSED_PERMANENTLY":
@@ -1782,7 +1808,7 @@ def google_notes(lieux):
                 continue
             refus = 0
             nom = ((d or {}).get("displayName") or {}).get("text") or ""
-            if d is None or not _meme_nom(p["name"], nom):
+            if d is None or not (fastfood.meme_nom if p["id"] in EN_ATTENTE else _meme_nom)(p["name"], nom):
                 memo[p["id"]] = {"g": None, "t": today.isoformat()}     # le lieu a changé (autre nom) : on recherchera
                 continue
             v = _note_valide(d.get("rating"), d.get("userRatingCount"))
@@ -2111,9 +2137,10 @@ def places_texte(lieux, generated=None):
 PLACES_MAX_OCTETS = 7_500_000
 
 
-def alleger_places(lieux, limite=PLACES_MAX_OCTETS):
+def alleger_places(lieux, limite=PLACES_MAX_OCTETS, dabord=frozenset()):
     """Retire les restos, bars, brunchs et salles de sport les moins sûrs jusqu'à ce que places.json tienne sous la limite : d'abord ceux
     sans photo ni note, puis sans photo, puis sans note, puis les moins bien notés (à note égale : les restos d'abord).
+    « dabord » (identifiants des friteries et burgers, 12/12) : ceux-là partent avant tout autre lieu.
     Jamais un lieu choisi à la main (vivyo-, ajout-), un partenaire, ni un autre type de lieu. Renvoie (lieux, nombre retiré)."""
     def taille(q):
         return len(json.dumps({k: v for k, v in q.items() if v is not None}, ensure_ascii=False,
@@ -2130,7 +2157,7 @@ def alleger_places(lieux, limite=PLACES_MAX_OCTETS):
             return f(0)
     candidats = [k for k, q in enumerate(lieux) if q.get("kind") in ordre and q.get("partner") is not True
                  and not str(q.get("id", "")).startswith(("vivyo-", "ajout-"))]
-    candidats.sort(key=lambda k: (bool(lieux[k].get("image")), bool(lieux[k].get("rating")), nombre(lieux[k].get("rating"), float),
+    candidats.sort(key=lambda k: (lieux[k].get("id") not in dabord, bool(lieux[k].get("image")), bool(lieux[k].get("rating")), nombre(lieux[k].get("rating"), float),
                                   nombre(lieux[k].get("reviews"), int), ordre[lieux[k]["kind"]]))
     retires = set()
     for k in candidats:
@@ -2217,7 +2244,32 @@ def build_places():
             continue
         lieux.append(v)
         known.add(v["id"])
+    # 12/12/2026 : friteries et burgers. Ajoutés AVANT Google : des restos comme les autres (photo gratuite, filtre de notes)
+    rapides = fastfood.charger("BE")
+    if len(rapides) < fastfood.MINIMUM["BE"]:        # fichier absent ou abîmé : on garde ceux déjà publiés, et on le dit
+        REPORT.append({"source": "Friteries et burgers", "ok": False, "erreur": "fastfood.json absent ou incomplet : précédents gardés"})
+        rapides = [p for p in prev if p.get("kind") == "restaurant" and p.get("kind_label") in fastfood.LIBELLES
+                   and str(p.get("id", "")).startswith("osm-")]
+    ajouts_rapides = fastfood.a_ajouter(rapides, lieux, own_site, voisins=prev) if restos_published() else []
+    AJOUTS_RAPIDES.clear()           # jamais « jumeau » d'une fiche Google, et notés après les autres (revue du 12/12)
+    AJOUTS_RAPIDES.update(r["id"] for r in ajouts_rapides)
+    # « les bonnes friteries » (12/12) : un nouveau n'est publié qu'avec une bonne note lue, sauf s'il est connu (enseigne ou
+    # presse) ; ceux déjà publiés restent
+    try:
+        notes_connues = json.loads(GOOGLE_NOTES.read_text()).get("lieux") or {}
+    except Exception:
+        notes_connues = {}
+    publies = {p.get("id") for p in prev}
+    presse = fastfood.cites()
+    candidats = [r for r in ajouts_rapides if r["id"] not in publies and not fastfood.connu(r, presse)
+                 and not fastfood.bien_note((notes_connues.get(r["id"]) or {}).get("r"), (notes_connues.get(r["id"]) or {}).get("n"))]
+    en_attente = {r["id"] for r in candidats}
+    EN_ATTENTE.clear()
+    EN_ATTENTE.update(en_attente)
+    lieux += [r for r in ajouts_rapides if r["id"] not in en_attente]   # s'il faut alléger places.json, eux partent en premier
     lieux = google_places(lieux)        # bars les mieux notés et photos Google (si la clé est là)
+    # après les photos : on n'en cherche pas pour un lieu qui ne sera peut-être pas publié ; pas de doublon avec Google
+    lieux += fastfood.a_ajouter(candidats, lieux, own_site, voisins=prev) if candidats else []
     try:
         lieux = google_notes(lieux)     # la note Google de chaque resto et bar ; les mal notés et les fermés sont retirés
     except Exception as ex:
@@ -2225,6 +2277,10 @@ def build_places():
         for p in lieux:                 # pas de note à moitié vérifiée
             p.pop("rating", None)
         REPORT.append({"source": "Google : notes des restos et bars", "ok": False, "erreur": str(ex).replace(os.environ.get("GOOGLE_PLACES_KEY") or "\0", "***")[:200]})
+    lieux = [p for p in lieux if p.get("id") not in en_attente or fastfood.bien_note(p.get("rating"), p.get("reviews"))]
+    if ajouts_rapides:
+        gardes = sum(1 for p in lieux if p.get("id") in AJOUTS_RAPIDES)
+        REPORT.append({"source": "Friteries et fast-food", "ok": True, "publies": gardes, "en_attente_de_note": len(ajouts_rapides) - gardes})
     try:
         restos_cartes(lieux)            # la carte et la réservation de chaque resto, depuis son site officiel
     except Exception as ex:
@@ -2322,7 +2378,7 @@ def build_places():
     # liens photo tels qu'ils seront publiés (courts si « photo_liens_courts » vaut true) : l'allègement mesure le vrai fichier
     table_photos = _lire_table_photos()           # la table telle qu'elle est en ligne (passages précédents)
     lieux, refs_photos = liens_photos_publies(lieux, table_photos, court=liens_courts_actifs())
-    lieux, alleges = alleger_places(lieux)
+    lieux, alleges = alleger_places(lieux, dabord={r["id"] for r in ajouts_rapides})
     if alleges:
         REPORT.append({"source": "Lieux allégés", "ok": True, "retires": alleges,
                        "raison": f"places.json gardé sous {PLACES_MAX_OCTETS // 1000} Ko : restos et bars les moins sûrs retirés"})
