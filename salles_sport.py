@@ -29,7 +29,7 @@ MINIMUM = {"BE": 500, "FR": 3000}      # moins : réponse coupée ou serveur en 
 MAXIMUM = {"BE": 3000, "FR": 15000}    # plus : des faux lieux ajoutés en masse
 BOITE = {"BE": (49.4, 51.6, 2.4, 6.5), "FR": (41.2, 51.2, -5.3, 9.7)}
 RAYON_FR_KM = 10                       # salles d'une ville française : à 10 km du centre au plus
-TAILLE_MAX_VILLE = 7_800_000           # les apps ne lisent pas un places.json de plus de 8 Mo (12/12 : photos de Paris)
+TAILLE_MAX_VILLE = 8_400_000           # fichiers de France : l'app 1.9 lit jusqu'à 16 Mo, le Worker 15 (13/12 : adresses de Paris)
 LIBELLE = "Salle de sport"             # un seul libellé : l'app s'en sert comme titre de rubrique
 # grandes chaînes : seulement leur vrai site (OpenStreetMap est modifiable par n'importe qui, « basic-fit-promo.com » passerait)
 CHAINES = [(re.compile(r"\bbasic ?fit\b"), ("basic-fit.com", "basic-fit.be", "basic-fit.fr")),
@@ -441,6 +441,9 @@ def ajouter_aux_villes():
 if __name__ == "__main__":
     if sys.argv[1:] == ["villes"]:
         ajouter_aux_villes()
+        sys.path.insert(0, str(HERE / "fr"))
+        import adresses_fr          # les lieux ajoutés reçoivent (ou reprennent) leur adresse vivyo.app/lieu/<slug>
+        adresses_fr.donner()
     elif not sys.argv[1:]:
         recolter()
     elif len(sys.argv) in (3, 4) and sys.argv[1] == "depuis":                  # « depuis DOSSIER BE » : la Belgique seule

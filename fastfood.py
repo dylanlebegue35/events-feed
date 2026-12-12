@@ -359,6 +359,9 @@ def ajouter_aux_villes():
 if __name__ == "__main__":
     if sys.argv[1:] == ["villes"]:
         ajouter_aux_villes()
+        sys.path.insert(0, str(HERE / "fr"))
+        import adresses_fr          # les lieux ajoutés reçoivent (ou reprennent) leur adresse vivyo.app/lieu/<slug>
+        adresses_fr.donner()
     elif not sys.argv[1:]:
         recolter()
     elif len(sys.argv) in (3, 4) and sys.argv[1] == "depuis":                  # « depuis DOSSIER BE » : la Belgique seule

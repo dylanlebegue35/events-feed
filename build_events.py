@@ -2026,7 +2026,19 @@ def slug_auto(nom, ville):
     return f"{_couper_slug(n, 39 - len(v))}-{v}"
 
 
-def attribuer_slugs(lieux, prev):
+def slugs_de_france(dossier=None):
+    """Les adresses données aux lieux français (fr/adresses/*.json, fr/adresses_fr.py) : jamais reprises ici pour un
+    lieu belge nouveau. Un morceau illisible est sauté : la Belgique se met à jour quoi qu'il arrive."""
+    prises = set()
+    for f in sorted((dossier or HERE / "fr" / "adresses").glob("*.json")):
+        try:
+            prises |= set(json.loads(f.read_text(encoding="utf-8")))
+        except (OSError, ValueError, TypeError):
+            print(f"  ! adresses de France illisibles : {f.name}", file=sys.stderr)
+    return prises
+
+
+def attribuer_slugs(lieux, prev, reserves=frozenset()):
     """Donne à chaque lieu son adresse vivyo.app/lieu/<slug> (9/12/2026 : un lien par lieu pour les pubs Instagram).
     Une adresse publiée ne change plus : celle du passage précédent est gardée, même si le lieu change de nom. Les
     adresses fixées à la main (lieux_choisis.json, QR imprimés) sont déjà posées et passent avant tout. Les autres
@@ -2042,6 +2054,7 @@ def attribuer_slugs(lieux, prev):
             q["slug"] = s
             pris.add(s)
             reprises += 1
+    pris |= reserves          # après les adresses déjà publiées : celles-là restent au lieu belge qui les porte
     nouvelles = 0
     for q in sorted((q for q in lieux if not q.get("slug")), key=lambda q: q["id"]):
         base = slug_auto(q.get("name"), q.get("city"))
@@ -2370,7 +2383,14 @@ def build_places():
             REPORT.append({"source": "Lieux", "ok": False, "erreur": f"adresse /lieu/{q['slug']} en double : gardée pour un seul lieu"})
             q["slug"] = None
     # 9/12/2026 : chaque lieu a son adresse vivyo.app/lieu/<slug> (liens des pubs et stories Instagram)
-    nouvelles, reprises, changees = attribuer_slugs(lieux, prev)
+    de_france = slugs_de_france()
+    for q in lieux:
+        if q.get("slug") in de_france and manuels.get(q["id"]) == q["slug"]:
+            REPORT.append({"source": "Lieux", "ok": False, "erreur": f"adresse /lieu/{q['slug']} fixée à la main mais déjà donnée à un lieu français"})
+    nouvelles, reprises, changees = attribuer_slugs(lieux, prev, de_france)
+    doubles = sorted(q["slug"] for q in lieux if q["slug"] in de_france)
+    if doubles:      # les deux robots ont donné la même adresse en même temps : la Belgique la sert, à corriger
+        REPORT.append({"source": "Lieux", "ok": False, "erreur": f"adresses aussi données à des lieux français : {', '.join(doubles[:10])}"})
     REPORT.append({"source": "Adresses des lieux (vivyo.app/lieu/…)", "ok": True, "fixees_a_la_main": len(slugs),
                    "gardees": reprises, "nouvelles": nouvelles,
                    # à regarder si ce n'est pas 0 : une adresse déjà diffusée ouvre maintenant un autre lieu

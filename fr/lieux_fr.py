@@ -711,6 +711,8 @@ def main(choix=()):
     # un fichier par ville, au format de places.json (be._safe_place : le même contrôle que la Belgique)
     salles = salles_sport.charger("FR")
     rapides = fastfood.charger("FR")
+    import adresses_fr
+    registre = adresses_fr.lire_registre()
     for v in json.loads(VILLES_FILE.read_text())["villes"]:
         les = [p for p in propres if p.get("_ville") == v["slug"]]
         if not les:
@@ -727,6 +729,7 @@ def main(choix=()):
         connus = rapides if len(rapides) >= fastfood.MINIMUM["FR"] else fastfood.deja_publiees(FR / "villes" / v["slug"] / "places.json")
         rapides_ville = fastfood.pour_ville(v, les, connus, be.own_site)
         les = list(les) + rapides_ville
+        adresses_fr.poser(les, registre)          # son adresse vivyo.app/lieu/<slug>, si le lieu en a déjà une
         # ordre : ceux qui ont une photo d'abord (l'app les montre avant les cartes Vivyo)
         les.sort(key=lambda p: (not p.get("image"),))
         vus, ok = set(), []
@@ -760,6 +763,7 @@ def main(choix=()):
             par_type[p["kind"]] = par_type.get(p["kind"], 0) + 1
         print(f"{v['nom']} : {len(ok)} lieux, {sum(1 for p in ok if p.get('image'))} avec photo, "
               f"{len(txt.encode('utf-8')) // 1000} Ko · " + ", ".join(f"{k} {n}" for k, n in sorted(par_type.items(), key=lambda kv: -kv[1])[:12]))
+    adresses_fr.donner()                          # les nouveaux lieux reçoivent leur adresse
     print(f"{len(en_attente)} clubs, karaokés ou saunas en attente de relecture (fr/lieux_revue.json : clubs_ok, saunas_ok)")
     (FR / "cache" / "en_attente.json").write_text(json.dumps(
         [{k: x.get(k) for k in ("id", "_ville", "kind", "name", "website", "address")} for x in en_attente],
