@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-12T08:45:04",
+  "genere": "2026-12-12T19:35:26",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -8,8 +8,6 @@
       "ia_a_trouve": 35,
       "gardes": 35,
       "ecartes": 0,
-      "morceaux": 3,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -37,14 +35,12 @@
       "ia_a_trouve": 8,
       "gardes": 7,
       "ecartes": 1,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 55882,
+      "page_caracteres": 51432,
       "ia_a_trouve": 30,
       "gardes": 30,
       "ecartes": 0,
@@ -55,12 +51,10 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40844,
-      "ia_a_trouve": 120,
-      "gardes": 120,
+      "page_caracteres": 40538,
+      "ia_a_trouve": 119,
+      "gardes": 119,
       "ecartes": 0,
-      "morceaux": 3,
-      "reponses_coupees": 1,
       "extrait_reponse_ia": ""
     },
     {
@@ -70,8 +64,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -95,7 +87,7 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13543,
+      "page_caracteres": 13581,
       "ia_a_trouve": 2,
       "gardes": 0,
       "ecartes": 2,
@@ -106,7 +98,7 @@
     {
       "source": "Ville de Huy",
       "ok": true,
-      "page_caracteres": 5976,
+      "page_caracteres": 5934,
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
@@ -117,10 +109,10 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 12216,
-      "ia_a_trouve": 12,
-      "gardes": 8,
-      "ecartes": 4,
+      "page_caracteres": 11940,
+      "ia_a_trouve": 10,
+      "gardes": 9,
+      "ecartes": 1,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -132,17 +124,17 @@
       "ia_a_trouve": 41,
       "gardes": 41,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 6274,
+      "page_caracteres": 6266,
       "ia_a_trouve": 3,
-      "gardes": 2,
-      "ecartes": 1,
+      "gardes": 3,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -161,8 +153,6 @@
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -172,8 +162,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -201,8 +189,6 @@
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -212,8 +198,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -223,8 +207,6 @@
       "ia_a_trouve": 24,
       "gardes": 24,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -234,8 +216,6 @@
       "ia_a_trouve": 17,
       "gardes": 17,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -304,32 +284,40 @@
       "gardes": 106
     },
     {
+      "source": "Ticketmaster",
+      "ok": false,
+      "erreur": "trop de demandes",
+      "requetes_ratees": 2,
+      "erreurs_depuis": "2026-12-12",
+      "gardes_du_passage_precedent": 40
+    },
+    {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 49
+      "fusionnes": 42
     },
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 904,
+      "fiches": 905,
       "annules": 5,
-      "heures": 892,
+      "heures": 893,
       "fins": 512,
-      "billets": 294,
-      "adresses": 408,
-      "positions": 567,
-      "prix": 161
+      "billets": 295,
+      "adresses": 409,
+      "positions": 568,
+      "prix": 162
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 24,
+      "pages_lues": 4,
       "pages_lues_par_ia": 25
     },
     {
       "source": "Images refusées à la relecture",
       "ok": true,
-      "retirees": 21
+      "retirees": 10
     },
     {
       "source": "Images choisies à la main",
@@ -339,18 +327,18 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Mons, Anvers, Gand, Louvain, Bruges, Hasselt"
+      "erreur": "villes gardées du passage précédent : Liège, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers, Gand"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 1,
+      "jamais_cherches": 2,
       "a_rechercher": 0,
-      "cherches": 1,
-      "trouvees": 1,
-      "appels_gratuits": 3,
+      "cherches": 2,
+      "trouvees": 2,
+      "appels_gratuits": 6,
       "restent": 0
     },
     {
@@ -360,8 +348,8 @@
       "lues": 0,
       "lectures_du_mois": 2000,
       "plafond": 2000,
-      "notes_publiees": 7193,
-      "retires": 149,
+      "notes_publiees": 9728,
+      "retires": 174,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -379,47 +367,47 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 801
+      "a_lire": 1600
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 150,
-      "cartes": 2074,
-      "reservations": 217
+      "cartes": 3106,
+      "reservations": 337
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 40
+      "fusionnes": 49
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "fixees_a_la_main": 2,
-      "gardees": 11164,
-      "nouvelles": 2,
+      "gardees": 11166,
+      "nouvelles": 730,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": []
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 8700,
+      "references": 8702,
       "fichiers_ecrits": 2,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2417,
-      "total": 2471,
-      "copiees_dans_posters": 16,
+      "avec_photo": 2423,
+      "total": 2477,
+      "copiees_dans_posters": 8,
       "grandes_versions": 74,
-      "photos_du_lieu": 52,
+      "photos_du_lieu": 51,
       "copies_effacees": 0,
-      "pages_relues": 9,
-      "secondes": 20
+      "pages_relues": 2,
+      "secondes": 6
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -437,8 +425,8 @@
       "octets": 1945340
     }
   ],
-  "avec_image": 2417,
-  "total": 2471,
+  "avec_image": 2423,
+  "total": 2477,
   "photos": {
     "sans_photo": 54,
     "raisons": {
@@ -881,28 +869,28 @@
     ]
   },
   "fiches": {
-    "total": 2471,
-    "photo": 2417,
-    "debut": 2163,
-    "fin": 828,
-    "prix": 473,
-    "reservation": 1180,
-    "adresse": 2369
+    "total": 2477,
+    "photo": 2423,
+    "debut": 2179,
+    "fin": 837,
+    "prix": 488,
+    "reservation": 1186,
+    "adresse": 2376
   },
-  "minutes": 20.5,
+  "minutes": 14.9,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 450,
-    "Agendas WordPress": 16,
+    "Pages web (IA)": 130,
+    "Agendas WordPress": 18,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 23,
-    "Doublons": 0,
-    "Pages des billetteries": 105,
-    "Lieux": 609,
-    "Photos des événements": 20,
+    "Ticketmaster": 24,
+    "Doublons": 1,
+    "Pages des billetteries": 124,
+    "Lieux": 583,
+    "Photos des événements": 6,
     "Photos des hôtels": 0
   }
 }
