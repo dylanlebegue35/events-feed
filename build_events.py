@@ -15,7 +15,7 @@ import base64, hashlib, html, json, os, re, subprocess, sys, tempfile, time, uni
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 from page_text import fetch, to_text
 import fiches                     # 2/12/2026 : fiches complètes (prix détaillés, horaires, billets, adresse)
@@ -1247,6 +1247,36 @@ def _refus_google():
         return set()
 
 
+def sites_refuses():
+    """Domaines relus et refusés (lieux_villes_revue.json → sites_refuses, 13/12) : à vendre, rachetés ou libres."""
+    try:
+        return {h for h in _review().get("sites_refuses", []) if isinstance(h, str)}
+    except Exception:
+        return set()
+
+
+def site_refuse(url, refuses):
+    """L'adresse (site, photo, carte, réservation) vient-elle d'un domaine refusé ?"""
+    try:
+        h = (urlsplit(url or "").hostname or "").rstrip(".")
+    except (ValueError, TypeError, AttributeError):
+        return False
+    return h.removeprefix("www.") in refuses
+
+
+def retirer_sites_refuses(lieux, refuses):
+    """Retire des lieux tout ce qui vient d'un domaine refusé ; le lieu reste. Nombre de liens de site retirés."""
+    n = 0
+    for p in lieux:
+        for k in ("website", "image", "menu", "booking"):
+            if site_refuse(p.get(k), refuses):
+                p[k] = None
+                n += k == "website"
+                if k == "image":
+                    p["image_credit"] = None
+    return n
+
+
 def _gid_photo(image, proxy):
     """L'identifiant Google du lieu d'une photo du Worker (<proxy>?ref=places/<id>/photos/…), sinon None."""
     if isinstance(image, str) and isinstance(proxy, str) and proxy and image.startswith(proxy + "?ref="):
@@ -2225,19 +2255,22 @@ def build_places():
         for p in lieux:                 # pas de note à moitié vérifiée
             p.pop("rating", None)
         REPORT.append({"source": "Google : notes des restos et bars", "ok": False, "erreur": str(ex).replace(os.environ.get("GOOGLE_PLACES_KEY") or "\0", "***")[:200]})
+    retirer_sites_refuses(lieux, sites_refuses())   # avant de lire les sites des restos
     try:
         restos_cartes(lieux)            # la carte et la réservation de chaque resto, depuis son site officiel
     except Exception as ex:
         print(f"Cartes des restos : ÉCHEC ({ex}), on continue sans", file=sys.stderr)
     # photo du site officiel déjà trouvée : on la reprend (les photos libres et Google, elles, sont revérifiées)
     # (une photo Google, lien long ou court, n'est jamais reprise comme « photo du site » : elle est réappliquée depuis le stock)
+    refuses_sites = sites_refuses()
     old = {p["id"]: p for p in prev if p.get("image") and "wikimedia.org" not in p["image"] and "/photo?ref=" not in p["image"]
-           and not _google_ok(p["image"]) and not LIEN_COURT.search(p["image"])}
+           and not _google_ok(p["image"]) and not LIEN_COURT.search(p["image"]) and not site_refuse(p["image"], refuses_sites)}
     # site venu d'OpenStreetMap ou de Wikidata (modifiables par n'importe qui) : gardé seulement s'il est bien celui du lieu,
     # sinon le bouton « Site » de l'app pourrait ouvrir la page de n'importe qui
     for p in lieux:
         if str(p.get("id", "")).startswith(("osm-", "wd-")) and p.get("website") and not own_site(p.get("name"), p["website"]):
             p["website"] = None
+    retirer_sites_refuses(lieux, refuses_sites)     # avant toute lecture de site : on n'ouvre pas un domaine refusé
     site_reads = 0
     refused = {r for r in _review().get("photo_refusee", []) if isinstance(r, str)}   # relues à l'œil : logo, plan, mauvais lieu…
     picked = _review().get("photo_site")       # photo du site choisie à l'œil sur une planche (build_lieux_villes.py)

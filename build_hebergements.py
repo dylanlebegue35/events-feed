@@ -172,6 +172,15 @@ def garder_photos(lieux, anciens):
     return n
 
 
+def sites_refuses():
+    """Domaines à vendre, rachetés ou libres (lieux_villes_revue.json → sites_refuses, 13/12)."""
+    try:
+        d = json.loads((HERE / "lieux_villes_revue.json").read_text(encoding="utf-8"))
+        return {h for h in d.get("sites_refuses", []) if isinstance(h, str)}
+    except Exception:
+        return set()
+
+
 def texte(lieux):
     """Une ligne par lieu, sans espaces de mise en page ni champs vides (comme places.json)."""
     lignes = [json.dumps({k: v for k, v in p.items() if v is not None}, ensure_ascii=False, separators=(",", ":")) for p in lieux]
@@ -183,6 +192,11 @@ def texte(lieux):
 def main():
     essai = "--essai" in sys.argv
     lieux, ecartes = construire(overpass())
+    refuses = sites_refuses()
+    for p in lieux:                 # domaines relus et refusés : le lieu reste, sans son lien
+        hote = (urllib.parse.urlsplit(p.get("website") or "").hostname or "").rstrip(".").removeprefix("www.")
+        if hote in refuses:
+            p["website"] = None
     par_type = {k: sum(1 for p in lieux if p["kind"] == k) for k in LIBELLES}
     print(f"{len(lieux)} hébergements gardés : {par_type} ; écartés : {ecartes}")
     print(f"  avec site : {sum(1 for p in lieux if p.get('website'))}, avec ville : {sum(1 for p in lieux if p.get('city'))}")
