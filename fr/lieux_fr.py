@@ -16,6 +16,7 @@ import json, re, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from pathlib import Path
+from urllib.parse import urlparse
 
 FR = Path(__file__).resolve().parent
 RACINE = FR.parent
@@ -579,6 +580,16 @@ def main(choix=()):
     exclus = set(revue.get("exclus", []))
     for k in [k for k, x in lieux.items() if x["id"] in exclus]:
         lieux.pop(k)
+    # sites relus et refusés (13/12, étape 8 : domaines à vendre, rachetés, libres ou morts) : le lieu reste, sans son
+    # lien ni la photo venue de ce site
+    sites_refuses = set(revue.get("sites_refuses", []))
+    hote = lambda u: (urlparse(u or "").hostname or "").removeprefix("www.")
+    for x in lieux.values():
+        if x.get("website") and hote(x["website"]) in sites_refuses:
+            x["website"] = None
+        for k in ("image", "photo_proposee"):
+            if x.get(k) and hote(x[k]) in sites_refuses:
+                x[k], x["image_credit"] = None, None
     refusees = set(revue.get("photo_refusee", []))
     choisies = revue.get("photo_choisie") or {}
     for x in lieux.values():
