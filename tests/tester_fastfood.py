@@ -247,5 +247,22 @@ test("escalade : sa propre catégorie", s(name="Bloc Shop", sport="climbing", **
 test("un resto avec un tag sport n'est pas une salle", s(name="Le Ring", sport="boxing", amenity="restaurant") is None)
 test("salle classique toujours gardée", s(name="Iron Temple", leisure="fitness_centre") and s(name="Box 24", sport="crossfit", **sc))
 
+
+# --- France : une nouvelle salle de niche doit être confirmée par son site (13/12/2026)
+page = lambda corps, code="200": (lambda url, n, timeout=15: (code, corps.encode(), ""))
+test("niche : boxe en salle de sport", S.est_niche({"leisure": "sports_centre", "sport": "boxing"}) and S.est_niche({"leisure": "dance"}))
+test("niche : pas la salle de fitness déclarée, mais tout centre sportif", not S.est_niche({"leisure": "fitness_centre", "sport": "yoga"})
+     and S.est_niche({"leisure": "sports_centre", "sport": "crossfit"}))
+salle = lambda i, nom: {"id": i, "name": nom, "website": None}
+test("niche : sans site, complexe public ou fiche écartée : retirés ; les autres salles restent",
+     [f["id"] for f in S.confirmer_niches([salle("a", "Go Box"), salle("b", "Palais des Sports"), salle(next(iter(S.ECARTEES)), "X"),
+                                           salle("c", "Iron Temple")], {"a", "b", next(iter(S.ECARTEES))})] == ["c"])
+test("confirmée : la page parle de boxe (accents et balises)", S.site_confirme("https://a.fr", page("<p>Cours de <b>Boxe</b> Tha\u00ef et karat\u00e9</p>")))
+test("confirmée : description de la page", S.site_confirme("https://a.fr", page('<meta name="description" content="Studio de Yoga">')))
+test("pas confirmée : page sans discipline", not S.site_confirme("https://a.fr", page("<p>Agence immobilière</p>")))
+test("pas confirmée : le mot caché dans un script", not S.site_confirme("https://a.fr", page("<script>var yoga=1</script><p>Bienvenue</p>")))
+test("pas confirmée : site fermé aux robots, ou pas de site",
+     not S.site_confirme("https://a.fr", page("yoga", "403")) and not S.site_confirme(None, page("yoga")))
+
 print(f"{ok}/{total} contrôles OK")
 sys.exit(0 if ok == total else 1)

@@ -315,7 +315,17 @@ def pour_ville(ville, lieux, restos, own_site):
     proches = sorted((r for r in restos if abs(r["lat"] - centre[0]) < 0.2 and ss.km(centre, (r["lat"], r["lon"])) <= ss.RAYON_FR_KM),
                      key=lambda r: ss.km(centre, (r["lat"], r["lon"])))
     presse = cites()
-    return [{**r, "city": r.get("city") or ville["nom"]} for r in a_ajouter([r for r in proches if connu(r, presse)], lieux, own_site)]
+    # la commune d'un lieu voisin (300 m) l'emporte sur celle devinée à la récolte (le centre de commune le plus proche
+    # trompe au bord des grandes villes : une adresse de Paris rangée « Montrouge »)
+    voisins = [(p["lat"], p["lon"], p["city"]) for p in lieux
+               if p.get("city") and isinstance(p.get("lat"), (int, float)) and isinstance(p.get("lon"), (int, float))]
+
+    def commune(r):
+        d, nom = min(((ss.km((r["lat"], r["lon"]), q), q[2]) for q in voisins
+                      if abs(q[0] - r["lat"]) < 0.004 and abs(q[1] - r["lon"]) < 0.005), default=(9, None))
+        return nom if d <= 0.3 else r.get("city") or ville["nom"]
+
+    return [{**r, "city": commune(r)} for r in a_ajouter([r for r in proches if connu(r, presse)], lieux, own_site)]
 
 
 def deja_publiees(fichier):

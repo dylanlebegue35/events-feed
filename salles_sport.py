@@ -203,6 +203,68 @@ def _niche_refusee(t, nom):
     return bool(PAS_UNE_NICHE.search(plat(nom)))
 
 
+# France (13/12/2026) : aucune note pour juger, une NOUVELLE salle de niche n'est publiée que si son site la confirme
+DISCIPLINES = re.compile(r"\b(boxe|boxing|kick ?box\w*|muay|mma|arts martiaux|martial arts|judo|ju ?jitsu|jiu ?jitsu|jjb|karate|"
+                         r"taekwondo|aikido|capoeira|krav ?maga|lutte|self ?defen[cs]e|kendo|yoga|pilates|danses?|dance|ballet|"
+                         r"pole ?dance|calisthenics|crossfit|fitness|musculation)\b")
+
+
+# complexes publics et salles omnisports que PAS_UNE_NICHE ne voit pas (France)
+PAS_UNE_NICHE_FR = re.compile(r"palais des sports|salles? (des |de )?sports?\b|multi ?sports?\b|halle (des|aux) sports|centre aquatique|"
+                              r"piscine|conservatoire")
+# écartées à la relecture du 13/12/2026 : amicales et centres culturels ou chorégraphiques, pas des salles où s'inscrire à un sport
+ECARTEES = {
+    "osm-node-13634009443",   # Conservatoire de Musique et de Danse du Tarn
+    "osm-node-12947113495",   # VIADANSE Centre Chorégraphique National de Franche-Comté à Belfort
+    "osm-way-183020358",   # AELT
+    "osm-node-13720942777",   # Conservatoire de Musique et de Danse du Tarn
+    "osm-node-5404297183",   # Maison de la Famille
+    "osm-node-5118025425",   # Le Pacifique
+    "osm-node-2717019131",   # Conservatoire A. Honegger: Annexe Danse
+    "osm-node-13184707251",   # Gazelec Sports Côte d'Azur
+    "osm-way-85669854",   # L'Oiseau-Lyre
+    "osm-node-1736145945",   # La Fabrique de Talents
+}
+
+
+def est_niche(t):
+    """Vrai pour tout ce qui n'est pas une salle de fitness déclarée (centre sportif, école de danse, club), d'après
+    les étiquettes OpenStreetMap."""
+    return t.get("leisure") != "fitness_centre" and bool(t.get("leisure") or t.get("amenity") or t.get("club"))
+
+
+def site_confirme(site, lire):
+    """Vrai si la page du site s'ouvre et parle d'une de ces disciplines. Au moindre doute : faux."""
+    if not site:
+        return False
+    try:
+        code, corps, _ = lire(site, 500_000, timeout=15)
+        if code in ("000", "hôte refusé") and not site.startswith("https://www."):
+            code, corps, _ = lire("https://www." + site[len("https://"):], 500_000, timeout=15)
+    except Exception:
+        return False
+    if code != "200":
+        return False
+    page = re.sub(r"<(script|style)\b.*?</\1\s*>", " ", corps.decode("utf-8", "ignore"), flags=re.S | re.I)
+    metas = " ".join(re.findall(r"<meta[^>]+content=[\"']([^\"']{0,500})", page, re.I))
+    return bool(DISCIPLINES.search(plat(metas + " " + re.sub(r"<[^>]+>", " ", page))))
+
+
+def confirmer_niches(fiches, a_confirmer):
+    """Retire les salles de niche (identifiants « a_confirmer ») dont le site ne confirme pas la discipline."""
+    sys.path.insert(0, str(HERE / "fr"))
+    import robot_fr
+    lot = [f for f in fiches if f["id"] in a_confirmer]
+    exclues = {f["id"] for f in lot if f["id"] in ECARTEES or PAS_UNE_NICHE.search(plat(f["name"]))
+               or PAS_UNE_NICHE_FR.search(plat(f["name"]))}
+    lot = [f for f in lot if f["id"] not in exclues]
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        ok = list(pool.map(lambda f: site_confirme(f["website"], robot_fr.telecharger_sur), lot))
+    refusees = {f["id"] for f, bon in zip(lot, ok) if not bon}
+    print(f"Salles de niche : {len(lot)} à confirmer, {len(lot) - len(refusees)} confirmées par leur site")
+    return [f for f in fiches if f["id"] not in refusees | exclues]
+
+
 def osm(pays, dossier=None):
     if dossier:
         d = json.loads((Path(dossier) / f"osm-{pays}.json").read_text(encoding="utf-8"))
@@ -317,7 +379,9 @@ def recolter(dossier=None, seuls=("BE", "FR")):
         if any(brut.get(p) and not donnees[p] for p in donnees):
             raise RuntimeError("l'autre pays serait effacé : rien n'est écrit")
     for pays in seuls:
-        fiches = sans_doublons([f for f in (fiche(el, be.own_site) for el in osm(pays, dossier)) if f])
+        els = osm(pays, dossier)
+        niches = {f"osm-{el.get('type')}-{el.get('id')}" for el in els if est_niche(el.get("tags") or {})}
+        fiches = sans_doublons([f for f in (fiche(el, be.own_site) for el in els) if f])
         # l'app n'ouvre pas l'outre-mer : les salles hors de la métropole ne sont pas gardées
         fiches = [f for f in fiches if BOITE[pays][0] <= f["lat"] <= BOITE[pays][1] and BOITE[pays][2] <= f["lon"] <= BOITE[pays][3]]
         if not MINIMUM[pays] <= len(fiches) <= MAXIMUM[pays]:
@@ -329,6 +393,10 @@ def recolter(dossier=None, seuls=("BE", "FR")):
                 raise RuntimeError(f"{pays} : {len(ids - avant)} salles nouvelles et {len(avant - ids)} disparues d'un coup : "
                                    "à regarder avant (SALLES_FORCER=1 pour accepter), rien n'est écrit")
         verifier_sites(fiches, be.own_site)
+        if pays == "FR":                                        # les salles déjà publiées restent
+            fiches = confirmer_niches(fiches, niches - avant)
+            if len(fiches) < MINIMUM[pays]:
+                raise RuntimeError(f"{pays} : {len(fiches)} salles après confirmation : rien n'est écrit")
         (communes_belges if pays == "BE" else communes_francaises)(fiches)
         for f in fiches:
             f["city"] = nom_commune(f["city"])
