@@ -50,7 +50,7 @@ CHAINES = [(re.compile(r"\bbasic ?fit\b"), ("basic-fit.com", "basic-fit.be", "ba
            (re.compile(r"\banytime fitness\b"), ("anytimefitness.fr", "anytimefitness.be", "anytimefitness.com", "anytimefitness.nl"))]
 # nom publicitaire, injurieux ou qui contient une adresse web : la salle n'est pas gardée
 NOM_REFUSE = re.compile(
-    r"gratuit|cadeau|\bpromo\b|whats ?app|telegram|crypto|bonus|\biphone\b|connard|salope|encul|\bpute|\bmerde|\bnique\b|"
+    r"vivyo|gratis|korting|\bactie\b|winactie|gratuit|cadeau|\bpromo\b|whats ?app|telegram|crypto|bonus|\biphone\b|connard|salope|encul|\bpute|\bmerde|\bnique\b|"
     r"[a-z0-9-]{2,}\.(?:ru|top|win|xyz|shop|vip|bet|cc|tk|biz|pro|store|live|click|buzz|icu|info|online|site)\b", re.I)
 # horaires : seulement le vocabulaire des horaires d'OpenStreetMap (pas de texte libre)
 HORAIRES = re.compile(r"(?:\b(?:Mo|Tu|We|Th|Fr|Sa|Su|PH|SH|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|off|closed|open|"
@@ -62,6 +62,32 @@ PAS_UNE_SALLE = re.compile(
     r"outdoor fitness|fitness outdoor|street ?workout|parcours (de )?(sante|fitness)|\bagres\b|beweegtuin|finnenpiste|"
     r"\bkine\b|kinesi(the|tera)|physio|osteopat|massage|institut de beaute|esthetique|solarium|amincis|\bminceur\b|"
     r"\bsex|erotic|libertin|casino|poker|\behpad\b|revalidat|\bferme\b definitivement|baby ?gym|aqua ?baby")
+
+
+def nom_suspect(nom):
+    """Publicité, injure, adresse web, faux « officiel », ou lettres déguisées (cyrillique, grec, chiffres entourés)."""
+    return bool(NOM_REFUSE.search(nom)) or any(unicodedata.name(c, "").startswith(("CYRILLIC", "GREEK", "COMBINING ENCLOSING"))
+                                               for c in nom)
+
+
+def adresse_sure(a):
+    """Pas de numéro de téléphone ni de compte « @ » glissé dans une adresse."""
+    return None if not a or re.search(r"@|(?:\d[ .\-/]?){8,}", a) else a
+
+
+def horaires_surs(h):
+    return h if isinstance(h, str) and len(h) <= 120 and HORAIRES.fullmatch(h) and not re.search(r"\+ ?\d|\d{5}", h) else None
+
+
+def domaine(url):
+    """Le domaine d'un lien https, sans « www. »."""
+    return str(url or "").lower().split("//")[-1].split("/")[0].split("?")[0].removeprefix("www.")
+
+
+def chez_la_chaine(nom, site, chaines):
+    """Vrai si le nom est celui d'une enseigne connue et le lien est sur son domaine officiel."""
+    d = domaine(site)
+    return any(rx.search(plat(nom)) and (d in off or d.endswith(tuple("." + o for o in off))) for rx, off in chaines)
 
 
 def plat(s):
@@ -87,7 +113,7 @@ def site_sur(nom, site, own_site):
     return site
 
 
-def examiner_site(nom, site, own_site, lire, detourne):
+def examiner_site(nom, site, own_site, lire, detourne, chaines=None, strict=False):
     """Le lien à garder après avoir ouvert la page (site, ou None) : retiré si le site est mort, s'il parle de casino, de
     paris, de porno ou de domaine à vendre, ou s'il renvoie vers un site qui ne porte pas le nom de la salle."""
     trace = []
@@ -102,6 +128,9 @@ def examiner_site(nom, site, own_site, lire, detourne):
         return None
     if code != "200":
         # robots refusés ou panne du serveur : le domaine est toujours le sien (un domaine racheté répond, lui)
+        # strict (friteries et burgers) : un site qui refuse le robot n'est gardé que sur un domaine officiel d'enseigne
+        if strict and not chez_la_chaine(nom, site, chaines or CHAINES):
+            return None
         return site if code in REFUSE_LES_ROBOTS or re.fullmatch(r"5\d\d", code) else None
     page = corps.decode("utf-8", "ignore")
     titre = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
@@ -111,15 +140,16 @@ def examiner_site(nom, site, own_site, lire, detourne):
     return None if any(m.group(0).lower() not in dans_le_nom for m in detourne.finditer(texte)) else site
 
 
-def verifier_sites(fiches, own_site):
+def verifier_sites(fiches, own_site, chaines=None, strict=False):
     """Ouvre le site de chaque salle (lecture sûre de robot_fr) et retire les liens douteux. Les domaines officiels des
     grandes chaînes (CHAINES) ne sont pas relus : ils sont imposés."""
     sys.path.insert(0, str(HERE / "fr"))
     import robot_fr
     from lieux_fr import DETOURNE
-    a_lire = [f for f in fiches if f["website"] and not any(rx.search(plat(f["name"])) for rx, _ in CHAINES)]
+    chaines = CHAINES if chaines is None else chaines
+    a_lire = [f for f in fiches if f["website"] and not any(rx.search(plat(f["name"])) for rx, _ in chaines)]
     with ThreadPoolExecutor(max_workers=16) as pool:
-        gardes = list(pool.map(lambda f: examiner_site(f["name"], f["website"], own_site, robot_fr.telecharger_sur, DETOURNE), a_lire))
+        gardes = list(pool.map(lambda f: examiner_site(f["name"], f["website"], own_site, robot_fr.telecharger_sur, DETOURNE, chaines, strict), a_lire))
     for f, site in zip(a_lire, gardes):
         f["website"] = site
     print(f"Sites ouverts : {len(a_lire)}, liens retirés (mort, racheté ou qui renvoie ailleurs) : {sum(1 for s in gardes if not s)}")
@@ -141,6 +171,38 @@ def _curl(url, *args, delai=60):
     return json.loads(r.stdout)
 
 
+# salles « de niche » (12/12/2026, Dylan : « je veux aussi les salles un peu niche ») : boxe et sports de combat, danse,
+# yoga, pilates. L'escalade a déjà sa catégorie. Une salle n'est gardée que si TOUS ses sports sont dans ces listes : les
+# halls de sport communaux (basket, volley…) restent dehors.
+NICHE = ("boxing", "kickboxing", "muay_thai", "mma", "mixed_martial_arts", "martial_arts", "judo", "jiu_jitsu", "jiu-jitsu",
+         "brazilian_jiu_jitsu", "karate", "taekwondo", "aikido", "capoeira", "krav_maga", "wrestling", "self_defence", "kendo",
+         "yoga", "pilates", "dance", "dancing", "pole_dance", "calisthenics")
+FITNESS = ("fitness", "crossfit", "weightlifting", "bodybuilding")
+PAS_UNE_NICHE = re.compile(r"^(le |la )?dancing\b(?! school| studio| center| centre| academ)|sporthal|sport ?centrum|sports? ?hall|"
+                           r"centre sportif|complexe (sportif|omnisport)|hall (des|de|omni)|omnisport|gymnase|discotheque|"
+                           r"night ?club|ecole (communale|primaire|maternelle)|salle (des fetes|polyvalente|communale)|maison de quartier")
+
+
+ECOLE_DE_DANSE = re.compile(r"school|ecole|academ|studio|dansschool|balletschool|conservatoire|danscentrum|ballet|cours de")
+
+
+def _niche_refusee(t, nom):
+    """Vrai si ce n'est ni une salle de sport classique ni une vraie salle de niche."""
+    sports = {x.strip() for x in str(t.get("sport") or "").split(";") if x.strip()}
+    if not (t.get("leisure") or t.get("amenity") or t.get("club")):
+        return False                                # type inconnu : la requête ne renvoie que des salles
+    if t.get("leisure") == "fitness_centre" or (t.get("leisure") == "sports_centre" and sports & set(FITNESS)):
+        return False
+    danse = t.get("leisure") == "dance" or t.get("amenity") == "dancing_school"
+    if not (danse or t.get("leisure") == "sports_centre" or t.get("club") == "sport"):
+        return True
+    if (not sports and not danse) or sports - set(NICHE) - set(FITNESS):
+        return True
+    if danse and not (t.get("amenity") == "dancing_school" or t.get("dance:teaching") == "yes" or ECOLE_DE_DANSE.search(plat(nom))):
+        return True
+    return bool(PAS_UNE_NICHE.search(plat(nom)))
+
+
 def osm(pays, dossier=None):
     if dossier:
         d = json.loads((Path(dossier) / f"osm-{pays}.json").read_text(encoding="utf-8"))
@@ -149,7 +211,9 @@ def osm(pays, dossier=None):
             raise RuntimeError(f"réponse gardée trop courte ({pays})")
         return els
     q = (f'[out:json][timeout:240];area["ISO3166-1"="{pays}"][admin_level=2]->.a;(nwr["leisure"="fitness_centre"](area.a);'
-         'nwr["leisure"="sports_centre"]["sport"~"(^|;)(fitness|crossfit|weightlifting|bodybuilding)(;|$)"](area.a););out tags center;')
+         f'nwr["leisure"="sports_centre"]["sport"~"(^|;) ?({"|".join(FITNESS + NICHE)})(;|$)"](area.a);'
+         f'nwr["club"="sport"]["sport"~"(^|;) ?({"|".join(NICHE)})(;|$)"]["name"](area.a);'
+         'nwr["leisure"="dance"]["name"](area.a);nwr["amenity"="dancing_school"]["name"](area.a););out tags center;')
     for url in SERVEURS:
         try:
             d = _curl(url, "--data-urlencode", "data=" + q, delai=300)
@@ -167,7 +231,9 @@ def fiche(el, own_site):
     nom = re.sub(r"\s+", " ", str(t.get("name") or t.get("brand") or "")).strip()
     lat = el.get("lat") or (el.get("center") or {}).get("lat")
     lon = el.get("lon") or (el.get("center") or {}).get("lon")
-    if not (3 <= len(nom) <= 80) or lat is None or lon is None or PAS_UNE_SALLE.search(plat(nom)) or NOM_REFUSE.search(nom):
+    if not (3 <= len(nom) <= 80) or lat is None or lon is None or PAS_UNE_SALLE.search(plat(nom)) or nom_suspect(nom):
+        return None
+    if _niche_refusee(t, nom):
         return None
     if t.get("access") in ("private", "no") or t.get("disused") == "yes" or t.get("abandoned") == "yes" \
             or any(k.startswith(("disused:", "abandoned:", "was:")) for k in t):
@@ -180,10 +246,11 @@ def fiche(el, own_site):
     rue = " ".join(x for x in (t.get("addr:street"), t.get("addr:housenumber")) if x)
     ville = " ".join(x for x in (t.get("addr:postcode"), t.get("addr:city")) if x)
     return {"id": f"osm-{el['type']}-{el['id']}", "name": nom, "kind": "fitness", "kind_label": LIBELLE,
-            "city": str(t.get("addr:city") or "").strip()[:60], "address": ", ".join(x for x in (rue, ville) if x) if rue else None,
+            "city": str(t.get("addr:city") or "").strip()[:60],
+            "address": adresse_sure(", ".join(x for x in (rue, ville) if x) if rue else None),
             "lat": round(float(lat), 6), "lon": round(float(lon), 6),
             "website": site_sur(nom, site, own_site),
-            "hours": h if isinstance(h := t.get("opening_hours"), str) and len(h) <= 120 and HORAIRES.fullmatch(h) else None}
+            "hours": horaires_surs(t.get("opening_hours"))}
 
 
 def sans_doublons(fiches):
@@ -203,7 +270,10 @@ def communes_belges(fiches):
     communes = json.loads((HERE / "communes.json").read_text(encoding="utf-8"))["communes"]
     noms = {plat(c["nom"]): c for c in communes}
     for f in fiches:
-        c = noms.get(plat(f["city"])) or min(communes, key=lambda c: km((f["lat"], f["lon"]), (c["lat"], c["lon"])))
+        c = noms.get(plat(f["city"]))
+        if c and km((f["lat"], f["lon"]), (c["lat"], c["lon"])) > 15:
+            c = None
+        c = c or min(communes, key=lambda c: km((f["lat"], f["lon"]), (c["lat"], c["lon"])))
         # les 19 communes de la Région bruxelloise : « Bruxelles », comme les autres lieux (sinon absentes de sa page ville)
         f["city"] = "Bruxelles" if c.get("region") == "Bruxelles" else c["nom"]
 
@@ -239,10 +309,14 @@ def communes_francaises(fiches):
             f["city"] = min(voisines, key=lambda c: km((f["lat"], f["lon"]), (c[0], c[1])))[2]
 
 
-def recolter(dossier=None):
+def recolter(dossier=None, seuls=("BE", "FR")):
     import build_events as be
-    donnees = {}
-    for pays in ("BE", "FR"):
+    donnees = {p: charger(p) for p in ("BE", "FR") if p not in seuls}          # l'autre pays reste tel quel
+    if donnees and FICHIER.exists():
+        brut = json.loads(FICHIER.read_text(encoding="utf-8"))                  # illisible : on s'arrête ici
+        if any(brut.get(p) and not donnees[p] for p in donnees):
+            raise RuntimeError("l'autre pays serait effacé : rien n'est écrit")
+    for pays in seuls:
         fiches = sans_doublons([f for f in (fiche(el, be.own_site) for el in osm(pays, dossier)) if f])
         # l'app n'ouvre pas l'outre-mer : les salles hors de la métropole ne sont pas gardées
         fiches = [f for f in fiches if BOITE[pays][0] <= f["lat"] <= BOITE[pays][1] and BOITE[pays][2] <= f["lon"] <= BOITE[pays][3]]
@@ -300,9 +374,16 @@ def a_ajouter(salles, lieux, own_site):
     for p in lieux:
         if isinstance(p.get("lat"), (int, float)) and isinstance(p.get("lon"), (int, float)):
             noms.setdefault(plat(p.get("name")), []).append((p["lat"], p["lon"]))
+    sites = {}
+    for p in lieux:
+        if p.get("website") and isinstance(p.get("lat"), (int, float)) and isinstance(p.get("lon"), (int, float)):
+            sites.setdefault(domaine(p["website"]), []).append((p["lat"], p["lon"]))
     out = []
     for s in salles:
         if s["id"] in ids or any(km((s["lat"], s["lon"]), q) < 0.15 for q in noms.get(plat(s["name"]), [])):
+            continue
+        if s.get("website") and not any(rx.search(plat(s["name"])) for rx, _ in CHAINES) \
+                and any(km((s["lat"], s["lon"]), q) < 0.15 for q in sites.get(domaine(s["website"]), [])):
             continue
         ids.add(s["id"])
         out.append({**s, "kind_label": LIBELLE, "image": None, "image_credit": None, "partner": False,
@@ -362,7 +443,7 @@ if __name__ == "__main__":
         ajouter_aux_villes()
     elif not sys.argv[1:]:
         recolter()
-    elif len(sys.argv) == 3 and sys.argv[1] == "depuis":
-        recolter(sys.argv[2])
+    elif len(sys.argv) in (3, 4) and sys.argv[1] == "depuis":                  # « depuis DOSSIER BE » : la Belgique seule
+        recolter(sys.argv[2], tuple(sys.argv[3:]) or ("BE", "FR"))
     else:
-        sys.exit("Usage : python3 salles_sport.py [villes | depuis DOSSIER]")
+        sys.exit("Usage : python3 salles_sport.py [villes | depuis DOSSIER [BE|FR]]")

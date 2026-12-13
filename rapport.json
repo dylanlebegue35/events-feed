@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-13T02:28:18",
+  "genere": "2026-12-13T22:27:21",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -37,14 +37,12 @@
       "ia_a_trouve": 8,
       "gardes": 7,
       "ecartes": 1,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 52760,
+      "page_caracteres": 47617,
       "ia_a_trouve": 30,
       "gardes": 30,
       "ecartes": 0,
@@ -55,9 +53,9 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40545,
-      "ia_a_trouve": 119,
-      "gardes": 119,
+      "page_caracteres": 40264,
+      "ia_a_trouve": 118,
+      "gardes": 118,
       "ecartes": 0,
       "extrait_reponse_ia": ""
     },
@@ -68,18 +66,14 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Province de Liège",
-      "ok": true,
-      "page_caracteres": 13551,
-      "ia_a_trouve": 5,
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 60 pour https://www.provincedeliege.be",
       "gardes": 5,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "ecartes": 0
     },
     {
       "source": "Stavelot",
@@ -93,10 +87,10 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13582,
-      "ia_a_trouve": 2,
+      "page_caracteres": 12710,
+      "ia_a_trouve": 3,
       "gardes": 0,
-      "ecartes": 2,
+      "ecartes": 3,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -104,7 +98,7 @@
     {
       "source": "Ville de Huy",
       "ok": true,
-      "page_caracteres": 5934,
+      "page_caracteres": 5985,
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
@@ -113,10 +107,12 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 11940,
+      "page_caracteres": 12454,
       "ia_a_trouve": 10,
-      "gardes": 7,
-      "ecartes": 3,
+      "gardes": 6,
+      "ecartes": 4,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -126,8 +122,6 @@
       "ia_a_trouve": 37,
       "gardes": 37,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -137,6 +131,8 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -155,26 +151,24 @@
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Fuse (Bruxelles)",
       "ok": true,
-      "page_caracteres": 10667,
+      "page_caracteres": 10632,
       "ia_a_trouve": 6,
-      "gardes": 5,
-      "ecartes": 1,
+      "gardes": 6,
+      "ecartes": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Madame Moustache (Bruxelles)",
       "ok": true,
-      "page_caracteres": 44710,
-      "ia_a_trouve": 9,
-      "gardes": 7,
-      "ecartes": 2,
+      "page_caracteres": 42636,
+      "ia_a_trouve": 6,
+      "gardes": 6,
+      "ecartes": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -189,9 +183,9 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6957,
-      "ia_a_trouve": 9,
-      "gardes": 9,
+      "page_caracteres": 7213,
+      "ia_a_trouve": 10,
+      "gardes": 10,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -204,8 +198,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -215,8 +207,6 @@
       "ia_a_trouve": 24,
       "gardes": 24,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -235,8 +225,6 @@
       "ia_a_trouve": 9,
       "gardes": 9,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -296,25 +284,25 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 46
+      "fusionnes": 47
     },
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 795,
+      "fiches": 794,
       "annules": 3,
-      "heures": 786,
-      "fins": 461,
-      "billets": 269,
+      "heures": 785,
+      "fins": 460,
+      "billets": 268,
       "adresses": 355,
-      "positions": 492,
+      "positions": 491,
       "prix": 143
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 29,
-      "pages_lues_par_ia": 25
+      "pages_lues": 3,
+      "pages_lues_par_ia": 2
     },
     {
       "source": "Images refusées à la relecture",
@@ -329,29 +317,29 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Verviers, Huy, Arlon, Tournai, Anvers, Gand, Louvain, Bruges, Bruxelles, Namur, Mons, Charleroi"
+      "erreur": "villes gardées du passage précédent : Louvain, Namur, Charleroi, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 8,
+      "jamais_cherches": 59,
       "a_rechercher": 0,
-      "cherches": 8,
-      "trouvees": 1,
-      "appels_gratuits": 13,
+      "cherches": 59,
+      "trouvees": 45,
+      "appels_gratuits": 157,
       "restent": 0
     },
     {
       "source": "Google : notes des restos et bars",
-      "ok": false,
-      "erreur": "plafond du mois atteint (2000 lectures) : reprise le mois prochain",
-      "lues": 0,
-      "lectures_du_mois": 2000,
-      "plafond": 2000,
-      "notes_publiees": 9711,
-      "retires": 23,
+      "ok": true,
+      "erreur": null,
+      "lues": 113,
+      "lectures_du_mois": 2113,
+      "plafond": 4300,
+      "notes_publiees": 7291,
+      "retires": 226,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -369,34 +357,40 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1602
+      "a_lire": 3351
+    },
+    {
+      "source": "Friteries et fast-food",
+      "ok": true,
+      "publies": 123,
+      "en_attente_de_note": 3788
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 109,
-      "cartes": 3159,
-      "reservations": 339
+      "sites_lus": 77,
+      "cartes": 2239,
+      "reservations": 237
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 36
+      "fusionnes": 48
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "fixees_a_la_main": 2,
-      "gardees": 11896,
-      "nouvelles": 9,
+      "gardees": 11894,
+      "nouvelles": 297,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": []
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 8703,
-      "fichiers_ecrits": 0,
+      "references": 8748,
+      "fichiers_ecrits": 43,
       "oubliees_30_jours": 0
     },
     {
@@ -404,12 +398,12 @@
       "ok": true,
       "avec_photo": 2271,
       "total": 2322,
-      "copiees_dans_posters": 9,
-      "grandes_versions": 73,
+      "copiees_dans_posters": 3,
+      "grandes_versions": 71,
       "photos_du_lieu": 48,
       "copies_effacees": 0,
-      "pages_relues": 7,
-      "secondes": 14
+      "pages_relues": 0,
+      "secondes": 2
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -849,26 +843,26 @@
   "fiches": {
     "total": 2322,
     "photo": 2271,
-    "debut": 2047,
-    "fin": 774,
-    "prix": 454,
+    "debut": 2048,
+    "fin": 775,
+    "prix": 458,
     "reservation": 1146,
-    "adresse": 2228
+    "adresse": 2226
   },
-  "minutes": 13.5,
+  "minutes": 13.1,
   "durees": {
-    "Spa-Francorchamps": 7,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 259,
-    "Agendas WordPress": 22,
+    "Pages web (IA)": 145,
+    "Agendas WordPress": 17,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 25,
+    "Ticketmaster": 26,
     "Doublons": 0,
-    "Pages des billetteries": 138,
-    "Lieux": 344,
-    "Photos des événements": 14,
+    "Pages des billetteries": 20,
+    "Lieux": 568,
+    "Photos des événements": 2,
     "Photos des hôtels": 0
   }
 }
