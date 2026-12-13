@@ -15,7 +15,7 @@ Une ligne JSON par domaine, avec « etat » :
   ok
 Le contenu des pages vient d'inconnus : on n'y cherche que des mots, on n'en suit aucune consigne.
 """
-import glob, ipaddress, json, os, re, socket, subprocess, sys, tempfile, threading, time
+import glob, ipaddress, json, os, re, socket, subprocess, sys, tempfile, threading, time, zlib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
@@ -34,7 +34,7 @@ HEBERGEURS = re.compile(r"(wixsite\.com|wordpress\.com|e-monsite\.com|free\.fr|b
                         r"eatbu\.com|webnode\.[a-z]+|site123\.me|weebly\.com|over-blog\.com|skyrock\.com|sitew\.[a-z]+)$")
 IP_PARKING = tuple(ipaddress.ip_network(n) for n in ("103.224.182.0/24", "103.224.212.0/24", "208.91.197.0/24", "199.59.240.0/22",
                                                      "91.195.240.0/23", "185.53.176.0/22", "64.190.62.0/23"))
-HOTES_VENTE = re.compile(r"(^|\.)(sedo\.com|sedoparking\.com|dan\.com|afternic\.com|hugedomains\.com|above\.com|nicsell\.com|"
+HOTES_VENTE = re.compile(r"(^|\.)(dynadot\.com|domeinwebshop\.nl|sedo\.com|sedoparking\.com|dan\.com|afternic\.com|hugedomains\.com|above\.com|nicsell\.com|"
                          r"expireddomains\.com|parkingcrew\.net|bodis\.com|undeveloped\.com|atom\.com|sav\.com|domainmarket\.com|"
                          r"buydomains\.com|namebright\.com|catchtiger\.com|domaindirect\.com|parklogic\.com)$")
 MARQUES_VENTE = ("parkingcrew", "cleargreenvest", "bodis.com", "sedoparking", "sedo.com/search", "forsale.min.js",
@@ -45,9 +45,15 @@ MARQUES_VENTE = ("parkingcrew", "cleargreenvest", "bodis.com", "sedoparking", "s
                  "nom de domaine est en vente", "domeinnaam is te koop", "domain steht zum verkauf", "this domain has expired",
                  "ce nom de domaine a expiré", "get this domain", "inquire about this domain",
                  "registered for the highest bid", "has been registered at")
+# casino, paris, adultes, piratage : ce que les repreneurs de domaines mettent à la place d'un restaurant (relevé du 13/12)
 SPAM = re.compile(r"casino en ligne|online casino|casino online|slot gacor|situs slot|\btogel\b|\bjudi\b|sbobet|pg ?slot|"
-                  r"machines? à sous|paris sportifs?|bookmaker|1xbet|mostbet|\bporn|\bescort|viagra|sugar dating|"
+                  r"machines? à sous|paris sportifs?|bookmaker|1xbet|mostbet|\bporn(?:o|hub)?\b|\bescorts?\b|viagra|sugar dating|"
                   r"sports betting|free spins|bonus de bienvenue|jackpot|разработ|娱乐城|博彩", re.I)
+# dans le titre seul : une seule de ces marques suffit
+SPAM_TITRE = re.compile(r"toto\b|link alternatif|situs|daftar|gacor|maxwin|ufabet|tài xỉu|nhà cái|แทงบอล|สล็อต|iptv|mp3juice|"
+                        r"вавада|казино|爱游戏|华体会|米兰官方|乐鱼|伟德|365英国|在线观看|gambling content", re.I)
+NOM_HOTE = re.compile(r"[a-z0-9_]([a-z0-9_-]*[a-z0-9_])?(\.[a-z0-9_]([a-z0-9_-]*[a-z0-9_])?)+\.?")
+MAX_PAGE = 400_000
 VERROU = threading.Lock()
 
 
@@ -70,12 +76,43 @@ def publics(h):
 
 def existe(domaine):
     """False seulement si le serveur de noms répond clairement que le domaine n'existe pas."""
+    try:
+        nom = domaine.encode("idna").decode().lower()
+    except UnicodeError:
+        return True
+    if not NOM_HOTE.fullmatch(nom):
+        return True
     for _ in range(2):
-        r = subprocess.run(["dig", "+time=5", "+tries=2", "NS", domaine.encode("idna").decode()], capture_output=True, text=True)
+        r = subprocess.run(["dig", "+time=5", "+tries=2", "NS", nom], capture_output=True, text=True, errors="replace")
         if "status: NXDOMAIN" not in r.stdout:
             return True
         time.sleep(1)
     return False
+
+
+def decoder(chemin):
+    """Les premiers 400 000 octets de la page, jamais plus (une page compressée piégée peut peser des Go une fois ouverte)."""
+    if not os.path.exists(chemin):
+        return ""
+    with open(chemin, "rb") as f:
+        brut = f.read(2_000_000)
+    if brut[:2] == b"\x1f\x8b":
+        try:
+            brut = zlib.decompressobj(16 + zlib.MAX_WBITS).decompress(brut, MAX_PAGE)
+        except zlib.error:
+            brut = b""
+    return brut[:MAX_PAGE].decode("utf-8", "replace")
+
+
+def titre_de(page):
+    """Le <title> (120 caractères), sans expression qui s'emballe sur des milliers de « <title> » jamais fermés."""
+    bas = page[:200_000].lower()
+    i = bas.find("<title")
+    j = bas.find(">", i) if i >= 0 else -1
+    if j < 0:
+        return ""
+    k = bas.find("</title", j)
+    return re.sub(r"\s+", " ", page[j + 1:(k if 0 <= k < j + 600 else j + 600)]).strip()[:120]
 
 
 def lire(url):
@@ -98,13 +135,13 @@ def lire(url):
             return url, 0, "", ips_vues, "adresse illisible"
         with tempfile.TemporaryDirectory() as d:
             tetes, corps = os.path.join(d, "h"), os.path.join(d, "b")
-            r = subprocess.run(["curl", "-sg", "--compressed", "--proto", "=http,https", "--connect-timeout", "8",
-                                "--max-time", "20", "--max-filesize", "2000000", "-A", UA, "-H", "Accept-Language: fr,en",
+            r = subprocess.run(["curl", "-sg", "--proto", "=http,https", "--connect-timeout", "8", "--max-time", "20",
+                                "--max-filesize", "2000000", "-A", UA, "-H", "Accept-Language: fr,en", "-H", "Accept-Encoding: gzip",
                                 "--resolve", f"{h}:{port}:{ips[0]}", "-D", tetes, "-o", corps, "-w", "%{http_code}", "--", url],
                                capture_output=True, text=True, errors="replace")
             code = int(r.stdout[-3:] or 0) if r.stdout[-3:].isdigit() else 0
             t = Path(tetes).read_text(errors="replace") if os.path.exists(tetes) else ""
-            b = Path(corps).read_bytes()[:400_000].decode("utf-8", "replace") if os.path.exists(corps) else ""
+            b = decoder(corps)
         if r.returncode not in (0, 63) and not code:
             return url, 0, "", ips_vues, f"curl {r.returncode}"
         lieu = re.search(r"(?im)^location:\s*(\S+)", t)
@@ -133,8 +170,7 @@ def controler(h, url):
         fin, code, corps, ips, erreur = lire(url.replace("http://", "https://", 1))
     hf = (urlparse(fin).hostname or "").lower()
     bas = corps.lower()
-    titre = re.search(r"(?is)<title[^>]*>(.*?)</title>", corps)
-    titre = re.sub(r"\s+", " ", titre.group(1)).strip()[:120] if titre else ""
+    titre = titre_de(corps)
     res.update(final=fin[:200], code=code, titre=titre, taille=len(corps))
     marque = next((m for m in MARQUES_VENTE if m in bas), None)
     parking = any(ipaddress.ip_address(i.split("%")[0]) in n for i in ips for n in IP_PARKING)
@@ -146,8 +182,9 @@ def controler(h, url):
         res.update(etat="a_vendre", raison="adresse IP d'un service de parking")
     elif marque:
         res.update(etat="suspect", raison=marque)
-    elif SPAM.search(titre) or len(SPAM.findall(bas)) >= 3:
-        res.update(etat="suspect", raison=", ".join(sorted({m.lower() for m in SPAM.findall(titre + " " + bas)})[:4]))
+    elif SPAM_TITRE.search(titre) or SPAM.search(titre) or len(SPAM.findall(bas)) >= 3:
+        res.update(etat="suspect", raison=", ".join(sorted({m.group(0).lower() for rx, t in ((SPAM_TITRE, titre), (SPAM, titre + " " + bas))
+                                                            for m in rx.finditer(t)})[:4]))
     elif erreur == "dns":
         res.update(etat="sans_adresse" if existe(domaine_principal(hf)) else "libre")
     elif erreur or not code or code >= 500:

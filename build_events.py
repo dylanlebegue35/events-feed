@@ -2264,7 +2264,7 @@ def build_places():
     # (une photo Google, lien long ou court, n'est jamais reprise comme « photo du site » : elle est réappliquée depuis le stock)
     refuses_sites = sites_refuses()
     old = {p["id"]: p for p in prev if p.get("image") and "wikimedia.org" not in p["image"] and "/photo?ref=" not in p["image"]
-           and not _google_ok(p["image"]) and not LIEN_COURT.search(p["image"]) and not site_refuse(p["image"], refuses_sites)}
+           and not _google_ok(p["image"]) and not site_refuse(p["image"], refuses_sites) and not LIEN_COURT.search(p["image"])}
     # site venu d'OpenStreetMap ou de Wikidata (modifiables par n'importe qui) : gardé seulement s'il est bien celui du lieu,
     # sinon le bouton « Site » de l'app pourrait ouvrir la page de n'importe qui
     for p in lieux:
