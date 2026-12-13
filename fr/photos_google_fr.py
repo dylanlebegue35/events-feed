@@ -50,7 +50,7 @@ FENETRES_BELGES = [(h * 60 + 20, h * 60 + 110) for h in (4, 10, 16, 22)]     # d
 RELIRE_JOURS = {"ok": 30, "sans_photo": 30, "introuvable": 90, "pas_sur": 90}
 # qui reçoit sa photo en premier : activités entre potes, musées et salles, bars, puis restos
 RANG = {"salle": 1.5, "museum": 1, "sight": 1, "theatre": 1, "cinema": 1, "concert": 1,
-        "bar": 2, "pub": 2, "club": 2, "brewery": 2, "karaoke": 2, "wine_bar": 2, "brunch": 3, "restaurant": 4}
+        "bar": 2, "pub": 2, "club": 2, "brewery": 2, "karaoke": 2, "wine_bar": 2, "brunch": 3, "restaurant": 4, "fitness": 5}
 
 
 class Panne(Exception):
@@ -314,7 +314,7 @@ def appliquer(lieux, cache=None, refus=None, taille_max=TAILLE_MAX):
     n = 0
     for p in sorted(lieux, key=lambda q: RANG.get(q.get("kind"), 0)):         # tri stable : l'ordre du fichier ensuite
         v = cache.get(p.get("id"))
-        if (p.get("image") or p.get("kind") == "fitness" or not v or v.get("statut") != "ok" or v.get("nom") != p.get("name")
+        if (p.get("image") or not v or v.get("statut") != "ok" or v.get("nom") != p.get("name")
                 or p.get("id") in refus):
             continue
         img = f"{px}?ref={v['ref']}"
@@ -377,7 +377,6 @@ def main():
             for p in par_ville[v["slug"]][1]:
                 pid, nom = p.get("id"), p.get("name")
                 if (not isinstance(pid, str) or pid in vus or not nom or (p.get("image") and not est_google(p["image"]))
-                        or p.get("kind") == "fitness"          # salle de sport : jamais de recherche de photo (carte Vivyo)
                         or pid in refus or not be.distinctive_tokens(nom) or not a_relire(cache.get(pid), nom, aujourd_hui)):
                     continue
                 vus.add(pid)

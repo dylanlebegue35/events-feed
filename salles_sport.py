@@ -29,7 +29,7 @@ MINIMUM = {"BE": 500, "FR": 3000}      # moins : réponse coupée ou serveur en 
 MAXIMUM = {"BE": 3000, "FR": 15000}    # plus : des faux lieux ajoutés en masse
 BOITE = {"BE": (49.4, 51.6, 2.4, 6.5), "FR": (41.2, 51.2, -5.3, 9.7)}
 RAYON_FR_KM = 10                       # salles d'une ville française : à 10 km du centre au plus
-TAILLE_MAX_VILLE = 7_200_000           # les apps ne lisent pas un places.json de plus de 8 Mo
+TAILLE_MAX_VILLE = 7_800_000           # les apps ne lisent pas un places.json de plus de 8 Mo (12/12 : photos de Paris)
 LIBELLE = "Salle de sport"             # un seul libellé : l'app s'en sert comme titre de rubrique
 # grandes chaînes : seulement leur vrai site (OpenStreetMap est modifiable par n'importe qui, « basic-fit-promo.com » passerait)
 CHAINES = [(re.compile(r"\bbasic ?fit\b"), ("basic-fit.com", "basic-fit.be", "basic-fit.fr")),
