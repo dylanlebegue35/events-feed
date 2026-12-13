@@ -46,7 +46,7 @@ def ancien(i, **kw):
 (COPIE / "fr" / "villes" / "rodez").mkdir(parents=True)
 (COPIE / "fr" / "departements" / "50").mkdir(parents=True)
 (COPIE / "fr" / "villes" / "rodez" / "events.json").write_text(json.dumps({"events": [
-    ancien(1), ancien(2, image_lieu=True), ancien(7, title="Retiré par l'office")]}), encoding="utf-8")
+    ancien(1), ancien(2, image_lieu=True, hours=None), ancien(7, title="Retiré par l'office")]}), encoding="utf-8")
 (COPIE / "fr" / "departements" / "50" / "events.json").write_text(json.dumps({"events": [
     ancien(8, title="Manche à venir", lat=49.67, lon=-1.26), ancien(9, title="Manche passé", lat=49.67, lon=-1.26,
                                                                       start=J(-9) + "T10:00:00", end=J(-9) + "T23:00:00")]}), encoding="utf-8")
@@ -64,7 +64,7 @@ def ligne(i, titre=None, types_=C + "MusicEvent|http://schema.org/Event", period
 
 lignes = [ligne(1), ligne(1), ligne(2), ligne(3, contacts="#https://casino-bidon.example/promo", adresse="12 rue des Lilas"),
           ligne(4, titre="Marché hebdomadaire", types_=C + "Market"), ligne(5, periode=f"{J(1)}<->{J(120)}"),
-          ligne(6, lat="abc")]
+          ligne(6, lat="abc"), ligne(9, titre="<" * 200_000, lat="inf"), ligne(9, lat="nan")]
 source = TMP / "source.csv"
 
 
@@ -117,6 +117,13 @@ verif("nom de salle en tête d'adresse", R._dt_salle("Château de la Tour 1 rue 
       and R._dt_salle("Place du Breuil Théâtre") is None and R._dt_salle("") is None)
 
 
+verif("une heure déjà publiée sans libellé (date unique) est gardée",
+      par.get("Fête 2", {}).get("start", "").endswith("20:30:00") and par["Fête 2"]["hours"] is None)
+debut_ = time.time()
+R.texte("<" * 100_000, 200)
+verif("un champ rempli de « < » ne bloque pas le robot", time.time() - debut_ < 1)
+
+
 def refuse(entetes, donnees):
     ecrire(entetes, donnees)
     try:
@@ -128,6 +135,13 @@ def refuse(entetes, donnees):
 
 verif("colonnes changées : erreur (le passage précédent est gardé)", refuse(COLS[:-1] + ["Autre"], lignes))
 verif("fichier tronqué : erreur (le passage précédent est gardé)", refuse(COLS, lignes[:1]))
+R.DT_CSV_RETROUVES = (2, 0.7)
+verif("fichier qui a perdu les fiches d'avant : erreur (le passage précédent est gardé)",
+      refuse(COLS, [ligne(3), ligne(4), ligne(5), ligne(1)]))
+R.DT_CSV_RETROUVES = (500, 0.7)
+R.DT_CSV_MAX_FICHES = 2
+verif("fichier anormalement gros : erreur", refuse(COLS, [ligne(1), ligne(2), ligne(3)]))
+R.DT_CSV_MAX_FICHES = 100_000
 
 
 def vieux_complet(cmd, **kw):

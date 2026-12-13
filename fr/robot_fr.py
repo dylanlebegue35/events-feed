@@ -74,7 +74,7 @@ def plat(s):
 
 def texte(s, n=600):
     """Texte propre (sans HTML, sans caractères invisibles), coupé à n caractères au mot près."""
-    s = html.unescape(re.sub(r"<[^>]+>", " ", str(s or "")))
+    s = html.unescape(re.sub(r"<[^<>]+>", " ", str(s or "")))
     s = "".join(" " if unicodedata.category(c) in ("Cc", "Zl", "Zp") else "" if unicodedata.category(c) == "Cf" else c for c in s)
     s = re.sub(r"\s+", " ", s).strip()
     if len(s) > n:
@@ -633,6 +633,8 @@ DT_FICHIER = Path(tempfile.gettempdir()) / "vivyo_datatourisme_evenements.json.g
 DT_CSV_URL = "https://www.data.gouv.fr/api/1/datasets/r/2c6023f2-ffce-4c1a-9728-bdc020e463b5"
 DT_CSV = Path(tempfile.gettempdir()) / "vivyo_datatourisme_fetes.csv"
 DT_CSV_MIN_LIGNES = 30_000     # 109 000 le 13/12 : un fichier tronqué ou changé ne remplace pas le passage précédent
+DT_CSV_MAX_FICHES = 100_000    # 26 000 le 13/12 : au-delà, le fichier est piégé ou a changé de forme
+DT_CSV_RETROUVES = (500, 0.7)  # à partir de 500 fiches à venir déjà publiées, au moins 70 % doivent être dans le fichier
 DT_AGE_MAX = 5 * 86400         # fichier complet plus vieux que ça (serveur figé) : le fichier officiel à la place
 DT_COLONNES = {"Nom_du_POI", "Categories_de_POI", "Latitude", "Longitude", "Adresse_postale", "Code_postal_et_commune",
                "Periodes_regroupees", "Contacts_du_POI", "Description", "URI_ID_du_POI"}
@@ -1021,17 +1023,19 @@ def datatourisme_officiel(vs, maintenant, horizon):
                 lat, lon = float(x["Latitude"]), float(x["Longitude"])
             except Exception:
                 continue
+            if not (41 <= lat <= 51.2 and -5.5 <= lon <= 9.7):     # « inf » arrêtait tout le repli
+                continue
             ville = ville_la_plus_proche(lat, lon, vs)
             if not ville:
                 continue
             couvert.add((round(lat * 10), round(lon * 10)))
-            titre = texte(x["Nom_du_POI"], 200)
+            titre = texte(str(x["Nom_du_POI"] or "")[:1000], 200)
             ident = str(x["URI_ID_du_POI"] or "").rsplit("/", 1)[-1]
             if not titre or ident in vus or not re.fullmatch(r"[0-9a-f-]{36}", ident):
                 continue
             vus.add(ident)
             seances = []
-            for periode in str(x["Periodes_regroupees"] or "").split("|")[:200]:
+            for periode in str(x["Periodes_regroupees"] or "")[:6000].split("|")[:200]:
                 a, _, b = periode.partition("<->")
                 try:
                     d = datetime.fromisoformat(a.strip()[:10] + "T10:00:00")
@@ -1047,20 +1051,20 @@ def datatourisme_officiel(vs, maintenant, horizon):
             if _dt_ecarte(titre, types):
                 ecartes += 1
                 continue
-            desc = texte(x["Description"], 500)
+            desc = texte(str(x["Description"] or "")[:5000], 500)
             cp, _, commune = str(x["Code_postal_et_commune"] or "").partition("#")
-            commune = re.sub(r"\s+\d+(er|e|ème)? Arrondissement$", "", texte(commune, 60) or ville["nom"], flags=re.I)
+            commune = re.sub(r"\s+\d+(er|e|ème)? Arrondissement$", "", texte(commune[:200], 60) or ville["nom"], flags=re.I)
             vieux = deja.get("dt-" + ident) or {}
-            lieu = vieux.get("venue") or _dt_salle(x["Adresse_postale"])
+            lieu = vieux.get("venue") or _dt_salle(str(x["Adresse_postale"] or "")[:1000])
             site = vieux.get("url") or _dt_site(next(iter(re.findall(r"https://[^|#\s\"<>]{4,300}", str(x["Contacts_du_POI"] or "")[:3000])), None),
                                                 titre, lieu, commune)
             debut, fin, dates = q
             heure_sure = False
-            if str(vieux.get("start", ""))[:10] == debut.date().isoformat() and str(vieux.get("hours") or "Heure non").startswith("Heure non") is False:
+            if str(vieux.get("start", ""))[:10] == debut.date().isoformat() and not str(vieux.get("hours") or "").startswith("Heure non"):
                 try:
                     a, b = datetime.fromisoformat(vieux["start"]), datetime.fromisoformat(vieux["end"])
                     if b.date() == fin.date():
-                        debut, fin, dates, heure_sure = a, b, vieux["hours"], True
+                        debut, fin, dates, heure_sure = a, b, vieux.get("hours"), True
                 except Exception:
                     pass
             if not heure_sure and not dates:
@@ -1078,12 +1082,24 @@ def datatourisme_officiel(vs, maintenant, horizon):
                 "url": site, "page_url": None, "summary": desc or (f"{titre} à {commune}." if commune else titre),
                 "price_from": vieux.get("price_from"), "free": vieux.get("free"), "hours": dates, "audience": [], "tags": [],
                 "source": "DATAtourisme (offices de tourisme)",
-                "_dep": code_departement(None, cp.strip() or None),
+                "_dep": code_departement(None, cp.strip()[:10] or None),
             })
+            if len(out) > DT_CSV_MAX_FICHES:
+                raise RuntimeError("fichier officiel anormalement gros")
     if lignes < DT_CSV_MIN_LIGNES:
         raise RuntimeError(f"fichier officiel trop court ({lignes} lignes)")
     # une zone absente du fichier officiel (la Manche entière le 13/12) ne perd pas ce qu'on avait : les fiches du passage
     # précédent encore à venir restent là où le fichier n'a rien à 10-20 km à la ronde
+    attendues = []
+    for ident, e in deja.items():
+        try:
+            c = (round(float(e["lat"]) * 10), round(float(e["lon"]) * 10))
+        except Exception:
+            continue
+        if str(e.get("end", "")) >= maintenant.isoformat() and c in couvert:
+            attendues.append(ident[3:] in vus)
+    if len(attendues) >= DT_CSV_RETROUVES[0] and sum(attendues) < DT_CSV_RETROUVES[1] * len(attendues):
+        raise RuntimeError(f"fichier officiel incomplet ({sum(attendues)} fiches sur {len(attendues)} retrouvées)")
     gardes = 0
     for ident, e in deja.items():
         try:
