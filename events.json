@@ -1,26 +1,6 @@
 {
-  "generated": "2026-12-13T19:41:23",
+  "generated": "2026-12-13T22:27:21",
   "events": [
-    {
-      "id": "web-grand-curtius-li-ge-espace-c-sar-franck-2022-01-12",
-      "title": "Espace César Franck",
-      "category": "expo",
-      "venue": "Grand Curtius",
-      "city": "Liège",
-      "lat": 50.6471353,
-      "lon": 5.5835333,
-      "start": "2022-01-12T10:00:00",
-      "end": "2027-03-07T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-25b6819a3ceb63183c98.jpg",
-      "page_url": "https://www.grandcurtius.be/fr/actualites/exposition/un-espace-cesar-franck-au-grand-curtius",
-      "url": "https://www.grandcurtius.be/fr/actualites/exposition/un-espace-cesar-franck-au-grand-curtius",
-      "summary": "Dans le parcours du Grand Curtius, on découvre la console de l'orgue Cavaillé-Coll de César Franck, le manuscrit des Variations symphoniques et le piano Serrurier-Bovy. Un piano Erard ayant appartenu au compositeur et des documents anciens complètent l'exposition.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Grand Curtius (Liège)"
-    },
     {
       "id": "web-visithuy-l-invention-cach-e-2026-05-25",
       "title": "L'invention cachée",
@@ -164,7 +144,9 @@
       "price_from": 1.25,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "découverte"
+      ],
       "source": "Grand Curtius (Liège)",
       "image_credit": "Grand Curtius – Ville de Liège"
     },
@@ -3284,15 +3266,13 @@
       "lon": 5.5736112,
       "start": "2026-12-13T17:00:00",
       "end": "2026-12-13T17:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6005c5017766a63003a4.jpg",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8cd7d75d1f0333f90afd.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3209/la-bola-negra",
       "url": "https://www.grignoux.be/fr/evenement/3209/la-bola-negra",
       "summary": "Fresque chorale de Javier Ambrossi et Javier Calvo, inspirée d'une pièce d'Alberto Conejero et d'une œuvre inachevée de Federico García Lorca. Elle suit trois hommes à trois époques de l'histoire espagnole (1932, 1937, 2017), marqués par le rejet social et la guerre.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "adult"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "time_known": true
@@ -3363,56 +3343,6 @@
       ],
       "tags": [],
       "source": "Opéra Royal de Wallonie",
-      "time_known": true
-    },
-    {
-      "id": "web-ancienne-belgique-bruxelles-accept-2026-12-13",
-      "title": "Accept",
-      "category": "concert",
-      "venue": "Ancienne Belgique",
-      "city": "Bruxelles",
-      "lat": 50.8470454,
-      "lon": 4.3492674,
-      "start": "2026-12-13T20:45:00",
-      "end": "2026-12-13T22:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ce32b586368bb2117c2a.jpg",
-      "page_url": "https://www.abconcerts.be/fr/agenda/accept/a10Qw00000Acyv8IAB",
-      "url": "https://www.abconcerts.be/fr/agenda/accept/a10Qw00000Acyv8IAB",
-      "summary": "Concert du groupe de heavy metal allemand Accept pour son 50e anniversaire, dans le cadre de la 50th Anniversary Tour 2026, avec les premières parties Dynazty et Enforcer. Le groupe y interprète ses titres emblématiques, dont « Starlight » et « Fast As A Shark ».",
-      "price_from": 39.2,
-      "free": false,
-      "audience": [
-        "young"
-      ],
-      "tags": [],
-      "source": "Ancienne Belgique (Bruxelles)",
-      "end_known": true,
-      "address": "AB Anspachlaan 110 1000 Brussel",
-      "price_max": 49.0,
-      "time_known": true
-    },
-    {
-      "id": "web-ancienne-belgique-bruxelles-isabel-van-gelder-2026-12-13",
-      "title": "Isabel van Gelder",
-      "category": "concert",
-      "venue": "Ancienne Belgique",
-      "city": "Bruxelles",
-      "lat": 50.8470454,
-      "lon": 4.3492674,
-      "start": "2026-12-13T21:00:00",
-      "end": "2026-12-13T22:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5612d1af56320384eb39.jpg",
-      "page_url": "https://www.abconcerts.be/fr/agenda/isabel-van-gelder/a10Qw00000PQ8EtIAL",
-      "url": "https://www.abconcerts.be/fr/agenda/isabel-van-gelder/a10Qw00000PQ8EtIAL",
-      "summary": "Isabel van Gelder, artiste pop de 22 ans originaire d'Amsterdam, présente des chansons envoûtantes portées par une voix presque angélique, alternant morceaux planants et titres insouciants et dansants. Le concert se déroule en AB Club (debout) avec Orange Oak en première partie.",
-      "price_from": 14.2,
-      "free": false,
-      "audience": [],
-      "tags": [],
-      "source": "Ancienne Belgique (Bruxelles)",
-      "end_known": true,
-      "address": "AB Anspachlaan 110 1000 Bruxelles",
-      "price_max": 17.0,
       "time_known": true
     },
     {
@@ -5356,6 +5286,29 @@
       "price_door": 14.0
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-plateau-stand-up-gold-edition-2026-12-13-1c614e25",
+      "title": "Plateau Stand-Up Gold Edition",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-13T19:30:00",
+      "end": "2026-12-13T21:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8674fdfeacb8d18f4bb4.jpg",
+      "page_url": "https://www.comedyket.be/evenement/plateau-stand-up-gold-edition-232/",
+      "url": "http://www.comedyket.be/",
+      "summary": "Le Comedy Ket t’a préparé une sélection aux petits oignons : les humoristes les plus drôles et prometteurs du moment. Les pépites du stand-up belge se succèdent sur la même scène, entre textes bien rodés et impros qui partent dans tous les sens. Ils t’emmèneront dans leurs univers où tout est possib",
+      "price_from": 14.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Gold edition",
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
       "id": "local-betch-sunday-latino-party-673",
       "title": "Sunday Latino Party",
       "category": "party",
@@ -5643,8 +5596,8 @@
       "time_known": true
     },
     {
-      "id": "web-ancienne-belgique-bruxelles-ub40-feat-ali-campbell-2026-12-14",
-      "title": "UB40 feat Ali Campbell",
+      "id": "web-ancienne-belgique-bruxelles-ub40-feat-ali-campbell-katchafire-big-love-tour-2026",
+      "title": "UB40 feat Ali Campbell + Katchafire - Big Love Tour",
       "category": "concert",
       "venue": "Ancienne Belgique",
       "city": "Bruxelles",
@@ -5655,7 +5608,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-412f736b227d766a25c6.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/ub40-feat-ali-campbell/a10Qw00000AeW3SIAV",
       "url": "https://www.abconcerts.be/fr/agenda/ub40-feat-ali-campbell/a10Qw00000AeW3SIAV",
-      "summary": "Ali Campbell, chanteur fondateur d'UB40, présente sur scène le reggae de son groupe dans le cadre de la tournée Big Love Tour, avec des classiques comme Red Red Wine et Kingston Town. La première partie est assurée par Katchafire.",
+      "summary": "Ali Campbell, chanteur fondateur d'UB40, présente le Big Love Tour avec son groupe : un concert de reggae mêlant classiques comme Red Red Wine ou Kingston Town et titres plus récents. La première partie est assurée par Katchafire.",
       "price_from": 44.0,
       "free": false,
       "audience": [],
@@ -5684,8 +5637,8 @@
       "free": true,
       "audience": [],
       "tags": [
-        "gratuit",
-        "découverte"
+        "découverte",
+        "gratuit"
       ],
       "source": "Ancienne Belgique (Bruxelles)",
       "address": "AB Steenstraat 11 1000 Bruxelles"
@@ -5872,6 +5825,28 @@
       "source": "Facebook (extension)",
       "time_known": true,
       "address": "25 avenue Albert 1er, 6032 Mont-sur-Marchienne"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-sc-ne-ouverte-du-ket-2026-12-14-f9780f5a",
+      "title": "Scène Ouverte Du Ket",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-14T19:00:00",
+      "end": "2026-12-14T20:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9f94caacf079e6770661.jpg",
+      "page_url": "https://www.comedyket.be/evenement/scene-ouverte-du-ket-84/",
+      "url": "https://www.comedyket.be/evenement/scene-ouverte-du-ket-84/",
+      "summary": "La Scène Ouverte du Ket, c’est la soirée exclusivité ! Que ce soit pour des humoristes confirmés ou émergents, pour une première fois sur scène ou pour peaufiner un texte presque prêt, la scène leur est ouverte pour tout tester. Une line-up différente chaque semaine : aucun mercredi ne se ressemble,",
+      "price_from": 3.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
     },
     {
       "id": "fbx-28354882650829630",
@@ -6139,10 +6114,10 @@
       "end_known": true
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-dune-troisi-me-partie-2026-12-15",
-      "title": "Dune : Troisième partie",
+      "id": "web-les-grignoux-cin-ma-li-ge-dune-troisi-me-partie-avant-premi-re-2026-12-15",
+      "title": "Dune : Troisième partie (avant-première)",
       "category": "cinema",
-      "venue": "le Parc",
+      "venue": "Le Parc",
       "city": "Liège",
       "lat": 50.6461677,
       "lon": 5.6027714,
@@ -6151,7 +6126,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c47f385b3675b6fe3810.png",
       "page_url": "https://www.grignoux.be/fr/evenement/3119/dune-troisieme-partie",
       "url": "https://www.grignoux.be/fr/evenement/3119/dune-troisieme-partie",
-      "summary": "Dernier volet de la trilogie Dune réalisé par Denis Villeneuve, présenté en avant-première. Paul Atréides, empereur impitoyable, affronte la rébellion, les trahisons et une conspiration où Chani pourrait détenir la clé.",
+      "summary": "Dernier volet de la trilogie Dune, réalisé par Denis Villeneuve : Paul Atréides, empereur impitoyable, affronte d'anciens alliés, de nouvelles menaces et une conspiration où Chani pourrait détenir la clé. Avant-première exceptionnelle, préventes disponibles uniquement aux caisses des cinémas.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -6180,8 +6155,8 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "web-ancienne-belgique-bruxelles-girls-in-hawaii-presents-eldorado-2026-12-15",
-      "title": "Girls In Hawaii presents Eldorado",
+      "id": "web-ancienne-belgique-bruxelles-girls-in-hawaii-presents-eldorado-coup-dur-extra-sho",
+      "title": "Girls In Hawaii presents Eldorado + Coup Dur (Extra show!)",
       "category": "concert",
       "venue": "Ancienne Belgique",
       "city": "Bruxelles",
@@ -6192,7 +6167,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-836a821ad376ee01cb5a.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/girls-in-hawaii-presents-eldorado/a10Qw00000F1TKHIA3",
       "url": "https://www.abconcerts.be/fr/agenda/girls-in-hawaii-presents-eldorado/a10Qw00000F1TKHIA3",
-      "summary": "Girls in Hawaii présente son nouvel album Eldorado sur la scène de l'AB Grande salle, avec le trio Coup Dur en première partie. Le concert se déroule en salle debout avec un nombre limité de places assises.",
+      "summary": "Girls in Hawaii présente son nouvel album Eldorado, premier album studio depuis Nocturne (2017), en concert indie rock à l'AB Grande salle. La première partie est assurée par Coup Dur, trio francophone de yéyé et twee pop.",
       "price_from": 7.6,
       "free": false,
       "audience": [
@@ -6221,8 +6196,8 @@
       "free": true,
       "audience": [],
       "tags": [
-        "gratuit",
-        "découverte"
+        "découverte",
+        "gratuit"
       ],
       "source": "Ancienne Belgique (Bruxelles)",
       "address": "AB Steenstraat 11 1000 Bruxelles"
@@ -6914,6 +6889,31 @@
       "page_url": "https://www.leforum.be/spectacle_202612152000.html"
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-the-comedy-bunker-side-splitters-2026-12-15-2353a396",
+      "title": "The Comedy Bunker (side splitters comedy)",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-15T20:00:00",
+      "end": "2026-12-15T21:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ab54d744c2085346e79f.png",
+      "page_url": "https://www.comedyket.be/evenement/the-comedy-bunker-side-splitters-comedy-36/",
+      "url": "https://www.comedyket.be/evenement/the-comedy-bunker-side-splitters-comedy-36/",
+      "summary": "Take cover from the chaos of the world. It’s time to retreat to the Comedy Bunker, your favorite midweek English comedy show in Brussels! Feeling lightheaded from the world’s toxicity? Take cover in the Comedy Bunker! Side Splitters Comedy Club has teamed up with Comedy Ket to bring you the Comedy B",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)",
+      "time_known": true,
+      "end_known": true,
+      "address": "204 rue Haute, 1000 Bruxelles"
+    },
+    {
       "id": "tm-Z698xZG2Z1kGS7I78",
       "title": "Garou SOLO",
       "category": "concert",
@@ -7254,8 +7254,8 @@
       "time_known": true
     },
     {
-      "id": "web-ancienne-belgique-bruxelles-girls-in-hawaii-presents-eldorado-2026-12-16",
-      "title": "Girls In Hawaii presents Eldorado",
+      "id": "web-ancienne-belgique-bruxelles-girls-in-hawaii-presents-eldorado-alice-george-perez",
+      "title": "Girls In Hawaii presents Eldorado + Alice George Perez",
       "category": "concert",
       "venue": "Ancienne Belgique",
       "city": "Bruxelles",
@@ -7266,7 +7266,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-836a821ad376ee01cb5a.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/girls-in-hawaii-presents-eldorado/a10Qw00000F1TKIIA3",
       "url": "https://www.abconcerts.be/fr/agenda/girls-in-hawaii-presents-eldorado/a10Qw00000F1TKIIA3",
-      "summary": "Girls In Hawaii présente son nouvel album Eldorado, premier album studio du groupe depuis Nocturne (2017), avec en première partie Alice George Perez. Le concert se déroule à l'AB Grande salle, en format debout avec places assises limitées.",
+      "summary": "Girls In Hawaii présente Eldorado, son premier album studio depuis Nocturne (2017), en première partie d'Alice George Perez, auteure-compositrice-interprète bruxelloise au style indie-folk et avant-pop. Le concert se tient à l'AB Grande salle, en format debout avec places assises limitées, et affich",
       "price_from": 30.4,
       "free": false,
       "audience": [
@@ -8004,6 +8004,28 @@
       "address": "Weverijstraat 9, 8900 Ieper"
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-les-3x20minutes-du-ket-2026-12-16-8f0a650c",
+      "title": "Les 3x20Minutes Du ket",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-16T19:30:00",
+      "end": "2026-12-16T20:45:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-16b6e11383987549e138.jpg",
+      "page_url": "https://www.comedyket.be/evenement/les-3x20minutes-du-ket-38/",
+      "url": "https://www.comedyket.be/evenement/les-3x20minutes-du-ket-38/",
+      "summary": "Tout est dans le titre : 3 humoristes, 20 minutes chacun·e pour vous tuer de rire ! Trois artistes de talent se succèdent sur scène pour te faire découvrir leurs univers, leurs styles et te faire passer un moment inoubliable. C’est le format idéal pour découvrir pleinement les humoristes et leur lai",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
       "id": "fbx-1061820813370564",
       "title": "CinéGesves : Un simple accident",
       "category": "cinema",
@@ -8409,6 +8431,29 @@
       "time_known": true
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-le-ket-comedy-show-2026-12-16-300c8e52",
+      "title": "Le Ket Comedy Show",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-16T21:00:00",
+      "end": "2026-12-16T22:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0f06bd88cbb0ecd12a42.jpg",
+      "page_url": "https://www.comedyket.be/evenement/le-ket-comedy-show-107/",
+      "url": "https://www.comedyket.be/evenement/le-ket-comedy-show-107/",
+      "summary": "5 humoristes, 12 minutes chacun, pour (attends, 5 × 12…) une heure de stand-up : voilà le Ket Comedy Show. Des talents prometteurs aux artistes confirmés, ils apportent chacun leur personnalité et leur style, rien que pour toi. Le stand-up belge à son prime, rythmé et accessible à tous. Mais attenti",
+      "price_from": 12.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Ket Comedy Show",
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
       "id": "wp-le-king-s-comedy-club-bruxelles-anthony-circus-vivre-per-2026-12-16-cff028b7",
       "title": "Anthony Circus – Vivre perdu",
       "category": "theatre",
@@ -8621,10 +8666,12 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d10a6deda23fae4c9fca.jpg",
       "page_url": null,
       "url": "https://shop.paylogic.com/ead758da39554f3fb7e92fca14d3f5c4/",
-      "summary": "Concert de BEN plg à l'OM, billetterie en ligne disponible.",
+      "summary": "Concert de BEN plg à l'OM, à Liège.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/ead758da39554f3fb7e92fca14d3f5c4/"
@@ -8651,8 +8698,8 @@
       "time_known": true
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-le-fabuleux-destin-d-am-lie-poulain-cin-jack-2026-12-1",
-      "title": "Le Fabuleux Destin d'Amélie Poulain (Ciné Jack)",
+      "id": "web-les-grignoux-cin-ma-li-ge-cin-jack-le-fabuleux-destin-d-am-lie-poulain-2026-12-1",
+      "title": "Ciné Jack : Le Fabuleux Destin d'Amélie Poulain",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -8663,7 +8710,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-77bad8c9c7719cc62980.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3205/le-fabuleux-destin-damelie-poulain",
       "url": "https://www.grignoux.be/fr/evenement/3205/le-fabuleux-destin-damelie-poulain",
-      "summary": "Projection du film Le Fabuleux Destin d'Amélie Poulain, suivie d'un ciné-club et d'une animation en salle. Le film suit Amélie, jeune serveuse de Montmartre qui observe les gens et veut faire le bien autour d'elle.",
+      "summary": "Ciné-club autour du film « Le Fabuleux Destin d'Amélie Poulain », suivi d'une animation en salle. Amélie, serveuse dans un bar de Montmartre, observe les gens et cherche à faire le bien autour d'elle.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -8759,6 +8806,28 @@
       "source": "Ancienne Belgique (Bruxelles)",
       "address": "AB Anspachlaan 110 1000 Bruxelles",
       "price_max": 29.0
+    },
+    {
+      "id": "web-ancienne-belgique-bruxelles-plain-jane-2026-12-17",
+      "title": "Plain Jane",
+      "category": "concert",
+      "venue": "Ancienne Belgique",
+      "city": "Bruxelles",
+      "lat": 50.8470454,
+      "lon": 4.3492674,
+      "start": "2026-12-17T10:00:00",
+      "end": "2026-12-17T10:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2332b2df824967c48d02.jpg",
+      "page_url": "https://www.abconcerts.be/fr/agenda/plain-jane/a10Qw00000IAirpIAD",
+      "url": "https://www.abconcerts.be/fr/agenda/plain-jane/a10Qw00000IAirpIAD",
+      "summary": "Concert de Plain Jane, qui mêle Alternative Country, Americana, folk et pop dans un voyage musical intime et élégant. Le concert a lieu en salle debout à l'AB Club, avec les titres de son EP et du single « Sad Story ».",
+      "price_from": 28.0,
+      "free": false,
+      "audience": [],
+      "tags": [],
+      "source": "Ancienne Belgique (Bruxelles)",
+      "address": "AB Anspachlaan 110 1000 Bruxelles",
+      "price_max": 35.0
     },
     {
       "id": "web-trix-anvers-cowboyy-2026-12-17",
@@ -9587,6 +9656,29 @@
       "source": "Facebook (extension)"
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-plateau-stand-up-gold-edition-2026-12-17-9b36a9d3",
+      "title": "Plateau Stand-Up Gold Edition",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-17T19:30:00",
+      "end": "2026-12-17T21:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8674fdfeacb8d18f4bb4.jpg",
+      "page_url": "https://www.comedyket.be/evenement/plateau-stand-up-gold-edition-233/",
+      "url": "http://www.comedyket.be/",
+      "summary": "Le Comedy Ket t’a préparé une sélection aux petits oignons : les humoristes les plus drôles et prometteurs du moment. Les pépites du stand-up belge se succèdent sur la même scène, entre textes bien rodés et impros qui partent dans tous les sens. Ils t’emmèneront dans leurs univers où tout est possib",
+      "price_from": 14.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Gold edition",
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
       "id": "fbx-1527654925818038",
       "title": "Brasero plays Pierre Rapsat",
       "category": "concert",
@@ -10026,6 +10118,32 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-fran-ois-fk-first-2026-12-17-4161aa0c",
+      "title": "François FK: “First”",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-17T21:00:00",
+      "end": "2026-12-17T22:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-818d79b0db29014f736f.jpg",
+      "page_url": "https://www.comedyket.be/evenement/francois-fk-first-4/",
+      "url": "https://www.comedyket.be/evenement/francois-fk-first-4/",
+      "summary": "FK débarque avec son tout premier spectacle « FIRST ». Dedans il nous racontera toutes ses premières fois avec le ton piquant et sa faciliter à improviser sur scène que celles et ceux qui l’ont déjà vu sur scène lui connaissent. D’ailleurs ce sera sûrement son dernier spectacle parce que vous appell",
+      "price_from": 14.0,
+      "free": false,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)",
+      "price_max": 14.0,
+      "time_known": true,
+      "end_known": true,
+      "address": "204 rue Haute, 1000 Bruxelles"
     },
     {
       "id": "wp-le-king-s-comedy-club-bruxelles-lorenzo-mancini-jeux-de--2026-12-17-ed3796c1",
@@ -10516,10 +10634,12 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9e076881d1f4e5e24967.jpg",
       "page_url": null,
       "url": "https://shop.paylogic.com/5a25dde5953044b2a8d0ad94e42c5c79",
-      "summary": "Concert de Selah Sue & The Gallands + K.ZIA à l'OM, derniers tickets disponibles.",
+      "summary": "Concert de Selah Sue & The Gallands + K.ZIA à l'OM, à Liège (derniers tickets).",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/5a25dde5953044b2a8d0ad94e42c5c79"
@@ -10573,6 +10693,34 @@
       "price_door": 25.0,
       "time_known": true,
       "tickets": "https://tickets.fuse.be/790fc8884ff045c8a32fdc750c51cd72"
+    },
+    {
+      "id": "web-ancienne-belgique-bruxelles-braindance-2026-dj-heartstring-2026-12-18",
+      "title": "braindance_2026: DJ HEARTSTRING",
+      "category": "party",
+      "venue": "Ancienne Belgique",
+      "city": "Bruxelles",
+      "lat": 50.8470454,
+      "lon": 4.3492674,
+      "start": "2026-12-18T21:30:00",
+      "end": "2026-12-19T05:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6d297cb73101c4856541.jpg",
+      "page_url": "https://www.abconcerts.be/fr/agenda/braindance2026-dj-heartstring/a10Qw000001sLi1IAE",
+      "url": "https://www.abconcerts.be/fr/agenda/braindance2026-dj-heartstring/a10Qw000001sLi1IAE",
+      "summary": "Soirée club de cinq ans de braindance_ à l'AB, dirigée par le duo berlinois DJ Heartstring, avec des DJ belges et internationaux. Le complexe entier se transforme en boîte de nuit avec un design lumière impressionnant.",
+      "price_from": 27.8,
+      "free": false,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Ancienne Belgique (Bruxelles)",
+      "end_known": true,
+      "address": "AB Anspachlaan 110 1000 Bruxelles",
+      "price_max": 34.0,
+      "time_known": true
     },
     {
       "id": "web-het-depot-louvain-de-mens-xmas-show-2026-12-18",
@@ -11861,6 +12009,29 @@
       "source": "Facebook (extension)"
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-plateau-stand-up-gold-edition-2026-12-18-d876aad4",
+      "title": "Plateau Stand-Up Gold Edition",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-18T19:30:00",
+      "end": "2026-12-18T21:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8674fdfeacb8d18f4bb4.jpg",
+      "page_url": "https://www.comedyket.be/evenement/plateau-stand-up-gold-edition-234/",
+      "url": "http://www.comedyket.be/",
+      "summary": "Le Comedy Ket t’a préparé une sélection aux petits oignons : les humoristes les plus drôles et prometteurs du moment. Les pépites du stand-up belge se succèdent sur la même scène, entre textes bien rodés et impros qui partent dans tous les sens. Ils t’emmèneront dans leurs univers où tout est possib",
+      "price_from": 14.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Gold edition",
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
       "id": "fbx-2861956010837329",
       "title": "Muse by Symmetry",
       "category": "concert",
@@ -12648,6 +12819,28 @@
       "source": "Madame Moustache (Bruxelles)",
       "end_known": true,
       "time_known": true
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-la-nocturne-2026-12-18-2f92b0b6",
+      "title": "La Nocturne",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-18T22:15:00",
+      "end": "2026-12-18T23:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8efb9b98f3e9cf417017.jpg",
+      "page_url": "https://www.comedyket.be/evenement/la-nocturne-27/",
+      "url": "https://www.comedyket.be/evenement/la-nocturne-27/",
+      "summary": "La Nocturne, c’est le dernier plateau de la journée au Comedy Ket et le moment où les artistes prennent possession de la scène. Pendant une heure, ils te font voyager entre vannes, anecdotes, textes rodés ou tests en direct, sans aucune censure. La seule règle ? Être drôle. Viens, installe-toi, lais",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
     },
     {
       "id": "fbx-1094038473532227",
@@ -14669,6 +14862,29 @@
       "end_known": true
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-le-ket-comedy-show-2026-12-19-f06e5d36",
+      "title": "Le Ket Comedy Show",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-19T16:30:00",
+      "end": "2026-12-19T18:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-89744735e44acb92aff3.jpg",
+      "page_url": "https://www.comedyket.be/evenement/le-ket-comedy-show-111/",
+      "url": "https://www.comedyket.be/evenement/le-ket-comedy-show-111/",
+      "summary": "5 humoristes, 12 minutes chacun, pour (attends, 5 × 12…) une heure de stand-up : voilà le Ket Comedy Show. Des talents prometteurs aux artistes confirmés, ils apportent chacun leur personnalité et leur style, rien que pour toi. Le stand-up belge à son prime, rythmé et accessible à tous. Mais attenti",
+      "price_from": 12.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Ket Comedy Show",
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
       "id": "fbx-3606105009558020",
       "title": "Parade de Noël - FJA Nivelles-Genappe",
       "category": "culture",
@@ -15995,6 +16211,28 @@
       "time_known": true
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-la-nocturne-2026-12-19-5c8443c7",
+      "title": "La Nocturne",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-19T22:15:00",
+      "end": "2026-12-19T23:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8efb9b98f3e9cf417017.jpg",
+      "page_url": "https://www.comedyket.be/evenement/la-nocturne-29/",
+      "url": "https://www.comedyket.be/evenement/la-nocturne-29/",
+      "summary": "La Nocturne, c’est le dernier plateau de la journée au Comedy Ket et le moment où les artistes prennent possession de la scène. Pendant une heure, ils te font voyager entre vannes, anecdotes, textes rodés ou tests en direct, sans aucune censure. La seule règle ? Être drôle. Viens, installe-toi, lais",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
       "id": "fbx-1496886241703899",
       "title": "PINK PONY CLUB 🌈 FOR QUEERS & ALLIES 💖 DE VOORUIT GENT",
       "category": "culture",
@@ -16368,6 +16606,29 @@
       "audience": [],
       "tags": [],
       "source": "Standard de Liège"
+    },
+    {
+      "id": "web-th-tre-de-li-ge-capsule-2026-12-20",
+      "title": "CAPSULE",
+      "category": "theatre",
+      "venue": "Théâtre de Liège",
+      "city": "Liège",
+      "lat": 50.6407142,
+      "lon": 5.5748139,
+      "start": "2026-12-20T16:00:00",
+      "end": "2027-03-12T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-347672e4fd35ae99851e.jpg",
+      "page_url": "https://theatredeliege.be/evenement/capsule/",
+      "url": "https://shop.utick.net/?pos=THEATREDELIEGE&module=ACTIVITYSERIEDETAILS&s=0646A229-EB55-B4A6-4587-163CF4A253EC",
+      "summary": "Le Collectif Mensuel invite le public à enregistrer une capsule temporelle sonore sur cylindre de cire, racontant des histoires de résistance écologique et sociale. Performance festive et humoristique, mêlant récits, bruitages et musique, à partir de 14 ans.",
+      "price_from": 10.0,
+      "free": false,
+      "audience": [],
+      "tags": [],
+      "source": "Théâtre de Liège",
+      "price_max": 25.0,
+      "time_known": true,
+      "tickets": "https://shop.utick.net/?pos=THEATREDELIEGE&module=ACTIVITYSERIEDETAILS&s=0646A229-EB55-B4A6-4587-163CF4A253EC"
     },
     {
       "id": "web-het-depot-louvain-de-mens-xmas-show-matinee-2026-12-20",
@@ -17414,6 +17675,32 @@
       "end_known": true
     },
     {
+      "id": "wp-t-uilekot-herzele-bluesy-jams-muzikaal-vrij-podium-2026-12-20-2504a47c",
+      "title": "Bluesy Jams ~ muzikaal vrij podium",
+      "category": "concert",
+      "venue": "’t Uilekot vzw",
+      "city": "Herzele",
+      "lat": 50.8699917,
+      "lon": 3.8988564,
+      "start": "2026-12-20T16:00:00",
+      "end": "2026-12-20T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-babcbfd55dede495cf6b.jpg",
+      "page_url": "https://uilekot.org/event/bluesy-jams-muzikaal-vrij-podium-45/",
+      "url": "https://uilekot.org/event/bluesy-jams-muzikaal-vrij-podium-45/",
+      "summary": "Elke 3de zondag van de maand is er ‘Bluesy Jams’, muzikaal vrij podium, in ’t Uilekot. De eerstvolgende data zijn zondag 20.12.’26 en 17.01.’27, van 16u – 20u. Dit evenement staat open voor muzikanten én publiek. Je kan jou samen met anderen oefenen in het spelen van pop, blues-, folk- en rockmuziek",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Café",
+        "Muziek"
+      ],
+      "source": "'t Uilekot (Herzele)",
+      "time_known": true,
+      "end_known": true,
+      "address": "Groenlaan 41, 9550 Herzele"
+    },
+    {
       "id": "fb-4545226592409274",
       "title": "Randonnée à Louvin-La-Neuve",
       "category": "outdoor",
@@ -18080,6 +18367,28 @@
       "price_door": 16.0
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-sc-ne-ouverte-du-ket-2026-12-21-d4c25aa5",
+      "title": "Scène Ouverte Du Ket",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-21T19:00:00",
+      "end": "2026-12-21T20:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9f94caacf079e6770661.jpg",
+      "page_url": "https://www.comedyket.be/evenement/scene-ouverte-du-ket-85/",
+      "url": "https://www.comedyket.be/evenement/scene-ouverte-du-ket-85/",
+      "summary": "La Scène Ouverte du Ket, c’est la soirée exclusivité ! Que ce soit pour des humoristes confirmés ou émergents, pour une première fois sur scène ou pour peaufiner un texte presque prêt, la scène leur est ouverte pour tout tester. Une line-up différente chaque semaine : aucun mercredi ne se ressemble,",
+      "price_from": 3.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
       "id": "tm-Z698xZG2Z1ko3feO_",
       "title": "To Your Eternity",
       "category": "theatre",
@@ -18345,6 +18654,31 @@
       "source": "Facebook (extension)"
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-the-comedy-bunker-side-splitters-2026-12-22-19fe621e",
+      "title": "The Comedy Bunker (side splitters comedy)",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-22T20:00:00",
+      "end": "2026-12-22T21:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ab54d744c2085346e79f.png",
+      "page_url": "https://www.comedyket.be/evenement/the-comedy-bunker-side-splitters-comedy-37/",
+      "url": "https://www.comedyket.be/evenement/the-comedy-bunker-side-splitters-comedy-37/",
+      "summary": "Take cover from the chaos of the world. It’s time to retreat to the Comedy Bunker, your favorite midweek English comedy show in Brussels! Feeling lightheaded from the world’s toxicity? Take cover in the Comedy Bunker! Side Splitters Comedy Club has teamed up with Comedy Ket to bring you the Comedy B",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)",
+      "time_known": true,
+      "end_known": true,
+      "address": "204 rue Haute, 1000 Bruxelles"
+    },
+    {
       "id": "tm-Z698xZG2Z16vo403uz",
       "title": "Yannick Noben \"Eindejaarsconference 2026\"",
       "category": "theatre",
@@ -18577,6 +18911,28 @@
       "end_known": true,
       "tickets": "https://events.flextickets.nl/event/bbfn-hasselt",
       "price_max": 22.0
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-les-3x20minutes-du-ket-2026-12-23-0e474a2f",
+      "title": "Les 3x20Minutes Du ket",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-23T19:30:00",
+      "end": "2026-12-23T20:45:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-16b6e11383987549e138.jpg",
+      "page_url": "https://www.comedyket.be/evenement/les-3x20minutes-du-ket-39/",
+      "url": "https://www.comedyket.be/evenement/les-3x20minutes-du-ket-39/",
+      "summary": "Tout est dans le titre : 3 humoristes, 20 minutes chacun·e pour vous tuer de rire ! Trois artistes de talent se succèdent sur scène pour te faire découvrir leurs univers, leurs styles et te faire passer un moment inoubliable. C’est le format idéal pour découvrir pleinement les humoristes et leur lai",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
     },
     {
       "id": "fbx-1438241824379368",
@@ -19135,6 +19491,28 @@
       "source": "Madame Moustache (Bruxelles)",
       "end_known": true,
       "time_known": true
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-la-nocturne-2026-12-25-d9d4e53f",
+      "title": "La Nocturne",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-25T22:15:00",
+      "end": "2026-12-25T23:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8efb9b98f3e9cf417017.jpg",
+      "page_url": "https://www.comedyket.be/evenement/la-nocturne-30/",
+      "url": "https://www.comedyket.be/evenement/la-nocturne-30/",
+      "summary": "La Nocturne, c’est le dernier plateau de la journée au Comedy Ket et le moment où les artistes prennent possession de la scène. Pendant une heure, ils te font voyager entre vannes, anecdotes, textes rodés ou tests en direct, sans aucune censure. La seule règle ? Être drôle. Viens, installe-toi, lais",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
     },
     {
       "id": "fbx-2248470652380683",
@@ -20153,6 +20531,31 @@
       "time_known": true
     },
     {
+      "id": "web-th-tre-de-li-ge-mouton-noir-2026-12-27",
+      "title": "MOUTON NOIR",
+      "category": "family",
+      "venue": "Théâtre de Liège",
+      "city": "Liège",
+      "lat": 50.6407142,
+      "lon": 5.5748139,
+      "start": "2026-12-27T18:00:00",
+      "end": "2026-12-28T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-4980c7bdd6a979943ec5.jpg",
+      "page_url": "https://theatredeliege.be/evenement/mouton-noir-2/",
+      "url": "https://shop.utick.net/?pos=THEATREDELIEGE&module=ACTIVITYSERIEDETAILS&s=0A03DB21-B5BA-8E37-9FB8-5E3C10B8E873",
+      "summary": "Paul Molina présente Mouton noir, spectacle de football freestyle mêlant jonglage, danse et acrobaties avec un seul ballon. Il y raconte l'histoire d'un jeune homme qui choisit une carrière de sportif et d'artiste plutôt que la réussite sociale conformiste.",
+      "price_from": 8.0,
+      "free": false,
+      "audience": [
+        "family"
+      ],
+      "tags": [],
+      "source": "Théâtre de Liège",
+      "price_max": 10.0,
+      "time_known": true,
+      "tickets": "https://shop.utick.net/?pos=THEATREDELIEGE&module=ACTIVITYSERIEDETAILS&s=0A03DB21-B5BA-8E37-9FB8-5E3C10B8E873"
+    },
+    {
       "id": "local-betch-betch-brunch-668",
       "title": "Betch'Brunch",
       "category": "food",
@@ -21102,6 +21505,31 @@
       "source": "Facebook (extension)"
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-the-comedy-bunker-side-splitters-2026-12-29-b093a1d4",
+      "title": "The Comedy Bunker (side splitters comedy)",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-29T20:00:00",
+      "end": "2026-12-29T21:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ab54d744c2085346e79f.png",
+      "page_url": "https://www.comedyket.be/evenement/the-comedy-bunker-side-splitters-comedy-38/",
+      "url": "https://www.comedyket.be/evenement/the-comedy-bunker-side-splitters-comedy-38/",
+      "summary": "Take cover from the chaos of the world. It’s time to retreat to the Comedy Bunker, your favorite midweek English comedy show in Brussels! Feeling lightheaded from the world’s toxicity? Take cover in the Comedy Bunker! Side Splitters Comedy Club has teamed up with Comedy Ket to bring you the Comedy B",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)",
+      "time_known": true,
+      "end_known": true,
+      "address": "204 rue Haute, 1000 Bruxelles"
+    },
+    {
       "id": "tm-Z698xZG2Z1kuwO-P6",
       "title": "Tribute to AC/DC by HIGH VOLTAGE (B)",
       "category": "concert",
@@ -21283,6 +21711,28 @@
       "price_max": 8.0
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-les-3x20minutes-du-ket-2026-12-30-e5d87b8b",
+      "title": "Les 3x20Minutes Du ket",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-30T19:30:00",
+      "end": "2026-12-30T20:45:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-16b6e11383987549e138.jpg",
+      "page_url": "https://www.comedyket.be/evenement/les-3x20minutes-du-ket-40/",
+      "url": "https://www.comedyket.be/evenement/les-3x20minutes-du-ket-40/",
+      "summary": "Tout est dans le titre : 3 humoristes, 20 minutes chacun·e pour vous tuer de rire ! Trois artistes de talent se succèdent sur scène pour te faire découvrir leurs univers, leurs styles et te faire passer un moment inoubliable. C’est le format idéal pour découvrir pleinement les humoristes et leur lai",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
       "id": "tm-Z698xZG2Z16eZIZZvw",
       "title": "Helmut Lotti Goes Classic",
       "category": "concert",
@@ -21303,6 +21753,28 @@
       "tickets": "https://www.ticketmaster.be/event/helmut-lotti-goes-classic-tickets/2028000072",
       "address": "Trichterheideweg, 3500 Hasselt",
       "time_known": true
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-humour-noir-le-plateau-stand-up--2026-12-30-111a7beb",
+      "title": "Humour Noir, Le Plateau Stand-Up Non Censuré",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-30T21:00:00",
+      "end": "2026-12-30T22:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0cbe3de9dc7fdd12989f.jpg",
+      "page_url": "https://www.comedyket.be/evenement/humour-noir-le-plateau-stand-up-non-censure-19/",
+      "url": "https://www.comedyket.be/evenement/humour-noir-le-plateau-stand-up-non-censure-19/",
+      "summary": "Âme sensible s’abstenir, le Comedy Ket a rassemblé les meilleurs humoristes qui pratiquent l’humour noir. Pour cette soirée, tout sera permis…alors si tu es adeptes d’un humour grinçant où les interdits sont permis, cette soirée est faite pour toi",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
     },
     {
       "id": "wp-le-king-s-comedy-club-bruxelles-sacha-ferra-en-rodage-2026-12-30-de8a350f",
@@ -21388,14 +21860,38 @@
       "price_from": 12.0,
       "free": false,
       "audience": [],
-      "tags": [
-        "soirée"
-      ],
+      "tags": [],
       "source": "Reflektor (Liège)",
       "end_known": true,
       "price_max": 18.0,
       "time_known": true,
       "tickets": "https://feverup.com/m/563650?srsltid=AY6E963ewOn0US3nIzRElyGhTsVDY0N4E-mynWRT6cEOl7J8g-H4s3kJ"
+    },
+    {
+      "id": "web-th-tre-de-li-ge-r-veillon-du-nouvel-an-2026-2026-12-31",
+      "title": "Réveillon du Nouvel An 2026",
+      "category": "theatre",
+      "venue": "Théâtre de Liège",
+      "city": "Liège",
+      "lat": 50.6407142,
+      "lon": 5.5748139,
+      "start": "2026-12-31T19:00:00",
+      "end": "2026-12-31T20:05:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-69e32aeb7c6f5671ed8a.jpg",
+      "page_url": "https://theatredeliege.be/evenement/celebrez-le-nouvel-an-avec-nous-2/",
+      "url": "https://shop.utick.net/?pos=THEATREDELIEGE&module=ACTIVITYSERIEDETAILS&s=2DDF9497-CF8C-87B5-6F13-51F297470649",
+      "summary": "Réveillon au Théâtre de Liège : spectacle All Ears de Cloud Gate Dance Theatre of Taiwan, avec accueil au champagne, et en option un dîner au BACI. Le Café des Arts prolonge la fête avec la Dancing Queer jusqu'à 5 h.",
+      "price_from": 35.0,
+      "free": false,
+      "audience": [],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Théâtre de Liège",
+      "end_known": true,
+      "price_max": 55.0,
+      "time_known": true,
+      "tickets": "https://shop.utick.net/?pos=THEATREDELIEGE&module=ACTIVITYSERIEDETAILS&s=2DDF9497-CF8C-87B5-6F13-51F297470649"
     },
     {
       "id": "web-fuse-bruxelles-fuse-presents-nye-w-len-faki-steffi-2026-12-31",
@@ -21559,6 +22055,32 @@
       "tags": [],
       "source": "Facebook (extension)",
       "time_known": true
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-plateau-de-fin-d-ann-e-2026-12-31-ffcf1cef",
+      "title": "Plateau de fin d’année",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-31T18:00:00",
+      "end": "2026-12-31T19:15:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b79dd7f45e57c1e7f3cf.png",
+      "page_url": "https://www.comedyket.be/evenement/plateau-de-fin-dannee/",
+      "url": "https://www.comedyket.be/evenement/plateau-de-fin-dannee/",
+      "summary": "",
+      "price_from": 12.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)",
+      "price_max": 12.0,
+      "time_known": true,
+      "end_known": true,
+      "address": "204 rue Haute, 1000 Bruxelles"
     },
     {
       "id": "fbx-1500368871936958",
@@ -22722,9 +23244,9 @@
       "address": "Place d'Horrues 8, 7060 Soignies"
     },
     {
-      "id": "web-grand-curtius-li-ge-cr-amus-e-fabrique-ton-violon-fantastique-2027-01-03",
-      "title": "Créamusée : fabrique ton violon fantastique",
-      "category": "family",
+      "id": "web-grand-curtius-li-ge-creamus-e-fabrique-ton-violon-fantastique-2027-01-03",
+      "title": "Creamusée : fabrique ton violon fantastique",
+      "category": "workshop",
       "venue": "Grand Curtius",
       "city": "Liège",
       "lat": 50.6471353,
@@ -22734,14 +23256,15 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a1353719b0b3b42aacf5.jpg",
       "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
       "url": "https://www.grandcurtius.be/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
-      "summary": "Les enfants de 6 à 12 ans, accompagnés, fabriquent un violon imaginaire avec carton, papier et matériaux de récupération, inspiré de l'exposition « Quand Paganini rencontre Ysaÿe ». Atelier gratuit le premier dimanche du mois, jour de gratuité des musées.",
+      "summary": "Les enfants de 6 à 12 ans, accompagnés, fabriquent à partir de carton, papier et matériaux de récupération un violon imaginaire inspiré de l'exposition « Quand Paganini rencontre Ysaÿe ». L'atelier est gratuit, comme les musées de Liège le premier dimanche du mois.",
       "price_from": null,
       "free": true,
       "audience": [
         "family"
       ],
       "tags": [
-        "créatif"
+        "créatif",
+        "découverte"
       ],
       "source": "Grand Curtius (Liège)",
       "end_known": true,
@@ -23160,9 +23683,7 @@
       "summary": "Projection de La Petite Boutique des horreurs en version française : un fleuriste découvre une plante qui réclame du sang, en chantant. Le Pirate Movie Club est une séance conviviale où l'on commente et réagit en direct, présentée par Caroline Poisson.",
       "price_from": 7.0,
       "free": false,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "price_max": 7.0,
@@ -23352,8 +23873,8 @@
       "address": "489, Chaussée de Boondael, Ixelles"
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-gabin-2027-01-07",
-      "title": "Gabin",
+      "id": "web-les-grignoux-cin-ma-li-ge-gabin-premi-re-2027-01-07",
+      "title": "Gabin (première)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -23364,7 +23885,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8862dddaff2cadf7210c.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3241/gabin",
       "url": "https://www.grignoux.be/fr/evenement/3241/gabin",
-      "summary": "Documentaire intime qui suit Gabin de ses 8 à ses 18 ans, petit dernier d'une famille de bouchers du nord de la France, tiraillé entre la reprise familiale et ses rêves. Première suivie d'une rencontre sur la relève agricole avec Astrid Ayral (FUGEA) et l'éleveur Vincent Delobel.",
+      "summary": "Documentaire qui suit Gabin, dernier enfant d'une famille de bouchers, de ses 8 à ses 18 ans, entre héritage familial et envies d'ailleurs. La projection est suivie d'une rencontre sur la relève agricole avec Astrid Ayral (FUGEA) et Vincent Delobel, éleveur caprin.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -25621,8 +26142,8 @@
       "price_max": 60.0
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-werwulf-la-b-te-maudite-2027-01-14",
-      "title": "Werwulf : La Bête maudite",
+      "id": "web-les-grignoux-cin-ma-li-ge-werwulf-la-b-te-maudite-l-trange-s-ance-2027-01-14",
+      "title": "Werwulf : La Bête maudite (L'Étrange Séance)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -25633,12 +26154,10 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d42547d65f80d2c3f0dc.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3245/werwulf-la-bete-maudite",
       "url": "https://www.grignoux.be/fr/evenement/3245/werwulf-la-bete-maudite",
-      "summary": "Dans l'Angleterre du XIIIe siècle, une bête maudite hante la ville tandis que les troupeaux sont écorchés. Film de Robert Eggers projeté dans le cadre de l'Étrange Séance au cinéma Sauvenière, avec présentation et échange en salle.",
+      "summary": "Projection du film d'horreur gothique « Werwulf : La Bête maudite » de Robert Eggers, situé dans l'Angleterre du XIIIe siècle, où une bête damnée hante la ville. La séance s'inscrit dans le cycle « L'Étrange Séance » des Grignoux au cinéma Sauvenière, avec une présentation avant le film et un échang",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "time_known": true
@@ -27451,6 +27970,31 @@
       "time_known": true
     },
     {
+      "id": "wp-t-uilekot-herzele-bluesy-jams-muzikaal-vrij-podium-2027-01-17-1ee87af6",
+      "title": "Bluesy Jams ~ muzikaal vrij podium",
+      "category": "concert",
+      "venue": "’t Uilekot vzw",
+      "city": "Herzele",
+      "lat": 50.8699917,
+      "lon": 3.8988564,
+      "start": "2027-01-17T16:00:00",
+      "end": "2027-01-17T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-babcbfd55dede495cf6b.jpg",
+      "page_url": "https://uilekot.org/event/bluesy-jams-muzikaal-vrij-podium-46/",
+      "url": "https://uilekot.org/event/bluesy-jams-muzikaal-vrij-podium-46/",
+      "summary": "Elke 3de zondag van de maand is er ‘Bluesy Jams’, muzikaal vrij podium, in ’t Uilekot. De eerstvolgende data zijn zondag 17.01.’27 en 21.02.2027, van 16u – 20u. Dit evenement staat open voor muzikanten én publiek. Je kan jou samen met anderen oefenen in het spelen van pop, blues-, folk- en rockmuzie",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Muziek"
+      ],
+      "source": "'t Uilekot (Herzele)",
+      "time_known": true,
+      "end_known": true,
+      "address": "Groenlaan 41, 9550 Herzele"
+    },
+    {
       "id": "fbx-1893700891326659",
       "title": "Jérôme de Warzée - Va au diable",
       "category": "theatre",
@@ -27781,8 +28325,8 @@
       "time_known": true
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-for-t-ivre-2027-01-20",
-      "title": "Forêt ivre",
+      "id": "web-les-grignoux-cin-ma-li-ge-for-t-ivre-premi-re-2027-01-20",
+      "title": "Forêt ivre (première)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -27793,7 +28337,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ec0192b7762b0abc8444.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3244/foret-ivre",
       "url": "https://www.grignoux.be/fr/evenement/3244/foret-ivre",
-      "summary": "Dans les Alpes du Nord, trois femmes solitaires, Anne, Hélène et Suzanne, se relaient pour garder un refuge au fil des saisons. Réalisé par Manon Coubia, ce film poétique est présenté en première en sa présence.",
+      "summary": "Dans les Alpes du Nord, trois femmes solitaires se relaient pour garder un refuge au fil des saisons, entre randonneurs de passage et silences. Le film fait de la montagne, de son mystère et de ses lois propres le cadre d'un récit poétique.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -29180,6 +29724,34 @@
       "time_known": true,
       "end_known": true,
       "tickets": "https://www.svenderiddercompany.be/"
+    },
+    {
+      "id": "wp-t-uilekot-herzele-nieuwjaarsreceptie-met-atout-caro-2027-01-23-2d98be7a",
+      "title": "Nieuwjaarsreceptie met ‘Atout Caro’",
+      "category": "concert",
+      "venue": "’t Uilekot vzw",
+      "city": "Herzele",
+      "lat": 50.8699917,
+      "lon": 3.8988564,
+      "start": "2027-01-23T19:00:00",
+      "end": "2027-01-23T23:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-4a6bb5e61e1597436978.jpg",
+      "page_url": "https://uilekot.org/event/nieuwjaarsreceptie-met-atout-caro/",
+      "url": "https://uilekot.org/event/nieuwjaarsreceptie-met-atout-caro/",
+      "summary": "Op zaterdag 23 januari 2027 organiseert ’t Uilekot samen met Climaxi vzw , Eco & Fair cv en Wereldwinkel Herzele-Erpe-Mere vanaf 19u haar jaarlijkse nieuwjaarsreceptie. We gaan van start met een drankje en knabbel, hebben het over het voorbije jaar en blikken alvast even vooruit. Wil je lid worden v",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Café",
+        "Concert",
+        "Eco & Fair",
+        "Vzw"
+      ],
+      "source": "'t Uilekot (Herzele)",
+      "time_known": true,
+      "end_known": true,
+      "address": "Groenlaan 41, 9550 Herzele"
     },
     {
       "id": "fbx-1058087630256887",
@@ -31405,7 +31977,7 @@
     },
     {
       "id": "web-grand-curtius-li-ge-concert-paganini-inspiration-2027-01-30",
-      "title": "Concert Paganini, inspiration",
+      "title": "Concert Paganini inspiration",
       "category": "concert",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -31416,7 +31988,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ff624ac16097b4430570.jpg",
       "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/concert-paganini-inspiration",
       "url": "https://www.grandcurtius.be/fr/actualites/agenda/concert-paganini-inspiration",
-      "summary": "Concert de flûte et guitare (Amélie Debecq, Magali Rischette) avec le compositeur Andrea Talmelli : des œuvres inédites dédiées à Paganini ou inspirées de son univers. Il s'inscrit dans l'exposition « Quand Paganini rencontre Ysaÿe » au Grand Curtius.",
+      "summary": "Amélie Debecq (flûte) et Magali Rischette (guitare) interprètent des œuvres inédites dédiées à Paganini ou inspirées par son univers, en présence du compositeur Andrea Talmelli. Le concert accompagne l'exposition « Quand Paganini rencontre Ysaÿe » du Grand Curtius.",
       "price_from": 15.0,
       "free": false,
       "audience": [],
@@ -31816,8 +32388,8 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-un-d-tour-par-diane-2027-02-02",
-      "title": "Un détour par Diane",
+      "id": "web-les-grignoux-cin-ma-li-ge-un-d-tour-par-diane-avant-premi-re-2027-02-02",
+      "title": "Un détour par Diane (avant-première)",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -31828,7 +32400,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-28e0473f7578ee41d079.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3243/un-detour-par-diane",
       "url": "https://www.grignoux.be/fr/evenement/3243/un-detour-par-diane",
-      "summary": "Avant-première en présence de l'équipe du film « Un détour par Diane », troisième long métrage d'Ann Sirot et Raphaël Balboni. Le film suit Diane, qui veut venger sa mère victime d'un viol, dans une comédie douce-dingue sur la relation mère-fille et le consentement.",
+      "summary": "Avant-première du film « Un détour par Diane » d'Ann Sirot et Raphaël Balboni, en présence de l'équipe du film. Le film suit une relation mère-fille contrastée, une vengeance contrariée et la question du consentement à l'ère post-#MeToo, avec un ton comique et fantasque.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -31982,9 +32554,7 @@
       "summary": "Le Pirate Movie Club projette « La Revanche d'une blonde » en version française, présenté par Caroline Poisson. Le public est invité à commenter, applaudir les répliques cultes et réagir pendant la séance, avec un bar proposant boissons et snacks dès 19h.",
       "price_from": 7.0,
       "free": false,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "price_max": 7.0,
@@ -36385,6 +36955,32 @@
       "tickets": "https://www.ticketmaster.be/event/la-traviata-tickets/1226154362",
       "address": "Graaf van Vlaanderenplein 5, 9000 Ghent",
       "time_known": true
+    },
+    {
+      "id": "wp-t-uilekot-herzele-bluesy-jams-muzikaal-vrij-podium-2027-02-21-f352dc64",
+      "title": "Bluesy Jams ~muzikaal vrij podium",
+      "category": "concert",
+      "venue": "’t Uilekot vzw",
+      "city": "Herzele",
+      "lat": 50.8699917,
+      "lon": 3.8988564,
+      "start": "2027-02-21T16:00:00",
+      "end": "2027-02-21T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-babcbfd55dede495cf6b.jpg",
+      "page_url": "https://uilekot.org/event/bluesy-jams-muzikaal-vrij-podium-47/",
+      "url": "https://uilekot.org/event/bluesy-jams-muzikaal-vrij-podium-47/",
+      "summary": "Elke 3de zondag van de maand is er ‘Bluesy Jams’, muzikaal vrij podium, in ’t Uilekot. De eerstvolgende data zijn zondag 21.02.2027 en 21.03.2027, van 16u – 20u. Dit evenement staat open voor muzikanten én publiek. Je kan jou samen met anderen oefenen in het spelen van pop, blues-, folk- en rockmuzi",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Café",
+        "Muziek"
+      ],
+      "source": "'t Uilekot (Herzele)",
+      "time_known": true,
+      "end_known": true,
+      "address": "Groenlaan 41, 9550 Herzele"
     },
     {
       "id": "web-le-forum-li-ge-un-ch-teau-de-cartes-2027-02-21",
@@ -41938,6 +42534,33 @@
       "tickets": "https://www.ticketmaster.be/event/cali-tickets/693849750",
       "address": "Place Van Zeeland 31, 7060 Soignies",
       "time_known": true
+    },
+    {
+      "id": "wp-t-uilekot-herzele-remko-van-damme-robert-johnson-de-ziel-2027-03-27-297b8b93",
+      "title": "Remko Van Damme ~ Robert Johnson, de ziel van de Deltablues",
+      "category": "concert",
+      "venue": "’t Uilekot vzw",
+      "city": "Herzele",
+      "lat": 50.8699917,
+      "lon": 3.8988564,
+      "start": "2027-03-27T20:30:00",
+      "end": "2027-03-27T22:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ebd9383f38651369bf6f.jpg",
+      "page_url": "https://uilekot.org/event/remko-van-damme-robert-johnson-de-ziel-van-de-deltablues/",
+      "url": "https://uilekot.org/event/remko-van-damme-robert-johnson-de-ziel-van-de-deltablues/",
+      "summary": "Op zaterdag 27 maart is Remko Van Damme om 20u30 te gast in ’t Uilekot. Naast auteur is hij ook bluesmuzikant, die als one-man band al sinds 2018 speelt onder de naam Black Label , geïnspireerd door de Delta Blues. Op deze avond zorgt hij voor een muzikale boekvoorstelling, waarbij hij een ode breng",
+      "price_from": 10.0,
+      "free": false,
+      "audience": [],
+      "tags": [
+        "Concert",
+        "Lezing"
+      ],
+      "source": "'t Uilekot (Herzele)",
+      "time_known": true,
+      "end_known": true,
+      "address": "Groenlaan 41, 9550 Herzele",
+      "price_max": 10.0
     },
     {
       "id": "web-le-forum-li-ge-moi-et-mon-dino-2027-03-28",
@@ -48783,13 +49406,14 @@
       "end": "2027-09-24T10:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-92097dccaccef566aa88.jpg",
       "page_url": "https://reflektor.be/concert/the-mission/",
-      "url": "https://reflektor.be/concert/the-mission/",
+      "url": "https://shop.paylogic.com/4709e400677e4260946cccdb69f4c7cc/",
       "summary": "Concert du groupe de rock britannique The Mission, formé en 1985 et auteur de titres comme « Wasteland » et « Tower of Strength ». Reformé en 2011, le groupe a vendu plus de cinq millions d’albums dans le monde.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Reflektor (Liège)"
+      "source": "Reflektor (Liège)",
+      "tickets": "https://shop.paylogic.com/4709e400677e4260946cccdb69f4c7cc/"
     },
     {
       "id": "fbx-1145474655076098",

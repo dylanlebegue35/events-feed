@@ -1,12 +1,12 @@
 {
-  "genere": "2026-12-13T19:41:23",
+  "genere": "2026-12-13T22:27:21",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
       "page_caracteres": 14880,
-      "ia_a_trouve": 34,
-      "gardes": 34,
+      "ia_a_trouve": 33,
+      "gardes": 33,
       "ecartes": 0,
       "morceaux": 3,
       "reponses_coupees": 0,
@@ -102,17 +102,17 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 11940,
+      "page_caracteres": 12454,
       "ia_a_trouve": 10,
-      "gardes": 7,
-      "ecartes": 3,
+      "gardes": 6,
+      "ecartes": 4,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -127,13 +127,13 @@
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 74,
-      "ia_a_trouve": 0,
-      "gardes": 0,
+      "page_caracteres": 6266,
+      "ia_a_trouve": 3,
+      "gardes": 3,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Opéra Royal de Wallonie",
@@ -160,8 +160,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -171,8 +169,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -187,7 +183,7 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 7094,
+      "page_caracteres": 7213,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
@@ -240,8 +236,10 @@
     },
     {
       "source": "Le Comedy Ket (Bruxelles)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "recus": 50,
+      "gardes": 21,
+      "mal_formes": 0
     },
     {
       "source": "Le King's Comedy Club (Bruxelles)",
@@ -266,8 +264,10 @@
     },
     {
       "source": "'t Uilekot (Herzele)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "recus": 5,
+      "gardes": 5,
+      "mal_formes": 0
     },
     {
       "source": "Propositions de l'app",
@@ -284,7 +284,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 48
+      "fusionnes": 47
     },
     {
       "source": "Fiches Facebook",
@@ -301,8 +301,8 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 6,
-      "pages_lues_par_ia": 25
+      "pages_lues": 3,
+      "pages_lues_par_ia": 2
     },
     {
       "source": "Images refusées à la relecture",
@@ -317,29 +317,29 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Bruges, Bruxelles, Louvain-la-Neuve, Verviers, Huy"
+      "erreur": "villes gardées du passage précédent : Louvain, Namur, Charleroi, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 3,
+      "jamais_cherches": 59,
       "a_rechercher": 0,
-      "cherches": 3,
-      "trouvees": 3,
-      "appels_gratuits": 9,
+      "cherches": 59,
+      "trouvees": 45,
+      "appels_gratuits": 157,
       "restent": 0
     },
     {
       "source": "Google : notes des restos et bars",
-      "ok": false,
-      "erreur": "plafond du mois atteint (2000 lectures) : reprise le mois prochain",
-      "lues": 0,
-      "lectures_du_mois": 2000,
-      "plafond": 2000,
-      "notes_publiees": 9714,
-      "retires": 161,
+      "ok": true,
+      "erreur": null,
+      "lues": 113,
+      "lectures_du_mois": 2113,
+      "plafond": 4300,
+      "notes_publiees": 7291,
+      "retires": 226,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -357,14 +357,20 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1601
+      "a_lire": 3351
+    },
+    {
+      "source": "Friteries et fast-food",
+      "ok": true,
+      "publies": 123,
+      "en_attente_de_note": 3788
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 49,
-      "cartes": 3163,
-      "reservations": 340
+      "sites_lus": 77,
+      "cartes": 2239,
+      "reservations": 237
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
@@ -375,31 +381,29 @@
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "fixees_a_la_main": 2,
-      "gardees": 11903,
-      "nouvelles": 3,
-      "changent_de_lieu": 1,
-      "exemples_changent_de_lieu": [
-        "felicita-namur"
-      ]
+      "gardees": 11894,
+      "nouvelles": 297,
+      "changent_de_lieu": 0,
+      "exemples_changent_de_lieu": []
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 8704,
-      "fichiers_ecrits": 3,
+      "references": 8748,
+      "fichiers_ecrits": 43,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2245,
-      "total": 2296,
-      "copiees_dans_posters": 11,
+      "avec_photo": 2271,
+      "total": 2322,
+      "copiees_dans_posters": 3,
       "grandes_versions": 71,
       "photos_du_lieu": 48,
       "copies_effacees": 0,
-      "pages_relues": 1,
-      "secondes": 4
+      "pages_relues": 0,
+      "secondes": 2
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -410,15 +414,15 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1178,
-      "proposables_avec_photo": 880,
+      "proposables": 1186,
+      "proposables_avec_photo": 882,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 1945340
     }
   ],
-  "avec_image": 2245,
-  "total": 2296,
+  "avec_image": 2271,
+  "total": 2322,
   "photos": {
     "sans_photo": 51,
     "raisons": {
@@ -837,28 +841,28 @@
     ]
   },
   "fiches": {
-    "total": 2296,
-    "photo": 2245,
-    "debut": 2022,
-    "fin": 750,
-    "prix": 432,
-    "reservation": 1120,
-    "adresse": 2214
+    "total": 2322,
+    "photo": 2271,
+    "debut": 2048,
+    "fin": 775,
+    "prix": 458,
+    "reservation": 1146,
+    "adresse": 2226
   },
-  "minutes": 13.4,
+  "minutes": 13.1,
   "durees": {
-    "Spa-Francorchamps": 9,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 170,
-    "Agendas WordPress": 13,
+    "Pages web (IA)": 145,
+    "Agendas WordPress": 17,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
+    "Ticketmaster": 26,
     "Doublons": 0,
-    "Pages des billetteries": 119,
-    "Lieux": 459,
-    "Photos des événements": 4,
+    "Pages des billetteries": 20,
+    "Lieux": 568,
+    "Photos des événements": 2,
     "Photos des hôtels": 0
   }
 }
