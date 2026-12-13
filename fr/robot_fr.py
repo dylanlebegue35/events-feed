@@ -17,6 +17,7 @@ moins) ; sinon la vraie photo de son lieu (même nom, moins de 300 m, dans les l
 Usage : python3 fr/robot_fr.py            (toutes les villes)
         python3 fr/robot_fr.py lille paris (seulement ces villes ; les autres gardent leur fichier)
 """
+import csv
 import hashlib, html, json, os, re, subprocess, sys, tempfile, time, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
@@ -73,7 +74,7 @@ def plat(s):
 
 def texte(s, n=600):
     """Texte propre (sans HTML, sans caractères invisibles), coupé à n caractères au mot près."""
-    s = html.unescape(re.sub(r"<[^>]+>", " ", str(s or "")))
+    s = html.unescape(re.sub(r"<[^<>]+>", " ", str(s or "")))
     s = "".join(" " if unicodedata.category(c) in ("Cc", "Zl", "Zp") else "" if unicodedata.category(c) == "Cf" else c for c in s)
     s = re.sub(r"\s+", " ", s).strip()
     if len(s) > n:
@@ -626,6 +627,18 @@ def que_faire_a_paris(maintenant, horizon):
 # (Toulon 13 événements, Sète 1). Les marchés hebdomadaires, messes et démarches restent écartés (pas_une_sortie).
 DT_URL = "https://data.cquest.org/datatourisme/evenements.json.gz"
 DT_FICHIER = Path(tempfile.gettempdir()) / "vivyo_datatourisme_evenements.json.gz"
+# 13/12 : data.cquest.org ne répond plus depuis le 11/12. Repli : le fichier officiel « fêtes et manifestations » d'ADN
+# Tourisme sur data.gouv.fr (CSV, Licence Ouverte 2.0, refait chaque nuit, sans compte). Il n'a ni photo, ni prix, ni
+# heure : une fiche déjà publiée garde les siens (même identifiant), les nouvelles prennent la photo du lieu.
+DT_CSV_URL = "https://www.data.gouv.fr/api/1/datasets/r/2c6023f2-ffce-4c1a-9728-bdc020e463b5"
+DT_CSV = Path(tempfile.gettempdir()) / "vivyo_datatourisme_fetes.csv"
+DT_CSV_MIN_LIGNES = 30_000     # 109 000 le 13/12 : un fichier tronqué ou changé ne remplace pas le passage précédent
+DT_CSV_MAX_FICHES = 100_000    # 26 000 le 13/12 : au-delà, le fichier est piégé ou a changé de forme
+DT_CSV_RETROUVES = (500, 0.7)  # à partir de 500 fiches à venir déjà publiées, au moins 70 % doivent être dans le fichier
+DT_AGE_MAX = 5 * 86400         # fichier complet plus vieux que ça (serveur figé) : le fichier officiel à la place
+DT_COLONNES = {"Nom_du_POI", "Categories_de_POI", "Latitude", "Longitude", "Adresse_postale", "Code_postal_et_commune",
+               "Periodes_regroupees", "Contacts_du_POI", "Description", "URI_ID_du_POI"}
+RUE = r"(rue|avenue|av\.|bd|boulevard|place|chemin|route|quai|all[ée]es?|impasse|cours|esplanade|parvis|lieu[- ]dit)\b"
 # photos de banques d'images (règle de Dylan : jamais de photo « stock »). Canva n'en fait pas partie : c'est souvent
 # l'outil qui a servi à faire la vraie affiche ; ces visuels-là se jugent sur planche.
 BANQUE_IMAGES = re.compile(r"pixabay|unsplash|freepi[ck]|shutterstock|ado[bn]e ?stock|istock|getty|pexels|123rf|"
@@ -843,12 +856,40 @@ def _dt_tarif(offres):
     return None, (True if "kb:Free" in tout or 0 in bas else None)
 
 
-def datatourisme(vs, maintenant, horizon):
-    r = subprocess.run(["curl", "-sfL", "--proto", "=https", "--proto-redir", "=https", "--max-redirs", "3", "--max-time", "300",
-                        "--max-filesize", "300000000",
-                        "-A", UA, "-o", str(DT_FICHIER), "--", DT_URL], capture_output=True)
-    if r.returncode != 0 or not DT_FICHIER.exists() or DT_FICHIER.stat().st_size < 10_000_000:
+def _dt_ecarte(titre, types):
+    """Pas une sortie : démarche, messe, ou marché ordinaire (type « Market » des offices : « Marché à Beynat », « Marché
+    Uzerchois ») ; les marchés de Noël, de créateurs, nocturnes, gourmands ou de producteurs de pays en restent une."""
+    marche_ordinaire = re.search(r"(^|[\s:#])Market\b", types) and not re.search(
+        r"no[ëe]l|cr[ée]ateur|artisan|nocturne|gourmand|producteurs de pays|truffe|foie gras|gras\b|f[êe]te|festi|brocante|puces", titre, re.I)
+    return bool(pas_une_sortie(titre) or marche_ordinaire
+                or re.search(r"\bmarch[ée] (hebdomadaire|alimentaire|de produits|du (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche))", titre, re.I))
+
+
+def _dt_site(site, *noms):
+    """Seulement le site de l'événement ou du lieu, d'un office de tourisme ou d'une collectivité."""
+    if site and not any(be.own_site(nom, site) for nom in noms if nom) and not re.match(
+            r"https://([a-z0-9-]+\.)*([a-z0-9-]*(tourisme|tourism|mairie|ville|metropole|agglo)[a-z0-9-]*\.fr|[a-z0-9-]+\.gouv\.fr)/", site, re.I):
+        return None                  # un lien vers n'importe quel autre site n'est pas publié
+    return site
+
+
+def _dt_telecharger(url, fichier):
+    r = subprocess.run(["curl", "-sfLR", "--proto", "=https", "--proto-redir", "=https", "--max-redirs", "5",
+                        "--connect-timeout", "20", "--max-time", "300", "--max-filesize", "300000000",
+                        "-A", UA, "-o", str(fichier), "--", url], capture_output=True)
+    if r.returncode != 0 or not fichier.exists() or fichier.stat().st_size < 10_000_000:
         raise RuntimeError(f"téléchargement impossible (curl {r.returncode})")
+
+
+def datatourisme(vs, maintenant, horizon):
+    """Le fichier complet (photos, heures, prix) ; s'il ne répond pas ou n'est plus refait, le fichier officiel."""
+    try:
+        _dt_telecharger(DT_URL, DT_FICHIER)
+        if time.time() - DT_FICHIER.stat().st_mtime > DT_AGE_MAX:
+            raise RuntimeError("fichier complet plus refait depuis plus de 5 jours")
+    except RuntimeError as ex:
+        note("DATAtourisme : fichier officiel de data.gouv.fr à la place", raison=str(ex)[:80])
+        return datatourisme_officiel(vs, maintenant, horizon)
     out, ecartes, sans_image = [], 0, 0
     noeuds, plein = _dt_noeuds(DT_FICHIER)
     lus, sans_point, coupes = 0, 0, 0
@@ -891,11 +932,7 @@ def datatourisme(vs, maintenant, horizon):
             continue
         types = " ".join(str(t) for t in _liste(o.get("@type")))
         desc = texte(_fr(o.get("rdfs:comment")) or _fr(_trouve(o.get("owl:topObjectProperty"), "dc:description")), 500)
-        # marché ordinaire (type « Market » des offices de tourisme : « Marché à Beynat », « Marché Uzerchois ») : pas une sortie ;
-        # les marchés de Noël, de créateurs, nocturnes, gourmands ou de producteurs de pays en restent une (relecture du 1/12)
-        marche_ordinaire = re.search(r"(^|[\s:#])Market\b", types) and not re.search(
-            r"no[ëe]l|cr[ée]ateur|artisan|nocturne|gourmand|producteurs de pays|truffe|foie gras|gras\b|f[êe]te|festi|brocante|puces", titre, re.I)
-        if pas_une_sortie(titre) or marche_ordinaire or re.search(r"\bmarch[ée] (hebdomadaire|alimentaire|de produits|du (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche))", titre, re.I):
+        if _dt_ecarte(titre, types):
             ecartes += 1
             continue
         images = []
@@ -920,9 +957,7 @@ def datatourisme(vs, maintenant, horizon):
         commune = re.sub(r"\s+\d+(er|e|ème)? Arrondissement$", "", commune or ville["nom"], flags=re.I)
         lieu = next((r_ for r_ in rues if r_ and not re.match(r"^\d|^(rue|avenue|bd|boulevard|place|chemin|route|quai|allée|impasse)\b", r_, re.I)), None)
         site = next((str(h) for h in _trouve(o.get("hasContact"), "foaf:homepage") if str(h).startswith("https://")), None)
-        if site and not any(be.own_site(nom, site) for nom in (titre, lieu, commune) if nom) and not re.match(
-                r"https://([a-z0-9-]+\.)*([a-z0-9-]*(tourisme|tourism|mairie|ville|metropole|agglo)[a-z0-9-]*\.fr|[a-z0-9-]+\.gouv\.fr)/", site, re.I):
-            site = None              # un lien vers n'importe quel autre site n'est pas publié
+        site = _dt_site(site, titre, lieu, commune)
         prix, gratuit = _dt_tarif(o.get("schema:offers"))
         debut, fin, dates = q
         if not heure and not dates:
@@ -941,6 +976,146 @@ def datatourisme(vs, maintenant, horizon):
     if plein or coupes or (lus > 1000 and sans_point > lus // 5):
         note("Offices de tourisme : forme du fichier à regarder", fiches=lus, sans_point_gps=sans_point,
              references_pas_toutes_lues=coupes, memoire_des_references_pleine=plein)
+    return out, ecartes, sans_image
+
+
+def _dt_deja_publies():
+    """Les fiches DATAtourisme du passage précédent, par identifiant (villes et départements) : ce que le fichier officiel
+    n'a pas (affiche, heure, prix) vient d'elles."""
+    deja = {}
+    for f in sorted([*FR.glob("villes/*/events.json"), *FR.glob("departements/*/events.json")]):
+        d = lire_json(f, {})
+        for e in (d.get("events", []) if isinstance(d, dict) else []):
+            if not (isinstance(e, dict) and str(e.get("source", "")).startswith("DATAtourisme") and isinstance(e.get("id"), str)):
+                continue
+            if f.parent.parent.name == "departements":
+                e["_dep"] = f.parent.name
+            vieux = deja.get(e["id"])
+            if vieux is None or (e.get("image") and not e.get("image_lieu") and (not vieux.get("image") or vieux.get("image_lieu"))):
+                deja[e["id"]] = e    # la copie qui a sa propre affiche d'abord
+    return deja
+
+
+def _dt_salle(adresse):
+    """Le nom de lieu en tête de l'adresse (« Château de la Péraudière 1 impasse… »), jamais une rue."""
+    a = texte(adresse, 200)
+    if re.match(r"\d|" + RUE, a, re.I):
+        return None
+    a = re.split(r"\s+(?=\d|" + RUE + ")", a, maxsplit=1, flags=re.I)[0].strip(" ,;-")
+    return a if 3 <= len(a) <= 80 else None
+
+
+def datatourisme_officiel(vs, maintenant, horizon):
+    _dt_telecharger(DT_CSV_URL, DT_CSV)
+    deja = _dt_deja_publies()
+    csv.field_size_limit(1_000_000)
+    out, ecartes, sans_image, lignes = [], 0, 0, 0
+    vus, couvert = set(), set()     # fiches en double dans le fichier (45 000 lignes le 13/12) ; zones qu'il couvre
+    with open(DT_CSV, encoding="utf-8-sig", newline="", errors="replace") as f:
+        lecteur = csv.DictReader(f)
+        if not DT_COLONNES <= set(lecteur.fieldnames or []):
+            raise RuntimeError("format du fichier officiel changé")
+        for x in lecteur:
+            lignes += 1
+            if lignes % 2000 == 0 and ecoule(FIN_SOURCES + 5 * 60):
+                raise RuntimeError("temps écoulé en lisant DATAtourisme")
+            try:
+                lat, lon = float(x["Latitude"]), float(x["Longitude"])
+            except Exception:
+                continue
+            if not (41 <= lat <= 51.2 and -5.5 <= lon <= 9.7):     # « inf » arrêtait tout le repli
+                continue
+            ville = ville_la_plus_proche(lat, lon, vs)
+            if not ville:
+                continue
+            couvert.add((round(lat * 10), round(lon * 10)))
+            titre = texte(str(x["Nom_du_POI"] or "")[:1000], 200)
+            ident = str(x["URI_ID_du_POI"] or "").rsplit("/", 1)[-1]
+            if not titre or ident in vus or not re.fullmatch(r"[0-9a-f-]{36}", ident):
+                continue
+            vus.add(ident)
+            seances = []
+            for periode in str(x["Periodes_regroupees"] or "")[:6000].split("|")[:200]:
+                a, _, b = periode.partition("<->")
+                try:
+                    d = datetime.fromisoformat(a.strip()[:10] + "T10:00:00")
+                    fin_ = datetime.fromisoformat((b.strip() or a.strip())[:10] + "T23:00:00")
+                except Exception:
+                    continue
+                if (fin_ - d).days <= 45:          # comme le fichier complet : une « période » de 6 mois n'est pas un événement
+                    seances.append((d, max(fin_, d)))
+            q = choisir_seances(seances, maintenant, horizon)
+            if not q:
+                continue
+            types = str(x["Categories_de_POI"] or "").replace("|", " ")[:2000]
+            if _dt_ecarte(titre, types):
+                ecartes += 1
+                continue
+            desc = texte(str(x["Description"] or "")[:5000], 500)
+            cp, _, commune = str(x["Code_postal_et_commune"] or "").partition("#")
+            commune = re.sub(r"\s+\d+(er|e|ème)? Arrondissement$", "", texte(commune[:200], 60) or ville["nom"], flags=re.I)
+            vieux = deja.get("dt-" + ident) or {}
+            lieu = vieux.get("venue") or _dt_salle(str(x["Adresse_postale"] or "")[:1000])
+            site = vieux.get("url") or _dt_site(next(iter(re.findall(r"https://[^|#\s\"<>]{4,300}", str(x["Contacts_du_POI"] or "")[:3000])), None),
+                                                titre, lieu, commune)
+            debut, fin, dates = q
+            heure_sure = False
+            if str(vieux.get("start", ""))[:10] == debut.date().isoformat() and not str(vieux.get("hours") or "").startswith("Heure non"):
+                try:
+                    a, b = datetime.fromisoformat(vieux["start"]), datetime.fromisoformat(vieux["end"])
+                    if b.date() == fin.date():
+                        debut, fin, dates, heure_sure = a, b, vieux.get("hours"), True
+                except Exception:
+                    pass
+            if not heure_sure and not dates:
+                dates = "Heure non précisée (voir l'office de tourisme)"
+            affiche = vieux.get("image") if not vieux.get("image_lieu") else None
+            if not affiche:
+                sans_image += 1
+            cat = vieux.get("category") or next((c for t, c in DT_TYPES if re.search(r"(^|[\s:#])" + t + r"\b", types)), None) \
+                or categorie(titre, (), desc)
+            out.append({
+                "id": "dt-" + ident, "title": titre, "category": cat, "venue": lieu or commune, "city": commune,
+                "lat": lat, "lon": lon, "start": debut.isoformat(), "end": fin.isoformat(),
+                "_images": [affiche] if affiche else [], "image": None,
+                "image_credit": vieux.get("image_credit") if affiche else None,
+                "url": site, "page_url": None, "summary": desc or (f"{titre} à {commune}." if commune else titre),
+                "price_from": vieux.get("price_from"), "free": vieux.get("free"), "hours": dates, "audience": [], "tags": [],
+                "source": "DATAtourisme (offices de tourisme)",
+                "_dep": code_departement(None, cp.strip()[:10] or None),
+            })
+            if len(out) > DT_CSV_MAX_FICHES:
+                raise RuntimeError("fichier officiel anormalement gros")
+    if lignes < DT_CSV_MIN_LIGNES:
+        raise RuntimeError(f"fichier officiel trop court ({lignes} lignes)")
+    # une zone absente du fichier officiel (la Manche entière le 13/12) ne perd pas ce qu'on avait : les fiches du passage
+    # précédent encore à venir restent là où le fichier n'a rien à 10-20 km à la ronde
+    attendues = []
+    for ident, e in deja.items():
+        try:
+            c = (round(float(e["lat"]) * 10), round(float(e["lon"]) * 10))
+        except Exception:
+            continue
+        if str(e.get("end", "")) >= maintenant.isoformat() and c in couvert:
+            attendues.append(ident[3:] in vus)
+    if len(attendues) >= DT_CSV_RETROUVES[0] and sum(attendues) < DT_CSV_RETROUVES[1] * len(attendues):
+        raise RuntimeError(f"fichier officiel incomplet ({sum(attendues)} fiches sur {len(attendues)} retrouvées)")
+    gardes = 0
+    for ident, e in deja.items():
+        try:
+            c = (round(float(e["lat"]) * 10), round(float(e["lon"]) * 10))
+        except Exception:
+            continue
+        if ident[3:] in vus or str(e.get("end", "")) < maintenant.isoformat() \
+                or any((c[0] + a, c[1] + b) in couvert for a in (-1, 0, 1) for b in (-1, 0, 1)):
+            continue
+        affiche = e.get("image") if not e.get("image_lieu") else None
+        g = {k: v for k, v in e.items() if k != "image_lieu"}
+        g.update(_images=[affiche] if affiche else [], image=None, image_credit=e.get("image_credit") if affiche else None)
+        out.append(g)
+        gardes += 1
+    if gardes:
+        note("DATAtourisme : zones absentes du fichier officiel, fiches d'avant gardées", evenements=gardes)
     return out, ecartes, sans_image
 
 
