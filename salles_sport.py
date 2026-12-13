@@ -18,6 +18,7 @@ import json, math, os, re, subprocess, sys, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import quote
 from urllib.parse import urlencode
 
 HERE = Path(__file__).resolve().parent
@@ -90,6 +91,70 @@ def chez_la_chaine(nom, site, chaines):
     return any(rx.search(plat(nom)) and (d in off or d.endswith(tuple("." + o for o in off))) for rx, off in chaines)
 
 
+# Revue du 14/12 : un mot courant (« danse », « yoga »…) ne suffit pas à prouver qu'un site est celui de la salle
+# (n'importe qui peut acheter un domaine qui le contient, puis le mettre sur OpenStreetMap).
+MOTS_SPORT = set("danse dance dans dansschool yoga pilates judo dojo karate boxe boxing kick kickboxing fight crossfit gym gymnase "
+                 "fitness pole espace ecole academie academy academia atelier art arts maison sport sports club studio salle "
+                 "center centre cercle flamenco salsa forme bien etre energie corps mouvement team training combat martial "
+                 "martiaux school ville chez mon ton son les des aux the and pour avec".split())
+DOMAINE_LOUCHE = re.compile(r"\.(ru|top|win|xyz|shop|vip|bet|cc|tk|biz|pro|store|live|click|buzz|icu|info|online|site)$")
+
+
+def domaine_au_nom(nom, site):
+    """Le domaine porte-t-il vraiment le nom : un mot à lui, le nom entier, ses initiales, ou exactement un bout du nom."""
+    d = domaine(site)
+    colle = re.sub(r"[^a-z0-9]", "", d.rsplit(".", 1)[0])
+    mots = plat(nom).split()
+    if not colle or not mots or DOMAINE_LOUCHE.search(d):
+        return False
+    if "crossfit" in plat(nom) and (d == "crossfit.com" or d.endswith(".crossfit.com")):
+        return True                                                     # annuaire officiel des salles affiliées
+    entier = "".join(mots)
+    if any(len(m) >= 4 and m not in MOTS_SPORT and m in colle for m in mots) or (len(entier) >= 7 and entier in colle):
+        return True
+    initiales = "".join(m[0] for m in mots if m not in ("and", "et", "de", "des", "du", "la", "le", "les", "the", "of", "for", "l", "d"))
+    if len(colle) >= 4 and colle in (entier, initiales):
+        return True
+    return len(colle) >= 5 and any(colle == "".join(mots[i:j]) for i in range(len(mots)) for j in range(i + 2, len(mots) + 1))
+
+
+def adresse_url(s):
+    """Une adresse avec des accents est encodée (les vieux iPhone n'ouvrent pas le bouton sinon)."""
+    return quote(s, safe=":/?&=#%-._~+,;@!$'()*") if s and not s.isascii() else s
+
+
+def lien_salle(nom, site, own_site):
+    s = site_sur(nom, site, own_site)
+    if not s or any(rx.search(plat(nom)) for rx, _ in CHAINES):          # chaîne : son domaine officiel est déjà imposé
+        return s
+    return adresse_url(s) if domaine_au_nom(nom, s) else None
+
+
+def garder_domaine(fiches, anciens):
+    """Un lieu déjà publié qui change de site n'est pas suivi tout seul (tout le monde peut modifier OpenStreetMap)."""
+    for f in fiches:
+        avant = anciens.get(f["id"])
+        if avant and f.get("website") and domaine(avant) != domaine(f["website"]):
+            print(f"À relire : {f['name']} change de site ({domaine(avant)} -> {domaine(f['website'])}), ancien gardé")
+            f["website"] = avant
+
+
+def sans_scripts(page):
+    """La page sans ses blocs <script> et <style> (une boucle : une expression bloquait des minutes sur une page piégée)."""
+    bas, bouts, i = page.lower(), [], 0
+    for m in re.finditer(r"<(script|style)\b", bas):
+        if m.start() < i:
+            continue
+        bouts.append(page[i:m.start()])
+        fin = bas.find("</" + m.group(1), m.end())
+        if fin < 0:
+            return " ".join(bouts)
+        fin = bas.find(">", fin)
+        i = len(page) if fin < 0 else fin + 1
+    bouts.append(page[i:])
+    return " ".join(bouts)
+
+
 def plat(s):
     s = unicodedata.normalize("NFKD", str(s or "").lower())
     return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in s if not unicodedata.combining(c))).strip()
@@ -133,8 +198,9 @@ def examiner_site(nom, site, own_site, lire, detourne, chaines=None, strict=Fals
             return None
         return site if code in REFUSE_LES_ROBOTS or re.fullmatch(r"5\d\d", code) else None
     page = corps.decode("utf-8", "ignore")
-    titre = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
-    desc = re.search(r"<meta[^>]+name=[\"']description[\"'][^>]+content=[\"']([^\"']*)", page, re.I)
+    page = page[:200_000]
+    titre = re.search(r"<title[^<>]{0,200}>(.{0,300}?)</title>", page, re.S | re.I)
+    desc = re.search(r"<meta[^<>]{0,200}name=[\"']description[\"'][^<>]{0,200}content=[\"']([^\"'<>]{0,500})", page, re.I)
     texte = " ".join(m.group(1) for m in (titre, desc) if m)[:2000]
     dans_le_nom = {m.group(0).lower() for m in detourne.finditer(nom)}
     return None if any(m.group(0).lower() not in dans_le_nom for m in detourne.finditer(texte)) else site
@@ -203,6 +269,71 @@ def _niche_refusee(t, nom):
     return bool(PAS_UNE_NICHE.search(plat(nom)))
 
 
+# France (13/12/2026) : aucune note pour juger, une NOUVELLE salle de niche n'est publiée que si son site la confirme
+DISCIPLINES = re.compile(r"\b(boxe|boxing|kick ?box\w*|muay|mma|arts martiaux|martial arts|judo|ju ?jitsu|jiu ?jitsu|jjb|karate|"
+                         r"taekwondo|aikido|capoeira|krav ?maga|lutte|self ?defen[cs]e|kendo|yoga|pilates|danses?|dance|ballet|"
+                         r"pole ?dance|calisthenics|crossfit|fitness|musculation)\b")
+
+
+# complexes publics et salles omnisports que PAS_UNE_NICHE ne voit pas (France)
+PAS_UNE_NICHE_FR = re.compile(r"palais des sports|salles? (des |de )?sports?\b|multi ?sports?\b|halle (des|aux) sports|centre aquatique|"
+                              r"piscine|conservatoire")
+# écartées à la relecture du 13/12/2026 : amicales et centres culturels ou chorégraphiques, pas des salles où s'inscrire à un sport
+ECARTEES = {
+    # 14/12 : nom qui ne dit pas une salle de sport (bien-être, cabaret, spectacle)
+    "osm-node-7906234581", "osm-node-12262653468", "osm-node-12993905842", "osm-node-3554423513",
+    "osm-node-12282010023", "osm-node-5932722213", "osm-node-8108973052",
+    "osm-node-13634009443",   # Conservatoire de Musique et de Danse du Tarn
+    "osm-node-12947113495",   # VIADANSE Centre Chorégraphique National de Franche-Comté à Belfort
+    "osm-way-183020358",   # AELT
+    "osm-node-13720942777",   # Conservatoire de Musique et de Danse du Tarn
+    "osm-node-5404297183",   # Maison de la Famille
+    "osm-node-5118025425",   # Le Pacifique
+    "osm-node-2717019131",   # Conservatoire A. Honegger: Annexe Danse
+    "osm-node-13184707251",   # Gazelec Sports Côte d'Azur
+    "osm-way-85669854",   # L'Oiseau-Lyre
+    "osm-node-1736145945",   # La Fabrique de Talents
+}
+
+
+def est_niche(t):
+    """Vrai pour tout ce qui n'est pas une salle de fitness déclarée (centre sportif, école de danse, club), d'après
+    les étiquettes OpenStreetMap."""
+    return t.get("leisure") != "fitness_centre" and bool(t.get("leisure") or t.get("amenity") or t.get("club"))
+
+
+def site_confirme(site, lire):
+    """Vrai si la page du site s'ouvre et parle d'une de ces disciplines. Au moindre doute : faux."""
+    if not site:
+        return False
+    try:
+        code, corps, _ = lire(site, 500_000, timeout=15)
+        if code in ("000", "hôte refusé") and not site.startswith("https://www."):
+            code, corps, _ = lire("https://www." + site[len("https://"):], 500_000, timeout=15)
+    except Exception:
+        return False
+    if code != "200":
+        return False
+    page = sans_scripts(corps.decode("utf-8", "ignore")[:200_000])
+    metas = " ".join(re.findall(r"<meta[^<>]{0,300}content=[\"']([^\"'<>]{0,500})", page, re.I))
+    return bool(DISCIPLINES.search(plat(metas + " " + re.sub(r"<[^<>]{0,2000}>", " ", page))))
+
+
+def confirmer_niches(fiches, a_confirmer):
+    """Retire les salles de niche (identifiants « a_confirmer ») dont le site ne confirme pas la discipline."""
+    sys.path.insert(0, str(HERE / "fr"))
+    import robot_fr
+    lot = [f for f in fiches if f["id"] in a_confirmer]
+    exclues = {f["id"] for f in lot if f["id"] in ECARTEES or PAS_UNE_NICHE.search(plat(f["name"]))
+               or PAS_UNE_NICHE_FR.search(plat(f["name"]))}
+    lot = [f for f in lot if f["id"] not in exclues]
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        ok = list(pool.map(lambda f: site_confirme(f["website"], robot_fr.telecharger_sur), lot))
+    refusees = {f["id"] for f, bon in zip(lot, ok) if not bon}
+    print(f"Salles de niche : {len(lot)} à confirmer, {len(lot) - len(refusees)} confirmées par leur site")
+    return [f for f in fiches if f["id"] not in refusees | exclues]
+
+
 def osm(pays, dossier=None):
     if dossier:
         d = json.loads((Path(dossier) / f"osm-{pays}.json").read_text(encoding="utf-8"))
@@ -249,7 +380,7 @@ def fiche(el, own_site):
             "city": str(t.get("addr:city") or "").strip()[:60],
             "address": adresse_sure(", ".join(x for x in (rue, ville) if x) if rue else None),
             "lat": round(float(lat), 6), "lon": round(float(lon), 6),
-            "website": site_sur(nom, site, own_site),
+            "website": lien_salle(nom, site, own_site),
             "hours": horaires_surs(t.get("opening_hours"))}
 
 
@@ -317,18 +448,27 @@ def recolter(dossier=None, seuls=("BE", "FR")):
         if any(brut.get(p) and not donnees[p] for p in donnees):
             raise RuntimeError("l'autre pays serait effacé : rien n'est écrit")
     for pays in seuls:
-        fiches = sans_doublons([f for f in (fiche(el, be.own_site) for el in osm(pays, dossier)) if f])
+        els = osm(pays, dossier)
+        niches = {f"osm-{el.get('type')}-{el.get('id')}" for el in els if est_niche(el.get("tags") or {})}
+        fiches = sans_doublons([f for f in (fiche(el, be.own_site) for el in els) if f])
         # l'app n'ouvre pas l'outre-mer : les salles hors de la métropole ne sont pas gardées
         fiches = [f for f in fiches if BOITE[pays][0] <= f["lat"] <= BOITE[pays][1] and BOITE[pays][2] <= f["lon"] <= BOITE[pays][3]]
         if not MINIMUM[pays] <= len(fiches) <= MAXIMUM[pays]:
             raise RuntimeError(f"{pays} : {len(fiches)} salles, hors des bornes : rien n'est écrit")
-        avant = {f["id"] for f in charger(pays)}
+        anciens = {f["id"]: f.get("website") for f in charger(pays)}
+        avant = set(anciens)
         if avant and os.environ.get("SALLES_FORCER") != "1":
             ids = {f["id"] for f in fiches}
             if len(ids - avant) > 0.2 * len(avant) or len(avant - ids) > 0.3 * len(avant):
                 raise RuntimeError(f"{pays} : {len(ids - avant)} salles nouvelles et {len(avant - ids)} disparues d'un coup : "
                                    "à regarder avant (SALLES_FORCER=1 pour accepter), rien n'est écrit")
-        verifier_sites(fiches, be.own_site)
+        garder_domaine(fiches, anciens)
+        verifier_sites([f for f in fiches if f["id"] not in avant], be.own_site, strict=True)   # nouveau : le site doit s'ouvrir
+        verifier_sites([f for f in fiches if f["id"] in avant], be.own_site)
+        if pays == "FR":                                        # les salles déjà publiées restent
+            fiches = confirmer_niches(fiches, niches - avant)
+            if len(fiches) < MINIMUM[pays]:
+                raise RuntimeError(f"{pays} : {len(fiches)} salles après confirmation : rien n'est écrit")
         (communes_belges if pays == "BE" else communes_francaises)(fiches)
         for f in fiches:
             f["city"] = nom_commune(f["city"])
@@ -387,7 +527,7 @@ def a_ajouter(salles, lieux, own_site):
             continue
         ids.add(s["id"])
         out.append({**s, "kind_label": LIBELLE, "image": None, "image_credit": None, "partner": False,
-                    "website": site_sur(s["name"], s.get("website"), own_site)})
+                    "website": lien_salle(s["name"], s.get("website"), own_site)})
     return out
 
 

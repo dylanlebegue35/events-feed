@@ -66,10 +66,16 @@ MOTS_COMMUNS = set("friterie fritterie frituur fritkot friture frit frite frites
                    "resto fast friterij eethuis".split())
 # enseignes : leur lien n'est gardé que sur leur domaine officiel (les autres enseignes connues : pas de lien)
 DOMAINES = [(re.compile(r"\bhuggy ?s\b"), ("huggys.be",)), (re.compile(r"five guys"), ("fiveguys.fr", "fiveguys.be", "fiveguys.com")),
-            (re.compile(r"big fernand"), ("bigfernand.com",))]
+            (re.compile(r"big fernand"), ("bigfernand.com",)),
+            (re.compile(r"\bpokawa\b"), ("pokawa.com", "pokawa.be")), (re.compile(r"poke ?house"), ("pokehouse.be", "poke-house.com")),
+            (re.compile(r"bagelstein"), ("bagelstein.com",)), (re.compile(r"bagel corner"), ("bagelcorner.fr",)),
+            (re.compile(r"\bcojean\b"), ("cojean.fr",)), (re.compile(r"\bexki\b"), ("exki.com", "exki.be", "exki.fr")),
+            (re.compile(r"\bchipotle\b"), ("chipotle.fr", "chipotle.com"))]
+# ces enseignes aussi : leur lien n'est gardé que sur leur domaine officiel (revue du 14/12)
+ENSEIGNES_LIEN = re.compile(r"\bpokawa\b|poke ?house|bagelstein|bagel corner|\bcojean\b|\bexki\b|\bchipotle\b")
 ENSEIGNES = re.compile(r"\bhuggy ?s\b|five guys|big fernand|\bpny\b|paris new ?york|burgers de papa|king marcel|camion qui fume|"
                        r"black ?(and |n )?white ?burger|\bellis\b|manhattn|mamie burger")
-DOMAINE_LOUCHE = re.compile(r"\.(ru|top|win|xyz|shop|vip|bet|cc|tk|biz|pro|store|live|click|buzz|icu|info|online|site)$")
+DOMAINE_LOUCHE = ss.DOMAINE_LOUCHE
 REGIONS_FR = "ARA BFC BRE CVL GES HDF IDF NOR NAQ OCC PDL PAC 20R".split()
 
 
@@ -82,7 +88,8 @@ def lien(nom, site, own_site):
     s = ss.site_sur(nom, site, own_site)
     if not s or DOMAINE_LOUCHE.search(ss.domaine(s)):
         return None
-    if ENSEIGNES.search(ss.plat(nom)):
+    s = ss.adresse_url(s)
+    if ENSEIGNES.search(ss.plat(nom)) or ENSEIGNES_LIEN.search(ss.plat(nom)):
         return s if ss.chez_la_chaine(nom, s, DOMAINES) else None
     colle = re.sub(r"[^a-z0-9]", "", ss.domaine(s).rsplit(".", 1)[0])
     return s if any(m in colle for m in mots(nom)) else None
@@ -230,12 +237,14 @@ def recolter(dossier=None, seuls=("BE", "FR")):
         fiches = [f for f in fiches if boite[0] <= f["lat"] <= boite[1] and boite[2] <= f["lon"] <= boite[3]]
         if not MINIMUM[pays] <= len(fiches) <= MAXIMUM[pays]:
             raise RuntimeError(f"{pays} : {len(fiches)} restos, hors des bornes : rien n'est écrit")
-        avant = {f["id"] for f in charger(pays)}
+        anciens = {f["id"]: f.get("website") for f in charger(pays)}
+        avant = set(anciens)
         if avant and os.environ.get("FASTFOOD_FORCER") != "1":
             ids = {f["id"] for f in fiches}
             if len(ids - avant) > 0.2 * len(avant) or len(avant - ids) > 0.3 * len(avant):
                 raise RuntimeError(f"{pays} : {len(ids - avant)} restos nouveaux et {len(avant - ids)} disparus d'un coup : "
                                    "à regarder avant (FASTFOOD_FORCER=1 pour accepter), rien n'est écrit")
+        ss.garder_domaine(fiches, anciens)
         avec = sum(1 for f in fiches if f["website"])
         ss.verifier_sites(fiches, be.own_site, chaines=DOMAINES, strict=True)
         if avec > 40 and sum(1 for f in fiches if f["website"]) < 0.4 * avec:
@@ -315,7 +324,17 @@ def pour_ville(ville, lieux, restos, own_site):
     proches = sorted((r for r in restos if abs(r["lat"] - centre[0]) < 0.2 and ss.km(centre, (r["lat"], r["lon"])) <= ss.RAYON_FR_KM),
                      key=lambda r: ss.km(centre, (r["lat"], r["lon"])))
     presse = cites()
-    return [{**r, "city": r.get("city") or ville["nom"]} for r in a_ajouter([r for r in proches if connu(r, presse)], lieux, own_site)]
+    # la commune d'un lieu voisin (300 m) l'emporte sur celle devinée à la récolte (le centre de commune le plus proche
+    # trompe au bord des grandes villes : une adresse de Paris rangée « Montrouge »)
+    voisins = [(p["lat"], p["lon"], p["city"]) for p in lieux
+               if p.get("city") and isinstance(p.get("lat"), (int, float)) and isinstance(p.get("lon"), (int, float))]
+
+    def commune(r):
+        d, nom = min(((ss.km((r["lat"], r["lon"]), q), q[2]) for q in voisins
+                      if abs(q[0] - r["lat"]) < 0.004 and abs(q[1] - r["lon"]) < 0.005), default=(9, None))
+        return nom if d <= 0.3 else r.get("city") or ville["nom"]
+
+    return [{**r, "city": commune(r)} for r in a_ajouter([r for r in proches if connu(r, presse)], lieux, own_site)]
 
 
 def deja_publiees(fichier):
