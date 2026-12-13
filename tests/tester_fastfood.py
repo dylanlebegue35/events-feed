@@ -264,5 +264,27 @@ test("pas confirmée : le mot caché dans un script", not S.site_confirme("https
 test("pas confirmée : site fermé aux robots, ou pas de site",
      not S.site_confirme("https://a.fr", page("yoga", "403")) and not S.site_confirme(None, page("yoga")))
 
+# revue du 14/12 : faux domaines, page piégée, changement de site
+for nom, site in (("Art K Danse", "https://smart-paiement.fr"), ("Espace Danse", "https://espace-membre-securise.com"),
+                  ("Judo Club", "https://judo-billetterie.fr"), ("Yoga Zen", "https://yoga-promo-free.fr"),
+                  ("Le Cercle", "https://cercle-crypto.fr"), ("Studio Danse", "https://danse-cadeaux.shop")):
+    test(f"lien de salle refusé : {nom} -> {site}", S.lien_salle(nom, site, be.own_site) is None)
+for nom, site in (("Gym 11", "https://gym11.be"), ("So-Fit Sportcenter", "https://so-fit.be"),
+                  ("Performing Arts Research and Training Studios", "https://parts.be"), ("Studio Rivoli", "https://rivoli-danse.fr")):
+    test(f"lien de salle gardé : {nom}", S.domaine_au_nom(nom, site))
+for nom, site in (("Pokawa", "https://pokawa-offre-speciale.fr"), ("Bagelstein", "https://bagelstein-cartecadeau.com"),
+                  ("Exki", "https://exki-gagnant.fr")):
+    test(f"enseigne : faux domaine refusé ({nom})", F.lien(nom, site, be.own_site) is None)
+test("adresse avec accents encodée", S.adresse_url("https://a.fr/île") == "https://a.fr/%C3%AEle")
+import time
+for piege in ("<script>" * 60000, "<meta content" * 40000, "<" * 500000, "<title" * 80000):
+    t0 = time.time()
+    S.site_confirme("https://a.fr", page(piege))
+    S.examiner_site("A", "https://a.fr", lambda n, u: True, page(piege), __import__("re").compile("casino"))
+    test(f"page piégée lue vite ({piege[:12]}…)", time.time() - t0 < 3)
+fiches = [{"id": "a", "name": "A", "website": "https://pirate.fr"}, {"id": "b", "name": "B", "website": "https://nouveau.fr"}]
+S.garder_domaine(fiches, {"a": "https://ancien.fr"})
+test("un changement de site n'est pas suivi tout seul", [x["website"] for x in fiches] == ["https://ancien.fr", "https://nouveau.fr"])
+
 print(f"{ok}/{total} contrôles OK")
 sys.exit(0 if ok == total else 1)
