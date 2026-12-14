@@ -173,6 +173,27 @@ def mots(s):
     return {m for m in re.split(r"[^a-z0-9]+", R.plat(s)) if len(m) > 1 and m not in vides}
 
 
+def osm(q):
+    """OpenStreetMap, pour les bars et salles que le géocodeur officiel ne connaît pas. 1 appel par seconde au plus ;
+    seul le nom public du lieu est envoyé."""
+    cle = f"osm|{q}"
+    if cle not in _geo:
+        time.sleep(1.1)
+        r = subprocess.run(["curl", "-s", "--max-time", "20", "--proto", "=https", "--max-filesize", "500000", "-A",
+                            "lecture-lieux/1.0", "-G", "https://nominatim.openstreetmap.org/search", "--data-urlencode",
+                            f"q={q[:150]}", "--data", "format=jsonv2&limit=3&countrycodes=fr&addressdetails=1"], capture_output=True)
+        try:
+            res = []
+            for x in json.loads(r.stdout):
+                a = x.get("address") or {}
+                res.append({"nom": x.get("name") or "", "cat": x.get("category") or "", "lat": float(x["lat"]),
+                            "lon": float(x["lon"]), "commune": a.get("city") or a.get("town") or a.get("village") or ""})
+            _geo[cle] = res
+        except Exception:
+            return []                      # panne : pas gardée en mémoire
+    return _geo[cle]
+
+
 def placer(lieu, ville, communes, noms_communes, lieux_connus):
     """(lat, lon, commune, précision) ou None. Jamais le centre-ville « au hasard »."""
     lat0, lon0 = ville["lat"], ville["lon"]
@@ -188,11 +209,18 @@ def placer(lieu, ville, communes, noms_communes, lieux_connus):
         if mots(nom) <= m_lieu and proche(la, lo):
             return la, lo, commune, "lieu vérifié à la main"
     # 1) un lieu que Vivyo connaît déjà (bar, salle, musée…), par son nom
+    m_ville = mots(ville["nom"])
     for p in lieux_connus:
         mp = mots(p["name"])
-        if mp and (mp == m_lieu or (len(mp) >= 2 and mp <= m_lieu)) and proche(p["lat"], p["lon"]):
+        if mp and (mp == m_lieu or (len(mp) >= 2 and mp <= m_lieu) or mp - m_ville == m_lieu - m_ville != set()) \
+                and proche(p["lat"], p["lon"]):
             return p["lat"], p["lon"], p.get("city") or ville["nom"], "lieu connu"
     # 2) une adresse (numéro ou code postal), ou une commune citée
+    # « Bazaar St-So, 292 Rue Camille Guérin, Lille » : l'adresse seule est mieux comprise
+    m_adr = re.search(r"\b\d{1,4}\s?(?:bis|ter)?\s*,?\s+(?:rue|avenue|av\.|boulevard|bd|place|chemin|route|quai|all[ée]e|impasse|cours)\b.*", lieu, re.I)
+    if m_adr and m_adr.start() > 0:
+        lieu = m_adr.group(0).replace("//", ",")
+        m_lieu = mots(lieu)
     cp = re.search(r"\b(\d{2})\s?(\d{3})\b", lieu)
     adresse = bool(cp) or bool(re.search(r"\b(rue|avenue|av\.|boulevard|bd|place|chemin|route|quai|all[ée]e|impasse|cours|montée|esplanade|parvis|square|promenade)\b", lieu, re.I))
     cite = next((n for n, ms in noms_communes if ms and ms <= m_lieu), None)
@@ -209,6 +237,15 @@ def placer(lieu, ville, communes, noms_communes, lieux_connus):
             mn = mots(r_["nom"]) - mots(ville["nom"])
             ml = m_lieu - mots(ville["nom"])
             if mn and ml and len(mn & ml) / len(mn | ml) >= 0.6 and r_["score"] >= 0.6:
+                return r_["lat"], r_["lon"], r_["commune"] or ville["nom"], "lieu public"
+    # 3) un bar ou une salle cité par son seul nom : OpenStreetMap, dans la ville cherchée, nom concordant
+    if not adresse:
+        ml = m_lieu - m_ville
+        q = lieu if m_ville <= m_lieu else f"{lieu}, {ville['nom']}"
+        for r_ in (osm(q) if ml else []):
+            mn = mots(r_["nom"]) - m_ville
+            if r_["cat"] in ("amenity", "leisure", "tourism", "shop", "club") and proche(r_["lat"], r_["lon"]) \
+                    and mn and (mn <= ml or ml <= mn) and max(map(len, mn & ml)) >= 4:
                 return r_["lat"], r_["lon"], r_["commune"] or ville["nom"], "lieu public"
     return None
 
