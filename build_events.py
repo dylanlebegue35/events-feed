@@ -2942,13 +2942,17 @@ def _wp_en_belgique(pos):
         return False
 
 
-def wordpress_agendas():
+def wordpress_agendas(sources=None, dans_le_pays=None, situer=None):
     """Agendas des sites WordPress qui utilisent « The Events Calendar » (ex. Le Hangar à Liège) :
     une liste propre, lue sans IA et sans frais. À brancher dans sources.json, « agendas_wordpress ».
     Le site est un tiers (il peut être piraté) : chaque champ est vérifié et borné, et un événement mal formé
-    est sauté seul (revue du 9/12 : un champ piégé pouvait faire planter tout le passage ou rendre events.json illisible)."""
+    est sauté seul (revue du 9/12 : un champ piégé pouvait faire planter tout le passage ou rendre events.json illisible).
+    Pour la France (robot_fr.py, 14/12) : sources = sa liste, dans_le_pays = son contrôle de position, situer(s, lieu, ville)
+    = la position fixe du lieu (le robot France n'écrit jamais geocache.json) ; une panne y est gérée par robot_fr."""
     out = []
-    for s in json.loads((HERE / "sources.json").read_text()).get("agendas_wordpress", []):
+    belgique = sources is None
+    dans_le_pays = dans_le_pays or _wp_en_belgique
+    for s in json.loads((HERE / "sources.json").read_text()).get("agendas_wordpress", []) if belgique else sources:
         if not s.get("enabled", True):
             continue
         try:
@@ -2975,11 +2979,12 @@ def wordpress_agendas():
                     venue = _wp_texte(v.get("venue"), 90) or s["venue"]
                     city = _wp_texte(v.get("city"), 60) or s["city"]
                     pos = [v.get("geo_lat"), v.get("geo_lng")]
-                    if not _wp_en_belgique(pos):
+                    if not dans_le_pays(pos):
                         if (venue, city) not in situes:
-                            situes[(venue, city)] = geocode(venue, city) if len(situes) < WP_MAX_SITUER else None
+                            situes[(venue, city)] = (situer(s, venue, city) if situer else geocode(venue, city)) \
+                                if len(situes) < WP_MAX_SITUER else None
                         pos = situes[(venue, city)]
-                    if not _wp_en_belgique(pos):
+                    if not dans_le_pays(pos):
                         continue
                     cats = it.get("categories") if isinstance(it.get("categories"), list) else []
                     noms = [n for n in (_wp_texte(c.get("name"), 40) for c in cats[:10] if isinstance(c, dict)) if n]
@@ -3011,7 +3016,7 @@ def wordpress_agendas():
         except Exception as ex:
             # 13/12 19 h 41 et 14/12 17 h 02 : réponse illisible (« Expecting value ») → 0 date au Comedy Ket et à
             # 't Uilekot jusqu'au passage suivant. Les dates à venir de la dernière lecture réussie restent.
-            gardes = _wp_gardes(s["name"])
+            gardes = _wp_gardes(s["name"]) if belgique else []
             out += gardes
             REPORT.append({"source": s["name"], "ok": False, "erreur": str(ex)[:300], "gardes_du_passage_precedent": len(gardes)})
     return out

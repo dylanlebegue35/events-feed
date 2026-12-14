@@ -1348,6 +1348,46 @@ def rendez_vous_fr(maintenant, horizon):
     return out
 
 
+# Agendas WordPress (« The Events Calendar ») de salles et bars : lus sans IA ni frais par la fonction belge. Aucune de ces
+# API ne donne de coordonnées (14/12) : chaque agenda a la position fixe de son lieu (seulement des agendas d'un seul lieu).
+WP_FR_FILE = FR / "agendas_wordpress.json"
+
+
+def _en_france(pos):
+    try:
+        return 41 <= float(pos[0]) <= 51.2 and -5.5 <= float(pos[1]) <= 9.7
+    except (TypeError, ValueError, IndexError, OverflowError):
+        return False
+
+
+def agendas_wordpress_fr(maintenant, horizon):
+    """(événements, noms des agendas en panne). Un agenda en panne garde ses dates du passage précédent (ecrire_zone)."""
+    cfg = [s for s in (lire_json(WP_FR_FILE, {}).get("agendas") or []) if isinstance(s, dict) and s.get("enabled", True)
+           and str(s.get("url", "")).startswith("https://") and _en_france((s.get("lat"), s.get("lon")))
+           and villes_dans_le_rayon(float(s["lat"]), float(s["lon"]), villes())]      # Liège passe le cadre de la France
+    lieux = [(float(s["lat"]), float(s["lon"])) for s in cfg]
+    # une position donnée par le site n'est gardée qu'à moins de 2 km d'un des lieux (un site piraté ne place rien ailleurs)
+    pres = lambda p: _en_france(p) and any(km(float(p[0]), float(p[1]), a, b) <= 2 for a, b in lieux)
+    avant = len(be.REPORT)
+    evs = be.wordpress_agendas(sources=cfg, dans_le_pays=pres, situer=lambda s, lieu, ville: (float(s["lat"]), float(s["lon"])))
+    pannes = {r["source"] for r in be.REPORT[avant:] if not r.get("ok")}
+    dep = {s["name"]: str(s.get("dep") or "") or None for s in cfg}
+    out = []
+    for e in evs:
+        try:
+            debut, fin = datetime.fromisoformat(e["start"]), datetime.fromisoformat(e["end"])
+            mots = " ".join(e.get("tags") or [])
+            if fin < maintenant or debut > horizon or pas_une_sortie(e["title"], mots=e.get("tags") or ()) \
+                    or ENFANTS.search(f"{e['title']} {mots}"):
+                continue
+            image = e.get("image")
+            out.append({**e, "title": texte(e["title"], 200), "_images": [image] if image else [], "image": None,
+                        "image_credit": None, "hours": None, "audience": [], "_dep": dep.get(e["source"])})
+        except Exception:
+            continue
+    return out, pannes
+
+
 def _mots_proches(a, b):
     ta, tb = be._plain_tokens(a), be._plain_tokens(b)
     return bool(ta and tb) and len(ta & tb) / min(len(ta), len(tb)) >= 0.5
@@ -2266,6 +2306,22 @@ def main(choix=()):
     except Exception as ex:
         panne("Facebook")
         note("Facebook (relevé)", ok=False, erreur=str(ex)[:200])
+    # 2 quinquies) agendas WordPress des salles et bars (fr/agendas_wordpress.json), sans IA
+    if not ecoule(FIN_SOURCES):
+        t = time.time()
+        try:
+            evs, pannes = agendas_wordpress_fr(maintenant, horizon)
+            for nom_ in pannes:
+                panne(nom_)
+            n = sum(1 for e in evs if ranger_tout(e))
+            note("Agendas WordPress", evenements=len(evs), ranges=n, en_panne=sorted(pannes), secondes=round(time.time() - t))
+        except Exception as ex:
+            for s_ in (lire_json(WP_FR_FILE, {}).get("agendas") or []):
+                panne(str(s_.get("name")))
+            note("Agendas WordPress", ok=False, erreur=str(ex)[:200])
+    else:                                           # plus le temps : les dates du passage précédent restent
+        for s_ in (lire_json(WP_FR_FILE, {}).get("agendas") or []):
+            panne(str(s_.get("name")))
     # 3) Ticketmaster (cherché ville par ville, rangé dans chaque ville proche)
     t = time.time()
     tm_ratees, tm_vus = set(), set()

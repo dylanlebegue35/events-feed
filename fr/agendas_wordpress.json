@@ -1,0 +1,80 @@
+{
+ "_aide": "Agendas WordPress (« The Events Calendar ») lus chaque jour par robot_fr.py, sans IA ni frais (API /wp-json/tribe/events/v1/events, robots.txt vérifié le 14/12/2026). Seulement des agendas d'UN seul lieu : l'API ne donne pas de coordonnées, chaque date prend « lat »/« lon » du lieu. Écartés : Le Ciel (3 dates, jam réservée aux adhérents), Jazzus (API vide), Café Flordi et Villa Basta (Belgique : réunions et ateliers, presque pas de sorties).",
+ "agendas": [
+  {
+   "name": "La Clef de Voûte (Lyon)",
+   "url": "https://www.laclefdevoute.fr",
+   "city": "Lyon",
+   "venue": "La Clef de Voûte",
+   "lat": 45.77083,
+   "lon": 4.83437,
+   "dep": "69",
+   "category_hint": "concert",
+   "max_dates_par_titre": 4
+  },
+  {
+   "name": "Le Loko (Lille)",
+   "url": "https://www.leloko.fr",
+   "city": "Lille",
+   "venue": "Le Loko",
+   "lat": 50.627425,
+   "lon": 3.050592,
+   "dep": "59",
+   "category_hint": "theatre",
+   "max_dates_par_titre": 4
+  },
+  {
+   "name": "Le Metronum (Toulouse)",
+   "url": "https://lemetronum.fr",
+   "city": "Toulouse",
+   "venue": "Le Metronum",
+   "lat": 43.641506,
+   "lon": 1.450599,
+   "dep": "31",
+   "category_hint": "concert"
+  },
+  {
+   "name": "Les Halles de la Cartoucherie (Toulouse)",
+   "url": "https://halles-cartoucherie.fr",
+   "city": "Toulouse",
+   "venue": "Les Halles de la Cartoucherie",
+   "lat": 43.600962,
+   "lon": 1.407387,
+   "dep": "31",
+   "category_hint": "party",
+   "max_dates_par_titre": 4
+  },
+  {
+   "name": "La Baie des Singes (Cournon-d'Auvergne)",
+   "url": "https://www.baiedessinges.com",
+   "city": "Cournon-d'Auvergne",
+   "venue": "La Baie des Singes",
+   "lat": 45.740151,
+   "lon": 3.195123,
+   "dep": "63",
+   "category_hint": "theatre",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Les Vivres de l'Art (Bordeaux)",
+   "url": "https://lesvivresdelart.org",
+   "city": "Bordeaux",
+   "venue": "Les Vivres de l'Art",
+   "lat": 44.865246,
+   "lon": -0.549191,
+   "dep": "33",
+   "category_hint": "concert"
+  },
+  {
+   "name": "Bistrot de la Scène (Dijon)",
+   "url": "https://bistrotdelascene.fr",
+   "city": "Dijon",
+   "venue": "Bistrot de la Scène",
+   "lat": 47.305821,
+   "lon": 5.060365,
+   "dep": "21",
+   "category_hint": "concert",
+   "max_dates_par_titre": 3
+  }
+ ]
+}

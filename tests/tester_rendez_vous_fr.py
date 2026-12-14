@@ -133,6 +133,44 @@ garde = {"id": "rdv-vieux-2026-12-17", "title": "Jam du jeudi", "category": "con
 r = R.ecrire_zone(dossier, "Test", [], {R.RDV_SOURCE}, [], maintenant)
 verif("panne : la séance du passage précédent reste", r and [e["id"] for e in r[0]] == ["rdv-vieux-2026-12-17"])
 
+# 7) agendas WordPress des salles (fr/agendas_wordpress.json), sans réseau
+shutil.copy2(FEED / "fr" / "agendas_wordpress.json", COPIE / "fr" / "agendas_wordpress.json")
+cfg = json.loads((COPIE / "fr" / "agendas_wordpress.json").read_text(encoding="utf-8"))["agendas"]
+verif("agendas : liens https, positions en France", all(s["url"].startswith("https://") and R._en_france((s["lat"], s["lon"])) for s in cfg))
+verif("agendas : chacun près d'une ville ouverte", all(R.villes_dans_le_rayon(s["lat"], s["lon"], villes) for s in cfg))
+R.WP_FR_FILE.write_text(json.dumps({"agendas": [
+    {"name": "Bar test (Lille)", "url": "https://bar.example", "city": "Lille", "venue": "Bar test", "lat": 50.63, "lon": 3.06, "dep": "59"},
+    {"name": "Bar cassé (Lille)", "url": "https://casse.example", "city": "Lille", "venue": "Bar cassé", "lat": 50.63, "lon": 3.06},
+    {"name": "Pas https", "url": "http://x.example", "city": "Lille", "venue": "X", "lat": 50.63, "lon": 3.06},
+    {"name": "Hors de France", "url": "https://y.example", "city": "Liège", "venue": "Y", "lat": 50.63, "lon": 5.57}]}), encoding="utf-8")
+lus = []
+
+
+def faux_fetch(url, timeout=30):
+    lus.append(url)
+    if "casse" in url:
+        return "<html>Accès refusé</html>"
+    return json.dumps({"events": [
+        {"title": "Karaoké du jeudi", "start_date": "2026-12-17 21:00:00", "end_date": "2026-12-17 23:59:00",
+         "url": "https://bar.example/e/1", "venue": {"venue": "Bar test", "geo_lat": 43.6, "geo_lng": 1.44}},
+        {"title": "Le flocon qui apprit à briller", "start_date": "2026-12-19 15:00:00", "end_date": "2026-12-19 16:00:00",
+         "categories": [{"name": "Jeune public"}]},
+        {"title": "Concert de mars", "start_date": "2027-03-30 20:00:00", "end_date": "2027-03-30 23:00:00"}]})
+
+
+R.be.fetch = faux_fetch
+evs, pannes = R.agendas_wordpress_fr(maintenant, horizon)
+verif("agendas : seuls les agendas https en France sont lus", sorted(u.split("/")[2] for u in lus) == ["bar.example", "casse.example"])
+verif("agendas : le karaoké est gardé, au lieu de l'agenda (la position du site à 800 km est ignorée)",
+      [(e["title"], e["lat"], e["lon"]) for e in evs] == [("Karaoké du jeudi", 50.63, 3.06)])
+verif("agendas : département du lieu", evs and evs[0]["_dep"] == "59")
+verif("agendas : spectacle jeune public et date au-delà de 60 jours écartés", len(evs) == 1)
+verif("agendas : l'agenda illisible est en panne (ses dates d'avant restent)", pannes == {"Bar cassé (Lille)"})
+verif("agendas : l'affiche passe par le contrôle des images", evs and evs[0]["image"] is None and evs[0]["_images"] == [])
+verif("agendas : chaque séance passe propre", all(R.propre(dict(e)) for e in evs))
+R.WP_FR_FILE.write_text("{ cassé", encoding="utf-8")
+verif("agendas : fichier illisible → rien, sans planter", R.agendas_wordpress_fr(maintenant, horizon) == ([], set()))
+
 shutil.rmtree(TMP, ignore_errors=True)
 print(f"{ok}/{ok + ko} contrôles OK")
 sys.exit(1 if ko else 0)
