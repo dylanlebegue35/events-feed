@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:27:31",
+ "generated": "2026-12-14T18:03:55",
  "events": [
   {
    "id": "dt-5b14928f-5c49-356a-9974-e6db5614dbf2",
@@ -78,8 +78,8 @@
    "lon": 4.36005159,
    "start": "2026-12-04T09:30:00",
    "end": "2027-01-16T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ08iQVmXg60cRL-GzgYgQLgc/photos/Af18TIrZcX_Ei6TpY_hGx5rwufYMHc7roGI3n4ww0QdTiuuw48qwe6QR1JrvBkHuBPUVmQjYtC1JDSyPXMBgMqJaWhBJqtpil4JrntEUURrs5TKfaEm8AMV8OYST6W3Eeq4vgE3YW8UAI_Nr13KdO_apfCutCa3LoxTbfLm8c7c0RbJhFhMXOChoigo00seiewHzBl49Ht-HRWjZ6uOzRxklEEwrjNRTbF9ALHwEh58jL6fouY9jNpXV4vb3j3uzQ1IZ296OS4sT3907qZbuExDmiItsn2qVEhGNuXsRrK7at1kdDa2vgugTa0h1JiW_sYPVW5RIiQ0VQ6qnvI8I3zGYRQwf2czN-daDTG98vWRdO8Tnw0apWGqeAuHnrkGbFn1WI6_LAjj_mpRxichvQvHTdEQZL1GOB98",
+   "image_credit": "Photo : Office de tourisme · Office de Tourisme de Châlons-en-Champagne & son Agglomérati · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Une invitation à observer la nature autrement et à découvrir toute la beauté du monde sauvage à travers l’objectif des photographes",
@@ -88,7 +88,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-363b06cd-b447-3307-9a51-76491bb528bb",
@@ -531,8 +532,8 @@
    "lon": 4.36228,
    "start": "2027-01-01T11:00:00",
    "end": "2027-01-01T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJge64YIHg60cRJUc18FrF838/photos/Af18TIrFDakiu4AzbMo1fPKDOjkqzzfkn4wafxbJe-Y6m7kfApmDpXf35k003fFhSA-oWGauCYtGRuYPv7Zc2x3hrKTX3rvQgXBmJcgM-GcJfsQsLvL2ttWF7njJvVuYab8Ieh9XNTBSG22qeawsLEKrPidoEQ_SPiZxu202ggNuQFFVxiLfA9tGKeYEf2G0o8yOoHfetJEDNKDk1IqkB3Ya14Poq69ZrOk3qQbgFTx15UDAdN3fQA27IHyoFj__abAAXrvvgrWi6wSqVZLwJeYX-WdeZhL3dGz0OtQgWTbx-eNt3HzN0iAR4PyCCdPlpBflUbDd_j5vgeJcr9FD_OUaiFSAdwy3KXjMuVOqWkc3LZYXSubzPHULxosU3-sYsJ_Kv6jlY5uPsMq_acTOQ8NUDGe2WQ1PEBk",
+   "image_credit": "Photo : Hôtel Le Renard · Hôtel & SPA Le Renard · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "L'Hôtel Le Renard vous invite au Brunch du Nouvel An",
@@ -541,7 +542,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-34197125",
@@ -970,6 +972,28 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "dt-bb2537b5-b127-3bee-a7c4-cb3bb759bc76",
+   "title": "Epernay mon amour - Visite à la lanterne",
+   "category": "food",
+   "venue": "Champagne Alfred Tritant",
+   "city": "Bouzy",
+   "lat": 49.0770555,
+   "lon": 4.14398959,
+   "start": "2027-02-12T17:15:00",
+   "end": "2027-02-13T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Munis d'une lanterne pour 2, vous explorerez notre cave à la seule lueur de cette petite lumière. Nous vous raconterons comment nous élaborons nos champagnes. Votre lanterne vous servira ensuite à rejoindre le caveau de dégustation et sa lumière vous éclairera pour découvrir notre champagne Mon Rosé en accord avec des biscuits Fossier. C'est une visite romantique et intimiste pour les amoureux à l'occasion de la Saint Valentin !",
+   "price_from": 18.0,
+   "free": null,
+   "hours": "2 dates : ven. 12 et sam. 13 févr.",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   }
  ]
 }

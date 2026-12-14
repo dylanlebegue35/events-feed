@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:27:48",
+ "generated": "2026-12-14T18:04:16",
  "events": [
   {
    "id": "dt-6bd97f72-3841-3490-b205-7e0abe703c8a",
@@ -209,7 +209,7 @@
    "city": "Carrouges",
    "lat": 48.560825,
    "lon": -0.152636,
-   "start": "2026-12-14T10:00:00",
+   "start": "2026-12-15T10:00:00",
    "end": "2027-04-07T17:00:00",
    "image": "https://img.openagenda.com/main/9c3510a5708e4c0497f85cf049573622.full.image.jpg",
    "image_credit": "© Emma Fonteneau / Château de Carrouge",
@@ -701,8 +701,8 @@
    "lon": 0.02952822,
    "start": "2026-12-21T10:00:00",
    "end": "2026-12-23T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJA9JjF0124kcR65URgESkH0s/photos/Af18TIpLbngTvAnQqXJzSCxj6O4GTffiB7vv0R2Qd7fHZysdoQuL6qwl0Fp50Tx5g6_h6T9H1btqqmuos8GiczKXskHCro7KaRLL3R5k69ZeRR63Cnr12oxj7Bf6FBHj0e0DUmOomNOeLPnP55HX-SdsCZyRx6uBjCQ8VeH-Ok6-FBcVhC-O-7dTClJSuzr326BNiNV4Pm7tYAoNOlhk0xHt2MmEbUnAcKESdfaiTZMWC2d44D-NxJ_ivEKwBZWRAcrnUfS9yYolVjS7NZy6losfwP2385jeu_Y1RkHoqzn-5Gdw-SptqrILCcweS3sGIBsaepkSN0w0vQfx_xeFz4_QgcmPo5em1Vk_NA5fR5rg32jLNW_i851BUl2p_VoyqrhDwty1IpDz52cpClThztrk9TMmaKvzVO8ZGdUp-kd9KUcWOw",
+   "image_credit": "Photo : Chapiteau Mimulus · Hans Punter · Google Maps",
    "url": "https://www.mimulus.fr/",
    "page_url": null,
    "summary": "Venez découvrir les Arts du cirque avec l'École Mimulus à Fresnay-sur-Sarthe !",
@@ -711,7 +711,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-cf24d548-50e4-34e7-9e7e-31f9e58e69dd",
@@ -1386,8 +1387,8 @@
    "lon": 0.094776,
    "start": "2027-02-12T15:00:00",
    "end": "2027-02-12T15:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJZfkmDoYM4kcRgIH1XxEbI1g/photos/Af18TIqS1Zxto5SMw8V7sZgqw1fY6yVo4LTCg7JXpTquUAhIBa16za1Vn08giANF0FYCPvWxmDMr7U8SiSGVCpVJ9OOr5aChuzHjSCoyIzrBAt-hggTpxLLVOgc18einkeUvNpudSJQEVan8xXsi_GhwBoX9JeAQS10LMSRzP4McpQefOsQIjhfMjzBrn2vrJ0uzligUD-AEP_8o3SL4ftWzIVU3TsQa8Wku7lFOe-1uz-7Set3oItP-LtJCz0AG_XmmOTxDo8Rx1p7o-3VrviuTzsJr2QBZq0kgz4mwwdPdZtNfRwdl-24PCToUxV5bzbMdqwwFjeqpQyveV4gdUqnMq0gakg6Njvqp26jU0QY7ME6d3jAJw6oPc2L9FDVHdLx4Xg99ih0I3iuV5vX5jemFOaxpjK-o",
+   "image_credit": "Photo : THEATRE SCENE NATIONALE 61 · Scène nationale 61 · Google Maps",
    "url": "https://www.ticketmaster.fr/fr/manifestation/voyage-voyages-billet/idmanif/660352/idtier/18864121",
    "page_url": null,
    "summary": "VOYAGE VOYAGES à Alençon, THEATRE SCENE NATIONALE 61",
@@ -1396,7 +1397,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   }
  ]
 }

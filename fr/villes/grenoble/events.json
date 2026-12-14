@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:27:05",
+ "generated": "2026-12-14T18:03:23",
  "events": [
   {
    "id": "oa-12458280",
@@ -135,6 +135,28 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Maison de l'Architecture de l'Isère)"
+  },
+  {
+   "id": "fb-2396795074422159",
+   "title": "Nuit Polaire",
+   "category": "culture",
+   "venue": "Théâtre Sainte-Marie d'en Bas",
+   "city": "Grenoble",
+   "lat": 45.19209,
+   "lon": 5.733778,
+   "start": "2026-12-17T20:00:00",
+   "end": "2026-12-17T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.facebook.com/events/2396795074422159/",
+   "page_url": "https://www.facebook.com/events/2396795074422159/",
+   "summary": "À Grenoble, Théâtre Sainte-Marie d'en Bas, le jeudi 17 décembre à 20 h. Toutes les infos sur la page Facebook de l'événement",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Facebook (relevé)"
   },
   {
    "id": "oa-99595151",
@@ -1098,6 +1120,28 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "fb-1143353745125759",
+   "title": "Soirée grecque Vassilopita",
+   "category": "party",
+   "venue": "Maison de la Culture Arménienne de Grenoble et du Dauphiné",
+   "city": "Grenoble",
+   "lat": 45.178725,
+   "lon": 5.716258,
+   "start": "2027-01-30T20:30:00",
+   "end": "2027-01-30T23:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.facebook.com/events/1143353745125759/",
+   "page_url": "https://www.facebook.com/events/1143353745125759/",
+   "summary": "À Grenoble, le samedi 30 janvier à 20 h 30. Toutes les infos sur la page Facebook de l'événement",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Facebook (relevé)"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7FKqA",
    "title": "Festival Mondial de la Magie",
    "category": "theatre",
@@ -1376,8 +1420,8 @@
    "lon": 5.703343,
    "start": "2027-02-10T20:00:00",
    "end": "2027-02-10T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJRQXjs3vzikcRbzGNMMJqS7Q/photos/Af18TIq8qyZhI30HnRs1O0j7TjFN3MEkZqU0wh2WoxphGnaCvSI6IXAzq4PJNWkEck1_pFele00KZvehGek49tYLcvPdOQGi8N6kmZEiwKRiackHuNSvz9xR1E50Gubynl5ln3lTAoa76NAjiQc6FVqr0ZOpJ1saj7GMa_tMKYy0hGOf-KLFQvFYKYmVjUpDVUz35Ew64ArbD5xPnXUgCXSV2VuqUXgF8HDvIbEIwEKaBUNLW2d88S_SBsGUny5sqIK3JOzPj0c6t5JMkXsZoeRkTZ1sQkeHyTR2uWVFVVSkeqneV5DFu9cIlwqcGAnHAETYIAFw-C5hCwmTsf8hSvHo0Vo6FZmIAy__JwG7s4txI_s_SfihThi3C4sEHM1rTDKrGp9V4AeZRpXLckvm1VXmnvlEFfu2pDasrwdLYulcZdmo",
+   "image_credit": "Photo : L'AMPERAGE · L'Ampérage · Google Maps",
    "url": "https://www.ticketmaster.fr/fr/manifestation/lenaig-billet/idmanif/676744/idseance/4445108",
    "page_url": null,
    "summary": "LENAIG à Grenoble, L'AMPERAGE",
@@ -1386,7 +1430,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7us8-",

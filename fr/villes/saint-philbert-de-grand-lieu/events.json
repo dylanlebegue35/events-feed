@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:28:50",
+ "generated": "2026-12-14T18:05:32",
  "events": [
   {
    "id": "dt-14fda424-8b27-324b-8d27-4ed932b38d6a",
@@ -650,29 +650,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Shotgun)"
-  },
-  {
-   "id": "tm-ZkyMmBwZ1A7uK0f",
-   "title": "Ajna",
-   "category": "concert",
-   "venue": "LA BARAKASON",
-   "city": "Reze",
-   "lat": 47.186113,
-   "lon": -1.558315,
-   "start": "2026-12-18T20:00:00",
-   "end": "2026-12-18T20:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJYx9Whl_pBUgR6c-QZVxNa8w/photos/AV-0GLch4Dx1hZYYv4n8YAIojk0hiHS4tTgEKhFiDdpx0SErGGa8ROL1Cv_SB9lS_PzxzO2PifTslZQmd1G2pTV7oHl9dZ6me_wMUPbpQbOr0GO-XQi5wVMw7Z8wShsBfG-J3SikaQR29amTKyxDN3DhmQULO_gU5IYvg53KsMFAxkT0Vbpr_EFhdOePKndeVQMUJkFxZ0qcDgpPjFCw5b2frh1FR5HCyvPYtfI-2Zs79uLUhOo69-5dbu-Obu992dk4bSuGUcsuge_OciHXmw4HlEM-H9hKIabCS_7sPUEUFSbS9Yl4TZFxk2s-w6X0FY3k3lJzZfaPicHuNLai7FvkxqKFCXrWeTrwNuWg9zjuIyk8wBvjVOGTWrUQKbZMY1omzQvPdLoF6ZB9MoHKRKLKuE6yN-8",
-   "image_credit": "Photo : La Barakason · pierre yvon · Google Maps",
-   "url": "https://www.ticketmaster.fr/fr/manifestation/ajna-billet/idmanif/661957/idtier/18864121",
-   "page_url": null,
-   "summary": "AJNA à Nantes, LA BARAKASON",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster",
-   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7ovu3",
@@ -1480,6 +1457,28 @@
    "source": "OpenAgenda (La Soufflerie)"
   },
   {
+   "id": "oa-4249811",
+   "title": "MYRA - Nantes",
+   "category": "concert",
+   "venue": "Le Ferrailleur",
+   "city": "Nantes",
+   "lat": 47.200554,
+   "lon": -1.573734,
+   "start": "2027-01-21T20:30:00",
+   "end": "2027-01-21T22:30:00",
+   "image": "https://img.openagenda.com/main/fc6ef1cc9edd4792a137a35f02ce899d.full.image.jpg",
+   "image_credit": null,
+   "url": "https://openagenda.com/shotgun/events/myra-nantes",
+   "page_url": "https://openagenda.com/shotgun/events/myra-nantes",
+   "summary": "Krumpp Music et Mobb présentent, en accord avec Face B MYRA Artiste aux mille facettes, Myra s’impose comme une voix singulière de la nouvelle scène française. Autrice, compositrice, interprète et",
+   "price_from": 26.0,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Shotgun)"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7CaoP",
    "title": "Myra",
    "category": "concert",
@@ -1783,8 +1782,8 @@
    "lon": -1.81253,
    "start": "2027-01-30T10:00:00",
    "end": "2027-01-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJBXzLSMiiBUgRW29i5KTz7yE/photos/Af18TIqKA_R-5S9YMzS40gUzzxBCF_YDPznMwyUdyrgS6HGPgLU9ynAbM7S7dlo-eqCEN2Rzn0jUwNDEN97jD3dMk_6rF2N1TNEaOJsSb6-cUHqDuOaVjl0YPtdfx3YXXnwsIC_ZaALpOxiGxJaHjAy3DeEg4MBeCvhJ1NufbYhb699QjzHTsQUWB4KKUkm88KsxyiKujGsPLV9c0CTgb1wRN0C7ESVpxlQ3W0I2HlN-GUGV6KnLJIHxMrJBRO20mzyscOlNh_sCP-sNWLWnb1K4HOS34FXRf0B-xvSGPvk-iHyO1Mry3D9l9TmNXcYJg0GLg2NTBXhHi0ktMxsqZ-zk1D2m2bOrCIy6KqMpXB1KW07tRUHGxI8D96JZuf8lVBDQRTbNixqs-Z2vchMRS5EVoStl6ldn1Hs",
+   "image_credit": "Photo : TMP Théâtre Municipal Pazenais · Julian DRONNEAU · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Envie de rire? La Famille bijoux, goodbye Marie-Jo!. Rendez-vous à Sainte-Pazanne pour une soirée théatre",
@@ -1793,7 +1792,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-95746284",
