@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-13T22:27:21",
+  "genere": "2026-12-14T00:04:58",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -33,18 +33,20 @@
     {
       "source": "VisitHuy",
       "ok": true,
-      "page_caracteres": 6046,
+      "page_caracteres": 6042,
       "ia_a_trouve": 8,
       "gardes": 7,
       "ecartes": 1,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 47617,
-      "ia_a_trouve": 30,
-      "gardes": 30,
+      "page_caracteres": 49580,
+      "ia_a_trouve": 28,
+      "gardes": 28,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -53,7 +55,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40264,
+      "page_caracteres": 40256,
       "ia_a_trouve": 118,
       "gardes": 118,
       "ecartes": 0,
@@ -62,10 +64,12 @@
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7441,
+      "page_caracteres": 7451,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -88,9 +92,9 @@
       "source": "Pays de Herve",
       "ok": true,
       "page_caracteres": 12710,
-      "ia_a_trouve": 3,
+      "ia_a_trouve": 2,
       "gardes": 0,
-      "ecartes": 3,
+      "ecartes": 2,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -111,17 +115,17 @@
       "ia_a_trouve": 10,
       "gardes": 6,
       "ecartes": 4,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Village de Noël (Liège)",
       "ok": true,
-      "page_caracteres": 16880,
+      "page_caracteres": 16456,
       "ia_a_trouve": 37,
       "gardes": 37,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -131,8 +135,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -183,7 +185,7 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 7213,
+      "page_caracteres": 7225,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
@@ -284,7 +286,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 47
+      "fusionnes": 49
     },
     {
       "source": "Fiches Facebook",
@@ -293,7 +295,7 @@
       "annules": 3,
       "heures": 785,
       "fins": 460,
-      "billets": 268,
+      "billets": 267,
       "adresses": 355,
       "positions": 491,
       "prix": 143
@@ -301,8 +303,8 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 3,
-      "pages_lues_par_ia": 2
+      "pages_lues": 1,
+      "pages_lues_par_ia": 3
     },
     {
       "source": "Images refusées à la relecture",
@@ -317,29 +319,29 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Louvain, Namur, Charleroi, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai, Anvers"
+      "erreur": "villes gardées du passage précédent : Liège, Louvain, Charleroi, Huy, Arlon, Anvers, Gand"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 59,
+      "jamais_cherches": 64,
       "a_rechercher": 0,
-      "cherches": 59,
-      "trouvees": 45,
-      "appels_gratuits": 157,
+      "cherches": 64,
+      "trouvees": 62,
+      "appels_gratuits": 190,
       "restent": 0
     },
     {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
-      "lues": 113,
-      "lectures_du_mois": 2113,
+      "lues": 102,
+      "lectures_du_mois": 2215,
       "plafond": 4300,
-      "notes_publiees": 7291,
-      "retires": 226,
+      "notes_publiees": 7378,
+      "retires": 225,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -357,49 +359,51 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 3351
+      "a_lire": 3211
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 123,
-      "en_attente_de_note": 3788
+      "publies": 161,
+      "en_attente_de_note": 3733
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 77,
-      "cartes": 2239,
-      "reservations": 237
+      "sites_lus": 57,
+      "cartes": 2234,
+      "reservations": 234
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 48
+      "fusionnes": 44
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "fixees_a_la_main": 2,
-      "gardees": 11894,
-      "nouvelles": 297,
-      "changent_de_lieu": 0,
-      "exemples_changent_de_lieu": []
+      "gardees": 12190,
+      "nouvelles": 57,
+      "changent_de_lieu": 1,
+      "exemples_changent_de_lieu": [
+        "felicita-namur"
+      ]
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 8748,
-      "fichiers_ecrits": 43,
+      "references": 8810,
+      "fichiers_ecrits": 51,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2271,
-      "total": 2322,
+      "avec_photo": 2269,
+      "total": 2319,
       "copiees_dans_posters": 3,
-      "grandes_versions": 71,
+      "grandes_versions": 72,
       "photos_du_lieu": 48,
       "copies_effacees": 0,
       "pages_relues": 0,
@@ -418,15 +422,15 @@
       "proposables_avec_photo": 882,
       "photos_mises": 2257,
       "fichier_reecrit": false,
-      "octets": 1945340
+      "octets": 1936500
     }
   ],
-  "avec_image": 2271,
-  "total": 2322,
+  "avec_image": 2269,
+  "total": 2319,
   "photos": {
-    "sans_photo": 51,
+    "sans_photo": 50,
     "raisons": {
-      "aucune image": 50,
+      "aucune image": 49,
       "trop petite (430×257)": 1
     },
     "liste": [
@@ -441,7 +445,7 @@
       {
         "id": "web-visithuy-hivernales-au-jardin-du-cur-2026-12-05",
         "titre": "Hivernales au jardin du curé",
-        "lieu": "Jardin du curé",
+        "lieu": "Huy",
         "ville": "Huy",
         "source": "VisitHuy",
         "raison": "aucune image"
@@ -468,14 +472,6 @@
         "lieu": "grand place 17, 7500 Tournai, Belgium",
         "ville": "Tournai",
         "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "web-visithuy-concert-de-no-l-les-amis-r-unis-de-gives-2026-12-13",
-        "titre": "Concert de Noël : Les Amis réunis de Gives",
-        "lieu": "Huy",
-        "ville": "Huy",
-        "source": "VisitHuy",
         "raison": "aucune image"
       },
       {
@@ -841,27 +837,27 @@
     ]
   },
   "fiches": {
-    "total": 2322,
-    "photo": 2271,
-    "debut": 2048,
+    "total": 2319,
+    "photo": 2269,
+    "debut": 2046,
     "fin": 775,
     "prix": 458,
-    "reservation": 1146,
-    "adresse": 2226
+    "reservation": 1143,
+    "adresse": 2225
   },
-  "minutes": 13.1,
+  "minutes": 14.2,
   "durees": {
-    "Spa-Francorchamps": 5,
+    "Spa-Francorchamps": 7,
     "Manuel": 0,
-    "Pages web (IA)": 145,
-    "Agendas WordPress": 17,
+    "Pages web (IA)": 177,
+    "Agendas WordPress": 18,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 26,
+    "Ticketmaster": 31,
     "Doublons": 0,
-    "Pages des billetteries": 20,
-    "Lieux": 568,
+    "Pages des billetteries": 24,
+    "Lieux": 590,
     "Photos des événements": 2,
     "Photos des hôtels": 0
   }
