@@ -1,16 +1,12 @@
 {
-  "genere": "2026-12-14T12:39:51",
+  "genere": "2026-12-14T17:02:33",
   "sources": [
     {
       "source": "Reflektor (Liège)",
-      "ok": true,
-      "page_caracteres": 14480,
-      "ia_a_trouve": 34,
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://www.reflektor.be",
       "gardes": 34,
-      "ecartes": 0,
-      "morceaux": 3,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": ""
+      "ecartes": 0
     },
     {
       "source": "Les Ardentes (Liège)",
@@ -42,9 +38,9 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 50114,
-      "ia_a_trouve": 31,
-      "gardes": 31,
+      "page_caracteres": 51591,
+      "ia_a_trouve": 33,
+      "gardes": 33,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -53,12 +49,12 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40512,
-      "ia_a_trouve": 119,
-      "gardes": 119,
+      "page_caracteres": 40852,
+      "ia_a_trouve": 120,
+      "gardes": 120,
       "ecartes": 0,
       "morceaux": 3,
-      "reponses_coupees": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -111,10 +107,12 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10289,
-      "ia_a_trouve": 9,
-      "gardes": 7,
-      "ecartes": 2,
+      "page_caracteres": 9775,
+      "ia_a_trouve": 8,
+      "gardes": 8,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -129,21 +127,23 @@
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 6263,
-      "ia_a_trouve": 3,
-      "gardes": 3,
+      "page_caracteres": 74,
+      "ia_a_trouve": 0,
+      "gardes": 0,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
-      "extrait_reponse_ia": ""
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "Opéra Royal de Wallonie",
       "ok": true,
-      "page_caracteres": 39837,
-      "ia_a_trouve": 5,
-      "gardes": 5,
+      "page_caracteres": 14012,
+      "ia_a_trouve": 7,
+      "gardes": 7,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -162,8 +162,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -187,10 +185,12 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 7225,
+      "page_caracteres": 7195,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -227,8 +227,6 @@
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -240,16 +238,14 @@
     },
     {
       "source": "Le Comedy Ket (Bruxelles)",
-      "ok": true,
-      "recus": 50,
-      "gardes": 21,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "source": "Le King's Comedy Club (Bruxelles)",
       "ok": true,
       "recus": 50,
-      "gardes": 30,
+      "gardes": 32,
       "mal_formes": 0
     },
     {
@@ -268,10 +264,8 @@
     },
     {
       "source": "'t Uilekot (Herzele)",
-      "ok": true,
-      "recus": 5,
-      "gardes": 5,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "source": "Propositions de l'app",
@@ -288,25 +282,25 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 46
+      "fusionnes": 44
     },
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 656,
+      "fiches": 657,
       "annules": 2,
-      "heures": 649,
-      "fins": 356,
-      "billets": 247,
+      "heures": 650,
+      "fins": 357,
+      "billets": 248,
       "adresses": 280,
-      "positions": 397,
+      "positions": 398,
       "prix": 116
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 28,
-      "pages_lues_par_ia": 25
+      "pages_lues": 18,
+      "pages_lues_par_ia": 20
     },
     {
       "source": "Images refusées à la relecture",
@@ -321,29 +315,29 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Louvain, Hasselt, Bruxelles, Namur, Charleroi, Louvain-la-Neuve, Verviers, Huy"
+      "erreur": "villes gardées du passage précédent : Liège, Bruxelles, Namur, Mons, Charleroi, Louvain-la-Neuve, Verviers, Huy, Tournai, Anvers, Gand, Louvain, Bruges, Hasselt"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 59,
+      "jamais_cherches": 63,
       "a_rechercher": 0,
-      "cherches": 59,
-      "trouvees": 55,
-      "appels_gratuits": 173,
+      "cherches": 63,
+      "trouvees": 62,
+      "appels_gratuits": 188,
       "restent": 0
     },
     {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
-      "lues": 114,
-      "lectures_du_mois": 2439,
+      "lues": 95,
+      "lectures_du_mois": 2534,
       "plafond": 4300,
-      "notes_publiees": 10123,
-      "retires": 200,
+      "notes_publiees": 10217,
+      "retires": 136,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -361,53 +355,53 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 3706
+      "a_lire": 3593
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 63,
-      "en_attente_de_note": 3610
+      "publies": 56,
+      "en_attente_de_note": 3556
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 59,
-      "cartes": 3193,
-      "reservations": 348
+      "sites_lus": 46,
+      "cartes": 3200,
+      "reservations": 346
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 42
+      "fusionnes": 35
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "fixees_a_la_main": 2,
-      "gardees": 12303,
-      "nouvelles": 64,
+      "gardees": 12367,
+      "nouvelles": 57,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": []
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 8903,
-      "fichiers_ecrits": 50,
+      "references": 8966,
+      "fichiers_ecrits": 59,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2094,
-      "total": 2139,
-      "copiees_dans_posters": 5,
-      "grandes_versions": 71,
-      "photos_du_lieu": 44,
+      "avec_photo": 2090,
+      "total": 2159,
+      "copiees_dans_posters": 13,
+      "grandes_versions": 69,
+      "photos_du_lieu": 56,
       "copies_effacees": 0,
       "pages_relues": 0,
-      "secondes": 2
+      "secondes": 3
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -418,19 +412,19 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1109,
-      "proposables_avec_photo": 831,
+      "proposables": 1103,
+      "proposables_avec_photo": 830,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 1936500
     }
   ],
-  "avec_image": 2094,
-  "total": 2139,
+  "avec_image": 2090,
+  "total": 2159,
   "photos": {
-    "sans_photo": 45,
+    "sans_photo": 69,
     "raisons": {
-      "aucune image": 44,
+      "aucune image": 68,
       "trop petite (430×257)": 1
     },
     "liste": [
@@ -475,11 +469,75 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-lindy-hop-du-mardi-a-la-mi-lune-2026-12-15",
+        "titre": "Lindy Hop du mardi à La Mi'Lune",
+        "lieu": "La Mi'Lune",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-scene-ouverte-aux-olivettes-2026-12-16",
+        "titre": "Scène ouverte aux Olivettes",
+        "lieu": "Aux Olivettes",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-meet-chat-soiree-d-echange-de-langues-2026-12-16",
+        "titre": "Meet & Chat, soirée d'échange de langues",
+        "lieu": "O Bar (1er étage)",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-stand-up-wine-au-jeroboam-2026-12-16",
+        "titre": "Stand-up & Wine au Jéroboam",
+        "lieu": "Le Jéroboam",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-scene-slam-de-la-zone-2026-12-16",
+        "titre": "Scène slam de La Zone",
+        "lieu": "La Zone",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-zeudis-gourmands-la-table-d-hotes-de-la-zone-2026-12-17",
+        "titre": "Zeudis Gourmands, la table d'hôtes de La Zone",
+        "lieu": "La Zone",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-jeudredis-de-la-danse-salsa-bachata-kizomba-2026-12-17",
+        "titre": "Jeudredis de la danse : salsa, bachata, kizomba",
+        "lieu": "Dance4You School",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-1666928185025647",
         "titre": "Petit marché de Noël",
         "lieu": "Kleinveldstraat 30, Tongres, Belgique",
         "ville": "Tongres",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-diner-karaoke-du-vendredi-a-la-porte-saint-denis-2026-12-18",
+        "titre": "Dîner karaoké du vendredi à la Porte Saint Denis",
+        "lieu": "Brasserie Porte Saint Denis",
+        "ville": "Liège",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -496,6 +554,22 @@
         "lieu": "Zuiderlaan 26, 8790 Waregem, Belgium",
         "ville": "Waregem",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-la-milonga-del-viernes-a-fexhe-slins-2026-12-18",
+        "titre": "La Milonga del Viernes à Fexhe-Slins",
+        "lieu": "Otra Noche",
+        "ville": "Juprelle",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-friday4you-chez-dance4you-2026-12-18",
+        "titre": "Friday4You chez Dance4You",
+        "lieu": "Dance4You School",
+        "ville": "Liège",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -547,11 +621,43 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-milonga-du-dimanche-a-la-mi-lune-2026-12-20",
+        "titre": "Milonga du dimanche à La Mi'Lune",
+        "lieu": "La Mi'Lune",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-1349056030480208",
         "titre": "Contes d'hiver et de Noël",
         "lieu": "Rue de la Régence 3 / Regentschapsstraat 3 1000 Brussels, Be",
         "ville": "Bruxelles",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-lindy-hop-du-mardi-a-la-mi-lune-2026-12-22",
+        "titre": "Lindy Hop du mardi à La Mi'Lune",
+        "lieu": "La Mi'Lune",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-scene-ouverte-aux-olivettes-2026-12-23",
+        "titre": "Scène ouverte aux Olivettes",
+        "lieu": "Aux Olivettes",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-jeudredis-de-la-danse-salsa-bachata-kizomba-2026-12-24",
+        "titre": "Jeudredis de la danse : salsa, bachata, kizomba",
+        "lieu": "Dance4You School",
+        "ville": "Liège",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -571,6 +677,22 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-milonga-du-dimanche-a-la-mi-lune-2026-12-27",
+        "titre": "Milonga du dimanche à La Mi'Lune",
+        "lieu": "La Mi'Lune",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-lindy-hop-du-mardi-a-la-mi-lune-2026-12-29",
+        "titre": "Lindy Hop du mardi à La Mi'Lune",
+        "lieu": "La Mi'Lune",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-1982368213148476",
         "titre": "Upcycling workshop voor kinderen: De Slimme Slang",
         "lieu": "Grote Markt 9, 1800 Vilvoorde, Belgium",
@@ -579,11 +701,27 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-scene-ouverte-aux-olivettes-2026-12-30",
+        "titre": "Scène ouverte aux Olivettes",
+        "lieu": "Aux Olivettes",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-2210826859810242",
         "titre": "🎉 Nieuwjaar @DeKelt 🎉",
         "lieu": "Joseph Possozplein 6, Halle, België",
         "ville": "Hal",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-milonga-du-dimanche-a-la-mi-lune-2027-01-03",
+        "titre": "Milonga du dimanche à La Mi'Lune",
+        "lieu": "La Mi'Lune",
+        "ville": "Liège",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -611,11 +749,27 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-oufti-comedy-au-5-bar-2027-01-13",
+        "titre": "Oufti Comedy au 5 Bar",
+        "lieu": "Le 5 Bar",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-1866768581024519",
         "titre": "Moose Bar Live met De Romeo's!",
         "lieu": "Mosten 7a, 9160 Lokeren, Belgium",
         "ville": "Lokeren",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-friday4you-chez-dance4you-2027-01-15",
+        "titre": "Friday4You chez Dance4You",
+        "lieu": "Dance4You School",
+        "ville": "Liège",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -635,6 +789,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-stand-up-bottoms-up-a-la-brasserie-sauvage-2027-01-21",
+        "titre": "Stand-Up & Bottoms Up à la Brasserie Sauvage",
+        "lieu": "Brasserie Sauvage",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-801470409368305",
         "titre": "Bart Peeters & De Ideale Mannen in De Roma - extra concert!",
         "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
@@ -643,11 +805,27 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-feeling-social-pratique-salsa-bachata-kizomba-2027-02-05",
+        "titre": "Feeling Social, pratique salsa, bachata, kizomba",
+        "lieu": "Feeling Dance Studio",
+        "ville": "Grâce-Hollogne",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-2188415921906293",
         "titre": "Heather Nova in De Roma - laatste tickets!",
         "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
         "ville": "Anvers",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-oufti-comedy-au-5-bar-2027-02-10",
+        "titre": "Oufti Comedy au 5 Bar",
+        "lieu": "Le 5 Bar",
+        "ville": "Liège",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -664,6 +842,14 @@
         "lieu": "Jan van Ophemstraat, 3200 Aarschot, België",
         "ville": "Aarschot",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-stand-up-bottoms-up-a-la-brasserie-sauvage-2027-02-18",
+        "titre": "Stand-Up & Bottoms Up à la Brasserie Sauvage",
+        "lieu": "Brasserie Sauvage",
+        "ville": "Liège",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -797,28 +983,28 @@
     ]
   },
   "fiches": {
-    "total": 2139,
-    "photo": 2094,
-    "debut": 1879,
-    "fin": 656,
-    "prix": 413,
-    "reservation": 1123,
-    "adresse": 2049
+    "total": 2159,
+    "photo": 2090,
+    "debut": 1913,
+    "fin": 654,
+    "prix": 415,
+    "reservation": 1116,
+    "adresse": 2084
   },
-  "minutes": 20.7,
+  "minutes": 13.5,
   "durees": {
-    "Spa-Francorchamps": 4,
+    "Spa-Francorchamps": 7,
     "Manuel": 0,
-    "Pages web (IA)": 286,
-    "Agendas WordPress": 17,
+    "Pages web (IA)": 273,
+    "Agendas WordPress": 10,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 23,
+    "Ticketmaster": 26,
     "Doublons": 0,
-    "Pages des billetteries": 99,
-    "Lieux": 809,
-    "Photos des événements": 2,
+    "Pages des billetteries": 145,
+    "Lieux": 342,
+    "Photos des événements": 3,
     "Photos des hôtels": 0
   }
 }
