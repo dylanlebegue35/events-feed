@@ -456,6 +456,29 @@ def pages():
 
 
 # ============================================================ 3. Événements manuels
+JOURS_SEMAINE = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+
+
+def hebdo(e, jour):
+    """Les prochaines dates d'un rendez-vous de chaque semaine (« weekly:thursday »). « until » l'arrête (à revérifier
+    ensuite), « pauses » saute des périodes (blocus, vacances), « weeks » dit combien de semaines publier (6, 8 au plus)."""
+    debut = datetime.fromisoformat(e["start"])
+    duree = datetime.fromisoformat(e["end"]) - debut
+    dernier = date.fromisoformat(e.get("until") or "9999-12-31")
+    pauses = [(date.fromisoformat(a), date.fromisoformat(b)) for a, b in e.get("pauses") or []]
+    premier = TODAY + timedelta(days=(jour - TODAY.weekday()) % 7)
+    fiche = {k: v for k, v in e.items() if k not in ("until", "pauses", "weeks")}
+    out = []
+    for k in range(min(int(e.get("weeks") or 6), 8)):
+        d = premier + timedelta(weeks=k)
+        if d > dernier or any(a <= d <= b for a, b in pauses):
+            continue
+        s = datetime.combine(d, debut.time())
+        out.append({**fiche, "id": f"{e['id']}-{d}", "start": s.isoformat(timespec="seconds"),
+                    "end": (s + duree).isoformat(timespec="seconds")})
+    return out
+
+
 def manual():
     """Événements manuels (dont les relevés Facebook) ; un événement mal daté est ignoré seul, jamais toute la liste."""
     out = []
@@ -468,15 +491,12 @@ def manual():
         except (KeyError, TypeError, ValueError):
             print(f"  ! manuel ignoré (date illisible) : {str(e.get('id'))[:40]}", file=sys.stderr)
             continue
-        if e.get("recurrence") == "weekly:sunday":
-            start = datetime.fromisoformat(e["start"])
-            dur = datetime.fromisoformat(e["end"]) - start
-            d = TODAY + timedelta(days=(6 - TODAY.weekday()) % 7)  # prochain dimanche
-            for k in range(6):
-                day = d + timedelta(weeks=k)
-                s = datetime.combine(day, start.time())
-                out.append({**e, "id": f"{e['id']}-{day}", "start": s.isoformat(timespec="seconds"),
-                            "end": (s + dur).isoformat(timespec="seconds")})
+        rec = str(e.get("recurrence") or "")
+        if rec.startswith("weekly:") and rec[7:] in JOURS_SEMAINE:
+            try:
+                out.extend(hebdo(e, JOURS_SEMAINE.index(rec[7:])))
+            except (KeyError, TypeError, ValueError, OverflowError):
+                print(f"  ! rendez-vous de la semaine ignoré (réglage illisible) : {str(e.get('id'))[:40]}", file=sys.stderr)
         elif datetime.fromisoformat(e["end"]).date() >= TODAY:
             out.append(e)
     return out
