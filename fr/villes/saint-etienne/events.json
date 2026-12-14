@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:03:21",
+ "generated": "2026-12-14T22:28:35",
  "events": [
   {
    "id": "dt-1635f8b0-cacb-38e7-85c2-6e16ba4f9ba3",
@@ -44,6 +44,64 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-saint-etienne-2026-12-14",
+   "title": "Blind test du lundi au Ninkasi Saint-Étienne",
+   "category": "geek",
+   "venue": "Ninkasi Saint-Étienne",
+   "city": "Saint-Étienne",
+   "lat": 45.45405,
+   "lon": 4.38963,
+   "start": "2026-12-14T20:00:00",
+   "end": "2026-12-14T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "summary": "Blind test musical en équipes au Ninkasi Saint-Étienne, les scores s'affichent en direct sur les écrans",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": "Chaque lundi dès 20 h",
+   "address": "11 rue Barrouin, 42000 Saint-Étienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-jam-du-lundi-au-solar-2026-12-14",
+   "title": "Jam du lundi au Solar",
+   "category": "concert",
+   "venue": "Le Solar",
+   "city": "Saint-Étienne",
+   "lat": 45.43605,
+   "lon": 4.38427,
+   "start": "2026-12-14T20:30:00",
+   "end": "2026-12-14T23:30:00",
+   "image": "https://le-solar.fr/wp-content/uploads/2026/09/Quartet-Crescent-Photo-HD.credit-PJ-Tardy-2048x1356.jpg",
+   "image_credit": "Photo : Le Solar",
+   "url": "https://le-solar.fr/evenement/jam-session-136/",
+   "page_url": "https://le-solar.fr/evenement/jam-session-136/",
+   "summary": "Jam jazz et musiques improvisées, ouverte à tous, avec ou sans instrument",
+   "price_from": null,
+   "free": false,
+   "price_note": "Carte de membre à prix libre dès 5 € (valable toute la saison)",
+   "hours": "Chaque lundi dès 20 h 30",
+   "address": "Avenue Émile Loubet, 42000 Saint-Étienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-629228",
@@ -583,28 +641,6 @@
    "image_lieu": true
   },
   {
-   "id": "dt-74a9be8f-c329-377c-a247-2f05dd8df586",
-   "title": "Aprés midi Scrabble et jeux divers",
-   "category": "culture",
-   "venue": "Médiathèque",
-   "city": "Riotord",
-   "lat": 45.231505,
-   "lon": 4.402567,
-   "start": "2026-12-19T15:00:00",
-   "end": "2026-12-19T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://hautpaysduvelay-tourisme.fr/",
-   "page_url": null,
-   "summary": "à partir de 15h aprés midi Scrabble et jeux divers ouvert à tous",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
    "id": "dt-f14c5791-b5ea-328c-b2e2-6975f118a5d4",
    "title": "Marché de Noël nocturne",
    "category": "food",
@@ -738,6 +774,36 @@
    "source": "Facebook (relevé)"
   },
   {
+   "id": "rdv-dimanches-latino-2026-12-20",
+   "title": "Dimanches latino",
+   "category": "party",
+   "venue": "Ninkasi Saint-Étienne",
+   "city": "Saint-Étienne",
+   "lat": 45.45405,
+   "lon": 4.38963,
+   "start": "2026-12-20T15:00:00",
+   "end": "2026-12-20T18:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ninkasi.fr/agenda/dimanches-latino-%c2%b7-cours-de-salsa/",
+   "page_url": "https://www.ninkasi.fr/agenda/dimanches-latino-%c2%b7-cours-de-salsa/",
+   "summary": "Initiation salsa et bachata de 15h à 16h puis danse libre",
+   "price_from": null,
+   "free": true,
+   "price_note": "Gratuit",
+   "hours": "Chaque dimanche dès 15 h",
+   "address": "11 rue Barrouin, 42000 Saint-Étienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A780GV",
    "title": "Les 2 Roses et le Mechant Gnome",
    "category": "theatre",
@@ -760,95 +826,6 @@
    "source": "Ticketmaster"
   },
   {
-   "id": "dt-f4090691-d6de-364f-ac4d-bcb9a31cab9b",
-   "title": "atelier initiation pyrogravure ados/adultes",
-   "category": "workshop",
-   "venue": "artThérafa",
-   "city": "Riotord",
-   "lat": 45.231014,
-   "lon": 4.401447,
-   "start": "2026-12-21T09:30:00",
-   "end": "2026-12-22T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Initiez vous aux techniques d pyrogravures et créez des motifs hivernaux en jouant sur les lignes , les textures et les contrastes. Atelier pour ado/adultes - matériel et collation compris. 15€ ou 25€ duo parent/enfant",
-   "price_from": 30.0,
-   "free": null,
-   "hours": "2 dates : lun. 21 et mar. 22 déc.",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-212a8037-dcf5-3063-9f53-030851160461",
-   "title": "Atelier métal à repousser: suspensions de Noël",
-   "category": "concert",
-   "venue": "artThérafa",
-   "city": "Riotord",
-   "lat": 45.231014,
-   "lon": 4.401447,
-   "start": "2026-12-21T10:00:00",
-   "end": "2026-12-22T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Découvrez l’art du métal à repousser et créez vos décorations uniques sur le thème de l’hiver et de Noël. Tout public - 20€ ou 35€ (parent/enfant) matériel et collation compris",
-   "price_from": 20.0,
-   "free": null,
-   "hours": "2 dates : lun. 21 et mar. 22 déc.",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-56719f84-4817-346a-b070-13dacd478be4",
-   "title": "Quête Interactive Le Secret de Sainte-Croix",
-   "category": "sport",
-   "venue": "Chartreuse de Sainte-Croix-en-Jarez",
-   "city": "Sainte-Croix-en-Jarez",
-   "lat": 45.479438,
-   "lon": 4.647418,
-   "start": "2026-12-21T10:00:00",
-   "end": "2026-12-21T10:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJS9GC7_8D9UcRf-YGn_UOST8/photos/AV-0GLe4SidhWrjHJ4EY5lr6KMxIhuHcI93EGnIHln1y9wtvph0NzQC1lVFtKXbRLImqcpksN3U2jHqLypSQ4hgDmMIcWbMEGA1eTnBiYKZQg-SN1YEeTXjsIAZZrqgg0dbr-AUN9xJdfV8SrlyewtOneEc0ZgoUt6UC1eEEm37nHLr5zxpOC4IqLNmL7Hs7Xs2e9jNrifgRjITY_LPtDd1pYBoNQQALLA2iJeQb7jjJegMlNivLlkb9TRtzn3kINvTidRJkS76Dj7rGoodZsv3kzOYdpHs6hCFWitCbjEM1geGMnYemz_5NhTrOS82gd8wKb0AEl0Or5Q3-5-5dFaqmDlcqeTfYYBc3kjnarwp5QBaDbDn9xU7AnReg6Jkz9DA4IaWWbPh_UaKTr2SS-fKEwbv4KmQ",
-   "image_credit": "Photo : Chartreuse de Sainte-Croix-en-Jarez · Site de la Chartreuse Sainte-Croix-en-Jarez · Google Maps",
-   "url": null,
-   "page_url": null,
-   "summary": "Une enquête passionnante qui vous fera voyager au cours des huit siècles d’histoire de la Chartreuse de Sainte-Croix et vous immerger dans différents lieux incontournables du village grâce à la réalité augmentée et virtuelle",
-   "price_from": 10.0,
-   "free": null,
-   "hours": "Heure non précisée (voir l'office de tourisme)",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
-  },
-  {
-   "id": "dt-0c25e86b-83bb-348e-9dd9-81c3d59ecb5b",
-   "title": "Atelier aquarelle carte de voeux",
-   "category": "workshop",
-   "venue": "artThérafa",
-   "city": "Riotord",
-   "lat": 45.231014,
-   "lon": 4.401447,
-   "start": "2026-12-21T14:00:00",
-   "end": "2026-12-23T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Initiez vous à l’aquarelle et réalisez vos cartes de vœux dans une ambiance créative et conviviale. tout public - 15€ ou 25€ (parent/enfant) matériel et collation compris",
-   "price_from": 15.0,
-   "free": null,
-   "hours": "2 dates : lun. 21 et mer. 23 déc.",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A7oOZ9",
    "title": "La Conference des Monstres",
    "category": "theatre",
@@ -869,6 +846,64 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-saint-etienne-2026-12-21",
+   "title": "Blind test du lundi au Ninkasi Saint-Étienne",
+   "category": "geek",
+   "venue": "Ninkasi Saint-Étienne",
+   "city": "Saint-Étienne",
+   "lat": 45.45405,
+   "lon": 4.38963,
+   "start": "2026-12-21T20:00:00",
+   "end": "2026-12-21T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "summary": "Blind test musical en équipes au Ninkasi Saint-Étienne, les scores s'affichent en direct sur les écrans",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": "Chaque lundi dès 20 h",
+   "address": "11 rue Barrouin, 42000 Saint-Étienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-jam-du-lundi-au-solar-2026-12-21",
+   "title": "Jam du lundi au Solar",
+   "category": "concert",
+   "venue": "Le Solar",
+   "city": "Saint-Étienne",
+   "lat": 45.43605,
+   "lon": 4.38427,
+   "start": "2026-12-21T20:30:00",
+   "end": "2026-12-21T23:30:00",
+   "image": "https://le-solar.fr/wp-content/uploads/2026/09/Quartet-Crescent-Photo-HD.credit-PJ-Tardy-2048x1356.jpg",
+   "image_credit": "Photo : Le Solar",
+   "url": "https://le-solar.fr/evenement/jam-session-136/",
+   "page_url": "https://le-solar.fr/evenement/jam-session-136/",
+   "summary": "Jam jazz et musiques improvisées, ouverte à tous, avec ou sans instrument",
+   "price_from": null,
+   "free": false,
+   "price_note": "Carte de membre à prix libre dès 5 € (valable toute la saison)",
+   "hours": "Chaque lundi dès 20 h 30",
+   "address": "Avenue Émile Loubet, 42000 Saint-Étienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A780v7",
@@ -938,6 +973,36 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-dimanches-latino-2026-12-27",
+   "title": "Dimanches latino",
+   "category": "party",
+   "venue": "Ninkasi Saint-Étienne",
+   "city": "Saint-Étienne",
+   "lat": 45.45405,
+   "lon": 4.38963,
+   "start": "2026-12-27T15:00:00",
+   "end": "2026-12-27T18:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ninkasi.fr/agenda/dimanches-latino-%c2%b7-cours-de-salsa/",
+   "page_url": "https://www.ninkasi.fr/agenda/dimanches-latino-%c2%b7-cours-de-salsa/",
+   "summary": "Initiation salsa et bachata de 15h à 16h puis danse libre",
+   "price_from": null,
+   "free": true,
+   "price_note": "Gratuit",
+   "hours": "Chaque dimanche dès 15 h",
+   "address": "11 rue Barrouin, 42000 Saint-Étienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7owr_",
    "title": "Le Concert de Noel",
    "category": "theatre",
@@ -958,6 +1023,34 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-saint-etienne-2026-12-28",
+   "title": "Blind test du lundi au Ninkasi Saint-Étienne",
+   "category": "geek",
+   "venue": "Ninkasi Saint-Étienne",
+   "city": "Saint-Étienne",
+   "lat": 45.45405,
+   "lon": 4.38963,
+   "start": "2026-12-28T20:00:00",
+   "end": "2026-12-28T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "summary": "Blind test musical en équipes au Ninkasi Saint-Étienne, les scores s'affichent en direct sur les écrans",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": "Chaque lundi dès 20 h",
+   "address": "11 rue Barrouin, 42000 Saint-Étienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7oEZt",
@@ -1002,28 +1095,6 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
-  },
-  {
-   "id": "dt-6f21e48c-dabf-3623-8653-5b99269a2b8e",
-   "title": "Réveillon du 31 décembre",
-   "category": "sport",
-   "venue": "LE CHAMBON",
-   "city": "Monistrol-sur-Loire",
-   "lat": 45.327952,
-   "lon": 4.158152,
-   "start": "2026-12-31T20:00:00",
-   "end": "2026-12-31T20:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Soirée du 31 décembre avec repas et soirée animée par Marc animation",
-   "price_from": 79.0,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "tm-ZkyMmBwZ1A73voz",
@@ -1427,28 +1498,6 @@
    "tags": [],
    "source": "Ticketmaster",
    "image_lieu": true
-  },
-  {
-   "id": "oa-98024993",
-   "title": "Caché dans son buisson de lavande, Cyrano sentait bon la lessive",
-   "category": "culture",
-   "venue": "Salle Polyvalente",
-   "city": "Riotord",
-   "lat": 45.231977,
-   "lon": 4.401086,
-   "start": "2027-01-22T20:30:00",
-   "end": "2027-01-22T21:30:00",
-   "image": "https://img.openagenda.com/main/58e57c795ee6404fb9ba79662ee0a15d.full.image.jpg",
-   "image_credit": "Guy Labadens",
-   "url": "https://openagenda.com/accueil-agenda-spectacle-vivant-drac-na/events/cache-dans-son-buisson-de-lavande-cyrano-sentait-bon-la-lessive-3548046",
-   "page_url": "https://openagenda.com/accueil-agenda-spectacle-vivant-drac-na/events/cache-dans-son-buisson-de-lavande-cyrano-sentait-bon-la-lessive-3548046",
-   "summary": "Compagnie Hecho en casa",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Accueil agenda spectacle vivant - DRAC : Nouvelle-Aquitaine)"
   },
   {
    "id": "tm-ZkyMmBwZ1A7uJqx",
