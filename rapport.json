@@ -1,10 +1,10 @@
 {
-  "genere": "2026-12-14T00:04:58",
+  "genere": "2026-12-14T10:24:13",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
-      "page_caracteres": 14880,
+      "page_caracteres": 14471,
       "ia_a_trouve": 33,
       "gardes": 33,
       "ecartes": 0,
@@ -37,8 +37,6 @@
       "ia_a_trouve": 8,
       "gardes": 7,
       "ecartes": 1,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -48,16 +46,14 @@
       "ia_a_trouve": 28,
       "gardes": 28,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40256,
-      "ia_a_trouve": 118,
-      "gardes": 118,
+      "page_caracteres": 39971,
+      "ia_a_trouve": 117,
+      "gardes": 117,
       "ecartes": 0,
       "extrait_reponse_ia": ""
     },
@@ -68,16 +64,18 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Province de Liège",
-      "ok": false,
-      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 60 pour https://www.provincedeliege.be",
-      "gardes": 5,
-      "ecartes": 0
+      "ok": true,
+      "page_caracteres": 13557,
+      "ia_a_trouve": 4,
+      "gardes": 4,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Stavelot",
@@ -91,7 +89,7 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 12710,
+      "page_caracteres": 12707,
       "ia_a_trouve": 2,
       "gardes": 0,
       "ecartes": 2,
@@ -102,19 +100,23 @@
     {
       "source": "Ville de Huy",
       "ok": true,
-      "page_caracteres": 5985,
+      "page_caracteres": 6009,
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 12454,
-      "ia_a_trouve": 10,
-      "gardes": 6,
-      "ecartes": 4,
+      "page_caracteres": 10289,
+      "ia_a_trouve": 9,
+      "gardes": 7,
+      "ecartes": 2,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -122,10 +124,8 @@
       "ok": true,
       "page_caracteres": 16456,
       "ia_a_trouve": 37,
-      "gardes": 37,
-      "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
+      "gardes": 33,
+      "ecartes": 4,
       "extrait_reponse_ia": ""
     },
     {
@@ -140,10 +140,12 @@
     {
       "source": "Opéra Royal de Wallonie",
       "ok": true,
-      "page_caracteres": 40039,
-      "ia_a_trouve": 7,
-      "gardes": 7,
+      "page_caracteres": 39837,
+      "ia_a_trouve": 5,
+      "gardes": 5,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -189,17 +191,17 @@
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Botanique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 4178,
+      "page_caracteres": 4195,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -223,10 +225,12 @@
     {
       "source": "Mars – Mons arts de la scène",
       "ok": true,
-      "page_caracteres": 12276,
+      "page_caracteres": 12019,
       "ia_a_trouve": 9,
       "gardes": 9,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -247,7 +251,7 @@
       "source": "Le King's Comedy Club (Bruxelles)",
       "ok": true,
       "recus": 50,
-      "gardes": 31,
+      "gardes": 30,
       "mal_formes": 0
     },
     {
@@ -281,30 +285,30 @@
       "source": "Facebook (service tiers)",
       "ok": true,
       "etat": "pas encore l'heure",
-      "gardes": 100
+      "gardes": 99
     },
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 49
+      "fusionnes": 45
     },
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 794,
-      "annules": 3,
-      "heures": 785,
-      "fins": 460,
-      "billets": 267,
-      "adresses": 355,
-      "positions": 491,
-      "prix": 143
+      "fiches": 656,
+      "annules": 2,
+      "heures": 649,
+      "fins": 356,
+      "billets": 247,
+      "adresses": 280,
+      "positions": 397,
+      "prix": 116
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 1,
-      "pages_lues_par_ia": 3
+      "pages_lues": 5,
+      "pages_lues_par_ia": 4
     },
     {
       "source": "Images refusées à la relecture",
@@ -314,34 +318,34 @@
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 36
+      "appliquees": 35
     },
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Louvain, Charleroi, Huy, Arlon, Anvers, Gand"
+      "erreur": "villes gardées du passage précédent : Liège, Tournai, Anvers, Louvain, Bruges, Hasselt, Namur, Louvain-la-Neuve"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 64,
+      "jamais_cherches": 55,
       "a_rechercher": 0,
-      "cherches": 64,
-      "trouvees": 62,
-      "appels_gratuits": 190,
+      "cherches": 55,
+      "trouvees": 50,
+      "appels_gratuits": 160,
       "restent": 0
     },
     {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
-      "lues": 102,
-      "lectures_du_mois": 2215,
+      "lues": 110,
+      "lectures_du_mois": 2325,
       "plafond": 4300,
-      "notes_publiees": 7378,
-      "retires": 225,
+      "notes_publiees": 7477,
+      "retires": 214,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -359,55 +363,53 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 3211
+      "a_lire": 3054
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 161,
-      "en_attente_de_note": 3733
+      "publies": 219,
+      "en_attente_de_note": 3674
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 57,
-      "cartes": 2234,
+      "sites_lus": 58,
+      "cartes": 2245,
       "reservations": 234
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 44
+      "fusionnes": 45
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "fixees_a_la_main": 2,
-      "gardees": 12190,
-      "nouvelles": 57,
-      "changent_de_lieu": 1,
-      "exemples_changent_de_lieu": [
-        "felicita-namur"
-      ]
+      "gardees": 12247,
+      "nouvelles": 59,
+      "changent_de_lieu": 0,
+      "exemples_changent_de_lieu": []
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 8810,
-      "fichiers_ecrits": 51,
+      "references": 8849,
+      "fichiers_ecrits": 46,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2269,
-      "total": 2319,
-      "copiees_dans_posters": 3,
-      "grandes_versions": 72,
-      "photos_du_lieu": 48,
+      "avec_photo": 2089,
+      "total": 2134,
+      "copiees_dans_posters": 1,
+      "grandes_versions": 71,
+      "photos_du_lieu": 44,
       "copies_effacees": 0,
-      "pages_relues": 0,
-      "secondes": 2
+      "pages_relues": 38,
+      "secondes": 32
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -418,19 +420,19 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1186,
-      "proposables_avec_photo": 882,
+      "proposables": 1107,
+      "proposables_avec_photo": 830,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 1936500
     }
   ],
-  "avec_image": 2269,
-  "total": 2319,
+  "avec_image": 2089,
+  "total": 2134,
   "photos": {
-    "sans_photo": 50,
+    "sans_photo": 45,
     "raisons": {
-      "aucune image": 49,
+      "aucune image": 44,
       "trop petite (430×257)": 1
     },
     "liste": [
@@ -451,9 +453,9 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-1803317727670891",
-        "titre": "Marché de Noël",
-        "lieu": "Place de Bruyeres-en-Vosges, 6690 Vielsalm, Belgique",
+        "id": "fbx-1636600284881202",
+        "titre": "🎅🎄 La Quille au Marché de Noël de Vielsalm 🎳🍻",
+        "lieu": "Avenue de la Salm 5, Vielsalm, Belgique",
         "ville": "Vielsalm",
         "source": "Facebook (extension)",
         "raison": "aucune image"
@@ -464,46 +466,6 @@
         "lieu": "Huy",
         "ville": "Huy",
         "source": "VisitHuy",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-29467729439545690",
-        "titre": "Acte I Du marché de Noël",
-        "lieu": "grand place 17, 7500 Tournai, Belgium",
-        "ville": "Tournai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2099154100732311",
-        "titre": "✨ NOEL & CO – Kerst op de oprit ✨",
-        "lieu": "Patershofstraat 5, 9800 Deinze, België",
-        "ville": "Deinze",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1169161828961613",
-        "titre": "Atelier et dédicace avec Le petit atelier de Julie",
-        "lieu": "4, Place Cockerill , 4000 Liège, Belgium",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1884001525934415",
-        "titre": "🎯 TOURNOI DE FLÉCHETTES – LE TEMPEL’S 🎯",
-        "lieu": "place Didier 17, 6700 Arlon, Belgium",
-        "ville": "Arlon",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1886893739421563",
-        "titre": "Dernière visite guidée de l'exposition MIROIR MIROIR – BIP 2026",
-        "lieu": "Quai Paul van Hoegaerden 2, 4000 Liège, Belgium",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -837,28 +799,28 @@
     ]
   },
   "fiches": {
-    "total": 2319,
-    "photo": 2269,
-    "debut": 2046,
-    "fin": 775,
-    "prix": 458,
-    "reservation": 1143,
-    "adresse": 2225
+    "total": 2134,
+    "photo": 2089,
+    "debut": 1889,
+    "fin": 656,
+    "prix": 416,
+    "reservation": 1118,
+    "adresse": 2047
   },
-  "minutes": 14.2,
+  "minutes": 13.4,
   "durees": {
-    "Spa-Francorchamps": 7,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 177,
-    "Agendas WordPress": 18,
+    "Pages web (IA)": 166,
+    "Agendas WordPress": 17,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 31,
+    "Ticketmaster": 24,
     "Doublons": 0,
-    "Pages des billetteries": 24,
-    "Lieux": 590,
-    "Photos des événements": 2,
+    "Pages des billetteries": 25,
+    "Lieux": 530,
+    "Photos des événements": 32,
     "Photos des hôtels": 0
   }
 }
