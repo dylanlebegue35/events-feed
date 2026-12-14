@@ -58,9 +58,10 @@ def ecoule(limite):
 
 def note(source, **kw):
     if "erreur" in kw:            # le rapport est public : pas d'adresse signée ni de texte arbitraire d'une source
-        erreur, cle = str(kw["erreur"]), (os.environ.get("TICKETMASTER_KEY") or "").strip()
-        if cle:                   # ceinture en plus : la clé du passage n'est jamais recopiée
-            erreur = erreur.replace(cle, "***").replace(quote(cle), "***")
+        erreur = str(kw["erreur"])
+        for cle in ((os.environ.get(v) or "").strip() for v in ("TICKETMASTER_KEY", "ANTHROPIC_API_KEY")):
+            if cle:               # ceinture en plus : les clés du passage ne sont jamais recopiées
+                erreur = erreur.replace(cle, "***").replace(quote(cle), "***")
         kw["erreur"] = re.sub(r"[^\w\s:().,'/=+-]", " ", URL_SIGNEE.sub(" [adresse retirée] ", erreur))[:200]
     RAPPORT["sources"].append(dict(source=source, **kw))
     print(f"[{(time.time() - DEBUT) / 60:.1f} min] {source} : " + ", ".join(f"{k}={v}" for k, v in kw.items()), flush=True)
@@ -1504,6 +1505,55 @@ def agendas_wordpress_fr(maintenant, horizon):
     return out, pannes
 
 
+# Agendas HTML de salles lus par l'IA (14/12/2026) : même lecture et mêmes garde-fous que les agendas belges
+# (build_events.agendas_ia : une lecture par jour, plafond d'appels, salle/ville/position de la config, liens du site).
+AGENDAS_IA_FILE = FR / "agendas_ia.json"
+AGENDAS_IA_CACHE = FR / "cache" / "agendas_ia.json"   # enregistré avec fr/ par update-fr.yml
+AGENDAS_IA_PLAFOND = 18        # appels à l'IA par jour au plus (17 agendas, un appel chacun) : 0,18 $ par jour dans le pire cas
+AGENDAS_IA_SECONDES = 6 * 60   # plus de nouvelle lecture après 6 min dans cette étape (≈ 3 min d'habitude)
+
+
+def agendas_ia_fr_config():
+    """Les agendas valables de fr/agendas_ia.json : https, en France, près d'une ville ouverte."""
+    return [s for s in (lire_json(AGENDAS_IA_FILE, {}).get("agendas") or []) if be.agenda_ia_valable(s)
+            and s.get("enabled", True) and hote_propre(s.get("url")) and _en_france((s.get("lat"), s.get("lon")))
+            and villes_dans_le_rayon(float(s["lat"]), float(s["lon"]), villes())]
+
+
+def agendas_ia_fr(maintenant, horizon, rdv=()):
+    """Les dates des agendas lus par l'IA, au format du robot France. Sans clé ANTHROPIC_API_KEY, aucune page n'est lue
+    (la dernière lecture de 4 jours au plus est reprise). Une date qu'un rendez-vous vérifié publie déjà (même salle, même
+    soir) est sautée."""
+    cfg = agendas_ia_fr_config()
+    cache = lire_json(AGENDAS_IA_CACHE, {})
+    cache = cache if isinstance(cache, dict) else {}
+    evs, lignes = be.agendas_ia(cfg, cache, lambda: ecrire_json(AGENDAS_IA_CACHE, cache, indent=0, trie=True),
+                                plafond=AGENDAS_IA_PLAFOND, a_lire=lambda s, i: True, secondes=AGENDAS_IA_SECONDES,
+                                fini=lambda: ecoule(FIN_SOURCES + 6 * 60), cle=bool(os.environ.get("ANTHROPIC_API_KEY")),
+                                aujourd_hui=maintenant.date())
+    par_nom = {s["name"]: s for s in cfg}
+    out, deja = [], 0
+    for e in evs:
+        try:
+            s = par_nom[e["source"]]
+            debut, fin = datetime.fromisoformat(e["start"]), datetime.fromisoformat(e["end"])
+            mots = e.get("tags") or ()
+            if fin < maintenant or debut > horizon or pas_une_sortie(e["title"], mots=mots) \
+                    or ENFANTS.search(f"{e['title']} {' '.join(mots)}"):
+                continue
+            if any(be.meme_soiree(e, r) for r in rdv):
+                deja += 1
+                continue
+            image = e.get("image")
+            out.append({**e, "title": texte(e["title"], 200), "venue": texte(e["venue"], 120), "city": texte(s["city"], 60),
+                        "summary": texte(e.get("summary"), 300) or texte(e["title"], 200),
+                        "_images": [image] if image else [], "image": None, "image_credit": None, "hours": None,
+                        "_dep": str(s.get("dep") or "") or None})
+        except Exception:
+            continue
+    return out, lignes, deja
+
+
 def _mots_proches(a, b):
     ta, tb = be._plain_tokens(a), be._plain_tokens(b)
     return bool(ta and tb) and len(ta & tb) / min(len(ta), len(tb)) >= 0.5
@@ -2495,8 +2545,26 @@ def main(choix=()):
             n += 1 if ranger_tout(e) else 0
         note("Rendez-vous réguliers (fr/rendez_vous.json)", evenements=len(evs), ranges=n, deja_publies=deja)
     except Exception as ex:
+        evs = []
         panne(RDV_SOURCE)
         note("Rendez-vous réguliers (fr/rendez_vous.json)", ok=False, erreur=str(ex)[:200])
+    # 3 ter) agendas HTML de salles lus par l'IA (fr/agendas_ia.json), une fois par jour, après Ticketmaster (qui s'arrête à
+    # FIN_SOURCES) et après les rendez-vous (une même soirée n'est publiée qu'une fois, par le rendez-vous vérifié)
+    t = time.time()
+    try:
+        evs_ia, lignes, deja = agendas_ia_fr(maintenant, horizon, rdv=evs)
+        n = sum(1 for e in evs_ia if ranger_tout(e))
+        for l_ in lignes:
+            if not l_.get("ok"):
+                print(f"  ! {l_.get('source')} : {l_.get('erreur')}", file=sys.stderr)
+        bilan = lignes[-1] if lignes else {}
+        note("Agendas lus par l'IA (fr/agendas_ia.json)", evenements=len(evs_ia), ranges=n, deja_publies=deja,
+             appels_ia_du_jour=bilan.get("appels_ia_du_jour"), sans_cle=bilan.get("sans_cle"),
+             en_panne=sorted(str(l_.get("source")) for l_ in lignes[:-1] if not l_.get("ok")), secondes=round(time.time() - t))
+    except Exception as ex:
+        for s_ in agendas_ia_fr_config():
+            panne_agenda(s_)
+        note("Agendas lus par l'IA (fr/agendas_ia.json)", ok=False, erreur=str(ex)[:200])
 
     # petites villes complétées jusqu'à 25 km avec ce que le passage a déjà lu (seulement au passage complet, où l'on a tout)
     completees = {}

@@ -215,6 +215,157 @@
       "category_hint": "culture",
       "enabled": false,
       "_note": "Testé le 13/10/2026 : calendrier chargé par JavaScript, pas lisible sans navigateur invisible."
+    },
+    {
+      "name": "Café Cabron (Anvers)",
+      "url": "https://www.cafecabron.be/",
+      "city": "Anvers",
+      "venue": "Café Cabron",
+      "lat": 51.2212,
+      "lon": 4.4017,
+      "category_hint": "concert",
+      "agenda_ia": true,
+      "enabled": true,
+      "alias": [
+        "Cabron"
+      ]
+    },
+    {
+      "name": "Trefpunt (Gand)",
+      "url": "https://trefpuntfestival.be/programma",
+      "city": "Gand",
+      "venue": "Trefpunt Café",
+      "lat": 51.0561,
+      "lon": 3.7271,
+      "category_hint": "concert",
+      "agenda_ia": true,
+      "enabled": true,
+      "alias": [
+        "Trefpunt"
+      ]
+    },
+    {
+      "name": "The Music Village (Bruxelles)",
+      "url": "https://www.themusicvillage.com/en/program",
+      "city": "Bruxelles",
+      "venue": "The Music Village",
+      "lat": 50.8469,
+      "lon": 4.351,
+      "category_hint": "concert",
+      "agenda_ia": true,
+      "enabled": true,
+      "alias": [
+        "Music Village"
+      ]
+    },
+    {
+      "name": "Kavka (Anvers)",
+      "url": "https://kavka.be/programma/",
+      "city": "Anvers",
+      "venue": "Kavka Oudaan",
+      "lat": 51.2154,
+      "lon": 4.4033,
+      "category_hint": "concert",
+      "agenda_ia": true,
+      "enabled": true,
+      "alias": [
+        "Kavka"
+      ]
+    },
+    {
+      "name": "Kinky Star (Gand)",
+      "url": "https://www.kinkystar.com/nl",
+      "city": "Gand",
+      "venue": "Kinky Star",
+      "lat": 51.0558,
+      "lon": 3.7285,
+      "category_hint": "concert",
+      "agenda_ia": true,
+      "enabled": true
+    },
+    {
+      "name": "Amai Comedy Club (Gand)",
+      "url": "https://www.amaicomedyclub.com/",
+      "city": "Gand",
+      "venue": "Amai Comedy Club",
+      "lat": 51.0562,
+      "lon": 3.717,
+      "category_hint": "theatre",
+      "agenda_ia": true,
+      "enabled": true,
+      "alias": [
+        "Amai"
+      ]
+    },
+    {
+      "name": "STUK (Louvain)",
+      "url": "https://www.stuk.be/nl/agenda",
+      "city": "Louvain",
+      "venue": "STUK",
+      "lat": 50.8739,
+      "lon": 4.6991,
+      "category_hint": "theatre",
+      "agenda_ia": true,
+      "enabled": true,
+      "alias": [
+        "STUKcafé",
+        "STUK café"
+      ]
+    },
+    {
+      "name": "Cactus (Bruges)",
+      "url": "https://www.cactusmusic.be/EN/Concerts/Calendar",
+      "city": "Bruges",
+      "venue": "Cactus Club",
+      "lat": 51.1966,
+      "lon": 3.2257,
+      "category_hint": "concert",
+      "agenda_ia": true,
+      "enabled": true,
+      "alias": [
+        "Cactus Muziekcentrum"
+      ]
+    },
+    {
+      "name": "Magasin 4 (Bruxelles)",
+      "url": "https://magasin4.be/",
+      "city": "Bruxelles",
+      "venue": "Magasin 4",
+      "lat": 50.8693,
+      "lon": 4.3535,
+      "category_hint": "concert",
+      "agenda_ia": true,
+      "enabled": true,
+      "alias": [
+        "Magasin4"
+      ]
+    },
+    {
+      "name": "Chez Guillaume (Namur)",
+      "url": "https://chezguillaume.be/events/",
+      "city": "Namur",
+      "venue": "Chez Guillaume",
+      "lat": 50.4641,
+      "lon": 4.8605,
+      "category_hint": "theatre",
+      "agenda_ia": true,
+      "enabled": true
+    },
+    {
+      "name": "VK Vaartkapoen (Molenbeek)",
+      "url": "https://www.vaartkapoen.be/en/VKconcerts",
+      "city": "Molenbeek-Saint-Jean",
+      "venue": "VK Vaartkapoen",
+      "lat": 50.8567,
+      "lon": 4.3386,
+      "category_hint": "concert",
+      "agenda_ia": true,
+      "enabled": true,
+      "alias": [
+        "Vaartkapoen",
+        "VK",
+        "VK Concerts"
+      ]
     }
   ],
   "agendas_wordpress": [
@@ -312,5 +463,6 @@
   {"name": "Flordi", "url": "https://flordi.be", "city": "Gand", "venue": "Flordi", "category_hint": "culture", "enabled": true, "max_dates_par_titre": 2, "ignore_titles": "(?i)(taalcaf|buurtrestaurant|table de conversation|cercle de lecture|infosessie|info-?avond|s[\u00e9e]ance d.information|fit-uurtje|crossgym|zwerfvuil|food ?truck|collecte|conseil|r[ée]union|m[ée]ditation|zumba|bloemschikken|zitting|raad\\b|enqu[êe]te|^(scolaire|s[ée]ance scolaire|stage|fermeture|ouverture|inscriptions?|option\\b|geen )|\\bstage\\b|don de sang|collecte de sang|permanence|heure du livre|yoga|atelier .*(hebdo|adultes))"},
   {"name": "L'Emporium", "url": "https://lemporium.be", "city": "Lobbes", "venue": "L'Emporium", "category_hint": "geek", "enabled": true, "max_dates_par_titre": 2, "ignore_titles": "(?i)(taalcaf|buurtrestaurant|table de conversation|cercle de lecture|infosessie|info-?avond|s[\u00e9e]ance d.information|fit-uurtje|crossgym|zwerfvuil|food ?truck|collecte|conseil|r[ée]union|m[ée]ditation|zumba|bloemschikken|zitting|raad\\b|enqu[êe]te|^(scolaire|s[ée]ance scolaire|stage|fermeture|ouverture|inscriptions?|option\\b|geen )|\\bstage\\b|don de sang|collecte de sang|permanence|heure du livre|yoga|atelier .*(hebdo|adultes))"}
  ],
-  "_aide_agendas_wordpress": "Sites WordPress avec l'extension « The Events Calendar » (une adresse /wp-json/tribe/events/v1/events répond) : lus directement, sans IA et gratuitement."
+  "_aide_agendas_wordpress": "Sites WordPress avec l'extension « The Events Calendar » (une adresse /wp-json/tribe/events/v1/events répond) : lus directement, sans IA et gratuitement.",
+  "_aide_agendas_ia": "« agenda_ia » (14/12/2026) : agenda d'UNE salle lu par l'IA au plus une fois par jour (agenda n° i au passage i % 4), après les autres pages ; les autres passages reprennent la dernière lecture (4 jours au plus). Confiné : salle, ville et position de la config (« alias » = autres noms de la même salle ; une date dans une autre salle est jetée), liens du domaine du site ou d'une billetterie connue, 90 jours, 60 dates au plus, jamais de mise en avant. Plafond : AGENDAS_IA_PLAFOND_BE appels par jour (build_events.py). robots.txt et page relus le 14/12 (soirees-14-12/agendas-ia.md)."
 }

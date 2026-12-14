@@ -1,0 +1,226 @@
+{
+ "_aide": "Agendas HTML de salles jeunes lus par l'IA (14/12/2026, « Oui, prépare » de Dylan) par robot_fr.py : une lecture par jour au plus (seulement avec le secret ANTHROPIC_API_KEY ; sans lui, ou si l'IA échoue, la dernière lecture de 4 jours au plus est reprise). Confinés à leur salle : salle, ville, position et département de cette config (« alias » = autres noms de la même salle ; une date dans une autre salle est jetée), liens du domaine du site ou d'une billetterie connue, 90 jours (60 dans les fichiers), 60 dates au plus, jamais de mise en avant. Plafond : AGENDAS_IA_PLAFOND appels par jour (robot_fr.py). Cache : fr/cache/agendas_ia.json. robots.txt, dates lisibles sans JavaScript et absence de texte pour IA relus le 14/12 (soirees-14-12/agendas-ia.md).",
+ "agendas": [
+  {
+   "name": "Petit Bain (Paris)",
+   "url": "https://petitbain.org/agenda/",
+   "city": "Paris",
+   "venue": "Petit Bain",
+   "lat": 48.8355,
+   "lon": 2.3767,
+   "dep": "75",
+   "category_hint": "concert"
+  },
+  {
+   "name": "La Bellevilloise (Paris)",
+   "url": "https://www.labellevilloise.com/agenda/",
+   "city": "Paris",
+   "venue": "La Bellevilloise",
+   "lat": 48.8684,
+   "lon": 2.3922,
+   "dep": "75",
+   "category_hint": "party",
+   "alias": [
+    "Bellevilloise",
+    "Halle aux Oliviers"
+   ]
+  },
+  {
+   "name": "Le Molotov (Marseille)",
+   "url": "https://lemolotov.com/agenda/",
+   "city": "Marseille",
+   "venue": "Le Molotov",
+   "lat": 43.2927,
+   "lon": 5.3832,
+   "dep": "13",
+   "category_hint": "concert",
+   "alias": [
+    "Molotov"
+   ]
+  },
+  {
+   "name": "Le Ferrailleur (Nantes)",
+   "url": "https://www.leferrailleur.fr/agenda",
+   "city": "Nantes",
+   "venue": "Le Ferrailleur",
+   "lat": 47.2006,
+   "lon": -1.5737,
+   "dep": "44",
+   "category_hint": "concert",
+   "alias": [
+    "Ferrailleur"
+   ]
+  },
+  {
+   "name": "Warehouse (Nantes)",
+   "url": "https://www.warehouse-nantes.fr/event",
+   "city": "Nantes",
+   "venue": "Warehouse",
+   "lat": 47.2012,
+   "lon": -1.5729,
+   "dep": "44",
+   "category_hint": "party",
+   "ignore_titles": "(?i)13 ?- ?17|\\bados?\\b|teen"
+  },
+  {
+   "name": "Rockstore (Montpellier)",
+   "url": "https://rockstore.fr/concerts/",
+   "city": "Montpellier",
+   "venue": "Rockstore",
+   "lat": 43.6062,
+   "lon": 3.8812,
+   "dep": "34",
+   "category_hint": "concert",
+   "alias": [
+    "Le Rockstore"
+   ]
+  },
+  {
+   "name": "Marché Gare (Lyon)",
+   "url": "https://marchegare.fr/agenda",
+   "city": "Lyon",
+   "venue": "Marché Gare",
+   "lat": 45.7414,
+   "lon": 4.8226,
+   "dep": "69",
+   "category_hint": "concert",
+   "alias": [
+    "Le Marché Gare"
+   ]
+  },
+  {
+   "name": "Le Sucre (Lyon)",
+   "url": "https://le-sucre.eu/agenda/",
+   "city": "Lyon",
+   "venue": "Le Sucre",
+   "lat": 45.7366,
+   "lon": 4.8151,
+   "dep": "69",
+   "category_hint": "party",
+   "alias": [
+    "Sucre"
+   ]
+  },
+  {
+   "name": "Rock School Barbey (Bordeaux)",
+   "url": "https://www.rockschool-barbey.com/agenda",
+   "city": "Bordeaux",
+   "venue": "Rock School Barbey",
+   "lat": 44.8269,
+   "lon": -0.5633,
+   "dep": "33",
+   "category_hint": "concert",
+   "alias": [
+    "Barbey"
+   ]
+  },
+  {
+   "name": "Le Rex (Toulouse)",
+   "url": "https://www.lerextoulouse.com/fr/programmation/",
+   "city": "Toulouse",
+   "venue": "Le Rex de Toulouse",
+   "lat": 43.612,
+   "lon": 1.4383,
+   "dep": "31",
+   "category_hint": "concert",
+   "alias": [
+    "Le Rex",
+    "Rex"
+   ]
+  },
+  {
+   "name": "La Cartonnerie (Reims)",
+   "url": "https://www.cartonnerie.fr/agenda/",
+   "city": "Reims",
+   "venue": "La Cartonnerie",
+   "lat": 49.2685,
+   "lon": 4.036,
+   "dep": "51",
+   "category_hint": "concert",
+   "alias": [
+    "Cartonnerie",
+    "Le Floor"
+   ]
+  },
+  {
+   "name": "Le MeM (Rennes)",
+   "url": "https://www.lemem.fr/agenda/",
+   "city": "Rennes",
+   "venue": "Le MeM",
+   "lat": 48.1032,
+   "lon": -1.7196,
+   "dep": "35",
+   "category_hint": "concert",
+   "alias": [
+    "MeM",
+    "Magic Mirror"
+   ]
+  },
+  {
+   "name": "Antipode (Rennes)",
+   "url": "https://antipode-rennes.fr/agenda",
+   "city": "Rennes",
+   "venue": "Antipode",
+   "lat": 48.0985,
+   "lon": -1.7046,
+   "dep": "35",
+   "category_hint": "concert"
+  },
+  {
+   "name": "La Belle Électrique (Grenoble)",
+   "url": "https://www.la-belle-electrique.com/fr/programmation",
+   "city": "Grenoble",
+   "venue": "La Belle Électrique",
+   "lat": 45.1872,
+   "lon": 5.7042,
+   "dep": "38",
+   "category_hint": "concert",
+   "alias": [
+    "La Belle",
+    "La Face B"
+   ],
+   "ignore_titles": "(?i)formation|intermittence|professionnels"
+  },
+  {
+   "name": "Joker's Pub (Angers)",
+   "url": "https://www.jokerspubangers.com/jokers-pub-angers-programmation.php",
+   "city": "Angers",
+   "venue": "Joker's Pub",
+   "lat": 47.4722,
+   "lon": -0.553,
+   "dep": "49",
+   "category_hint": "concert",
+   "alias": [
+    "Jokers Pub",
+    "Joker's Café",
+    "Jokers Cafe"
+   ]
+  },
+  {
+   "name": "L'Aéronef (Lille)",
+   "url": "https://aeronef.fr/agenda",
+   "city": "Lille",
+   "venue": "L'Aéronef",
+   "lat": 50.6368,
+   "lon": 3.0739,
+   "dep": "59",
+   "category_hint": "concert",
+   "alias": [
+    "Aéronef"
+   ]
+  },
+  {
+   "name": "Big Band Café (Hérouville-Saint-Clair)",
+   "url": "https://bigbandcafe.com/concerts/",
+   "city": "Hérouville-Saint-Clair",
+   "venue": "Big Band Café",
+   "lat": 49.2108,
+   "lon": -0.3342,
+   "dep": "14",
+   "category_hint": "concert",
+   "alias": [
+    "BBC"
+   ]
+  }
+ ]
+}
