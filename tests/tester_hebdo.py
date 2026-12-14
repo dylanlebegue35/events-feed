@@ -37,5 +37,19 @@ test("chaque rendez-vous saisi a un jour connu", all(e["recurrence"][7:] in be.J
 test("chaque rendez-vous saisi se publie", all(isinstance(be.hebdo(e, be.JOURS_SEMAINE.index(e["recurrence"][7:])), list) for e in hebdos))
 test("un réglage cassé n'arrête pas le reste", len(be.manual()) > 100)
 
+def refuse(e):
+    try:
+        be.hebdo(e, 3)
+    except ValueError:
+        return True
+    return False
+
+
+test("pas avant le début de la série", be.hebdo({**base, "start": "2026-12-31T21:00:00", "end": "2027-01-01T02:00:00", "weeks": 3}, 3)[0]["start"][:10] == "2026-12-31")
+test("weeks 0 ne publie rien", be.hebdo({**base, "weeks": 0}, 3) == [])
+test("pause à l'envers refusée", refuse({**base, "pauses": [["2027-01-31", "2026-12-19"]]}))
+test("fin un an plus tard refusée", refuse({**base, "end": "2027-01-02T02:00:00"}))
+test("chaque rendez-vous « rdv- » a une date de fin", all(e.get("until") for e in hebdos if e["id"].startswith("rdv-")))
+test("chaque fiche « rdv- » a sa position", all(isinstance(e.get(k), (int, float)) for e in tous if str(e.get("id")).startswith("rdv-") for k in ("lat", "lon")))
 print(f"{ok}/{total} contrôles OK")
 sys.exit(0 if ok == total else 1)

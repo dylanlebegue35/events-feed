@@ -466,12 +466,16 @@ def hebdo(e, jour):
     duree = datetime.fromisoformat(e["end"]) - debut
     dernier = date.fromisoformat(e.get("until") or "9999-12-31")
     pauses = [(date.fromisoformat(a), date.fromisoformat(b)) for a, b in e.get("pauses") or []]
+    if any(a > b for a, b in pauses) or not timedelta(0) <= duree <= timedelta(hours=24):
+        raise ValueError("pause à l'envers, ou soirée de plus de 24 h")
+    semaines = e.get("weeks")
+    semaines = 6 if semaines is None else max(0, min(int(semaines), 8))
     premier = TODAY + timedelta(days=(jour - TODAY.weekday()) % 7)
     fiche = {k: v for k, v in e.items() if k not in ("until", "pauses", "weeks")}
     out = []
-    for k in range(min(int(e.get("weeks") or 6), 8)):
+    for k in range(semaines):
         d = premier + timedelta(weeks=k)
-        if d > dernier or any(a <= d <= b for a, b in pauses):
+        if d < debut.date() or d > dernier or any(a <= d <= b for a, b in pauses):
             continue
         s = datetime.combine(d, debut.time())
         out.append({**fiche, "id": f"{e['id']}-{d}", "start": s.isoformat(timespec="seconds"),
