@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T00:56:47",
+ "generated": "2026-12-14T10:30:21",
  "events": [
   {
    "id": "dt-a2982130-e5ee-3dbc-b69c-1ec8be0cdd02",
@@ -1958,28 +1958,6 @@
    "source": "OpenAgenda (Orvault)"
   },
   {
-   "id": "oa-37055026",
-   "title": "CAPRA (une chèvre)",
-   "category": "theatre",
-   "venue": "Mixt, salle Super",
-   "city": "Nantes",
-   "lat": 47.231354,
-   "lon": -1.542835,
-   "start": "2026-12-16T20:00:00",
-   "end": "2026-12-18T22:30:00",
-   "image": "https://img.openagenda.com/main/0a16f88d15cc48ec8e1c1aab94927408.full.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/mixt/events/capra-une-chevre-3778821",
-   "page_url": "https://openagenda.com/mixt/events/capra-une-chevre-3778821",
-   "summary": "Spectacle Nantes CAPRA (une chèvre) Jeanne Candel",
-   "price_from": null,
-   "free": null,
-   "hours": "3 dates : mer. 16, jeu. 17 et ven. 18 déc.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Mixt)"
-  },
-  {
    "id": "oa-4495420",
    "title": "ZÉLIE - Nantes",
    "category": "concert",
@@ -2044,6 +2022,28 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Vie associative Nantes ville et métropole)"
+  },
+  {
+   "id": "oa-70842770",
+   "title": "CAPRA (une chèvre)",
+   "category": "theatre",
+   "venue": "Mixt, salle Super",
+   "city": "Nantes",
+   "lat": 47.231354,
+   "lon": -1.542835,
+   "start": "2026-12-16T20:00:00",
+   "end": "2026-12-16T23:00:00",
+   "image": "https://cdn.openagenda.com/main/dfef27cb89454a059bcb8f288ab89dde.full.image.jpg",
+   "image_credit": null,
+   "url": "https://openagenda.com/mixt/events/capra-une-chevre-5452204",
+   "page_url": "https://openagenda.com/mixt/events/capra-une-chevre-5452204",
+   "summary": "Spectacle Nantes CAPRA (une chèvre) Jeanne Candel",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Mixt)"
   },
   {
    "id": "tm-ZkyMmBwZ1A7Gp0E",
@@ -3807,7 +3807,7 @@
    "lon": -1.572656,
    "start": "2026-12-19T14:30:00",
    "end": "2027-04-11T16:30:00",
-   "image": "https://img.openagenda.com/main/efa600a5ebef41958a83078bcabb411a.full.image.jpg",
+   "image": "https://img.openagenda.com/main/f20e73c5a4084aa5878a07d25bd17728.full.image.jpg",
    "image_credit": null,
    "url": "https://openagenda.com/theatre100noms/events/merlin-les-nouvelles-aventures-323842",
    "page_url": "https://openagenda.com/theatre100noms/events/merlin-les-nouvelles-aventures-323842",
@@ -5131,6 +5131,29 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Bibliothèque municipale de Nantes)",
+   "image_lieu": true
+  },
+  {
+   "id": "oa-34064470",
+   "title": "Rencontre d'échecs à Buck Mulligan’s",
+   "category": "talks",
+   "venue": "Buck Mulligan’s",
+   "city": "Nantes",
+   "lat": 47.21626,
+   "lon": -1.552136,
+   "start": "2026-12-22T19:00:00",
+   "end": "2026-12-22T22:00:00",
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ11lU-aTuBUgR9GOyOpQwbG8/photos/AV-0GLcxN9D7CxRXDB8TUFSMV6Ps6X9kPjxJjFw39VFHRUhY5GKD-ERMYwJwJnS6kbIUYm1xNJMJrKimbIeu9jwfyBQdxyFKSfIU3ke_akYdxOjGl8JF5ZUe6LBEw7VNQM0DNacgyImY20MLgNrEXwFsj5Ujdogme3j3Smd82o7uh9VEAfdJc7jVy_oaUUsweTZ_B-Adz_WtlP9vQ8RCuqZ3iTc2XgppOHZC0gQ4gFY77800Ru-Tne07Yq64Eq8N3E5QJaPj_VCvJ8Da1daAhFc6EgO0F5v-AsMZn4uDKPRZL58t4Ti-yP0pdNSvwn1QBx_FejlYMSu4uDTpD0rLAYmWBBevyIwstPt4ujPFVZhtNnFYjrHkyzcbpsU9eGMgyDhTDLo7tcrhXKgW7QRs9dl--_ShZlNPHmA",
+   "image_credit": "Photo : Buck Mulligan's · Buck Mulligan's · Google Maps",
+   "url": "https://openagenda.com/knight-clubbers/events/rencontre-dechecs-a-buck-mulligans",
+   "page_url": "https://openagenda.com/knight-clubbers/events/rencontre-dechecs-a-buck-mulligans",
+   "summary": "Soirée d'échecs gratuite et conviviale dans un bar : on vient jouer, rencontrer d'autres passionnés et partager un verre, quel que soit son niveau",
+   "price_from": null,
+   "free": true,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Knight Clubbers, rencontres d'échecs en bar)",
    "image_lieu": true
   },
   {
@@ -10489,6 +10512,28 @@
    "source": "OpenAgenda (La Compagnie du Café-Théâtre)"
   },
   {
+   "id": "oa-77695913",
+   "title": "Des Lires",
+   "category": "culture",
+   "venue": "Journée professionnelle des professeurs documentalistes en collège",
+   "city": "Nantes",
+   "lat": 47.239367,
+   "lon": -1.555335,
+   "start": "2027-01-27T10:00:00",
+   "end": "2027-01-27T16:00:00",
+   "image": "https://img.openagenda.com/main/d173e09c0fcb4aa5a36ca84887b38694.full.image.jpg",
+   "image_credit": null,
+   "url": "https://openagenda.com/rncap/events/des-lires-3877603",
+   "page_url": "https://openagenda.com/rncap/events/des-lires-3877603",
+   "summary": "Titus",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Agence C'est à Dire)"
+  },
+  {
    "id": "oa-55630838",
    "title": "Jeune public - \"Poucette\" d'après le conte d'Andersen",
    "category": "family",
@@ -13121,6 +13166,28 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "oa-52719505",
+   "title": "Stage de peinture et aquarelle japonaise Sumi-e",
+   "category": "workshop",
+   "venue": "Musée-Atelier de l'Imprimerie",
+   "city": "Nantes",
+   "lat": 47.210974,
+   "lon": -1.562083,
+   "start": "2027-02-12T09:00:00",
+   "end": "2027-02-12T17:00:00",
+   "image": "https://img.openagenda.com/main/72e65260337f4e3b86b74e116430e665.full.image.jpg",
+   "image_credit": "Marie-Aude DONGUY",
+   "url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/stage-de-peinture-et-aquarelle-japonaise-sumi-e-8922564",
+   "page_url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/stage-de-peinture-et-aquarelle-japonaise-sumi-e-8922564",
+   "summary": "Un apprentissage personnalisé de la peinture et aquarelle japonaise Sumi-e 墨絵. Débutants et confirmés sont bienvenus",
+   "price_from": 84.0,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Contributions événements culturels Nantes et métropole nantaise)"
   }
  ]
 }
