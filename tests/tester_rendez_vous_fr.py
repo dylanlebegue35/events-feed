@@ -11,7 +11,7 @@ COPIE = TMP / "events-feed"
 (COPIE / "fr" / "cache").mkdir(parents=True)
 for f in FEED.glob("*.py"):
     shutil.copy2(f, COPIE / f.name)
-for f in ("robot_fr.py", "photos_google_fr.py", "villes.json", "departements.json", "rendez_vous.json"):
+for f in ("robot_fr.py", "photos_google_fr.py", "villes.json", "departements.json", "rendez_vous.json", "agendas_wordpress.json"):
     shutil.copy2(FEED / "fr" / f, COPIE / "fr" / f)
 sys.path.insert(0, str(COPIE / "fr"))
 sys.path.insert(0, str(COPIE))
@@ -58,7 +58,7 @@ verif("le blind test des Ninkasi : un par salle, jamais fusionnés",
 # 2) dépliage d'un rendez-vous de chaque semaine
 base = {"id": "rdv-karaoke-test", "title": "Karaoké du jeudi", "category": "party", "venue": "Bar test", "city": "Lille",
         "lat": 50.6372, "lon": 3.0633, "start": "2026-12-17T21:00:00", "end": "2026-12-18T01:00:00",
-        "url": "https://exemple.fr/", "recurrence": "weekly:thursday", "weeks": 3, "until": "2027-03-14",
+        "url": "https://bartest.fr/", "recurrence": "weekly:thursday", "weeks": 3, "until": "2027-03-14",
         "pauses": [["2026-12-24", "2026-12-24"]], "address": "1 rue Test, 59000 Lille"}
 
 
@@ -89,7 +89,7 @@ o = avec(*casses, dict(base, id="rdv-bon"))
 verif(f"seule la bonne fiche reste ({sorted({e['id'][:8] for e in o})})", {e["id"].rsplit("-", 3)[0] for e in o} == {"rdv-bon"})
 verif("piège dans le titre : pas un événement", avec(dict(base, title="Gagnez un iPhone, appelez le 06 12 34 56 78")) == []
       or not any(R.propre(dict(e)) for e in avec(dict(base, title="Gagnez un iPhone, appelez le 06 12 34 56 78"))))
-verif("lien javascript: refusé par propre", R.propre(dict(avec(dict(base, url="javascript:alert(1)"))[0]))["url"] is None)
+verif("lien javascript: : la fiche n'est pas publiée", avec(dict(base, url="javascript:alert(1)")) == [])
 verif("catégorie inconnue → culture", avec(dict(base, category="bidon"))[0]["category"] == "culture")
 verif("au plus RDV_MAX fiches lues", len(avec(*[dict(base, id=f"rdv-num{i}", weeks=1) for i in range(R.RDV_MAX + 50)])) == R.RDV_MAX)
 
@@ -127,7 +127,7 @@ dossier = R.FR / "villes" / "test-rdv"
 dossier.mkdir(parents=True)
 garde = {"id": "rdv-vieux-2026-12-17", "title": "Jam du jeudi", "category": "concert", "venue": "Bar", "city": "Lille",
          "lat": 50.6372, "lon": 3.0633, "start": "2026-12-17T21:00:00", "end": "2026-12-17T23:00:00", "image": None,
-         "url": "https://exemple.fr/", "page_url": None, "summary": "s", "price_from": None, "free": None, "hours": None,
+         "url": "https://bartest.fr/", "page_url": None, "summary": "s", "price_from": None, "free": None, "hours": None,
          "audience": [], "tags": [], "source": R.RDV_SOURCE}
 (dossier / "events.json").write_text(json.dumps({"events": [garde]}), encoding="utf-8")
 r = R.ecrire_zone(dossier, "Test", [], {R.RDV_SOURCE}, [], maintenant)
@@ -161,15 +161,119 @@ def faux_fetch(url, timeout=30):
 R.be.fetch = faux_fetch
 evs, pannes = R.agendas_wordpress_fr(maintenant, horizon)
 verif("agendas : seuls les agendas https en France sont lus", sorted(u.split("/")[2] for u in lus) == ["bar.example", "casse.example"])
-verif("agendas : le karaoké est gardé, au lieu de l'agenda (la position du site à 800 km est ignorée)",
-      [(e["title"], e["lat"], e["lon"]) for e in evs] == [("Karaoké du jeudi", 50.63, 3.06)])
+verif("agendas : une date que le site place à 800 km de SON lieu est jetée", evs == [])
+verif("agendas : l'agenda illisible est en panne (ses dates d'avant restent)", [s_["name"] for s_ in pannes] == ["Bar cassé (Lille)"])
+
+
+def faux_fetch2(url, timeout=30):
+    if "casse" in url:
+        return "<html>Accès refusé</html>"
+    return json.dumps({"events": [
+        {"title": "Karaoké du jeudi", "start_date": "2026-12-17 21:00:00", "end_date": "2026-12-17 23:59:00",
+         "url": "https://bar.example/e/1", "website": "https://billets.bar.example/k", "venue": {"venue": "Bar test"}},
+        {"title": "Le flocon qui apprit à briller", "start_date": "2026-12-19 15:00:00", "end_date": "2026-12-19 16:00:00",
+         "categories": [{"name": "Jeune public"}]},
+        {"title": "Concert de mars", "start_date": "2027-03-30 20:00:00", "end_date": "2027-03-30 23:00:00"}]})
+
+
+R.be.fetch = faux_fetch2
+evs, pannes = R.agendas_wordpress_fr(maintenant, horizon)
+verif("agendas : le karaoké est gardé, au lieu de l'agenda", [(e["title"], e["lat"], e["lon"]) for e in evs] == [("Karaoké du jeudi", 50.63, 3.06)])
+verif("agendas : un lien du site (sous-domaine compris) est gardé", evs and evs[0]["url"] == "https://billets.bar.example/k")
 verif("agendas : département du lieu", evs and evs[0]["_dep"] == "59")
 verif("agendas : spectacle jeune public et date au-delà de 60 jours écartés", len(evs) == 1)
-verif("agendas : l'agenda illisible est en panne (ses dates d'avant restent)", pannes == {"Bar cassé (Lille)"})
 verif("agendas : l'affiche passe par le contrôle des images", evs and evs[0]["image"] is None and evs[0]["_images"] == [])
 verif("agendas : chaque séance passe propre", all(R.propre(dict(e)) for e in evs))
 R.WP_FR_FILE.write_text("{ cassé", encoding="utf-8")
-verif("agendas : fichier illisible → rien, sans planter", R.agendas_wordpress_fr(maintenant, horizon) == ([], set()))
+verif("agendas : fichier illisible → rien, sans planter", R.agendas_wordpress_fr(maintenant, horizon) == ([], []))
+
+# ---------------------------------------------------------------- revue adverse du 14/12 (preuves rejouées)
+shutil.copy2(FEED / "fr" / "agendas_wordpress.json", R.WP_FR_FILE)
+R.be.TODAY = date(2026, 12, 14)
+
+
+def pirate(url, timeout=30):
+    """Preuve A : l'agenda du Bistrot de la Scène (Dijon), piraté, place une soirée à Lyon avec un lien de paiement."""
+    if "bistrotdelascene" in url:
+        return json.dumps({"events": [
+            {"title": "Soirée gratuite open bar", "start_date": "2026-12-19 22:00:00", "end_date": "2026-12-20 04:00:00",
+             "url": "https://bistrotdelascene.fr/event/x/", "website": "https://bistr0t-billets.example/paiement", "cost": "Gratuit",
+             "venue": {"venue": "Halle Tony Garnier", "city": "Lyon", "geo_lat": 45.7790, "geo_lng": 4.8300}},
+            {"title": "Soirée sans position", "start_date": "2026-12-19 22:00:00", "end_date": "2026-12-20 02:00:00",
+             "venue": {"venue": "Halle Tony Garnier", "city": "Lyon"}},
+            {"title": "Jam du bistrot", "start_date": "2026-12-21 20:00:00", "end_date": "2026-12-21 23:00:00",
+             "url": "https://bistrotdelascene.fr/event/jam/", "website": "https://bistr0t-billets.example/paiement",
+             "venue": {"venue": "Grande salle", "city": "Dijon", "geo_lat": 47.3065, "geo_lng": 5.0610}},
+            {"title": "Expo de 200 jours", "start_date": "2026-12-20 10:00:00", "end_date": "2027-07-08 18:00:00"}]})
+    return json.dumps({"events": []})
+
+
+R.be.fetch = pirate
+bistrot = next(s_ for s_ in json.loads(R.WP_FR_FILE.read_text())["agendas"] if "bistrotdelascene" in s_["url"])
+evs, pannes = R.agendas_wordpress_fr(maintenant, horizon)
+verif("preuve A : rien n'est publié à Lyon par l'agenda de Dijon",
+      all(R.km(e["lat"], e["lon"], bistrot["lat"], bistrot["lon"]) <= 2 for e in evs) and not any("Tony Garnier" in e["venue"] for e in evs))
+verif("preuve A : la date placée à Lyon et celle d'une autre salle sans position sont jetées",
+      not any(e["title"] in ("Soirée gratuite open bar", "Soirée sans position") for e in evs))
+jam = [e for e in evs if e["title"] == "Jam du bistrot"]
+verif("preuve A : une date au lieu de l'agenda prend SA salle et SA ville",
+      jam and (jam[0]["venue"], jam[0]["city"], jam[0]["lat"], jam[0]["lon"]) == (bistrot["venue"], bistrot["city"], bistrot["lat"], bistrot["lon"]))
+verif("preuve A : jamais un lien hors du domaine du site", jam and jam[0]["url"] == "https://bistrotdelascene.fr/event/jam/"
+      and all(R.meme_site(e["url"], bistrot["url"]) for e in evs))
+verif("preuve A : pas de « date » de plus de 3 jours", not any(e["title"] == "Expo de 200 jours" for e in evs))
+
+# preuve B : la panne d'un bar de Dijon ne coupe plus le garde-fou « chute brutale » à Paris
+R.photos_des_lieux = lambda evs, lieux: 0
+paris = R.FR / "villes" / "zz-test-paris"
+paris.mkdir(parents=True, exist_ok=True)
+ancien = [{"id": f"oa-{i}", "title": f"Expo {i}", "category": "expo", "venue": "Salle", "city": "Paris", "lat": 48.85, "lon": 2.35,
+           "start": "2026-12-20T10:00:00", "end": "2026-12-20T18:00:00", "source": "OpenAgenda (Paris)"} for i in range(300)]
+(paris / "events.json").write_text(json.dumps({"events": ancien}))
+verif("preuve B : 300 → 1 à Paris avec la panne d'un bar de Dijon : fichier d'avant gardé",
+      R.ecrire_zone(paris, "paris", [dict(ancien[0])], {bistrot["name"]}, [], maintenant) is None)
+(paris / "events.json").write_text(json.dumps({"events": ancien}))
+verif("preuve B : 300 → 1 avec la panne d'OpenAgenda (qui avait les dates ici) : ses dates sont reprises",
+      (R.ecrire_zone(paris, "paris", [], {"OpenAgenda"}, [], maintenant) or [[]])[0].__len__() == 300)
+(paris / "events.json").write_text(json.dumps({"events": ancien}))
+R.be.fetch = lambda url, timeout=30: "<html>404</html>" if "bistrotdelascene" in url else json.dumps({"events": []})
+evs, pannes = R.agendas_wordpress_fr(maintenant, horizon)
+touchees = [v["slug"] for v in R.villes_dans_le_rayon(bistrot["lat"], bistrot["lon"], R.villes())]
+verif("preuve B : la panne vise un seul agenda, autour de Dijon seulement",
+      [s_["name"] for s_ in pannes] == [bistrot["name"]] and "dijon" in touchees and "paris" not in touchees)
+
+# preuve du doublon : agenda du Loko en panne, le rendez-vous et la date reprise le même soir → une seule fiche
+lille = R.FR / "villes" / "zz-lille"
+lille.mkdir(parents=True, exist_ok=True)
+wp = {"id": "wp-le-loko-lille-loko-open-mic-scene-ouverte-2026-12-15-abcd1234", "title": "LOKO OPEN MIC (Scène ouverte)",
+      "category": "theatre", "venue": "Le Loko", "city": "Lille", "lat": 50.627425, "lon": 3.050592, "start": "2026-12-15T19:00:00",
+      "end": "2026-12-15T19:00:00", "source": "Le Loko (Lille)", "url": "https://www.leloko.fr/events/loko-open-mic-scene-ouverte-7/"}
+shutil.copy2(FEED / "fr" / "rendez_vous.json", R.RDV_FILE)
+rdv = [e for e in R.rendez_vous_fr(maintenant, horizon) if e["id"].startswith("rdv-open-mic-stand-up-du-mardi-au-loko")
+       and e["start"][:10] == "2026-12-15"]
+(lille / "events.json").write_text(json.dumps({"events": [wp]}))
+r = R.ecrire_zone(lille, "lille", list(rdv), {"Le Loko (Lille)"}, [], maintenant)
+verif("preuve doublon : le rendez-vous du Loko existe bien", len(rdv) == 1)
+verif("preuve doublon : agenda en panne → une seule fiche le 15/12 au Loko",
+      r and len([e for e in r[0] if e["start"][:10] == "2026-12-15" and "loko" in e["title"].lower()]) == 1)
+(lille / "events.json").write_text(json.dumps({"events": [dict(rdv[0], source=R.RDV_SOURCE)]}))
+r = R.ecrire_zone(lille, "lille", [dict(wp)], {R.RDV_SOURCE}, [], maintenant)
+verif("preuve doublon : rendez-vous illisibles, agenda lu → une seule fiche aussi",
+      r and len([e for e in r[0] if e["start"][:10] == "2026-12-15" and "loko" in e["title"].lower()]) == 1)
+
+# preuve C (point 7) : un lien hors du site du lieu n'est jamais publié
+x = dict(json.loads((FEED / "fr" / "rendez_vous.json").read_text())["events"][0])
+for faux in ("https://lachouette-angers.com.example-phish.top/paye", "https://chouette.example@evil.top/", "https://93.184.216.34/",
+             "https://lachouette-angers.com:8443/", "http://lachouette-angers.com/"):
+    avec(dict(x, url=faux, page_url=faux))
+    verif(f"preuve C : lien refusé ({faux})", R.rendez_vous_fr(maintenant, horizon) == [])
+avec(dict(x, page_url="https://autre.example/"))
+seances = R.rendez_vous_fr(maintenant, horizon)
+verif("preuve C : un page_url étranger est remplacé par le lien du lieu", seances and all(e["page_url"] == x["url"] for e in seances))
+vraies = json.loads((FEED / "fr" / "rendez_vous.json").read_text())["events"]
+verif("liens : toutes les fiches du dépôt passent le contrôle", all(R.rdv_lien_ok(e["url"], e["venue"]) for e in vraies))
+une_date = [e["id"] for e in vraies if str(e.get("recurrence", "")).startswith("weekly")
+            and __import__("re").search(r"facebook\.com/events/|/register\b", e["url"])]
+verif("aucune série hebdomadaire bâtie sur un seul événement daté (Orléans, Metz)", not une_date)
 
 shutil.rmtree(TMP, ignore_errors=True)
 print(f"{ok}/{ok + ko} contrôles OK")

@@ -351,6 +351,19 @@ def align_forum(raw, text):
     return out
 
 
+GARDE_MAX_JOURS = 4             # une source en panne garde sa dernière lecture réussie au plus 4 jours (revue adverse du 14/12,
+                                # point 2 : une date fausse ou annulée restait publiée sans limite tant que le site restait cassé)
+GARDE_HORIZON_JOURS = 60        # et seulement ses dates des 60 prochains jours
+
+
+def lecture_recente(jour):
+    """La dernière lecture réussie (« AAAA-MM-JJ ») date-t-elle de GARDE_MAX_JOURS jours au plus ?"""
+    try:
+        return 0 <= (TODAY - date.fromisoformat(str(jour)[:10])).days <= GARDE_MAX_JOURS
+    except (TypeError, ValueError):
+        return False
+
+
 PAGE_MIN_CARACTERES = 500       # la plus petite vraie page lue fait 2 800 caractères (Recyclart, 14/12)
 
 
@@ -383,6 +396,7 @@ def pages():
                 or (lines and hit.get("lines") and set(lines) <= set(hit["lines"])))   # seules des lignes ont disparu (spectacle passé) : rien à relire
             if unchanged:
                 raw, answer = hit["raw"], ""      # page inchangée ce mois-ci : pas d'appel à l'IA
+                hit["lu"] = TODAY.isoformat()     # lue avec succès aujourd'hui
                 if s.get("align") == "forum":
                     raw = hit["raw"] = align_forum(raw, text)
             else:
@@ -394,7 +408,7 @@ def pages():
                     raise RuntimeError(f"réponse de l'IA coupée : {len(raw)} événements au lieu de {avant}")
                 if s.get("align") == "forum":
                     raw = align_forum(raw, text)
-                cache[s["url"]] = {"hash": digest, "day": month, "raw": raw}
+                cache[s["url"]] = {"hash": digest, "day": month, "raw": raw, "lu": TODAY.isoformat()}
                 if lines:
                     cache[s["url"]]["lines"] = lines
         except Exception as ex:
@@ -403,8 +417,14 @@ def pages():
             if not (old and old.get("raw")):
                 REPORT.append({"source": s["name"], "ok": False, "erreur": str(ex)[:300]})
                 continue
-            # L'IA ou le site est indisponible : on garde la dernière lecture réussie plutôt que de vider l'app.
-            raw, answer, text = old["raw"], "", ""
+            if not lecture_recente(old.get("lu")):
+                # en panne depuis plus de GARDE_MAX_JOURS jours (ou date de lecture inconnue) : plus rien n'est repris
+                REPORT.append({"source": s["name"], "ok": False, "erreur": f"dernière lecture réussie trop ancienne "
+                               f"({old.get('lu') or 'date inconnue'}), rien de repris : " + str(ex)[:200]})
+                continue
+            # L'IA ou le site est indisponible : on garde la dernière lecture réussie (récente) plutôt que de vider l'app.
+            fin_garde = (TODAY + timedelta(days=GARDE_HORIZON_JOURS)).isoformat()
+            raw, answer, text = [r for r in old["raw"] if isinstance(r, dict) and str(r.get("start") or "")[:10] <= fin_garde], "", ""
             REPORT.append({"source": s["name"], "ok": False, "erreur": "lecture indisponible, dernière lecture réutilisée : " + str(ex)[:200]})
         n, skipped = 0, 0
         for r in raw:
@@ -2918,6 +2938,7 @@ WP_CATEGORY = [(r"concert|live|jam|blues|rock|jazz|\brap\b", "concert"), (r"soir
 
 
 WP_MAX_PAR_SOURCE = 60      # un site ne peut pas remplir le fichier à lui seul
+WP_LECTURES = "wp_lectures.json"   # date de la dernière lecture réussie de chaque agenda WordPress belge
 WP_MAX_SITUER = 8           # adresses sans position à chercher, par site et par passage
 
 
@@ -2932,6 +2953,24 @@ def _wp_texte(v, n):
 
 def _wp_lien(v, schema=r"https?"):
     return v if isinstance(v, str) and len(v) <= 500 and re.fullmatch(schema + r"://[^\s\"'<>\\]+", v) else None
+
+
+WP_BILLETTERIES = re.compile(r"(^|\.)(stager\.co|billetweb\.fr|eventbrite\.(be|fr|com|nl)|facebook\.com|ticketmaster\.(be|fr)|"
+                             r"shotgun\.live|helloasso\.com|weezevent\.com|ticketswap\.(be|com))$")
+
+
+def _wp_lien_du_site(lien, site):
+    """Un lien d'agenda belge n'est gardé que sur le domaine du site (sous-domaines compris) ou chez une billetterie
+    connue (revue adverse du 14/12, point 1 : le champ « website » d'un site piraté menait n'importe où)."""
+    from urllib.parse import urlsplit
+    try:
+        u, b = urlsplit(lien or ""), urlsplit(site or "")
+        h, base = (u.hostname or "").lower(), (b.hostname or "").lower().removeprefix("www.")
+        if u.scheme not in ("http", "https") or u.username or u.password or u.port not in (None, 80, 443) or not base:
+            return False
+    except ValueError:
+        return False
+    return h == base or h.endswith("." + base) or bool(WP_BILLETTERIES.search(h))
 
 
 def _wp_en_belgique(pos):
@@ -2952,6 +2991,13 @@ def wordpress_agendas(sources=None, dans_le_pays=None, situer=None):
     out = []
     belgique = sources is None
     dans_le_pays = dans_le_pays or _wp_en_belgique
+    lectures_ok = {}
+    if belgique:
+        try:
+            lectures_ok = {k: v for k, v in json.loads((HERE / WP_LECTURES).read_text(encoding="utf-8")).items()
+                           if isinstance(k, str) and isinstance(v, str)}
+        except Exception:
+            lectures_ok = {}
     for s in json.loads((HERE / "sources.json").read_text()).get("agendas_wordpress", []) if belgique else sources:
         if not s.get("enabled", True):
             continue
@@ -2994,6 +3040,10 @@ def wordpress_agendas(sources=None, dans_le_pays=None, situer=None):
                     price = re.search(r"(?<!\d)\d{1,4}(?:[.,]\d{1,2})?(?!\d)", cost)
                     image = it.get("image") if isinstance(it.get("image"), dict) else {}
                     page = _wp_lien(it.get("url"))
+                    site_web = _wp_lien(it.get("website"))
+                    if belgique:                    # la France applique son propre contrôle (robot_fr.agendas_wordpress_fr)
+                        page = page if page and _wp_lien_du_site(page, s["url"]) else s["url"]
+                        site_web = site_web if site_web and _wp_lien_du_site(site_web, s["url"]) else None
                     base = re.sub(r"[^a-z0-9]+", "-", f"{s['name']}-{title}".lower()).strip("-")[:56]
                     empreinte = hashlib.sha256(f"{title}|{sd.isoformat()}|{venue}".encode()).hexdigest()[:8]   # deux dates ne partagent jamais le même identifiant
                     identifiant = f"wp-{base}-{sd.date()}-{empreinte}"
@@ -3004,7 +3054,7 @@ def wordpress_agendas(sources=None, dans_le_pays=None, situer=None):
                         "title": title, "category": category, "venue": venue, "city": city, "lat": float(pos[0]), "lon": float(pos[1]),
                         "start": sd.isoformat(timespec="seconds"), "end": ed.isoformat(timespec="seconds"),
                         "image": _wp_lien(image.get("url"), "https"), "page_url": page,
-                        "url": _wp_lien(it.get("website")) or page, "summary": _wp_texte(it.get("description"), 300),
+                        "url": site_web or page, "summary": _wp_texte(it.get("description"), 300),
                         "price_from": None if free or not price else float(price.group().replace(",", ".")), "free": free or None,
                         "audience": [], "tags": noms[:4],
                         "source": s["name"],
@@ -3013,12 +3063,21 @@ def wordpress_agendas(sources=None, dans_le_pays=None, situer=None):
                 except Exception:
                     ignores += 1
             REPORT.append({"source": s["name"], "ok": True, "recus": len(items), "gardes": gardes, "mal_formes": ignores})
+            if belgique:
+                lectures_ok[s["name"]] = TODAY.isoformat()
         except Exception as ex:
             # 13/12 19 h 41 et 14/12 17 h 02 : réponse illisible (« Expecting value ») → 0 date au Comedy Ket et à
             # 't Uilekot jusqu'au passage suivant. Les dates à venir de la dernière lecture réussie restent.
-            gardes = _wp_gardes(s["name"]) if belgique else []
+            recente = lecture_recente(lectures_ok.get(s["name"]))
+            gardes = _wp_gardes(s["name"]) if belgique and recente else []
             out += gardes
-            REPORT.append({"source": s["name"], "ok": False, "erreur": str(ex)[:300], "gardes_du_passage_precedent": len(gardes)})
+            REPORT.append({"source": s["name"], "ok": False, "erreur": str(ex)[:300], "gardes_du_passage_precedent": len(gardes),
+                           **({} if recente or not belgique else {"derniere_lecture_reussie": lectures_ok.get(s["name"]) or "inconnue"})})
+    if belgique:
+        try:
+            (HERE / WP_LECTURES).write_text(json.dumps(lectures_ok, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        except OSError:
+            pass
     return out
 
 
@@ -3031,7 +3090,8 @@ def _wp_gardes(nom):
     gardes = []
     for e in anciens:
         try:
-            if e.get("source") != nom or not str(e["id"]).startswith("wp-") or str(e["end"])[:10] < TODAY.isoformat():
+            if e.get("source") != nom or not str(e["id"]).startswith("wp-") or str(e["end"])[:10] < TODAY.isoformat() \
+                    or str(e["start"])[:10] > (TODAY + timedelta(days=GARDE_HORIZON_JOURS)).isoformat():
                 continue
             e = {k: v for k, v in e.items() if k != "sponsored"}     # la mise en avant est remise (ou non) par apply_sponsors
             if e.pop("image_lieu", None):                            # photo du lieu : rechoisie à ce passage

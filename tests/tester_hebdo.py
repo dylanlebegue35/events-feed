@@ -57,5 +57,22 @@ test("chaque fiche « rdv- » est en Belgique", all(be._wp_en_belgique((e["lat"]
 test("identifiants « rdv- » uniques", len({e["id"] for e in rdv}) == len(rdv))
 test("aucun rendez-vous hebdomadaire après le 14/03/2027 sans relecture",
      all(e["until"] <= "2027-03-14" for e in rdv if e.get("recurrence")))
+
+# revue adverse du 14/12, point 7 : un lien ne mène qu'au site du lieu (son nom dans le domaine), à une grande plateforme
+# ou à un organisateur relu à la main ; et une série hebdomadaire ne repose jamais sur un seul événement daté
+import re   # noqa: E402
+sys.path.insert(0, str(Path(be.__file__).resolve().parent / "fr"))
+import robot_fr as R   # noqa: E402
+ORGANISATEURS_BE = {"oufticomedyclub.be", "spelegels.be", "wastedwisdomtrivia.com"}      # relus le 13 et le 14/12
+lien_ok = lambda e: R.rdv_lien_ok(e.get("url"), e.get("venue")) or (R.hote_propre(e.get("url")) or "").removeprefix("www.") in ORGANISATEURS_BE
+test("chaque fiche « rdv- » mène au site de son lieu, à une plateforme ou à un organisateur relu",
+     all(lien_ok(e) for e in rdv))
+test("un lien de hameçonnage (nom du lieu glissé dans un autre domaine) est refusé",
+     not lien_ok({"url": "https://lachouette-angers.com.example-phish.top/paye", "venue": "La Chouette"}))
+UNE_DATE_CONNUS = {"rdv-scene-ouverte-aux-olivettes", "rdv-diner-karaoke-du-vendredi-a-la-porte-saint-denis",
+                   "rdv-lindy-hop-du-mardi-a-la-mi-lune"}     # Liège, relevé d'avant le 14/12 : à revoir à part
+test("aucune série hebdomadaire bâtie sur un seul événement daté (Namur, Mons…)",
+     not [e["id"] for e in rdv if e.get("recurrence") and e["id"] not in UNE_DATE_CONNUS
+          and re.search(r"facebook\.com/events/|/register\b", str(e.get("url")))])
 print(f"{ok}/{total} contrôles OK")
 sys.exit(0 if ok == total else 1)

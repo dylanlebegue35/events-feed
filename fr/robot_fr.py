@@ -22,7 +22,7 @@ import hashlib, html, json, os, re, subprocess, sys, tempfile, time, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from pathlib import Path
-from urllib.parse import quote, urlencode
+from urllib.parse import quote, urlencode, urlsplit
 from zoneinfo import ZoneInfo
 
 FR = Path(__file__).resolve().parent            # …/events-feed/fr
@@ -1291,6 +1291,49 @@ RDV_FILE = FR / "rendez_vous.json"
 RDV_SOURCE = "Site officiel du lieu"
 RDV_MAX = 2000                 # fiches lues au plus (145 le 14/12)
 RDV_ID = re.compile(r"rdv-[a-z0-9-]{3,100}")
+# fr/rendez_vous.json est écrit à partir de recherches faites par des IA : un lien n'est publié que s'il mène au site du lieu
+# (son nom dans le domaine), à une grande plateforme, ou à un organisateur relu à la main (revue adverse du 14/12, point 7 :
+# « https://lachouette-angers.com.example-phish.top/paye » passait, seul « https » était vérifié)
+RDV_PLATEFORMES = {"facebook.com", "meetup.com", "instagram.com", "shotgun.live", "helloasso.com", "billetweb.fr",
+                   "eventbrite.fr", "eventbrite.com", "eventbrite.be"}
+RDV_ORGANISATEURS = {"lechabada.com", "institut-national-musichall.com", "grenobleswing.fr", "mundolingo.org"}   # organisateurs relus le 14/12
+
+
+def hote_propre(url):
+    """Le nom de domaine (minuscules) d'un lien https propre : sans identifiant, sans port inhabituel, jamais une adresse IP."""
+    try:
+        u = urlsplit(str(url or ""))
+        h, port = (u.hostname or "").lower(), u.port
+    except ValueError:
+        return None
+    if u.scheme != "https" or u.username or u.password or port not in (None, 443) or len(str(url)) > 500 \
+            or re.search(r"[\s\"'<>\\]", str(url)) \
+            or not re.fullmatch(r"(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,63}", h):
+        return None
+    return h
+
+
+def meme_site(url, site):
+    """Le lien est-il sur le domaine de « site » (sous-domaines compris : billetterie.lecargo.fr pour lecargo.fr) ?"""
+    h, base = hote_propre(url), hote_propre(site)
+    if not h or not base:
+        return False
+    base = base[4:] if base.startswith("www.") else base
+    return h == base or h.endswith("." + base)
+
+
+def rdv_lien_ok(url, venue):
+    h = hote_propre(url)
+    if not h:
+        return False
+    labels = h.split(".")
+    racine = ".".join(labels[-2:])
+    if racine in RDV_PLATEFORMES or racine in RDV_ORGANISATEURS:
+        return True
+    nom = re.sub(r"[^a-z0-9]", "", labels[-2])
+    mots = [w for w in re.findall(r"[a-z0-9]+", plat(venue)) if len(w) >= 4]
+    compact = re.sub(r"[^a-z0-9]", "", plat(venue))
+    return len(nom) >= 4 and (any(w in nom for w in mots) or bool(compact) and (compact in nom or nom in compact))
 
 
 def rendez_vous_fr(maintenant, horizon):
@@ -1322,8 +1365,9 @@ def rendez_vous_fr(maintenant, horizon):
                         continue
                     lat, lon = float(s["lat"]), float(s["lon"])
                     titre = texte(s.get("title"), 200)
-                    if not titre or s["id"] in vus or pas_une_sortie(titre):
+                    if not titre or s["id"] in vus or pas_une_sortie(titre) or not rdv_lien_ok(s.get("url"), s.get("venue")):
                         continue
+                    page = s.get("page_url") if rdv_lien_ok(s.get("page_url"), s.get("venue")) else s.get("url")
                     vus.add(s["id"])
                     cp = re.search(r"\b\d{5}\b", str(s.get("address") or ""))
                     prix = s.get("price_from")
@@ -1332,7 +1376,7 @@ def rendez_vous_fr(maintenant, horizon):
                         "category": s.get("category") if s.get("category") in CATEGORIES else "culture",
                         "venue": texte(s.get("venue"), 120) or texte(s.get("city"), 60), "city": texte(s.get("city"), 60),
                         "lat": lat, "lon": lon, "start": debut.isoformat(timespec="seconds"), "end": fin.isoformat(timespec="seconds"),
-                        "_images": [], "image": None, "image_credit": None, "url": s.get("url"), "page_url": s.get("page_url") or s.get("url"),
+                        "_images": [], "image": None, "image_credit": None, "url": s.get("url"), "page_url": page,
                         "summary": texte(s.get("summary"), 300) or titre,
                         "price_from": float(prix) if isinstance(prix, (int, float)) and not isinstance(prix, bool) else None,
                         "free": s.get("free") if isinstance(s.get("free"), bool) else None,
@@ -1360,31 +1404,56 @@ def _en_france(pos):
         return False
 
 
+WP_FR_DUREE_MAX = timedelta(days=3)   # une soirée, un week-end de festival : jamais une « date » affichée deux mois de suite
+
+
+def agendas_wordpress_fr_config():
+    """Les agendas valables de fr/agendas_wordpress.json : https, en France, près d'une ville ouverte."""
+    return [s for s in (lire_json(WP_FR_FILE, {}).get("agendas") or []) if isinstance(s, dict) and s.get("enabled", True)
+            and hote_propre(s.get("url")) and _en_france((s.get("lat"), s.get("lon")))
+            and villes_dans_le_rayon(float(s["lat"]), float(s["lon"]), villes())]      # Liège passe le cadre de la France
+
+
 def agendas_wordpress_fr(maintenant, horizon):
-    """(événements, noms des agendas en panne). Un agenda en panne garde ses dates du passage précédent (ecrire_zone)."""
-    cfg = [s for s in (lire_json(WP_FR_FILE, {}).get("agendas") or []) if isinstance(s, dict) and s.get("enabled", True)
-           and str(s.get("url", "")).startswith("https://") and _en_france((s.get("lat"), s.get("lon")))
-           and villes_dans_le_rayon(float(s["lat"]), float(s["lon"]), villes())]      # Liège passe le cadre de la France
-    lieux = [(float(s["lat"]), float(s["lon"])) for s in cfg]
-    # une position donnée par le site n'est gardée qu'à moins de 2 km d'un des lieux (un site piraté ne place rien ailleurs)
-    pres = lambda p: _en_france(p) and any(km(float(p[0]), float(p[1]), a, b) <= 2 for a, b in lieux)
+    """(événements, agendas en panne : leur fiche de config). Un agenda en panne garde ses dates du passage précédent
+    (ecrire_zone), seulement dans les villes autour de son lieu.
+    Chaque agenda n'a qu'UN lieu (revue adverse du 14/12, point 1 : un site piraté publiait une « soirée gratuite » à la
+    Halle Tony Garnier de Lyon depuis l'agenda d'un bar de Dijon, avec un lien de paiement) : la salle, la ville et la
+    position sont celles de la config ; une date que le site place à plus de 2 km de SON lieu, ou dans une autre salle
+    sans position (sauf ses salles intérieures, « salles » dans la config), est jetée ; les liens restent sur le domaine du site ; une date dure 3 jours au plus."""
+    cfg = agendas_wordpress_fr_config()
+    par_nom = {s["name"]: s for s in cfg}
     avant = len(be.REPORT)
-    evs = be.wordpress_agendas(sources=cfg, dans_le_pays=pres, situer=lambda s, lieu, ville: (float(s["lat"]), float(s["lon"])))
-    pannes = {r["source"] for r in be.REPORT[avant:] if not r.get("ok")}
-    dep = {s["name"]: str(s.get("dep") or "") or None for s in cfg}
-    out = []
+    evs = be.wordpress_agendas(sources=cfg, dans_le_pays=_en_france,
+                               situer=lambda s, lieu, ville: (float(s["lat"]), float(s["lon"])))
+    pannes = [par_nom[r["source"]] for r in be.REPORT[avant:] if not r.get("ok") and r.get("source") in par_nom]
+    out, ailleurs = [], 0
     for e in evs:
         try:
+            s = par_nom[e["source"]]
+            lat, lon = float(s["lat"]), float(s["lon"])
             debut, fin = datetime.fromisoformat(e["start"]), datetime.fromisoformat(e["end"])
-            mots = " ".join(e.get("tags") or [])
-            if fin < maintenant or debut > horizon or pas_une_sortie(e["title"], mots=e.get("tags") or ()) \
-                    or ENFANTS.search(f"{e['title']} {mots}"):
+            pos_du_site = (float(e["lat"]), float(e["lon"])) != (lat, lon)
+            salle_ok = plat(e.get("venue")) == plat(s["venue"]) or _mots_proches(e.get("venue") or "", s["venue"]) \
+                or any(isinstance(x, str) and len(x) >= 4 and plat(x) in plat(e.get("venue")) for x in s.get("salles") or [])
+            if km(float(e["lat"]), float(e["lon"]), lat, lon) > 2 or not (salle_ok or pos_du_site):
+                ailleurs += 1
                 continue
+            mots = " ".join(e.get("tags") or [])
+            if fin < maintenant or debut > horizon or fin - debut > WP_FR_DUREE_MAX \
+                    or pas_une_sortie(e["title"], mots=e.get("tags") or ()) or ENFANTS.search(f"{e['title']} {mots}"):
+                continue
+            page = e.get("page_url") if meme_site(e.get("page_url"), s["url"]) else s["url"]
+            lien = e.get("url") if meme_site(e.get("url"), s["url"]) else page
             image = e.get("image")
-            out.append({**e, "title": texte(e["title"], 200), "_images": [image] if image else [], "image": None,
-                        "image_credit": None, "hours": None, "audience": [], "_dep": dep.get(e["source"])})
+            out.append({**e, "title": texte(e["title"], 200), "venue": texte(s["venue"], 120), "city": texte(s["city"], 60),
+                        "lat": lat, "lon": lon, "url": lien, "page_url": page,
+                        "_images": [image] if image else [], "image": None,
+                        "image_credit": None, "hours": None, "audience": [], "_dep": str(s.get("dep") or "") or None})
         except Exception:
             continue
+    if ailleurs:
+        note("Agendas WordPress : dates hors du lieu de l'agenda, jetées", ok=False, evenements=ailleurs)
     return out, pannes
 
 
@@ -2134,11 +2203,18 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
     precedent = [e for e in lire_json(dossier / "events.json", {}).get("events", [])
                  if not (str(e.get("source", "")).startswith("OpenAgenda (") and AGENDAS_EXCLUS.search(e["source"]))]
     # une source en panne : ses événements du passage précédent restent (s'ils ne sont pas passés)
+    echecs_ici = set()             # les sources en panne qui avaient vraiment des dates ici
     for src in echecs_zone:
         garde = [e for e in precedent if str(e.get("source", "")).startswith(src) and e.get("end", "") >= maintenant.isoformat()]
         evs = evs + garde
         if garde:
+            echecs_ici.add(src)
             note(f"{src} {nom} (passage précédent gardé)", evenements=len(garde))
+    if echecs_ici:
+        # un rendez-vous régulier et la même soirée reprise d'un agenda en panne (ou l'inverse) : une seule fiche (revue
+        # adverse du 14/12, point 5 : « Open mic stand-up du mardi au Loko » et « LOKO OPEN MIC » le même soir)
+        autres = [e for e in evs if e.get("source") != RDV_SOURCE]
+        evs = [e for e in evs if e.get("source") != RDV_SOURCE or not rdv_deja_publie(e, autres)]
     vus, uniq = set(), []
     # à titre et jour égaux, la fiche gardée est celle de la source la plus fiable (Ticketmaster, Que faire à Paris,
     # offices de tourisme), jamais celle d'un agenda OpenAgenda ouvert à tous (revue de sécurité du 1/12, étape 4)
@@ -2197,7 +2273,7 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
     retires = fb_refus()
     attendus = [e for e in precedent if str(e.get("end") or e.get("start") or "") >= maintenant.isoformat()
                 and e.get("id") not in retires and (encore_ici is None or encore_ici(e))]
-    if attendus and len(propres) < 0.4 * len(attendus) and not echecs_zone:
+    if attendus and len(propres) < 0.4 * len(attendus) and not echecs_ici:
         # chute brutale sans panne visible : on garde le fichier d'avant et on le signale (à regarder à la main)
         note(f"{nom} : chute brutale ({len(attendus)} → {len(propres)}), fichier précédent gardé", ok=False)
         return None
@@ -2241,6 +2317,17 @@ def main(choix=()):
         if villes_touchees is None:
             for d in echecs_dep:
                 echecs_dep[d].add(src)
+
+    def panne_agenda(s_):
+        """Un agenda d'UN lieu en panne : seulement les villes autour de lui et son département (revue adverse du 14/12,
+        point 3 : la panne d'un bar de Dijon coupait le garde-fou « chute brutale » dans les 400 villes)."""
+        try:
+            autour = [v["slug"] for v in villes_dans_le_rayon(float(s_["lat"]), float(s_["lon"]), a_faire)]
+        except Exception:
+            return
+        panne(str(s_["name"]), autour)
+        if str(s_.get("dep") or "") in echecs_dep:
+            echecs_dep[str(s_["dep"])].add(str(s_["name"]))
 
     # 1) OpenAgenda, toute la France en une requête
     t = time.time()
@@ -2311,17 +2398,18 @@ def main(choix=()):
         t = time.time()
         try:
             evs, pannes = agendas_wordpress_fr(maintenant, horizon)
-            for nom_ in pannes:
-                panne(nom_)
+            for s_ in pannes:
+                panne_agenda(s_)
             n = sum(1 for e in evs if ranger_tout(e))
-            note("Agendas WordPress", evenements=len(evs), ranges=n, en_panne=sorted(pannes), secondes=round(time.time() - t))
+            note("Agendas WordPress", evenements=len(evs), ranges=n, en_panne=sorted(s_["name"] for s_ in pannes),
+                 secondes=round(time.time() - t))
         except Exception as ex:
-            for s_ in (lire_json(WP_FR_FILE, {}).get("agendas") or []):
-                panne(str(s_.get("name")))
+            for s_ in agendas_wordpress_fr_config():
+                panne_agenda(s_)
             note("Agendas WordPress", ok=False, erreur=str(ex)[:200])
     else:                                           # plus le temps : les dates du passage précédent restent
-        for s_ in (lire_json(WP_FR_FILE, {}).get("agendas") or []):
-            panne(str(s_.get("name")))
+        for s_ in agendas_wordpress_fr_config():
+            panne_agenda(s_)
     # 3) Ticketmaster (cherché ville par ville, rangé dans chaque ville proche)
     t = time.time()
     tm_ratees, tm_vus = set(), set()
