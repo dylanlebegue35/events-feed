@@ -1,5 +1,5 @@
 {
- "_aide": "Agendas WordPress (« The Events Calendar ») lus chaque jour par robot_fr.py, sans IA ni frais (API /wp-json/tribe/events/v1/events, robots.txt vérifié le 14/12/2026). Seulement des agendas d'UN seul lieu : l'API ne donne pas de coordonnées, chaque date prend « lat »/« lon » du lieu. Écartés : Le Ciel (3 dates, jam réservée aux adhérents), Jazzus (API vide), Café Flordi et Villa Basta (Belgique : réunions et ateliers, presque pas de sorties).",
+ "_aide": "Agendas WordPress (« The Events Calendar ») lus chaque jour par robot_fr.py, sans IA ni frais (API /wp-json/tribe/events/v1/events, robots.txt vérifié le 14/12/2026). Seulement des agendas d'UN seul lieu : l'API ne donne pas de coordonnées, chaque date prend « lat »/« lon » du lieu. Écartés : Le Ciel (3 dates, jam réservée aux adhérents), Jazzus (API vide), Café Flordi et Villa Basta (Belgique : réunions et ateliers, presque pas de sorties). 15/12 (nuit) : agendas trouvés en sondant les sites des salles et bars déjà publiés ; écartés : ceux que robots.txt ferme (L'Européen, La Flèche), les agendas de plusieurs adresses (Dissident Club, Théâtre de la Terre), de cours ou de réservations (Regard du Cygne, YouFun), Le Bar Commun (réunions et répétitions mêlées aux sorties).",
  "agendas": [
   {
    "name": "La Clef de Voûte (Lyon)",
@@ -79,6 +79,270 @@
    "lon": 5.060365,
    "dep": "21",
    "category_hint": "concert",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Dice & Drink (Bordeaux)",
+   "url": "https://www.diceanddrink.fr",
+   "city": "Bordeaux",
+   "venue": "Dice & Drink",
+   "lat": 44.819476,
+   "lon": -0.597841,
+   "dep": "33",
+   "category_hint": "culture",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Le Local (Cergy)",
+   "url": "https://lelocal-cergy.fr",
+   "city": "Cergy",
+   "venue": "Le Local Bar Cergy",
+   "lat": 49.044337,
+   "lon": 2.073322,
+   "dep": "95",
+   "category_hint": "concert",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Pacific Rock (Cergy)",
+   "url": "https://www.pacificrock.fr",
+   "city": "Cergy",
+   "venue": "Pacific Rock",
+   "lat": 49.044613,
+   "lon": 2.072132,
+   "dep": "95",
+   "category_hint": "concert",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Au Perchoir (Crolles)",
+   "url": "https://auperchoir.fr",
+   "city": "Crolles",
+   "venue": "Au Perchoir",
+   "lat": 45.274077,
+   "lon": 5.888084,
+   "dep": "38",
+   "category_hint": "culture",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Le Pic (Dijon)",
+   "url": "https://www.le-pic.net",
+   "city": "Dijon",
+   "venue": "Le Pic",
+   "lat": 47.291242,
+   "lon": 5.01778,
+   "dep": "21",
+   "category_hint": "party",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "L'Empire (Chilly-Mazarin)",
+   "url": "https://www.lempire-club.com",
+   "city": "Chilly-Mazarin",
+   "venue": "L'Empire",
+   "lat": 48.714225,
+   "lon": 2.298949,
+   "dep": "91",
+   "category_hint": "party",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "La Tanière au coin du jeu (Grenoble)",
+   "url": "https://tanierejeux.fr",
+   "city": "Grenoble",
+   "venue": "La Tanière au coin du jeu",
+   "lat": 45.186401,
+   "lon": 5.705618,
+   "dep": "38",
+   "category_hint": "culture",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Le Bathyscaphe (La Rochelle)",
+   "url": "https://lebathyscaphe.com",
+   "city": "La Rochelle",
+   "venue": "Le Bathyscaphe",
+   "lat": 46.151354,
+   "lon": -1.153949,
+   "dep": "17",
+   "category_hint": "party",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Théâtre de l'Élysée (Lyon)",
+   "url": "https://lelysee.com",
+   "city": "Lyon",
+   "venue": "Théâtre de l'Élysée",
+   "lat": 45.755103,
+   "lon": 4.842063,
+   "dep": "69",
+   "category_hint": "theatre",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Théâtre 100 Noms (Nantes)",
+   "url": "https://www.theatre100noms.com",
+   "city": "Nantes",
+   "venue": "Théâtre 100 Noms",
+   "lat": 47.200924,
+   "lon": -1.573384,
+   "dep": "44",
+   "category_hint": "theatre",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Théâtre de Jeanne (Nantes)",
+   "url": "https://www.theatre-jeanne.com",
+   "city": "Nantes",
+   "venue": "Théâtre de Jeanne",
+   "lat": 47.204568,
+   "lon": -1.575507,
+   "dep": "44",
+   "category_hint": "theatre",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "L'Ortie Rousse (Rezé)",
+   "url": "https://www.ortierousse.com",
+   "city": "Rezé",
+   "venue": "L'Ortie Rousse",
+   "lat": 47.19185,
+   "lon": -1.546106,
+   "dep": "44",
+   "category_hint": "culture",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "La Pomme d'Ève (Paris)",
+   "url": "https://lapommedeve.com",
+   "city": "Paris",
+   "venue": "La Pomme d'Ève",
+   "lat": 48.847162,
+   "lon": 2.347901,
+   "dep": "75",
+   "category_hint": "party",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Petit Théâtre de Pouancé (Pouancé)",
+   "url": "https://lachaiserouge-compagniepatrickcosnet.com",
+   "city": "Pouancé",
+   "venue": "Petit Théâtre de Pouancé",
+   "lat": 47.750909,
+   "lon": -1.19128,
+   "dep": "49",
+   "category_hint": "theatre",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Jamel Comedy Club (Paris)",
+   "url": "https://www.lecomedyclub.com",
+   "city": "Paris",
+   "venue": "Le Comedy Club",
+   "lat": 48.870786,
+   "lon": 2.348509,
+   "dep": "75",
+   "category_hint": "theatre",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Le Bizz'art (Paris)",
+   "url": "https://bizzartclub.com",
+   "city": "Paris",
+   "venue": "Le Bizz'art",
+   "lat": 48.879072,
+   "lon": 2.366435,
+   "dep": "75",
+   "category_hint": "party",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Le Son de la Terre (Paris)",
+   "url": "https://www.sondelaterre.fr",
+   "city": "Paris",
+   "venue": "Le Son de la Terre",
+   "lat": 48.851548,
+   "lon": 2.351119,
+   "dep": "75",
+   "category_hint": "concert",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Nanna (Paris)",
+   "url": "https://nanna-paris.fr",
+   "city": "Paris",
+   "venue": "Nanna",
+   "lat": 48.852083,
+   "lon": 2.349493,
+   "dep": "75",
+   "category_hint": "party",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Quai de la Photo (Paris)",
+   "url": "https://quaidelaphoto.fr",
+   "city": "Paris",
+   "venue": "Quai de la Photo",
+   "lat": 48.836517,
+   "lon": 2.375202,
+   "dep": "75",
+   "category_hint": "culture",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "ADEC, Maison du Théâtre Amateur (Rennes)",
+   "url": "https://adec-theatre-amateur.fr",
+   "city": "Rennes",
+   "venue": "Au théâtre de l'ADEC",
+   "lat": 48.110566,
+   "lon": -1.693896,
+   "dep": "35",
+   "category_hint": "theatre",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "La Passerelle (Saint-Brieuc)",
+   "url": "https://www.lapasserelle.info",
+   "city": "Saint-Brieuc",
+   "venue": "La Passerelle",
+   "lat": 48.513795,
+   "lon": -2.76118,
+   "dep": "22",
+   "category_hint": "theatre",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Théâtre du Pavé (Toulouse)",
+   "url": "https://www.theatredupave.org",
+   "city": "Toulouse",
+   "venue": "Théâtre du Pavé",
+   "lat": 43.580632,
+   "lon": 1.447737,
+   "dep": "31",
+   "category_hint": "theatre",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Le Strapontin (Tours)",
+   "url": "https://www.strapontin-cafe.fr",
+   "city": "Tours",
+   "venue": "Le Strapontin",
+   "lat": 47.393426,
+   "lon": 0.681267,
+   "dep": "37",
+   "category_hint": "concert",
+   "max_dates_par_titre": 3
+  },
+  {
+   "name": "Théâtre Montansier (Versailles)",
+   "url": "https://www.theatremontansier.com",
+   "city": "Versailles",
+   "venue": "Théâtre Montansier",
+   "lat": 48.808138,
+   "lon": 2.124097,
+   "dep": "78",
+   "category_hint": "theatre",
    "max_dates_par_titre": 3
   }
  ]
