@@ -60,6 +60,8 @@ BILLETTERIE = re.compile(r"^candlelight\b", re.I)
 
 # la page Facebook ne donne pas de rubrique : quelques mots en plus des règles du robot
 CATS_FB = [("workshop", r"^\W*(atelier|stage)s?\b"), ("party", r"bachata|salsa|kizomba|milonga|\bswing\b|r[ée]veillon|jour de l.an|new year"),
+           # soirées pour les jeunes (priorité du 14/12) : sans ces mots, elles tombaient en « culture »
+           ("party", r"\bdj\b|karaok|blind ?test|clubbing|after ?work|\bboum\b|techno|house music|reggaet[oó]n|[ée]tudiante?s?\b.*soir|soir[ée]e\b.*(étudiant|dansante|\bdj\b|club|mousse|[ée]lectro|fluo|bda|bde)"),
            ("geek", r"cluedo|puzzle|jeux de soci[ée]t[ée]"), ("concert", r"symphoni|orchestre|\bonl\b|\bcnsmd\b|candlelight|tribute")]
 
 
