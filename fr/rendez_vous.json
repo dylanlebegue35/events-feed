@@ -1,0 +1,4112 @@
+{
+ "_aide": "Rendez-vous réguliers des villes françaises, relevés sur le site ou la page officielle du lieu et vérifiés (14/12/2026, preuves dans Vivyo-recolte/soirees-14-12). « recurrence » : « weekly:<jour> » = chaque semaine, déplié par build_events.hebdo (« weeks » semaines publiées, « until » = dernière date prouvée, « pauses » = périodes sautées) ; sans « recurrence » : une date écrite par le lieu. Lu par robot_fr.py (rendez_vous_fr).",
+ "events": [
+  {
+   "title": "DJ du vendredi à La Chouette",
+   "category": "party",
+   "venue": "La Chouette",
+   "address": "9 Place du Ralliement",
+   "city": "Angers",
+   "lat": 47.471186,
+   "lon": -0.550986,
+   "start": "2026-12-18T21:30:00",
+   "end": "2026-12-19T01:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://lachouette-angers.com/animations/",
+   "page_url": "https://lachouette-angers.com/animations/",
+   "summary": "Bar dansant du centre : on boit un verre puis la salle Art Déco devient piste de danse.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-dj-du-vendredi-a-la-chouette",
+   "recurrence": "weekly:friday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [
+    [
+     "2026-12-25",
+     "2026-12-25"
+    ],
+    [
+     "2027-01-01",
+     "2027-01-01"
+    ]
+   ],
+   "hours": "Chaque vendredi dès 21 h 30"
+  },
+  {
+   "title": "DJ du samedi à La Chouette",
+   "category": "party",
+   "venue": "La Chouette",
+   "address": "9 Place du Ralliement",
+   "city": "Angers",
+   "lat": 47.471186,
+   "lon": -0.550986,
+   "start": "2026-12-19T21:30:00",
+   "end": "2026-12-20T01:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://lachouette-angers.com/animations/",
+   "page_url": "https://lachouette-angers.com/animations/",
+   "summary": "Bar dansant du centre : on boit un verre puis la salle Art Déco devient piste de danse.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-dj-du-samedi-a-la-chouette",
+   "recurrence": "weekly:saturday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque samedi dès 21 h 30"
+  },
+  {
+   "title": "Jam session au Joker's",
+   "category": "concert",
+   "venue": "Joker's Pub",
+   "address": "32 Rue Saint-Laud",
+   "city": "Angers",
+   "lat": 47.472203,
+   "lon": -0.552978,
+   "start": "2026-12-22T20:00:00",
+   "end": "2026-12-22T23:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Gratuit",
+   "url": "https://www.jokerspubangers.com/jokers-concert-programmation-jam-session-angers-1754.html",
+   "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-jam-session-angers-1754.html",
+   "summary": "Jam ouverte à tous, musiciens, chanteurs et rappeurs, sans inscription.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-jam-session-au-joker-s-2026-12-22"
+  },
+  {
+   "title": "Blind test au Joker's Café",
+   "category": "geek",
+   "venue": "Joker's Café",
+   "address": "35 Rue Saint-Laud",
+   "city": "Angers",
+   "lat": 47.472093,
+   "lon": -0.552959,
+   "start": "2026-12-23T19:00:00",
+   "end": "2026-12-23T22:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Gratuit",
+   "url": "https://www.jokerspubangers.com/jokers-concert-programmation-blind-test-1758.html",
+   "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-blind-test-1758.html",
+   "summary": "Blind test en équipes au bar, spécial rock'n'roll ; arriver tôt, pas de réservation.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-blind-test-au-joker-s-cafe-2026-12-23"
+  },
+  {
+   "title": "Apéro impro des Expresso",
+   "category": "theatre",
+   "venue": "Joker's Pub",
+   "address": "32 Rue Saint-Laud",
+   "city": "Angers",
+   "lat": 47.472203,
+   "lon": -0.552978,
+   "start": "2026-12-30T19:30:00",
+   "end": "2026-12-30T22:30:00",
+   "free": false,
+   "price_from": 9.0,
+   "price_note": "9 € (apéro + spectacle)",
+   "url": "https://www.jokerspubangers.com/jokers-concert-programmation-les-expresso-nouveau-format-1755.html",
+   "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-les-expresso-nouveau-format-1755.html",
+   "summary": "Spectacle d'improvisation à l'heure de l'apéro, le public choisit décors et costumes.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-apero-impro-des-expresso-2026-12-30"
+  },
+  {
+   "title": "Premiers Strass, scène ouverte drag",
+   "category": "theatre",
+   "venue": "Joker's Pub",
+   "address": "32 Rue Saint-Laud",
+   "city": "Angers",
+   "lat": 47.472203,
+   "lon": -0.552978,
+   "start": "2027-01-07T20:00:00",
+   "end": "2027-01-07T23:00:00",
+   "free": false,
+   "price_from": 6.0,
+   "price_note": "6 €",
+   "url": "https://www.jokerspubangers.com/jokers-concert-programmation-premiers-strass-1761.html",
+   "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-premiers-strass-1761.html",
+   "summary": "Scène ouverte aux artistes drag débutants et confirmés.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-premiers-strass-scene-ouverte-drag-2027-01-07"
+  },
+  {
+   "title": "Open Mic Tour au Joker's",
+   "category": "concert",
+   "venue": "Joker's Pub",
+   "address": "32 Rue Saint-Laud",
+   "city": "Angers",
+   "lat": 47.472203,
+   "lon": -0.552978,
+   "start": "2027-01-12T19:00:00",
+   "end": "2027-01-12T22:00:00",
+   "free": false,
+   "price_from": 3.0,
+   "price_note": "3 €",
+   "url": "https://lechabada.com/evenement/open-mic-tour-au-jokers-pub/",
+   "page_url": "https://lechabada.com/evenement/open-mic-tour-au-jokers-pub/",
+   "summary": "Micro ouvert rap, chant et slam pour les artistes du coin, avec le Chabada.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-open-mic-tour-au-joker-s-2027-01-12"
+  },
+  {
+   "title": "Quiz et blind test du jeudi à Darwin",
+   "category": "geek",
+   "venue": "Darwin, Magasin Général",
+   "address": "87 quai des Queyries, 33100 Bordeaux",
+   "city": "Bordeaux",
+   "lat": 44.849111,
+   "lon": -0.559794,
+   "start": "2026-12-17T19:30:00",
+   "end": "2026-12-17T23:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://darwin.camp/agenda/event/272",
+   "page_url": "https://darwin.camp/agenda/event/272",
+   "summary": "Quiz de culture tous niveaux et blind test chaque jeudi au Magasin Général, avec des lots à gagner.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-quiz-et-blind-test-du-jeudi-a-darwin",
+   "recurrence": "weekly:thursday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [
+    [
+     "2026-12-24",
+     "2026-12-24"
+    ],
+    [
+     "2026-12-31",
+     "2026-12-31"
+    ]
+   ],
+   "hours": "Chaque jeudi dès 19 h 30"
+  },
+  {
+   "title": "Stand-up du mercredi au Pas de Lune",
+   "category": "theatre",
+   "venue": "Le Pas de Lune",
+   "address": "8 rue du Port, 33000 Bordeaux",
+   "city": "Bordeaux",
+   "lat": 44.832093,
+   "lon": -0.560988,
+   "start": "2026-12-16T20:00:00",
+   "end": "2026-12-16T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lepasdelune.fr/programmation-culturelle-bordeaux/",
+   "page_url": "https://www.lepasdelune.fr/programmation-culturelle-bordeaux/",
+   "summary": "Plateau stand-up avec la nouvelle scène humoristique, le mercredi soir dans un bar culturel près du TNBA (billetterie).",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-stand-up-du-mercredi-au-pas-de-lune",
+   "recurrence": "weekly:wednesday",
+   "weeks": 3,
+   "until": "2026-12-30",
+   "pauses": [
+    [
+     "2026-12-23",
+     "2026-12-23"
+    ]
+   ],
+   "hours": "Chaque mercredi dès 20 h"
+  },
+  {
+   "title": "Maxi karaoké au Pas de Lune",
+   "category": "party",
+   "venue": "Le Pas de Lune",
+   "address": "8 rue du Port, 33000 Bordeaux",
+   "city": "Bordeaux",
+   "lat": 44.832093,
+   "lon": -0.560988,
+   "start": "2026-12-18T21:00:00",
+   "end": "2026-12-19T00:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lepasdelune.fr/programmation-culturelle-bordeaux/",
+   "page_url": "https://www.lepasdelune.fr/programmation-culturelle-bordeaux/",
+   "summary": "Grande soirée karaoké dans un bar culturel des quais.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-maxi-karaoke-au-pas-de-lune-2026-12-18"
+  },
+  {
+   "title": "Drink & Draw au Pas de Lune",
+   "category": "culture",
+   "venue": "Le Pas de Lune",
+   "address": "8 rue du Port, 33000 Bordeaux",
+   "city": "Bordeaux",
+   "lat": 44.832093,
+   "lon": -0.560988,
+   "start": "2026-12-15T19:00:00",
+   "end": "2026-12-15T22:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lepasdelune.fr/programmation-culturelle-bordeaux/",
+   "page_url": "https://www.lepasdelune.fr/programmation-culturelle-bordeaux/",
+   "summary": "Soirée dessin autour d'un verre, ouverte à tous.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-drink-draw-au-pas-de-lune-2026-12-15"
+  },
+  {
+   "title": "Drink & Draw au Pas de Lune",
+   "category": "culture",
+   "venue": "Le Pas de Lune",
+   "address": "8 rue du Port, 33000 Bordeaux",
+   "city": "Bordeaux",
+   "lat": 44.832093,
+   "lon": -0.560988,
+   "start": "2026-12-22T19:30:00",
+   "end": "2026-12-22T22:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lepasdelune.fr/programmation-culturelle-bordeaux/",
+   "page_url": "https://www.lepasdelune.fr/programmation-culturelle-bordeaux/",
+   "summary": "Soirée dessin autour d'un verre, ouverte à tous.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-drink-draw-au-pas-de-lune-2026-12-22"
+  },
+  {
+   "title": "Midi & Demi",
+   "category": "concert",
+   "venue": "La Carène",
+   "address": "30 rue Jean-Marie Le Bris, 29200 Brest",
+   "city": "Brest",
+   "lat": 48.384895,
+   "lon": -4.48169,
+   "start": "2027-02-03T12:00:00",
+   "end": "2027-02-03T15:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://www.lacarene.fr/midi-demi-77-louise-thomas.html",
+   "page_url": "https://www.lacarene.fr/midi-demi-77-louise-thomas.html",
+   "summary": "Concert gratuit à la pause de midi dans le hall, avec ton pique-nique.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-midi-demi-2027-02-03"
+  },
+  {
+   "title": "Midi & Demi",
+   "category": "concert",
+   "venue": "La Carène",
+   "address": "30 rue Jean-Marie Le Bris, 29200 Brest",
+   "city": "Brest",
+   "lat": 48.384895,
+   "lon": -4.48169,
+   "start": "2027-03-03T12:00:00",
+   "end": "2027-03-03T15:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://www.lacarene.fr/midi-demi-77-louise-thomas.html",
+   "page_url": "https://www.lacarene.fr/midi-demi-77-louise-thomas.html",
+   "summary": "Concert gratuit à la pause de midi dans le hall, avec ton pique-nique.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-midi-demi-2027-03-03"
+  },
+  {
+   "title": "Bœuf jazz : standards",
+   "category": "concert",
+   "venue": "La Yourte (Le Tympan)",
+   "address": "avenue Capitaine Georges Guynemer, parc Claude Decaen, 14000 Caen",
+   "city": "Caen",
+   "lat": 49.169445,
+   "lon": -0.342542,
+   "start": "2027-01-21T19:00:00",
+   "end": "2027-01-21T22:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.letympan.fr/event-details/boeuf-boeuf-carottes",
+   "page_url": "https://www.letympan.fr/event-details/boeuf-boeuf-carottes",
+   "summary": "Jam session jazz ouverte aux musiciens, sur des standards.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-boeuf-jazz-standards-2027-01-21"
+  },
+  {
+   "title": "Bœuf musique improvisée",
+   "category": "concert",
+   "venue": "La Yourte (Le Tympan)",
+   "address": "avenue Capitaine Georges Guynemer, parc Claude Decaen, 14000 Caen",
+   "city": "Caen",
+   "lat": 49.169445,
+   "lon": -0.342542,
+   "start": "2027-02-18T19:00:00",
+   "end": "2027-02-18T22:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.letympan.fr/event-details/boeuf-pas-necessairement",
+   "page_url": "https://www.letympan.fr/event-details/boeuf-pas-necessairement",
+   "summary": "Jam ouverte de musique improvisée sous la yourte.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-boeuf-musique-improvisee-2027-02-18"
+  },
+  {
+   "title": "Soirées Child of",
+   "category": "party",
+   "venue": "Portobello Rock Club",
+   "address": "7 bis avenue de Tourville, 14000 Caen",
+   "city": "Caen",
+   "lat": 49.183497,
+   "lon": -0.35234,
+   "start": "2026-12-18T22:00:00",
+   "end": "2026-12-19T03:00:00",
+   "free": false,
+   "price_from": 5.0,
+   "price_note": "5 €",
+   "url": "https://www.portobellorockclub.fr/",
+   "page_url": "https://www.portobellorockclub.fr/",
+   "summary": "Soirée DJ sur les tubes d’une décennie (80, 2000, 2010).",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-soirees-child-of-2026-12-18"
+  },
+  {
+   "title": "Soirées Child of",
+   "category": "party",
+   "venue": "Portobello Rock Club",
+   "address": "7 bis avenue de Tourville, 14000 Caen",
+   "city": "Caen",
+   "lat": 49.183497,
+   "lon": -0.35234,
+   "start": "2027-01-08T22:00:00",
+   "end": "2027-01-09T03:00:00",
+   "free": false,
+   "price_from": 5.0,
+   "price_note": "5 €",
+   "url": "https://www.portobellorockclub.fr/",
+   "page_url": "https://www.portobellorockclub.fr/",
+   "summary": "Soirée DJ sur les tubes d’une décennie (80, 2000, 2010).",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-soirees-child-of-2027-01-08"
+  },
+  {
+   "title": "Soirées Child of",
+   "category": "party",
+   "venue": "Portobello Rock Club",
+   "address": "7 bis avenue de Tourville, 14000 Caen",
+   "city": "Caen",
+   "lat": 49.183497,
+   "lon": -0.35234,
+   "start": "2027-01-23T22:00:00",
+   "end": "2027-01-24T03:00:00",
+   "free": false,
+   "price_from": 5.0,
+   "price_note": "5 €",
+   "url": "https://www.portobellorockclub.fr/",
+   "page_url": "https://www.portobellorockclub.fr/",
+   "summary": "Soirée DJ sur les tubes d’une décennie (80, 2000, 2010).",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-soirees-child-of-2027-01-23"
+  },
+  {
+   "title": "Afterwork concerts à La Puce",
+   "category": "concert",
+   "venue": "La Puce à l'Oreille",
+   "address": "Rue Général Chapsal",
+   "city": "Riom",
+   "lat": 45.88702,
+   "lon": 3.11565,
+   "start": "2027-01-21T18:00:00",
+   "end": "2027-01-22T00:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lapucealoreille63.fr/agenda",
+   "page_url": "https://www.lapucealoreille63.fr/agenda",
+   "summary": "Afterwork du jeudi avec concerts, de 18h à minuit, à Riom.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-afterwork-concerts-a-la-puce-2027-01-21"
+  },
+  {
+   "title": "Afterwork concerts à La Puce",
+   "category": "concert",
+   "venue": "La Puce à l'Oreille",
+   "address": "Rue Général Chapsal",
+   "city": "Riom",
+   "lat": 45.88702,
+   "lon": 3.11565,
+   "start": "2027-02-11T18:00:00",
+   "end": "2027-02-12T00:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lapucealoreille63.fr/agenda",
+   "page_url": "https://www.lapucealoreille63.fr/agenda",
+   "summary": "Afterwork du jeudi avec concerts, de 18h à minuit, à Riom.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-afterwork-concerts-a-la-puce-2027-02-11"
+  },
+  {
+   "title": "Afterwork concerts à La Puce",
+   "category": "concert",
+   "venue": "La Puce à l'Oreille",
+   "address": "Rue Général Chapsal",
+   "city": "Riom",
+   "lat": 45.88702,
+   "lon": 3.11565,
+   "start": "2027-03-11T18:00:00",
+   "end": "2027-03-12T00:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lapucealoreille63.fr/agenda",
+   "page_url": "https://www.lapucealoreille63.fr/agenda",
+   "summary": "Afterwork du jeudi avec concerts, de 18h à minuit, à Riom.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-afterwork-concerts-a-la-puce-2027-03-11"
+  },
+  {
+   "title": "Dégustation de vins du vendredi",
+   "category": "food",
+   "venue": "Mama Shelter Dijon",
+   "address": "Rue Docteur Maret",
+   "city": "Dijon",
+   "lat": 47.32223,
+   "lon": 5.03396,
+   "start": "2026-12-18T18:00:00",
+   "end": "2026-12-18T19:15:00",
+   "free": false,
+   "price_from": 42.0,
+   "price_note": "42 €",
+   "url": "https://mamashelter.com/dijon/calendar/",
+   "page_url": "https://mamashelter.com/dijon/calendar/",
+   "summary": "Une heure pour découvrir quatre vins de Bourgogne avant de sortir.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-degustation-de-vins-du-vendredi",
+   "recurrence": "weekly:friday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [
+    [
+     "2026-12-25",
+     "2026-12-25"
+    ],
+    [
+     "2027-01-01",
+     "2027-01-01"
+    ]
+   ],
+   "hours": "Chaque vendredi dès 18 h"
+  },
+  {
+   "title": "Bistrot Party",
+   "category": "party",
+   "venue": "Bistrot de la Scène",
+   "address": "203 rue d'Auxonne",
+   "city": "Dijon",
+   "lat": 47.30582,
+   "lon": 5.06036,
+   "start": "2027-01-16T21:00:00",
+   "end": "2027-01-17T00:00:00",
+   "free": false,
+   "price_from": 5.0,
+   "price_note": "5 € (10 € soirée Drag)",
+   "url": "https://bistrotdelascene.fr/event/bistrot-party-9/",
+   "page_url": "https://bistrotdelascene.fr/event/bistrot-party-9/",
+   "summary": "Le bar-spectacle se transforme en dancefloor avec des DJ sets.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-bistrot-party-2027-01-16"
+  },
+  {
+   "title": "Bistrot Party",
+   "category": "party",
+   "venue": "Bistrot de la Scène",
+   "address": "203 rue d'Auxonne",
+   "city": "Dijon",
+   "lat": 47.30582,
+   "lon": 5.06036,
+   "start": "2027-02-20T21:00:00",
+   "end": "2027-02-21T00:00:00",
+   "free": false,
+   "price_from": 5.0,
+   "price_note": "5 € (10 € soirée Drag)",
+   "url": "https://bistrotdelascene.fr/event/bistrot-party-9/",
+   "page_url": "https://bistrotdelascene.fr/event/bistrot-party-9/",
+   "summary": "Le bar-spectacle se transforme en dancefloor avec des DJ sets.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-bistrot-party-2027-02-20"
+  },
+  {
+   "title": "Bistrot Party",
+   "category": "party",
+   "venue": "Bistrot de la Scène",
+   "address": "203 rue d'Auxonne",
+   "city": "Dijon",
+   "lat": 47.30582,
+   "lon": 5.06036,
+   "start": "2027-03-13T21:00:00",
+   "end": "2027-03-14T00:00:00",
+   "free": false,
+   "price_from": 5.0,
+   "price_note": "5 € (10 € soirée Drag)",
+   "url": "https://bistrotdelascene.fr/event/bistrot-party-9/",
+   "page_url": "https://bistrotdelascene.fr/event/bistrot-party-9/",
+   "summary": "Le bar-spectacle se transforme en dancefloor avec des DJ sets.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-bistrot-party-2027-03-13"
+  },
+  {
+   "title": "DJ sets du week-end au Mama",
+   "category": "party",
+   "venue": "Mama Shelter Dijon",
+   "address": "Rue Docteur Maret",
+   "city": "Dijon",
+   "lat": 47.32223,
+   "lon": 5.03396,
+   "start": "2026-12-18T21:30:00",
+   "end": "2026-12-19T01:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://mamashelter.com/dijon/calendar/",
+   "page_url": "https://mamashelter.com/dijon/calendar/",
+   "summary": "DJ sets au bar du Mama Shelter en fin de semaine.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-dj-sets-du-week-end-au-mama-2026-12-18"
+  },
+  {
+   "title": "DJ sets du week-end au Mama",
+   "category": "party",
+   "venue": "Mama Shelter Dijon",
+   "address": "Rue Docteur Maret",
+   "city": "Dijon",
+   "lat": 47.32223,
+   "lon": 5.03396,
+   "start": "2026-12-19T21:30:00",
+   "end": "2026-12-20T01:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://mamashelter.com/dijon/calendar/",
+   "page_url": "https://mamashelter.com/dijon/calendar/",
+   "summary": "DJ sets au bar du Mama Shelter en fin de semaine.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-dj-sets-du-week-end-au-mama-2026-12-19"
+  },
+  {
+   "title": "DJ sets du week-end au Mama",
+   "category": "party",
+   "venue": "Mama Shelter Dijon",
+   "address": "Rue Docteur Maret",
+   "city": "Dijon",
+   "lat": 47.32223,
+   "lon": 5.03396,
+   "start": "2026-12-26T21:30:00",
+   "end": "2026-12-27T01:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://mamashelter.com/dijon/calendar/",
+   "page_url": "https://mamashelter.com/dijon/calendar/",
+   "summary": "DJ sets au bar du Mama Shelter en fin de semaine.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-dj-sets-du-week-end-au-mama-2026-12-26"
+  },
+  {
+   "title": "Apéromix du mardi",
+   "category": "party",
+   "venue": "La Face B (La Belle Électrique)",
+   "address": "12 esplanade Andry Farcy, 38000 Grenoble",
+   "city": "Grenoble",
+   "lat": 45.18718,
+   "lon": 5.70417,
+   "start": "2026-12-15T19:30:00",
+   "end": "2026-12-15T22:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Gratuit",
+   "url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-la-draille",
+   "page_url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-la-draille",
+   "summary": "DJ sets gratuits au bar de la Belle Électrique pour danser et découvrir de nouveaux DJ.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-aperomix-du-mardi",
+   "recurrence": "weekly:tuesday",
+   "weeks": 3,
+   "until": "2026-12-22",
+   "pauses": [],
+   "hours": "Chaque mardi dès 19 h 30"
+  },
+  {
+   "title": "Blind test du lundi au Ninkasi Crolles",
+   "category": "geek",
+   "venue": "Ninkasi Crolles",
+   "address": "47 rue du Moulin, 38920 Crolles",
+   "city": "Crolles",
+   "lat": 45.27454,
+   "lon": 5.88389,
+   "start": "2026-12-14T20:30:00",
+   "end": "2026-12-14T23:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
+   "summary": "Blind test musical en équipes au Ninkasi Crolles, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-crolles",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque lundi dès 20 h 30"
+  },
+  {
+   "title": "Soirée SBK de Salsa Grenoble",
+   "category": "party",
+   "venue": "École Salsa Grenoble",
+   "address": "10 rue Ampère, 38000 Grenoble",
+   "city": "Grenoble",
+   "lat": 45.18622,
+   "lon": 5.70565,
+   "start": "2026-12-19T21:30:00",
+   "end": "2026-12-20T01:30:00",
+   "free": false,
+   "price_from": 8.0,
+   "price_note": "8 €",
+   "url": "https://www.salsa-grenoble.fr/",
+   "page_url": "https://www.salsa-grenoble.fr/",
+   "summary": "Soirée salsa, bachata et kizomba avec initiation à 20h15, sans réservation.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-soiree-sbk-de-salsa-grenoble-2026-12-19"
+  },
+  {
+   "title": "Soirée SBK de Salsa Grenoble",
+   "category": "party",
+   "venue": "École Salsa Grenoble",
+   "address": "10 rue Ampère, 38000 Grenoble",
+   "city": "Grenoble",
+   "lat": 45.18622,
+   "lon": 5.70565,
+   "start": "2027-01-16T21:30:00",
+   "end": "2027-01-17T01:30:00",
+   "free": false,
+   "price_from": 8.0,
+   "price_note": "8 €",
+   "url": "https://www.salsa-grenoble.fr/",
+   "page_url": "https://www.salsa-grenoble.fr/",
+   "summary": "Soirée salsa, bachata et kizomba avec initiation à 20h15, sans réservation.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-soiree-sbk-de-salsa-grenoble-2027-01-16"
+  },
+  {
+   "title": "Soirée SBK de Salsa Grenoble",
+   "category": "party",
+   "venue": "École Salsa Grenoble",
+   "address": "10 rue Ampère, 38000 Grenoble",
+   "city": "Grenoble",
+   "lat": 45.18622,
+   "lon": 5.70565,
+   "start": "2027-01-30T21:30:00",
+   "end": "2027-01-31T01:30:00",
+   "free": false,
+   "price_from": 8.0,
+   "price_note": "8 €",
+   "url": "https://www.salsa-grenoble.fr/",
+   "page_url": "https://www.salsa-grenoble.fr/",
+   "summary": "Soirée salsa, bachata et kizomba avec initiation à 20h15, sans réservation.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-soiree-sbk-de-salsa-grenoble-2027-01-30"
+  },
+  {
+   "title": "Swing au kiosque du Jardin de Ville",
+   "category": "party",
+   "venue": "Kiosque du Jardin de Ville",
+   "address": "Jardin de Ville, Grenoble",
+   "city": "Grenoble",
+   "lat": 45.19222,
+   "lon": 5.72664,
+   "start": "2026-12-20T15:00:00",
+   "end": "2026-12-20T17:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://grenobleswing.fr/agenda/kiosque-3-3-2-2-2/",
+   "page_url": "https://grenobleswing.fr/agenda/kiosque-3-3-2-2-2/",
+   "summary": "Après-midi de danse swing en plein air avec l'association Grenoble Swing.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-swing-au-kiosque-du-jardin-de-ville-2026-12-20"
+  },
+  {
+   "title": "Swing au kiosque du Jardin de Ville",
+   "category": "party",
+   "venue": "Kiosque du Jardin de Ville",
+   "address": "Jardin de Ville, Grenoble",
+   "city": "Grenoble",
+   "lat": 45.19222,
+   "lon": 5.72664,
+   "start": "2026-12-27T15:00:00",
+   "end": "2026-12-27T17:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://grenobleswing.fr/agenda/kiosque-3-3-2-2-2/",
+   "page_url": "https://grenobleswing.fr/agenda/kiosque-3-3-2-2-2/",
+   "summary": "Après-midi de danse swing en plein air avec l'association Grenoble Swing.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-swing-au-kiosque-du-jardin-de-ville-2026-12-27"
+  },
+  {
+   "title": "La JAM des apprentis artistes au Patis",
+   "category": "theatre",
+   "venue": "Cabaret Le Patis",
+   "address": "38 Rue d'Eichthal",
+   "city": "Le Mans",
+   "lat": 47.999923,
+   "lon": 0.184775,
+   "start": "2027-01-26T20:00:00",
+   "end": "2027-01-26T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.institut-national-musichall.com/event-details/jam",
+   "page_url": "https://www.institut-national-musichall.com/event-details/jam",
+   "summary": "Soirée de scène où les élèves en music-hall testent chant, danse et comédie devant le public.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-la-jam-des-apprentis-artistes-au-patis-2027-01-26"
+  },
+  {
+   "title": "La JAM des apprentis artistes au Patis",
+   "category": "theatre",
+   "venue": "Cabaret Le Patis",
+   "address": "38 Rue d'Eichthal",
+   "city": "Le Mans",
+   "lat": 47.999923,
+   "lon": 0.184775,
+   "start": "2027-01-27T20:00:00",
+   "end": "2027-01-27T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.institut-national-musichall.com/event-details/jam",
+   "page_url": "https://www.institut-national-musichall.com/event-details/jam",
+   "summary": "Soirée de scène où les élèves en music-hall testent chant, danse et comédie devant le public.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-la-jam-des-apprentis-artistes-au-patis-2027-01-27"
+  },
+  {
+   "title": "Open mic stand-up du mardi au Loko",
+   "category": "culture",
+   "venue": "Le Loko",
+   "address": "3 rue du Marché, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.627425,
+   "lon": 3.050592,
+   "start": "2026-12-15T19:00:00",
+   "end": "2026-12-15T20:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://www.leloko.fr/events/loko-open-mic-scene-ouverte-7/",
+   "page_url": "https://www.leloko.fr/events/loko-open-mic-scene-ouverte-7/",
+   "summary": "Scène ouverte de stand-up chaque mardi : débutants et confirmés viennent tester leurs blagues.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-open-mic-stand-up-du-mardi-au-loko",
+   "recurrence": "weekly:tuesday",
+   "weeks": 3,
+   "until": "2026-12-29",
+   "pauses": [],
+   "hours": "Chaque mardi dès 19 h"
+  },
+  {
+   "title": "Comedy club gratuit du mardi au Burj Comedia",
+   "category": "culture",
+   "venue": "Le Loko - Burj Comedia",
+   "address": "3 rue du Marché, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.627425,
+   "lon": 3.050592,
+   "start": "2026-12-15T21:00:00",
+   "end": "2026-12-15T23:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://www.leloko.fr/events/le-comedy-club-au-burj-comedia-28/",
+   "page_url": "https://www.leloko.fr/events/le-comedy-club-au-burj-comedia-28/",
+   "summary": "Le Loko installe son plateau d'humoristes au Burj Comedia, même adresse, entrée gratuite.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-comedy-club-gratuit-du-mardi-au-burj-comedia",
+   "recurrence": "weekly:tuesday",
+   "weeks": 3,
+   "until": "2026-12-29",
+   "pauses": [],
+   "hours": "Chaque mardi dès 21 h"
+  },
+  {
+   "title": "Comedy club du mardi au Spotlight",
+   "category": "culture",
+   "venue": "Le Spotlight",
+   "address": "100 rue Léon Gambetta, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.630425,
+   "lon": 3.056854,
+   "start": "2026-12-15T21:00:00",
+   "end": "2026-12-16T00:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lespotlight.fr/spectacle/880272-le-spotlight-comedy-club/",
+   "page_url": "https://www.lespotlight.fr/spectacle/880272-le-spotlight-comedy-club/",
+   "summary": "Quatre humoristes, une nouvelle affiche chaque semaine. Souvent aussi une séance à 19h.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-comedy-club-du-mardi-au-spotlight",
+   "recurrence": "weekly:tuesday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque mardi dès 21 h"
+  },
+  {
+   "title": "Open Spot, les débutants du stand-up",
+   "category": "culture",
+   "venue": "Le Spotlight",
+   "address": "100 rue Léon Gambetta, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.630425,
+   "lon": 3.056854,
+   "start": "2026-12-17T21:00:00",
+   "end": "2026-12-18T00:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "page_url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "summary": "Une dizaine d'humoristes débutants, 5 minutes chacun, et le public vote. Ouvert aux inscriptions.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-open-spot-les-debutants-du-stand-up-2026-12-17"
+  },
+  {
+   "title": "Open Spot, les débutants du stand-up",
+   "category": "culture",
+   "venue": "Le Spotlight",
+   "address": "100 rue Léon Gambetta, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.630425,
+   "lon": 3.056854,
+   "start": "2027-01-07T21:00:00",
+   "end": "2027-01-08T00:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "page_url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "summary": "Une dizaine d'humoristes débutants, 5 minutes chacun, et le public vote. Ouvert aux inscriptions.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-open-spot-les-debutants-du-stand-up-2027-01-07"
+  },
+  {
+   "title": "Open Spot, les débutants du stand-up",
+   "category": "culture",
+   "venue": "Le Spotlight",
+   "address": "100 rue Léon Gambetta, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.630425,
+   "lon": 3.056854,
+   "start": "2027-01-14T21:00:00",
+   "end": "2027-01-15T00:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "page_url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "summary": "Une dizaine d'humoristes débutants, 5 minutes chacun, et le public vote. Ouvert aux inscriptions.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-open-spot-les-debutants-du-stand-up-2027-01-14"
+  },
+  {
+   "title": "Open Spot, les débutants du stand-up",
+   "category": "culture",
+   "venue": "Le Spotlight",
+   "address": "100 rue Léon Gambetta, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.630425,
+   "lon": 3.056854,
+   "start": "2027-01-21T21:00:00",
+   "end": "2027-01-22T00:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "page_url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "summary": "Une dizaine d'humoristes débutants, 5 minutes chacun, et le public vote. Ouvert aux inscriptions.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-open-spot-les-debutants-du-stand-up-2027-01-21"
+  },
+  {
+   "title": "Open Spot, les débutants du stand-up",
+   "category": "culture",
+   "venue": "Le Spotlight",
+   "address": "100 rue Léon Gambetta, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.630425,
+   "lon": 3.056854,
+   "start": "2027-01-28T21:00:00",
+   "end": "2027-01-29T00:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "page_url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "summary": "Une dizaine d'humoristes débutants, 5 minutes chacun, et le public vote. Ouvert aux inscriptions.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-open-spot-les-debutants-du-stand-up-2027-01-28"
+  },
+  {
+   "title": "Open Spot, les débutants du stand-up",
+   "category": "culture",
+   "venue": "Le Spotlight",
+   "address": "100 rue Léon Gambetta, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.630425,
+   "lon": 3.056854,
+   "start": "2027-02-11T21:00:00",
+   "end": "2027-02-12T00:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "page_url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "summary": "Une dizaine d'humoristes débutants, 5 minutes chacun, et le public vote. Ouvert aux inscriptions.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-open-spot-les-debutants-du-stand-up-2027-02-11"
+  },
+  {
+   "title": "Open Spot, les débutants du stand-up",
+   "category": "culture",
+   "venue": "Le Spotlight",
+   "address": "100 rue Léon Gambetta, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.630425,
+   "lon": 3.056854,
+   "start": "2027-02-25T21:00:00",
+   "end": "2027-02-26T00:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "page_url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "summary": "Une dizaine d'humoristes débutants, 5 minutes chacun, et le public vote. Ouvert aux inscriptions.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-open-spot-les-debutants-du-stand-up-2027-02-25"
+  },
+  {
+   "title": "Open Spot, les débutants du stand-up",
+   "category": "culture",
+   "venue": "Le Spotlight",
+   "address": "100 rue Léon Gambetta, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.630425,
+   "lon": 3.056854,
+   "start": "2027-03-11T21:00:00",
+   "end": "2027-03-12T00:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "page_url": "https://www.lespotlight.fr/spectacle/850876-open-spot/",
+   "summary": "Une dizaine d'humoristes débutants, 5 minutes chacun, et le public vote. Ouvert aux inscriptions.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-open-spot-les-debutants-du-stand-up-2027-03-11"
+  },
+  {
+   "title": "Bulle de Swing à La Bulle Café",
+   "category": "party",
+   "venue": "La Bulle Café",
+   "address": "57 rue d'Arras, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.622925,
+   "lon": 3.067646,
+   "start": "2026-12-20T14:00:00",
+   "end": "2026-12-20T18:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": "prix libre",
+   "url": "https://www.facebook.com/events/1340251721582881/1357132696561450/",
+   "page_url": "https://www.facebook.com/events/1340251721582881/1357132696561450/",
+   "summary": "Après-midi swing sur vinyles : lindy hop, jazz, balboa, ouvert à tout le monde.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-bulle-de-swing-a-la-bulle-cafe-2026-12-20"
+  },
+  {
+   "title": "Bulle de Swing à La Bulle Café",
+   "category": "party",
+   "venue": "La Bulle Café",
+   "address": "57 rue d'Arras, 59000 Lille",
+   "city": "Lille",
+   "lat": 50.622925,
+   "lon": 3.067646,
+   "start": "2027-01-17T14:00:00",
+   "end": "2027-01-17T18:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": "prix libre",
+   "url": "https://www.facebook.com/events/1340251721582881/1357132696561450/",
+   "page_url": "https://www.facebook.com/events/1340251721582881/1357132696561450/",
+   "summary": "Après-midi swing sur vinyles : lindy hop, jazz, balboa, ouvert à tout le monde.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-bulle-de-swing-a-la-bulle-cafe-2027-01-17"
+  },
+  {
+   "title": "Jam jazz du mercredi",
+   "category": "concert",
+   "venue": "La Clef de Voûte",
+   "address": "1 place Chardonnet, 69001 Lyon",
+   "city": "Lyon",
+   "lat": 45.77083,
+   "lon": 4.83437,
+   "start": "2026-12-16T20:30:00",
+   "end": "2026-12-16T23:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": "Participation libre",
+   "url": "https://www.laclefdevoute.fr/concert-de-jazz-a-lyon/jam-du-mercredi-16/",
+   "page_url": "https://www.laclefdevoute.fr/concert-de-jazz-a-lyon/jam-du-mercredi-16/",
+   "summary": "Jam session jazz ouverte dans le club des pentes de la Croix-Rousse.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-jam-jazz-du-mercredi",
+   "recurrence": "weekly:wednesday",
+   "weeks": 3,
+   "until": "2027-01-06",
+   "pauses": [],
+   "hours": "Chaque mercredi dès 20 h 30"
+  },
+  {
+   "title": "Jam jazz du jeudi",
+   "category": "concert",
+   "venue": "Les Grandes Voûtes (La Clef de Voûte)",
+   "address": "27 rue Burdeau, 69001 Lyon",
+   "city": "Lyon",
+   "lat": 45.77053,
+   "lon": 4.83389,
+   "start": "2026-12-17T20:30:00",
+   "end": "2026-12-17T23:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": "Participation libre",
+   "url": "https://www.laclefdevoute.fr/concert-de-jazz-a-lyon/jam-du-jeudi-25/",
+   "page_url": "https://www.laclefdevoute.fr/concert-de-jazz-a-lyon/jam-du-jeudi-25/",
+   "summary": "La seconde jam de la semaine de La Clef de Voûte, dans la salle de la rue Burdeau.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-jam-jazz-du-jeudi",
+   "recurrence": "weekly:thursday",
+   "weeks": 3,
+   "until": "2027-01-07",
+   "pauses": [
+    [
+     "2026-12-24",
+     "2026-12-31"
+    ],
+    [
+     "2026-12-24",
+     "2026-12-24"
+    ]
+   ],
+   "hours": "Chaque jeudi dès 20 h 30"
+  },
+  {
+   "title": "Blind test du mardi",
+   "category": "geek",
+   "venue": "Ninkasi Vaise",
+   "address": "8 rue de la Navigation, 69009 Lyon",
+   "city": "Lyon",
+   "lat": 45.78816,
+   "lon": 4.81266,
+   "start": "2026-12-15T20:30:00",
+   "end": "2026-12-15T23:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-163/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-163/",
+   "summary": "Blind test musical en équipes au Ninkasi Vaise, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-mardi",
+   "recurrence": "weekly:tuesday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque mardi dès 20 h 30"
+  },
+  {
+   "title": "Karaoké du jeudi",
+   "category": "party",
+   "venue": "Ninkasi Vaise",
+   "address": "8 rue de la Navigation, 69009 Lyon",
+   "city": "Lyon",
+   "lat": 45.78816,
+   "lon": 4.81266,
+   "start": "2026-12-17T21:00:00",
+   "end": "2026-12-18T00:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/karaoke-party-116/",
+   "page_url": "https://www.ninkasi.fr/agenda/karaoke-party-116/",
+   "summary": "Soirée karaoké au bar : on chante à tue-tête entre potes.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-karaoke-du-jeudi",
+   "recurrence": "weekly:thursday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [
+    [
+     "2026-12-24",
+     "2026-12-24"
+    ],
+    [
+     "2026-12-31",
+     "2026-12-31"
+    ]
+   ],
+   "hours": "Chaque jeudi dès 21 h"
+  },
+  {
+   "title": "Blind test du lundi au Ninkasi Sans-Souci",
+   "category": "geek",
+   "venue": "Ninkasi Sans-Souci",
+   "address": "26 cours Albert Thomas, 69008 Lyon",
+   "city": "Lyon",
+   "lat": 45.74826,
+   "lon": 4.86293,
+   "start": "2026-12-14T20:30:00",
+   "end": "2026-12-14T23:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
+   "summary": "Blind test musical en équipes au Ninkasi Sans-Souci, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-sans-souci",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque lundi dès 20 h 30"
+  },
+  {
+   "title": "Blind test du lundi au Ninkasi Part-Dieu",
+   "category": "geek",
+   "venue": "Ninkasi Part-Dieu",
+   "address": "59 rue Desaix, 69003 Lyon",
+   "city": "Lyon",
+   "lat": 45.75778,
+   "lon": 4.85819,
+   "start": "2026-12-14T20:30:00",
+   "end": "2026-12-14T23:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
+   "summary": "Blind test musical en équipes au Ninkasi Part-Dieu, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-part-dieu",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque lundi dès 20 h 30"
+  },
+  {
+   "title": "Blind test du lundi au Ninkasi Gorge de Loup",
+   "category": "geek",
+   "venue": "Ninkasi Gorge de Loup",
+   "address": "26 rue du Sergent Michel Berthet, 69009 Lyon",
+   "city": "Lyon",
+   "lat": 45.76609,
+   "lon": 4.80543,
+   "start": "2026-12-14T20:00:00",
+   "end": "2026-12-14T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "summary": "Blind test musical en équipes au Ninkasi Gorge de Loup, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-gorge-de-loup",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque lundi dès 20 h"
+  },
+  {
+   "title": "Blind test du lundi au Ninkasi Gratte-Ciel",
+   "category": "geek",
+   "venue": "Ninkasi Gratte-Ciel",
+   "address": "6 avenue Henri Barbusse, 69100 Villeurbanne",
+   "city": "Villeurbanne",
+   "lat": 45.76908,
+   "lon": 4.87929,
+   "start": "2026-12-14T20:00:00",
+   "end": "2026-12-14T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "summary": "Blind test musical en équipes au Ninkasi Gratte-Ciel, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-gratte-ciel",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque lundi dès 20 h"
+  },
+  {
+   "title": "Blind test du lundi au Ninkasi La Doua",
+   "category": "geek",
+   "venue": "Ninkasi La Doua",
+   "address": "2 rue Léon Fabre, 69100 Villeurbanne",
+   "city": "Villeurbanne",
+   "lat": 45.77891,
+   "lon": 4.87277,
+   "start": "2026-12-14T20:00:00",
+   "end": "2026-12-14T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "summary": "Blind test musical en équipes au Ninkasi La Doua, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-la-doua",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [
+    [
+     "2026-12-21",
+     "2026-12-28"
+    ]
+   ],
+   "hours": "Chaque lundi dès 20 h"
+  },
+  {
+   "title": "Blind test du lundi au Ninkasi La Soie",
+   "category": "geek",
+   "venue": "Ninkasi La Soie",
+   "address": "34 rue de la Soie, 69100 Villeurbanne",
+   "city": "Villeurbanne",
+   "lat": 45.76117,
+   "lon": 4.91913,
+   "start": "2026-12-14T20:00:00",
+   "end": "2026-12-14T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "summary": "Blind test musical en équipes au Ninkasi La Soie, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-la-soie",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque lundi dès 20 h"
+  },
+  {
+   "title": "Blind test du lundi au Ninkasi Champagne",
+   "category": "geek",
+   "venue": "Ninkasi Champagne",
+   "address": "14 avenue Général de Gaulle, 69410 Champagne-au-Mont-d'Or",
+   "city": "Champagne-au-Mont-d'Or",
+   "lat": 45.80332,
+   "lon": 4.78363,
+   "start": "2026-12-14T20:00:00",
+   "end": "2026-12-14T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "summary": "Blind test musical en équipes au Ninkasi Champagne, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-champagne",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque lundi dès 20 h"
+  },
+  {
+   "title": "Blind test du lundi au Ninkasi Grand Parilly",
+   "category": "geek",
+   "venue": "Ninkasi Grand Parilly",
+   "address": "6 rue Simone Veil, 69200 Vénissieux",
+   "city": "Vénissieux",
+   "lat": 45.71623,
+   "lon": 4.87928,
+   "start": "2026-12-14T20:00:00",
+   "end": "2026-12-14T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "summary": "Blind test musical en équipes au Ninkasi Grand Parilly, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-grand-parilly",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [
+    [
+     "2026-12-28",
+     "2026-12-28"
+    ]
+   ],
+   "hours": "Chaque lundi dès 20 h"
+  },
+  {
+   "title": "Blind test du lundi au Ninkasi OL Vallée",
+   "category": "geek",
+   "venue": "Ninkasi OL Vallée",
+   "address": "2 avenue Simone Veil, 69150 Décines-Charpieu",
+   "city": "Décines-Charpieu",
+   "lat": 45.76806,
+   "lon": 4.97957,
+   "start": "2026-12-14T20:30:00",
+   "end": "2026-12-14T23:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
+   "summary": "Blind test musical en équipes au Ninkasi OL Vallée, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-ol-vallee",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque lundi dès 20 h 30"
+  },
+  {
+   "title": "Blind test du dimanche",
+   "category": "geek",
+   "venue": "Ninkasi Cordeliers",
+   "address": "1 rue du Président Carnot, 69002 Lyon",
+   "city": "Lyon",
+   "lat": 45.76295,
+   "lon": 4.83782,
+   "start": "2026-12-20T19:30:00",
+   "end": "2026-12-20T22:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-168/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-168/",
+   "summary": "Blind test musical en équipes au Ninkasi Cordeliers, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-dimanche",
+   "recurrence": "weekly:sunday",
+   "weeks": 3,
+   "until": "2027-01-03",
+   "pauses": [],
+   "hours": "Chaque dimanche dès 19 h 30"
+  },
+  {
+   "title": "Les lundis salsa",
+   "category": "party",
+   "venue": "Ninkasi Cordeliers",
+   "address": "1 rue du Président Carnot, 69002 Lyon",
+   "city": "Lyon",
+   "lat": 45.76295,
+   "lon": 4.83782,
+   "start": "2026-12-14T20:00:00",
+   "end": "2026-12-15T01:00:00",
+   "free": false,
+   "price_from": 3.0,
+   "price_note": "3 € (vestiaire inclus)",
+   "url": "https://www.ninkasi.fr/agenda/les-lundis-salsa-by-dj-carlos-122/",
+   "page_url": "https://www.ninkasi.fr/agenda/les-lundis-salsa-by-dj-carlos-122/",
+   "summary": "Soirée salsa et bachata en Presqu'île avec DJ Carlos, cours dès 19h.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-les-lundis-salsa",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [
+    [
+     "2027-01-25",
+     "2027-01-25"
+    ]
+   ],
+   "hours": "Chaque lundi dès 20 h"
+  },
+  {
+   "title": "Karaoké du premier mercredi",
+   "category": "party",
+   "venue": "Ninkasi Part-Dieu",
+   "address": "59 rue Desaix, 69003 Lyon",
+   "city": "Lyon",
+   "lat": 45.75778,
+   "lon": 4.85819,
+   "start": "2027-01-06T21:00:00",
+   "end": "2027-01-07T00:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/karaoke-party-131/",
+   "page_url": "https://www.ninkasi.fr/agenda/karaoke-party-131/",
+   "summary": "Soirée karaoké mensuelle à deux pas de la gare Part-Dieu.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-karaoke-du-premier-mercredi-2027-01-06"
+  },
+  {
+   "title": "Karaoké du premier mercredi",
+   "category": "party",
+   "venue": "Ninkasi Part-Dieu",
+   "address": "59 rue Desaix, 69003 Lyon",
+   "city": "Lyon",
+   "lat": 45.75778,
+   "lon": 4.85819,
+   "start": "2027-02-03T21:00:00",
+   "end": "2027-02-04T00:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/karaoke-party-131/",
+   "page_url": "https://www.ninkasi.fr/agenda/karaoke-party-131/",
+   "summary": "Soirée karaoké mensuelle à deux pas de la gare Part-Dieu.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-karaoke-du-premier-mercredi-2027-02-03"
+  },
+  {
+   "title": "Karaoké du premier mercredi",
+   "category": "party",
+   "venue": "Ninkasi Part-Dieu",
+   "address": "59 rue Desaix, 69003 Lyon",
+   "city": "Lyon",
+   "lat": 45.75778,
+   "lon": 4.85819,
+   "start": "2027-03-03T21:00:00",
+   "end": "2027-03-04T00:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/karaoke-party-131/",
+   "page_url": "https://www.ninkasi.fr/agenda/karaoke-party-131/",
+   "summary": "Soirée karaoké mensuelle à deux pas de la gare Part-Dieu.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-karaoke-du-premier-mercredi-2027-03-03"
+  },
+  {
+   "title": "Karaoké mensuel à La Soie",
+   "category": "party",
+   "venue": "Ninkasi La Soie",
+   "address": "34 rue de la Soie, 69100 Villeurbanne",
+   "city": "Villeurbanne",
+   "lat": 45.76117,
+   "lon": 4.91913,
+   "start": "2027-01-13T20:00:00",
+   "end": "2027-01-13T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/karaoke-party-139/",
+   "page_url": "https://www.ninkasi.fr/agenda/karaoke-party-139/",
+   "summary": "Soirée karaoké mensuelle au Ninkasi de La Soie.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-karaoke-mensuel-a-la-soie-2027-01-13"
+  },
+  {
+   "title": "Karaoké mensuel à La Soie",
+   "category": "party",
+   "venue": "Ninkasi La Soie",
+   "address": "34 rue de la Soie, 69100 Villeurbanne",
+   "city": "Villeurbanne",
+   "lat": 45.76117,
+   "lon": 4.91913,
+   "start": "2027-02-10T20:00:00",
+   "end": "2027-02-10T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/karaoke-party-139/",
+   "page_url": "https://www.ninkasi.fr/agenda/karaoke-party-139/",
+   "summary": "Soirée karaoké mensuelle au Ninkasi de La Soie.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-karaoke-mensuel-a-la-soie-2027-02-10"
+  },
+  {
+   "title": "Karaoké mensuel à La Soie",
+   "category": "party",
+   "venue": "Ninkasi La Soie",
+   "address": "34 rue de la Soie, 69100 Villeurbanne",
+   "city": "Villeurbanne",
+   "lat": 45.76117,
+   "lon": 4.91913,
+   "start": "2027-03-10T20:00:00",
+   "end": "2027-03-10T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/karaoke-party-139/",
+   "page_url": "https://www.ninkasi.fr/agenda/karaoke-party-139/",
+   "summary": "Soirée karaoké mensuelle au Ninkasi de La Soie.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-karaoke-mensuel-a-la-soie-2027-03-10"
+  },
+  {
+   "title": "Karaoké tardif du samedi",
+   "category": "party",
+   "venue": "Ninkasi Sans-Souci",
+   "address": "26 cours Albert Thomas, 69008 Lyon",
+   "city": "Lyon",
+   "lat": 45.74826,
+   "lon": 4.86293,
+   "start": "2027-01-09T22:30:00",
+   "end": "2027-01-10T01:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/karaoke-party-138/",
+   "page_url": "https://www.ninkasi.fr/agenda/karaoke-party-138/",
+   "summary": "Karaoké de fin de soirée, un samedi par mois.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-karaoke-tardif-du-samedi-2027-01-09"
+  },
+  {
+   "title": "Karaoké tardif du samedi",
+   "category": "party",
+   "venue": "Ninkasi Sans-Souci",
+   "address": "26 cours Albert Thomas, 69008 Lyon",
+   "city": "Lyon",
+   "lat": 45.74826,
+   "lon": 4.86293,
+   "start": "2027-02-13T22:30:00",
+   "end": "2027-02-14T01:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/karaoke-party-138/",
+   "page_url": "https://www.ninkasi.fr/agenda/karaoke-party-138/",
+   "summary": "Karaoké de fin de soirée, un samedi par mois.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-karaoke-tardif-du-samedi-2027-02-13"
+  },
+  {
+   "title": "Karaoké tardif du samedi",
+   "category": "party",
+   "venue": "Ninkasi Sans-Souci",
+   "address": "26 cours Albert Thomas, 69008 Lyon",
+   "city": "Lyon",
+   "lat": 45.74826,
+   "lon": 4.86293,
+   "start": "2027-03-13T22:30:00",
+   "end": "2027-03-14T01:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/karaoke-party-138/",
+   "page_url": "https://www.ninkasi.fr/agenda/karaoke-party-138/",
+   "summary": "Karaoké de fin de soirée, un samedi par mois.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-karaoke-tardif-du-samedi-2027-03-13"
+  },
+  {
+   "title": "Jam Sauvage de Toï Toï",
+   "category": "concert",
+   "venue": "Toï Toï Le Zinc",
+   "address": "17 rue Marcel Dutartre, 69100 Villeurbanne",
+   "city": "Villeurbanne",
+   "lat": 45.77991,
+   "lon": 4.87722,
+   "start": "2026-12-17T20:00:00",
+   "end": "2026-12-17T23:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Gratuit",
+   "url": "https://www.toitoilezinc.fr/agenda-salle-de-spectacle/",
+   "page_url": "https://www.toitoilezinc.fr/agenda-salle-de-spectacle/",
+   "summary": "Jam mixte en impro : on monte sur scène, qu'on connaisse les autres ou pas.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-jam-sauvage-de-toi-toi-2026-12-17"
+  },
+  {
+   "title": "Qu'ouïs-je, le blind test décalé",
+   "category": "geek",
+   "venue": "À Thou Bout d'Chant",
+   "address": "2 rue de Thou, 69001 Lyon",
+   "city": "Lyon",
+   "lat": 45.76988,
+   "lon": 4.83666,
+   "start": "2026-12-16T19:30:00",
+   "end": "2026-12-16T22:30:00",
+   "free": false,
+   "price_from": 5.0,
+   "price_note": "5 € + adhésion (2, 5 ou 10 €), sur réservation",
+   "url": "https://athouboutdchant.com/quouis-je/",
+   "page_url": "https://athouboutdchant.com/quouis-je/",
+   "summary": "Blind test décalé dans une petite salle de chanson des pentes.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-qu-ouis-je-le-blind-test-decale-2026-12-16"
+  },
+  {
+   "title": "Karaoké au piano du mardi",
+   "category": "party",
+   "venue": "La Chaouée",
+   "address": "1 rue du Champé, 57000 Metz",
+   "city": "Metz",
+   "lat": 49.117975,
+   "lon": 6.180153,
+   "start": "2026-12-15T20:30:00",
+   "end": "2026-12-15T23:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre, réservée aux adhérents (adhésion à prix libre)",
+   "url": "https://www.facebook.com/events/1517956553589058/",
+   "page_url": "https://www.facebook.com/events/1517956553589058/",
+   "summary": "Un karaoké accompagné en direct par un pianiste, dans un café associatif.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-karaoke-au-piano-du-mardi",
+   "recurrence": "weekly:tuesday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque mardi dès 20 h 30"
+  },
+  {
+   "title": "Soirée afro du samedi à La Chaouée",
+   "category": "party",
+   "venue": "La Chaouée",
+   "address": "1 rue du Champé, 57000 Metz",
+   "city": "Metz",
+   "lat": 49.117975,
+   "lon": 6.180153,
+   "start": "2026-12-19T21:30:00",
+   "end": "2026-12-20T00:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre, réservée aux adhérents (adhésion à prix libre)",
+   "url": "https://www.facebook.com/events/2201421874084639/",
+   "page_url": "https://www.facebook.com/events/2201421874084639/",
+   "summary": "Chacun peut proposer sa musique et danser, dans un café associatif.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-soiree-afro-du-samedi-a-la-chaouee",
+   "recurrence": "weekly:saturday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque samedi dès 21 h 30"
+  },
+  {
+   "title": "Les Mardis Jeux à la Halle Tropisme",
+   "category": "geek",
+   "venue": "Halle Tropisme",
+   "address": "121 Allée Noor Inayat Khan",
+   "city": "Montpellier",
+   "lat": 43.602097,
+   "lon": 3.858736,
+   "start": "2026-12-15T18:00:00",
+   "end": "2026-12-15T21:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Gratuit, accès libre",
+   "url": "https://www.tropisme.coop/agenda/les-mardis-jeux",
+   "page_url": "https://www.tropisme.coop/agenda/les-mardis-jeux",
+   "summary": "Soirée jeux à la Halle : jeux de société, tournois et découvertes, seul ou entre amis.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-les-mardis-jeux-a-la-halle-tropisme",
+   "recurrence": "weekly:tuesday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque mardi dès 18 h"
+  },
+  {
+   "title": "Jeudi Jam Découverte au JAM",
+   "category": "concert",
+   "venue": "Le JAM",
+   "address": "100 Rue Ferdinand de Lesseps",
+   "city": "Montpellier",
+   "lat": 43.593633,
+   "lon": 3.878331,
+   "start": "2027-01-07T21:00:00",
+   "end": "2027-01-08T00:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://www.lejam.com/",
+   "page_url": "https://www.lejam.com/",
+   "summary": "Concert gratuit puis jam le jeudi soir dans la salle de l'école de musique Le JAM.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-jeudi-jam-decouverte-au-jam-2027-01-07"
+  },
+  {
+   "title": "Jeudi Jam Découverte au JAM",
+   "category": "concert",
+   "venue": "Le JAM",
+   "address": "100 Rue Ferdinand de Lesseps",
+   "city": "Montpellier",
+   "lat": 43.593633,
+   "lon": 3.878331,
+   "start": "2027-01-14T21:00:00",
+   "end": "2027-01-15T00:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://www.lejam.com/",
+   "page_url": "https://www.lejam.com/",
+   "summary": "Concert gratuit puis jam le jeudi soir dans la salle de l'école de musique Le JAM.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-jeudi-jam-decouverte-au-jam-2027-01-14"
+  },
+  {
+   "title": "Jeudi Jam Découverte au JAM",
+   "category": "concert",
+   "venue": "Le JAM",
+   "address": "100 Rue Ferdinand de Lesseps",
+   "city": "Montpellier",
+   "lat": 43.593633,
+   "lon": 3.878331,
+   "start": "2027-01-21T21:00:00",
+   "end": "2027-01-22T00:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://www.lejam.com/",
+   "page_url": "https://www.lejam.com/",
+   "summary": "Concert gratuit puis jam le jeudi soir dans la salle de l'école de musique Le JAM.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-jeudi-jam-decouverte-au-jam-2027-01-21"
+  },
+  {
+   "title": "Jeudi Jam Découverte au JAM",
+   "category": "concert",
+   "venue": "Le JAM",
+   "address": "100 Rue Ferdinand de Lesseps",
+   "city": "Montpellier",
+   "lat": 43.593633,
+   "lon": 3.878331,
+   "start": "2027-01-28T21:00:00",
+   "end": "2027-01-29T00:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://www.lejam.com/",
+   "page_url": "https://www.lejam.com/",
+   "summary": "Concert gratuit puis jam le jeudi soir dans la salle de l'école de musique Le JAM.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-jeudi-jam-decouverte-au-jam-2027-01-28"
+  },
+  {
+   "title": "Plateau stand-up du Mystère",
+   "category": "theatre",
+   "venue": "Mystère Comedy Club",
+   "address": "9 Rue Paré",
+   "city": "Nantes",
+   "lat": 47.21638,
+   "lon": -1.559331,
+   "start": "2027-01-08T20:00:00",
+   "end": "2027-01-08T23:00:00",
+   "free": false,
+   "price_from": 5.0,
+   "price_note": "5 € à l'entrée + prix libre à la sortie",
+   "url": "https://www.mystereimpronantes.com/les-spectacles/plateau-stand-up",
+   "page_url": "https://www.mystereimpronantes.com/les-spectacles/plateau-stand-up",
+   "summary": "Plateau de six humoristes au bar-comedy club du Mystère (16 ans et plus).",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-plateau-stand-up-du-mystere-2027-01-08"
+  },
+  {
+   "title": "Plateau stand-up du Mystère",
+   "category": "theatre",
+   "venue": "Mystère Comedy Club",
+   "address": "9 Rue Paré",
+   "city": "Nantes",
+   "lat": 47.21638,
+   "lon": -1.559331,
+   "start": "2027-01-15T20:00:00",
+   "end": "2027-01-15T23:00:00",
+   "free": false,
+   "price_from": 5.0,
+   "price_note": "5 € à l'entrée + prix libre à la sortie",
+   "url": "https://www.mystereimpronantes.com/les-spectacles/plateau-stand-up",
+   "page_url": "https://www.mystereimpronantes.com/les-spectacles/plateau-stand-up",
+   "summary": "Plateau de six humoristes au bar-comedy club du Mystère (16 ans et plus).",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-plateau-stand-up-du-mystere-2027-01-15"
+  },
+  {
+   "title": "Impro Contenders",
+   "category": "theatre",
+   "venue": "Mystère Comedy Club",
+   "address": "9 Rue Paré",
+   "city": "Nantes",
+   "lat": 47.21638,
+   "lon": -1.559331,
+   "start": "2027-01-02T20:00:00",
+   "end": "2027-01-02T23:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.mystereimpronantes.com/les-spectacles/impro-contenders",
+   "page_url": "https://www.mystereimpronantes.com/les-spectacles/impro-contenders",
+   "summary": "Match d'improvisation du samedi soir, à voir entre amis avec un verre au bar.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-impro-contenders-2027-01-02"
+  },
+  {
+   "title": "Impro Contenders",
+   "category": "theatre",
+   "venue": "Mystère Comedy Club",
+   "address": "9 Rue Paré",
+   "city": "Nantes",
+   "lat": 47.21638,
+   "lon": -1.559331,
+   "start": "2027-01-16T20:00:00",
+   "end": "2027-01-16T23:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.mystereimpronantes.com/les-spectacles/impro-contenders",
+   "page_url": "https://www.mystereimpronantes.com/les-spectacles/impro-contenders",
+   "summary": "Match d'improvisation du samedi soir, à voir entre amis avec un verre au bar.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-impro-contenders-2027-01-16"
+  },
+  {
+   "title": "Duel des Patrons",
+   "category": "theatre",
+   "venue": "Mystère Comedy Club",
+   "address": "9 Rue Paré",
+   "city": "Nantes",
+   "lat": 47.21638,
+   "lon": -1.559331,
+   "start": "2026-12-18T18:00:00",
+   "end": "2026-12-18T21:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.mystereimpronantes.com/les-spectacles/duel-des-patrons",
+   "page_url": "https://www.mystereimpronantes.com/les-spectacles/duel-des-patrons",
+   "summary": "Spectacle d'improvisation mensuel où deux patrons de troupe s'affrontent.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-duel-des-patrons-2026-12-18"
+  },
+  {
+   "title": "Concert live au pub Ma Nolan's",
+   "category": "concert",
+   "venue": "Ma Nolan's Vieux Nice",
+   "address": "2 rue Saint-François de Paule, 06300 Nice",
+   "city": "Nice",
+   "lat": 43.6956516,
+   "lon": 7.2732409,
+   "start": "2026-12-15T22:00:00",
+   "end": "2026-12-16T01:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://ma-nolans.com/live-events/live-music/",
+   "page_url": "https://ma-nolans.com/live-events/live-music/",
+   "summary": "Musique en direct le soir dans le pub irlandais du Vieux-Nice.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-concert-live-au-pub-ma-nolan-s-2026-12-15"
+  },
+  {
+   "title": "Concert live au pub Ma Nolan's",
+   "category": "concert",
+   "venue": "Ma Nolan's Vieux Nice",
+   "address": "2 rue Saint-François de Paule, 06300 Nice",
+   "city": "Nice",
+   "lat": 43.6956516,
+   "lon": 7.2732409,
+   "start": "2026-12-16T22:00:00",
+   "end": "2026-12-17T01:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://ma-nolans.com/live-events/live-music/",
+   "page_url": "https://ma-nolans.com/live-events/live-music/",
+   "summary": "Musique en direct le soir dans le pub irlandais du Vieux-Nice.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-concert-live-au-pub-ma-nolan-s-2026-12-16"
+  },
+  {
+   "title": "Concert live au pub Ma Nolan's",
+   "category": "concert",
+   "venue": "Ma Nolan's Vieux Nice",
+   "address": "2 rue Saint-François de Paule, 06300 Nice",
+   "city": "Nice",
+   "lat": 43.6956516,
+   "lon": 7.2732409,
+   "start": "2026-12-17T22:00:00",
+   "end": "2026-12-18T01:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://ma-nolans.com/live-events/live-music/",
+   "page_url": "https://ma-nolans.com/live-events/live-music/",
+   "summary": "Musique en direct le soir dans le pub irlandais du Vieux-Nice.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-concert-live-au-pub-ma-nolan-s-2026-12-17"
+  },
+  {
+   "title": "Concert live au pub Ma Nolan's",
+   "category": "concert",
+   "venue": "Ma Nolan's Vieux Nice",
+   "address": "2 rue Saint-François de Paule, 06300 Nice",
+   "city": "Nice",
+   "lat": 43.6956516,
+   "lon": 7.2732409,
+   "start": "2026-12-18T23:00:00",
+   "end": "2026-12-19T02:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://ma-nolans.com/live-events/live-music/",
+   "page_url": "https://ma-nolans.com/live-events/live-music/",
+   "summary": "Musique en direct le soir dans le pub irlandais du Vieux-Nice.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-concert-live-au-pub-ma-nolan-s-2026-12-18"
+  },
+  {
+   "title": "Le 30/30 du jeudi, stand-up",
+   "category": "theatre",
+   "venue": "Orléans Comedy Club",
+   "address": "Venelle Saint-Pierre Empont, 45000 Orléans",
+   "city": "Orléans",
+   "lat": 47.90046,
+   "lon": 1.90811,
+   "start": "2026-12-17T19:00:00",
+   "end": "2026-12-17T20:00:00",
+   "free": false,
+   "price_from": 16.0,
+   "price_note": "16 €",
+   "url": "https://www.orleanscomedyclub.fr/event/30-30-jeudi-17-12-2026-335/register",
+   "page_url": "https://www.orleanscomedyclub.fr/event/30-30-jeudi-17-12-2026-335/register",
+   "summary": "Deux humoristes, 30 minutes chacun, au comedy club du centre.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-le-30-30-du-jeudi-stand-up",
+   "recurrence": "weekly:thursday",
+   "weeks": 3,
+   "until": "2027-01-21",
+   "pauses": [
+    [
+     "2026-12-24",
+     "2027-01-06"
+    ],
+    [
+     "2026-12-24",
+     "2026-12-24"
+    ],
+    [
+     "2026-12-31",
+     "2026-12-31"
+    ]
+   ],
+   "hours": "Chaque jeudi dès 19 h"
+  },
+  {
+   "title": "Plateau stand-up du vendredi",
+   "category": "theatre",
+   "venue": "Orléans Comedy Club",
+   "address": "Venelle Saint-Pierre Empont, 45000 Orléans",
+   "city": "Orléans",
+   "lat": 47.90046,
+   "lon": 1.90811,
+   "start": "2026-12-18T19:00:00",
+   "end": "2026-12-18T22:00:00",
+   "free": false,
+   "price_from": 16.0,
+   "price_note": "16 €",
+   "url": "https://www.orleanscomedyclub.fr/event/plateaux-vendredi-18-12-2026-293/register",
+   "page_url": "https://www.orleanscomedyclub.fr/event/plateaux-vendredi-18-12-2026-293/register",
+   "summary": "4 à 6 humoristes sur scène ; séances à 19h, 20h30 et 22h.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-plateau-stand-up-du-vendredi",
+   "recurrence": "weekly:friday",
+   "weeks": 3,
+   "until": "2027-02-12",
+   "pauses": [
+    [
+     "2026-12-24",
+     "2027-01-06"
+    ],
+    [
+     "2026-12-25",
+     "2026-12-25"
+    ],
+    [
+     "2027-01-01",
+     "2027-01-01"
+    ]
+   ],
+   "hours": "Chaque vendredi dès 19 h"
+  },
+  {
+   "title": "Plateau stand-up du samedi",
+   "category": "theatre",
+   "venue": "Orléans Comedy Club",
+   "address": "Venelle Saint-Pierre Empont, 45000 Orléans",
+   "city": "Orléans",
+   "lat": 47.90046,
+   "lon": 1.90811,
+   "start": "2026-12-19T19:00:00",
+   "end": "2026-12-19T22:00:00",
+   "free": false,
+   "price_from": 16.0,
+   "price_note": "16 €",
+   "url": "https://www.orleanscomedyclub.fr/event/plateaux-samedi-19-12-2026-294/register",
+   "page_url": "https://www.orleanscomedyclub.fr/event/plateaux-samedi-19-12-2026-294/register",
+   "summary": "Plateau de 4 humoristes ; séances à 19h et 20h30.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-plateau-stand-up-du-samedi",
+   "recurrence": "weekly:saturday",
+   "weeks": 3,
+   "until": "2027-01-30",
+   "pauses": [
+    [
+     "2026-12-24",
+     "2027-01-06"
+    ]
+   ],
+   "hours": "Chaque samedi dès 19 h"
+  },
+  {
+   "title": "Open mic stand-up du samedi",
+   "category": "theatre",
+   "venue": "Orléans Comedy Club",
+   "address": "Venelle Saint-Pierre Empont, 45000 Orléans",
+   "city": "Orléans",
+   "lat": 47.90046,
+   "lon": 1.90811,
+   "start": "2026-12-19T22:00:00",
+   "end": "2026-12-19T23:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "entrée libre, au chapeau",
+   "url": "https://www.orleanscomedyclub.fr/event/open-mic-samedi-19-12-2026-368/register",
+   "page_url": "https://www.orleanscomedyclub.fr/event/open-mic-samedi-19-12-2026-368/register",
+   "summary": "Scène ouverte : débutants et confirmés testent leurs blagues.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-open-mic-stand-up-du-samedi",
+   "recurrence": "weekly:saturday",
+   "weeks": 3,
+   "until": "2027-01-30",
+   "pauses": [
+    [
+     "2026-12-24",
+     "2027-01-06"
+    ]
+   ],
+   "hours": "Chaque samedi dès 22 h"
+  },
+  {
+   "title": "Mundo Lingo : soirée des langues",
+   "category": "culture",
+   "venue": "La MaiZon",
+   "address": "123 rue Oberkampf, 75011 Paris",
+   "city": "Paris",
+   "lat": 48.8661412,
+   "lon": 2.379039,
+   "start": "2026-12-16T19:00:00",
+   "end": "2026-12-16T22:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://mundolingo.org/paris/meetup-mundo-lingo-paris-617",
+   "page_url": "https://mundolingo.org/paris/meetup-mundo-lingo-paris-617",
+   "summary": "Soirée gratuite d'échange de langues, sans inscription : on colle ses drapeaux et on discute.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-mundo-lingo-soiree-des-langues",
+   "recurrence": "weekly:wednesday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque mercredi dès 19 h"
+  },
+  {
+   "title": "Slam de poésie du mardi",
+   "category": "culture",
+   "venue": "Culture Rapide",
+   "address": "103 rue Julien Lacroix, 75020 Paris",
+   "city": "Paris",
+   "lat": 48.8729996,
+   "lon": 2.3819636,
+   "start": "2026-12-15T21:30:00",
+   "end": "2026-12-16T00:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://culturerapide.com/?page_id=1310",
+   "page_url": "https://culturerapide.com/?page_id=1310",
+   "summary": "Tournoi hebdomadaire de slam à Belleville, présenté par Pilote le Hot.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-slam-de-poesie-du-mardi",
+   "recurrence": "weekly:tuesday",
+   "weeks": 3,
+   "until": "2027-01-26",
+   "pauses": [],
+   "hours": "Chaque mardi dès 21 h 30"
+  },
+  {
+   "title": "Spoken Word Night du jeudi",
+   "category": "culture",
+   "venue": "Culture Rapide",
+   "address": "103 rue Julien Lacroix, 75020 Paris",
+   "city": "Paris",
+   "lat": 48.8729996,
+   "lon": 2.3819636,
+   "start": "2026-12-17T20:00:00",
+   "end": "2026-12-17T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://culturerapide.com/?page_id=1310",
+   "page_url": "https://culturerapide.com/?page_id=1310",
+   "summary": "Scène de spoken word en anglais : poésie, musique et comédie.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-spoken-word-night-du-jeudi",
+   "recurrence": "weekly:thursday",
+   "weeks": 3,
+   "until": "2027-01-28",
+   "pauses": [
+    [
+     "2026-12-24",
+     "2026-12-24"
+    ]
+   ],
+   "hours": "Chaque jeudi dès 20 h"
+  },
+  {
+   "title": "La Jam du lundi",
+   "category": "concert",
+   "venue": "Le Baiser Salé",
+   "address": "58 rue des Lombards, 75001 Paris",
+   "city": "Paris",
+   "lat": 48.8598453,
+   "lon": 2.3478047,
+   "start": "2026-12-14T21:00:00",
+   "end": "2026-12-15T00:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lebaisersale.com/fr/agenda",
+   "page_url": "https://www.lebaisersale.com/fr/agenda",
+   "summary": "Jam hebdomadaire menée par François Constantin dans un club de la rue des Lombards.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-la-jam-du-lundi",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2026-12-28",
+   "pauses": [],
+   "hours": "Chaque lundi dès 21 h"
+  },
+  {
+   "title": "Jam vocale et open mic du vendredi",
+   "category": "concert",
+   "venue": "Le Baiser Salé",
+   "address": "58 rue des Lombards, 75001 Paris",
+   "city": "Paris",
+   "lat": 48.8598453,
+   "lon": 2.3478047,
+   "start": "2026-12-18T23:00:00",
+   "end": "2026-12-19T03:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lebaisersale.com/fr/agenda",
+   "page_url": "https://www.lebaisersale.com/fr/agenda",
+   "summary": "Jam de fin de soirée ouverte aux chanteurs et aux musiciens.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-jam-vocale-et-open-mic-du-vendredi",
+   "recurrence": "weekly:friday",
+   "weeks": 3,
+   "until": "2026-12-18",
+   "pauses": [
+    [
+     "2026-12-25",
+     "2026-12-25"
+    ],
+    [
+     "2027-01-01",
+     "2027-01-01"
+    ]
+   ],
+   "hours": "Chaque vendredi dès 23 h"
+  },
+  {
+   "title": "Jam vocale et open mic du samedi",
+   "category": "concert",
+   "venue": "Le Baiser Salé",
+   "address": "58 rue des Lombards, 75001 Paris",
+   "city": "Paris",
+   "lat": 48.8598453,
+   "lon": 2.3478047,
+   "start": "2026-12-19T23:00:00",
+   "end": "2026-12-20T03:30:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lebaisersale.com/fr/agenda",
+   "page_url": "https://www.lebaisersale.com/fr/agenda",
+   "summary": "Concert court puis jam vocale ouverte jusqu'au bout de la nuit.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-jam-vocale-et-open-mic-du-samedi",
+   "recurrence": "weekly:saturday",
+   "weeks": 3,
+   "until": "2027-01-02",
+   "pauses": [],
+   "hours": "Chaque samedi dès 23 h"
+  },
+  {
+   "title": "Nuit rock & pop du vendredi",
+   "category": "party",
+   "venue": "Supersonic",
+   "address": "9 rue Biscornet, 75012 Paris",
+   "city": "Paris",
+   "lat": 48.8502409,
+   "lon": 2.3697225,
+   "start": "2026-12-18T23:00:00",
+   "end": "2026-12-19T06:00:00",
+   "free": false,
+   "price_from": 10.0,
+   "price_note": "10 € sur place à partir de 23 h",
+   "url": "https://supersonic-club.fr/agenda/",
+   "page_url": "https://supersonic-club.fr/agenda/",
+   "summary": "Soirée dansante à thème (rock, indie, pop) à deux pas de la Bastille.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-nuit-rock-pop-du-vendredi",
+   "recurrence": "weekly:friday",
+   "weeks": 3,
+   "until": "2027-02-05",
+   "pauses": [
+    [
+     "2026-12-25",
+     "2026-12-25"
+    ],
+    [
+     "2027-01-01",
+     "2027-01-01"
+    ]
+   ],
+   "hours": "Chaque vendredi dès 23 h"
+  },
+  {
+   "title": "Nuit rock & pop du samedi",
+   "category": "party",
+   "venue": "Supersonic",
+   "address": "9 rue Biscornet, 75012 Paris",
+   "city": "Paris",
+   "lat": 48.8502409,
+   "lon": 2.3697225,
+   "start": "2026-12-19T23:00:00",
+   "end": "2026-12-20T06:00:00",
+   "free": false,
+   "price_from": 10.0,
+   "price_note": "10 € sur place à partir de 23 h",
+   "url": "https://supersonic-club.fr/agenda/",
+   "page_url": "https://supersonic-club.fr/agenda/",
+   "summary": "Chaque week-end, une nuit à thème : années 80, British rock, indie 2000...",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-nuit-rock-pop-du-samedi",
+   "recurrence": "weekly:saturday",
+   "weeks": 3,
+   "until": "2027-01-23",
+   "pauses": [],
+   "hours": "Chaque samedi dès 23 h"
+  },
+  {
+   "title": "Grand Bal Swing",
+   "category": "party",
+   "venue": "La Bellevilloise",
+   "address": "19-21 rue Boyer, 75020 Paris",
+   "city": "Paris",
+   "lat": 48.8682829,
+   "lon": 2.3922306,
+   "start": "2027-01-16T19:00:00",
+   "end": "2027-01-16T23:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": "dès 15 €",
+   "url": "https://www.labellevilloise.com/evenement/grand-bal-swing-8/",
+   "page_url": "https://www.labellevilloise.com/evenement/grand-bal-swing-8/",
+   "summary": "Bal swing au Loft de la Bellevilloise, à Ménilmontant.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-grand-bal-swing-2027-01-16"
+  },
+  {
+   "title": "Grand Bal Swing",
+   "category": "party",
+   "venue": "La Bellevilloise",
+   "address": "19-21 rue Boyer, 75020 Paris",
+   "city": "Paris",
+   "lat": 48.8682829,
+   "lon": 2.3922306,
+   "start": "2027-02-13T19:00:00",
+   "end": "2027-02-13T23:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": "dès 15 €",
+   "url": "https://www.labellevilloise.com/evenement/grand-bal-swing-8/",
+   "page_url": "https://www.labellevilloise.com/evenement/grand-bal-swing-8/",
+   "summary": "Bal swing au Loft de la Bellevilloise, à Ménilmontant.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-grand-bal-swing-2027-02-13"
+  },
+  {
+   "title": "Grand Bal Swing",
+   "category": "party",
+   "venue": "La Bellevilloise",
+   "address": "19-21 rue Boyer, 75020 Paris",
+   "city": "Paris",
+   "lat": 48.8682829,
+   "lon": 2.3922306,
+   "start": "2027-03-13T19:00:00",
+   "end": "2027-03-13T23:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": "dès 15 €",
+   "url": "https://www.labellevilloise.com/evenement/grand-bal-swing-8/",
+   "page_url": "https://www.labellevilloise.com/evenement/grand-bal-swing-8/",
+   "summary": "Bal swing au Loft de la Bellevilloise, à Ménilmontant.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-grand-bal-swing-2027-03-13"
+  },
+  {
+   "title": "Training Days à la Casa Musicale",
+   "category": "culture",
+   "venue": "La Casa Musicale",
+   "address": "1 Rue Jean Vielledent",
+   "city": "Perpignan",
+   "lat": 42.695366,
+   "lon": 2.900466,
+   "start": "2026-12-16T18:30:00",
+   "end": "2026-12-16T22:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://www.casamusicale.net/agenda/training-days-2087",
+   "page_url": "https://www.casamusicale.net/agenda/training-days-2087",
+   "summary": "Rendez-vous danse hip-hop ouvert à tous les niveaux, débutants compris, avec DJ.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-training-days-a-la-casa-musicale-2026-12-16"
+  },
+  {
+   "title": "Republic Comedy Club",
+   "category": "theatre",
+   "venue": "Espace Republic Corner",
+   "address": "6 rue des Bonnetiers, 86000 Poitiers",
+   "city": "Poitiers",
+   "lat": 46.612782,
+   "lon": 0.340966,
+   "start": "2026-12-16T20:00:00",
+   "end": "2026-12-16T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.facebook.com/republiccomedyclub/events",
+   "page_url": "https://www.facebook.com/republiccomedyclub/events",
+   "summary": "Le rendez-vous stand-up régulier de Poitiers, avec maître de cérémonie et plusieurs humoristes.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-republic-comedy-club-2026-12-16"
+  },
+  {
+   "title": "Les Mardis du Floor",
+   "category": "concert",
+   "venue": "La Cartonnerie - Le Floor",
+   "address": "84 rue du Docteur Lemoine, 51100 Reims",
+   "city": "Reims",
+   "lat": 49.268563,
+   "lon": 4.035989,
+   "start": "2026-12-15T18:30:00",
+   "end": "2026-12-15T21:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://www.cartonnerie.fr/le-floor/",
+   "page_url": "https://www.cartonnerie.fr/le-floor/",
+   "summary": "Rendez-vous gratuit au bar de La Cartonnerie : concerts, DJ sets, impro ou slam.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-les-mardis-du-floor",
+   "recurrence": "weekly:tuesday",
+   "weeks": 3,
+   "until": "2027-01-12",
+   "pauses": [
+    [
+     "2026-12-16",
+     "2027-01-11"
+    ]
+   ],
+   "hours": "Chaque mardi dès 18 h 30"
+  },
+  {
+   "title": "Crazy Blind Test du Ninkasi",
+   "category": "geek",
+   "venue": "Ninkasi Rouen",
+   "address": "Parc We Hub, 75 rue de la Mare Sansoure, 76650 Petit-Couronne",
+   "city": "Petit-Couronne",
+   "lat": 49.39084,
+   "lon": 1.05824,
+   "start": "2026-12-16T20:30:00",
+   "end": "2026-12-16T23:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-164/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-164/",
+   "summary": "Blind test par équipes chaque mercredi soir : tubes, variété, rap et musiques de films.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-crazy-blind-test-du-ninkasi",
+   "recurrence": "weekly:wednesday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque mercredi dès 20 h 30"
+  },
+  {
+   "title": "Salsa et bachata du lundi au Ninkasi",
+   "category": "party",
+   "venue": "Ninkasi Rouen",
+   "address": "Parc We Hub, 75 rue de la Mare Sansoure, 76650 Petit-Couronne",
+   "city": "Petit-Couronne",
+   "lat": 49.39084,
+   "lon": 1.05824,
+   "start": "2026-12-21T19:30:00",
+   "end": "2026-12-21T22:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://www.ninkasi.fr/agenda/cours-de-salsa-avec-salsahora-15/",
+   "page_url": "https://www.ninkasi.fr/agenda/cours-de-salsa-avec-salsahora-15/",
+   "summary": "Initiation salsa et bachata avec Salsahora, ouverte à tous.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-salsa-et-bachata-du-lundi-au-ninkasi",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2026-12-28",
+   "pauses": [],
+   "hours": "Chaque lundi dès 19 h 30"
+  },
+  {
+   "title": "Karaoké Party du Ninkasi",
+   "category": "party",
+   "venue": "Ninkasi Rouen",
+   "address": "Parc We Hub, 75 rue de la Mare Sansoure, 76650 Petit-Couronne",
+   "city": "Petit-Couronne",
+   "lat": 49.39084,
+   "lon": 1.05824,
+   "start": "2027-01-21T21:30:00",
+   "end": "2027-01-22T00:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://www.ninkasi.fr/agenda/karaoke-party-145/",
+   "page_url": "https://www.ninkasi.fr/agenda/karaoke-party-145/",
+   "summary": "Grand karaoké du jeudi soir, une fois par mois.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-karaoke-party-du-ninkasi-2027-01-21"
+  },
+  {
+   "title": "Karaoké Party du Ninkasi",
+   "category": "party",
+   "venue": "Ninkasi Rouen",
+   "address": "Parc We Hub, 75 rue de la Mare Sansoure, 76650 Petit-Couronne",
+   "city": "Petit-Couronne",
+   "lat": 49.39084,
+   "lon": 1.05824,
+   "start": "2027-02-18T21:30:00",
+   "end": "2027-02-19T00:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://www.ninkasi.fr/agenda/karaoke-party-145/",
+   "page_url": "https://www.ninkasi.fr/agenda/karaoke-party-145/",
+   "summary": "Grand karaoké du jeudi soir, une fois par mois.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-karaoke-party-du-ninkasi-2027-02-18"
+  },
+  {
+   "title": "Irish Session du Ninkasi",
+   "category": "concert",
+   "venue": "Ninkasi Rouen",
+   "address": "Parc We Hub, 75 rue de la Mare Sansoure, 76650 Petit-Couronne",
+   "city": "Petit-Couronne",
+   "lat": 49.39084,
+   "lon": 1.05824,
+   "start": "2026-12-18T20:00:00",
+   "end": "2026-12-18T23:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://www.ninkasi.fr/agenda/irish-session-23/",
+   "page_url": "https://www.ninkasi.fr/agenda/irish-session-23/",
+   "summary": "Ambiance pub irlandais avec flûtes, violons, cornemuses et guitares.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-irish-session-du-ninkasi-2026-12-18"
+  },
+  {
+   "title": "Irish Session du Ninkasi",
+   "category": "concert",
+   "venue": "Ninkasi Rouen",
+   "address": "Parc We Hub, 75 rue de la Mare Sansoure, 76650 Petit-Couronne",
+   "city": "Petit-Couronne",
+   "lat": 49.39084,
+   "lon": 1.05824,
+   "start": "2027-01-22T20:00:00",
+   "end": "2027-01-22T23:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://www.ninkasi.fr/agenda/irish-session-23/",
+   "page_url": "https://www.ninkasi.fr/agenda/irish-session-23/",
+   "summary": "Ambiance pub irlandais avec flûtes, violons, cornemuses et guitares.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-irish-session-du-ninkasi-2027-01-22"
+  },
+  {
+   "title": "Soirée jeux Unboared au Ninkasi",
+   "category": "geek",
+   "venue": "Ninkasi Rouen",
+   "address": "Parc We Hub, 75 rue de la Mare Sansoure, 76650 Petit-Couronne",
+   "city": "Petit-Couronne",
+   "lat": 49.39084,
+   "lon": 1.05824,
+   "start": "2026-12-22T19:00:00",
+   "end": "2026-12-22T22:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://www.ninkasi.fr/agenda/unboared-soiree-jeux-110/",
+   "page_url": "https://www.ninkasi.fr/agenda/unboared-soiree-jeux-110/",
+   "summary": "Jeux collectifs avec le téléphone comme manette et cadeaux à gagner.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-soiree-jeux-unboared-au-ninkasi-2026-12-22"
+  },
+  {
+   "title": "Soirée jeux Unboared au Ninkasi",
+   "category": "geek",
+   "venue": "Ninkasi Rouen",
+   "address": "Parc We Hub, 75 rue de la Mare Sansoure, 76650 Petit-Couronne",
+   "city": "Petit-Couronne",
+   "lat": 49.39084,
+   "lon": 1.05824,
+   "start": "2027-01-07T19:30:00",
+   "end": "2027-01-07T22:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://www.ninkasi.fr/agenda/unboared-soiree-jeux-110/",
+   "page_url": "https://www.ninkasi.fr/agenda/unboared-soiree-jeux-110/",
+   "summary": "Jeux collectifs avec le téléphone comme manette et cadeaux à gagner.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-soiree-jeux-unboared-au-ninkasi-2027-01-07"
+  },
+  {
+   "title": "Blind test du lundi au Ninkasi Saint-Étienne",
+   "category": "geek",
+   "venue": "Ninkasi Saint-Étienne",
+   "address": "11 rue Barrouin, 42000 Saint-Étienne",
+   "city": "Saint-Étienne",
+   "lat": 45.45405,
+   "lon": 4.38963,
+   "start": "2026-12-14T20:00:00",
+   "end": "2026-12-14T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "summary": "Blind test musical en équipes au Ninkasi Saint-Étienne, les scores s'affichent en direct sur les écrans.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-saint-etienne",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque lundi dès 20 h"
+  },
+  {
+   "title": "Jam du lundi au Solar",
+   "category": "concert",
+   "venue": "Le Solar",
+   "address": "Avenue Émile Loubet, 42000 Saint-Étienne",
+   "city": "Saint-Étienne",
+   "lat": 45.43605,
+   "lon": 4.38427,
+   "start": "2026-12-14T20:30:00",
+   "end": "2026-12-14T23:30:00",
+   "free": false,
+   "price_from": null,
+   "price_note": "Carte de membre à prix libre dès 5 € (valable toute la saison)",
+   "url": "https://le-solar.fr/evenement/jam-session-136/",
+   "page_url": "https://le-solar.fr/evenement/jam-session-136/",
+   "summary": "Jam jazz et musiques improvisées, ouverte à tous, avec ou sans instrument.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-jam-du-lundi-au-solar",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2026-12-21",
+   "pauses": [],
+   "hours": "Chaque lundi dès 20 h 30"
+  },
+  {
+   "title": "Dimanches latino",
+   "category": "party",
+   "venue": "Ninkasi Saint-Étienne",
+   "address": "11 rue Barrouin, 42000 Saint-Étienne",
+   "city": "Saint-Étienne",
+   "lat": 45.45405,
+   "lon": 4.38963,
+   "start": "2026-12-20T15:00:00",
+   "end": "2026-12-20T18:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Gratuit",
+   "url": "https://www.ninkasi.fr/agenda/dimanches-latino-%c2%b7-cours-de-salsa/",
+   "page_url": "https://www.ninkasi.fr/agenda/dimanches-latino-%c2%b7-cours-de-salsa/",
+   "summary": "Initiation salsa et bachata de 15h à 16h puis danse libre.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-dimanches-latino",
+   "recurrence": "weekly:sunday",
+   "weeks": 3,
+   "until": "2026-12-27",
+   "pauses": [],
+   "hours": "Chaque dimanche dès 15 h"
+  },
+  {
+   "title": "Jam session jazz et groove du Grincheux",
+   "category": "concert",
+   "venue": "Bar Le Grincheux",
+   "address": "27 rue du Vieux Marché aux Vins, 67000 Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.584085,
+   "lon": 7.742291,
+   "start": "2026-12-17T21:00:00",
+   "end": "2026-12-17T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.facebook.com/barlegrincheux/events/",
+   "page_url": "https://www.facebook.com/barlegrincheux/events/",
+   "summary": "Jam jazz/groove un jeudi sur deux environ : concert d'ouverture puis scène ouverte aux musiciens, une conso offerte à ceux qui jouent.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-jam-session-jazz-et-groove-du-grincheux-2026-12-17"
+  },
+  {
+   "title": "Colbert Comedy Club",
+   "category": "theatre",
+   "venue": "Théâtre Le Colbert",
+   "address": "34 rue Victor Clappier, 83000 Toulon",
+   "city": "Toulon",
+   "lat": 43.1258804,
+   "lon": 5.9334098,
+   "start": "2027-01-17T20:00:00",
+   "end": "2027-01-17T23:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lecolbert.fr/spectacles-colbert",
+   "page_url": "https://www.lecolbert.fr/spectacles-colbert",
+   "summary": "Une heure de stand-up avec cinq humoristes, confirmés et nouveaux talents.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-colbert-comedy-club-2027-01-17"
+  },
+  {
+   "title": "Colbert Comedy Club",
+   "category": "theatre",
+   "venue": "Théâtre Le Colbert",
+   "address": "34 rue Victor Clappier, 83000 Toulon",
+   "city": "Toulon",
+   "lat": 43.1258804,
+   "lon": 5.9334098,
+   "start": "2027-01-31T20:00:00",
+   "end": "2027-01-31T23:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lecolbert.fr/spectacles-colbert",
+   "page_url": "https://www.lecolbert.fr/spectacles-colbert",
+   "summary": "Une heure de stand-up avec cinq humoristes, confirmés et nouveaux talents.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-colbert-comedy-club-2027-01-31"
+  },
+  {
+   "title": "Colbert Comedy Club",
+   "category": "theatre",
+   "venue": "Théâtre Le Colbert",
+   "address": "34 rue Victor Clappier, 83000 Toulon",
+   "city": "Toulon",
+   "lat": 43.1258804,
+   "lon": 5.9334098,
+   "start": "2027-02-28T20:00:00",
+   "end": "2027-02-28T23:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lecolbert.fr/spectacles-colbert",
+   "page_url": "https://www.lecolbert.fr/spectacles-colbert",
+   "summary": "Une heure de stand-up avec cinq humoristes, confirmés et nouveaux talents.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-colbert-comedy-club-2027-02-28"
+  },
+  {
+   "title": "Colbert Comedy Club",
+   "category": "theatre",
+   "venue": "Théâtre Le Colbert",
+   "address": "34 rue Victor Clappier, 83000 Toulon",
+   "city": "Toulon",
+   "lat": 43.1258804,
+   "lon": 5.9334098,
+   "start": "2027-03-07T20:00:00",
+   "end": "2027-03-07T23:00:00",
+   "free": false,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.lecolbert.fr/spectacles-colbert",
+   "page_url": "https://www.lecolbert.fr/spectacles-colbert",
+   "summary": "Une heure de stand-up avec cinq humoristes, confirmés et nouveaux talents.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-colbert-comedy-club-2027-03-07"
+  },
+  {
+   "title": "Quiz du lundi au Danu",
+   "category": "geek",
+   "venue": "The Danu",
+   "address": "9 Rue du Pont Guilheméry",
+   "city": "Toulouse",
+   "lat": 43.600717,
+   "lon": 1.455876,
+   "start": "2026-12-14T20:00:00",
+   "end": "2026-12-14T23:00:00",
+   "free": null,
+   "price_from": null,
+   "price_note": null,
+   "url": "https://www.thedanu.fr/",
+   "page_url": "https://www.thedanu.fr/",
+   "summary": "Quiz en équipes au pub anglais The Danu, en trois manches avec un blind test final.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-quiz-du-lundi-au-danu",
+   "recurrence": "weekly:monday",
+   "weeks": 3,
+   "until": "2027-03-14",
+   "pauses": [],
+   "hours": "Chaque lundi dès 20 h"
+  },
+  {
+   "title": "Quiz des Halles",
+   "category": "geek",
+   "venue": "Les Halles de la Cartoucherie",
+   "address": "10 Place de la Charte des Libertés Communales",
+   "city": "Toulouse",
+   "lat": 43.600962,
+   "lon": 1.407387,
+   "start": "2026-12-30T20:30:00",
+   "end": "2026-12-30T22:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
+   "page_url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
+   "summary": "Grand quiz gratuit aux Halles de la Cartoucherie, à faire entre amis.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-quiz-des-halles-2026-12-30"
+  },
+  {
+   "title": "Quiz des Halles",
+   "category": "geek",
+   "venue": "Les Halles de la Cartoucherie",
+   "address": "10 Place de la Charte des Libertés Communales",
+   "city": "Toulouse",
+   "lat": 43.600962,
+   "lon": 1.407387,
+   "start": "2027-01-06T20:30:00",
+   "end": "2027-01-06T22:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
+   "page_url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
+   "summary": "Grand quiz gratuit aux Halles de la Cartoucherie, à faire entre amis.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-quiz-des-halles-2027-01-06"
+  },
+  {
+   "title": "Quiz des Halles",
+   "category": "geek",
+   "venue": "Les Halles de la Cartoucherie",
+   "address": "10 Place de la Charte des Libertés Communales",
+   "city": "Toulouse",
+   "lat": 43.600962,
+   "lon": 1.407387,
+   "start": "2027-01-13T20:30:00",
+   "end": "2027-01-13T22:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
+   "page_url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
+   "summary": "Grand quiz gratuit aux Halles de la Cartoucherie, à faire entre amis.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-quiz-des-halles-2027-01-13"
+  },
+  {
+   "title": "Quiz des Halles",
+   "category": "geek",
+   "venue": "Les Halles de la Cartoucherie",
+   "address": "10 Place de la Charte des Libertés Communales",
+   "city": "Toulouse",
+   "lat": 43.600962,
+   "lon": 1.407387,
+   "start": "2027-01-20T20:30:00",
+   "end": "2027-01-20T22:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
+   "page_url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
+   "summary": "Grand quiz gratuit aux Halles de la Cartoucherie, à faire entre amis.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-quiz-des-halles-2027-01-20"
+  },
+  {
+   "title": "Quiz des Halles",
+   "category": "geek",
+   "venue": "Les Halles de la Cartoucherie",
+   "address": "10 Place de la Charte des Libertés Communales",
+   "city": "Toulouse",
+   "lat": 43.600962,
+   "lon": 1.407387,
+   "start": "2027-01-27T20:30:00",
+   "end": "2027-01-27T22:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
+   "page_url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
+   "summary": "Grand quiz gratuit aux Halles de la Cartoucherie, à faire entre amis.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-quiz-des-halles-2027-01-27"
+  },
+  {
+   "title": "Jam Music'Halle au Taquin",
+   "category": "concert",
+   "venue": "Le Taquin",
+   "address": "23 Rue des Amidonniers",
+   "city": "Toulouse",
+   "lat": 43.605927,
+   "lon": 1.427879,
+   "start": "2027-01-07T21:00:00",
+   "end": "2027-01-08T00:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://www.le-taquin.fr/programmation/music-halle-jam-session-avec-david-pautric-2/",
+   "page_url": "https://www.le-taquin.fr/programmation/music-halle-jam-session-avec-david-pautric-2/",
+   "summary": "Mini-concert puis jam jazz ouverte à tous, avec un thème par mois.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-jam-music-halle-au-taquin-2027-01-07"
+  },
+  {
+   "title": "Jam du Collectif Fôm",
+   "category": "concert",
+   "venue": "Le Taquin",
+   "address": "23 Rue des Amidonniers",
+   "city": "Toulouse",
+   "lat": 43.605927,
+   "lon": 1.427879,
+   "start": "2027-01-13T21:00:00",
+   "end": "2027-01-14T00:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://www.le-taquin.fr/programmation/collectif-fom-jam3-2-2-2/",
+   "page_url": "https://www.le-taquin.fr/programmation/collectif-fom-jam3-2-2-2/",
+   "summary": "Jam multi-styles en mixité choisie : la scène est réservée aux femmes et minorités de genre.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-jam-du-collectif-fom-2027-01-13"
+  },
+  {
+   "title": "Jam Session Groove au Taquin",
+   "category": "concert",
+   "venue": "Le Taquin",
+   "address": "23 Rue des Amidonniers",
+   "city": "Toulouse",
+   "lat": 43.605927,
+   "lon": 1.427879,
+   "start": "2027-01-14T21:00:00",
+   "end": "2027-01-15T00:00:00",
+   "free": false,
+   "price_from": 5.0,
+   "price_note": "5 €",
+   "url": "https://www.le-taquin.fr/programmation/gabriel-delmas-invite-kevin-reveyrand-et-jam/",
+   "page_url": "https://www.le-taquin.fr/programmation/gabriel-delmas-invite-kevin-reveyrand-et-jam/",
+   "summary": "Concert jazz groove suivi d'une jam, menée par Gabriel Delmas et ses invités.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-jam-session-groove-au-taquin-2027-01-14"
+  },
+  {
+   "title": "Blind test décalé au Bijou",
+   "category": "geek",
+   "venue": "Le Bijou",
+   "address": "123 Avenue de Muret",
+   "city": "Toulouse",
+   "lat": 43.584404,
+   "lon": 1.427588,
+   "start": "2027-01-06T20:32:00",
+   "end": "2027-01-06T22:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://www.le-bijou.net/events/quouis-je-le-blind-test-decale-6",
+   "page_url": "https://www.le-bijou.net/events/quouis-je-le-blind-test-decale-6",
+   "summary": "Blind test en équipes aux épreuves audio, visuelles et en direct.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-blind-test-decale-au-bijou-2027-01-06"
+  },
+  {
+   "title": "Lukaraoké au Bijou",
+   "category": "party",
+   "venue": "Le Bijou",
+   "address": "123 Avenue de Muret",
+   "city": "Toulouse",
+   "lat": 43.584404,
+   "lon": 1.427588,
+   "start": "2027-01-08T20:32:00",
+   "end": "2027-01-08T22:30:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "Entrée libre",
+   "url": "https://www.le-bijou.net/events/le-lukaraoke-20",
+   "page_url": "https://www.le-bijou.net/events/le-lukaraoke-20",
+   "summary": "Karaoké de chansons accompagné en direct au piano : on s'inscrit et on chante.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-lukaraoke-au-bijou-2027-01-08"
+  },
+  {
+   "title": "Bal du Bijou",
+   "category": "party",
+   "venue": "Le Bijou",
+   "address": "123 Avenue de Muret",
+   "city": "Toulouse",
+   "lat": 43.584404,
+   "lon": 1.427588,
+   "start": "2027-01-10T17:00:00",
+   "end": "2027-01-10T21:00:00",
+   "free": false,
+   "price_from": 10.8,
+   "price_note": "10,80 €",
+   "url": "https://www.le-bijou.net/events/le-bal-du-bijou-5",
+   "page_url": "https://www.le-bijou.net/events/le-bal-du-bijou-5",
+   "summary": "Bal en fin d'après-midi pour se remettre à danser.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-bal-du-bijou-2027-01-10"
+  },
+  {
+   "title": "Comédie Club du Bijou",
+   "category": "theatre",
+   "venue": "Le Bijou",
+   "address": "123 Avenue de Muret",
+   "city": "Toulouse",
+   "lat": 43.584404,
+   "lon": 1.427588,
+   "start": "2027-01-12T21:00:00",
+   "end": "2027-01-12T23:00:00",
+   "free": false,
+   "price_from": 10.8,
+   "price_note": "10,80 €",
+   "url": "https://www.le-bijou.net/events/le-bijou-comedie-club-19",
+   "page_url": "https://www.le-bijou.net/events/le-bijou-comedie-club-19",
+   "summary": "Soirée stand-up au Bijou.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-comedie-club-du-bijou-2027-01-12"
+  },
+  {
+   "title": "Scène ouverte de la pleine lune",
+   "category": "culture",
+   "venue": "Cave Poésie René Gouzenne",
+   "address": "71 Rue du Taur",
+   "city": "Toulouse",
+   "lat": 43.607011,
+   "lon": 1.441044,
+   "start": "2027-01-22T21:00:00",
+   "end": "2027-01-23T00:00:00",
+   "free": false,
+   "price_from": 4.0,
+   "price_note": "4 €",
+   "url": "https://www.cave-poesie.com/les-nuits-de-la-pleine-lune/",
+   "page_url": "https://www.cave-poesie.com/les-nuits-de-la-pleine-lune/",
+   "summary": "Scène ouverte de poésie et de mots, les soirs de pleine lune (inscription à l'avance pour monter sur scène).",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-scene-ouverte-de-la-pleine-lune-2027-01-22"
+  },
+  {
+   "title": "Scène ouverte de la pleine lune",
+   "category": "culture",
+   "venue": "Cave Poésie René Gouzenne",
+   "address": "71 Rue du Taur",
+   "city": "Toulouse",
+   "lat": 43.607011,
+   "lon": 1.441044,
+   "start": "2027-02-21T21:00:00",
+   "end": "2027-02-22T00:00:00",
+   "free": false,
+   "price_from": 4.0,
+   "price_note": "4 €",
+   "url": "https://www.cave-poesie.com/les-nuits-de-la-pleine-lune/",
+   "page_url": "https://www.cave-poesie.com/les-nuits-de-la-pleine-lune/",
+   "summary": "Scène ouverte de poésie et de mots, les soirs de pleine lune (inscription à l'avance pour monter sur scène).",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "id": "rdv-scene-ouverte-de-la-pleine-lune-2027-02-21"
+  },
+  {
+   "title": "Soirée rap du dernier mardi",
+   "category": "concert",
+   "venue": "Cave Poésie René Gouzenne",
+   "address": "71 Rue du Taur",
+   "city": "Toulouse",
+   "lat": 43.607011,
+   "lon": 1.441044,
+   "start": "2027-01-26T20:00:00",
+   "end": "2027-01-26T23:00:00",
+   "free": false,
+   "price_from": 4.0,
+   "price_note": "4 €",
+   "url": "https://www.cave-poesie.com/soirees-rap-26-27/",
+   "page_url": "https://www.cave-poesie.com/soirees-rap-26-27/",
+   "summary": "Concert et rencontre avec des artistes rap, chaque dernier mardi du mois, sans réservation.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes"
+   ],
+   "id": "rdv-soiree-rap-du-dernier-mardi-2027-01-26"
+  },
+  {
+   "title": "Lab Session du Petit Faucheux",
+   "category": "concert",
+   "venue": "Le Petit Faucheux",
+   "address": "12 rue Léonard de Vinci, 37000 Tours",
+   "city": "Tours",
+   "lat": 47.39095,
+   "lon": 0.68317,
+   "start": "2026-12-15T19:00:00",
+   "end": "2026-12-15T22:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://petitfaucheux.fr/agenda/lab-session-2",
+   "page_url": "https://petitfaucheux.fr/agenda/lab-session-2",
+   "summary": "Restitution publique d'une journée d'improvisation entre musiciens du coin.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-lab-session-du-petit-faucheux-2026-12-15"
+  },
+  {
+   "title": "Lab Session du Petit Faucheux",
+   "category": "concert",
+   "venue": "Le Petit Faucheux",
+   "address": "12 rue Léonard de Vinci, 37000 Tours",
+   "city": "Tours",
+   "lat": 47.39095,
+   "lon": 0.68317,
+   "start": "2027-01-26T19:00:00",
+   "end": "2027-01-26T22:00:00",
+   "free": true,
+   "price_from": null,
+   "price_note": "gratuit",
+   "url": "https://petitfaucheux.fr/agenda/lab-session-2",
+   "page_url": "https://petitfaucheux.fr/agenda/lab-session-2",
+   "summary": "Restitution publique d'une journée d'improvisation entre musiciens du coin.",
+   "image": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "id": "rdv-lab-session-du-petit-faucheux-2027-01-26"
+  }
+ ]
+}

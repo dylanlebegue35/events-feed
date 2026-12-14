@@ -1283,6 +1283,91 @@ def facebook_fr(maintenant, horizon):
     return out
 
 
+# ============================================================ 2 quinquies. Rendez-vous réguliers (relevés à la main)
+# 14/12/2026 : karaokés, blind tests, jams, stand-up… vérifiés sur le site ou la page officielle du lieu. « weekly:<jour> »
+# se déplie avec la fonction belge (build_events.hebdo : « weeks », « until », « pauses ») ; sans « recurrence », une
+# date écrite par le lieu. Le fichier est écrit à la main : il est quand même contrôlé fiche par fiche.
+RDV_FILE = FR / "rendez_vous.json"
+RDV_SOURCE = "Site officiel du lieu"
+RDV_MAX = 2000                 # fiches lues au plus (145 le 14/12)
+RDV_ID = re.compile(r"rdv-[a-z0-9-]{3,100}")
+
+
+def rendez_vous_fr(maintenant, horizon):
+    """Les séances à venir des rendez-vous de fr/rendez_vous.json. Une fiche cassée est sautée seule ; un fichier présent
+    mais illisible lève une erreur (ses rendez-vous du passage précédent restent alors en place)."""
+    if not RDV_FILE.exists():
+        return []
+    d = json.loads(RDV_FILE.read_text(encoding="utf-8"))
+    fiches = d.get("events") if isinstance(d, dict) else None
+    if not isinstance(fiches, list):
+        raise ValueError("rendez_vous.json sans liste « events »")
+    out, vus = [], set()
+    aujourd_hui, be.TODAY = be.TODAY, maintenant.date()      # hebdo compte les semaines à partir d'aujourd'hui (Paris)
+    try:
+        for x in fiches[:RDV_MAX]:
+            try:
+                if not isinstance(x, dict) or not RDV_ID.fullmatch(str(x.get("id"))):
+                    continue
+                rec = str(x.get("recurrence") or "")
+                if rec:
+                    if not rec.startswith("weekly:") or rec[7:] not in be.JOURS_SEMAINE:
+                        continue
+                    seances = be.hebdo(x, be.JOURS_SEMAINE.index(rec[7:]))
+                else:
+                    seances = [x]
+                for s in seances:
+                    debut, fin = datetime.fromisoformat(str(s["start"])), datetime.fromisoformat(str(s["end"]))
+                    if debut.tzinfo or fin.tzinfo or fin < maintenant or debut > horizon or not debut <= fin <= debut + timedelta(hours=24):
+                        continue
+                    lat, lon = float(s["lat"]), float(s["lon"])
+                    titre = texte(s.get("title"), 200)
+                    if not titre or s["id"] in vus or pas_une_sortie(titre):
+                        continue
+                    vus.add(s["id"])
+                    cp = re.search(r"\b\d{5}\b", str(s.get("address") or ""))
+                    prix = s.get("price_from")
+                    out.append({
+                        "id": s["id"], "title": titre,
+                        "category": s.get("category") if s.get("category") in CATEGORIES else "culture",
+                        "venue": texte(s.get("venue"), 120) or texte(s.get("city"), 60), "city": texte(s.get("city"), 60),
+                        "lat": lat, "lon": lon, "start": debut.isoformat(timespec="seconds"), "end": fin.isoformat(timespec="seconds"),
+                        "_images": [], "image": None, "image_credit": None, "url": s.get("url"), "page_url": s.get("page_url") or s.get("url"),
+                        "summary": texte(s.get("summary"), 300) or titre,
+                        "price_from": float(prix) if isinstance(prix, (int, float)) and not isinstance(prix, bool) else None,
+                        "free": s.get("free") if isinstance(s.get("free"), bool) else None,
+                        "price_note": texte(s.get("price_note"), 80) or None, "hours": texte(s.get("hours"), 80) or None,
+                        "address": texte(s.get("address"), 160) or None,
+                        "audience": ["young"], "tags": [t for t in (s.get("tags") or []) if isinstance(t, str)][:4],
+                        "source": RDV_SOURCE, "_dep": code_departement(cp=cp.group(0)) if cp else None,
+                    })
+            except Exception:
+                continue
+    finally:
+        be.TODAY = aujourd_hui
+    return out
+
+
+def _mots_proches(a, b):
+    ta, tb = be._plain_tokens(a), be._plain_tokens(b)
+    return bool(ta and tb) and len(ta & tb) / min(len(ta), len(tb)) >= 0.5
+
+
+def rdv_deja_publie(e, liste):
+    """La même soirée vient déjà d'une autre source (Que faire à Paris, OpenAgenda…) : même jour, même salle (moins de
+    150 m) et titre proche, ou le même événement au sens de build_events._same_event."""
+    for o in liste:
+        try:
+            if str(o.get("source", "")) == RDV_SOURCE or str(o["start"])[:10] != e["start"][:10]:
+                continue
+            if be._same_event(e, o) or (km(e["lat"], e["lon"], float(o["lat"]), float(o["lon"])) < 0.15
+                                        and _mots_proches(e["title"], o["title"])):
+                return True
+        except Exception:
+            continue
+    return False
+
+
 # ============================================================ 3. Ticketmaster (clé gardée côté robot, jamais dans l'app)
 TM_PAS = 0.25                  # au plus 4 départs de requêtes par seconde (limite de Ticketmaster : 5)
 _tm_dernier = [0.0]
@@ -2084,7 +2169,7 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
     return propres, {"evenements": len(propres), "avec_photo": avec, "photo_du_lieu": n_lieu, "sans_photo": len(propres) - avec,
                      "lieux": len(lieux), "sources": {src: sum(1 for e in propres if e["source"].startswith(src))
                                                       for src in ("OpenAgenda", "Que faire à Paris", "DATAtourisme",
-                                                                  "Pays de la Loire", "Ticketmaster", "Facebook")}}
+                                                                  "Pays de la Loire", "Ticketmaster", "Facebook", RDV_SOURCE)}}
 
 
 def main(choix=()):
@@ -2194,6 +2279,19 @@ def main(choix=()):
         for s in echecs:
             echecs[s].add("Ticketmaster")
         note("Ticketmaster", ok=False, erreur=str(ex)[:200])
+    # 3 bis) rendez-vous réguliers relevés à la main : après toutes les sources, pour ne pas doubler une soirée qu'un
+    # agenda publie déjà (même jour, même salle, titre proche)
+    try:
+        evs, deja, n = rendez_vous_fr(maintenant, horizon), 0, 0
+        for e in evs:
+            if any(rdv_deja_publie(e, par_ville[v["slug"]]) for v in villes_dans_le_rayon(e["lat"], e["lon"], a_faire)):
+                deja += 1
+                continue
+            n += 1 if ranger_tout(e) else 0
+        note("Rendez-vous réguliers (fr/rendez_vous.json)", evenements=len(evs), ranges=n, deja_publies=deja)
+    except Exception as ex:
+        panne(RDV_SOURCE)
+        note("Rendez-vous réguliers (fr/rendez_vous.json)", ok=False, erreur=str(ex)[:200])
 
     # petites villes complétées jusqu'à 25 km avec ce que le passage a déjà lu (seulement au passage complet, où l'on a tout)
     completees = {}
