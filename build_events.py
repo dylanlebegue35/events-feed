@@ -2336,8 +2336,13 @@ def build_places():
             continue          # photo Google Maps (par notre serveur) : les refus ci-dessous visaient la photo du site ;
                               # une photo Google refusée à l'œil va dans « photo_google_refusee » (lieux_villes_revue.json)
         if p.get("id") in picked and not str(p.get("id")).startswith("vivyo-"):
-            if p.get("image") != picked[p["id"]]:
-                p["image"] = None      # jamais un autre choix automatique à la place (c'était un logo, une affiche…)
+            choix = picked[p["id"]]
+            if p.get("image") != choix:
+                # 14/12/2026 : on pose la photo choisie à l'œil (avant, l'image était seulement vidée : les lieux
+                # OpenStreetMap hors guides n'avaient jamais leur photo). Jamais un autre choix automatique à la place.
+                ok = isinstance(choix, str) and choix.startswith("https://") and not site_refuse(choix, refuses_sites)
+                p["image"] = choix if ok else None
+                p.pop("image_credit", None)
             continue
         if p.get("id") in refused and not str(p.get("id")).startswith("vivyo-"):
             p["image"] = None
