@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T17:02:33",
+  "generated": "2026-12-14T21:37:23",
   "events": [
     {
       "id": "web-grand-curtius-li-ge-espace-c-sar-franck-2022-01-12",
@@ -1179,27 +1179,6 @@
       "end_known": true
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-the-shop-around-the-corner-2026-12-14",
-      "title": "The Shop Around the Corner",
-      "category": "cinema",
-      "venue": "Liège",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
-      "start": "2026-12-14T20:00:00",
-      "end": "2026-12-14T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-944c47baeea5f47948f3.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3196/the-shop-around-the-corner",
-      "url": "https://www.grignoux.be/fr/evenement/3196/the-shop-around-the-corner",
-      "summary": "Projection de la comédie d'Ernst Lubitsch avec James Stewart et Margaret Sullavan, précédée d'une présentation par Dick Tomasovic (ULiège). Dans une maroquinerie, un adjoint et une employée échangent une correspondance amoureuse via de petites annonces.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Les Grignoux – cinéma (Liège)",
-      "time_known": true
-    },
-    {
       "id": "web-grand-curtius-li-ge-sur-les-murs-4-2026-12-14",
       "title": "Sur les murs #4",
       "category": "expo",
@@ -1477,6 +1456,56 @@
       "address": "25 avenue Albert 1er, 6032 Mont-sur-Marchienne"
     },
     {
+      "title": "Quiz du lundi au Wild Rover",
+      "category": "geek",
+      "venue": "The Wild Rover",
+      "address": "Rue Joseph II, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.844897,
+      "lon": 4.377167,
+      "start": "2026-12-14T19:00:00",
+      "end": "2026-12-14T22:00:00",
+      "free": false,
+      "price_from": 25.0,
+      "price_note": "25 € par équipe (5 max)",
+      "url": "https://wastedwisdomtrivia.com/",
+      "page_url": "https://wastedwisdomtrivia.com/",
+      "summary": "Grand quiz de pub en anglais, en équipes de 5 maximum. Réserve à l'avance.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-quiz-du-lundi-au-wild-rover-2026-12-14",
+      "recurrence": "weekly:monday",
+      "hours": "Chaque lundi dès 19 h",
+      "source": "manuel"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-sc-ne-ouverte-du-ket-2026-12-14-f9780f5a",
+      "title": "Scène Ouverte Du Ket",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-14T19:00:00",
+      "end": "2026-12-14T20:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9f94caacf079e6770661.jpg",
+      "page_url": "https://www.comedyket.be/evenement/scene-ouverte-du-ket-84/",
+      "url": "https://www.comedyket.be/evenement/scene-ouverte-du-ket-84/",
+      "summary": "La Scène Ouverte du Ket, c’est la soirée exclusivité ! Que ce soit pour des humoristes confirmés ou émergents, pour une première fois sur scène ou pour peaufiner un texte presque prêt, la scène leur est ouverte pour tout tester. Une line-up différente chaque semaine : aucun mercredi ne se ressemble,",
+      "price_from": 3.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
       "id": "fbx-28354882650829630",
       "title": "Irish session @ Le Chapitre",
       "category": "concert",
@@ -1586,93 +1615,117 @@
       "tickets": "https://cultuurcentrum.mechelen.be/luka-bloom"
     },
     {
-      "id": "web-le-forum-li-ge-carmen-by-the-antonio-gades-company-2026-12-14",
-      "title": "CARMEN BY THE ANTONIO GADES COMPANY",
-      "category": "theatre",
-      "venue": "Le Forum",
-      "city": "Liège",
-      "lat": 50.64077,
-      "lon": 5.57031,
-      "start": "2026-12-14T20:00:00",
-      "end": "2026-12-14T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6a3c52f868edbd322e9b.jpg",
-      "page_url": "https://www.leforum.be/spectacle_202612142000.html",
-      "url": "https://www.leforum.be/spectacle_202612142000.html",
-      "summary": "Spectacle de danse inspiré de l'œuvre de Mérimée et de l'opéra de Bizet, par la Compañía Antonio Gades, qui oppose la musique de Bizet à un orchestre flamenco en live. Il marque la première collaboration entre Antonio Gades et le cinéaste Carlos Saura.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Le Forum (Liège)",
-      "time_known": true
-    },
-    {
-      "id": "tm-Z698xZG2Z1k0VPwA0",
-      "title": "Mojo Thunder",
+      "title": "Scène ouverte et jam du lundi",
       "category": "concert",
-      "venue": "Spirit of 66",
-      "city": "Verviers",
-      "lat": 50.59353,
-      "lon": 5.86109,
+      "venue": "La Tricoterie",
+      "address": "Rue Théodore Verhaegen 158, 1060 Saint-Gilles",
+      "city": "Saint-Gilles",
+      "lat": 50.830355,
+      "lon": 4.33678,
       "start": "2026-12-14T20:00:00",
-      "end": "2026-12-14T20:00:00",
-      "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/0c296206a3862ff5",
-      "url": "https://www.ticketmaster.be/event/mojo-thunder-tickets/934972164",
-      "summary": "",
+      "end": "2026-12-14T23:00:00",
+      "free": true,
       "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/mojo-thunder-tickets/934972164",
-      "address": "Place du Martyr, 16, 4800 Verviers",
-      "time_known": true,
-      "image_credit": "The spirit of 66 · Jan Verhees · Google Maps",
+      "price_note": "Entrée libre",
+      "url": "https://latricoterie.be/fr/agenda/l-agenda-culturel/scene-ouverte-jam?id_evenement=7655",
+      "page_url": "https://latricoterie.be/fr/agenda/l-agenda-culturel/scene-ouverte-jam?id_evenement=7655",
+      "summary": "Chanson, slam, poésie ou humour, puis jam à 22 h. Inscriptions dès 19 h.",
+      "image": "https://www.tricoterie.be/local/cache-gd2/b4/b58a667fb97f1b9ae2f91401522d4c.jpg?1791568876",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-scene-ouverte-et-jam-du-lundi-2026-12-14",
+      "recurrence": "weekly:monday",
+      "hours": "Chaque lundi dès 20 h",
+      "source": "manuel",
+      "image_credit": "La Tricoterie",
       "image_lieu": true
     },
     {
-      "id": "tm-Z698xZG2Z1k_kj0rf",
-      "title": "L’expérience théâtrale",
-      "category": "theatre",
-      "venue": "Cirque Royal - Koninklijk Circus",
-      "city": "Brussels",
-      "lat": 50.84906,
-      "lon": 4.36565,
+      "id": "web-les-grignoux-cin-ma-li-ge-le-faux-soir-2026-12-14",
+      "title": "Le Faux Soir",
+      "category": "cinema",
+      "venue": "Liège",
+      "city": "Liège",
+      "lat": 50.6450944,
+      "lon": 5.5736112,
       "start": "2026-12-14T20:00:00",
       "end": "2026-12-14T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-cdb0a76ba1aa2b7fdf38.jpg",
-      "url": "https://www.ticketmaster.be/event/lexperience-theatrale-tickets/646724794",
-      "summary": "Cette pièce met en scène 2 acteurs de générations différentes, François Berléand et Max Boublil, pour rire avant tout et pour rendre hommage au théâtre, aux acteurs comme au public. Qui observe qui ? Que se passe-t-il sur scène ? Dans les coulisses ? Dans la salle ? Des superstitions, des règles, de",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8a7dc562b8827cf7e364.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3196/the-shop-around-the-corner",
+      "url": "https://www.grignoux.be/fr/evenement/3196/the-shop-around-the-corner",
+      "summary": "Projection du film « The Shop Around the Corner » d'Ernst Lubitsch, comédie romantique avec James Stewart et Margaret Sullavan, sur fond de quiproquos et de satire sociale. La séance est précédée d'une présentation par Dick Tomasovic, professeur en études cinématographiques à l'ULiège.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/lexperience-theatrale-tickets/646724794",
-      "address": "R de l'Enseignement-Onderrichtsstraat 81, 1000 Brussels",
+      "source": "Les Grignoux – cinéma (Liège)",
       "time_known": true
     },
     {
-      "id": "tm-Z698xZG2Z1kO6qdap",
-      "title": "Damien Gillard: Rude",
-      "category": "theatre",
-      "venue": "Théâtre Royal",
-      "city": "Mons",
-      "lat": 50.45429,
-      "lon": 3.95193,
-      "start": "2026-12-14T20:00:00",
-      "end": "2026-12-14T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d49cb97dc7715f637b42.jpg",
-      "url": "https://www.ticketmaster.be/event/damien-gillard-rude-tickets/807743256",
-      "summary": "Comédien phare du Grand Cactus, Damien Gillard remonte enfin sur scène entouré d'instruments de musique pour un one-man-show corrosif. Entre son enfance à Charleroi, ses personnages barrés et Fabrizio qui s'incruste, ça pique, ça chante, ça joue, ça cogne. Préparez-vous : c'est rude.",
+      "title": "Jam blues du lundi au Bizon",
+      "category": "concert",
+      "venue": "Café Bizon",
+      "address": "Rue du Pont de la Carpe 7, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.848492,
+      "lon": 4.347782,
+      "start": "2026-12-14T20:30:00",
+      "end": "2026-12-14T23:30:00",
+      "free": true,
       "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/damien-gillard-rude-tickets/807743256",
-      "address": "Grand Place, 7000 Mons",
-      "time_known": true
+      "price_note": "Entrée libre",
+      "url": "https://www.facebook.com/cafebizon/events",
+      "page_url": "https://www.facebook.com/cafebizon/events",
+      "summary": "Jam blues hebdomadaire : on écoute ou on monte jouer avec son instrument.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-jam-blues-du-lundi-au-bizon-2026-12-14",
+      "recurrence": "weekly:monday",
+      "hours": "Chaque lundi dès 20 h 30",
+      "source": "manuel"
+    },
+    {
+      "title": "Concert gratuit du lundi au Trefpunt",
+      "category": "concert",
+      "venue": "Trefpunt Café",
+      "address": "Bij Sint-Jacobs 18, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0560902,
+      "lon": 3.7271468,
+      "start": "2026-12-14T20:30:00",
+      "end": "2026-12-14T23:30:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://trefpuntfestival.be/programma",
+      "page_url": "https://trefpuntfestival.be/programma",
+      "summary": "Un groupe en live au café chaque lundi, une habitude depuis trente ans. Parfois à 21 h.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1204a6d3430bc3435855.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-concert-gratuit-du-lundi-au-trefpunt-2026-12-14",
+      "recurrence": "weekly:monday",
+      "hours": "Chaque lundi dès 20 h 30",
+      "source": "manuel"
     },
     {
       "id": "fbx-1711902586951309",
@@ -1826,8 +1879,8 @@
       "time_known": true
     },
     {
-      "id": "web-ancienne-belgique-bruxelles-girls-in-hawaii-presents-eldorado-coup-dur-extra-sho",
-      "title": "Girls In Hawaii presents Eldorado + Coup Dur (Extra show!)",
+      "id": "web-ancienne-belgique-bruxelles-girls-in-hawaii-presents-eldorado-coup-dur-2026-12-1",
+      "title": "Girls In Hawaii presents Eldorado + Coup Dur",
       "category": "concert",
       "venue": "Ancienne Belgique",
       "city": "Bruxelles",
@@ -1838,7 +1891,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-836a821ad376ee01cb5a.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/girls-in-hawaii-presents-eldorado/a10Qw00000F1TKHIA3",
       "url": "https://www.abconcerts.be/fr/agenda/girls-in-hawaii-presents-eldorado/a10Qw00000F1TKHIA3",
-      "summary": "Girls in Hawaii présente son nouvel album Eldorado, premier album studio depuis Nocturne (2017), en concert indie rock à l'AB Grande salle. La première partie est assurée par Coup Dur, trio francophone de yéyé et twee pop.",
+      "summary": "Concert à l'AB Grande salle (debout avec places assises limitées) avec le trio Coup Dur, spécialiste du yéyé et de la twee pop aux chansons francophones pétillantes. Girls in Hawaii y présente son nouvel album Eldorado, premier album studio depuis Nocturne (2017).",
       "price_from": 7.6,
       "free": false,
       "audience": [
@@ -2309,6 +2362,32 @@
       "address": "Campus 2000"
     },
     {
+      "title": "Alors on danse ? au Delta",
+      "category": "culture",
+      "venue": "Le Delta",
+      "address": "Avenue Fernand Golenvaux 18, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.462418,
+      "lon": 4.868483,
+      "start": "2026-12-15T18:45:00",
+      "end": "2026-12-15T20:15:00",
+      "free": false,
+      "price_from": 12.0,
+      "price_note": "12 € (6 € tarif réduit)",
+      "url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "page_url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "summary": "Atelier de danse sans niveau requis, un style différent à chaque séance, dès 16 ans.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fa75f0a3a695c8bab864.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-alors-on-danse-au-delta-2026-12-15",
+      "source": "manuel"
+    },
+    {
       "id": "fbx-1515672723792576",
       "title": "De onuitspreekbare zonde",
       "category": "culture",
@@ -2606,6 +2685,59 @@
       "address": "Rue de Viville 6, 6700 Arlon"
     },
     {
+      "title": "TaalCafé Mundial",
+      "category": "culture",
+      "venue": "TaalCafé Mundial",
+      "address": "Blaisantvest 37, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0656839,
+      "lon": 3.7204931,
+      "start": "2026-12-15T20:00:00",
+      "end": "2026-12-15T22:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.taalcafemundial.gent/",
+      "page_url": "https://www.taalcafemundial.gent/",
+      "summary": "Tables de conversation par langue, deux fois par mois (mardi ou jeudi). Inscription à l'avance, portes à 19 h 30.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-taalcafe-mundial-2026-12-15",
+      "source": "manuel"
+    },
+    {
+      "title": "Open Dansvloer au STUKcafé",
+      "category": "culture",
+      "venue": "STUKcafé",
+      "address": "Naamsestraat 96, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.873916,
+      "lon": 4.699123,
+      "start": "2026-12-15T20:00:00",
+      "end": "2026-12-15T21:00:00",
+      "free": false,
+      "price_from": 10.0,
+      "price_note": "10 € sur place",
+      "url": "https://www.stuk.be/nl/programma/open-dansvloer-26-27",
+      "page_url": "https://www.stuk.be/nl/programma/open-dansvloer-26-27",
+      "summary": "Une heure de danse libre, sans pas ni chorégraphie.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-dcc5601afeca2f22f6c9.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-dansvloer-au-stukcafe-2026-12-15",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z1kfVvKON",
       "title": "LES 4 SAISONS - BALLET",
       "category": "theatre",
@@ -2627,6 +2759,31 @@
       "address": "Pont d'Avroy, 14, 4000 Liège",
       "time_known": true,
       "page_url": "https://www.leforum.be/spectacle_202612152000.html"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-the-comedy-bunker-side-splitters-2026-12-15-2353a396",
+      "title": "The Comedy Bunker (side splitters comedy)",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-15T20:00:00",
+      "end": "2026-12-15T21:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ab54d744c2085346e79f.png",
+      "page_url": "https://www.comedyket.be/evenement/the-comedy-bunker-side-splitters-comedy-36/",
+      "url": "https://www.comedyket.be/evenement/the-comedy-bunker-side-splitters-comedy-36/",
+      "summary": "Take cover from the chaos of the world. It’s time to retreat to the Comedy Bunker, your favorite midweek English comedy show in Brussels! Feeling lightheaded from the world’s toxicity? Take cover in the Comedy Bunker! Side Splitters Comedy Club has teamed up with Comedy Ket to bring you the Comedy B",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)",
+      "time_known": true,
+      "end_known": true,
+      "address": "204 rue Haute, 1000 Bruxelles"
     },
     {
       "id": "tm-Z698xZG2Z1kGS7I78",
@@ -2736,6 +2893,36 @@
       "source": "Ticketmaster",
       "tickets": "https://www.ticketmaster.be/event/guihome-vous-detend-tickets/1890105891",
       "address": "Grand Place, 7000 Mons",
+      "time_known": true
+    },
+    {
+      "title": "Jam jazz du mardi au Music Village",
+      "category": "concert",
+      "venue": "The Music Village",
+      "address": "Rue des Pierres 50, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.846882,
+      "lon": 4.350993,
+      "start": "2026-12-15T20:30:00",
+      "end": "2026-12-15T23:30:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://www.themusicvillage.com/en/program",
+      "page_url": "https://www.themusicvillage.com/en/program",
+      "summary": "Soirée Jazz Jam au Music Village le mardi 15 décembre 2026, avec l'Attilio Sepe Quartet. Le concert commence à 20h30, l'ouverture des portes est à 19h30.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-240c3840043fe504ed65.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-jam-jazz-du-mardi-au-music-village-2026-12-15",
+      "recurrence": "weekly:tuesday",
+      "hours": "Chaque mardi dès 20 h 30",
+      "source": "manuel",
       "time_known": true
     },
     {
@@ -3558,6 +3745,33 @@
       "price_max": 75.8
     },
     {
+      "title": "Soirée 5 humoristes Chez Guillaume",
+      "category": "culture",
+      "venue": "Chez Guillaume",
+      "address": "Place Saint-Aubain 4, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.464099,
+      "lon": 4.860523,
+      "start": "2026-12-16T18:00:00",
+      "end": "2026-12-16T21:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://chezguillaume.be/events/",
+      "page_url": "https://chezguillaume.be/events/",
+      "summary": "Soirée repas-spectacle avec 5 humoristes, le mercredi 16 décembre à 18:00 chez Guillaume. La table est réservée automatiquement avec le spectacle, et l'événement est indiqué comme complet.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-27031d4efa17df95115b.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-soiree-5-humoristes-chez-guillaume-2026-12-16",
+      "source": "manuel",
+      "time_known": true
+    },
+    {
       "id": "web-village-de-no-l-li-ge-la-nocturne-des-tudiants-2026-12-16",
       "title": "La Nocturne des étudiants",
       "category": "party",
@@ -3805,6 +4019,56 @@
       "time_known": true,
       "tickets": "https://ieper.bibliotheek.be/dominiquedegroen",
       "address": "Weverijstraat 9, 8900 Ieper"
+    },
+    {
+      "title": "Open mic du mercredi à La Scène",
+      "category": "theatre",
+      "venue": "La Scène",
+      "address": "Avenue Dailly 179, 1030 Schaerbeek",
+      "city": "Schaerbeek",
+      "lat": 50.854365,
+      "lon": 4.385097,
+      "start": "2026-12-16T19:30:00",
+      "end": "2026-12-16T20:30:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://lascenecomedyclub.com/",
+      "page_url": "https://lascenecomedyclub.com/",
+      "summary": "L'open mic du mercredi à La Scène présente les nouveaux talents de l'humour sur scène. Pour s'inscrire comme intervenant, il faut écrire à La Scène sur Instagram (@lascenecomedyclub).",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-mic-du-mercredi-a-la-scene-2026-12-16",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 19 h 30",
+      "source": "manuel"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-les-3x20minutes-du-ket-2026-12-16-8f0a650c",
+      "title": "Les 3x20Minutes Du ket",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-16T19:30:00",
+      "end": "2026-12-16T20:45:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-16b6e11383987549e138.jpg",
+      "page_url": "https://www.comedyket.be/evenement/les-3x20minutes-du-ket-38/",
+      "url": "https://www.comedyket.be/evenement/les-3x20minutes-du-ket-38/",
+      "summary": "Tout est dans le titre : 3 humoristes, 20 minutes chacun·e pour vous tuer de rire ! Trois artistes de talent se succèdent sur scène pour te faire découvrir leurs univers, leurs styles et te faire passer un moment inoubliable. C’est le format idéal pour découvrir pleinement les humoristes et leur lai",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
     },
     {
       "id": "fbx-1061820813370564",
@@ -4138,6 +4402,60 @@
       "id": "rdv-scene-slam-de-la-zone-2026-12-16"
     },
     {
+      "title": "Open mic comédie du Joker",
+      "category": "theatre",
+      "venue": "Café The Joker",
+      "address": "Kleine Markt 16, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.215304,
+      "lon": 4.4020845,
+      "start": "2026-12-16T20:00:00",
+      "end": "2026-12-16T23:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://cafethejoker.be/",
+      "page_url": "https://cafethejoker.be/",
+      "summary": "Soirée Comedy Open Mic le mercredi 16 décembre au Café The Joker (Kleine Markt 16, Anvers), où des humoristes peuvent s'inscrire pour monter sur scène. Les inscriptions se font par e-mail, comme indiqué sur la page.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-mic-comedie-du-joker-2026-12-16",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 20 h",
+      "source": "manuel"
+    },
+    {
+      "title": "Fresh Meat, open mic comédie",
+      "category": "theatre",
+      "venue": "Kavka Oudaan",
+      "address": "Oudaan 14, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.2154372,
+      "lon": 4.4032904,
+      "start": "2026-12-16T20:00:00",
+      "end": "2026-12-16T23:00:00",
+      "free": false,
+      "price_from": 5.0,
+      "price_note": "5 €",
+      "url": "https://kavka.be/event/fresh-meat-comedy-open-mic-7/",
+      "page_url": "https://kavka.be/event/fresh-meat-comedy-open-mic-7/",
+      "summary": "Huit nouveaux humoristes ont huit minutes chacun, le troisième mercredi du mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-64910d67a4e820ca08b1.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-fresh-meat-open-mic-comedie-2026-12-16",
+      "source": "manuel"
+    },
+    {
       "id": "web-le-forum-li-ge-calogero-2026-12-16",
       "title": "CALOGERO",
       "category": "concert",
@@ -4291,6 +4609,147 @@
       "tickets": "https://www.ticketmaster.be/event/kamal-kharmach-mag-ik-even-2026-tickets/514282126",
       "address": "Theaterplein 1, 2000 Antwerp",
       "time_known": true
+    },
+    {
+      "title": "Forró du mercredi",
+      "category": "party",
+      "venue": "Conexão (Salle Dublin)",
+      "address": "Rue de Dublin 13, 1050 Ixelles",
+      "city": "Ixelles",
+      "lat": 50.836926,
+      "lon": 4.367048,
+      "start": "2026-12-16T20:15:00",
+      "end": "2026-12-16T22:30:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "participation libre 3 à 4 €",
+      "url": "https://conexao.be/events/",
+      "page_url": "https://conexao.be/events/",
+      "summary": "Soirée de danse brésilienne, sans partenaire ni inscription.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2474a475702fdfed40a0.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-forro-du-mercredi-2026-12-16",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 20 h 15",
+      "source": "manuel"
+    },
+    {
+      "title": "Concert blues du mercredi au Bizon",
+      "category": "concert",
+      "venue": "Café Bizon",
+      "address": "Rue du Pont de la Carpe 7, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.848492,
+      "lon": 4.347782,
+      "start": "2026-12-16T20:30:00",
+      "end": "2026-12-16T23:30:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.facebook.com/cafebizon/events",
+      "page_url": "https://www.facebook.com/cafebizon/events",
+      "summary": "Petit concert blues acoustique en plein centre, sans droit d'entrée.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-concert-blues-du-mercredi-au-bizon-2026-12-16",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 20 h 30",
+      "source": "manuel"
+    },
+    {
+      "title": "Concerts gratuits du mercredi",
+      "category": "concert",
+      "venue": "Café Cabron",
+      "address": "Kaasrui 1, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.2211964,
+      "lon": 4.4016751,
+      "start": "2026-12-16T21:00:00",
+      "end": "2026-12-17T00:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.cafecabron.be/",
+      "page_url": "https://www.cafecabron.be/",
+      "summary": "Groupes et DJ en live chaque mercredi dans ce café-concert près de la Grand-Place. L'heure varie entre 21 h et 22 h selon l'affiche.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-concerts-gratuits-du-mercredi-2026-12-16",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 21 h",
+      "source": "manuel"
+    },
+    {
+      "title": "Mercredis Libres : concert puis jam",
+      "category": "concert",
+      "venue": "Hot Club Gent",
+      "address": "Schuddevisstraatje 2, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0563166,
+      "lon": 3.7226405,
+      "start": "2026-12-16T21:00:00",
+      "end": "2026-12-17T00:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://www.hotclub.gent/programma.php",
+      "page_url": "https://www.hotclub.gent/programma.php",
+      "summary": "Jazz libre et improvisé : un concert puis une jam ouverte.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fa9ef371331e305444f8.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-mercredis-libres-concert-puis-jam-2026-12-16",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 21 h",
+      "source": "manuel"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-le-ket-comedy-show-2026-12-16-300c8e52",
+      "title": "Le Ket Comedy Show",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-16T21:00:00",
+      "end": "2026-12-16T22:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0f06bd88cbb0ecd12a42.jpg",
+      "page_url": "https://www.comedyket.be/evenement/le-ket-comedy-show-107/",
+      "url": "https://www.comedyket.be/evenement/le-ket-comedy-show-107/",
+      "summary": "5 humoristes, 12 minutes chacun, pour (attends, 5 × 12…) une heure de stand-up : voilà le Ket Comedy Show. Des talents prometteurs aux artistes confirmés, ils apportent chacun leur personnalité et leur style, rien que pour toi. Le stand-up belge à son prime, rythmé et accessible à tous. Mais attenti",
+      "price_from": 12.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Ket Comedy Show",
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
     },
     {
       "id": "wp-le-king-s-comedy-club-bruxelles-anthony-circus-vivre-per-2026-12-16-cff028b7",
@@ -4614,7 +5073,9 @@
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "gratuit"
+      ],
       "source": "Ancienne Belgique (Bruxelles)",
       "end_known": true,
       "address": "AB Steenstraat 11 1000 Bruxelles",
@@ -4622,7 +5083,7 @@
     },
     {
       "id": "web-ancienne-belgique-bruxelles-75th-birthday-party-with-horace-andy-dub-asante-band",
-      "title": "75th Birthday Party with Horace Andy & Dub Asante Band, Matic Horns & Youth",
+      "title": "75th Birthday Party with Horace Andy & Dub Asante Band, Matic Horns & Youth + Roots Warriors",
       "category": "concert",
       "venue": "Ancienne Belgique",
       "city": "Bruxelles",
@@ -4633,14 +5094,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1389b492fe7107e93d3d.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/75th-birthday-party-with-horace-andy-dub-asante-band-matic-horns-youth/a10Qw00000I9LCXIA3",
       "url": "https://www.abconcerts.be/fr/agenda/75th-birthday-party-with-horace-andy-dub-asante-band-matic-horns-youth/a10Qw00000I9LCXIA3",
-      "summary": "Fête dub pour les 75 ans d'Horace Andy, accompagné du Dub Asante Band et des Matic Horns, avec les premières parties de Roots Warriors et Youth. Concert à l'AB Grande salle, debout avec places assises limitées.",
+      "summary": "Horace Andy fête ses 75 ans lors d'une soirée dub à l'AB, accompagné du Dub Asante Band, des Matic Horns, de Roots Warriors et de Youth, qui passe des pépites dub. Au programme : le reggae des années 70-80 et des classiques comme « Something On My Mind ».",
       "price_from": 23.2,
       "free": false,
       "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
       "address": "AB Anspachlaan 110 1000 Bruxelles",
-      "price_max": 29.0
+      "price_max": 30.0
     },
     {
       "id": "web-ancienne-belgique-bruxelles-plain-jane-2026-12-17",
@@ -4658,9 +5119,7 @@
       "summary": "Concert de Plain Jane, qui mêle Alternative Country, Americana, folk et pop dans un voyage musical intime et élégant. Le concert a lieu en salle debout à l'AB Club, avec les titres de son EP et du single « Sad Story ».",
       "price_from": 28.0,
       "free": false,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
       "address": "AB Anspachlaan 110 1000 Bruxelles",
@@ -5012,6 +5471,32 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Nocturne du Musée L",
+      "category": "culture",
+      "venue": "Musée L",
+      "address": "Place des Sciences 3, 1348 Louvain-la-Neuve",
+      "city": "Louvain-la-Neuve",
+      "lat": 50.66823,
+      "lon": 4.620113,
+      "start": "2026-12-17T17:00:00",
+      "end": "2026-12-17T22:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "entrée au musée",
+      "url": "https://www.museel.be/fr/evenement/nocturne-6",
+      "page_url": "https://www.museel.be/fr/evenement/nocturne-6",
+      "summary": "Le troisième jeudi du mois, le musée universitaire ouvre en soirée dans une ambiance détendue.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1ddbab9d6e87910e823a.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-nocturne-du-musee-l-2026-12-17",
+      "source": "manuel"
+    },
+    {
       "id": "fbx-1733302754793160",
       "title": "Bagarre sous le sapin (pas de cadeaux !)",
       "category": "culture",
@@ -5142,6 +5627,37 @@
       "address": "Rue Darchis, 43, Liège"
     },
     {
+      "title": "Concerts et jam du jeudi au Poste",
+      "category": "concert",
+      "venue": "Le Poste",
+      "address": "Place du Jeu de Balle 62, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.836821,
+      "lon": 4.346372,
+      "start": "2026-12-17T18:00:00",
+      "end": "2026-12-18T00:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://leposte.brussels/",
+      "page_url": "https://leposte.brussels/",
+      "summary": "Le Poste, bar-concerts du jeudi au dimanche dans les Marolles à Bruxelles, propose des concerts et des jams le jeudi et le vendredi. Les prix d'entrée ne sont pas indiqués sur la page.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-concerts-et-jam-du-jeudi-au-poste-2026-12-17",
+      "recurrence": "weekly:thursday",
+      "hours": "Chaque jeudi dès 18 h",
+      "source": "manuel",
+      "time_known": true,
+      "end_known": true
+    },
+    {
       "id": "fbx-980786144643372",
       "title": "Clochard @ Brouwerij De Coureur",
       "category": "culture",
@@ -5233,6 +5749,65 @@
       "id": "rdv-zeudis-gourmands-la-table-d-hotes-de-la-zone-2026-12-17",
       "recurrence": "weekly:thursday",
       "hours": "Chaque jeudi dès 19 h"
+    },
+    {
+      "title": "Open mic du jeudi au Fridge",
+      "category": "theatre",
+      "venue": "Fridge Comedy Club",
+      "address": "Boulevard du Midi 97, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.837138,
+      "lon": 4.34238,
+      "start": "2026-12-17T19:00:00",
+      "end": "2026-12-17T22:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://lefridgebruxelles.be/billetterie/",
+      "page_url": "https://lefridgebruxelles.be/billetterie/",
+      "summary": "Soirée open mic au Fridge Comedy Club à Bruxelles, où des talents viennent tester leurs sketches et leur stand-up sur scène. La page ne précise ni le prix ni la durée de la soirée.",
+      "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/6bc5186faa8a96b8",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-mic-du-jeudi-au-fridge-2026-12-17",
+      "recurrence": "weekly:thursday",
+      "hours": "Chaque jeudi dès 19 h",
+      "source": "manuel",
+      "time_known": true,
+      "image_credit": "Fridge Comedy Club · Laurent Boschloos · Google Maps",
+      "image_lieu": true,
+      "tickets": "https://lefridgebruxelles.be/billetterie/"
+    },
+    {
+      "title": "Drink & Draw",
+      "category": "culture",
+      "venue": "Trefpunt Café",
+      "address": "Bij Sint-Jacobs 18, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0560902,
+      "lon": 3.7271468,
+      "start": "2026-12-17T19:00:00",
+      "end": "2026-12-17T22:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://trefpuntfestival.be/programma/drink-draw",
+      "page_url": "https://trefpuntfestival.be/programma/drink-draw",
+      "summary": "Drink & Draw. Drinken en tekenen. Gezellig op café. Spelletjes spelen met potlood en papier. Een beetje analoge bezigheid, we raden het iedereen aan.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-562deacf05f0c3567ad5.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-drink-draw-2026-12-17",
+      "source": "manuel"
     },
     {
       "id": "web-village-de-no-l-li-ge-jeudredi-de-la-dalle-3-mister-greg-dj-2026-12-17",
@@ -5521,6 +6096,58 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Club de conversation en néerlandais",
+      "category": "culture",
+      "venue": "Peperfabriek",
+      "address": "Breughelstraat 31, 2018 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.2078387,
+      "lon": 4.4149141,
+      "start": "2026-12-17T19:30:00",
+      "end": "2026-12-17T21:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://www.meetup.com/antwerp-language-exchange-meetup-group/",
+      "page_url": "https://www.meetup.com/antwerp-language-exchange-meetup-group/",
+      "summary": "Voor nieuwe leden // for new members: - we beginnen om 19.15u met de kennismaking - we start at 19.15h with the introduction Wees dus zeker op tijd (of te vroeg) // make sure to be on time (or too early) 💪 Wil je je Nederlands verbeteren, maar vind je spreken nog lastig? 🌟 Sluit je aan bij onze geze",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-03942453c74bfaf39394.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-club-de-conversation-en-neerlandais-2026-12-17",
+      "recurrence": "weekly:thursday",
+      "hours": "Chaque jeudi dès 19 h 30",
+      "source": "manuel",
+      "end_known": true
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-plateau-stand-up-gold-edition-2026-12-17-9b36a9d3",
+      "title": "Plateau Stand-Up Gold Edition",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-17T19:30:00",
+      "end": "2026-12-17T21:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8674fdfeacb8d18f4bb4.jpg",
+      "page_url": "https://www.comedyket.be/evenement/plateau-stand-up-gold-edition-233/",
+      "url": "http://www.comedyket.be/",
+      "summary": "Le Comedy Ket t’a préparé une sélection aux petits oignons : les humoristes les plus drôles et prometteurs du moment. Les pépites du stand-up belge se succèdent sur la même scène, entre textes bien rodés et impros qui partent dans tous les sens. Ils t’emmèneront dans leurs univers où tout est possib",
+      "price_from": 14.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Gold edition",
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
       "id": "fbx-1527654925818038",
       "title": "Brasero plays Pierre Rapsat",
       "category": "concert",
@@ -5783,6 +6410,32 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Danse libre à Hal 5",
+      "category": "culture",
+      "venue": "Hal 5",
+      "address": "Diestsesteenweg 104, 3010 Kessel-Lo",
+      "city": "Louvain",
+      "lat": 50.883747,
+      "lon": 4.720542,
+      "start": "2026-12-17T20:00:00",
+      "end": "2026-12-17T21:00:00",
+      "free": false,
+      "price_from": 10.0,
+      "price_note": "10 € sur place (2 € avec UiTPAS tarif réduit)",
+      "url": "https://www.hal5.be/activiteiten",
+      "page_url": "https://www.hal5.be/activiteiten",
+      "summary": "Échauffement guidé puis danse libre, le 1er mercredi et le 4e jeudi du mois.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-danse-libre-a-hal-5-2026-12-17",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z16vbgbfOE",
       "title": "DAVID CASTELLO-LOPES - \"DELICIEUX\"",
       "category": "theatre",
@@ -5918,6 +6571,38 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Comedy Love du jeudi au Fridge",
+      "category": "theatre",
+      "venue": "Fridge Comedy Club",
+      "address": "Boulevard du Midi 97, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.837138,
+      "lon": 4.34238,
+      "start": "2026-12-17T20:30:00",
+      "end": "2026-12-17T23:30:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://lefridgebruxelles.be/billetterie/",
+      "page_url": "https://lefridgebruxelles.be/billetterie/",
+      "summary": "Soirée Comedy Love au Fridge Comedy Club à Bruxelles, avec du stand-up et de l'humour dans une ambiance de soirée. La page indique qu'elle a lieu tous les jeudis à 20h30.",
+      "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/6bc5186faa8a96b8",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-comedy-love-du-jeudi-au-fridge-2026-12-17",
+      "recurrence": "weekly:thursday",
+      "hours": "Chaque jeudi dès 20 h 30",
+      "source": "manuel",
+      "time_known": true,
+      "image_credit": "Fridge Comedy Club · Laurent Boschloos · Google Maps",
+      "image_lieu": true,
+      "tickets": "https://lefridgebruxelles.be/billetterie/"
+    },
+    {
       "id": "fbx-29461509460141910",
       "title": "School's Out in De Casino!",
       "category": "culture",
@@ -5992,6 +6677,62 @@
       "id": "rdv-jeudredis-de-la-danse-salsa-bachata-kizomba-2026-12-17",
       "recurrence": "weekly:thursday",
       "hours": "Chaque jeudi dès 21 h"
+    },
+    {
+      "title": "Concerts gratuits du jeudi",
+      "category": "concert",
+      "venue": "Café Cabron",
+      "address": "Kaasrui 1, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.2211964,
+      "lon": 4.4016751,
+      "start": "2026-12-17T21:00:00",
+      "end": "2026-12-18T00:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.cafecabron.be/",
+      "page_url": "https://www.cafecabron.be/",
+      "summary": "Concerts et DJ en live chaque jeudi, entrée libre. L'heure varie entre 21 h et 22 h selon l'affiche.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-concerts-gratuits-du-jeudi-2026-12-17",
+      "recurrence": "weekly:thursday",
+      "hours": "Chaque jeudi dès 21 h",
+      "source": "manuel"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-fran-ois-fk-first-2026-12-17-4161aa0c",
+      "title": "François FK: “First”",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-17T21:00:00",
+      "end": "2026-12-17T22:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-818d79b0db29014f736f.jpg",
+      "page_url": "https://www.comedyket.be/evenement/francois-fk-first-4/",
+      "url": "https://www.comedyket.be/evenement/francois-fk-first-4/",
+      "summary": "FK débarque avec son tout premier spectacle « FIRST ». Dedans il nous racontera toutes ses premières fois avec le ton piquant et sa faciliter à improviser sur scène que celles et ceux qui l’ont déjà vu sur scène lui connaissent. D’ailleurs ce sera sûrement son dernier spectacle parce que vous appell",
+      "price_from": 14.0,
+      "free": false,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)",
+      "price_max": 14.0,
+      "time_known": true,
+      "end_known": true,
+      "address": "204 rue Haute, 1000 Bruxelles"
     },
     {
       "id": "wp-le-king-s-comedy-club-bruxelles-lorenzo-mancini-jeux-de--2026-12-17-ed3796c1",
@@ -7460,6 +8201,37 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Concerts et jam du vendredi au Poste",
+      "category": "concert",
+      "venue": "Le Poste",
+      "address": "Place du Jeu de Balle 62, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.836821,
+      "lon": 4.346372,
+      "start": "2026-12-18T18:00:00",
+      "end": "2026-12-19T00:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://leposte.brussels/",
+      "page_url": "https://leposte.brussels/",
+      "summary": "Le Poste, bar-concerts situé place du Jeu de Balle aux Marolles à Bruxelles, propose les jeudis et vendredis de 18h à minuit des concerts suivis de jams, des sessions musicales ouvertes. La page ne détaille pas les artistes prévus le vendredi 18 décembre 2026.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-concerts-et-jam-du-vendredi-au-poste-2026-12-18",
+      "recurrence": "weekly:friday",
+      "hours": "Chaque vendredi dès 18 h",
+      "source": "manuel",
+      "time_known": true,
+      "end_known": true
+    },
+    {
       "id": "fbx-2285026182347227",
       "title": "Corrida du Hockey Namur",
       "category": "sport",
@@ -7910,6 +8682,29 @@
       "id": "rdv-loup-garou-du-vendredi-a-echecs-et-malt-2026-12-18",
       "image_credit": "Échecs et Malt · Echecs et malt · Google Maps",
       "image_lieu": true
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-plateau-stand-up-gold-edition-2026-12-18-d876aad4",
+      "title": "Plateau Stand-Up Gold Edition",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-18T19:30:00",
+      "end": "2026-12-18T21:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8674fdfeacb8d18f4bb4.jpg",
+      "page_url": "https://www.comedyket.be/evenement/plateau-stand-up-gold-edition-234/",
+      "url": "http://www.comedyket.be/",
+      "summary": "Le Comedy Ket t’a préparé une sélection aux petits oignons : les humoristes les plus drôles et prometteurs du moment. Les pépites du stand-up belge se succèdent sur la même scène, entre textes bien rodés et impros qui partent dans tous les sens. Ils t’emmèneront dans leurs univers où tout est possib",
+      "price_from": 14.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Gold edition",
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
     },
     {
       "id": "fbx-2861956010837329",
@@ -8658,6 +9453,34 @@
       "time_known": true
     },
     {
+      "title": "Soirée salsa gratuite",
+      "category": "party",
+      "venue": "Danshuis De Ingang",
+      "address": "Hurstweg 8, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0739386,
+      "lon": 3.7232236,
+      "start": "2026-12-18T21:15:00",
+      "end": "2026-12-19T01:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.facebook.com/events/1411325700955122/",
+      "page_url": "https://www.facebook.com/events/1411325700955122/",
+      "summary": "Soirée pour pratiquer la salsa, le troisième vendredi du mois. Apporter des chaussures propres réservées à la piste.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-soiree-salsa-gratuite-2026-12-18",
+      "source": "manuel"
+    },
+    {
       "id": "fbx-1790353022002199",
       "title": "Soirée stand-up à La Scène",
       "category": "theatre",
@@ -8755,6 +9578,28 @@
       "time_known": true
     },
     {
+      "id": "wp-le-comedy-ket-bruxelles-la-nocturne-2026-12-18-2f92b0b6",
+      "title": "La Nocturne",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-18T22:15:00",
+      "end": "2026-12-18T23:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8efb9b98f3e9cf417017.jpg",
+      "page_url": "https://www.comedyket.be/evenement/la-nocturne-27/",
+      "url": "https://www.comedyket.be/evenement/la-nocturne-27/",
+      "summary": "La Nocturne, c’est le dernier plateau de la journée au Comedy Ket et le moment où les artistes prennent possession de la scène. Pendant une heure, ils te font voyager entre vannes, anecdotes, textes rodés ou tests en direct, sans aucune censure. La seule règle ? Être drôle. Viens, installe-toi, lais",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
       "id": "fbx-1094038473532227",
       "title": "SOIRÉE DE FIN D ANNÉE ELOX / MIKE.B/ AXEL BALDI",
       "category": "party",
@@ -8807,6 +9652,38 @@
       "recurrence": "weekly:friday",
       "hours": "Chaque vendredi dès 23 h",
       "image_credit": "Billie Jean · Marc Bonhomme · Google Maps",
+      "image_lieu": true
+    },
+    {
+      "title": "Vendredi au Mirano",
+      "category": "party",
+      "venue": "Mirano",
+      "address": "Chaussée de Louvain 38, 1210 Saint-Josse-ten-Noode",
+      "city": "Saint-Josse-ten-Noode",
+      "lat": 50.849369,
+      "lon": 4.371386,
+      "start": "2026-12-18T23:00:00",
+      "end": "2026-12-19T02:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://miranobrussels.com/",
+      "page_url": "https://miranobrussels.com/",
+      "summary": "Aucun événement intitulé « Vendredi au Mirano » n'apparaît sur la page ; la seule soirée du 18 décembre 2026 est HEAVEN, à 23h. Mirano est une discothèque bruxelloise à programmation musique urbaine, ouverte les jeudis, vendredis et samedis.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Voormalige_cinema_Mirano_2.jpg/1280px-Voormalige_cinema_Mirano_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-vendredi-au-mirano-2026-12-18",
+      "recurrence": "weekly:friday",
+      "hours": "Chaque vendredi dès 23 h",
+      "source": "manuel",
+      "time_known": true,
+      "image_credit": "Mirano Brussels · Rroemers / Wikimedia Commons, CC BY-SA 3.0",
       "image_lieu": true
     },
     {
@@ -9718,8 +10595,8 @@
       "tickets": "https://gospelforlife.070.be/tickets/"
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-carmen-l-oiseau-rebelle-2026-12-19",
-      "title": "Carmen, l'oiseau rebelle",
+      "id": "web-les-grignoux-cin-ma-li-ge-carmen-l-oiseau-rebelle-avant-premi-re-avec-accueil-en",
+      "title": "Carmen, l'oiseau rebelle (avant-première avec accueil en musique)",
       "category": "cinema",
       "venue": "Caméo",
       "city": "Namur",
@@ -9730,7 +10607,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9a0bb2d8654a83bf2888.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3217/carmen-loiseau-rebelle",
       "url": "https://www.grignoux.be/fr/evenement/3217/carmen-loiseau-rebelle",
-      "summary": "Dans les ruelles de Séville, Salva, Belén et leur bande tentent d'écarter la menace qui pèse sur Carmen, gitane libre et flamboyante. Ce film d'animation de Sébastien Laudenbach, librement inspiré de l'opéra de Bizet, est présenté en avant-première.",
+      "summary": "Avant-première du film d'animation de Sébastien Laudenbach, librement inspiré de l'opéra Carmen de Bizet : à Séville, Salva, Belén et leur bande tentent de protéger Carmen, gitane libre, d'une menace qui plane sur elle. Accueil en musique dès 13h30, en collaboration avec l'IMEP.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -10872,6 +11749,29 @@
       "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-le-ket-comedy-show-2026-12-19-f06e5d36",
+      "title": "Le Ket Comedy Show",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-19T16:30:00",
+      "end": "2026-12-19T18:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-89744735e44acb92aff3.jpg",
+      "page_url": "https://www.comedyket.be/evenement/le-ket-comedy-show-111/",
+      "url": "https://www.comedyket.be/evenement/le-ket-comedy-show-111/",
+      "summary": "5 humoristes, 12 minutes chacun, pour (attends, 5 × 12…) une heure de stand-up : voilà le Ket Comedy Show. Des talents prometteurs aux artistes confirmés, ils apportent chacun leur personnalité et leur style, rien que pour toi. Le stand-up belge à son prime, rythmé et accessible à tous. Mais attenti",
+      "price_from": 12.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Ket Comedy Show",
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
     },
     {
       "id": "fbx-3606105009558020",
@@ -12058,6 +12958,33 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Pratique du West Coast Swing",
+      "category": "party",
+      "venue": "Danshuis De Ingang",
+      "address": "Hurstweg 8, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0739386,
+      "lon": 3.7232236,
+      "start": "2026-12-19T20:30:00",
+      "end": "2026-12-19T23:30:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://www.facebook.com/events/1097398122645323/",
+      "page_url": "https://www.facebook.com/events/1097398122645323/",
+      "summary": "Soirée ouverte aux débutants comme aux avancés pour danser le West Coast Swing.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-pratique-du-west-coast-swing-2026-12-19",
+      "source": "manuel"
+    },
+    {
       "id": "fbx-966073232688518",
       "title": "'T Vat van Peter",
       "category": "party",
@@ -12183,6 +13110,34 @@
       "tickets": "https://time.machine.liege.gbb.tickets.eventside.be/selection"
     },
     {
+      "title": "Tropical Night salsa au STUKcafé",
+      "category": "party",
+      "venue": "STUKcafé",
+      "address": "Naamsestraat 96, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.873916,
+      "lon": 4.699123,
+      "start": "2026-12-19T22:00:00",
+      "end": "2026-12-20T03:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "gratuit",
+      "url": "https://www.stuk.be/nl/programma/salsa-flash-tropical-night-26-27",
+      "page_url": "https://www.stuk.be/nl/programma/salsa-flash-tropical-night-26-27",
+      "summary": "Soirée salsa, bachata et kizomba gratuite, presque chaque mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6b9bcae12ad0df0f5730.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-tropical-night-salsa-au-stukcafe-2026-12-19",
+      "source": "manuel"
+    },
+    {
       "id": "web-madame-moustache-bruxelles-flashdance-edition-d-hiver-sp-ciale-bracelets-de-coul",
       "title": "FLASHDANCE - EDITION d'HIVER - SPÉCIALE BRACELETS DE COULEUR",
       "category": "party",
@@ -12207,6 +13162,28 @@
       "source": "Madame Moustache (Bruxelles)",
       "end_known": true,
       "time_known": true
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-la-nocturne-2026-12-19-5c8443c7",
+      "title": "La Nocturne",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-19T22:15:00",
+      "end": "2026-12-19T23:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8efb9b98f3e9cf417017.jpg",
+      "page_url": "https://www.comedyket.be/evenement/la-nocturne-29/",
+      "url": "https://www.comedyket.be/evenement/la-nocturne-29/",
+      "summary": "La Nocturne, c’est le dernier plateau de la journée au Comedy Ket et le moment où les artistes prennent possession de la scène. Pendant une heure, ils te font voyager entre vannes, anecdotes, textes rodés ou tests en direct, sans aucune censure. La seule règle ? Être drôle. Viens, installe-toi, lais",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
     },
     {
       "id": "fbx-1496886241703899",
@@ -12260,6 +13237,66 @@
       "hours": "Chaque samedi dès 23 h",
       "image_credit": "Billie Jean · Marc Bonhomme · Google Maps",
       "image_lieu": true
+    },
+    {
+      "title": "Samedi au Mirano",
+      "category": "party",
+      "venue": "Mirano",
+      "address": "Chaussée de Louvain 38, 1210 Saint-Josse-ten-Noode",
+      "city": "Saint-Josse-ten-Noode",
+      "lat": 50.849369,
+      "lon": 4.371386,
+      "start": "2026-12-19T23:00:00",
+      "end": "2026-12-20T02:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://miranobrussels.com/",
+      "page_url": "https://miranobrussels.com/",
+      "summary": "La grande soirée club du samedi à Saint-Josse.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Voormalige_cinema_Mirano_2.jpg/1280px-Voormalige_cinema_Mirano_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-samedi-au-mirano-2026-12-19",
+      "recurrence": "weekly:saturday",
+      "hours": "Chaque samedi dès 23 h",
+      "source": "manuel",
+      "image_credit": "Mirano Brussels · Rroemers / Wikimedia Commons, CC BY-SA 3.0",
+      "image_lieu": true
+    },
+    {
+      "title": "Club CC, le samedi au Café Café",
+      "category": "party",
+      "venue": "Café Café",
+      "address": "Meldertstraat 40, 3500 Hasselt",
+      "city": "Hasselt",
+      "lat": 50.931156,
+      "lon": 5.342403,
+      "start": "2026-12-19T23:00:00",
+      "end": "2026-12-20T02:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://www.facebook.com/cafecafehasselt/events",
+      "page_url": "https://www.facebook.com/cafecafehasselt/events",
+      "summary": "Nuit club chaque samedi, avec les DJ de la maison et des invités.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-club-cc-le-samedi-au-cafe-cafe-2026-12-19",
+      "recurrence": "weekly:saturday",
+      "hours": "Chaque samedi dès 23 h",
+      "source": "manuel"
     },
     {
       "id": "fbx-1763800004693290",
@@ -12532,7 +13569,7 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-cin-mailles-changer-l-eau-des-fleurs-2026-12-20",
       "title": "CinéMailles : Changer l'eau des fleurs",
-      "category": "cinema",
+      "category": "workshop",
       "venue": "Caméo",
       "city": "Namur",
       "lat": 50.4667124,
@@ -12615,6 +13652,29 @@
       "audience": [],
       "tags": [],
       "source": "Standard de Liège"
+    },
+    {
+      "id": "web-th-tre-de-li-ge-capsule-2026-12-20",
+      "title": "CAPSULE",
+      "category": "theatre",
+      "venue": "Théâtre de Liège",
+      "city": "Liège",
+      "lat": 50.6407142,
+      "lon": 5.5748139,
+      "start": "2026-12-20T16:00:00",
+      "end": "2026-12-27T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-347672e4fd35ae99851e.jpg",
+      "page_url": "https://theatredeliege.be/evenement/capsule/",
+      "url": "https://shop.utick.net/?pos=THEATREDELIEGE&module=ACTIVITYSERIEDETAILS&s=0646A229-EB55-B4A6-4587-163CF4A253EC",
+      "summary": "Le Collectif Mensuel invite le public à enregistrer une capsule temporelle sonore sur cylindre de cire, racontant des histoires de résistance écologique et sociale. Performance festive et humoristique, mêlant récits, bruitages et musique, à partir de 14 ans.",
+      "price_from": 10.0,
+      "free": false,
+      "audience": [],
+      "tags": [],
+      "source": "Théâtre de Liège",
+      "price_max": 25.0,
+      "time_known": true,
+      "tickets": "https://shop.utick.net/?pos=THEATREDELIEGE&module=ACTIVITYSERIEDETAILS&s=0646A229-EB55-B4A6-4587-163CF4A253EC"
     },
     {
       "id": "web-het-depot-louvain-de-mens-xmas-show-matinee-2026-12-20",
@@ -13490,6 +14550,33 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Jam bluegrass",
+      "category": "concert",
+      "venue": "Den Hopsack",
+      "address": "Grote Pieter Potstraat 24, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.2203079,
+      "lon": 4.3970066,
+      "start": "2026-12-20T15:00:00",
+      "end": "2026-12-20T18:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://www.denhopsack.be/content/bluegrass-jam-101",
+      "page_url": "https://www.denhopsack.be/content/bluegrass-jam-101",
+      "summary": "Jam mensuelle : on vient avec son instrument, chanter ou juste écouter.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-jam-bluegrass-2026-12-20",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z1kPsPsqa",
       "title": "Jeane Manson et Christian Delagrange",
       "category": "concert",
@@ -13659,6 +14746,32 @@
       "tags": [],
       "source": "Village de Noël (Liège)",
       "end_known": true
+    },
+    {
+      "id": "wp-t-uilekot-herzele-bluesy-jams-muzikaal-vrij-podium-2026-12-20-2504a47c",
+      "title": "Bluesy Jams ~ muzikaal vrij podium",
+      "category": "concert",
+      "venue": "’t Uilekot vzw",
+      "city": "Herzele",
+      "lat": 50.8699917,
+      "lon": 3.8988564,
+      "start": "2026-12-20T16:00:00",
+      "end": "2026-12-20T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-babcbfd55dede495cf6b.jpg",
+      "page_url": "https://uilekot.org/event/bluesy-jams-muzikaal-vrij-podium-45/",
+      "url": "https://uilekot.org/event/bluesy-jams-muzikaal-vrij-podium-45/",
+      "summary": "Elke 3de zondag van de maand is er ‘Bluesy Jams’, muzikaal vrij podium, in ’t Uilekot. De eerstvolgende data zijn zondag 20.12.’26 en 17.01.’27, van 16u – 20u. Dit evenement staat open voor muzikanten én publiek. Je kan jou samen met anderen oefenen in het spelen van pop, blues-, folk- en rockmuziek",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Café",
+        "Muziek"
+      ],
+      "source": "'t Uilekot (Herzele)",
+      "time_known": true,
+      "end_known": true,
+      "address": "Groenlaan 41, 9550 Herzele"
     },
     {
       "id": "fb-4545226592409274",
@@ -13910,6 +15023,35 @@
       "hours": "Chaque dimanche dès 19 h"
     },
     {
+      "title": "Forró du dimanche",
+      "category": "party",
+      "venue": "Conexão (Salle Dublin)",
+      "address": "Rue de Dublin 13, 1050 Ixelles",
+      "city": "Ixelles",
+      "lat": 50.836926,
+      "lon": 4.367048,
+      "start": "2026-12-20T19:00:00",
+      "end": "2026-12-20T22:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "participation libre 3 à 4 €",
+      "url": "https://conexao.be/events/",
+      "page_url": "https://conexao.be/events/",
+      "summary": "Pratique de forró ouverte à tous, sauf le premier dimanche du mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2474a475702fdfed40a0.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-forro-du-dimanche-2026-12-20",
+      "recurrence": "weekly:sunday",
+      "hours": "Chaque dimanche dès 19 h",
+      "source": "manuel"
+    },
+    {
       "id": "web-village-de-no-l-li-ge-once-in-a-blue-moon-2026-12-20",
       "title": "Once in a Blue Moon",
       "category": "concert",
@@ -14022,6 +15164,35 @@
       "time_known": true,
       "tickets": "https://pierrot.io/muziekclub-t-ey/marcel-de-groot-zingt-boudewijn-avondconcert",
       "address": "Koutermolenstraat 6 B, 9111 Belsele"
+    },
+    {
+      "title": "Stand-up du dimanche au Joker",
+      "category": "theatre",
+      "venue": "Café The Joker",
+      "address": "Kleine Markt 16, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.215304,
+      "lon": 4.4020845,
+      "start": "2026-12-20T20:00:00",
+      "end": "2026-12-20T23:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://cafethejoker.be/",
+      "page_url": "https://cafethejoker.be/",
+      "summary": "Soirée stand-up avec le comédien Jeroen Leenders au Café The Joker, Kleine Markt 16 à Anvers. La réservation n'est pas obligatoire mais garantit une place plus facilement ; elle se fait par e-mail.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-stand-up-du-dimanche-au-joker-2026-12-20",
+      "recurrence": "weekly:sunday",
+      "hours": "Chaque dimanche dès 20 h",
+      "source": "manuel",
+      "time_known": true
     },
     {
       "id": "fb-25261525730171740",
@@ -14358,6 +15529,82 @@
       "price_door": 16.0
     },
     {
+      "title": "Quiz du lundi au Wild Rover",
+      "category": "geek",
+      "venue": "The Wild Rover",
+      "address": "Rue Joseph II, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.844897,
+      "lon": 4.377167,
+      "start": "2026-12-21T19:00:00",
+      "end": "2026-12-21T22:00:00",
+      "free": false,
+      "price_from": 25.0,
+      "price_note": "25 € par équipe (5 max)",
+      "url": "https://wastedwisdomtrivia.com/",
+      "page_url": "https://wastedwisdomtrivia.com/",
+      "summary": "Grand quiz de pub en anglais, en équipes de 5 maximum. Réserve à l'avance.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-quiz-du-lundi-au-wild-rover-2026-12-21",
+      "recurrence": "weekly:monday",
+      "hours": "Chaque lundi dès 19 h",
+      "source": "manuel"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-sc-ne-ouverte-du-ket-2026-12-21-d4c25aa5",
+      "title": "Scène Ouverte Du Ket",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-21T19:00:00",
+      "end": "2026-12-21T20:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9f94caacf079e6770661.jpg",
+      "page_url": "https://www.comedyket.be/evenement/scene-ouverte-du-ket-85/",
+      "url": "https://www.comedyket.be/evenement/scene-ouverte-du-ket-85/",
+      "summary": "La Scène Ouverte du Ket, c’est la soirée exclusivité ! Que ce soit pour des humoristes confirmés ou émergents, pour une première fois sur scène ou pour peaufiner un texte presque prêt, la scène leur est ouverte pour tout tester. Une line-up différente chaque semaine : aucun mercredi ne se ressemble,",
+      "price_from": 3.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
+      "title": "Open mic comédie au Rock Café",
+      "category": "culture",
+      "venue": "Rock Café Leuven",
+      "address": "Oude Markt 32, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.87777,
+      "lon": 4.698868,
+      "start": "2026-12-21T20:00:00",
+      "end": "2026-12-21T23:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://www.facebook.com/events/3328841723990936/",
+      "page_url": "https://www.facebook.com/events/3328841723990936/",
+      "summary": "Scène ouverte de stand-up (en néerlandais) pour découvrir de nouveaux humoristes, le troisième lundi du mois.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-mic-comedie-au-rock-cafe-2026-12-21",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z1ko3feO_",
       "title": "To Your Eternity",
       "category": "theatre",
@@ -14401,6 +15648,66 @@
       "time_known": true,
       "tickets": "https://decasino.be/concert/warhaus-benefiet-de-warmste-week/",
       "price_max": 35.0
+    },
+    {
+      "title": "Jam blues du lundi au Bizon",
+      "category": "concert",
+      "venue": "Café Bizon",
+      "address": "Rue du Pont de la Carpe 7, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.848492,
+      "lon": 4.347782,
+      "start": "2026-12-21T20:30:00",
+      "end": "2026-12-21T23:30:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.facebook.com/cafebizon/events",
+      "page_url": "https://www.facebook.com/cafebizon/events",
+      "summary": "Jam blues hebdomadaire : on écoute ou on monte jouer avec son instrument.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-jam-blues-du-lundi-au-bizon-2026-12-21",
+      "recurrence": "weekly:monday",
+      "hours": "Chaque lundi dès 20 h 30",
+      "source": "manuel"
+    },
+    {
+      "title": "Concert gratuit du lundi au Trefpunt",
+      "category": "concert",
+      "venue": "Trefpunt Café",
+      "address": "Bij Sint-Jacobs 18, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0560902,
+      "lon": 3.7271468,
+      "start": "2026-12-21T20:30:00",
+      "end": "2026-12-21T23:30:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://trefpuntfestival.be/programma",
+      "page_url": "https://trefpuntfestival.be/programma",
+      "summary": "Un groupe en live au café chaque lundi, une habitude depuis trente ans. Parfois à 21 h.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1204a6d3430bc3435855.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-concert-gratuit-du-lundi-au-trefpunt-2026-12-21",
+      "recurrence": "weekly:monday",
+      "hours": "Chaque lundi dès 20 h 30",
+      "source": "manuel"
     },
     {
       "id": "fbx-1634934844480392",
@@ -14555,6 +15862,32 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Pitch Comedy, le stand-up du mois",
+      "category": "theatre",
+      "venue": "The Pitch",
+      "address": "Moorseelsestraat 113a, 8501 Heule",
+      "city": "Courtrai",
+      "lat": 50.831315,
+      "lon": 3.246343,
+      "start": "2026-12-22T19:00:00",
+      "end": "2026-12-22T22:00:00",
+      "free": false,
+      "price_from": 16.0,
+      "price_note": "16 €",
+      "url": "https://thepitch.be/comedy/",
+      "page_url": "https://thepitch.be/comedy/",
+      "summary": "Une fois par mois, soirée stand-up en néerlandais : portes à 19 h avec food truck, spectacle à 20 h.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-928c7d3d0376c736ed25.png",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-pitch-comedy-le-stand-up-du-mois-2026-12-22",
+      "source": "manuel"
+    },
+    {
       "id": "web-village-de-no-l-li-ge-soir-e-danses-latino-4-2026-12-22",
       "title": "Soirée danses latino #4",
       "category": "party",
@@ -14652,6 +15985,31 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-the-comedy-bunker-side-splitters-2026-12-22-19fe621e",
+      "title": "The Comedy Bunker (side splitters comedy)",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-22T20:00:00",
+      "end": "2026-12-22T21:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ab54d744c2085346e79f.png",
+      "page_url": "https://www.comedyket.be/evenement/the-comedy-bunker-side-splitters-comedy-37/",
+      "url": "https://www.comedyket.be/evenement/the-comedy-bunker-side-splitters-comedy-37/",
+      "summary": "Take cover from the chaos of the world. It’s time to retreat to the Comedy Bunker, your favorite midweek English comedy show in Brussels! Feeling lightheaded from the world’s toxicity? Take cover in the Comedy Bunker! Side Splitters Comedy Club has teamed up with Comedy Ket to bring you the Comedy B",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)",
+      "time_known": true,
+      "end_known": true,
+      "address": "204 rue Haute, 1000 Bruxelles"
     },
     {
       "id": "tm-Z698xZG2Z16vo403uz",
@@ -14897,6 +16255,34 @@
       "hours": "Chaque mercredi dès 19 h"
     },
     {
+      "title": "Soirée jeux de société",
+      "category": "geek",
+      "venue": "The Playground",
+      "address": "Hoofdkerkstraat 7, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.2212431,
+      "lon": 4.4037378,
+      "start": "2026-12-23T19:00:00",
+      "end": "2026-12-23T22:00:00",
+      "free": false,
+      "price_from": 6.0,
+      "price_note": "6 €",
+      "url": "https://www.meetup.com/board-games-the-playground-antwerp/events/",
+      "page_url": "https://www.meetup.com/board-games-the-playground-antwerp/events/",
+      "summary": "Plus de 600 jeux dans un café ludique, on peut venir seul et rejoindre une table.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b7b5d8b934a7495b0714.png",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-soiree-jeux-de-societe-2026-12-23",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 19 h",
+      "source": "manuel"
+    },
+    {
       "id": "wp-le-king-s-comedy-club-bruxelles-la-sc-ne-ouverte-du-king-2026-12-23-3b5fec98",
       "title": "La scène ouverte du Kings",
       "category": "theatre",
@@ -14944,6 +16330,56 @@
       "end_known": true,
       "tickets": "https://events.flextickets.nl/event/bbfn-hasselt",
       "price_max": 22.0
+    },
+    {
+      "title": "Open mic du mercredi à La Scène",
+      "category": "theatre",
+      "venue": "La Scène",
+      "address": "Avenue Dailly 179, 1030 Schaerbeek",
+      "city": "Schaerbeek",
+      "lat": 50.854365,
+      "lon": 4.385097,
+      "start": "2026-12-23T19:30:00",
+      "end": "2026-12-23T20:30:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://lascenecomedyclub.com/",
+      "page_url": "https://lascenecomedyclub.com/",
+      "summary": "L'open mic du mercredi est une soirée où les nouveaux talents montent sur la scène de La Scène, comedy club à Schaerbeek (Bruxelles). La page ne détaille pas la soirée du 23 décembre : la date listée ce jour-là correspond à l'invité Charly Nyobe.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-mic-du-mercredi-a-la-scene-2026-12-23",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 19 h 30",
+      "source": "manuel"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-les-3x20minutes-du-ket-2026-12-23-0e474a2f",
+      "title": "Les 3x20Minutes Du ket",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-23T19:30:00",
+      "end": "2026-12-23T20:45:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-16b6e11383987549e138.jpg",
+      "page_url": "https://www.comedyket.be/evenement/les-3x20minutes-du-ket-39/",
+      "url": "https://www.comedyket.be/evenement/les-3x20minutes-du-ket-39/",
+      "summary": "Tout est dans le titre : 3 humoristes, 20 minutes chacun·e pour vous tuer de rire ! Trois artistes de talent se succèdent sur scène pour te faire découvrir leurs univers, leurs styles et te faire passer un moment inoubliable. C’est le format idéal pour découvrir pleinement les humoristes et leur lai",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
     },
     {
       "id": "fbx-1438241824379368",
@@ -15015,6 +16451,60 @@
       "tickets": "https://www.comedyshows.be/kalender/hans-cools/2026-12-23/"
     },
     {
+      "title": "Open mic comédie du Joker",
+      "category": "theatre",
+      "venue": "Café The Joker",
+      "address": "Kleine Markt 16, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.215304,
+      "lon": 4.4020845,
+      "start": "2026-12-23T20:00:00",
+      "end": "2026-12-23T23:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://cafethejoker.be/",
+      "page_url": "https://cafethejoker.be/",
+      "summary": "Le Café The Joker, à Anvers, organise des soirées « Comedy Open Mic » où des artistes peuvent s'inscrire pour se produire sur scène. La page ne mentionne aucune date le 23 décembre 2026 et ne précise pas de tarif ni d'horaire pour l'open mic.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-mic-comedie-du-joker-2026-12-23",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 20 h",
+      "source": "manuel"
+    },
+    {
+      "title": "Jeux de société chez Spelegels",
+      "category": "geek",
+      "venue": "'t PeeCee Kaffee",
+      "address": "Helderstraat 57, 2600 Berchem",
+      "city": "Anvers",
+      "lat": 51.1953231,
+      "lon": 4.4425515,
+      "start": "2026-12-23T20:00:00",
+      "end": "2026-12-23T23:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "Première fois gratuite, puis 2,50 €",
+      "url": "https://www.spelegels.be/spelavonden/",
+      "page_url": "https://www.spelegels.be/spelavonden/",
+      "summary": "Club de jeux décontracté, les 2e et 4e mercredis du mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-758b17615ca5239c434b.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-jeux-de-societe-chez-spelegels-2026-12-23",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z1kx_OEbb",
       "title": "Klassiek Aan De Schelde | Kerstgala",
       "category": "concert",
@@ -15037,6 +16527,35 @@
       "time_known": true
     },
     {
+      "title": "Forró du mercredi",
+      "category": "party",
+      "venue": "Conexão (Salle Dublin)",
+      "address": "Rue de Dublin 13, 1050 Ixelles",
+      "city": "Ixelles",
+      "lat": 50.836926,
+      "lon": 4.367048,
+      "start": "2026-12-23T20:15:00",
+      "end": "2026-12-23T22:30:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "participation libre 3 à 4 €",
+      "url": "https://conexao.be/events/",
+      "page_url": "https://conexao.be/events/",
+      "summary": "Soirée de danse brésilienne, sans partenaire ni inscription.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2474a475702fdfed40a0.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-forro-du-mercredi-2026-12-23",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 20 h 15",
+      "source": "manuel"
+    },
+    {
       "id": "fbx-3091852291152314",
       "title": "LIVE in de taproom // I drove a tank",
       "category": "concert",
@@ -15055,6 +16574,66 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "Concert blues du mercredi au Bizon",
+      "category": "concert",
+      "venue": "Café Bizon",
+      "address": "Rue du Pont de la Carpe 7, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.848492,
+      "lon": 4.347782,
+      "start": "2026-12-23T20:30:00",
+      "end": "2026-12-23T23:30:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.facebook.com/cafebizon/events",
+      "page_url": "https://www.facebook.com/cafebizon/events",
+      "summary": "Petit concert blues acoustique en plein centre, sans droit d'entrée.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-concert-blues-du-mercredi-au-bizon-2026-12-23",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 20 h 30",
+      "source": "manuel"
+    },
+    {
+      "title": "Concerts gratuits du mercredi",
+      "category": "concert",
+      "venue": "Café Cabron",
+      "address": "Kaasrui 1, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.2211964,
+      "lon": 4.4016751,
+      "start": "2026-12-23T21:00:00",
+      "end": "2026-12-24T00:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.cafecabron.be/",
+      "page_url": "https://www.cafecabron.be/",
+      "summary": "Groupes et DJ en live chaque mercredi dans ce café-concert près de la Grand-Place. L'heure varie entre 21 h et 22 h selon l'affiche.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-concerts-gratuits-du-mercredi-2026-12-23",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 21 h",
+      "source": "manuel"
     },
     {
       "id": "wp-le-king-s-comedy-club-bruxelles-m-lanie-akkari-pers-phon-2026-12-23-a06d18f8",
@@ -15532,6 +17111,59 @@
       "source": "Madame Moustache (Bruxelles)",
       "end_known": true,
       "time_known": true
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-la-nocturne-2026-12-25-d9d4e53f",
+      "title": "La Nocturne",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-25T22:15:00",
+      "end": "2026-12-25T23:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8efb9b98f3e9cf417017.jpg",
+      "page_url": "https://www.comedyket.be/evenement/la-nocturne-30/",
+      "url": "https://www.comedyket.be/evenement/la-nocturne-30/",
+      "summary": "La Nocturne, c’est le dernier plateau de la journée au Comedy Ket et le moment où les artistes prennent possession de la scène. Pendant une heure, ils te font voyager entre vannes, anecdotes, textes rodés ou tests en direct, sans aucune censure. La seule règle ? Être drôle. Viens, installe-toi, lais",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
+      "title": "Vendredi au Mirano",
+      "category": "party",
+      "venue": "Mirano",
+      "address": "Chaussée de Louvain 38, 1210 Saint-Josse-ten-Noode",
+      "city": "Saint-Josse-ten-Noode",
+      "lat": 50.849369,
+      "lon": 4.371386,
+      "start": "2026-12-25T23:00:00",
+      "end": "2026-12-26T02:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://miranobrussels.com/",
+      "page_url": "https://miranobrussels.com/",
+      "summary": "Club à programmation urbaine dans un ancien cinéma.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Voormalige_cinema_Mirano_2.jpg/1280px-Voormalige_cinema_Mirano_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-vendredi-au-mirano-2026-12-25",
+      "recurrence": "weekly:friday",
+      "hours": "Chaque vendredi dès 23 h",
+      "source": "manuel",
+      "image_credit": "Mirano Brussels · Rroemers / Wikimedia Commons, CC BY-SA 3.0",
+      "image_lieu": true
     },
     {
       "id": "fbx-2248470652380683",
@@ -16402,6 +18034,67 @@
       "image_lieu": true
     },
     {
+      "title": "Samedi au Mirano",
+      "category": "party",
+      "venue": "Mirano",
+      "address": "Chaussée de Louvain 38, 1210 Saint-Josse-ten-Noode",
+      "city": "Saint-Josse-ten-Noode",
+      "lat": 50.849369,
+      "lon": 4.371386,
+      "start": "2026-12-26T23:00:00",
+      "end": "2026-12-27T02:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://miranobrussels.com/",
+      "page_url": "https://miranobrussels.com/",
+      "summary": "AFROBASE, soirée au club Mirano à Bruxelles le samedi 26 décembre 2026. Le Mirano, ancien cinéma devenu boîte de nuit, propose une programmation axée sur la musique urbaine.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Voormalige_cinema_Mirano_2.jpg/1280px-Voormalige_cinema_Mirano_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-samedi-au-mirano-2026-12-26",
+      "recurrence": "weekly:saturday",
+      "hours": "Chaque samedi dès 23 h",
+      "source": "manuel",
+      "time_known": true,
+      "image_credit": "Mirano Brussels · Rroemers / Wikimedia Commons, CC BY-SA 3.0",
+      "image_lieu": true
+    },
+    {
+      "title": "Club CC, le samedi au Café Café",
+      "category": "party",
+      "venue": "Café Café",
+      "address": "Meldertstraat 40, 3500 Hasselt",
+      "city": "Hasselt",
+      "lat": 50.931156,
+      "lon": 5.342403,
+      "start": "2026-12-26T23:00:00",
+      "end": "2026-12-27T02:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://www.facebook.com/cafecafehasselt/events",
+      "page_url": "https://www.facebook.com/cafecafehasselt/events",
+      "summary": "Nuit club chaque samedi, avec les DJ de la maison et des invités.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-club-cc-le-samedi-au-cafe-cafe-2026-12-26",
+      "recurrence": "weekly:saturday",
+      "hours": "Chaque samedi dès 23 h",
+      "source": "manuel"
+    },
+    {
       "id": "fbx-2007764283484027",
       "title": "Bastogne - Wiltz - Bastogne 100K",
       "category": "sport",
@@ -16642,6 +18335,31 @@
       "time_known": true
     },
     {
+      "id": "web-th-tre-de-li-ge-mouton-noir-2026-12-27",
+      "title": "MOUTON NOIR",
+      "category": "family",
+      "venue": "Théâtre de Liège",
+      "city": "Liège",
+      "lat": 50.6407142,
+      "lon": 5.5748139,
+      "start": "2026-12-27T18:00:00",
+      "end": "2026-12-28T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-4980c7bdd6a979943ec5.jpg",
+      "page_url": "https://theatredeliege.be/evenement/mouton-noir-2/",
+      "url": "https://shop.utick.net/?pos=THEATREDELIEGE&module=ACTIVITYSERIEDETAILS&s=0A03DB21-B5BA-8E37-9FB8-5E3C10B8E873",
+      "summary": "Paul Molina présente Mouton noir, spectacle de football freestyle mêlant jonglage, danse et acrobaties avec un seul ballon. Il y raconte l'histoire d'un jeune homme qui choisit une carrière de sportif et d'artiste plutôt que la réussite sociale conformiste.",
+      "price_from": 8.0,
+      "free": false,
+      "audience": [
+        "family"
+      ],
+      "tags": [],
+      "source": "Théâtre de Liège",
+      "price_max": 10.0,
+      "time_known": true,
+      "tickets": "https://shop.utick.net/?pos=THEATREDELIEGE&module=ACTIVITYSERIEDETAILS&s=0A03DB21-B5BA-8E37-9FB8-5E3C10B8E873"
+    },
+    {
       "id": "local-betch-betch-brunch-668",
       "title": "Betch'Brunch",
       "category": "food",
@@ -16774,6 +18492,33 @@
       "price_max": 20.0,
       "price_presale": 18.0,
       "price_door": 20.0
+    },
+    {
+      "title": "Session irlandaise",
+      "category": "concert",
+      "venue": "Den Hopsack",
+      "address": "Grote Pieter Potstraat 24, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.2203079,
+      "lon": 4.3970066,
+      "start": "2026-12-27T15:00:00",
+      "end": "2026-12-27T18:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://www.denhopsack.be/content/traditionele-ierse-sessie-105",
+      "page_url": "https://www.denhopsack.be/content/traditionele-ierse-sessie-105",
+      "summary": "Session mensuelle de musique irlandaise et celtique dans un café du vieux centre.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-session-irlandaise-2026-12-27",
+      "source": "manuel"
     },
     {
       "id": "tm-Z698xZG2Z1kvOZtFU",
@@ -17087,6 +18832,35 @@
       "id": "rdv-milonga-du-dimanche-a-la-mi-lune-2026-12-27",
       "recurrence": "weekly:sunday",
       "hours": "Chaque dimanche dès 19 h"
+    },
+    {
+      "title": "Forró du dimanche",
+      "category": "party",
+      "venue": "Conexão (Salle Dublin)",
+      "address": "Rue de Dublin 13, 1050 Ixelles",
+      "city": "Ixelles",
+      "lat": 50.836926,
+      "lon": 4.367048,
+      "start": "2026-12-27T19:00:00",
+      "end": "2026-12-27T22:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "participation libre 3 à 4 €",
+      "url": "https://conexao.be/events/",
+      "page_url": "https://conexao.be/events/",
+      "summary": "Pratique de forró ouverte à tous, sauf le premier dimanche du mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2474a475702fdfed40a0.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-forro-du-dimanche-2026-12-27",
+      "recurrence": "weekly:sunday",
+      "hours": "Chaque dimanche dès 19 h",
+      "source": "manuel"
     },
     {
       "id": "wp-le-king-s-comedy-club-bruxelles-fabio-allibrio-nouvelles-2026-12-27-55841bd0",
@@ -17424,6 +19198,36 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Jam blues du lundi au Bizon",
+      "category": "concert",
+      "venue": "Café Bizon",
+      "address": "Rue du Pont de la Carpe 7, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.848492,
+      "lon": 4.347782,
+      "start": "2026-12-28T20:30:00",
+      "end": "2026-12-28T23:30:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.facebook.com/cafebizon/events",
+      "page_url": "https://www.facebook.com/cafebizon/events",
+      "summary": "Jam blues hebdomadaire : on écoute ou on monte jouer avec son instrument.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-jam-blues-du-lundi-au-bizon-2026-12-28",
+      "recurrence": "weekly:monday",
+      "hours": "Chaque lundi dès 20 h 30",
+      "source": "manuel"
+    },
+    {
       "id": "fb-722955540314371",
       "title": "Digital Nomad Meetup Liège (Registration is mandatory)",
       "category": "talks",
@@ -17614,6 +19418,31 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-the-comedy-bunker-side-splitters-2026-12-29-b093a1d4",
+      "title": "The Comedy Bunker (side splitters comedy)",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-29T20:00:00",
+      "end": "2026-12-29T21:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ab54d744c2085346e79f.png",
+      "page_url": "https://www.comedyket.be/evenement/the-comedy-bunker-side-splitters-comedy-38/",
+      "url": "https://www.comedyket.be/evenement/the-comedy-bunker-side-splitters-comedy-38/",
+      "summary": "Take cover from the chaos of the world. It’s time to retreat to the Comedy Bunker, your favorite midweek English comedy show in Brussels! Feeling lightheaded from the world’s toxicity? Take cover in the Comedy Bunker! Side Splitters Comedy Club has teamed up with Comedy Ket to bring you the Comedy B",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)",
+      "time_known": true,
+      "end_known": true,
+      "address": "204 rue Haute, 1000 Bruxelles"
     },
     {
       "id": "tm-Z698xZG2Z1kuwO-P6",
@@ -17830,6 +19659,34 @@
       "hours": "Chaque mercredi dès 19 h"
     },
     {
+      "title": "Soirée jeux de société",
+      "category": "geek",
+      "venue": "The Playground",
+      "address": "Hoofdkerkstraat 7, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.2212431,
+      "lon": 4.4037378,
+      "start": "2026-12-30T19:00:00",
+      "end": "2026-12-30T22:00:00",
+      "free": false,
+      "price_from": 6.0,
+      "price_note": "6 €",
+      "url": "https://www.meetup.com/board-games-the-playground-antwerp/events/",
+      "page_url": "https://www.meetup.com/board-games-the-playground-antwerp/events/",
+      "summary": "Plus de 600 jeux dans un café ludique, on peut venir seul et rejoindre une table.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b7b5d8b934a7495b0714.png",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-soiree-jeux-de-societe-2026-12-30",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 19 h",
+      "source": "manuel"
+    },
+    {
       "id": "wp-le-king-s-comedy-club-bruxelles-la-sc-ne-ouverte-du-king-2026-12-30-6ac9a924",
       "title": "La scène ouverte du Kings",
       "category": "theatre",
@@ -17855,6 +19712,84 @@
       "price_max": 8.0
     },
     {
+      "title": "Open mic du mercredi à La Scène",
+      "category": "theatre",
+      "venue": "La Scène",
+      "address": "Avenue Dailly 179, 1030 Schaerbeek",
+      "city": "Schaerbeek",
+      "lat": 50.854365,
+      "lon": 4.385097,
+      "start": "2026-12-30T19:30:00",
+      "end": "2026-12-30T20:30:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://lascenecomedyclub.com/",
+      "page_url": "https://lascenecomedyclub.com/",
+      "summary": "Chaque mercredi, La Scène accueille un open mic où se produisent les nouveaux talents. Pour monter sur scène, il faut s'inscrire en écrivant à la salle sur Instagram (@lascenecomedyclub).",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-mic-du-mercredi-a-la-scene-2026-12-30",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 19 h 30",
+      "source": "manuel"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-les-3x20minutes-du-ket-2026-12-30-e5d87b8b",
+      "title": "Les 3x20Minutes Du ket",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-30T19:30:00",
+      "end": "2026-12-30T20:45:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-16b6e11383987549e138.jpg",
+      "page_url": "https://www.comedyket.be/evenement/les-3x20minutes-du-ket-40/",
+      "url": "https://www.comedyket.be/evenement/les-3x20minutes-du-ket-40/",
+      "summary": "Tout est dans le titre : 3 humoristes, 20 minutes chacun·e pour vous tuer de rire ! Trois artistes de talent se succèdent sur scène pour te faire découvrir leurs univers, leurs styles et te faire passer un moment inoubliable. C’est le format idéal pour découvrir pleinement les humoristes et leur lai",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
+    },
+    {
+      "title": "Open mic comédie du Joker",
+      "category": "theatre",
+      "venue": "Café The Joker",
+      "address": "Kleine Markt 16, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.215304,
+      "lon": 4.4020845,
+      "start": "2026-12-30T20:00:00",
+      "end": "2026-12-30T23:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://cafethejoker.be/",
+      "page_url": "https://cafethejoker.be/",
+      "summary": "Soirée open mic de stand-up (en néerlandais) dans un café-comédie du centre.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-mic-comedie-du-joker-2026-12-30",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 20 h",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z16eZIZZvw",
       "title": "Helmut Lotti Goes Classic",
       "category": "concert",
@@ -17875,6 +19810,117 @@
       "tickets": "https://www.ticketmaster.be/event/helmut-lotti-goes-classic-tickets/2028000072",
       "address": "Trichterheideweg, 3500 Hasselt",
       "time_known": true
+    },
+    {
+      "title": "Forró du mercredi",
+      "category": "party",
+      "venue": "Conexão (Salle Dublin)",
+      "address": "Rue de Dublin 13, 1050 Ixelles",
+      "city": "Ixelles",
+      "lat": 50.836926,
+      "lon": 4.367048,
+      "start": "2026-12-30T20:15:00",
+      "end": "2026-12-30T22:30:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "participation libre 3 à 4 €",
+      "url": "https://conexao.be/events/",
+      "page_url": "https://conexao.be/events/",
+      "summary": "Soirée de danse brésilienne, sans partenaire ni inscription.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2474a475702fdfed40a0.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-forro-du-mercredi-2026-12-30",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 20 h 15",
+      "source": "manuel"
+    },
+    {
+      "title": "Concert blues du mercredi au Bizon",
+      "category": "concert",
+      "venue": "Café Bizon",
+      "address": "Rue du Pont de la Carpe 7, 1000 Bruxelles",
+      "city": "Bruxelles",
+      "lat": 50.848492,
+      "lon": 4.347782,
+      "start": "2026-12-30T20:30:00",
+      "end": "2026-12-30T23:30:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.facebook.com/cafebizon/events",
+      "page_url": "https://www.facebook.com/cafebizon/events",
+      "summary": "Petit concert blues acoustique en plein centre, sans droit d'entrée.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-concert-blues-du-mercredi-au-bizon-2026-12-30",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 20 h 30",
+      "source": "manuel"
+    },
+    {
+      "title": "Concerts gratuits du mercredi",
+      "category": "concert",
+      "venue": "Café Cabron",
+      "address": "Kaasrui 1, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.2211964,
+      "lon": 4.4016751,
+      "start": "2026-12-30T21:00:00",
+      "end": "2026-12-31T00:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.cafecabron.be/",
+      "page_url": "https://www.cafecabron.be/",
+      "summary": "Groupes et DJ en live chaque mercredi dans ce café-concert près de la Grand-Place. L'heure varie entre 21 h et 22 h selon l'affiche.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-concerts-gratuits-du-mercredi-2026-12-30",
+      "recurrence": "weekly:wednesday",
+      "hours": "Chaque mercredi dès 21 h",
+      "source": "manuel"
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-humour-noir-le-plateau-stand-up--2026-12-30-111a7beb",
+      "title": "Humour Noir, Le Plateau Stand-Up Non Censuré",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-30T21:00:00",
+      "end": "2026-12-30T22:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0cbe3de9dc7fdd12989f.jpg",
+      "page_url": "https://www.comedyket.be/evenement/humour-noir-le-plateau-stand-up-non-censure-19/",
+      "url": "https://www.comedyket.be/evenement/humour-noir-le-plateau-stand-up-non-censure-19/",
+      "summary": "Âme sensible s’abstenir, le Comedy Ket a rassemblé les meilleurs humoristes qui pratiquent l’humour noir. Pour cette soirée, tout sera permis…alors si tu es adeptes d’un humour grinçant où les interdits sont permis, cette soirée est faite pour toi",
+      "price_from": 10.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)"
     },
     {
       "id": "wp-le-king-s-comedy-club-bruxelles-sacha-ferra-en-rodage-2026-12-30-de8a350f",
@@ -17966,6 +20012,30 @@
       "price_max": 18.0,
       "time_known": true,
       "tickets": "https://feverup.com/m/563650"
+    },
+    {
+      "id": "web-th-tre-de-li-ge-r-veillon-du-nouvel-an-2026-2026-12-31",
+      "title": "Réveillon du Nouvel An 2026",
+      "category": "theatre",
+      "venue": "Théâtre de Liège",
+      "city": "Liège",
+      "lat": 50.6407142,
+      "lon": 5.5748139,
+      "start": "2026-12-31T19:00:00",
+      "end": "2026-12-31T20:05:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-69e32aeb7c6f5671ed8a.jpg",
+      "page_url": "https://theatredeliege.be/evenement/celebrez-le-nouvel-an-avec-nous-2/",
+      "url": "https://shop.utick.net/?pos=THEATREDELIEGE&module=ACTIVITYSERIEDETAILS&s=2DDF9497-CF8C-87B5-6F13-51F297470649",
+      "summary": "Réveillon au Théâtre de Liège : spectacle All Ears de Cloud Gate Dance Theatre of Taiwan, avec accueil au champagne, et en option un dîner au BACI. Le Café des Arts prolonge la fête avec la Dancing Queer jusqu'à 5 h.",
+      "price_from": 35.0,
+      "free": false,
+      "audience": [],
+      "tags": [],
+      "source": "Théâtre de Liège",
+      "end_known": true,
+      "price_max": 55.0,
+      "time_known": true,
+      "tickets": "https://shop.utick.net/?pos=THEATREDELIEGE&module=ACTIVITYSERIEDETAILS&s=2DDF9497-CF8C-87B5-6F13-51F297470649"
     },
     {
       "id": "web-fuse-bruxelles-fuse-presents-nye-w-len-faki-steffi-2026-12-31",
@@ -18129,6 +20199,32 @@
       "tags": [],
       "source": "Facebook (extension)",
       "time_known": true
+    },
+    {
+      "id": "wp-le-comedy-ket-bruxelles-plateau-de-fin-d-ann-e-2026-12-31-ffcf1cef",
+      "title": "Plateau de fin d’année",
+      "category": "theatre",
+      "venue": "Comedy Ket – rue Haute",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2026-12-31T18:00:00",
+      "end": "2026-12-31T19:15:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b79dd7f45e57c1e7f3cf.png",
+      "page_url": "https://www.comedyket.be/evenement/plateau-de-fin-dannee/",
+      "url": "https://www.comedyket.be/evenement/plateau-de-fin-dannee/",
+      "summary": "",
+      "price_from": 12.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Rue Haute"
+      ],
+      "source": "Le Comedy Ket (Bruxelles)",
+      "price_max": 12.0,
+      "time_known": true,
+      "end_known": true,
+      "address": "204 rue Haute, 1000 Bruxelles"
     },
     {
       "id": "fbx-1500368871936958",
@@ -19181,6 +21277,33 @@
       "time_known": true
     },
     {
+      "title": "Salon de tango",
+      "category": "party",
+      "venue": "Danshuis De Ingang",
+      "address": "Hurstweg 8, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0739386,
+      "lon": 3.7232236,
+      "start": "2027-01-02T20:30:00",
+      "end": "2027-01-03T00:15:00",
+      "free": false,
+      "price_from": 7.0,
+      "price_note": "7 €",
+      "url": "https://www.facebook.com/events/1744189920123550/",
+      "page_url": "https://www.facebook.com/events/1744189920123550/",
+      "summary": "Bal tango le premier samedi du mois, classique et néo-tango, un professeur est présent.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-salon-de-tango-2027-01-02",
+      "source": "manuel"
+    },
+    {
       "id": "web-village-de-no-l-li-ge-soir-e-de-cl-ture-la-bande-lolo-2027-01-02",
       "title": "Soirée de clôture – La bande à Lolo",
       "category": "party",
@@ -19311,6 +21434,35 @@
       "hours": "Chaque samedi dès 23 h",
       "image_credit": "Billie Jean · Marc Bonhomme · Google Maps",
       "image_lieu": true
+    },
+    {
+      "title": "Club CC, le samedi au Café Café",
+      "category": "party",
+      "venue": "Café Café",
+      "address": "Meldertstraat 40, 3500 Hasselt",
+      "city": "Hasselt",
+      "lat": 50.931156,
+      "lon": 5.342403,
+      "start": "2027-01-02T23:00:00",
+      "end": "2027-01-03T02:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://www.facebook.com/cafecafehasselt/events",
+      "page_url": "https://www.facebook.com/cafecafehasselt/events",
+      "summary": "Nuit club chaque samedi, avec les DJ de la maison et des invités.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-club-cc-le-samedi-au-cafe-cafe-2027-01-02",
+      "recurrence": "weekly:saturday",
+      "hours": "Chaque samedi dès 23 h",
+      "source": "manuel"
     },
     {
       "id": "local-batte-dimanche-2027-01-03",
@@ -19445,6 +21597,33 @@
       "end_known": true,
       "tickets": "https://charlatan.stager.co/shop/default/events/111713797",
       "address": "Vlasmarkt 6, 9000 Ghent"
+    },
+    {
+      "title": "Brunch stand-up du dimanche Chez Guillaume",
+      "category": "culture",
+      "venue": "Chez Guillaume",
+      "address": "Place Saint-Aubain 4, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.464099,
+      "lon": 4.860523,
+      "start": "2027-01-03T15:00:00",
+      "end": "2027-01-03T18:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://chezguillaume.be/events/",
+      "page_url": "https://chezguillaume.be/events/",
+      "summary": "Spectacle de stand-up en après-midi avec cinq humoristes, le dimanche 3 janvier 2027 à 15:00 chez Guillaume. Un buffet brunch est proposé en option, et la table se réserve séparément.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-27031d4efa17df95115b.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-brunch-stand-up-du-dimanche-chez-guillaume-2027-01-03",
+      "source": "manuel",
+      "time_known": true
     },
     {
       "id": "tm-Z698xZG2Z1kjI4Pr_",
@@ -19589,6 +21768,34 @@
       "hours": "Chaque dimanche dès 19 h"
     },
     {
+      "title": "Stand-up du dimanche au Joker",
+      "category": "theatre",
+      "venue": "Café The Joker",
+      "address": "Kleine Markt 16, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.215304,
+      "lon": 4.4020845,
+      "start": "2027-01-03T20:00:00",
+      "end": "2027-01-03T23:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://cafethejoker.be/",
+      "page_url": "https://cafethejoker.be/",
+      "summary": "Un humoriste (en néerlandais) joue le dimanche soir au café The Joker.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-stand-up-du-dimanche-au-joker-2027-01-03",
+      "recurrence": "weekly:sunday",
+      "hours": "Chaque dimanche dès 20 h",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z16vZJ0Kp3",
       "title": "A Night In Clara's Dreams: A Nutcracker Gala",
       "category": "theatre",
@@ -19724,6 +21931,32 @@
       "address": "Rue du Rivage 76, 5300 Andenne"
     },
     {
+      "title": "Alors on danse ? au Delta",
+      "category": "culture",
+      "venue": "Le Delta",
+      "address": "Avenue Fernand Golenvaux 18, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.462418,
+      "lon": 4.868483,
+      "start": "2027-01-05T18:45:00",
+      "end": "2027-01-05T20:15:00",
+      "free": false,
+      "price_from": 12.0,
+      "price_note": "12 € (6 € tarif réduit)",
+      "url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "page_url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "summary": "Atelier de danse sans niveau requis, un style différent à chaque séance, dès 16 ans.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fa75f0a3a695c8bab864.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-alors-on-danse-au-delta-2027-01-05",
+      "source": "manuel"
+    },
+    {
       "id": "web-le-forum-li-ge-guihome-vous-detend-2027-01-05",
       "title": "GUIHOME VOUS DETEND",
       "category": "theatre",
@@ -19805,9 +22038,7 @@
       "price_from": 12.0,
       "free": false,
       "audience": [],
-      "tags": [
-        "découverte"
-      ],
+      "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "price_max": 12.0,
       "time_known": true
@@ -19879,6 +22110,33 @@
       "source": "Het Depot (Louvain)"
     },
     {
+      "title": "Soirée 5 humoristes Chez Guillaume",
+      "category": "culture",
+      "venue": "Chez Guillaume",
+      "address": "Place Saint-Aubain 4, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.464099,
+      "lon": 4.860523,
+      "start": "2027-01-06T18:00:00",
+      "end": "2027-01-06T21:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://chezguillaume.be/events/",
+      "page_url": "https://chezguillaume.be/events/",
+      "summary": "Soirée repas-spectacle avec cinq humoristes à voir sur scène, le mercredi 6 janvier à 18:00. La table est automatiquement réservée avec votre spectacle.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-27031d4efa17df95115b.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-soiree-5-humoristes-chez-guillaume-2027-01-06",
+      "source": "manuel",
+      "time_known": true
+    },
+    {
       "id": "local-betch-soiree-jeux-de-societe-672",
       "title": "Soirée jeux de société",
       "category": "geek",
@@ -19942,6 +22200,32 @@
       "time_known": true,
       "end_known": true,
       "tickets": "https://www.comedyshows.be/kalender/hans-cools/2027-01-06/"
+    },
+    {
+      "title": "Open Dansvloer au STUKcafé",
+      "category": "culture",
+      "venue": "STUKcafé",
+      "address": "Naamsestraat 96, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.873916,
+      "lon": 4.699123,
+      "start": "2027-01-06T20:00:00",
+      "end": "2027-01-06T21:00:00",
+      "free": false,
+      "price_from": 10.0,
+      "price_note": "10 € sur place",
+      "url": "https://www.stuk.be/nl/programma/open-dansvloer-26-27",
+      "page_url": "https://www.stuk.be/nl/programma/open-dansvloer-26-27",
+      "summary": "Une heure de danse libre, sans pas ni chorégraphie.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-dcc5601afeca2f22f6c9.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-dansvloer-au-stukcafe-2027-01-06",
+      "source": "manuel"
     },
     {
       "id": "wp-cohop-etterbeek-la-mousse-l-oreille-blind-test-musical-2027-01-06-bd737735",
@@ -20101,6 +22385,35 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Slam de poésie à l'Eden",
+      "category": "culture",
+      "venue": "Eden Charleroi",
+      "address": "Boulevard Jacques Bertrand 1, 6000 Charleroi",
+      "city": "Charleroi",
+      "lat": 50.410877,
+      "lon": 4.441135,
+      "start": "2027-01-07T19:30:00",
+      "end": "2027-01-07T22:30:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Gratuit",
+      "url": "https://eden-charleroi.be/evenements/slam-de-poesie-5/",
+      "page_url": "https://eden-charleroi.be/evenements/slam-de-poesie-5/",
+      "summary": "Scène slam ouverte à toutes et tous : un texte à soi, trois minutes au micro, et le public sert de jury. Atelier d'écriture avant la scène.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Charleroi_-_Eden_-_2024-08-08_-_01.jpg/1280px-Charleroi_-_Eden_-_2024-08-08_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-slam-de-poesie-a-l-eden-2027-01-07",
+      "source": "manuel",
+      "image_credit": "Eden · Jmh2o / Wikimedia Commons, CC BY-SA 4.0",
+      "image_lieu": true
+    },
+    {
       "id": "fbx-3220545058148448",
       "title": "Thierry Lhermitte - La Rencontre",
       "category": "talks",
@@ -20202,6 +22515,33 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "Hal 5 chante",
+      "category": "concert",
+      "venue": "Hal 5",
+      "address": "Diestsesteenweg 104, 3010 Kessel-Lo",
+      "city": "Louvain",
+      "lat": 50.883747,
+      "lon": 4.720542,
+      "start": "2027-01-07T20:00:00",
+      "end": "2027-01-07T21:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": "contribution libre",
+      "url": "https://www.hal5.be/activiteiten",
+      "page_url": "https://www.hal5.be/activiteiten",
+      "summary": "Moment de chant collectif pendant le bar de quartier, le premier jeudi du mois.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-hal-5-chante-2027-01-07",
+      "source": "manuel"
     },
     {
       "id": "web-le-forum-li-ge-fabrice-eboue-solitudes-2027-01-07",
@@ -21041,9 +23381,7 @@
       "price_from": 12.0,
       "free": false,
       "audience": [],
-      "tags": [
-        "découverte"
-      ],
+      "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "price_max": 12.0,
       "time_known": true
@@ -21736,6 +24074,33 @@
       "address": "Bordeauxstraat 7A Bus 0.1, 2000 Antwerp"
     },
     {
+      "title": "Brunch stand-up du dimanche Chez Guillaume",
+      "category": "culture",
+      "venue": "Chez Guillaume",
+      "address": "Place Saint-Aubain 4, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.464099,
+      "lon": 4.860523,
+      "start": "2027-01-10T15:00:00",
+      "end": "2027-01-10T18:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://chezguillaume.be/events/",
+      "page_url": "https://chezguillaume.be/events/",
+      "summary": "Un brunch suivi d'un spectacle de stand-up avec cinq humoristes, le dimanche en après-midi. Le buffet brunch est optionnel et la table se réserve séparément.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-27031d4efa17df95115b.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-brunch-stand-up-du-dimanche-chez-guillaume-2027-01-10",
+      "source": "manuel",
+      "time_known": true
+    },
+    {
       "id": "fbx-2360974854721819",
       "title": "🍽️ Les garçons et Guillaume, à table ! 𝗱𝗲 𝗚𝘂𝗶𝗹𝗹𝗮𝘂𝗺𝗲 𝗚𝗮𝗹𝗶𝗲𝗻𝗻𝗲",
       "category": "culture",
@@ -22222,6 +24587,59 @@
       "tickets": "https://www.billetweb.fr/soirees-jeux-de-societe-board-games-evenings&amp;session=12937153"
     },
     {
+      "title": "Alors on danse ? au Delta",
+      "category": "culture",
+      "venue": "Le Delta",
+      "address": "Avenue Fernand Golenvaux 18, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.462418,
+      "lon": 4.868483,
+      "start": "2027-01-12T18:45:00",
+      "end": "2027-01-12T20:15:00",
+      "free": false,
+      "price_from": 12.0,
+      "price_note": "12 € (6 € tarif réduit)",
+      "url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "page_url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "summary": "Atelier de danse sans niveau requis, un style différent à chaque séance, dès 16 ans.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fa75f0a3a695c8bab864.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-alors-on-danse-au-delta-2027-01-12",
+      "source": "manuel"
+    },
+    {
+      "title": "TaalCafé Mundial",
+      "category": "culture",
+      "venue": "TaalCafé Mundial",
+      "address": "Blaisantvest 37, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0656839,
+      "lon": 3.7204931,
+      "start": "2027-01-12T20:00:00",
+      "end": "2027-01-12T22:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.taalcafemundial.gent/",
+      "page_url": "https://www.taalcafemundial.gent/",
+      "summary": "Tables de conversation par langue, deux fois par mois (mardi ou jeudi). Inscription à l'avance, portes à 19 h 30.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-taalcafe-mundial-2027-01-12",
+      "source": "manuel"
+    },
+    {
       "id": "web-les-grignoux-cin-ma-li-ge-fini-de-rire-l-humour-politique-au-garde-vous-2027-01-",
       "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
       "category": "talks",
@@ -22261,6 +24679,33 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "Soirée 5 humoristes Chez Guillaume",
+      "category": "culture",
+      "venue": "Chez Guillaume",
+      "address": "Place Saint-Aubain 4, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.464099,
+      "lon": 4.860523,
+      "start": "2027-01-13T18:00:00",
+      "end": "2027-01-13T21:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://chezguillaume.be/events/",
+      "page_url": "https://chezguillaume.be/events/",
+      "summary": "Soirée repas-spectacle avec cinq humoristes qui se succèdent sur scène. La table est réservée automatiquement avec le spectacle.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-27031d4efa17df95115b.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-soiree-5-humoristes-chez-guillaume-2027-01-13",
+      "source": "manuel",
+      "time_known": true
     },
     {
       "id": "tm-Z698xZG2Z1kJpqA1f",
@@ -22355,6 +24800,58 @@
       ],
       "source": "manuel",
       "id": "rdv-oufti-comedy-au-5-bar-2027-01-13"
+    },
+    {
+      "title": "Jeux de société chez Spelegels",
+      "category": "geek",
+      "venue": "'t PeeCee Kaffee",
+      "address": "Helderstraat 57, 2600 Berchem",
+      "city": "Anvers",
+      "lat": 51.1953231,
+      "lon": 4.4425515,
+      "start": "2027-01-13T20:00:00",
+      "end": "2027-01-13T23:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "Première fois gratuite, puis 2,50 €",
+      "url": "https://www.spelegels.be/spelavonden/",
+      "page_url": "https://www.spelegels.be/spelavonden/",
+      "summary": "Club de jeux décontracté, les 2e et 4e mercredis du mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-758b17615ca5239c434b.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-jeux-de-societe-chez-spelegels-2027-01-13",
+      "source": "manuel"
+    },
+    {
+      "title": "Danse libre à Hal 5",
+      "category": "culture",
+      "venue": "Hal 5",
+      "address": "Diestsesteenweg 104, 3010 Kessel-Lo",
+      "city": "Louvain",
+      "lat": 50.883747,
+      "lon": 4.720542,
+      "start": "2027-01-13T20:00:00",
+      "end": "2027-01-13T21:00:00",
+      "free": false,
+      "price_from": 10.0,
+      "price_note": "10 € sur place (2 € avec UiTPAS tarif réduit)",
+      "url": "https://www.hal5.be/activiteiten",
+      "page_url": "https://www.hal5.be/activiteiten",
+      "summary": "Échauffement guidé puis danse libre, le 1er mercredi et le 4e jeudi du mois.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-danse-libre-a-hal-5-2027-01-13",
+      "source": "manuel"
     },
     {
       "id": "tm-Z698xZG2Z1kx8jwxe",
@@ -23303,6 +25800,34 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "Soirée salsa gratuite",
+      "category": "party",
+      "venue": "Danshuis De Ingang",
+      "address": "Hurstweg 8, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0739386,
+      "lon": 3.7232236,
+      "start": "2027-01-15T21:15:00",
+      "end": "2027-01-16T01:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.facebook.com/events/1411325700955122/",
+      "page_url": "https://www.facebook.com/events/1411325700955122/",
+      "summary": "Soirée pour pratiquer la salsa, le troisième vendredi du mois. Apporter des chaussures propres réservées à la piste.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-soiree-salsa-gratuite-2027-01-15",
+      "source": "manuel"
     },
     {
       "title": "Friday4You chez Dance4You",
@@ -24284,6 +26809,31 @@
       "time_known": true
     },
     {
+      "id": "wp-t-uilekot-herzele-bluesy-jams-muzikaal-vrij-podium-2027-01-17-1ee87af6",
+      "title": "Bluesy Jams ~ muzikaal vrij podium",
+      "category": "concert",
+      "venue": "’t Uilekot vzw",
+      "city": "Herzele",
+      "lat": 50.8699917,
+      "lon": 3.8988564,
+      "start": "2027-01-17T16:00:00",
+      "end": "2027-01-17T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-babcbfd55dede495cf6b.jpg",
+      "page_url": "https://uilekot.org/event/bluesy-jams-muzikaal-vrij-podium-46/",
+      "url": "https://uilekot.org/event/bluesy-jams-muzikaal-vrij-podium-46/",
+      "summary": "Elke 3de zondag van de maand is er ‘Bluesy Jams’, muzikaal vrij podium, in ’t Uilekot. De eerstvolgende data zijn zondag 17.01.’27 en 21.02.2027, van 16u – 20u. Dit evenement staat open voor muzikanten én publiek. Je kan jou samen met anderen oefenen in het spelen van pop, blues-, folk- en rockmuzie",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Muziek"
+      ],
+      "source": "'t Uilekot (Herzele)",
+      "time_known": true,
+      "end_known": true,
+      "address": "Groenlaan 41, 9550 Herzele"
+    },
+    {
       "id": "fbx-1893700891326659",
       "title": "Jérôme de Warzée - Va au diable",
       "category": "theatre",
@@ -24480,6 +27030,58 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Alors on danse ? au Delta",
+      "category": "culture",
+      "venue": "Le Delta",
+      "address": "Avenue Fernand Golenvaux 18, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.462418,
+      "lon": 4.868483,
+      "start": "2027-01-19T18:45:00",
+      "end": "2027-01-19T20:15:00",
+      "free": false,
+      "price_from": 12.0,
+      "price_note": "12 € (6 € tarif réduit)",
+      "url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "page_url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "summary": "Atelier de danse sans niveau requis, un style différent à chaque séance, dès 16 ans.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fa75f0a3a695c8bab864.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-alors-on-danse-au-delta-2027-01-19",
+      "source": "manuel"
+    },
+    {
+      "title": "Pitch Comedy, le stand-up du mois",
+      "category": "theatre",
+      "venue": "The Pitch",
+      "address": "Moorseelsestraat 113a, 8501 Heule",
+      "city": "Courtrai",
+      "lat": 50.831315,
+      "lon": 3.246343,
+      "start": "2027-01-19T19:00:00",
+      "end": "2027-01-19T22:00:00",
+      "free": false,
+      "price_from": 16.0,
+      "price_note": "16 €",
+      "url": "https://thepitch.be/comedy/",
+      "page_url": "https://thepitch.be/comedy/",
+      "summary": "Une fois par mois, soirée stand-up en néerlandais : portes à 19 h avec food truck, spectacle à 20 h.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-928c7d3d0376c736ed25.png",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-pitch-comedy-le-stand-up-du-mois-2027-01-19",
+      "source": "manuel"
+    },
+    {
       "id": "fbx-1149043174584659",
       "title": "Klassiek met De Keere: Happy Birthday Philip Glass! | Ancienne Belgique",
       "category": "culture",
@@ -24629,6 +27231,27 @@
       "summary": "Dans les Alpes du Nord, trois femmes solitaires, Anne, Hélène et Suzanne, se relaient pour garder un refuge au fil des saisons. Réalisé par Manon Coubia, ce film poétique est présenté en première en sa présence.",
       "price_from": null,
       "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Les Grignoux – cinéma (Liège)",
+      "time_known": true
+    },
+    {
+      "id": "web-les-grignoux-cin-ma-li-ge-mercredi-swing-au-caf-o-2027-01-20",
+      "title": "Mercredi Swing au Caféo",
+      "category": "concert",
+      "venue": "Caféo",
+      "city": "Liège",
+      "lat": 50.6450944,
+      "lon": 5.5736112,
+      "start": "2027-01-20T21:00:00",
+      "end": "2027-01-20T21:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3b9fdd156737e53dd919.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3265/mercredi-swing-au-cafeo",
+      "url": "https://www.grignoux.be/fr/evenement/3265/mercredi-swing-au-cafeo",
+      "summary": "Soirée dansante swing au Caféo où l'on peut s'entraîner au lindy hop, au shag ou à d'autres danses swing. On peut aussi simplement profiter de la musique.",
+      "price_from": null,
+      "free": true,
       "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
@@ -24818,6 +27441,32 @@
       "address": "Desguinlei 25, 2018 Antwerp"
     },
     {
+      "title": "Fresh Meat, open mic comédie",
+      "category": "theatre",
+      "venue": "Kavka Oudaan",
+      "address": "Oudaan 14, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.2154372,
+      "lon": 4.4032904,
+      "start": "2027-01-20T20:00:00",
+      "end": "2027-01-20T23:00:00",
+      "free": false,
+      "price_from": 5.0,
+      "price_note": "5 €",
+      "url": "https://kavka.be/event/fresh-meat-comedy-open-mic-7/",
+      "page_url": "https://kavka.be/event/fresh-meat-comedy-open-mic-7/",
+      "summary": "Huit nouveaux humoristes ont huit minutes chacun, le troisième mercredi du mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-64910d67a4e820ca08b1.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-fresh-meat-open-mic-comedie-2027-01-20",
+      "source": "manuel"
+    },
+    {
       "id": "web-le-forum-li-ge-lalou-brt-2027-01-20",
       "title": "LALOU BRT",
       "category": "theatre",
@@ -24927,6 +27576,32 @@
       "address": "Place Xavier Neujean 24, 4000 Liège"
     },
     {
+      "title": "Nocturne du Musée L",
+      "category": "culture",
+      "venue": "Musée L",
+      "address": "Place des Sciences 3, 1348 Louvain-la-Neuve",
+      "city": "Louvain-la-Neuve",
+      "lat": 50.66823,
+      "lon": 4.620113,
+      "start": "2027-01-21T17:00:00",
+      "end": "2027-01-21T22:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "entrée au musée",
+      "url": "https://www.museel.be/fr/evenement/nocturne-6",
+      "page_url": "https://www.museel.be/fr/evenement/nocturne-6",
+      "summary": "Le troisième jeudi du mois, le musée universitaire ouvre en soirée dans une ambiance détendue.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1ddbab9d6e87910e823a.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-nocturne-du-musee-l-2027-01-21",
+      "source": "manuel"
+    },
+    {
       "id": "fbx-30121991220825147",
       "title": "InspirAvond: Aan de slag met poëzie",
       "category": "culture",
@@ -24965,6 +27640,33 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "Drink & Draw",
+      "category": "culture",
+      "venue": "Trefpunt Café",
+      "address": "Bij Sint-Jacobs 18, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0560902,
+      "lon": 3.7271468,
+      "start": "2027-01-21T19:00:00",
+      "end": "2027-01-21T22:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://trefpuntfestival.be/programma/drink-draw",
+      "page_url": "https://trefpuntfestival.be/programma/drink-draw",
+      "summary": "Drink & Draw. Drinken en tekenen. Gezellig op café. Spelletjes spelen met potlood en papier. Een beetje analoge bezigheid, we raden het iedereen aan.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-562deacf05f0c3567ad5.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-drink-draw-2027-01-21",
+      "source": "manuel"
     },
     {
       "id": "fbx-29527136240259882",
@@ -26043,6 +28745,34 @@
       "tickets": "https://www.svenderiddercompany.be/"
     },
     {
+      "id": "wp-t-uilekot-herzele-nieuwjaarsreceptie-met-atout-caro-2027-01-23-2d98be7a",
+      "title": "Nieuwjaarsreceptie met ‘Atout Caro’",
+      "category": "concert",
+      "venue": "’t Uilekot vzw",
+      "city": "Herzele",
+      "lat": 50.8699917,
+      "lon": 3.8988564,
+      "start": "2027-01-23T19:00:00",
+      "end": "2027-01-23T23:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-4a6bb5e61e1597436978.jpg",
+      "page_url": "https://uilekot.org/event/nieuwjaarsreceptie-met-atout-caro/",
+      "url": "https://uilekot.org/event/nieuwjaarsreceptie-met-atout-caro/",
+      "summary": "Op zaterdag 23 januari 2027 organiseert ’t Uilekot samen met Climaxi vzw , Eco & Fair cv en Wereldwinkel Herzele-Erpe-Mere vanaf 19u haar jaarlijkse nieuwjaarsreceptie. We gaan van start met een drankje en knabbel, hebben het over het voorbije jaar en blikken alvast even vooruit. Wil je lid worden v",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Café",
+        "Concert",
+        "Eco & Fair",
+        "Vzw"
+      ],
+      "source": "'t Uilekot (Herzele)",
+      "time_known": true,
+      "end_known": true,
+      "address": "Groenlaan 41, 9550 Herzele"
+    },
+    {
       "id": "fbx-1058087630256887",
       "title": "Figaro!",
       "category": "theatre",
@@ -26324,6 +29054,34 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "Tropical Night salsa au STUKcafé",
+      "category": "party",
+      "venue": "STUKcafé",
+      "address": "Naamsestraat 96, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.873916,
+      "lon": 4.699123,
+      "start": "2027-01-23T21:00:00",
+      "end": "2027-01-24T03:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "gratuit",
+      "url": "https://www.stuk.be/nl/programma/salsa-flash-tropical-night-26-27",
+      "page_url": "https://www.stuk.be/nl/programma/salsa-flash-tropical-night-26-27",
+      "summary": "Soirée salsa, bachata et kizomba gratuite, presque chaque mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6b9bcae12ad0df0f5730.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-tropical-night-salsa-au-stukcafe-2027-01-23",
+      "source": "manuel"
     },
     {
       "id": "local-batte-dimanche-2027-01-24",
@@ -27111,6 +29869,32 @@
       "tickets": "https://www.billetweb.fr/soirees-jeux-de-societe-board-games-evenings&amp;session=12937154"
     },
     {
+      "title": "Open Dansvloer au STUKcafé",
+      "category": "culture",
+      "venue": "STUKcafé",
+      "address": "Naamsestraat 96, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.873916,
+      "lon": 4.699123,
+      "start": "2027-01-26T20:00:00",
+      "end": "2027-01-26T21:00:00",
+      "free": false,
+      "price_from": 10.0,
+      "price_note": "10 € sur place",
+      "url": "https://www.stuk.be/nl/programma/open-dansvloer-26-27",
+      "page_url": "https://www.stuk.be/nl/programma/open-dansvloer-26-27",
+      "summary": "Une heure de danse libre, sans pas ni chorégraphie.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-dcc5601afeca2f22f6c9.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-dansvloer-au-stukcafe-2027-01-26",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z1kAyoo-p",
       "title": "Laurent Voulzy",
       "category": "concert",
@@ -27272,6 +30056,32 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "Jeux de société chez Spelegels",
+      "category": "geek",
+      "venue": "'t PeeCee Kaffee",
+      "address": "Helderstraat 57, 2600 Berchem",
+      "city": "Anvers",
+      "lat": 51.1953231,
+      "lon": 4.4425515,
+      "start": "2027-01-27T20:00:00",
+      "end": "2027-01-27T23:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "Première fois gratuite, puis 2,50 €",
+      "url": "https://www.spelegels.be/spelavonden/",
+      "page_url": "https://www.spelegels.be/spelavonden/",
+      "summary": "Club de jeux décontracté, les 2e et 4e mercredis du mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-758b17615ca5239c434b.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-jeux-de-societe-chez-spelegels-2027-01-27",
+      "source": "manuel"
     },
     {
       "id": "web-le-forum-li-ge-manon-bril-300-000-ans-2027-01-27",
@@ -27480,6 +30290,59 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "TaalCafé Mundial",
+      "category": "culture",
+      "venue": "TaalCafé Mundial",
+      "address": "Blaisantvest 37, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0656839,
+      "lon": 3.7204931,
+      "start": "2027-01-28T20:00:00",
+      "end": "2027-01-28T22:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.taalcafemundial.gent/",
+      "page_url": "https://www.taalcafemundial.gent/",
+      "summary": "Tables de conversation par langue, deux fois par mois (mardi ou jeudi). Inscription à l'avance, portes à 19 h 30.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-taalcafe-mundial-2027-01-28",
+      "source": "manuel"
+    },
+    {
+      "title": "Danse libre à Hal 5",
+      "category": "culture",
+      "venue": "Hal 5",
+      "address": "Diestsesteenweg 104, 3010 Kessel-Lo",
+      "city": "Louvain",
+      "lat": 50.883747,
+      "lon": 4.720542,
+      "start": "2027-01-28T20:00:00",
+      "end": "2027-01-28T21:00:00",
+      "free": false,
+      "price_from": 10.0,
+      "price_note": "10 € sur place (2 € avec UiTPAS tarif réduit)",
+      "url": "https://www.hal5.be/activiteiten",
+      "page_url": "https://www.hal5.be/activiteiten",
+      "summary": "Échauffement guidé puis danse libre, le 1er mercredi et le 4e jeudi du mois.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-danse-libre-a-hal-5-2027-01-28",
+      "source": "manuel"
     },
     {
       "id": "fb-1770541508409502",
@@ -28607,6 +31470,34 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "BAM! Sunday Clubbing au Snuffel",
+      "category": "party",
+      "venue": "Snuffel Hostel",
+      "address": "Ezelstraat 42, 8000 Brugge",
+      "city": "Bruges",
+      "lat": 51.213204,
+      "lon": 3.218697,
+      "start": "2027-01-31T16:00:00",
+      "end": "2027-01-31T22:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://snuffel.be/events/",
+      "page_url": "https://snuffel.be/events/",
+      "summary": "Le dimanche après-midi on danse : trois DJ et un VJ, apéro dès 16 h, piste à partir de 17 h.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-31453af2fc2bdea7a6e4.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-bam-sunday-clubbing-au-snuffel-2027-01-31",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z16v_oQ6f4",
       "title": "Nothing But Thieves",
       "category": "concert",
@@ -28803,6 +31694,32 @@
       "time_known": true
     },
     {
+      "title": "Alors on danse ? au Delta",
+      "category": "culture",
+      "venue": "Le Delta",
+      "address": "Avenue Fernand Golenvaux 18, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.462418,
+      "lon": 4.868483,
+      "start": "2027-02-02T18:45:00",
+      "end": "2027-02-02T20:15:00",
+      "free": false,
+      "price_from": 12.0,
+      "price_note": "12 € (6 € tarif réduit)",
+      "url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "page_url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "summary": "Atelier de danse sans niveau requis, un style différent à chaque séance, dès 16 ans.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fa75f0a3a695c8bab864.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-alors-on-danse-au-delta-2027-02-02",
+      "source": "manuel"
+    },
+    {
       "id": "fbx-1962488951104906",
       "title": "Sheherezaad in De Roma",
       "category": "concert",
@@ -28821,6 +31738,32 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "Open Dansvloer au STUKcafé",
+      "category": "culture",
+      "venue": "STUKcafé",
+      "address": "Naamsestraat 96, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.873916,
+      "lon": 4.699123,
+      "start": "2027-02-02T20:00:00",
+      "end": "2027-02-02T21:00:00",
+      "free": false,
+      "price_from": 10.0,
+      "price_note": "10 € sur place",
+      "url": "https://www.stuk.be/nl/programma/open-dansvloer-26-27",
+      "page_url": "https://www.stuk.be/nl/programma/open-dansvloer-26-27",
+      "summary": "Une heure de danse libre, sans pas ni chorégraphie.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-dcc5601afeca2f22f6c9.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-dansvloer-au-stukcafe-2027-02-02",
+      "source": "manuel"
     },
     {
       "id": "web-le-forum-li-ge-hommage-pierre-rapsat-brasero-2027-02-02",
@@ -28860,9 +31803,7 @@
       "price_from": 12.0,
       "free": false,
       "audience": [],
-      "tags": [
-        "découverte"
-      ],
+      "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "price_max": 12.0,
       "time_known": true
@@ -29093,6 +32034,34 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "Open Mic de Het Depot",
+      "category": "concert",
+      "venue": "Het Depot",
+      "address": "Martelarenplein 12, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.881515,
+      "lon": 4.7138,
+      "start": "2027-02-03T20:00:00",
+      "end": "2027-02-03T23:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "gratuit",
+      "url": "https://www.hetdepot.be/concert/2027/open-mic-0",
+      "page_url": "https://www.hetdepot.be/concert/2027/open-mic-0",
+      "summary": "Soirée café gratuite où des auteurs-compositeurs montent sur scène, le premier mercredi du mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-916f973ebe18b3ebfc4b.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-open-mic-de-het-depot-2027-02-03",
+      "source": "manuel"
     },
     {
       "id": "web-le-forum-li-ge-menopause-2027-02-03",
@@ -29327,6 +32296,33 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Hal 5 chante",
+      "category": "concert",
+      "venue": "Hal 5",
+      "address": "Diestsesteenweg 104, 3010 Kessel-Lo",
+      "city": "Louvain",
+      "lat": 50.883747,
+      "lon": 4.720542,
+      "start": "2027-02-04T20:00:00",
+      "end": "2027-02-04T21:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": "contribution libre",
+      "url": "https://www.hal5.be/activiteiten",
+      "page_url": "https://www.hal5.be/activiteiten",
+      "summary": "Moment de chant collectif pendant le bar de quartier, le premier jeudi du mois.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-hal-5-chante-2027-02-04",
+      "source": "manuel"
+    },
+    {
       "id": "web-le-forum-li-ge-beno-t-poelvoorde-et-b-r-nice-bourgueil-tu-aimes-tellement-la-vie",
       "title": "BENOÎT POELVOORDE et BÉRÉNICE BOURGUEIL - \"TU AIMES TELLEMENT LA VIE\"",
       "category": "theatre",
@@ -29521,7 +32517,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c1544cc42dc1cc20f661.png",
       "page_url": "https://www.operaliege.be/evenement/animation-opera-en-pyjama-2027/",
       "url": "https://www.operaliege.be/evenement/animation-opera-en-pyjama-2027/?opened",
-      "summary": "Animation réservée aux enfants de 8 à 11 ans, qui explorent en pyjama et pantoufles les recoins secrets de l'Opéra transformé en terrain de jeu. Il s'agit du retour de la soirée pyjama, avec un univers imaginaire à découvrir dans le théâtre.",
+      "summary": "Animation réservée aux enfants de 8 à 11 ans : en pantoufles, ils explorent les recoins secrets de l'Opéra Royal de Wallonie-Liège et plongent dans un univers imaginaire. C'est le retour de la soirée pyjama, dont les modalités de réservation ouvrent le 04.01.2027.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -29908,9 +32904,7 @@
       "price_from": 12.0,
       "free": false,
       "audience": [],
-      "tags": [
-        "découverte"
-      ],
+      "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "price_max": 12.0,
       "time_known": true
@@ -30259,6 +33253,33 @@
       "time_known": true
     },
     {
+      "title": "Salon de tango",
+      "category": "party",
+      "venue": "Danshuis De Ingang",
+      "address": "Hurstweg 8, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0739386,
+      "lon": 3.7232236,
+      "start": "2027-02-06T20:30:00",
+      "end": "2027-02-07T00:15:00",
+      "free": false,
+      "price_from": 7.0,
+      "price_note": "7 €",
+      "url": "https://www.facebook.com/events/1744189920123550/",
+      "page_url": "https://www.facebook.com/events/1744189920123550/",
+      "summary": "Bal tango le premier samedi du mois, classique et néo-tango, un professeur est présent.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-salon-de-tango-2027-02-06",
+      "source": "manuel"
+    },
+    {
       "id": "wp-4ad-dixmude-philip-catherine-trio-2027-02-06-621e6dfa",
       "title": "Philip Catherine Trio",
       "category": "concert",
@@ -30597,6 +33618,32 @@
       "time_known": true
     },
     {
+      "title": "Alors on danse ? au Delta",
+      "category": "culture",
+      "venue": "Le Delta",
+      "address": "Avenue Fernand Golenvaux 18, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.462418,
+      "lon": 4.868483,
+      "start": "2027-02-09T18:45:00",
+      "end": "2027-02-09T20:15:00",
+      "free": false,
+      "price_from": 12.0,
+      "price_note": "12 € (6 € tarif réduit)",
+      "url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "page_url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "summary": "Atelier de danse sans niveau requis, un style différent à chaque séance, dès 16 ans.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fa75f0a3a695c8bab864.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-alors-on-danse-au-delta-2027-02-09",
+      "source": "manuel"
+    },
+    {
       "id": "local-marni-4188-20270209-2000",
       "title": "Rumba",
       "category": "theatre",
@@ -30618,6 +33665,33 @@
       "time_known": true,
       "image_credit": "Théâtre Marni",
       "image_lieu": true
+    },
+    {
+      "title": "TaalCafé Mundial",
+      "category": "culture",
+      "venue": "TaalCafé Mundial",
+      "address": "Blaisantvest 37, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0656839,
+      "lon": 3.7204931,
+      "start": "2027-02-09T20:00:00",
+      "end": "2027-02-09T22:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.taalcafemundial.gent/",
+      "page_url": "https://www.taalcafemundial.gent/",
+      "summary": "Tables de conversation par langue, deux fois par mois (mardi ou jeudi). Inscription à l'avance, portes à 19 h 30.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-taalcafe-mundial-2027-02-09",
+      "source": "manuel"
     },
     {
       "id": "tm-Z698xZG2Z1kPokkGU",
@@ -30794,6 +33868,58 @@
       ],
       "source": "manuel",
       "id": "rdv-oufti-comedy-au-5-bar-2027-02-10"
+    },
+    {
+      "title": "Jeux de société chez Spelegels",
+      "category": "geek",
+      "venue": "'t PeeCee Kaffee",
+      "address": "Helderstraat 57, 2600 Berchem",
+      "city": "Anvers",
+      "lat": 51.1953231,
+      "lon": 4.4425515,
+      "start": "2027-02-10T20:00:00",
+      "end": "2027-02-10T23:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "Première fois gratuite, puis 2,50 €",
+      "url": "https://www.spelegels.be/spelavonden/",
+      "page_url": "https://www.spelegels.be/spelavonden/",
+      "summary": "Club de jeux décontracté, les 2e et 4e mercredis du mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-758b17615ca5239c434b.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-jeux-de-societe-chez-spelegels-2027-02-10",
+      "source": "manuel"
+    },
+    {
+      "title": "Danse libre à Hal 5",
+      "category": "culture",
+      "venue": "Hal 5",
+      "address": "Diestsesteenweg 104, 3010 Kessel-Lo",
+      "city": "Louvain",
+      "lat": 50.883747,
+      "lon": 4.720542,
+      "start": "2027-02-10T20:00:00",
+      "end": "2027-02-10T21:00:00",
+      "free": false,
+      "price_from": 10.0,
+      "price_note": "10 € sur place (2 € avec UiTPAS tarif réduit)",
+      "url": "https://www.hal5.be/activiteiten",
+      "page_url": "https://www.hal5.be/activiteiten",
+      "summary": "Échauffement guidé puis danse libre, le 1er mercredi et le 4e jeudi du mois.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-danse-libre-a-hal-5-2027-02-10",
+      "source": "manuel"
     },
     {
       "id": "tm-Z698xZG2Z1ku4F8rv",
@@ -32164,6 +35290,32 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Open mic comédie au Rock Café",
+      "category": "culture",
+      "venue": "Rock Café Leuven",
+      "address": "Oude Markt 32, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.87777,
+      "lon": 4.698868,
+      "start": "2027-02-15T20:00:00",
+      "end": "2027-02-15T23:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://www.facebook.com/events/3328841723990936/",
+      "page_url": "https://www.facebook.com/events/3328841723990936/",
+      "summary": "Scène ouverte de stand-up (en néerlandais) pour découvrir de nouveaux humoristes, le troisième lundi du mois.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-mic-comedie-au-rock-cafe-2027-02-15",
+      "source": "manuel"
+    },
+    {
       "id": "web-le-forum-li-ge-le-cercle-des-po-tes-disparus-2027-02-15",
       "title": "LE CERCLE DES POÈTES DISPARUS",
       "category": "theatre",
@@ -32205,6 +35357,32 @@
       "tickets": "https://www.ticketmaster.be/event/rosalie-cunningham-uk--tickets/934902006",
       "address": "Place du Martyr, 16, 4800 Verviers",
       "time_known": true
+    },
+    {
+      "title": "Alors on danse ? au Delta",
+      "category": "culture",
+      "venue": "Le Delta",
+      "address": "Avenue Fernand Golenvaux 18, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.462418,
+      "lon": 4.868483,
+      "start": "2027-02-16T18:45:00",
+      "end": "2027-02-16T20:15:00",
+      "free": false,
+      "price_from": 12.0,
+      "price_note": "12 € (6 € tarif réduit)",
+      "url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "page_url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "summary": "Atelier de danse sans niveau requis, un style différent à chaque séance, dès 16 ans.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fa75f0a3a695c8bab864.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-alors-on-danse-au-delta-2027-02-16",
+      "source": "manuel"
     },
     {
       "id": "fbx-1144437748460672",
@@ -32439,6 +35617,32 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Fresh Meat, open mic comédie",
+      "category": "theatre",
+      "venue": "Kavka Oudaan",
+      "address": "Oudaan 14, 2000 Antwerpen",
+      "city": "Anvers",
+      "lat": 51.2154372,
+      "lon": 4.4032904,
+      "start": "2027-02-17T20:00:00",
+      "end": "2027-02-17T23:00:00",
+      "free": false,
+      "price_from": 5.0,
+      "price_note": "5 €",
+      "url": "https://kavka.be/event/fresh-meat-comedy-open-mic-7/",
+      "page_url": "https://kavka.be/event/fresh-meat-comedy-open-mic-7/",
+      "summary": "Huit nouveaux humoristes ont huit minutes chacun, le troisième mercredi du mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-64910d67a4e820ca08b1.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-fresh-meat-open-mic-comedie-2027-02-17",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z16vbpPJjy",
       "title": "Mike Zito",
       "category": "concert",
@@ -32570,6 +35774,32 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Nocturne du Musée L",
+      "category": "culture",
+      "venue": "Musée L",
+      "address": "Place des Sciences 3, 1348 Louvain-la-Neuve",
+      "city": "Louvain-la-Neuve",
+      "lat": 50.66823,
+      "lon": 4.620113,
+      "start": "2027-02-18T17:00:00",
+      "end": "2027-02-18T22:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "entrée au musée",
+      "url": "https://www.museel.be/fr/evenement/nocturne-6",
+      "page_url": "https://www.museel.be/fr/evenement/nocturne-6",
+      "summary": "Le troisième jeudi du mois, le musée universitaire ouvre en soirée dans une ambiance détendue.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1ddbab9d6e87910e823a.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-nocturne-du-musee-l-2027-02-18",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z1A3rZZa",
       "title": "Malcolm Todd: Do That Again Tour",
       "category": "concert",
@@ -32592,6 +35822,33 @@
       "time_known": true
     },
     {
+      "title": "Drink & Draw",
+      "category": "culture",
+      "venue": "Trefpunt Café",
+      "address": "Bij Sint-Jacobs 18, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0560902,
+      "lon": 3.7271468,
+      "start": "2027-02-18T19:00:00",
+      "end": "2027-02-18T22:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://trefpuntfestival.be/programma/drink-draw",
+      "page_url": "https://trefpuntfestival.be/programma/drink-draw",
+      "summary": "Drink & Draw. Drinken en tekenen. Gezellig op café. Spelletjes spelen met potlood en papier. Een beetje analoge bezigheid, we raden het iedereen aan.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-562deacf05f0c3567ad5.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-drink-draw-2027-02-18",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z1kGa1fa4",
       "title": "The Music Of Ludovico Einaudi",
       "category": "concert",
@@ -32612,6 +35869,35 @@
       "tickets": "https://www.ticketmaster.be/event/the-music-of-ludovico-einaudi-tickets/309294255",
       "address": "Avenue de Maelbeek 18, 1040 Etterbeek",
       "time_known": true
+    },
+    {
+      "title": "Slam de poésie à l'Eden",
+      "category": "culture",
+      "venue": "Eden Charleroi",
+      "address": "Boulevard Jacques Bertrand 1, 6000 Charleroi",
+      "city": "Charleroi",
+      "lat": 50.410877,
+      "lon": 4.441135,
+      "start": "2027-02-18T19:30:00",
+      "end": "2027-02-18T22:30:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Gratuit",
+      "url": "https://eden-charleroi.be/evenements/slam-de-poesie-5/",
+      "page_url": "https://eden-charleroi.be/evenements/slam-de-poesie-5/",
+      "summary": "Scène slam ouverte à toutes et tous : un texte à soi, trois minutes au micro, et le public sert de jury. Atelier d'écriture avant la scène.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Charleroi_-_Eden_-_2024-08-08_-_01.jpg/1280px-Charleroi_-_Eden_-_2024-08-08_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-slam-de-poesie-a-l-eden-2027-02-18",
+      "source": "manuel",
+      "image_credit": "Eden · Jmh2o / Wikimedia Commons, CC BY-SA 4.0",
+      "image_lieu": true
     },
     {
       "id": "fbx-1124008880318585",
@@ -33351,6 +36637,33 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Pratique du West Coast Swing",
+      "category": "party",
+      "venue": "Danshuis De Ingang",
+      "address": "Hurstweg 8, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0739386,
+      "lon": 3.7232236,
+      "start": "2027-02-20T20:30:00",
+      "end": "2027-02-20T23:30:00",
+      "free": null,
+      "price_from": null,
+      "price_note": null,
+      "url": "https://www.facebook.com/events/1097398122645323/",
+      "page_url": "https://www.facebook.com/events/1097398122645323/",
+      "summary": "Soirée ouverte aux débutants comme aux avancés pour danser le West Coast Swing.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-pratique-du-west-coast-swing-2027-02-20",
+      "source": "manuel"
+    },
+    {
       "id": "web-op-ra-royal-de-wallonie-musica-da-camera-2027-02-21",
       "title": "Musica da camera",
       "category": "concert",
@@ -33454,6 +36767,60 @@
       "tickets": "https://www.ticketmaster.be/event/la-traviata-tickets/1226154362",
       "address": "Graaf van Vlaanderenplein 5, 9000 Ghent",
       "time_known": true
+    },
+    {
+      "title": "BAM! Sunday Clubbing au Snuffel",
+      "category": "party",
+      "venue": "Snuffel Hostel",
+      "address": "Ezelstraat 42, 8000 Brugge",
+      "city": "Bruges",
+      "lat": 51.213204,
+      "lon": 3.218697,
+      "start": "2027-02-21T16:00:00",
+      "end": "2027-02-21T22:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://snuffel.be/events/",
+      "page_url": "https://snuffel.be/events/",
+      "summary": "Le dimanche après-midi on danse : trois DJ et un VJ, apéro dès 16 h, piste à partir de 17 h.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-31453af2fc2bdea7a6e4.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-bam-sunday-clubbing-au-snuffel-2027-02-21",
+      "source": "manuel"
+    },
+    {
+      "id": "wp-t-uilekot-herzele-bluesy-jams-muzikaal-vrij-podium-2027-02-21-f352dc64",
+      "title": "Bluesy Jams ~muzikaal vrij podium",
+      "category": "concert",
+      "venue": "’t Uilekot vzw",
+      "city": "Herzele",
+      "lat": 50.8699917,
+      "lon": 3.8988564,
+      "start": "2027-02-21T16:00:00",
+      "end": "2027-02-21T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-babcbfd55dede495cf6b.jpg",
+      "page_url": "https://uilekot.org/event/bluesy-jams-muzikaal-vrij-podium-47/",
+      "url": "https://uilekot.org/event/bluesy-jams-muzikaal-vrij-podium-47/",
+      "summary": "Elke 3de zondag van de maand is er ‘Bluesy Jams’, muzikaal vrij podium, in ’t Uilekot. De eerstvolgende data zijn zondag 21.02.2027 en 21.03.2027, van 16u – 20u. Dit evenement staat open voor muzikanten én publiek. Je kan jou samen met anderen oefenen in het spelen van pop, blues-, folk- en rockmuzi",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Café",
+        "Muziek"
+      ],
+      "source": "'t Uilekot (Herzele)",
+      "time_known": true,
+      "end_known": true,
+      "address": "Groenlaan 41, 9550 Herzele"
     },
     {
       "id": "web-le-forum-li-ge-un-ch-teau-de-cartes-2027-02-21",
@@ -33585,6 +36952,32 @@
       "time_known": true
     },
     {
+      "title": "Pitch Comedy, le stand-up du mois",
+      "category": "theatre",
+      "venue": "The Pitch",
+      "address": "Moorseelsestraat 113a, 8501 Heule",
+      "city": "Courtrai",
+      "lat": 50.831315,
+      "lon": 3.246343,
+      "start": "2027-02-23T19:00:00",
+      "end": "2027-02-23T22:00:00",
+      "free": false,
+      "price_from": 16.0,
+      "price_note": "16 €",
+      "url": "https://thepitch.be/comedy/",
+      "page_url": "https://thepitch.be/comedy/",
+      "summary": "Une fois par mois, soirée stand-up en néerlandais : portes à 19 h avec food truck, spectacle à 20 h.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-928c7d3d0376c736ed25.png",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-pitch-comedy-le-stand-up-du-mois-2027-02-23",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z1kGYuvbw",
       "title": "The Australian Pink Floyd Show // 2027 Greatest Hits World Tour",
       "category": "concert",
@@ -33694,6 +37087,32 @@
       "classified": true,
       "time_known": true,
       "tickets": "https://www.ticketmaster.be/event/144465597"
+    },
+    {
+      "title": "Jeux de société chez Spelegels",
+      "category": "geek",
+      "venue": "'t PeeCee Kaffee",
+      "address": "Helderstraat 57, 2600 Berchem",
+      "city": "Anvers",
+      "lat": 51.1953231,
+      "lon": 4.4425515,
+      "start": "2027-02-24T20:00:00",
+      "end": "2027-02-24T23:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "Première fois gratuite, puis 2,50 €",
+      "url": "https://www.spelegels.be/spelavonden/",
+      "page_url": "https://www.spelegels.be/spelavonden/",
+      "summary": "Club de jeux décontracté, les 2e et 4e mercredis du mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-758b17615ca5239c434b.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-jeux-de-societe-chez-spelegels-2027-02-24",
+      "source": "manuel"
     },
     {
       "id": "tm-Z698xZG2Z1kbVkv-K",
@@ -33884,6 +37303,59 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "TaalCafé Mundial",
+      "category": "culture",
+      "venue": "TaalCafé Mundial",
+      "address": "Blaisantvest 37, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0656839,
+      "lon": 3.7204931,
+      "start": "2027-02-25T20:00:00",
+      "end": "2027-02-25T22:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.taalcafemundial.gent/",
+      "page_url": "https://www.taalcafemundial.gent/",
+      "summary": "Tables de conversation par langue, deux fois par mois (mardi ou jeudi). Inscription à l'avance, portes à 19 h 30.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-taalcafe-mundial-2027-02-25",
+      "source": "manuel"
+    },
+    {
+      "title": "Danse libre à Hal 5",
+      "category": "culture",
+      "venue": "Hal 5",
+      "address": "Diestsesteenweg 104, 3010 Kessel-Lo",
+      "city": "Louvain",
+      "lat": 50.883747,
+      "lon": 4.720542,
+      "start": "2027-02-25T20:00:00",
+      "end": "2027-02-25T21:00:00",
+      "free": false,
+      "price_from": 10.0,
+      "price_note": "10 € sur place (2 € avec UiTPAS tarif réduit)",
+      "url": "https://www.hal5.be/activiteiten",
+      "page_url": "https://www.hal5.be/activiteiten",
+      "summary": "Échauffement guidé puis danse libre, le 1er mercredi et le 4e jeudi du mois.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-danse-libre-a-hal-5-2027-02-25",
+      "source": "manuel"
     },
     {
       "id": "web-le-forum-li-ge-une-heure-trente-2027-02-25",
@@ -34608,6 +38080,34 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Tropical Night salsa au STUKcafé",
+      "category": "party",
+      "venue": "STUKcafé",
+      "address": "Naamsestraat 96, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.873916,
+      "lon": 4.699123,
+      "start": "2027-02-27T21:00:00",
+      "end": "2027-02-28T03:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "gratuit",
+      "url": "https://www.stuk.be/nl/programma/salsa-flash-tropical-night-26-27",
+      "page_url": "https://www.stuk.be/nl/programma/salsa-flash-tropical-night-26-27",
+      "summary": "Soirée salsa, bachata et kizomba gratuite, presque chaque mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6b9bcae12ad0df0f5730.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-tropical-night-salsa-au-stukcafe-2027-02-27",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z1kr7Za1Z",
       "title": "Reverze 2027 | Disruption (COMBI)",
       "category": "concert",
@@ -35258,6 +38758,33 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Hal 5 chante",
+      "category": "concert",
+      "venue": "Hal 5",
+      "address": "Diestsesteenweg 104, 3010 Kessel-Lo",
+      "city": "Louvain",
+      "lat": 50.883747,
+      "lon": 4.720542,
+      "start": "2027-03-04T20:00:00",
+      "end": "2027-03-04T21:00:00",
+      "free": null,
+      "price_from": null,
+      "price_note": "contribution libre",
+      "url": "https://www.hal5.be/activiteiten",
+      "page_url": "https://www.hal5.be/activiteiten",
+      "summary": "Moment de chant collectif pendant le bar de quartier, le premier jeudi du mois.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes"
+      ],
+      "id": "rdv-hal-5-chante-2027-03-04",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z16v4FqE7d",
       "title": "The Lord of the Rings & The Hobbit – A Symphonic Experience",
       "category": "concert",
@@ -35546,6 +39073,34 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "Soirée tango gratuite au STUKcafé",
+      "category": "party",
+      "venue": "STUKcafé",
+      "address": "Naamsestraat 96, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.873916,
+      "lon": 4.699123,
+      "start": "2027-03-05T20:00:00",
+      "end": "2027-03-05T23:59:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "gratuit",
+      "url": "https://www.stuk.be/nl/programma/stuktango-los-tangueros-lovainenses",
+      "page_url": "https://www.stuk.be/nl/programma/stuktango-los-tangueros-lovainenses",
+      "summary": "Milonga argentine mensuelle et gratuite avec DJ, ouverte à tous.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-368c65534af7535263ce.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-soiree-tango-gratuite-au-stukcafe-2027-03-05",
+      "source": "manuel"
     },
     {
       "id": "web-le-forum-li-ge-rock-orchestra-by-candlelight-2027-03-05",
@@ -35959,6 +39514,34 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Tropical Night salsa au STUKcafé",
+      "category": "party",
+      "venue": "STUKcafé",
+      "address": "Naamsestraat 96, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.873916,
+      "lon": 4.699123,
+      "start": "2027-03-06T21:00:00",
+      "end": "2027-03-07T03:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "gratuit",
+      "url": "https://www.stuk.be/nl/programma/salsa-flash-tropical-night-26-27",
+      "page_url": "https://www.stuk.be/nl/programma/salsa-flash-tropical-night-26-27",
+      "summary": "Soirée salsa, bachata et kizomba gratuite, presque chaque mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6b9bcae12ad0df0f5730.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-tropical-night-salsa-au-stukcafe-2027-03-06",
+      "source": "manuel"
+    },
+    {
       "id": "fbx-2514884222342527",
       "title": "Mooi voor Morgen 4 - de duurzame beurs in de Kempen",
       "category": "fair",
@@ -36150,6 +39733,85 @@
       "source": "Facebook (extension)"
     },
     {
+      "title": "Alors on danse ? au Delta",
+      "category": "culture",
+      "venue": "Le Delta",
+      "address": "Avenue Fernand Golenvaux 18, 5000 Namur",
+      "city": "Namur",
+      "lat": 50.462418,
+      "lon": 4.868483,
+      "start": "2027-03-09T18:45:00",
+      "end": "2027-03-09T20:15:00",
+      "free": false,
+      "price_from": 12.0,
+      "price_note": "12 € (6 € tarif réduit)",
+      "url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "page_url": "https://www.ledelta.be/evenements/alors-on-danse-24/",
+      "summary": "Atelier de danse sans niveau requis, un style différent à chaque séance, dès 16 ans.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fa75f0a3a695c8bab864.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-alors-on-danse-au-delta-2027-03-09",
+      "source": "manuel"
+    },
+    {
+      "title": "TaalCafé Mundial",
+      "category": "culture",
+      "venue": "TaalCafé Mundial",
+      "address": "Blaisantvest 37, 9000 Gent",
+      "city": "Gand",
+      "lat": 51.0656839,
+      "lon": 3.7204931,
+      "start": "2027-03-09T20:00:00",
+      "end": "2027-03-09T22:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://www.taalcafemundial.gent/",
+      "page_url": "https://www.taalcafemundial.gent/",
+      "summary": "Tables de conversation par langue, deux fois par mois (mardi ou jeudi). Inscription à l'avance, portes à 19 h 30.",
+      "image": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-taalcafe-mundial-2027-03-09",
+      "source": "manuel"
+    },
+    {
+      "title": "Open Dansvloer au STUKcafé",
+      "category": "culture",
+      "venue": "STUKcafé",
+      "address": "Naamsestraat 96, 3000 Leuven",
+      "city": "Louvain",
+      "lat": 50.873916,
+      "lon": 4.699123,
+      "start": "2027-03-09T20:00:00",
+      "end": "2027-03-09T21:00:00",
+      "free": false,
+      "price_from": 10.0,
+      "price_note": "10 € sur place",
+      "url": "https://www.stuk.be/nl/programma/open-dansvloer-26-27",
+      "page_url": "https://www.stuk.be/nl/programma/open-dansvloer-26-27",
+      "summary": "Une heure de danse libre, sans pas ni chorégraphie.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-dcc5601afeca2f22f6c9.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-open-dansvloer-au-stukcafe-2027-03-09",
+      "source": "manuel"
+    },
+    {
       "id": "tm-Z698xZG2Z1k4eCaGs",
       "title": "Tommy Castro",
       "category": "concert",
@@ -36277,6 +39939,32 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "title": "Jeux de société chez Spelegels",
+      "category": "geek",
+      "venue": "'t PeeCee Kaffee",
+      "address": "Helderstraat 57, 2600 Berchem",
+      "city": "Anvers",
+      "lat": 51.1953231,
+      "lon": 4.4425515,
+      "start": "2027-03-10T20:00:00",
+      "end": "2027-03-10T23:00:00",
+      "free": false,
+      "price_from": null,
+      "price_note": "Première fois gratuite, puis 2,50 €",
+      "url": "https://www.spelegels.be/spelavonden/",
+      "page_url": "https://www.spelegels.be/spelavonden/",
+      "summary": "Club de jeux décontracté, les 2e et 4e mercredis du mois.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-758b17615ca5239c434b.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "entre potes"
+      ],
+      "id": "rdv-jeux-de-societe-chez-spelegels-2027-03-10",
+      "source": "manuel"
     },
     {
       "id": "web-le-forum-li-ge-d-senchant-e-tribute-myl-ne-farmer-2027-03-10",
@@ -37202,6 +40890,34 @@
       "tickets": "https://www.ticketmaster.be/event/assisen-live-de-kermismoord-tickets/1438721582",
       "address": "Trichterheideweg, 3500 Hasselt",
       "time_known": true
+    },
+    {
+      "title": "BAM! Sunday Clubbing au Snuffel",
+      "category": "party",
+      "venue": "Snuffel Hostel",
+      "address": "Ezelstraat 42, 8000 Brugge",
+      "city": "Bruges",
+      "lat": 51.213204,
+      "lon": 3.218697,
+      "start": "2027-03-14T16:00:00",
+      "end": "2027-03-14T22:00:00",
+      "free": true,
+      "price_from": null,
+      "price_note": "Entrée libre",
+      "url": "https://snuffel.be/events/",
+      "page_url": "https://snuffel.be/events/",
+      "summary": "Le dimanche après-midi on danse : trois DJ et un VJ, apéro dès 16 h, piste à partir de 17 h.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-31453af2fc2bdea7a6e4.jpg",
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée",
+        "entre potes",
+        "gratuit"
+      ],
+      "id": "rdv-bam-sunday-clubbing-au-snuffel-2027-03-14",
+      "source": "manuel"
     },
     {
       "id": "fbx-968192995917654",
@@ -39098,6 +42814,33 @@
       "tickets": "https://www.ticketmaster.be/event/cali-tickets/693849750",
       "address": "Place Van Zeeland 31, 7060 Soignies",
       "time_known": true
+    },
+    {
+      "id": "wp-t-uilekot-herzele-remko-van-damme-robert-johnson-de-ziel-2027-03-27-297b8b93",
+      "title": "Remko Van Damme ~ Robert Johnson, de ziel van de Deltablues",
+      "category": "concert",
+      "venue": "’t Uilekot vzw",
+      "city": "Herzele",
+      "lat": 50.8699917,
+      "lon": 3.8988564,
+      "start": "2027-03-27T20:30:00",
+      "end": "2027-03-27T22:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ebd9383f38651369bf6f.jpg",
+      "page_url": "https://uilekot.org/event/remko-van-damme-robert-johnson-de-ziel-van-de-deltablues/",
+      "url": "https://uilekot.org/event/remko-van-damme-robert-johnson-de-ziel-van-de-deltablues/",
+      "summary": "Op zaterdag 27 maart is Remko Van Damme om 20u30 te gast in ’t Uilekot. Naast auteur is hij ook bluesmuzikant, die als one-man band al sinds 2018 speelt onder de naam Black Label , geïnspireerd door de Delta Blues. Op deze avond zorgt hij voor een muzikale boekvoorstelling, waarbij hij een ode breng",
+      "price_from": 10.0,
+      "free": false,
+      "audience": [],
+      "tags": [
+        "Concert",
+        "Lezing"
+      ],
+      "source": "'t Uilekot (Herzele)",
+      "time_known": true,
+      "end_known": true,
+      "address": "Groenlaan 41, 9550 Herzele",
+      "price_max": 10.0
     },
     {
       "id": "web-le-forum-li-ge-moi-et-mon-dino-2027-03-28",
@@ -45523,6 +49266,28 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "id": "tm-Z698xZG2Z1k0-fpj9",
+      "title": "HIPPIES & COWBOYS (usa)",
+      "category": "concert",
+      "venue": "Spirit of 66",
+      "city": "Verviers",
+      "lat": 50.59353,
+      "lon": 5.86109,
+      "start": "2027-06-30T20:00:00",
+      "end": "2027-06-30T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3841010abeca67fd0fbf.jpg",
+      "url": "https://www.ticketmaster.be/event/hippies--cowboys-usa--tickets/921516717",
+      "summary": "",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/hippies--cowboys-usa--tickets/921516717",
+      "address": "Place du Martyr, 16, 4800 Verviers",
+      "time_known": true
     },
     {
       "id": "tm-Z698xZG2Z1kAwfIPF",

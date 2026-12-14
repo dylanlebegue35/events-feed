@@ -1,12 +1,14 @@
 {
-  "genere": "2026-12-14T17:02:33",
+  "genere": "2026-12-14T21:37:23",
   "sources": [
     {
       "source": "Reflektor (Liège)",
-      "ok": false,
-      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://www.reflektor.be",
+      "ok": true,
+      "page_caracteres": 14480,
+      "ia_a_trouve": 34,
       "gardes": 34,
-      "ecartes": 0
+      "ecartes": 0,
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Les Ardentes (Liège)",
@@ -38,9 +40,9 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 51591,
-      "ia_a_trouve": 33,
-      "gardes": 33,
+      "page_caracteres": 50558,
+      "ia_a_trouve": 34,
+      "gardes": 34,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -49,12 +51,10 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40852,
-      "ia_a_trouve": 120,
-      "gardes": 120,
+      "page_caracteres": 40560,
+      "ia_a_trouve": 119,
+      "gardes": 119,
       "ecartes": 0,
-      "morceaux": 3,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -82,18 +82,18 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 12707,
-      "ia_a_trouve": 2,
+      "page_caracteres": 12708,
+      "ia_a_trouve": 0,
       "gardes": 0,
-      "ecartes": 2,
-      "extrait_reponse_ia": ""
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "Ville de Huy",
@@ -111,8 +111,6 @@
       "ia_a_trouve": 8,
       "gardes": 8,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -127,13 +125,13 @@
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 74,
-      "ia_a_trouve": 0,
-      "gardes": 0,
+      "page_caracteres": 6263,
+      "ia_a_trouve": 3,
+      "gardes": 3,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Opéra Royal de Wallonie",
@@ -142,8 +140,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -185,7 +181,7 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 7195,
+      "page_caracteres": 7204,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
@@ -238,8 +234,10 @@
     },
     {
       "source": "Le Comedy Ket (Bruxelles)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "recus": 50,
+      "gardes": 21,
+      "mal_formes": 0
     },
     {
       "source": "Le King's Comedy Club (Bruxelles)",
@@ -264,8 +262,10 @@
     },
     {
       "source": "'t Uilekot (Herzele)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "recus": 5,
+      "gardes": 5,
+      "mal_formes": 0
     },
     {
       "source": "Propositions de l'app",
@@ -299,8 +299,8 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 18,
-      "pages_lues_par_ia": 20
+      "pages_lues": 37,
+      "pages_lues_par_ia": 25
     },
     {
       "source": "Images refusées à la relecture",
@@ -315,29 +315,29 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Bruxelles, Namur, Mons, Charleroi, Louvain-la-Neuve, Verviers, Huy, Tournai, Anvers, Gand, Louvain, Bruges, Hasselt"
+      "erreur": "villes gardées du passage précédent : Liège, Huy, Arlon, Anvers, Louvain, Namur, Mons, Louvain-la-Neuve"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 63,
+      "jamais_cherches": 56,
       "a_rechercher": 0,
-      "cherches": 63,
-      "trouvees": 62,
-      "appels_gratuits": 188,
+      "cherches": 56,
+      "trouvees": 54,
+      "appels_gratuits": 166,
       "restent": 0
     },
     {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
-      "lues": 95,
-      "lectures_du_mois": 2534,
+      "lues": 102,
+      "lectures_du_mois": 2636,
       "plafond": 4300,
-      "notes_publiees": 10217,
-      "retires": 136,
+      "notes_publiees": 10292,
+      "retires": 310,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -355,53 +355,53 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 3593
+      "a_lire": 3416
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 56,
-      "en_attente_de_note": 3556
+      "publies": 59,
+      "en_attente_de_note": 3498
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 46,
-      "cartes": 3200,
-      "reservations": 346
+      "sites_lus": 50,
+      "cartes": 3208,
+      "reservations": 349
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 35
+      "fusionnes": 45
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "fixees_a_la_main": 2,
-      "gardees": 12367,
-      "nouvelles": 57,
+      "gardees": 12423,
+      "nouvelles": 58,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": []
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 8966,
-      "fichiers_ecrits": 59,
+      "references": 9018,
+      "fichiers_ecrits": 47,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2090,
-      "total": 2159,
-      "copiees_dans_posters": 13,
-      "grandes_versions": 69,
-      "photos_du_lieu": 56,
+      "avec_photo": 2180,
+      "total": 2298,
+      "copiees_dans_posters": 20,
+      "grandes_versions": 80,
+      "photos_du_lieu": 64,
       "copies_effacees": 0,
-      "pages_relues": 0,
-      "secondes": 3
+      "pages_relues": 7,
+      "secondes": 12
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -412,19 +412,20 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1103,
-      "proposables_avec_photo": 830,
+      "proposables": 1132,
+      "proposables_avec_photo": 848,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 1936500
     }
   ],
-  "avec_image": 2090,
-  "total": 2159,
+  "avec_image": 2180,
+  "total": 2298,
   "photos": {
-    "sans_photo": 69,
+    "sans_photo": 118,
     "raisons": {
-      "aucune image": 68,
+      "aucune image": 109,
+      "trop petite (300×147)": 8,
       "trop petite (430×257)": 1
     },
     "liste": [
@@ -461,11 +462,35 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-quiz-du-lundi-au-wild-rover-2026-12-14",
+        "titre": "Quiz du lundi au Wild Rover",
+        "lieu": "The Wild Rover",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-jam-blues-du-lundi-au-bizon-2026-12-14",
+        "titre": "Jam blues du lundi au Bizon",
+        "lieu": "Café Bizon",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-1515672723792576",
         "titre": "De onuitspreekbare zonde",
         "lieu": "VLC De Geuzetorre",
         "ville": "Ostende",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-taalcafe-mundial-2026-12-15",
+        "titre": "TaalCafé Mundial",
+        "lieu": "TaalCafé Mundial",
+        "ville": "Gand",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -481,6 +506,14 @@
         "titre": "Scène ouverte aux Olivettes",
         "lieu": "Aux Olivettes",
         "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-open-mic-du-mercredi-a-la-scene-2026-12-16",
+        "titre": "Open mic du mercredi à La Scène",
+        "lieu": "La Scène",
+        "ville": "Schaerbeek",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -509,12 +542,52 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-open-mic-comedie-du-joker-2026-12-16",
+        "titre": "Open mic comédie du Joker",
+        "lieu": "Café The Joker",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-concert-blues-du-mercredi-au-bizon-2026-12-16",
+        "titre": "Concert blues du mercredi au Bizon",
+        "lieu": "Café Bizon",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-concerts-gratuits-du-mercredi-2026-12-16",
+        "titre": "Concerts gratuits du mercredi",
+        "lieu": "Café Cabron",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-concerts-et-jam-du-jeudi-au-poste-2026-12-17",
+        "titre": "Concerts et jam du jeudi au Poste",
+        "lieu": "Le Poste",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "rdv-zeudis-gourmands-la-table-d-hotes-de-la-zone-2026-12-17",
         "titre": "Zeudis Gourmands, la table d'hôtes de La Zone",
         "lieu": "La Zone",
         "ville": "Liège",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "rdv-danse-libre-a-hal-5-2026-12-17",
+        "titre": "Danse libre à Hal 5",
+        "lieu": "Hal 5",
+        "ville": "Louvain",
+        "source": "manuel",
+        "raison": "trop petite (300×147)"
       },
       {
         "id": "rdv-jeudredis-de-la-danse-salsa-bachata-kizomba-2026-12-17",
@@ -525,11 +598,27 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-concerts-gratuits-du-jeudi-2026-12-17",
+        "titre": "Concerts gratuits du jeudi",
+        "lieu": "Café Cabron",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-1666928185025647",
         "titre": "Petit marché de Noël",
         "lieu": "Kleinveldstraat 30, Tongres, Belgique",
         "ville": "Tongres",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-concerts-et-jam-du-vendredi-au-poste-2026-12-18",
+        "titre": "Concerts et jam du vendredi au Poste",
+        "lieu": "Le Poste",
+        "ville": "Bruxelles",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -561,6 +650,14 @@
         "titre": "La Milonga del Viernes à Fexhe-Slins",
         "lieu": "Otra Noche",
         "ville": "Juprelle",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-soiree-salsa-gratuite-2026-12-18",
+        "titre": "Soirée salsa gratuite",
+        "lieu": "Danshuis De Ingang",
+        "ville": "Gand",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -613,6 +710,22 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-pratique-du-west-coast-swing-2026-12-19",
+        "titre": "Pratique du West Coast Swing",
+        "lieu": "Danshuis De Ingang",
+        "ville": "Gand",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-club-cc-le-samedi-au-cafe-cafe-2026-12-19",
+        "titre": "Club CC, le samedi au Café Café",
+        "lieu": "Café Café",
+        "ville": "Hasselt",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-1177818324598503",
         "titre": "Concert de Noël des Voix de l'Amitié",
         "lieu": "Eglise du Val Saint-Lambert - Rue du Val Saint-Lambert 187 -",
@@ -621,10 +734,50 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-jam-bluegrass-2026-12-20",
+        "titre": "Jam bluegrass",
+        "lieu": "Den Hopsack",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "rdv-milonga-du-dimanche-a-la-mi-lune-2026-12-20",
         "titre": "Milonga du dimanche à La Mi'Lune",
         "lieu": "La Mi'Lune",
         "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-stand-up-du-dimanche-au-joker-2026-12-20",
+        "titre": "Stand-up du dimanche au Joker",
+        "lieu": "Café The Joker",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-quiz-du-lundi-au-wild-rover-2026-12-21",
+        "titre": "Quiz du lundi au Wild Rover",
+        "lieu": "The Wild Rover",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-open-mic-comedie-au-rock-cafe-2026-12-21",
+        "titre": "Open mic comédie au Rock Café",
+        "lieu": "Rock Café Leuven",
+        "ville": "Louvain",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-jam-blues-du-lundi-au-bizon-2026-12-21",
+        "titre": "Jam blues du lundi au Bizon",
+        "lieu": "Café Bizon",
+        "ville": "Bruxelles",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -653,6 +806,38 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-open-mic-du-mercredi-a-la-scene-2026-12-23",
+        "titre": "Open mic du mercredi à La Scène",
+        "lieu": "La Scène",
+        "ville": "Schaerbeek",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-open-mic-comedie-du-joker-2026-12-23",
+        "titre": "Open mic comédie du Joker",
+        "lieu": "Café The Joker",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-concert-blues-du-mercredi-au-bizon-2026-12-23",
+        "titre": "Concert blues du mercredi au Bizon",
+        "lieu": "Café Bizon",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-concerts-gratuits-du-mercredi-2026-12-23",
+        "titre": "Concerts gratuits du mercredi",
+        "lieu": "Café Cabron",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "rdv-jeudredis-de-la-danse-salsa-bachata-kizomba-2026-12-24",
         "titre": "Jeudredis de la danse : salsa, bachata, kizomba",
         "lieu": "Dance4You School",
@@ -677,10 +862,34 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-club-cc-le-samedi-au-cafe-cafe-2026-12-26",
+        "titre": "Club CC, le samedi au Café Café",
+        "lieu": "Café Café",
+        "ville": "Hasselt",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-session-irlandaise-2026-12-27",
+        "titre": "Session irlandaise",
+        "lieu": "Den Hopsack",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "rdv-milonga-du-dimanche-a-la-mi-lune-2026-12-27",
         "titre": "Milonga du dimanche à La Mi'Lune",
         "lieu": "La Mi'Lune",
         "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-jam-blues-du-lundi-au-bizon-2026-12-28",
+        "titre": "Jam blues du lundi au Bizon",
+        "lieu": "Café Bizon",
+        "ville": "Bruxelles",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -709,11 +918,59 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-open-mic-du-mercredi-a-la-scene-2026-12-30",
+        "titre": "Open mic du mercredi à La Scène",
+        "lieu": "La Scène",
+        "ville": "Schaerbeek",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-open-mic-comedie-du-joker-2026-12-30",
+        "titre": "Open mic comédie du Joker",
+        "lieu": "Café The Joker",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-concert-blues-du-mercredi-au-bizon-2026-12-30",
+        "titre": "Concert blues du mercredi au Bizon",
+        "lieu": "Café Bizon",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-concerts-gratuits-du-mercredi-2026-12-30",
+        "titre": "Concerts gratuits du mercredi",
+        "lieu": "Café Cabron",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-2210826859810242",
         "titre": "🎉 Nieuwjaar @DeKelt 🎉",
         "lieu": "Joseph Possozplein 6, Halle, België",
         "ville": "Hal",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-salon-de-tango-2027-01-02",
+        "titre": "Salon de tango",
+        "lieu": "Danshuis De Ingang",
+        "ville": "Gand",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-club-cc-le-samedi-au-cafe-cafe-2027-01-02",
+        "titre": "Club CC, le samedi au Café Café",
+        "lieu": "Café Café",
+        "ville": "Hasselt",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -723,6 +980,22 @@
         "ville": "Liège",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "rdv-stand-up-du-dimanche-au-joker-2027-01-03",
+        "titre": "Stand-up du dimanche au Joker",
+        "lieu": "Café The Joker",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-hal-5-chante-2027-01-07",
+        "titre": "Hal 5 chante",
+        "lieu": "Hal 5",
+        "ville": "Louvain",
+        "source": "manuel",
+        "raison": "trop petite (300×147)"
       },
       {
         "id": "fbx-1497390199021998",
@@ -749,6 +1022,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-taalcafe-mundial-2027-01-12",
+        "titre": "TaalCafé Mundial",
+        "lieu": "TaalCafé Mundial",
+        "ville": "Gand",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "rdv-oufti-comedy-au-5-bar-2027-01-13",
         "titre": "Oufti Comedy au 5 Bar",
         "lieu": "Le 5 Bar",
@@ -757,11 +1038,27 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-danse-libre-a-hal-5-2027-01-13",
+        "titre": "Danse libre à Hal 5",
+        "lieu": "Hal 5",
+        "ville": "Louvain",
+        "source": "manuel",
+        "raison": "trop petite (300×147)"
+      },
+      {
         "id": "fbx-1866768581024519",
         "titre": "Moose Bar Live met De Romeo's!",
         "lieu": "Mosten 7a, 9160 Lokeren, Belgium",
         "ville": "Lokeren",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-soiree-salsa-gratuite-2027-01-15",
+        "titre": "Soirée salsa gratuite",
+        "lieu": "Danshuis De Ingang",
+        "ville": "Gand",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -797,6 +1094,30 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-taalcafe-mundial-2027-01-28",
+        "titre": "TaalCafé Mundial",
+        "lieu": "TaalCafé Mundial",
+        "ville": "Gand",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-danse-libre-a-hal-5-2027-01-28",
+        "titre": "Danse libre à Hal 5",
+        "lieu": "Hal 5",
+        "ville": "Louvain",
+        "source": "manuel",
+        "raison": "trop petite (300×147)"
+      },
+      {
+        "id": "rdv-hal-5-chante-2027-02-04",
+        "titre": "Hal 5 chante",
+        "lieu": "Hal 5",
+        "ville": "Louvain",
+        "source": "manuel",
+        "raison": "trop petite (300×147)"
+      },
+      {
         "id": "fbx-801470409368305",
         "titre": "Bart Peeters & De Ideale Mannen in De Roma - extra concert!",
         "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
@@ -813,11 +1134,27 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-salon-de-tango-2027-02-06",
+        "titre": "Salon de tango",
+        "lieu": "Danshuis De Ingang",
+        "ville": "Gand",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-2188415921906293",
         "titre": "Heather Nova in De Roma - laatste tickets!",
         "lieu": "Turnhoutsebaan 286, 2140 Borgerhout, Belgium",
         "ville": "Anvers",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-taalcafe-mundial-2027-02-09",
+        "titre": "TaalCafé Mundial",
+        "lieu": "TaalCafé Mundial",
+        "ville": "Gand",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -827,6 +1164,14 @@
         "ville": "Liège",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "rdv-danse-libre-a-hal-5-2027-02-10",
+        "titre": "Danse libre à Hal 5",
+        "lieu": "Hal 5",
+        "ville": "Louvain",
+        "source": "manuel",
+        "raison": "trop petite (300×147)"
       },
       {
         "id": "fbx-2312297932900950",
@@ -842,6 +1187,14 @@
         "lieu": "Jan van Ophemstraat, 3200 Aarschot, België",
         "ville": "Aarschot",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-open-mic-comedie-au-rock-cafe-2027-02-15",
+        "titre": "Open mic comédie au Rock Café",
+        "lieu": "Rock Café Leuven",
+        "ville": "Louvain",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -885,12 +1238,44 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-pratique-du-west-coast-swing-2027-02-20",
+        "titre": "Pratique du West Coast Swing",
+        "lieu": "Danshuis De Ingang",
+        "ville": "Gand",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-taalcafe-mundial-2027-02-25",
+        "titre": "TaalCafé Mundial",
+        "lieu": "TaalCafé Mundial",
+        "ville": "Gand",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-danse-libre-a-hal-5-2027-02-25",
+        "titre": "Danse libre à Hal 5",
+        "lieu": "Hal 5",
+        "ville": "Louvain",
+        "source": "manuel",
+        "raison": "trop petite (300×147)"
+      },
+      {
         "id": "fbx-1287031290215457",
         "titre": "19e Salon du vin et de la gastronomie de Huy",
         "lieu": "Rue de la Campagne n°81, 4500 Huy, Belgium",
         "ville": "Huy",
         "source": "Facebook (extension)",
         "raison": "aucune image"
+      },
+      {
+        "id": "rdv-hal-5-chante-2027-03-04",
+        "titre": "Hal 5 chante",
+        "lieu": "Hal 5",
+        "ville": "Louvain",
+        "source": "manuel",
+        "raison": "trop petite (300×147)"
       },
       {
         "id": "fbx-1493053792275905",
@@ -914,6 +1299,14 @@
         "lieu": "Poche Théâtre",
         "ville": "Charleroi",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-taalcafe-mundial-2027-03-09",
+        "titre": "TaalCafé Mundial",
+        "lieu": "TaalCafé Mundial",
+        "ville": "Gand",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -983,28 +1376,28 @@
     ]
   },
   "fiches": {
-    "total": 2159,
-    "photo": 2090,
-    "debut": 1913,
-    "fin": 654,
-    "prix": 415,
-    "reservation": 1116,
-    "adresse": 2084
+    "total": 2298,
+    "photo": 2180,
+    "debut": 2052,
+    "fin": 731,
+    "prix": 524,
+    "reservation": 1238,
+    "adresse": 2209
   },
-  "minutes": 13.5,
+  "minutes": 16.7,
   "durees": {
-    "Spa-Francorchamps": 7,
+    "Spa-Francorchamps": 8,
     "Manuel": 0,
-    "Pages web (IA)": 273,
-    "Agendas WordPress": 10,
+    "Pages web (IA)": 106,
+    "Agendas WordPress": 24,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 26,
+    "Ticketmaster": 27,
     "Doublons": 0,
-    "Pages des billetteries": 145,
-    "Lieux": 342,
-    "Photos des événements": 3,
+    "Pages des billetteries": 198,
+    "Lieux": 625,
+    "Photos des événements": 12,
     "Photos des hôtels": 0
   }
 }
