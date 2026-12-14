@@ -1513,6 +1513,22 @@ AGENDAS_IA_PLAFOND = 18        # appels à l'IA par jour au plus (17 agendas, un
 AGENDAS_IA_SECONDES = 6 * 60   # plus de nouvelle lecture après 6 min dans cette étape (≈ 3 min d'habitude)
 
 
+_NOMS_AGENDAS_IA = None
+
+
+def noms_agendas_ia():
+    """Noms de tous les agendas de fr/agendas_ia.json (ouverts ou non) : leurs dates, même reprises du fichier d'avant,
+    ne remplacent jamais celles d'une autre source (ecrire_zone)."""
+    global _NOMS_AGENDAS_IA
+    if _NOMS_AGENDAS_IA is None:
+        try:
+            _NOMS_AGENDAS_IA = frozenset(str(s["name"]) for s in (lire_json(AGENDAS_IA_FILE, {}).get("agendas") or [])
+                                         if isinstance(s, dict) and s.get("name"))
+        except Exception:
+            _NOMS_AGENDAS_IA = frozenset()
+    return _NOMS_AGENDAS_IA
+
+
 def agendas_ia_fr_config():
     """Les agendas valables de fr/agendas_ia.json : https, en France, près d'une ville ouverte."""
     return [s for s in (lire_json(AGENDAS_IA_FILE, {}).get("agendas") or []) if be.agenda_ia_valable(s)
@@ -2326,28 +2342,49 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
         # adverse du 14/12, point 5 : « Open mic stand-up du mardi au Loko » et « LOKO OPEN MIC » le même soir)
         autres = [e for e in evs if e.get("source") != RDV_SOURCE]
         evs = [e for e in evs if e.get("source") != RDV_SOURCE or not rdv_deja_publie(e, autres)]
-    vus, uniq = set(), []
+    vus, uniq = {}, []
     # à titre et jour égaux, la fiche gardée est celle de la source la plus fiable (Ticketmaster, Que faire à Paris,
     # offices de tourisme), jamais celle d'un agenda OpenAgenda ouvert à tous (revue de sécurité du 1/12, étape 4)
-    rang = lambda x: next((k for k, src in enumerate(("Ticketmaster", "Que faire à Paris", "DATAtourisme", "Pays de la Loire",
-                                                      "OpenAgenda", "Facebook"))
-                           if str(x.get("source", "")).startswith(src)), 6)
+    # 15/12 (revue adverse, point 4) : une date d'un agenda lu par l'IA passe après toutes les autres, n'efface jamais la
+    # fiche d'une autre source ni celle d'un autre agenda ailleurs (même titre, même jour : jetée seulement à moins de 2 km
+    # d'une fiche d'une autre source, sinon gardée à son propre endroit)
+    noms_ia = noms_agendas_ia()
+    de_ia = lambda x: x.get("source") in noms_ia
+    rang = lambda x: 7 if de_ia(x) else next((k for k, src in enumerate(("Ticketmaster", "Que faire à Paris", "DATAtourisme",
+                                                                          "Pays de la Loire", "OpenAgenda", "Facebook"))
+                                              if str(x.get("source", "")).startswith(src)), 6)
     for e in sorted(evs, key=lambda x: (x["start"][:10], rang(x), x["start"], x["id"])):
         k = (re.sub(r"\W+", "", plat(e["title"])), e["start"][:10])
+        if de_ia(e):
+            autre = vus.get(k)
+            try:
+                if autre is not None and be._km([autre["lat"], autre["lon"]], [e["lat"], e["lon"]]) < 2:
+                    continue
+                k += (round(float(e["lat"]), 3), round(float(e["lon"]), 3))
+            except (KeyError, TypeError, ValueError):
+                continue
         if k not in vus:
-            vus.add(k)
+            vus[k] = e
             uniq.append(e)
     uniq.sort(key=lambda x: (x["start"], x["id"]))
     # une fiche Facebook (créée par n'importe qui) ne se fond jamais dans la fiche d'une autre source et ne la remplace
-    # jamais : « … - billets » au même endroit prenait la place de la fiche officielle (deuxième avis du 7/12)
+    # jamais : « … - billets » au même endroit prenait la place de la fiche officielle (deuxième avis du 7/12) ; une date
+    # d'un agenda lu par l'IA non plus (15/12), et elle ne se fond pas non plus dans une fiche Facebook
     de_fb = lambda x: str(x.get("source", "")).startswith("Facebook")
-    fbs = [e for e in uniq if de_fb(e)]
-    uniq = be.merge_duplicates([e for e in uniq if not de_fb(e)])
+    ias = [e for e in uniq if de_ia(e)]
+    fbs = [e for e in uniq if de_fb(e) and not de_ia(e)]
+    uniq = be.merge_duplicates([e for e in uniq if not de_fb(e) and not de_ia(e)])
     if fbs:
         par_jour = {}
         for e in uniq:
             par_jour.setdefault(e["start"][:10], []).append(e)
         uniq += [f for f in be.merge_duplicates(fbs) if not any(be._same_event(o, f) for o in par_jour.get(f["start"][:10], []))]
+        uniq.sort(key=lambda x: (x["start"], x["id"]))
+    if ias:
+        par_jour = {}
+        for e in uniq:
+            par_jour.setdefault(e["start"][:10], []).append(e)
+        uniq += [f for f in ias if not any(be._same_event(o, f) for o in par_jour.get(f["start"][:10], []))]
         uniq.sort(key=lambda x: (x["start"], x["id"]))
     # n'importe qui peut ouvrir un agenda OpenAgenda : un seul agenda ne peut pas remplir tout un fichier et en chasser les
     # autres événements (revue de sécurité du 1/12, étape 4 ; le plus gros agenda réel, Shotgun à Paris, en a 289)

@@ -119,9 +119,13 @@ def _image_en_texte(m, base):
     return f" ![img]({urljoin(base, src)}) " if src else m.group()
 
 
+TO_TEXT_MAX_HTML = 4_000_000            # au-delà, la page est coupée (la plus grosse page lue, Marché Gare, fait 1,8 Mo)
+
+
 def to_text(page, base, limit=60000):
     """Texte d'une page. Toutes les recherches restent proportionnelles à la taille de la page (revue du 15/12) :
     une balise s'arrête au premier « < » ou « > », jamais au bout d'une page piégée."""
+    page = page[:TO_TEXT_MAX_HTML]
     page = _sans_blocs(page)
     og = _image_principale(page)
     # garde les liens et images sous forme [texte](url) / ![](url)
