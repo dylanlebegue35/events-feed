@@ -44,6 +44,20 @@ PAS_SORTIE_FB = re.compile(
     r"cours (de|d')|\bcours hebdo|poker|\bTPS\b|voyage|autocar|\ben car\b|s[ée]jour|croisi[èe]re|"
     r"clases de|ateliers? de gestion|nouvelle session|inscriptions?\b|syndical|cercle de silence", re.I)
 
+# 14/12/2026 (relevé Corse) : lieux vérifiés à la main, que ni Vivyo ni le géocodeur ne trouvent par leur nom
+# (Théâtre Sant'Angelo : rue Saint-Angelo ; Sacré-Cœur et Sainte-Lucie : OpenStreetMap)
+LIEUX_SURS = {
+    "Théâtre San Angelo": (42.69425, 9.45017, "Bastia"),
+    "Église Sacré Coeur Ajaccio": (41.91655, 8.72927, "Ajaccio"),
+    "Sainte-Lucie De Porto-Vecchio, France": (41.69980, 9.34758, "Zonza"),
+    "Cathédrale Santa Maria Assunta Ajaccio": (41.91738, 8.73785, "Ajaccio"),
+    "San Carlu Jean Baptiste Caraffa Bastia": (42.69520, 9.44774, "Bastia"),
+}
+# gardée malgré peu d'intéressés sur cette page : le même marché de Noël en affiche 34 sur son autre page
+GARDES_A_LA_MAIN = {"1075455905567623"}
+# concerts à billets : Facebook n'affiche pas de compteur d'intéressés pour eux
+BILLETTERIE = re.compile(r"^candlelight\b", re.I)
+
 # la page Facebook ne donne pas de rubrique : quelques mots en plus des règles du robot
 CATS_FB = [("workshop", r"^\W*(atelier|stage)s?\b"), ("party", r"bachata|salsa|kizomba|milonga|\bswing\b|r[ée]veillon|jour de l.an|new year"),
            ("geek", r"cluedo|puzzle|jeux de soci[ée]t[ée]"), ("concert", r"symphoni|orchestre|\bonl\b|\bcnsmd\b|candlelight|tribute")]
@@ -168,6 +182,9 @@ def placer(lieu, ville, communes, noms_communes, lieux_connus):
     m_lieu = mots(lieu)
     if not m_lieu or m_lieu == mots(ville["nom"]):
         return None                        # « Nîmes, France » : la ville seule, pas un lieu
+    for nom, (la, lo, commune) in LIEUX_SURS.items():
+        if mots(nom) <= m_lieu and proche(la, lo):
+            return la, lo, commune, "lieu vérifié à la main"
     # 1) un lieu que Vivyo connaît déjà (bar, salle, musée…), par son nom
     for p in lieux_connus:
         mp = mots(p["name"])
@@ -225,6 +242,9 @@ def trier(brut, auj, villes, communes, lieux_de, deja):
         if not titre or not lieu:
             raisons["carte illisible"] += 1
             continue
+        titre = re.sub(r"\s*\|\s*Corsica\s*$", "", titre)    # la même annonce existe avec et sans ce suffixe
+        # « …, Ajaccio, 20000, Corsica, FR » ou « …// 20200 » : écritures que le géocodeur français ne comprend pas
+        lieu = re.sub(r",?\s*Corsica,\s*FR\s*$", "", lieu).replace("//", ",")
         q = quand(t[0], auj)
         if q == "récurrent":
             raisons["cours ou série (plus de 7 dates)"] += 1
@@ -239,7 +259,7 @@ def trier(brut, auj, villes, communes, lieux_de, deja):
         if debut.date() > horizon:
             raisons["dans plus de 60 jours"] += 1
             continue
-        if interet(stats) < 5:
+        if interet(stats) < 5 and not BILLETTERIE.search(titre) and str(fid) not in GARDES_A_LA_MAIN:
             raisons["moins de 5 intéressés"] += 1
             continue
         if R.fb_interdit(titre, lieu):          # avant le géocodeur : rien de personnel ne lui est envoyé
