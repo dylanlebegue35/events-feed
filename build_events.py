@@ -351,6 +351,9 @@ def align_forum(raw, text):
     return out
 
 
+PAGE_MIN_CARACTERES = 500       # la plus petite vraie page lue fait 2 800 caractères (Recyclart, 14/12)
+
+
 def pages():
     cfg = json.loads((HERE / "sources.json").read_text())["pages"]
     cache = json.loads(PAGE_CACHE_FILE.read_text()) if PAGE_CACHE_FILE.exists() else {}
@@ -362,6 +365,10 @@ def pages():
             if temps_ecoule(FIN_SOURCES):     # la dernière lecture de la page est reprise (ci-dessous) ; relue au passage suivant
                 raise RuntimeError("temps du robot écoulé")
             text = to_text(fetch(s["url"]), s["url"])
+            if len(text.strip()) < PAGE_MIN_CARACTERES:
+                # 13/12 19 h 41 et 14/12 17 h 02 : le Théâtre de Liège a renvoyé 74 caractères (page de blocage ou
+                # vide) ; l'IA y trouvait 0 spectacle et cette lecture vide remplaçait la bonne jusqu'au passage suivant
+                raise RuntimeError(f"page presque vide ({len(text.strip())} caractères)")
             basis, lines, read_info = text, None, {}
             if s.get("ignore_lines"):             # bandeau tiré au hasard à chaque ouverture : ce n'est pas un changement de la page
                 kept = [l for l in text.splitlines() if not re.match(s["ignore_lines"], l.strip())]
@@ -3002,8 +3009,33 @@ def wordpress_agendas():
                     ignores += 1
             REPORT.append({"source": s["name"], "ok": True, "recus": len(items), "gardes": gardes, "mal_formes": ignores})
         except Exception as ex:
-            REPORT.append({"source": s["name"], "ok": False, "erreur": str(ex)[:300]})
+            # 13/12 19 h 41 et 14/12 17 h 02 : réponse illisible (« Expecting value ») → 0 date au Comedy Ket et à
+            # 't Uilekot jusqu'au passage suivant. Les dates à venir de la dernière lecture réussie restent.
+            gardes = _wp_gardes(s["name"])
+            out += gardes
+            REPORT.append({"source": s["name"], "ok": False, "erreur": str(ex)[:300], "gardes_du_passage_precedent": len(gardes)})
     return out
+
+
+def _wp_gardes(nom):
+    """Les événements à venir d'un agenda WordPress dans le events.json précédent (sa dernière lecture réussie)."""
+    try:
+        anciens = json.loads(OUT.read_text(encoding="utf-8"))["events"]
+    except Exception:
+        return []
+    gardes = []
+    for e in anciens:
+        try:
+            if e.get("source") != nom or not str(e["id"]).startswith("wp-") or str(e["end"])[:10] < TODAY.isoformat():
+                continue
+            e = {k: v for k, v in e.items() if k != "sponsored"}     # la mise en avant est remise (ou non) par apply_sponsors
+            if e.pop("image_lieu", None):                            # photo du lieu : rechoisie à ce passage
+                e["image"] = None
+                e.pop("image_credit", None)
+            gardes.append(e)
+        except Exception:
+            continue
+    return gardes[:WP_MAX_PAR_SOURCE]
 
 
 def event_from_ai(r, source_name, poster_url=None, default_city="", default_venue=None, hint="culture"):
