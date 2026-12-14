@@ -51,5 +51,11 @@ test("pause à l'envers refusée", refuse({**base, "pauses": [["2027-01-31", "20
 test("fin un an plus tard refusée", refuse({**base, "end": "2027-01-02T02:00:00"}))
 test("chaque rendez-vous « rdv- » a une date de fin", all(e.get("until") for e in hebdos if e["id"].startswith("rdv-")))
 test("chaque fiche « rdv- » a sa position", all(isinstance(e.get(k), (int, float)) for e in tous if str(e.get("id")).startswith("rdv-") for k in ("lat", "lon")))
+rdv = [e for e in tous if str(e.get("id")).startswith("rdv-")]
+test("chaque fiche « rdv- » a un lien https", all(str(e.get("url")).startswith("https://") for e in rdv))
+test("chaque fiche « rdv- » est en Belgique", all(be._wp_en_belgique((e["lat"], e["lon"])) for e in rdv))
+test("identifiants « rdv- » uniques", len({e["id"] for e in rdv}) == len(rdv))
+test("aucun rendez-vous hebdomadaire après le 14/03/2027 sans relecture",
+     all(e["until"] <= "2027-03-14" for e in rdv if e.get("recurrence")))
 print(f"{ok}/{total} contrôles OK")
 sys.exit(0 if ok == total else 1)
