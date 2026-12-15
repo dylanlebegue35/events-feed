@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-15T18:01:34",
+  "genere": "2026-12-15T19:36:43",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -40,9 +40,9 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 54795,
-      "ia_a_trouve": 37,
-      "gardes": 37,
+      "page_caracteres": 53105,
+      "ia_a_trouve": 38,
+      "gardes": 38,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -51,9 +51,9 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41880,
-      "ia_a_trouve": 123,
-      "gardes": 123,
+      "page_caracteres": 41585,
+      "ia_a_trouve": 122,
+      "gardes": 122,
       "ecartes": 0,
       "extrait_reponse_ia": ""
     },
@@ -105,10 +105,10 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10717,
+      "page_caracteres": 10203,
       "ia_a_trouve": 9,
-      "gardes": 8,
-      "ecartes": 1,
+      "gardes": 7,
+      "ecartes": 2,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -174,8 +174,6 @@
       "ia_a_trouve": 5,
       "gardes": 5,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -227,23 +225,23 @@
       "source": "Café Cabron (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 34486,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-15",
       "ia_a_trouve": 58,
       "gardes": 28,
       "ecartes": 30
     },
     {
       "source": "Trefpunt (Gand)",
-      "ok": false,
+      "ok": true,
       "agenda_ia": true,
-      "erreur": "pas encore lu",
-      "ia_a_trouve": 0,
-      "gardes": 0,
-      "ecartes": 0
+      "lu_aujourd_hui": true,
+      "page_caracteres": 39342,
+      "morceaux": 1,
+      "reponses_coupees": 1,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 41,
+      "gardes": 13,
+      "ecartes": 28
     },
     {
       "source": "The Music Village (Bruxelles)",
@@ -331,8 +329,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 1,
-      "secondes": 50,
+      "appels_ia_du_jour": 2,
+      "secondes": 55,
       "sans_cle": false
     },
     {
@@ -562,8 +560,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 15,
-      "gardes": 14,
+      "recus": 0,
+      "gardes": 0,
       "mal_formes": 0
     },
     {
@@ -686,7 +684,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 60
+      "fusionnes": 58
     },
     {
       "source": "Fiches Facebook",
@@ -703,7 +701,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 143,
+      "pages_lues": 72,
       "pages_lues_par_ia": 25
     },
     {
@@ -719,29 +717,17 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Louvain, Bruges, Hasselt, Mons, Charleroi, Louvain-la-Neuve, Verviers, Huy, Tournai, Anvers"
-    },
-    {
-      "source": "Google : photos des lieux (gratuit)",
-      "ok": true,
-      "erreur": null,
-      "a_relire": 0,
-      "jamais_cherches": 60,
-      "a_rechercher": 0,
-      "cherches": 60,
-      "trouvees": 60,
-      "appels_gratuits": 180,
-      "restent": 0
+      "erreur": "villes gardées du passage précédent : Liège, Hasselt, Bruxelles, Mons, Charleroi, Louvain-la-Neuve, Huy, Arlon, Tournai, Gand, Bruges"
     },
     {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
-      "lues": 101,
-      "lectures_du_mois": 3031,
+      "lues": 102,
+      "lectures_du_mois": 3133,
       "plafond": 4300,
-      "notes_publiees": 8083,
-      "retires": 446,
+      "notes_publiees": 10748,
+      "retires": 380,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -759,31 +745,31 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 2013
+      "a_lire": 2675
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 617,
-      "en_attente_de_note": 3256
+      "publies": 60,
+      "en_attente_de_note": 3195
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 46,
-      "cartes": 2278,
-      "reservations": 238
+      "sites_lus": 49,
+      "cartes": 3234,
+      "reservations": 352
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 46
+      "fusionnes": 42
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "fixees_a_la_main": 2,
-      "gardees": 12670,
+      "gardees": 12726,
       "nouvelles": 59,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": []
@@ -791,21 +777,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 9251,
-      "fichiers_ecrits": 55,
+      "references": 9250,
+      "fichiers_ecrits": 1,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 3345,
-      "total": 3753,
-      "copiees_dans_posters": 82,
-      "grandes_versions": 140,
-      "photos_du_lieu": 99,
+      "avec_photo": 3364,
+      "total": 3824,
+      "copiees_dans_posters": 2,
+      "grandes_versions": 79,
+      "photos_du_lieu": 125,
       "copies_effacees": 0,
-      "pages_relues": 150,
-      "secondes": 238
+      "pages_relues": 77,
+      "secondes": 103
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -816,20 +802,20 @@
       "a_chercher": null,
       "restent": null,
       "appels_gratuits": 0,
-      "proposables": 1316,
-      "proposables_avec_photo": 979,
+      "proposables": 1335,
+      "proposables_avec_photo": 993,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 1936500
     }
   ],
-  "avec_image": 3345,
-  "total": 3753,
+  "avec_image": 3364,
+  "total": 3824,
   "photos": {
-    "sans_photo": 408,
+    "sans_photo": 460,
     "raisons": {
       "trop petite (334×272)": 1,
-      "aucune image": 302,
+      "aucune image": 354,
       "trop petite (285×227)": 1,
       "adresse cassée (202)": 55,
       "trop petite (480×360)": 1,
@@ -1176,6 +1162,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-1740972150338529",
+        "titre": "Punch Drunk Comedy : stand-up au Scott's Bar (en anglais)",
+        "lieu": "Scott's Bar",
+        "ville": "Bruxelles",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "rdv-concerts-gratuits-du-mercredi-2026-12-16",
         "titre": "Concerts gratuits du mercredi",
         "lieu": "Café Cabron",
@@ -1188,6 +1182,14 @@
         "titre": "Soirée de Noël du CB Jonfosse",
         "lieu": "L'Embuscade (étage)",
         "ville": "Liège",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1742681474192526",
+        "titre": "Rooftop Party au Chalet d'Altitude",
+        "lieu": "Le Chalet d'Altitude",
+        "ville": "Bruxelles",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1221,6 +1223,14 @@
         "lieu": "WZC Brasserie Waterrijk",
         "ville": "Grobbendonk",
         "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1159606646781456",
+        "titre": "Soprano et Daddy K : lancement de Viva for Life 2026",
+        "lieu": "Place Communale",
+        "ville": "La Louvière",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -1400,6 +1410,14 @@
         "raison": "pas une image JPEG, PNG ou WebP"
       },
       {
+        "id": "fbx-1381486570621135",
+        "titre": "Pierre de Maere, Noé Preszow, JUG et Beba Storm : showcase gratuit",
+        "lieu": "Place Communale",
+        "ville": "La Louvière",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "rdv-concerts-et-jam-du-vendredi-au-poste-2026-12-18",
         "titre": "Concerts et jam du vendredi au Poste",
         "lieu": "Le Poste",
@@ -1448,6 +1466,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-1993794768265375",
+        "titre": "Borinage Jump Night : Christmas Edition",
+        "lieu": "Borinage Jump (Rue Grande 208/M)",
+        "ville": "Mons",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-1647794180151242",
         "titre": "Grosse soirée hip-hop Yo Dubsta : Nun, open mic, DJ set",
         "lieu": "La Zone",
@@ -1460,6 +1486,22 @@
         "titre": "La dernière de l'année des Vendredis du Franchi (soirée jeux)",
         "lieu": "Salle Le Franchimontois",
         "ville": "Liège",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2105671696753941",
+        "titre": "Bleu Zèbre en concert",
+        "lieu": "ART-H (Ghlin)",
+        "ville": "Mons",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-4530659833815918",
+        "titre": "Soirée karaoké à la patinoire Arlon on Ice",
+        "lieu": "Arlon on Ice",
+        "ville": "Arlon",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1496,11 +1538,43 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-2295464004619257",
+        "titre": "Blast From The Past : early clubbing 90s et 00s",
+        "lieu": "Plein Publiek Brussels",
+        "ville": "Bruxelles",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-907305992414250",
+        "titre": "Ogives en concert : La mémoire des orages (Festival Frontières)",
+        "lieu": "Église Saint-Paul (Risquons-Tout)",
+        "ville": "Mouscron",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "rdv-la-milonga-del-viernes-a-fexhe-slins-2026-12-18",
         "titre": "La Milonga del Viernes à Fexhe-Slins",
         "lieu": "Otra Noche",
         "ville": "Juprelle",
         "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1445039480621865",
+        "titre": "Les Harry Cover au CC||",
+        "lieu": "Carolo Culture",
+        "ville": "Charleroi",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1417818243817002",
+        "titre": "Queen on Fire (vendredi)",
+        "lieu": "Le Stock",
+        "ville": "La Louvière",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -1536,11 +1610,27 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-29294169423602623",
+        "titre": "Brousse Club au RE|CORE",
+        "lieu": "RE|CORE (Brousse)",
+        "ville": "Hasselt",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "web-caf-cabron-anvers-db-cr-mekar-2026-12-18-100b25c2",
         "titre": "db crèmekar",
         "lieu": "Café Cabron",
         "ville": "Anvers",
         "source": "Café Cabron (Anvers)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-4475227839473714",
+        "titre": "Gecko & Friends : Martin Sao Pedro et MØ:YZ",
+        "lieu": "Gecko",
+        "ville": "Wavre",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -1624,6 +1714,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-2470282920442777",
+        "titre": "Mentissa, Skip the Use, Maguie et Tipik : showcase gratuit",
+        "lieu": "Place Communale",
+        "ville": "La Louvière",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "wp-habay-tourisme-march-de-no-l-hachy-2026-12-19-82160caf",
         "titre": "🎄Marché de Noël à Hachy",
         "lieu": "Fontaine de Hachy",
@@ -1672,6 +1770,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-1986674715651192",
+        "titre": "Soirée salsa et bachata au Blocry Sports Bar",
+        "lieu": "Blocry Sports Bar",
+        "ville": "Louvain-la-Neuve",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-1668124904958617",
         "titre": "🎄 Soirée de Noël – Boogie Woogie & Lindy Hop ! 🎉",
         "lieu": "Stade De Bielmont",
@@ -1688,6 +1794,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-1003945426052838",
+        "titre": "Queen on Fire (samedi)",
+        "lieu": "Le Stock",
+        "ville": "La Louvière",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "web-caf-cabron-anvers-waroux-2026-12-19-9fb95d86",
         "titre": "Waroux",
         "lieu": "Café Cabron",
@@ -1696,11 +1810,27 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-3967927050021644",
+        "titre": "International Party à la Scène Brussels (Just A Night)",
+        "lieu": "Scène Brussels",
+        "ville": "Bruxelles",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "rdv-club-cc-le-samedi-au-cafe-cafe-2026-12-19",
         "titre": "Club CC, le samedi au Café Café",
         "lieu": "Café Café",
         "ville": "Hasselt",
         "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2613897735689072",
+        "titre": "Fuse : Blawan (DJ set), Speedy J, Phara, Ako",
+        "lieu": "Fuse",
+        "ville": "Bruxelles",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -1733,6 +1863,14 @@
         "lieu": "Kerk Aaigem",
         "ville": "Erpe-Mere",
         "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1069326122662764",
+        "titre": "Vinylmatinee avec DJ Kill et Cedric Maes",
+        "lieu": "El Mono Pintado Records",
+        "ville": "Hasselt",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -2032,6 +2170,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-1122025086862496",
+        "titre": "Concert live de Lunise puis jam acoustique",
+        "lieu": "Butcher",
+        "ville": "Louvain-la-Neuve",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "nuit2-ld-8d85bc2c1853a2",
         "titre": "Jumpsky Trampolinepark aalst",
         "lieu": "Sporthal Steenberg",
@@ -2069,6 +2215,14 @@
         "lieu": "Haachtsebaan 85A, 3140",
         "ville": "Keerbergen",
         "source": "Heemmuseum De Botermolen",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2356597764745169",
+        "titre": "Noël aux Jeux : The Family After Party",
+        "lieu": "Jeux d'Hiver",
+        "ville": "Bruxelles",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -2286,200 +2440,32 @@
         "ville": "Anvers",
         "source": "manuel",
         "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-e9491f2a8dae57",
-        "titre": "OKRA",
-        "lieu": "PC Feria",
-        "ville": "Juprelle",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-zik-zak-ittre-r-veillon-nouvel-an-2026-12-31-409d0a39",
-        "titre": "Réveillon nouvel an",
-        "lieu": "Zik-Zak",
-        "ville": "Ittre",
-        "source": "manuel",
-        "raison": "adresse cassée (202)"
-      },
-      {
-        "id": "fbx-1828380975039019",
-        "titre": "Nouvel An gratuit au Barbie's House : Let's go 2027",
-        "lieu": "Barbie's House",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2116811912396909",
-        "titre": "New Year 2027 à l'Escape (R.K. Project)",
-        "lieu": "Escape Underground",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1987086532456635",
-        "titre": "Nouvel An solidaire de la Casa Nica",
-        "lieu": "Casa Nicaragua",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-857023467023541",
-        "titre": "Nouvel An Dance4You : salsa, bachata, années 80 à 2000",
-        "lieu": "Dance4You School",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1348969547201899",
-        "titre": "Soirée du Nouvel An à Ma Campagne (entrée libre, DJ Rike)",
-        "lieu": "À Ma Campagne",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit-feu-d-artifice-du-nouvel-an-a-namur-2026-12-31",
-        "titre": "Feu d'artifice du Nouvel An à Namur",
-        "lieu": "Confluence",
-        "ville": "Namur",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2210826859810242",
-        "titre": "🎉 Nieuwjaar @DeKelt 🎉",
-        "lieu": "Joseph Possozplein 6, Halle, België",
-        "ville": "Hal",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-6c88e109ffd439",
-        "titre": "DIDO's NEW YEAR - nieuwjaarsfuif",
-        "lieu": "Jeugdhuis Dido",
-        "ville": "Erpe-Mere",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1458939772850300",
-        "titre": "House party du 1er janvier au Barbie's House",
-        "lieu": "Barbie's House",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-cactus-dernier-chapitre-2027-01-02",
-        "titre": "Cactus Club : la toute dernière soirée",
-        "lieu": "Cactus Club",
-        "ville": "Auderghem",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-ee73214f0b4fb5",
-        "titre": "Word Luthier voor 1 dag... Bouw je eigen banjo , samen met je (klein)kinderen\".",
-        "lieu": "STRinGstruments WorXhop",
-        "ville": "Reet (Rumst)",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-82d270f62fa9d0",
-        "titre": "Workshop 'Kinderen maken zelf 2 percussie-instrumentjes, KLEPPER en RITSER\"",
-        "lieu": "STRinGstruments WorXhop",
-        "ville": "Reet (Rumst)",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1109686675427982",
-        "titre": "Choucroute du Nouvel An + karaoké autotuné",
-        "lieu": "PULP Brasserie Urbaine",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-salon-de-tango-2027-01-02",
-        "titre": "Salon de tango",
-        "lieu": "Danshuis De Ingang",
-        "ville": "Gand",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-890709814105257",
-        "titre": "The Night Party au Barbie's House",
-        "lieu": "Barbie's House",
-        "ville": "Liège",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-club-cc-le-samedi-au-cafe-cafe-2027-01-02",
-        "titre": "Club CC, le samedi au Café Café",
-        "lieu": "Café Café",
-        "ville": "Hasselt",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-8dea278cd09de6",
-        "titre": "Al Kantaar",
-        "lieu": "Madam Fortuna",
-        "ville": "Anvers",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-milonga-du-dimanche-a-la-mi-lune-2027-01-03",
-        "titre": "Milonga du dimanche à La Mi'Lune",
-        "lieu": "La Mi'Lune",
-        "ville": "Liège",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-stand-up-du-dimanche-au-joker-2027-01-03",
-        "titre": "Stand-up du dimanche au Joker",
-        "lieu": "Café The Joker",
-        "ville": "Anvers",
-        "source": "manuel",
-        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 3753,
-    "photo": 3345,
-    "debut": 3219,
-    "fin": 1786,
-    "prix": 1095,
-    "reservation": 2626,
-    "adresse": 3583
+    "total": 3824,
+    "photo": 3364,
+    "debut": 3297,
+    "fin": 1776,
+    "prix": 1193,
+    "reservation": 2619,
+    "adresse": 3654
   },
-  "minutes": 28.1,
+  "minutes": 30.2,
   "durees": {
-    "Spa-Francorchamps": 7,
+    "Spa-Francorchamps": 10,
     "Manuel": 0,
     "Pages web (IA)": 162,
-    "Agendas WordPress": 119,
+    "Agendas WordPress": 123,
     "Dépôt": 0,
-    "Propositions de l'app": 1,
+    "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 29,
+    "Ticketmaster": 24,
     "Doublons": 1,
-    "Pages des billetteries": 604,
-    "Lieux": 523,
-    "Photos des événements": 238,
+    "Pages des billetteries": 601,
+    "Lieux": 789,
+    "Photos des événements": 103,
     "Photos des hôtels": 0
   }
 }
