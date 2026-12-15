@@ -37,6 +37,15 @@ evs = R.rendez_vous_fr(maintenant, horizon)
 verif("be.TODAY remis comme avant", R.be.TODAY == avant)
 verif("des séances à venir", len(evs) > 100)
 verif("identifiants uniques", len({e["id"] for e in evs}) == len(evs))
+# 15/12 : 26 fiches du jour sans heure de fin ou sur plusieurs jours étaient sautées sans un mot
+def _fin_ok(x):
+    try:
+        a, b = datetime.fromisoformat(x["start"]), datetime.fromisoformat(x["end"])
+        return a <= b <= a + timedelta(hours=24)
+    except (KeyError, TypeError, ValueError):
+        return False
+sans_fin = [x.get("id") for x in VRAI if not _fin_ok(x)]
+verif(f"chaque fiche a une fin, 24 h au plus après le début {sans_fin[:3]}", not sans_fin)
 verif("toutes dans les 60 jours", all(maintenant.isoformat() <= e["end"] and e["start"] <= horizon.isoformat() for e in evs))
 verif("liens https", all(str(e["url"]).startswith("https://") for e in VRAI))
 verif("pas de rendez-vous hebdomadaire au-delà du 14/03/2027", all(e["until"] <= "2027-03-14" for e in VRAI if e.get("recurrence")))
