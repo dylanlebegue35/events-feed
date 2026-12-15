@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:31:48",
+ "generated": "2026-12-15T14:02:40",
  "events": [
   {
    "id": "dt-e37589da-2d57-39c5-b1d3-6f752b6cc7af",
@@ -17,28 +17,6 @@
    "page_url": null,
    "summary": "Ouverture du domaine skiable de Valloire uniquement (Sétaz + Crey du Quart)",
    "price_from": 32.5,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-7d5450a8-183e-34df-a276-ecc8df3e8e25",
-   "title": "Atelier découverte fartage et réparation de skis",
-   "category": "sport",
-   "venue": "La Chal",
-   "city": "Saint-Jean-d'Arves",
-   "lat": 45.214335,
-   "lon": 6.263788,
-   "start": "2026-12-14T16:30:00",
-   "end": "2026-12-14T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Après cette démonstration, l’entretien des skis n’aura plus de secrets pour vous ! Inscription préalable obligatoire en Office de Tourisme La Chal",
-   "price_from": null,
    "free": null,
    "hours": null,
    "audience": [],
@@ -113,6 +91,35 @@
    "image_lieu": true
   },
   {
+   "id": "rdv-soiree-opening-des-saisonniers-aux-menuires-les-menuires-12-17",
+   "title": "Soirée opening des saisonniers aux Menuires",
+   "category": "party",
+   "venue": "Au Break, Les Menuires (Les Belleville)",
+   "city": "Les Menuires",
+   "lat": 45.324274,
+   "lon": 6.538896,
+   "start": "2026-12-17T18:00:00",
+   "end": "2026-12-17T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.lesbelleville.fr/event/soiree-opening-des-saisonniers/",
+   "page_url": "https://www.lesbelleville.fr/event/soiree-opening-des-saisonniers/",
+   "summary": "Soirée opening des saisonniers aux Menuires",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "73440 Les Menuires",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "ski"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-85861cc7-9018-3ff1-a777-9deb767fe71b",
    "title": "Tournoi de Ping Pong",
    "category": "sport",
@@ -133,6 +140,35 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-concert-de-coverdose-au-rambler-meribel-12-17",
+   "title": "Concert de Coverdose au Rambler",
+   "category": "concert",
+   "venue": "Le Rambler, Méribel-Mottaret",
+   "city": "Méribel",
+   "lat": 45.373795,
+   "lon": 6.580963,
+   "start": "2026-12-17T22:00:00",
+   "end": "2026-12-18T01:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/concert-de-coverdose/",
+   "page_url": "https://www.meribel.net/apidae/concert-de-coverdose/",
+   "summary": "Concert de Coverdose au Rambler",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "Centre commercial du Ruitor, 73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-d9d4142e-1306-314b-8fd1-1d732959a06d",
@@ -177,6 +213,35 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-soiree-vinyles-wax-on-wax-off-au-rambler-meribel-12-18",
+   "title": "Soirée vinyles Wax On Wax Off au Rambler",
+   "category": "party",
+   "venue": "Le Rambler, Méribel-Mottaret",
+   "city": "Méribel",
+   "lat": 45.373795,
+   "lon": 6.580963,
+   "start": "2026-12-18T22:00:00",
+   "end": "2026-12-19T01:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/soiree-vinyles-avec-wax-on-wax-off/",
+   "page_url": "https://www.meribel.net/apidae/soiree-vinyles-avec-wax-on-wax-off/",
+   "summary": "Soirée vinyles Wax On Wax Off au Rambler",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "Centre commercial du Ruitor, 73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-78975220",
@@ -268,6 +333,35 @@
    "image_lieu": true
   },
   {
+   "id": "rdv-concert-apres-ski-de-ben-vickers-au-rambler-meribel-12-21",
+   "title": "Concert après-ski de Ben Vickers au Rambler",
+   "category": "concert",
+   "venue": "Le Rambler, Méribel-Mottaret",
+   "city": "Méribel",
+   "lat": 45.373795,
+   "lon": 6.580963,
+   "start": "2026-12-21T17:30:00",
+   "end": "2026-12-21T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/concert-apres-ski-avec-ben-vickers/",
+   "page_url": "https://www.meribel.net/apidae/concert-apres-ski-avec-ben-vickers/",
+   "summary": "Concert après-ski de Ben Vickers au Rambler",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "Centre commercial du Ruitor, 73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert",
+    "après-ski"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-01b25eb5-6d74-31dd-bbfa-19be2642c60c",
    "title": "Marché d'artisans et producteurs spécial Noël",
    "category": "food",
@@ -334,6 +428,64 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-concert-de-manmax-au-rambler-meribel-12-22",
+   "title": "Concert de ManMax au Rambler",
+   "category": "concert",
+   "venue": "Le Rambler, Méribel-Mottaret",
+   "city": "Méribel",
+   "lat": 45.373795,
+   "lon": 6.580963,
+   "start": "2026-12-22T22:00:00",
+   "end": "2026-12-23T01:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/concert-de-manmax/",
+   "page_url": "https://www.meribel.net/apidae/concert-de-manmax/",
+   "summary": "Concert de ManMax au Rambler",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "Centre commercial du Ruitor, 73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-concert-en-terrasse-de-mister-martin-au-rambler-meribel-12-23",
+   "title": "Concert en terrasse de Mister Martin au Rambler",
+   "category": "concert",
+   "venue": "Le Rambler, Méribel-Mottaret",
+   "city": "Méribel",
+   "lat": 45.373795,
+   "lon": 6.580963,
+   "start": "2026-12-23T17:30:00",
+   "end": "2026-12-23T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/concert-en-terrasse-de-mister-martin/",
+   "page_url": "https://www.meribel.net/apidae/concert-en-terrasse-de-mister-martin/",
+   "summary": "Concert en terrasse de Mister Martin au Rambler",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "Centre commercial du Ruitor, 73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert",
+    "après-ski"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-619ebf52-dafd-376b-b1dc-f393db111d9a",
    "title": "Arrivée du Père Noël, descente aux flambeaux de l'ESF et feu d'artifice",
    "category": "sport",
@@ -355,6 +507,35 @@
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)",
    "image_lieu": true
+  },
+  {
+   "id": "rdv-arrivee-du-pere-noel-flambeaux-et-feu-dartifice-a-meribel-meribel-12-24",
+   "title": "Arrivée du Père Noël, flambeaux et feu d’artifice à Méribel",
+   "category": "culture",
+   "venue": "Front de neige de Méribel",
+   "city": "Méribel",
+   "lat": 45.393782,
+   "lon": 6.566993,
+   "start": "2026-12-24T17:30:00",
+   "end": "2026-12-24T19:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/arrivee-du-pere-noel-descente-aux-flambeaux-de-lesf-et-feu-dartifice/",
+   "page_url": "https://www.meribel.net/apidae/arrivee-du-pere-noel-descente-aux-flambeaux-de-lesf-et-feu-dartifice/",
+   "summary": "Arrivée du Père Noël, flambeaux et feu d’artifice à Méribel",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "Front de neige, 73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "ski"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-51a76842-ef24-3ba9-aac8-5ac38062fa25",
@@ -445,6 +626,35 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-concerts-et-dj-sets-apres-ski-au-chrismaran-meribel-12-29-2026-12-29",
+   "title": "Concerts et DJ sets après-ski au Chrismaran",
+   "category": "party",
+   "venue": "Le Chrismaran, Méribel-Mottaret",
+   "city": "Méribel",
+   "lat": 45.373795,
+   "lon": 6.580963,
+   "start": "2026-12-29T16:00:00",
+   "end": "2026-12-29T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/apres-ski-musical-au-chrismaran/",
+   "page_url": "https://www.meribel.net/apidae/apres-ski-musical-au-chrismaran/",
+   "summary": "Concerts et DJ sets après-ski au Chrismaran",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": "Chaque mardi de 16 h à 18 h",
+   "address": "73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "ski"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-7ccf7452-a772-3c91-9162-bf78d9a9b861",
    "title": "Célébration du Nouvel An",
    "category": "sport",
@@ -467,6 +677,151 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-warm-up-du-nouvel-an-a-la-chaudanne-meribel-12-31",
+   "title": "Warm up du Nouvel An à La Chaudanne",
+   "category": "party",
+   "venue": "La Chaudanne, Méribel",
+   "city": "Méribel",
+   "lat": 45.393782,
+   "lon": 6.566993,
+   "start": "2026-12-31T16:30:00",
+   "end": "2026-12-31T18:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/warm-up-du-nouvel-an/",
+   "page_url": "https://www.meribel.net/apidae/warm-up-du-nouvel-an/",
+   "summary": "Après-ski avec DJ Rio avant le réveillon",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "La Chaudanne, 73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "ski"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-descente-aux-flambeaux-et-feu-dartifice-du-31-a-meribel-meribel-12-31",
+   "title": "Descente aux flambeaux et feu d’artifice du 31 à Méribel",
+   "category": "culture",
+   "venue": "Front de neige de Méribel",
+   "city": "Méribel",
+   "lat": 45.393782,
+   "lon": 6.566993,
+   "start": "2026-12-31T18:30:00",
+   "end": "2026-12-31T20:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/descente-aux-flambeaux-de-lesf-et-feu-dartifice/",
+   "page_url": "https://www.meribel.net/apidae/descente-aux-flambeaux-de-lesf-et-feu-dartifice/",
+   "summary": "Descente aux flambeaux et feu d’artifice du 31 à Méribel",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "Front de neige, 73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "ski"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-dancefloor-du-nouvel-an-avec-la-folie-douce-a-meribel-meribel-12-31",
+   "title": "Dancefloor du Nouvel An avec la Folie Douce à Méribel",
+   "category": "party",
+   "venue": "Front de neige de Méribel",
+   "city": "Méribel",
+   "lat": 45.393782,
+   "lon": 6.566993,
+   "start": "2026-12-31T22:30:00",
+   "end": "2027-01-01T01:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/dancefloor-du-nouvel-an-avec-la-folie-douce/",
+   "page_url": "https://www.meribel.net/apidae/dancefloor-du-nouvel-an-avec-la-folie-douce/",
+   "summary": "Discothèque à ciel ouvert, show, DJ et feu d’artifice",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "Front de neige, 73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "ski"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-reveillon-en-live-au-rambler-avec-hook-meribel-12-31",
+   "title": "Réveillon en live au Rambler avec Hook",
+   "category": "party",
+   "venue": "Le Rambler, Méribel-Mottaret",
+   "city": "Méribel",
+   "lat": 45.373795,
+   "lon": 6.580963,
+   "start": "2026-12-31T23:00:00",
+   "end": "2027-01-01T03:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/soiree-du-31-decembre-en-live-avec-jessandwest/",
+   "page_url": "https://www.meribel.net/apidae/soiree-du-31-decembre-en-live-avec-jessandwest/",
+   "summary": "Réveillon en live au Rambler avec Hook",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "Centre commercial du Ruitor, 73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-soiree-vinyles-wax-on-wax-off-au-rambler-meribel-01-08",
+   "title": "Soirée vinyles Wax On Wax Off au Rambler",
+   "category": "party",
+   "venue": "Le Rambler, Méribel-Mottaret",
+   "city": "Méribel",
+   "lat": 45.373795,
+   "lon": 6.580963,
+   "start": "2027-01-08T22:00:00",
+   "end": "2027-01-09T01:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/soiree-vinyles-avec-wax-on-wax-off/",
+   "page_url": "https://www.meribel.net/apidae/soiree-vinyles-avec-wax-on-wax-off/",
+   "summary": "Soirée vinyles Wax On Wax Off au Rambler",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "Centre commercial du Ruitor, 73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-79386151",
    "title": "Disconnect Festival - Val Thorens - 9 to 14 January",
    "category": "festival",
@@ -487,6 +842,35 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Shotgun)"
+  },
+  {
+   "id": "rdv-concert-de-jessandwest-au-rambler-meribel-01-28",
+   "title": "Concert de JessandWest au Rambler",
+   "category": "concert",
+   "venue": "Le Rambler, Méribel-Mottaret",
+   "city": "Méribel",
+   "lat": 45.373795,
+   "lon": 6.580963,
+   "start": "2027-01-28T22:00:00",
+   "end": "2027-01-29T01:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.meribel.net/apidae/concert-de-jessandwest/",
+   "page_url": "https://www.meribel.net/apidae/concert-de-jessandwest/",
+   "summary": "Concert de JessandWest au Rambler",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "Centre commercial du Ruitor, 73550 Méribel",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
   }
  ]
 }

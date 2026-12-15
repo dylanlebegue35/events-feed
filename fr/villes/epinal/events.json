@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:29:31",
+ "generated": "2026-12-15T14:00:46",
  "events": [
   {
    "id": "dt-6f19f783-c5d1-3c8f-95f0-550129a37949",
@@ -355,6 +355,28 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "dt-3d19f335-402b-33da-8d94-895178888b1a",
+   "title": "Marché de Noël",
+   "category": "fair",
+   "venue": "Plombières-les-Bains",
+   "city": "Plombières-les-Bains",
+   "lat": 47.9655169176021,
+   "lon": 6.45981082262391,
+   "start": "2026-12-19T10:00:00",
+   "end": "2026-12-20T23:00:00",
+   "image": "https://opendata.sitlor.fr/photos/885/885007863_4_800x600.jpeg",
+   "image_credit": "mairie",
+   "url": "https://www.plombieres-les-bains.fr/",
+   "page_url": null,
+   "summary": "Plombières-les-Bains s’illumine ! Depuis 30 ans, le Marché de Noël de Plombières nous offre sa magie et ses lumières font scintiller les yeux des petits et des grands. Venez retrouver les chalets de bois qui s’animent pour embaumer l’air de délicieuses odeurs de pain d'épices, de marrons grillés et de vin chaud. Partagez avec nous la chaleur, le rire et la promesse de belles fêtes de fin d'année dans l’un des plus beau Marché de Noël des Vosges. À ne pas manquer, l’espace Berlioz et sa première",
+   "price_from": null,
+   "free": true,
+   "hours": "2 dates : sam. 19 et dim. 20 déc.",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
    "id": "dt-19eee924-d362-371d-adae-6ed844d9f738",
    "title": "Théâtre forum 'Mal être chez les jeunes'",
    "category": "theatre",
@@ -372,28 +394,6 @@
    "price_from": null,
    "free": true,
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-3d19f335-402b-33da-8d94-895178888b1a",
-   "title": "Marché de Noël",
-   "category": "fair",
-   "venue": "Plombières-les-Bains",
-   "city": "Plombières-les-Bains",
-   "lat": 47.9655169176021,
-   "lon": 6.45981082262391,
-   "start": "2026-12-19T14:00:00",
-   "end": "2026-12-20T23:00:00",
-   "image": "https://opendata.sitlor.fr/photos/885/885007863_4_800x600.jpeg",
-   "image_credit": "mairie",
-   "url": "https://www.plombieres-les-bains.fr/",
-   "page_url": null,
-   "summary": "Plombières-les-Bains s’illumine ! Depuis 30 ans, le Marché de Noël de Plombières nous offre sa magie et ses lumières font scintiller les yeux des petits et des grands. Venez retrouver les chalets de bois qui s’animent pour embaumer l’air de délicieuses odeurs de pain d'épices, de marrons grillés et de vin chaud. Partagez avec nous la chaleur, le rire et la promesse de belles fêtes de fin d'année dans l’un des plus beau Marché de Noël des Vosges. À ne pas manquer, l’espace Berlioz et sa première",
-   "price_from": null,
-   "free": true,
-   "hours": "2 dates : sam. 19 et dim. 20 déc.",
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
@@ -1084,6 +1084,35 @@
    "tags": [],
    "source": "Ticketmaster",
    "image_lieu": true
+  },
+  {
+   "id": "rdv-la-souris-verte-soiree-de-lancement-avec-quatre-groupes-2027-01-14",
+   "title": "Soirée de lancement avec quatre groupes",
+   "category": "concert",
+   "venue": "La Souris Verte",
+   "city": "Épinal",
+   "lat": 48.175632,
+   "lon": 6.444018,
+   "start": "2027-01-14T18:30:00",
+   "end": "2027-01-14T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://lasourisverte-epinal.fr/agenda/soiree-de-lancement/",
+   "page_url": "https://lasourisverte-epinal.fr/agenda/soiree-de-lancement/",
+   "summary": "Soirée gratuite avec quatre groupes locaux sur la petite scène",
+   "price_from": null,
+   "free": true,
+   "price_note": "Réservation obligatoire",
+   "hours": "Dès 18 h 30",
+   "address": "17 rue des États-Unis, 88000 Épinal",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert",
+    "entre potes"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-1bd9e9d6-d521-333b-9116-bfc930ed6bfe",
