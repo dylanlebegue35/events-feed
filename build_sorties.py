@@ -25,6 +25,11 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
+# QR code et bloc « Partager cette page » (15/12/2026) : copie de marketing/qr/qr_svg.py (dépôt studio-apps),
+# Python pur, rien à installer sur GitHub Actions. Le script du bloc est autorisé par son empreinte dans la CSP
+# du Worker vivyo-sorties : ne pas modifier qr_svg.py ici sans refaire la même chose là-bas.
+from qr_svg import bloc_partage
+
 ICI = Path(__file__).resolve().parent
 SORTIE = ICI / "sorties"
 BRUXELLES = ZoneInfo("Europe/Brussels")
@@ -417,6 +422,8 @@ footer a{text-decoration:none}
 
 
 def page(titre, description, chemin, corps, ld, image=None, metas=""):
+    # l'adresse de la page (canonique, lien et QR du bloc de partage) : toujours https://vivyo.app + un chemin
+    # calculé ici (ville connue, slug ou identifiant vérifiés), jamais un lien venu d'un événement
     url = SITE + chemin
     # bandeau de Safari : « Ouvrir » si Vivyo est installé (l'app reçoit cette adresse), sinon « Obtenir »
     banniere = f'<meta name="apple-itunes-app" content="app-id={APP_ID}, app-argument={e(url)}">'
@@ -446,6 +453,7 @@ def page(titre, description, chemin, corps, ld, image=None, metas=""):
 <body>
 <nav class="nav"><a class="logo" href="{SITE}/">vivyo</a><a class="app" href="{APP_STORE}">Télécharger l'app</a></nav>
 {corps}
+{bloc_partage(url)}
 <footer><span>© {datetime.now(BRUXELLES).year} Vivyo · Belgique</span><a href="{SITE}/">Accueil</a><a href="{SITE}/sorties">Toutes les villes</a><a href="{SITE}/pro">Organisateurs</a><a href="{SITE}/conditions">Conditions</a><a href="{SITE}/confidentialite">Confidentialité</a><a href="mailto:contact@vivyo.app">contact@vivyo.app</a><a href="https://www.instagram.com/vivyoapp" rel="me noopener">Instagram @vivyoapp</a><a href="https://www.tiktok.com/@vivyoapp" rel="me noopener">TikTok @vivyoapp</a><a href="https://www.facebook.com/Vivyo.officiel" rel="me noopener">Facebook</a></footer>
 </body>
 </html>
