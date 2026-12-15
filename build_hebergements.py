@@ -119,7 +119,8 @@ def communes():
 
 def construire(elements):
     villes = communes()
-    lieux, ecartes = [], {"sans point": 0, "fermé ou privé": 0, "nom vague": 0, "doublon": 0}
+    import adresses_hebergements as ah
+    lieux, ecartes = [], {"sans point": 0, "fermé ou privé": 0, "nom vague": 0, "doublon": 0, "texte suspect": 0}
     for e in elements:
         t = e.get("tags") or {}
         kind = t.get("tourism")
@@ -136,6 +137,9 @@ def construire(elements):
         if len(nom) < 3 or plat(nom) in GENERIQUES:
             ecartes["nom vague"] += 1
             continue
+        if ah.suspect(nom):          # lien, numéro de téléphone ou « vivyo » dans le nom : écarté (revue du 16/12/2026)
+            ecartes["texte suspect"] += 1
+            continue
         libelle = LIBELLES[kind]
         if kind == "hotel" and etoiles(t):
             libelle += f" {etoiles(t)} étoile" + ("s" if etoiles(t) > 1 else "")
@@ -145,9 +149,14 @@ def construire(elements):
             proche = min(villes, key=lambda c: km(lat, lon, c[1], c[2]))
             ville = proche[0] if km(lat, lon, proche[1], proche[2]) <= 20 else None
         ville = ville or propre(t.get("addr:city"))
+        adr = adresse(t) or ""
+        if ah.suspect(adr):          # une adresse avec un lien ou un numéro : l'hôtel reste, sans adresse
+            adr = ""
+        if ah.suspect(ville):
+            ville = None
         lieux.append({"id": f"osm-{e['type']}-{e['id']}", "name": nom[:120], "kind": kind, "kind_label": libelle,
                       "city": (ville or "")[:60] or None, "lat": round(float(lat), 6), "lon": round(float(lon), 6),
-                      "address": (adresse(t) or "")[:300] or None, "website": site(t)})
+                      "address": adr[:300] or None, "website": site(t)})
     # le même hôtel noté deux fois (le bâtiment et un point) : même nom à moins de 150 m → on garde celui qui a un site
     lieux.sort(key=lambda p: (plat(p["name"]), p["website"] is None, p["id"]))
     gardes = []
@@ -214,7 +223,9 @@ def adresses(lieux, essai=False):
     except Exception as ex:
         sys.exit(f"hebergements_slugs.json illisible ({type(ex).__name__}) : on ne repart pas de zéro, les QR déjà imprimés changeraient.")
     avant = len(registre)
-    nouvelles, gardees, partagees = ah.attribuer(lieux, par_id, registre, be.slug_auto, be._couper_slug)
+    nouvelles, gardees, partagees, deplacees = ah.attribuer(lieux, par_id, registre, be.slug_auto, be._couper_slug)
+    if deplacees:
+        print(f"  ATTENTION : {deplacees} hôtel(s) déplacé(s) vers une autre adresse (la sienne était devenue celle d'un lieu)")
     c = ah.controler(lieux, par_id)
     if any(c.values()):
         sys.exit(f"Adresses des hébergements incohérentes {c} : rien n'est écrit.")

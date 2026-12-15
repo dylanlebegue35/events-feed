@@ -18,6 +18,7 @@ Règles (les mêmes que pour places.json, build_events.attribuer_slugs) :
 Ce module n'a besoin d'aucun réseau et n'importe rien du robot : slug_auto et _couper_slug lui sont donnés.
 """
 import json
+import unicodedata
 import re
 from pathlib import Path
 
@@ -62,6 +63,19 @@ def ecrire_registre(registre, chemin=REGISTRE):
     tmp.replace(chemin)
 
 
+_SUSPECT = re.compile(
+    r"https?:|www\.|\[\.\]|vivyo|(?:\d[ ().\-/_]{0,2}){9,}"
+    r"|\b[a-z0-9-]{2,}\.(?:com|be|net|org|io|ly|me|gl|eu|fr|nl|de|app|xyz|info|shop|club|site|online|link|gg|to|co|do|uk|us|ru|cc|tk|ml"
+    r"|top|biz|pro|page|live|store|tech|fun|vip|cn|in|es|it|ch|lu)\b", re.I)
+
+
+def suspect(texte):
+    """16/12/2026 (revue de sécurité) : le nom et l'adresse d'un hôtel viennent d'OpenStreetMap, que tout le monde peut
+    modifier. Un texte avec un lien, un numéro de téléphone (9 chiffres ou plus) ou « vivyo » n'a pas sa place dans la liste.
+    Même règle que `suspect` du Worker (worker.js)."""
+    return isinstance(texte, str) and bool(_SUSPECT.search(unicodedata.normalize("NFKC", texte)))
+
+
 def adresses_des_lieux(chemin):
     """{identifiant: adresse} des lieux de places.json (ceux qui ont une adresse valide)."""
     d = json.loads(Path(chemin).read_text(encoding="utf-8"))
@@ -71,9 +85,12 @@ def adresses_des_lieux(chemin):
 
 def attribuer(hotels, places_par_id, registre, slug_auto, couper):
     """Donne une adresse à chaque hôtel de la liste (clé « slug », modifie `hotels` et `registre`).
-    Renvoie (nouvelles, gardees, partagees) : adresses créées, adresses reprises de la mémoire ou du fichier, adresses
-    reprises d'un lieu de places.json (même objet OpenStreetMap).
-    Un lieu qui existe déjà garde son adresse : celles des lieux et de la mémoire sont réservées d'avance."""
+    Renvoie (nouvelles, gardees, partagees, deplacees) : adresses créées, adresses reprises de la mémoire ou du fichier,
+    adresses reprises d'un lieu de places.json (même objet OpenStreetMap), et hôtels déplacés (déjà comptés dans « nouvelles »).
+    Un lieu qui existe déjà garde son adresse : celles des lieux et de la mémoire sont réservées d'avance.
+    16/12/2026 (revue de sécurité) : si l'adresse notée d'un hôtel est devenue celle d'un AUTRE lieu (course entre le robot et
+    la génération, lieu revenu après une absence), c'est l'hôtel qui reçoit une autre adresse, jamais le lieu : sans cela le
+    contrôle du robot restait rouge et la liste des hôtels ne pouvait plus se mettre à jour."""
     pris_lieux = set(places_par_id.values())
     proprietaire = {}                                   # adresse -> identifiant de l'hôtel à qui elle est notée
     for i in sorted(registre):
@@ -90,10 +107,16 @@ def attribuer(hotels, places_par_id, registre, slug_auto, couper):
             continue                                    # c'est l'adresse d'un autre lieu
         registre[i] = s
         proprietaire[s] = i
-    nouvelles = gardees = partagees = 0
+    nouvelles = gardees = partagees = deplacees = 0
     for h in sorted(hotels, key=lambda h: h["id"]):
         i = h["id"]
         s = registre.get(i)
+        if s is not None and s in pris_lieux and places_par_id.get(i) != s:
+            del registre[i]                             # l'adresse notée est celle d'un autre lieu : l'hôtel en reçoit une autre
+            if proprietaire.get(s) == i:
+                del proprietaire[s]
+            s = None
+            deplacees += 1
         if s is not None:                               # déjà notée : elle ne change plus jamais
             h["slug"] = s
             gardees += 1
@@ -112,7 +135,7 @@ def attribuer(hotels, places_par_id, registre, slug_auto, couper):
         registre[i] = h["slug"] = s
         proprietaire[s] = i
         nouvelles += 1
-    return nouvelles, gardees, partagees
+    return nouvelles, gardees, partagees, deplacees
 
 
 def controler(hotels, places_par_id):
