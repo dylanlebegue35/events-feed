@@ -271,6 +271,35 @@ seances = R.rendez_vous_fr(maintenant, horizon)
 verif("preuve C : un page_url étranger est remplacé par le lien du lieu", seances and all(e["page_url"] == x["url"] for e in seances))
 vraies = json.loads((FEED / "fr" / "rendez_vous.json").read_text())["events"]
 verif("liens : toutes les fiches du dépôt passent le contrôle", all(R.rdv_lien_ok(e["url"], e["venue"]) for e in vraies))
+
+# revue de sécurité du 15/12 (nuit) : extensions, punycode, redirecteurs, position, champs libres
+for faux, salle in (("https://lachouette-gratuit.top/paye", "La Chouette"), ("https://comedy.xyz/", "Le Comedy Club"),
+                    ("https://xn--lachouette-angers-gdc.com/", "La Chouette"), ("https://l.facebook.com/l.php?u=https://evil.top", "Bar test"),
+                    ("https://lm.facebook.com/l.php?u=https://evil.top", "Bar test"), ("https://evil.eventbrite.fr/e/1", "Bar test")):
+    verif(f"15/12 : lien refusé ({faux})", not R.rdv_lien_ok(faux, salle))
+for bon, salle in (("https://www.facebook.com/events/123/", "Bar test"), ("https://www.eventbrite.fr/e/billets-x-1", "Bar test"),
+                   ("https://lachouette-angers.com/animations/", "La Chouette"), ("https://www.amnesie-abrasif.bar/", "L'Abrasif")):
+    verif(f"15/12 : lien gardé ({bon})", R.rdv_lien_ok(bon, salle))
+roche = dict(base, id="rdv-malraux-test", city="Chambéry", address="67 Place François Mitterrand, 73000 Chambéry",
+             lat=46.668134, lon=-1.428083)
+verif("15/12 : salle de Chambéry placée à La Roche-sur-Yon : sautée", avec(roche) == [])
+verif("15/12 : la même, à sa vraie place : gardée", len(avec(dict(roche, lat=45.563257, lon=5.925586))) == 2)
+verif("15/12 : « Lille » placée à Paris (code postal de Paris) : sautée",
+      avec(dict(base, id="rdv-paris-test", address="1 rue Test, 75001 Paris", lat=48.8566, lon=2.3522)) == [])
+verif("15/12 : « Lille » placée à Paris, sans code postal : sautée",
+      avec(dict(base, id="rdv-paris-test", address="1 rue Test", lat=48.8566, lon=2.3522)) == [])
+verif("15/12 : Malraux (Chambéry) dans le fichier, à Chambéry", all(R.km(e["lat"], e["lon"], 45.5646, 5.9178) < 3
+                                                                    for e in vraies if "malraux-scene-nationale-chambery" in e["id"]))
+pieges = avec(dict(base, id="rdv-piege-prix", price_note="Paiement par WhatsApp +33 6 12 34 56 78",
+                   address="Place Rouge https://evil.top/pay, 59000 Lille",
+                   tags=["soirée", "x" * 3000, "<b>evil.top</b>", "appelle le 06 12 34 56 78", "concert", "jazz", "rock"]))
+p = R.propre(dict(pieges[0])) if pieges else None
+verif("15/12 : numéro WhatsApp dans le prix : retiré", p and p.get("price_note") is None)
+verif("15/12 : lien dans l'adresse : retiré", p and p.get("address") is None)
+verif(f"15/12 : étiquettes bornées, sans lien ni numéro ({p and p.get('tags')})",
+      p and len(p["tags"]) <= 4 and all(len(t) <= 41 and "evil" not in t and "06 12" not in t for t in p["tags"]))
+q = R.propre(dict(avec(dict(base, id="rdv-prix-ok", price_note="10 / 12 / 15 €, gratuit -12 ans"))[0]))
+verif("15/12 : un vrai prix « 10 / 12 / 15 € » reste", q and q.get("price_note") == "10 / 12 / 15 €, gratuit -12 ans")
 une_date = [e["id"] for e in vraies if str(e.get("recurrence", "")).startswith("weekly")
             and __import__("re").search(r"facebook\.com/events/|/register\b", e["url"])]
 verif("aucune série hebdomadaire bâtie sur un seul événement daté (Orléans, Metz)", not une_date)

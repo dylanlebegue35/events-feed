@@ -2946,9 +2946,23 @@ def _wp_texte(v, n):
     """Champ d'un agenda tiers : du texte seulement, sans balise ni caractère invisible, de longueur bornée."""
     if not isinstance(v, str):
         return ""
-    v = html.unescape(re.sub(r"<[^>]+>", " ", v[:5000]))
+    v = html.unescape(re.sub(r"<[^<>]+>", " ", v[:5000]))
+    # revue du 15/12 : des sites écrivent leurs balises en toutes lettres (« &lt;div class=… &gt; », Plaza de Mons) ;
+    # décodées, elles arrivaient telles quelles dans le résumé. Second passage, plus une balise coupée en fin de texte.
+    v = re.sub(r"<[A-Za-z/!][^<>]*(>|$)", " ", v)
     v = "".join(" " if unicodedata.category(c) in ("Cc", "Zl", "Zp") else "" if unicodedata.category(c) in ("Cf", "Cs") else c for c in v)
     return re.sub(r"\s+", " ", v).strip()[:n]
+
+
+_WP_COURRIEL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+_WP_PORTABLE = re.compile(r"(?<![\d+])(?:\+32\s?|0032\s?|0)4\d{2}(?:[\s./-]?\d){6}(?!\d)")
+
+
+def _wp_sans_contact(v):
+    """Résumé sans adresse mail ni numéro de portable (revue du 15/12 : des agendas communaux publient le portable ou
+    l'adresse gmail de particuliers qui animent un atelier ; Vivyo n'a pas à les republier, la page de la source les garde)."""
+    v = _WP_PORTABLE.sub(" ", _WP_COURRIEL.sub(" ", v))
+    return re.sub(r"\s+", " ", v).strip()
 
 
 def _wp_lien(v, schema=r"https?"):
@@ -3002,6 +3016,8 @@ def wordpress_agendas(sources=None, dans_le_pays=None, situer=None):
         if not s.get("enabled", True):
             continue
         try:
+            if belgique and temps_ecoule(FIN_SOURCES):     # revue du 15/12 : 48 agendas lus l'un après l'autre (25 s au plus
+                raise RuntimeError("temps écoulé : relu au passage suivant")   # chacun) ; passé 18 min, on garde la lecture précédente
             api = s["url"].rstrip("/") + f"/wp-json/tribe/events/v1/events?per_page=50&start_date={TODAY.isoformat()}"
             items = json.loads(fetch(api, timeout=25)).get("events", [])
             limite, vus = s.get("max_dates_par_titre"), {}     # spectacle rejoué sans cesse : seulement les prochaines dates
@@ -3015,6 +3031,8 @@ def wordpress_agendas(sources=None, dans_le_pays=None, situer=None):
                     ed = datetime.fromisoformat(str(it.get("end_date") or it["start_date"]).replace(" ", "T")).replace(tzinfo=None)
                     if not title or re.match(r"(ferm[ée]|fermeture|closed)\b", title, re.I):
                         continue            # « Fermé » : un jour de fermeture, pas un événement
+                    if s.get("ignore_titles") and re.search(s["ignore_titles"], title):
+                        continue            # séances scolaires, stages : pas une sortie (réglage de sources.json)
                     if ed.date() < TODAY or ed < sd or sd.date() > TODAY + timedelta(days=550) or (ed - sd).days > 200:
                         continue            # passé, à l'envers, trop lointain ou « éternel »
                     if limite:
@@ -3054,7 +3072,7 @@ def wordpress_agendas(sources=None, dans_le_pays=None, situer=None):
                         "title": title, "category": category, "venue": venue, "city": city, "lat": float(pos[0]), "lon": float(pos[1]),
                         "start": sd.isoformat(timespec="seconds"), "end": ed.isoformat(timespec="seconds"),
                         "image": _wp_lien(image.get("url"), "https"), "page_url": page,
-                        "url": site_web or page, "summary": _wp_texte(it.get("description"), 300),
+                        "url": site_web or page, "summary": _wp_sans_contact(_wp_texte(it.get("description"), 400))[:300].rstrip(),
                         "price_from": None if free or not price else float(price.group().replace(",", ".")), "free": free or None,
                         "audience": [], "tags": noms[:4],
                         "source": s["name"],

@@ -1289,7 +1289,7 @@ def facebook_fr(maintenant, horizon):
 # date écrite par le lieu. Le fichier est écrit à la main : il est quand même contrôlé fiche par fiche.
 RDV_FILE = FR / "rendez_vous.json"
 RDV_SOURCE = "Site officiel du lieu"
-RDV_MAX = 2000                 # fiches lues au plus (145 le 14/12)
+RDV_MAX = 2000                 # fiches lues au plus (145 le 14/12, 1 316 le 15/12 ; au-delà, signalé dans le rapport)
 RDV_ID = re.compile(r"rdv-[a-z0-9-]{3,100}")
 # fr/rendez_vous.json est écrit à partir de recherches faites par des IA : un lien n'est publié que s'il mène au site du lieu
 # (son nom dans le domaine), à une grande plateforme, ou à un organisateur relu à la main (revue adverse du 14/12, point 7 :
@@ -1297,6 +1297,16 @@ RDV_ID = re.compile(r"rdv-[a-z0-9-]{3,100}")
 RDV_PLATEFORMES = {"facebook.com", "meetup.com", "instagram.com", "shotgun.live", "helloasso.com", "billetweb.fr",
                    "eventbrite.fr", "eventbrite.com", "eventbrite.be"}
 RDV_ORGANISATEURS = {"lechabada.com", "institut-national-musichall.com", "grenobleswing.fr", "mundolingo.org"}   # organisateurs relus le 14/12
+# nuit du 15/12 : sites officiels des stations et offices de tourisme de ski, et trois salles au nom de domaine différent
+# de leur enseigne (Le PIC à Clermont, BBC à Nancy, Cité musicale de Metz), plus la Ville de Colmar (Le Grillen)
+RDV_ORGANISATEURS |= {"courchevel.com", "font-romeu.fr", "superbesse.com", "alpedhuez.com", "avoriaz.com", "cauterets.com",
+                      "chamonix.com", "chamrousse.com", "chatel.com", "flaine.com", "la-plagne.com", "laclusaz.com",
+                      "lafoliedouce.com", "legrandbornand.com", "les2alpes.com", "lesarcs.com", "lesbelleville.fr",
+                      "lesgets.com", "lesorres.com", "megeve-tourisme.fr", "meribel.net", "morzine-avoriaz.com",
+                      "pyrenees-ariegeoises.com", "saintlary.com", "sancy.com", "serre-chevalier.com", "tignes.net",
+                      "valdisere.com", "vars.com", "pic.life", "bbcnancy.fr", "citemusicale-metz.fr", "colmar.fr"}
+# nuit du 15/12, vague 2 : festival de jazz de Briançon, Archipel (Perpignan, salle El Médiator), Camji (Niort, « Moulin du Roc »)
+RDV_ORGANISATEURS |= {"altitudejazz.com", "theatredelarchipel.org", "camji.com"}
 
 
 def hote_propre(url):
@@ -1322,18 +1332,49 @@ def meme_site(url, site):
     return h == base or h.endswith("." + base)
 
 
+# revue de sécurité du 15/12 (nuit) : « nom du lieu dans le domaine » acceptait n'importe quelle extension
+# (« lachouette-gratuit.top/paye » pour La Chouette, « comedy.xyz » pour un comedy club) et les domaines en punycode
+# (sosies visuels) ; une plateforme acceptait aussi ses redirecteurs (« l.facebook.com/l.php?u=… »)
+RDV_EXTENSIONS = {"fr", "com", "org", "net", "eu", "info", "coop", "bar", "pub", "corsica", "bzh", "paris", "alsace", "camp",
+                  "life", "live", "art", "club", "be", "ch", "lu", "de", "es", "it", "mc",
+                  "brussels", "gent", "vlaanderen", "nl"}         # la Belgique relit ses rendez-vous avec la même règle (tests/tester_hebdo.py)
+
+
 def rdv_lien_ok(url, venue):
     h = hote_propre(url)
     if not h:
         return False
     labels = h.split(".")
+    if any(x.startswith("xn--") for x in labels):
+        return False
     racine = ".".join(labels[-2:])
-    if racine in RDV_PLATEFORMES or racine in RDV_ORGANISATEURS:
+    if racine in RDV_PLATEFORMES:
+        return h in (racine, "www." + racine)
+    if racine in RDV_ORGANISATEURS:
         return True
+    if labels[-1] not in RDV_EXTENSIONS:
+        return False
     nom = re.sub(r"[^a-z0-9]", "", labels[-2])
     mots = [w for w in re.findall(r"[a-z0-9]+", plat(venue)) if len(w) >= 4]
     compact = re.sub(r"[^a-z0-9]", "", plat(venue))
     return len(nom) >= 4 and (any(w in nom for w in mots) or bool(compact) and (compact in nom or nom in compact))
+
+
+# revue de sécurité du 15/12 (nuit) : 8 séances de Malraux (Chambéry) avaient la position de la place François-Mitterrand de
+# La Roche-sur-Yon (géocodage sur le seul nom de rue) et seraient sorties en Vendée. Une position loin du département de son
+# code postal, ou loin de la ville ouverte qui porte le nom de sa « city », est une erreur : la fiche est sautée.
+RDV_ECART_DEP_KM = 150         # du centre du département (pondéré par la population) au bout du plus grand : ~120 km
+RDV_ECART_VILLE_KM = 25        # stations de ski comprises (centre de station : 6 km au plus, 15/12)
+
+
+def rdv_position_ok(s, lat, lon, vs, deps):
+    cp = re.search(r"\b\d{5}\b", str(s.get("address") or ""))
+    dep = deps.get(code_departement(cp=cp.group(0))) if cp else None
+    if dep and km(lat, lon, float(dep["lat"]), float(dep["lon"])) > RDV_ECART_DEP_KM:
+        return False
+    nom = plat(s.get("city"))
+    memes = [v for v in vs if nom and plat(v["nom"]) == nom]
+    return not memes or min(km(lat, lon, v["lat"], v["lon"]) for v in memes) <= RDV_ECART_VILLE_KM
 
 
 def rendez_vous_fr(maintenant, horizon):
@@ -1345,6 +1386,10 @@ def rendez_vous_fr(maintenant, horizon):
     fiches = d.get("events") if isinstance(d, dict) else None
     if not isinstance(fiches, list):
         raise ValueError("rendez_vous.json sans liste « events »")
+    if len(fiches) > RDV_MAX:
+        note("Rendez-vous réguliers : fiches au-delà de RDV_MAX, ignorées", ok=False, evenements=len(fiches) - RDV_MAX)
+    vs = villes()
+    deps = {str(x["code"]): x for x in departements() if isinstance(x.get("lat"), (int, float)) and isinstance(x.get("lon"), (int, float))}
     out, vus = [], set()
     aujourd_hui, be.TODAY = be.TODAY, maintenant.date()      # hebdo compte les semaines à partir d'aujourd'hui (Paris)
     try:
@@ -1365,7 +1410,8 @@ def rendez_vous_fr(maintenant, horizon):
                         continue
                     lat, lon = float(s["lat"]), float(s["lon"])
                     titre = texte(s.get("title"), 200)
-                    if not titre or s["id"] in vus or pas_une_sortie(titre) or not rdv_lien_ok(s.get("url"), s.get("venue")):
+                    if not titre or s["id"] in vus or pas_une_sortie(titre) or not rdv_lien_ok(s.get("url"), s.get("venue")) \
+                            or not rdv_position_ok(s, lat, lon, vs, deps):
                         continue
                     page = s.get("page_url") if rdv_lien_ok(s.get("page_url"), s.get("venue")) else s.get("url")
                     vus.add(s["id"])
@@ -1448,6 +1494,7 @@ def agendas_wordpress_fr(maintenant, horizon):
             image = e.get("image")
             out.append({**e, "title": texte(e["title"], 200), "venue": texte(s["venue"], 120), "city": texte(s["city"], 60),
                         "lat": lat, "lon": lon, "url": lien, "page_url": page,
+                        "address": texte(s.get("address"), 160) or None,
                         "_images": [image] if image else [], "image": None,
                         "image_credit": None, "hours": None, "audience": [], "_dep": str(s.get("dep") or "") or None})
         except Exception:
@@ -2142,6 +2189,7 @@ LIEN_NU = re.compile(r"\b[a-z0-9-]{2,}\.(?:com|fr|be|net|org|io|ly|me|gl|eu|app|
                      r"click|ru|cn|su|tv|biz|live|store|fun|club|vip|win|bet|ws|pw|icu|sbs|cfd|lol|buzz|mobi)(?:/\S*)?\b", re.I)
 # revue de sécurité du 1/12 (étape 4) : contact par messagerie ou pseudo, typique des arnaques
 CONTACT = re.compile(r"whats ?app|telegram|t\.me/|snapchat|\bsnap ?:|(?<![\w.])@[a-z0-9_.]{3,}", re.I)
+TELEPHONE = re.compile(r"\+\d[\d\s.\-()]{7,}\d|(?<!\d)0[1-9](?:[\s.\-]?\d{2}){4}(?!\d)")    # 15/12 : +33 6 12…, 06 12 34 56 78
 
 
 def propre(e):
@@ -2171,6 +2219,19 @@ def propre(e):
     for f in ("venue", "city", "hours"):
         if e.get(f) and piege(e[f]):
             e[f] = None
+    # revue de sécurité du 15/12 (nuit) : « price_note » (affiché à la place du prix), « address » et les étiquettes échappaient
+    # à ce contrôle : une fiche écrite par une IA ou un agenda piraté y glissait « Paiement par WhatsApp +33 6… » ou un lien.
+    # Un prix « 10 / 12 / 15 € » reste : seuls un lien, une adresse mail, une messagerie ou un numéro de téléphone font retirer le champ.
+    contact = lambda t: re.search(r"https?:|www\.|\S@\S+\.\w", large(t), re.I) or LIEN_NU.search(large(t)) \
+        or CONTACT.search(large(t)) or TELEPHONE.search(large(t))
+    for f, n in (("price_note", 80), ("address", 160)):
+        if e.get(f) is not None:
+            e[f] = texte(e[f], n) or None
+            if e[f] and contact(e[f]):
+                e[f] = None
+    if "tags" in e:
+        e["tags"] = [t for t in (texte(t, 40) for t in (e["tags"] if isinstance(e["tags"], list) else [])[:12] if isinstance(t, str))
+                     if t and not contact(t)][:4]
     # crédit photo : « @photographe » ou « studio.com » est une vraie signature d'auteur ; un numéro, un lien, une messagerie
     # ou un domaine « .top/.ru… » ne l'est pas
     c_ = large(e.get("image_credit"))
