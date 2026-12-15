@@ -21,6 +21,7 @@ from page_text import fetch, to_text
 import fiches                     # 2/12/2026 : fiches complètes (prix détaillés, horaires, billets, adresse)
 from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons, remplace_par_choisi   # 30/11/2026 : libellés des restos, doublons
 import salles_sport                 # salles de sport : salles_sport.json, jamais de recherche de photo
+import adresses_hebergements as adresses_h   # 15/12/2026 : adresses vivyo.app/lieu/<adresse> des hôtels (hebergements.json)
 import fastfood                     # friteries et burgers : fastfood.json (12/12/2026)
 AJOUTS_RAPIDES = set()              # leurs identifiants au passage en cours
 EN_ATTENTE = set()                  # ceux qui ne seront publiés qu'avec une bonne note
@@ -2593,13 +2594,15 @@ def slug_auto(nom, ville):
     return f"{_couper_slug(n, 39 - len(v))}-{v}"
 
 
-def attribuer_slugs(lieux, prev):
+def attribuer_slugs(lieux, prev, reservees=frozenset()):
     """Donne à chaque lieu son adresse vivyo.app/lieu/<slug> (9/12/2026 : un lien par lieu pour les pubs Instagram).
     Une adresse publiée ne change plus : celle du passage précédent est gardée, même si le lieu change de nom. Les
     adresses fixées à la main (lieux_choisis.json, QR imprimés) sont déjà posées et passent avant tout. Les autres
     lieux reçoivent « nom-ville », puis « nom-ville-2 », « -3 »… si elle est prise, dans l'ordre des identifiants
     (toujours le même résultat d'un passage à l'autre). Renvoie (nouvelles adresses, adresses gardées, adresses qui
-    passent à un autre lieu que la fois précédente : un QR ou une pub qui l'utilise ouvrirait un autre lieu)."""
+    passent à un autre lieu que la fois précédente : un QR ou une pub qui l'utilise ouvrirait un autre lieu).
+    15/12/2026 : `reservees` = les adresses des hébergements (hebergements.json) : un nouveau lieu ne les reçoit jamais,
+    elles partagent les adresses /lieu/ (adresses_hebergements.py). Une adresse déjà donnée à un lieu reste la sienne."""
     pris = {q["slug"] for q in lieux if q.get("slug")}
     avant = {p.get("id"): p.get("slug") for p in prev if isinstance(p, dict) and isinstance(p.get("slug"), str)}
     reprises = 0
@@ -2613,7 +2616,7 @@ def attribuer_slugs(lieux, prev):
     for q in sorted((q for q in lieux if not q.get("slug")), key=lambda q: q["id"]):
         base = slug_auto(q.get("name"), q.get("city"))
         s, k = base, 2
-        while s in pris:
+        while s in pris or s in reservees:
             s = f"{_couper_slug(base, 40 - len(str(k)) - 1)}-{k}"
             k += 1
         q["slug"] = s
@@ -2622,6 +2625,21 @@ def attribuer_slugs(lieux, prev):
     proprietaire = {s: i for i, s in avant.items()}
     changees = sorted(q["slug"] for q in lieux if q["slug"] in proprietaire and proprietaire[q["slug"]] != q["id"])
     return nouvelles, reprises, changees
+
+
+def controle_adresses_hebergements(lieux):
+    """Lit hebergements.json et dit dans rapport.json si une adresse manque, est en double ou est celle d'un lieu de
+    places.json (hors même objet OpenStreetMap). Ne corrige rien : `python3 build_hebergements.py --adresses` le fait."""
+    try:
+        d = json.loads(adresses_h.HEBERGEMENTS.read_text(encoding="utf-8"))
+        hotels = [p for p in d["places"] if isinstance(p, dict)]
+        par_id = {q["id"]: q["slug"] for q in lieux if q.get("slug")}
+        c = adresses_h.controler(hotels, par_id)
+    except Exception as ex:
+        REPORT.append({"source": "Adresses des hébergements", "ok": False, "erreur": f"contrôle impossible ({type(ex).__name__})"})
+        return
+    REPORT.append({"source": "Adresses des hébergements (vivyo.app/lieu/…)", "ok": not any(c.values()), "hebergements": len(hotels), **c,
+                   "erreur": None if not any(c.values()) else "à corriger : python3 build_hebergements.py --adresses"})
 
 
 def _safe_place(p):
@@ -2945,11 +2963,15 @@ def build_places():
             REPORT.append({"source": "Lieux", "ok": False, "erreur": f"adresse /lieu/{q['slug']} en double : gardée pour un seul lieu"})
             q["slug"] = None
     # 9/12/2026 : chaque lieu a son adresse vivyo.app/lieu/<slug> (liens des pubs et stories Instagram)
-    nouvelles, reprises, changees = attribuer_slugs(lieux, prev)
-    REPORT.append({"source": "Adresses des lieux (vivyo.app/lieu/…)", "ok": True, "fixees_a_la_main": len(slugs),
-                   "gardees": reprises, "nouvelles": nouvelles,
+    # 15/12/2026 : les hébergements (hebergements.json) partagent ces adresses : jamais une des leurs pour un nouveau lieu
+    reservees, erreur_h = adresses_h.reservees()
+    nouvelles, reprises, changees = attribuer_slugs(lieux, prev, reservees)
+    REPORT.append({"source": "Adresses des lieux (vivyo.app/lieu/…)", "ok": erreur_h is None, "erreur": erreur_h,
+                   "fixees_a_la_main": len(slugs), "gardees": reprises, "nouvelles": nouvelles,
                    # à regarder si ce n'est pas 0 : une adresse déjà diffusée ouvre maintenant un autre lieu
-                   "changent_de_lieu": len(changees), "exemples_changent_de_lieu": changees[:10]})
+                   "changent_de_lieu": len(changees), "exemples_changent_de_lieu": changees[:10],
+                   "reservees_aux_hebergements": len(reservees)})
+    controle_adresses_hebergements(lieux)
     # liens photo tels qu'ils seront publiés (courts si « photo_liens_courts » vaut true) : l'allègement mesure le vrai fichier
     table_photos = _lire_table_photos()           # la table telle qu'elle est en ligne (passages précédents)
     lieux, refs_photos = liens_photos_publies(lieux, table_photos, court=liens_courts_actifs())

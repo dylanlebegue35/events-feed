@@ -7,6 +7,10 @@ Pas de note ni de photo : le nom, le type, l'adresse et le site. Les hôtels cha
 
     python3 build_hebergements.py            # écrit hebergements.json (refuse une liste anormalement courte)
     python3 build_hebergements.py --essai    # montre les chiffres sans rien écrire
+    python3 build_hebergements.py --adresses # donne leur adresse aux hôtels qui n'en ont pas, SANS interroger OpenStreetMap
+
+Chaque hôtel a son adresse vivyo.app/lieu/<adresse> (15/12/2026, un lien et un QR code pour tout le monde) : voir
+adresses_hebergements.py. Elle est donnée ici, au moment où l'hôtel entre dans la liste, et ne change plus jamais.
 
 Fichier à part (pas dans places.json) : les versions 1.3 à 1.6 de l'app lisent places.json et montreraient sinon les
 hôtels dans leurs listes ; et places.json approche de la limite de 8 Mo que l'app accepte.
@@ -181,16 +185,72 @@ def sites_refuses():
         return set()
 
 
-def texte(lieux):
+def garder_adresses(lieux, anciens):
+    """15/12/2026 : l'adresse d'un hôtel de la liste précédente (même identifiant) reste la sienne. Renvoie le nombre gardé."""
+    import adresses_hebergements as ah
+    avant = {p.get("id"): p.get("slug") for p in anciens if isinstance(p, dict)}
+    n = 0
+    for p in lieux:
+        if ah.slug_valide(avant.get(p["id"])):
+            p["slug"] = avant[p["id"]]
+            n += 1
+    return n
+
+
+def adresses(lieux, essai=False):
+    """15/12/2026 : chaque hôtel reçoit son adresse vivyo.app/lieu/<adresse>, avec la même règle que les lieux de places.json
+    (nom-ville, jamais changée, jamais en double, mémoire dans hebergements_slugs.json). Sans places.json lisible on ne
+    peut pas éviter les adresses des lieux : on s'arrête sans rien écrire."""
+    import adresses_hebergements as ah
+    import build_events as be
+    try:
+        par_id = ah.adresses_des_lieux(HERE / "places.json")
+    except Exception as ex:
+        sys.exit(f"places.json illisible ({type(ex).__name__}) : les adresses des hébergements ne sont pas faites.")
+    if len(par_id) < 1000:
+        sys.exit(f"places.json n'a que {len(par_id)} adresses de lieux (il en faut plus de 1000) : fichier incomplet, rien n'est fait.")
+    try:
+        registre = ah.lire_registre()
+    except Exception as ex:
+        sys.exit(f"hebergements_slugs.json illisible ({type(ex).__name__}) : on ne repart pas de zéro, les QR déjà imprimés changeraient.")
+    avant = len(registre)
+    nouvelles, gardees, partagees = ah.attribuer(lieux, par_id, registre, be.slug_auto, be._couper_slug)
+    c = ah.controler(lieux, par_id)
+    if any(c.values()):
+        sys.exit(f"Adresses des hébergements incohérentes {c} : rien n'est écrit.")
+    print(f"  adresses : {nouvelles} nouvelles, {gardees} gardées, {partagees} reprises d'un lieu de places.json "
+          f"(mémoire : {avant} -> {len(registre)})")
+    if not essai:
+        ah.ecrire_registre(registre)
+
+
+def texte(lieux, generated=None):
     """Une ligne par lieu, sans espaces de mise en page ni champs vides (comme places.json)."""
     lignes = [json.dumps({k: v for k, v in p.items() if v is not None}, ensure_ascii=False, separators=(",", ":")) for p in lieux]
-    tete = json.dumps({"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    tete = json.dumps({"generated": generated or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                        "licence": "© les contributeurs d'OpenStreetMap (ODbL)"}, ensure_ascii=False, separators=(",", ":"))
     return tete[:-1] + ',"places":[\n' + ",\n".join(lignes) + "\n]}\n"
 
 
+def seulement_adresses(essai):
+    """--adresses : la liste actuelle, avec une adresse pour chaque hôtel qui n'en a pas (aucune requête OpenStreetMap)."""
+    donnees = json.loads(OUT.read_text(encoding="utf-8"))
+    lieux = [p for p in donnees["places"] if isinstance(p, dict)]
+    avant = len(lieux)
+    adresses(lieux, essai)
+    t = texte(lieux, generated=donnees.get("generated"))
+    assert len(json.loads(t)["places"]) == avant
+    if essai:
+        print(f"Essai : {len(t.encode()) // 1000} Ko, rien n'est écrit.")
+        return
+    OUT.write_text(t, encoding="utf-8")
+    print(f"hebergements.json écrit ({len(t.encode()) // 1000} Ko).")
+
+
 def main():
     essai = "--essai" in sys.argv
+    if "--adresses" in sys.argv:
+        return seulement_adresses(essai)
     lieux, ecartes = construire(overpass())
     refuses = sites_refuses()
     for p in lieux:                 # domaines relus et refusés : le lieu reste, sans son lien
@@ -214,6 +274,11 @@ def main():
     except Exception:
         gardees = 0
     print(f"  photos gardées de la liste précédente : {gardees}")
+    try:                                            # l'adresse d'un hôtel déjà dans la liste ne change jamais
+        garder_adresses(lieux, json.loads(OUT.read_text())["places"] if OUT.exists() else [])
+    except Exception:
+        pass
+    adresses(lieux, essai)                          # les nouveaux hôtels reçoivent la leur (s'arrête si places.json est illisible)
     t = texte(lieux)
     json.loads(t)                                   # toujours un JSON valide
     if essai:
