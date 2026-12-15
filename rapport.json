@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-14T21:37:23",
+  "genere": "2026-12-15T08:12:08",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -8,6 +8,8 @@
       "ia_a_trouve": 34,
       "gardes": 34,
       "ecartes": 0,
+      "morceaux": 3,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -40,9 +42,9 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 50558,
-      "ia_a_trouve": 34,
-      "gardes": 34,
+      "page_caracteres": 56743,
+      "ia_a_trouve": 33,
+      "gardes": 33,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -51,7 +53,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40560,
+      "page_caracteres": 40567,
       "ia_a_trouve": 119,
       "gardes": 119,
       "ecartes": 0,
@@ -88,12 +90,12 @@
       "source": "Pays de Herve",
       "ok": true,
       "page_caracteres": 12708,
-      "ia_a_trouve": 0,
+      "ia_a_trouve": 2,
       "gardes": 0,
-      "ecartes": 0,
+      "ecartes": 2,
       "morceaux": 1,
       "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Ville de Huy",
@@ -107,19 +109,23 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 9775,
-      "ia_a_trouve": 8,
-      "gardes": 8,
-      "ecartes": 0,
+      "page_caracteres": 10203,
+      "ia_a_trouve": 9,
+      "gardes": 6,
+      "ecartes": 3,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Village de Noël (Liège)",
       "ok": true,
-      "page_caracteres": 16456,
-      "ia_a_trouve": 37,
+      "page_caracteres": 16016,
+      "ia_a_trouve": 33,
       "gardes": 33,
-      "ecartes": 4,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -129,8 +135,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -154,10 +158,12 @@
     {
       "source": "Fuse (Bruxelles)",
       "ok": true,
-      "page_caracteres": 10916,
+      "page_caracteres": 11454,
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -181,7 +187,7 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 7204,
+      "page_caracteres": 7199,
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
@@ -210,19 +216,23 @@
     {
       "source": "Het Depot (Louvain)",
       "ok": true,
-      "page_caracteres": 8181,
-      "ia_a_trouve": 17,
-      "gardes": 17,
+      "page_caracteres": 8282,
+      "ia_a_trouve": 15,
+      "gardes": 15,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Mars – Mons arts de la scène",
       "ok": true,
-      "page_caracteres": 12060,
-      "ia_a_trouve": 10,
-      "gardes": 10,
+      "page_caracteres": 11795,
+      "ia_a_trouve": 8,
+      "gardes": 8,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -277,29 +287,29 @@
       "source": "Facebook (service tiers)",
       "ok": true,
       "etat": "pas encore l'heure",
-      "gardes": 99
+      "gardes": 98
     },
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 44
+      "fusionnes": 42
     },
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 657,
+      "fiches": 646,
       "annules": 2,
-      "heures": 650,
-      "fins": 357,
-      "billets": 248,
-      "adresses": 280,
-      "positions": 398,
-      "prix": 116
+      "heures": 640,
+      "fins": 351,
+      "billets": 246,
+      "adresses": 275,
+      "positions": 390,
+      "prix": 112
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 37,
+      "pages_lues": 16,
       "pages_lues_par_ia": 25
     },
     {
@@ -315,29 +325,29 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Huy, Arlon, Anvers, Louvain, Namur, Mons, Louvain-la-Neuve"
+      "erreur": "villes gardées du passage précédent : Mons, Charleroi, Louvain-la-Neuve, Verviers, Arlon, Anvers, Gand, Bruges, Namur"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 56,
+      "jamais_cherches": 58,
       "a_rechercher": 0,
-      "cherches": 56,
-      "trouvees": 54,
-      "appels_gratuits": 166,
+      "cherches": 58,
+      "trouvees": 56,
+      "appels_gratuits": 172,
       "restent": 0
     },
     {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
-      "lues": 102,
-      "lectures_du_mois": 2636,
+      "lues": 99,
+      "lectures_du_mois": 2735,
       "plafond": 4300,
-      "notes_publiees": 10292,
-      "retires": 310,
+      "notes_publiees": 10385,
+      "retires": 348,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -355,53 +365,53 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 3416
+      "a_lire": 3276
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 59,
-      "en_attente_de_note": 3498
+      "publies": 65,
+      "en_attente_de_note": 3433
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 50,
-      "cartes": 3208,
-      "reservations": 349
+      "sites_lus": 48,
+      "cartes": 3221,
+      "reservations": 348
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 45
+      "fusionnes": 46
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "fixees_a_la_main": 2,
-      "gardees": 12423,
-      "nouvelles": 58,
+      "gardees": 12481,
+      "nouvelles": 64,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": []
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 9018,
-      "fichiers_ecrits": 47,
+      "references": 9074,
+      "fichiers_ecrits": 256,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2180,
-      "total": 2298,
-      "copiees_dans_posters": 20,
-      "grandes_versions": 80,
-      "photos_du_lieu": 64,
+      "avec_photo": 2160,
+      "total": 2278,
+      "copiees_dans_posters": 7,
+      "grandes_versions": 71,
+      "photos_du_lieu": 68,
       "copies_effacees": 0,
-      "pages_relues": 7,
-      "secondes": 12
+      "pages_relues": 14,
+      "secondes": 26
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -412,15 +422,15 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1132,
-      "proposables_avec_photo": 848,
+      "proposables": 1130,
+      "proposables_avec_photo": 846,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 1936500
     }
   ],
-  "avec_image": 2180,
-  "total": 2298,
+  "avec_image": 2160,
+  "total": 2278,
   "photos": {
     "sans_photo": 118,
     "raisons": {
@@ -459,22 +469,6 @@
         "lieu": "Huy",
         "ville": "Huy",
         "source": "VisitHuy",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-quiz-du-lundi-au-wild-rover-2026-12-14",
-        "titre": "Quiz du lundi au Wild Rover",
-        "lieu": "The Wild Rover",
-        "ville": "Bruxelles",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-jam-blues-du-lundi-au-bizon-2026-12-14",
-        "titre": "Jam blues du lundi au Bizon",
-        "lieu": "Café Bizon",
-        "ville": "Bruxelles",
-        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -990,6 +984,22 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-quiz-du-lundi-au-wild-rover-2027-01-04",
+        "titre": "Quiz du lundi au Wild Rover",
+        "lieu": "The Wild Rover",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-jam-blues-du-lundi-au-bizon-2027-01-04",
+        "titre": "Jam blues du lundi au Bizon",
+        "lieu": "Café Bizon",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
         "id": "rdv-hal-5-chante-2027-01-07",
         "titre": "Hal 5 chante",
         "lieu": "Hal 5",
@@ -1376,28 +1386,28 @@
     ]
   },
   "fiches": {
-    "total": 2298,
-    "photo": 2180,
-    "debut": 2052,
-    "fin": 731,
-    "prix": 524,
-    "reservation": 1238,
-    "adresse": 2209
+    "total": 2278,
+    "photo": 2160,
+    "debut": 2035,
+    "fin": 719,
+    "prix": 513,
+    "reservation": 1230,
+    "adresse": 2185
   },
-  "minutes": 16.7,
+  "minutes": 17.0,
   "durees": {
-    "Spa-Francorchamps": 8,
+    "Spa-Francorchamps": 6,
     "Manuel": 0,
-    "Pages web (IA)": 106,
-    "Agendas WordPress": 24,
+    "Pages web (IA)": 240,
+    "Agendas WordPress": 15,
     "Dépôt": 0,
     "Propositions de l'app": 0,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 27,
+    "Ticketmaster": 25,
     "Doublons": 0,
-    "Pages des billetteries": 198,
-    "Lieux": 625,
-    "Photos des événements": 12,
+    "Pages des billetteries": 111,
+    "Lieux": 598,
+    "Photos des événements": 26,
     "Photos des hôtels": 0
   }
 }
