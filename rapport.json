@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-15T13:23:10",
+  "genere": "2026-12-15T15:23:39",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -8,8 +8,6 @@
       "ia_a_trouve": 33,
       "gardes": 33,
       "ecartes": 0,
-      "morceaux": 3,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -19,9 +17,7 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Tourisme Spa",
@@ -44,9 +40,9 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 55215,
-      "ia_a_trouve": 32,
-      "gardes": 32,
+      "page_caracteres": 56161,
+      "ia_a_trouve": 35,
+      "gardes": 35,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -55,11 +51,11 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 40909,
-      "ia_a_trouve": 120,
-      "gardes": 120,
+      "page_caracteres": 41879,
+      "ia_a_trouve": 123,
+      "gardes": 123,
       "ecartes": 0,
-      "morceaux": 3,
+      "morceaux": 4,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
@@ -79,8 +75,6 @@
       "ia_a_trouve": 4,
       "gardes": 4,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -90,8 +84,6 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -115,10 +107,10 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10393,
+      "page_caracteres": 10203,
       "ia_a_trouve": 9,
-      "gardes": 7,
-      "ecartes": 2,
+      "gardes": 6,
+      "ecartes": 3,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -134,12 +126,10 @@
     },
     {
       "source": "Théâtre de Liège",
-      "ok": true,
-      "page_caracteres": 6263,
-      "ia_a_trouve": 3,
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : page presque vide (74 caractères)",
       "gardes": 3,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "ecartes": 0
     },
     {
       "source": "Opéra Royal de Wallonie",
@@ -148,8 +138,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -213,8 +201,6 @@
       "ia_a_trouve": 24,
       "gardes": 24,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -224,8 +210,6 @@
       "ia_a_trouve": 16,
       "gardes": 16,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -235,8 +219,6 @@
       "ia_a_trouve": 8,
       "gardes": 8,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -248,10 +230,9 @@
     },
     {
       "source": "Le Comedy Ket (Bruxelles)",
-      "ok": true,
-      "recus": 50,
-      "gardes": 21,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 18
     },
     {
       "source": "Le King's Comedy Club (Bruxelles)",
@@ -276,10 +257,9 @@
     },
     {
       "source": "'t Uilekot (Herzele)",
-      "ok": true,
-      "recus": 5,
-      "gardes": 5,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 3
     },
     {
       "source": "Centre culturel de Nivelles",
@@ -311,10 +291,9 @@
     },
     {
       "source": "Plaza Arthouse Cinema (Mons)",
-      "ok": true,
-      "recus": 50,
-      "gardes": 38,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 38
     },
     {
       "source": "Les Chiroux (Liège)",
@@ -375,8 +354,8 @@
     {
       "source": "Centre culturel d'Ans",
       "ok": true,
-      "recus": 36,
-      "gardes": 24,
+      "recus": 41,
+      "gardes": 25,
       "mal_formes": 0
     },
     {
@@ -459,8 +438,8 @@
     {
       "source": "Centre culturel de Beloeil",
       "ok": true,
-      "recus": 2,
-      "gardes": 1,
+      "recus": 4,
+      "gardes": 2,
       "mal_formes": 0
     },
     {
@@ -507,10 +486,9 @@
     },
     {
       "source": "Filmhuis Klappei (Anvers)",
-      "ok": true,
-      "recus": 41,
-      "gardes": 31,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 26
     },
     {
       "source": "Ville de Seraing",
@@ -521,10 +499,9 @@
     },
     {
       "source": "Heemmuseum De Botermolen",
-      "ok": true,
-      "recus": 2,
-      "gardes": 2,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 2
     },
     {
       "source": "Commune de Zandhoven",
@@ -543,7 +520,7 @@
     {
       "source": "Commune de Woluwe-Saint-Pierre",
       "ok": true,
-      "recus": 42,
+      "recus": 44,
       "gardes": 31,
       "mal_formes": 0
     },
@@ -563,10 +540,9 @@
     },
     {
       "source": "Flordi",
-      "ok": true,
-      "recus": 30,
-      "gardes": 26,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://flordi.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-15",
+      "gardes_du_passage_precedent": 18
     },
     {
       "source": "L'Emporium",
@@ -590,7 +566,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 58
+      "fusionnes": 59
     },
     {
       "source": "Fiches Facebook",
@@ -607,7 +583,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 300,
+      "pages_lues": 214,
       "pages_lues_par_ia": 25
     },
     {
@@ -623,29 +599,29 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Arlon, Anvers, Gand, Louvain, Bruges, Hasselt, Charleroi, Louvain-la-Neuve, Verviers, Huy"
+      "erreur": "villes gardées du passage précédent : Liège, Anvers, Gand, Louvain, Bruges, Hasselt, Bruxelles, Namur, Mons, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 70,
+      "jamais_cherches": 60,
       "a_rechercher": 0,
-      "cherches": 70,
-      "trouvees": 66,
-      "appels_gratuits": 206,
+      "cherches": 60,
+      "trouvees": 56,
+      "appels_gratuits": 176,
       "restent": 0
     },
     {
       "source": "Google : notes des restos et bars",
       "ok": true,
       "erreur": null,
-      "lues": 108,
-      "lectures_du_mois": 2843,
+      "lues": 87,
+      "lectures_du_mois": 2930,
       "plafond": 4300,
-      "notes_publiees": 10482,
-      "retires": 386,
+      "notes_publiees": 10587,
+      "retires": 245,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -663,53 +639,53 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 3113
+      "a_lire": 2999
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 61,
-      "en_attente_de_note": 3374
+      "publies": 63,
+      "en_attente_de_note": 3313
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 51,
-      "cartes": 3220,
-      "reservations": 352
+      "cartes": 3227,
+      "reservations": 350
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 44
+      "fusionnes": 35
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "fixees_a_la_main": 2,
-      "gardees": 12545,
-      "nouvelles": 65,
+      "gardees": 12610,
+      "nouvelles": 62,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": []
     },
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 9140,
-      "fichiers_ecrits": 60,
+      "references": 9196,
+      "fichiers_ecrits": 47,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 3275,
-      "total": 3652,
-      "copiees_dans_posters": 495,
-      "grandes_versions": 70,
-      "photos_du_lieu": 109,
+      "avec_photo": 3257,
+      "total": 3645,
+      "copiees_dans_posters": 373,
+      "grandes_versions": 100,
+      "photos_du_lieu": 102,
       "copies_effacees": 0,
-      "pages_relues": 71,
-      "secondes": 280
+      "pages_relues": 73,
+      "secondes": 301
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -727,26 +703,35 @@
       "octets": 1936500
     }
   ],
-  "avec_image": 3275,
-  "total": 3652,
+  "avec_image": 3257,
+  "total": 3645,
   "photos": {
-    "sans_photo": 377,
+    "sans_photo": 388,
     "raisons": {
-      "aucune image": 339,
+      "aucune image": 273,
       "trop petite (285×227)": 1,
+      "adresse cassée (202)": 55,
       "trop petite (480×360)": 1,
       "trop petite (440×287)": 1,
       "trop petite (300×147)": 8,
-      "pas une image JPEG, PNG ou WebP": 9,
-      "image trop lourde": 8,
+      "trop petite (320×240)": 1,
+      "pas une image JPEG, PNG ou WebP": 19,
+      "image trop lourde": 7,
       "trop petite (430×257)": 1,
-      "trop petite (358×200)": 2,
+      "trop petite (358×200)": 5,
       "trop petite (447×447)": 1,
       "trop petite (334×334)": 1,
       "trop petite (200×250)": 1,
       "trop petite (318×269)": 2,
       "trop petite (480×480)": 1,
-      "adresse cassée (400)": 1
+      "adresse cassée (400)": 3,
+      "trop petite (378×378)": 1,
+      "trop petite (428×428)": 1,
+      "trop petite (421×421)": 1,
+      "trop petite (455×230)": 1,
+      "trop petite (494×494)": 1,
+      "trop petite (400×399)": 1,
+      "trop petite (448×448)": 1
     },
     "liste": [
       {
@@ -779,14 +764,6 @@
         "lieu": "Huy",
         "ville": "Huy",
         "source": "VisitHuy",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-ac289f538bfea7",
-        "titre": "Filmmatinee",
-        "lieu": "Schouwburg Noord",
-        "ville": "Merksem",
-        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -870,14 +847,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "nuit2-ld-53a78bfb02538b",
-        "titre": "A Winter’s Song",
-        "lieu": "Schouwburg",
-        "ville": "Heist-op-den-Berg",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
         "id": "nuit2-ld-dd4b6f275f22ae",
         "titre": "Bloemschikken volgens de seizoenen: kerststuk",
         "lieu": "LSA Lokaal",
@@ -932,6 +901,14 @@
         "ville": "Grobbendonk",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-maison-culturelle-de-quaregnon-le-jour-le-plus-court-2026-12-16-51f006dc",
+        "titre": "Le jour le plus court",
+        "lieu": "Maison culturelle de Quaregnon",
+        "ville": "Quaregnon",
+        "source": "manuel",
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-ld-5ef71e63a0c9d8",
@@ -1042,38 +1019,6 @@
         "titre": "Concerts gratuits du mercredi",
         "lieu": "Café Cabron",
         "ville": "Anvers",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-cd87798238e11c",
-        "titre": "Wintermarkt",
-        "lieu": "Schouwburg Noord",
-        "ville": "Merksem",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-3696625fb8fc0d",
-        "titre": "Marble Sounds, Chantal Acda, Isbells & Venus In Flames",
-        "lieu": "Schouwburg Noord",
-        "ville": "Merksem",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-4426218e8d5cd9",
-        "titre": "De Zerk",
-        "lieu": "Schouwburg",
-        "ville": "Heist-op-den-Berg",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-f10bd2cd956f43",
-        "titre": "Le Café du Matin",
-        "lieu": "A L'BOUTROULE",
-        "ville": "Beauvechain",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -1190,22 +1135,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "nuit2-ld-b9bbcfa55f7592",
-        "titre": "Leue met An Miller, Koen Vanmechelen",
-        "lieu": "Schouwburg Noord",
-        "ville": "Merksem",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-340b094f1127e0",
-        "titre": "Belle Perez",
-        "lieu": "Schouwburg",
-        "ville": "Heist-op-den-Berg",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
         "id": "nuit2-ld-07399a95bc5934",
         "titre": "Soirée jeux spéciale : Grand défi de la biblio 2026",
         "lieu": "Bibliothèque",
@@ -1243,21 +1172,13 @@
         "lieu": "Rue du Palais de Justice",
         "ville": "Dinant",
         "source": "manuel",
-        "raison": "aucune image"
+        "raison": "trop petite (320×240)"
       },
       {
         "id": "nuit2-ld-0fb22a7e9683bd",
         "titre": "Kerstmarkt Residentie De Kimmer",
         "lieu": "residentie de kimmer",
         "ville": "Aaigem (Erpe-Mere)",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit-marche-de-noel-de-malines-vismarkt-et-haverwerf-2026-12-18",
-        "titre": "Marché de Noël de Malines (Vismarkt et Haverwerf)",
-        "lieu": "Vismarkt",
-        "ville": "Malines",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -1284,6 +1205,14 @@
         "ville": "Liège",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-centre-culturel-de-jodoigne-demain-c-est-no-l-2026-12-18-81ab0eaf",
+        "titre": "Demain, c’est Noël !",
+        "lieu": "Salle des Calèches (Château Pastur)",
+        "ville": "Jodoigne",
+        "source": "manuel",
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-ld-f9fa3bb0a98f10",
@@ -1334,14 +1263,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "nuit2-ld-1c3e27da7b8b96",
-        "titre": "Een knotsgekke komische wintershow - 18 december 2026",
-        "lieu": "Het Witte Paard Theater",
-        "ville": "Blankenberge",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
         "id": "rdv-soiree-salsa-gratuite-2026-12-18",
         "titre": "Soirée salsa gratuite",
         "lieu": "Danshuis De Ingang",
@@ -1362,22 +1283,6 @@
         "titre": "Friday4You chez Dance4You",
         "lieu": "Dance4You School",
         "ville": "Liège",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-6fcaf64eade782",
-        "titre": "90 jaar Elvis",
-        "lieu": "Schouwburg",
-        "ville": "Heist-op-den-Berg",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-ce9c77992c6c4d",
-        "titre": "Elentriek voor 't leven",
-        "lieu": "Blauwe zaal",
-        "ville": "Heist-op-den-Berg",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -1430,35 +1335,11 @@
         "raison": "aucune image"
       },
       {
-        "id": "nuit2-ld-54e12b8ea459c4",
-        "titre": "Figurentheater Eigentlich: Weihnachtsgans Auguste",
-        "lieu": "Kleiner Saal - Sitzplatzveranstaltung",
-        "ville": "Saint-Vith",
-        "source": "manuel",
-        "raison": "pas une image JPEG, PNG ou WebP"
-      },
-      {
         "id": "fbx-1491945646181395",
         "titre": "1e Goûter de Noël de l’Amicale 112 du Hainaut",
         "lieu": "Havré",
         "ville": "Mons",
         "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "wp-commune-de-woluwe-saint-pierre-bal-des-princes-et-prince-2026-12-19-3a78a59d",
-        "titre": "Bal des Princes et Princesses du Royaume !",
-        "lieu": "Bibliothèque du Chant d’Oiseau",
-        "ville": "Woluwe-Saint-Pierre",
-        "source": "Commune de Woluwe-Saint-Pierre",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-3d298ac444b08c",
-        "titre": "Een knotsgekke komische wintershow - 19 december 2026",
-        "lieu": "Het Witte Paard Theater",
-        "ville": "Blankenberge",
-        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -1558,28 +1439,20 @@
         "raison": "aucune image"
       },
       {
-        "id": "nuit2-ld-a6161af4fa8ad2",
-        "titre": "The Tree Gees",
-        "lieu": "Schouwburg",
-        "ville": "Heist-op-den-Berg",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "wp-tourisme-couvin-escapade-d-hiver-2026-12-20-686b5702",
-        "titre": "Escapade d’hiver",
-        "lieu": "une autre clé du paradis",
-        "ville": "Presgaux",
-        "source": "Tourisme Couvin",
-        "raison": "aucune image"
-      },
-      {
         "id": "nuit2-ld-07de6bcc4374fc",
         "titre": "Initiatie pottendraaien op zondagochtend",
         "lieu": "Markt1",
         "ville": "Rumst",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-zik-zak-ittre-march-de-no-l-2026-12-20-fa4a39ed",
+        "titre": "Marché de Noël",
+        "lieu": "Zik-Zak",
+        "ville": "Ittre",
+        "source": "manuel",
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-ld-24e4bcfebe560f",
@@ -1594,14 +1467,6 @@
         "titre": "Expo \"Oude geesten, nieuwe gezichten\" - Steven Riemslag",
         "lieu": "CC Meulestede",
         "ville": "Gand",
-        "source": "manuel",
-        "raison": "image trop lourde"
-      },
-      {
-        "id": "nuit2-ld-43754b7f2ad0a6",
-        "titre": "The Dansant - met Dj Danny Van Tichelen - Radio Minerva",
-        "lieu": "Cultuurcentrum Cinema Plaza",
-        "ville": "Duffel",
         "source": "manuel",
         "raison": "image trop lourde"
       },
@@ -1636,6 +1501,14 @@
         "ville": "Anvers",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-centre-culturel-de-jodoigne-conte-de-no-l-2026-12-20-9377e144",
+        "titre": "Conte de Noël",
+        "lieu": "Eglise Saint-Adèle",
+        "ville": "1350",
+        "source": "manuel",
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-ld-98bd50281d70c2",
@@ -1674,30 +1547,6 @@
         "titre": "Stand-up du dimanche au Joker",
         "lieu": "Café The Joker",
         "ville": "Anvers",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-0581f4f7bde6f2",
-        "titre": "Krachtige keien - Van 5 tot 12 jaar",
-        "lieu": "Cursusruimte",
-        "ville": "Heist-op-den-Berg",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-9bea49fc0f2fc1",
-        "titre": "Dieren vieren kerst",
-        "lieu": "Blauwe zaal",
-        "ville": "Heist-op-den-Berg",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-7f7a61bce4ff6b",
-        "titre": "Efteling vertelt …",
-        "lieu": "Schouwburg",
-        "ville": "Heist-op-den-Berg",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -1782,30 +1631,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "nuit2-ld-6cdeca733caf39",
-        "titre": "Een knotsgekke komische wintershow - 21 december 2026",
-        "lieu": "Het Witte Paard Theater",
-        "ville": "Blankenberge",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-7232a0abab5b24",
-        "titre": "Krachtige keien - Van 5 tot 12 jaar",
-        "lieu": "Cursusruimte",
-        "ville": "Heist-op-den-Berg",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-6954e831504d2f",
-        "titre": "ik denk dat het ouder heet",
-        "lieu": "Schouwburg",
-        "ville": "Heist-op-den-Berg",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
         "id": "nuit2-ld-e10c050df1423c",
         "titre": "Dinsdagwandelingen",
         "lieu": "Taverne Bouwelhoeve te Bouwel",
@@ -1828,14 +1653,6 @@
         "ville": "Erpe-Mere",
         "source": "manuel",
         "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-264939250572fe",
-        "titre": "ALADIN - Das Musical",
-        "lieu": "Großer Saal - Sitzplatzveranstaltung",
-        "ville": "Saint-Vith",
-        "source": "manuel",
-        "raison": "pas une image JPEG, PNG ou WebP"
       },
       {
         "id": "nuit2-ld-f9a9ced2e1482a",
@@ -1862,28 +1679,20 @@
         "raison": "aucune image"
       },
       {
-        "id": "nuit2-ld-d358bb6d5d297e",
-        "titre": "In Bruges",
-        "lieu": "Blauwe zaal",
-        "ville": "Heist-op-den-Berg",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-113e3a2ab576c0",
-        "titre": "Het Zwanenmeer",
-        "lieu": "Schouwburg",
-        "ville": "Heist-op-den-Berg",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
         "id": "nuit2-ld-fd90b6083925c6",
         "titre": "Klimmen in klimzaal Banzai te aalst",
         "lieu": "Sporthal Steenberg",
         "ville": "Erpe-Mere",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-centre-culturel-de-jodoigne-doudou-it-yourself-2026-12-23-b136534b",
+        "titre": "Doudou-it-yourself",
+        "lieu": "Bibliothèque de la Ville de Jodoigne",
+        "ville": "1370 Jodoigne",
+        "source": "manuel",
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-ld-70ecf83e6cde2e",
@@ -2006,14 +1815,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "nuit2-ld-852e335c8ab9f9",
-        "titre": "Een knotsgekke komische wintershow - 26 december 2026",
-        "lieu": "Het Witte Paard Theater",
-        "ville": "Blankenberge",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
         "id": "wp-heemmuseum-de-botermolen-paardenlichtstoet-2026-2026-12-26-5d57c423",
         "titre": "Paardenlichtstoet 2026",
         "lieu": "Haachtsebaan 85A, 3140",
@@ -2034,14 +1835,6 @@
         "titre": "Club CC, le samedi au Café Café",
         "lieu": "Café Café",
         "ville": "Hasselt",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-25dd3872a3dcb4",
-        "titre": "Een knotsgekke komische wintershow - 27 december 2026",
-        "lieu": "Het Witte Paard Theater",
-        "ville": "Blankenberge",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -2106,22 +1899,6 @@
         "titre": "Jam blues du lundi au Bizon",
         "lieu": "Café Bizon",
         "ville": "Bruxelles",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-a2cf529a227d0d",
-        "titre": "Een knotsgekke komische wintershow - 28 december 2026",
-        "lieu": "Het Witte Paard Theater",
-        "ville": "Blankenberge",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-4c13938c9f3394",
-        "titre": "Student Tuesday: DUNE Part Three — Brugge studentenstad",
-        "lieu": "Cinema Lumière",
-        "ville": "Bruges",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -2206,6 +1983,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "nuit2-zik-zak-ittre-r-veillon-nouvel-an-2026-12-31-409d0a39",
+        "titre": "Réveillon nouvel an",
+        "lieu": "Zik-Zak",
+        "ville": "Ittre",
+        "source": "manuel",
+        "raison": "adresse cassée (202)"
+      },
+      {
         "id": "nuit-feu-d-artifice-du-nouvel-an-a-namur-2026-12-31",
         "titre": "Feu d'artifice du Nouvel An à Namur",
         "lieu": "Confluence",
@@ -2226,14 +2011,6 @@
         "titre": "DIDO's NEW YEAR - nieuwjaarsfuif",
         "lieu": "Jeugdhuis Dido",
         "ville": "Erpe-Mere",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-216edd629a89a8",
-        "titre": "Kortjakje klinkt",
-        "lieu": "Schouwburg",
-        "ville": "Heist-op-den-Berg",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -2262,14 +2039,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "nuit2-ld-22093539ae6f8c",
-        "titre": "Een knotsgekke komische wintershow - 2 januari 2027",
-        "lieu": "Het Witte Paard Theater",
-        "ville": "Blankenberge",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
         "id": "rdv-salon-de-tango-2027-01-02",
         "titre": "Salon de tango",
         "lieu": "Danshuis De Ingang",
@@ -2290,22 +2059,6 @@
         "titre": "Al Kantaar",
         "lieu": "Madam Fortuna",
         "ville": "Anvers",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-06e281e6524c3b",
-        "titre": "Strip-, vinyl-, cd- en dvd-beurs",
-        "lieu": "Stadsfeestzaal Aarschot",
-        "ville": "Aarschot",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-325c2d74051ea9",
-        "titre": "Shaun Het Schaap, Het Beest op de Boerderij",
-        "lieu": "Schouwburg",
-        "ville": "Heist-op-den-Berg",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -2348,32 +2101,264 @@
         "ville": "Bruxelles",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "rdv-hal-5-chante-2027-01-07",
+        "titre": "Hal 5 chante",
+        "lieu": "Hal 5",
+        "ville": "Louvain",
+        "source": "manuel",
+        "raison": "trop petite (300×147)"
+      },
+      {
+        "id": "nuit2-maison-culturelle-de-quaregnon-emily-loizeau-2027-01-07-27392e32",
+        "titre": "Emily Loizeau",
+        "lieu": "Maison culturelle de Quaregnon",
+        "ville": "Quaregnon",
+        "source": "manuel",
+        "raison": "adresse cassée (202)"
+      },
+      {
+        "id": "nuit2-ld-c99515d889276e",
+        "titre": "Yannick Noben",
+        "lieu": "Schouwburg Noord",
+        "ville": "Merksem",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-ld-b7530ab3ecaf76",
+        "titre": "Der blaue Hirsch - Premiere",
+        "lieu": "Kleiner Saal - Sitzplatzveranstaltung",
+        "ville": "Saint-Vith",
+        "source": "manuel",
+        "raison": "pas une image JPEG, PNG ou WebP"
+      },
+      {
+        "id": "nuit2-ld-fcb28c7adbd177",
+        "titre": "Jef Neve Solo",
+        "lieu": "Schouwburg Noord",
+        "ville": "Merksem",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1497390199021998",
+        "titre": "4de Desselgem Open @Café 't Gemeentehuis",
+        "lieu": "Liebaardstraat 1, 8792 Desselgem, Belgium",
+        "ville": "Waregem",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1151484270707224",
+        "titre": "De Krapuulekeswandeling",
+        "lieu": "Hendrik Conscienceplein, 2000 Antwerpen, België",
+        "ville": "Anvers",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-ld-e1e43778ffd0dd",
+        "titre": "Der blaue Hirsch - Premiere",
+        "lieu": "Kleiner Saal - Sitzplatzveranstaltung",
+        "ville": "Saint-Vith",
+        "source": "manuel",
+        "raison": "pas une image JPEG, PNG ou WebP"
+      },
+      {
+        "id": "nuit2-ld-da86c03c9d8e31",
+        "titre": "Nieuwjaarsreceptie in zaal Kempengalm",
+        "lieu": "Zaal Kempengalm",
+        "ville": "Genk",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-ld-057c30096aae09",
+        "titre": "BLACK SATURDAY XIV • alt NYE • DΛЯK𐕣80s𐕣PΛЯ𐕣Y",
+        "lieu": "De Kreun",
+        "ville": "Kortrijk",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2731266120545348",
+        "titre": "NATO run & bike de l'OTAN",
+        "lieu": "Havendoklaan 1",
+        "ville": "Vilvorde",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-ld-ed1eac78132eb9",
+        "titre": "Zingen voor Iedereen!",
+        "lieu": "Madam Fortuna",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-ld-c32bc77a49431e",
+        "titre": "DYS SUR DYS",
+        "lieu": "Ecole Communale de Silly",
+        "ville": "Silly",
+        "source": "manuel",
+        "raison": "image trop lourde"
+      },
+      {
+        "id": "nuit2-ld-ed140e304490ea",
+        "titre": "DE MAAN",
+        "lieu": "Schouwburg Noord",
+        "ville": "Merksem",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-ld-68fee5adf14bce",
+        "titre": "Der blaue Hirsch - Premiere",
+        "lieu": "Kleiner Saal - Sitzplatzveranstaltung",
+        "ville": "Saint-Vith",
+        "source": "manuel",
+        "raison": "pas une image JPEG, PNG ou WebP"
+      },
+      {
+        "id": "wp-habay-tourisme-dimanche-au-coin-du-jeu-2027-01-10-87832aaa",
+        "titre": "»Dimanche au coin du jeu »",
+        "lieu": "Cap Marbehan",
+        "ville": "Marbehan",
+        "source": "Habay Tourisme",
+        "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-ld-fc2ff2ed14d35d",
+        "titre": "Neujahrskonzert 2027",
+        "lieu": "Großer Saal - Sitzplatzveranstaltung",
+        "ville": "Saint-Vith",
+        "source": "manuel",
+        "raison": "pas une image JPEG, PNG ou WebP"
+      },
+      {
+        "id": "wp-commune-de-woluwe-saint-pierre-soir-e-couture-stockel-du-2027-01-11-0b4db401",
+        "titre": "Soirée couture – Stockel Durable",
+        "lieu": "Habitat Groupé Longue Vue",
+        "ville": "Bruxelles",
+        "source": "Commune de Woluwe-Saint-Pierre",
+        "raison": "trop petite (358×200)"
+      },
+      {
+        "id": "nuit2-ld-2acd223bc4236b",
+        "titre": "Repair Café",
+        "lieu": "Zaal Kempengalm",
+        "ville": "Genk",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-taalcafe-mundial-2027-01-12",
+        "titre": "TaalCafé Mundial",
+        "lieu": "TaalCafé Mundial",
+        "ville": "Gand",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-ld-1598cb5baf3746",
+        "titre": "Tom Van de Weghe",
+        "lieu": "A-bib Merksem",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-oufti-comedy-au-5-bar-2027-01-13",
+        "titre": "Oufti Comedy au 5 Bar",
+        "lieu": "Le 5 Bar",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-danse-libre-a-hal-5-2027-01-13",
+        "titre": "Danse libre à Hal 5",
+        "lieu": "Hal 5",
+        "ville": "Louvain",
+        "source": "manuel",
+        "raison": "trop petite (300×147)"
+      },
+      {
+        "id": "nuit2-maison-culturelle-de-quaregnon-atelier-djing-2027-01-14-d8daf2d8",
+        "titre": "Atelier djing",
+        "lieu": "Maison culturelle de Quaregnon",
+        "ville": "Quaregnon",
+        "source": "manuel",
+        "raison": "adresse cassée (202)"
+      },
+      {
+        "id": "nuit2-maison-culturelle-de-quaregnon-le-chant-des-for-ts-2027-01-14-5b2b442b",
+        "titre": "Le chant des forêts",
+        "lieu": "Maison culturelle de Quaregnon",
+        "ville": "Quaregnon",
+        "source": "manuel",
+        "raison": "adresse cassée (202)"
+      },
+      {
+        "id": "nuit2-ld-0daa633ab7d765",
+        "titre": "Axl Peleman, Sonny Vande Putte, ...",
+        "lieu": "Schouwburg Noord",
+        "ville": "Merksem",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "wp-centre-culturel-de-nivelles-premier-m-rite-culturel-de-l-2027-01-15-d1efe957",
+        "titre": "Premier Mérite culturel de la Ville de Nivelles",
+        "lieu": "Centre Culturel de Nivelles",
+        "ville": "Nivelles",
+        "source": "Centre culturel de Nivelles",
+        "raison": "trop petite (447×447)"
+      },
+      {
+        "id": "nuit2-ld-772c5973ad27f5",
+        "titre": "Kaartavond Kwajongen",
+        "lieu": "Zaal Kempengalm",
+        "ville": "Genk",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1866768581024519",
+        "titre": "Moose Bar Live met De Romeo's!",
+        "lieu": "Mosten 7a, 9160 Lokeren, Belgium",
+        "ville": "Lokeren",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 3652,
-    "photo": 3275,
-    "debut": 3114,
-    "fin": 1765,
-    "prix": 1006,
-    "reservation": 2584,
+    "total": 3645,
+    "photo": 3257,
+    "debut": 3109,
+    "fin": 1756,
+    "prix": 1020,
+    "reservation": 2577,
     "adresse": 3476
   },
-  "minutes": 32.1,
+  "minutes": 29.8,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 7,
     "Manuel": 0,
-    "Pages web (IA)": 375,
-    "Agendas WordPress": 133,
+    "Pages web (IA)": 216,
+    "Agendas WordPress": 129,
     "Dépôt": 0,
-    "Propositions de l'app": 0,
+    "Propositions de l'app": 1,
     "Facebook (service tiers)": 0,
     "Ticketmaster": 25,
     "Doublons": 1,
-    "Pages des billetteries": 504,
-    "Lieux": 597,
-    "Photos des événements": 280,
+    "Pages des billetteries": 602,
+    "Lieux": 508,
+    "Photos des événements": 301,
     "Photos des hôtels": 0
   }
 }
