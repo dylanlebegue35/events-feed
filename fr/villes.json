@@ -1,5 +1,5 @@
 {
- "_aide": "Villes de France ouvertes dans Vivyo (1/12/2026, REPRISE/13-france.md). Une ligne = une ville : le robot France (fr/robot_fr.py) y range les événements à moins de « rayon_evenements_km » de son centre, et fr/lieux_fr.py ses lieux (bars, restos, musées « en ville » jusqu'à « rayon_ville_km » ; activités jusqu'à 12 km). « etape » : 1 = Lille + les 10 plus grandes villes, 2 = les 50, 3 = les 100, 5 = les 100 suivantes (2/12 : même règle, de Sartrouville, 52 763 habitants, à Pornic, 18 745), 6 = les 100 d'après (3/12 : de Louviers, 18705 habitants, à Thiers, 11637). Étapes 2 et 3 choisies le 1/12 : les plus grandes communes de métropole (population INSEE, geo.api.gouv.fr), sans celles à moins de 15 km d'une ville déjà ouverte (déjà couvertes par ses événements) ; centre = la mairie.",
+ "_aide": "Villes de France ouvertes dans Vivyo (1/12/2026, REPRISE/13-france.md). Une ligne = une ville : le robot France (fr/robot_fr.py) y range les événements à moins de « rayon_evenements_km » de son centre, et fr/lieux_fr.py ses lieux (bars, restos, musées « en ville » jusqu'à « rayon_ville_km » ; activités jusqu'à 12 km). « etape » : 1 = Lille + les 10 plus grandes villes, 2 = les 50, 3 = les 100, 5 = les 100 suivantes (2/12 : même règle, de Sartrouville, 52 763 habitants, à Pornic, 18 745), 6 = les 100 d'après (3/12 : de Louviers, 18705 habitants, à Thiers, 11637). 11 = 15/12 (nuit) : bourgs de 4 000 habitants et plus à plus de 15 km de toute ville ouverte, surtout vacances et coins vides. Étapes 2 et 3 choisies le 1/12 : les plus grandes communes de métropole (population INSEE, geo.api.gouv.fr), sans celles à moins de 15 km d'une ville déjà ouverte (déjà couvertes par ses événements) ; centre = la mairie.",
  "villes": [
   {"slug": "lille", "nom": "Lille", "lat": 50.6372, "lon": 3.0633, "rayon_ville_km": 4, "rayon_evenements_km": 15, "etape": 1},
   {"slug": "paris", "nom": "Paris", "lat": 48.8566, "lon": 2.3522, "rayon_ville_km": 6, "rayon_evenements_km": 15, "etape": 1},
@@ -528,6 +528,7 @@
   {"slug": "font-romeu", "nom": "Font-Romeu", "lat": 42.5050, "lon": 2.0400, "rayon_ville_km": 4, "rayon_evenements_km": 15, "etape": 9},
   {"slug": "saint-lary-soulan", "nom": "Saint-Lary-Soulan", "lat": 42.8170, "lon": 0.3230, "rayon_ville_km": 4, "rayon_evenements_km": 15, "etape": 9},
   {"slug": "cauterets", "nom": "Cauterets", "lat": 42.8890, "lon": -0.1140, "rayon_ville_km": 4, "rayon_evenements_km": 15, "etape": 9},
-  {"slug": "ax-les-thermes", "nom": "Ax-les-Thermes", "lat": 42.7200, "lon": 1.8380, "rayon_ville_km": 4, "rayon_evenements_km": 15, "etape": 9}
+  {"slug": "ax-les-thermes", "nom": "Ax-les-Thermes", "lat": 42.7200, "lon": 1.8380, "rayon_ville_km": 4, "rayon_evenements_km": 15, "etape": 9},
+  {"slug": "chamonix-mont-blanc", "nom": "Chamonix-Mont-Blanc", "lat": 45.9237, "lon": 6.8693, "rayon_ville_km": 3, "rayon_evenements_km": 15, "etape": 11, "insee": "74056", "population": 8705}
  ]
 }
