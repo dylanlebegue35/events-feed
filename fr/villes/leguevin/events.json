@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:02:07",
+ "generated": "2026-12-15T18:53:28",
  "events": [
   {
    "id": "dt-6a1ec973-27f8-339c-b6ca-5dfd69ff1c82",
@@ -68,28 +68,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "oa-64101150",
-   "title": "Exposition Profondeur de champ",
-   "category": "expo",
-   "venue": "Pavillon blanc Henri-Molina",
-   "city": "Colomiers",
-   "lat": 43.610019,
-   "lon": 1.33447,
-   "start": "2026-12-15T13:00:00",
-   "end": "2027-02-20T18:30:00",
-   "image": "https://img.openagenda.com/main/fcf3e3bf7bf242c78c9053985e51e95a.full.image.jpg",
-   "image_credit": "© Raphaëlle Peria, Les arbres, les fleurs, continuent de grandir sans toi, grattage sur…",
-   "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-profondeur-de-champ",
-   "page_url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-profondeur-de-champ",
-   "summary": "L’exposition Profondeur de champ s’empare du paysage comme genre artistique à part entière, à travers différents styles et techniques qui brouillent délibérément les frontières esthétiques – des à de",
-   "price_from": null,
-   "free": true,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
-  },
-  {
    "id": "tm-rZ7SnyZ1A7AYvS",
    "title": "Florent Pagny",
    "category": "concert",
@@ -155,6 +133,28 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "oa-64101150",
+   "title": "Exposition Profondeur de champ",
+   "category": "expo",
+   "venue": "Pavillon blanc Henri-Molina",
+   "city": "Colomiers",
+   "lat": 43.610019,
+   "lon": 1.33447,
+   "start": "2026-12-16T10:00:00",
+   "end": "2027-02-20T18:30:00",
+   "image": "https://img.openagenda.com/main/fcf3e3bf7bf242c78c9053985e51e95a.full.image.jpg",
+   "image_credit": "© Raphaëlle Peria, Les arbres, les fleurs, continuent de grandir sans toi, grattage sur…",
+   "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-profondeur-de-champ",
+   "page_url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-profondeur-de-champ",
+   "summary": "L’exposition Profondeur de champ s’empare du paysage comme genre artistique à part entière, à travers différents styles et techniques qui brouillent délibérément les frontières esthétiques – des à de",
+   "price_from": null,
+   "free": true,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
   },
   {
    "id": "oa-59961943",
@@ -412,7 +412,7 @@
    "lon": 1.407387,
    "start": "2026-12-17T20:30:00",
    "end": "2026-12-17T22:30:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/le-blind-test-de-noel/",
    "url": "https://halles-cartoucherie.fr/event/le-blind-test-de-noel/",
    "summary": "Un blind test spécial Noël ! Testez vos connaissances musicales dans une ambiance festive et conviviale ! Des grands classiques de Noël aux tubes incontournables, tendez l’oreille, reconnaissez les morceaux et tentez de remporter la partie. À la clé, des récompenses pour les meilleur·es participant·",
@@ -424,8 +424,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-0ed8575b-cb31-3e01-8cb8-26b2ca105cb8",
@@ -551,7 +552,7 @@
    "lon": 1.407387,
    "start": "2026-12-18T20:00:00",
    "end": "2026-12-18T23:30:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/soiree-pulls-moches-et-dj-set-par-das/",
    "url": "https://halles-cartoucherie.fr/event/soiree-pulls-moches-et-dj-set-par-das/",
    "summary": "Le pull moche est à l’honneur aux Halles ! Le vendredi 18 décembre, enfilez votre pull le plus kitsch et rejoignez-nous pour une soirée festive ! Pour l’occasion, un mojito ou virgin mojito vous attend à 5 € si vous jouez le jeu. Côté musique, DAS prendra les commandes des platines pour vous faire d",
@@ -564,8 +565,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-84614214",
@@ -761,7 +763,7 @@
    "lon": 1.407387,
    "start": "2026-12-19T10:00:00",
    "end": "2026-12-20T20:00:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/marche-de-noel-des-halles/",
    "url": "https://halles-cartoucherie.fr/event/marche-de-noel-des-halles/",
    "summary": "Le marché des créateur.ices revient aux Halles ! Les 19 et 20 décembre, retrouvez aux Halles une belle sélection de créateur·ices et de marques pour dénicher vos derniers cadeaux : bijoux, créations artisanales, couture, gourmandises et bien d’autres surprises ! Au programme également : parade de No",
@@ -774,8 +776,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-12705536",
@@ -876,7 +879,7 @@
    "lon": 1.407387,
    "start": "2026-12-19T13:30:00",
    "end": "2026-12-19T18:30:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/pink-city/",
    "url": "https://halles-cartoucherie.fr/event/pink-city/",
    "summary": "Le Pink City World Battle fait son grand retour à La Cabane ! Le samedi 19 décembre, les Halles de la Cartoucherie accueillent la Block Party de cet événement mondial consacré au breakdance. Au programme : des battles spectaculaires en 1 contre 1 réunissant B-Boys, B-Girls et spécialistes des powerm",
@@ -890,8 +893,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-84596272",
@@ -926,7 +930,7 @@
    "lon": 1.407387,
    "start": "2026-12-19T14:00:00",
    "end": "2026-12-19T15:30:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/concert-de-gospel/",
    "url": "https://halles-cartoucherie.fr/event/concert-de-gospel/",
    "summary": "Prêt.es à vivre un moment féérique ? Gospel, néo-soul, jazz, funk et hip-hop se mêlent dans l’univers chaleureux et vibrant de Gospel Praise Family. Porté par une quarantaine de choristes, le groupe vous invite à découvrir un gospel authentique, entre douceur et énergie explosive. Venez nombreux·ses",
@@ -939,8 +943,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7ooxe",
@@ -997,7 +1002,7 @@
    "lon": 1.407387,
    "start": "2026-12-19T21:30:00",
    "end": "2026-12-19T21:30:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/andhim/",
    "url": "https://halles-cartoucherie.fr/event/andhim/",
    "summary": "After Now invite Andhim, le 19 Décembre 2026 à La Cabane de La Cartoucherie Depuis plus d’une décennie, le duo allemand s’est imposé comme l’une des références incontournables de la scène house mondiale. Avec leur signature super-house mélange subtil de grooves organiques et d’une énergie irrésistib",
@@ -1009,8 +1014,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-1afb11ad-4c75-3aa4-b4c6-fa2a36ab0b98",
@@ -1044,7 +1050,7 @@
    "lon": 1.407387,
    "start": "2026-12-20T17:30:00",
    "end": "2026-12-20T20:00:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/we-call-it-ballet-cendrillon/",
    "url": "https://halles-cartoucherie.fr/event/we-call-it-ballet-cendrillon/",
    "summary": "We Call It Ballet revient à Toulouse avec une version spectaculaire de Cendrillon. Ce conte de fées mythique se réinvente dans un ballet éblouissant, où les danseurs se parent de costumes lumineux. Ce qui vous attend 6 danseurs talentueux de la région sur scène Des costumes lumineux pour un effet vi",
@@ -1056,8 +1062,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-99c5c086-2547-3dcd-8abb-4f4795cfa245",
@@ -1300,7 +1307,7 @@
    "lon": 1.407387,
    "start": "2026-12-30T20:30:00",
    "end": "2026-12-30T22:30:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/le-quiz-des-halles/",
    "url": "https://halles-cartoucherie.fr/event/le-quiz-des-halles/",
    "summary": "Le quiz des Halles : rétrospective 2026 ! Que retenez-vous de l’année 2026 ? Venez tester votre mémoire et vos connaissances lors d’un quiz convivial autour des temps forts, des événements et des moments marquants de l’année. En équipe ou entre ami·es, relevez le défi et tentez de remporter des lots",
@@ -1312,8 +1319,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-0e0a4ab9-e549-3725-a38d-5476eced9b73",
@@ -1450,6 +1458,33 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "wp-les-halles-de-la-cartoucherie-toulouse-tfc-vs-sco-angers-2027-01-02-f0222336",
+   "title": "TFC vs SCO Angers",
+   "category": "party",
+   "venue": "Les Halles de la Cartoucherie",
+   "city": "Toulouse",
+   "lat": 43.600962,
+   "lon": 1.407387,
+   "start": "2027-01-02T21:00:00",
+   "end": "2027-01-02T23:00:00",
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
+   "page_url": "https://halles-cartoucherie.fr/event/tfc-vs-sco-angers/",
+   "url": "https://halles-cartoucherie.fr/event/tfc-vs-sco-angers/",
+   "summary": "Venez soutenir le TFC aux Halles pour son match contre le SCO Angers Infos pratiques TFC (12ème de Ligue 1) SCO Angers (17ème de Ligue1)",
+   "price_from": null,
+   "free": null,
+   "audience": [],
+   "tags": [
+    "Gratuit",
+    "Sport / Démo"
+   ],
+   "source": "Les Halles de la Cartoucherie (Toulouse)",
+   "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-30101839",
@@ -1593,7 +1628,7 @@
    "lon": 1.407387,
    "start": "2027-01-06T19:30:00",
    "end": "2027-01-06T19:30:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/ana-godefroy/",
    "url": "https://halles-cartoucherie.fr/event/ana-godefroy/",
    "summary": "Ana Godefroy « Est-ce que vous me voyez ? » Ça fait 26 ans que je me pose la question, et je me suis dit que le meilleur moyen d’en avoir le cœur net, c’est de vous enfermer dans une pièce pendant 1h avec moi",
@@ -1605,8 +1640,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "rdv-quiz-des-halles-2027-01-06",
@@ -1618,8 +1654,8 @@
    "lon": 1.407387,
    "start": "2027-01-06T20:30:00",
    "end": "2027-01-06T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
    "url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
    "page_url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
    "summary": "Grand quiz gratuit aux Halles de la Cartoucherie, à faire entre amis",
@@ -1635,7 +1671,8 @@
     "entre potes",
     "gratuit"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-31e63357-14b2-35b4-9d87-421349f4fc92",
@@ -1692,7 +1729,7 @@
    "lon": 1.407387,
    "start": "2027-01-09T21:00:00",
    "end": "2027-01-09T21:00:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/dub-shack/",
    "url": "https://halles-cartoucherie.fr/event/dub-shack/",
    "summary": null,
@@ -1704,8 +1741,36 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
+  },
+  {
+   "id": "wp-les-halles-de-la-cartoucherie-toulouse-stade-toulousain--2027-01-09-e304020a",
+   "title": "Stade Toulousain vs Connacht",
+   "category": "party",
+   "venue": "Les Halles de la Cartoucherie",
+   "city": "Toulouse",
+   "lat": 43.600962,
+   "lon": 1.407387,
+   "start": "2027-01-09T21:00:00",
+   "end": "2027-01-09T23:00:00",
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
+   "page_url": "https://halles-cartoucherie.fr/event/stade-toulousain-vs-connacht/",
+   "url": "https://halles-cartoucherie.fr/event/stade-toulousain-vs-connacht/",
+   "summary": "Venez soutenir le Stade Toulousain aux Halles pour son match contre le Connacht Rugby Infos pratiques Coupe d’Europe de Rugby 21h – 23h",
+   "price_from": null,
+   "free": null,
+   "audience": [],
+   "tags": [
+    "Gratuit",
+    "Sport / Démo"
+   ],
+   "source": "Les Halles de la Cartoucherie (Toulouse)",
+   "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-18088d39-2add-3e51-b9ba-a2dc978d9719",
@@ -1805,7 +1870,7 @@
    "lon": 1.407387,
    "start": "2027-01-10T18:00:00",
    "end": "2027-01-10T22:00:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/challenge-hyrox-by-ucpa/",
    "url": "https://halles-cartoucherie.fr/event/challenge-hyrox-by-ucpa/",
    "summary": "Envie de tester votre préparation avant le HYROX Toulouse ? Le dimanche 10 janvier 2027 , dès 18 h, l’UCPA vous donne rendez-vous aux Halles de la Cartoucherie pour un challenge sportif à quelques semaines de la compétition officielle. Que vous prépariez votre premier HYROX ou que vous ayez déjà pri",
@@ -1817,8 +1882,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-b4830238-d5a8-3a24-9f4c-e61bca4958c8",
@@ -1853,8 +1919,8 @@
    "lon": 1.407387,
    "start": "2027-01-13T20:30:00",
    "end": "2027-01-13T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
    "url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
    "page_url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
    "summary": "Grand quiz gratuit aux Halles de la Cartoucherie, à faire entre amis",
@@ -1870,7 +1936,8 @@
     "entre potes",
     "gratuit"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "rdv-spectacle-stand-up-the-country-club-cornebarrieu-the-country-club-cornebarrieu-2027-01-14",
@@ -1882,8 +1949,8 @@
    "lon": 1.336323,
    "start": "2027-01-14T20:30:00",
    "end": "2027-01-14T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJg8Jw2M6vrhIRJlJWsTXQeqA/photos/Af18TIrEF6UzfGCkzZD3Du9THggAQsBL7AatfnjyCSg3nTSNebxREFyQ5x7yg1Xuc5jcC2IV0zJHLG1KMUCUj2bdcswwTCjWl8djNFxSF9Ein6BQ9UWh0Oj9Yjv7cMv1FH__nPshi02bmfBHhf8qhWihHq7_XVAVYIEJ0GymMsHBEAjT9KX_IPimpC3ExI7Ao-jwPFyybhnrrCGNu90E7LfGyCns2aiFtwgw_jAt7J8Z960gqZ3cVYI0c3ZyMReYWIQTpmqdEm3hS9_kEnmX-BHkF7DePGMTE3vxTmEp1u7ZjJkqAibBLUyWtlASOOq6xfnquw9ojtqHi6fapTbxg-Wad4cnVRR_ddeGeRA56wKMJIgoUgbkUG4Fcg7qxeiRr8AqlrdtAIvZfwwX0rJbaG3ygYUEckiqNZQgXoU3lM5soVHxFw",
+   "image_credit": "Photo : The country club · The country club · Google Maps",
    "url": "https://www.eventbrite.fr/e/spectacle-stand-up-the-country-club-cornebarrieu-tickets-2005471531336",
    "page_url": "https://www.eventbrite.fr/e/spectacle-stand-up-the-country-club-cornebarrieu-tickets-2005471531336",
    "summary": "Une soirée stand-up à Cornebarrieu (The country club)",
@@ -1900,7 +1967,8 @@
     "entre potes",
     "stand-up"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-7e8c5c29-d7c4-3450-86be-de920b8b95b9",
@@ -2084,6 +2152,33 @@
    "image_lieu": true
   },
   {
+   "id": "wp-les-halles-de-la-cartoucherie-toulouse-stade-toulousain--2027-01-17-356ca996",
+   "title": "Stade Toulousain vs Connacht",
+   "category": "party",
+   "venue": "Les Halles de la Cartoucherie",
+   "city": "Toulouse",
+   "lat": 43.600962,
+   "lon": 1.407387,
+   "start": "2027-01-17T16:00:00",
+   "end": "2027-01-17T18:00:00",
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
+   "page_url": "https://halles-cartoucherie.fr/event/stade-toulousain-vs-connacht-2/",
+   "url": "https://halles-cartoucherie.fr/event/stade-toulousain-vs-connacht-2/",
+   "summary": "Venez soutenir le Stade Toulousain aux Halles pour son match contre Saracens Infos pratiques Coupe d’Europe de Rugby 16h – 18h",
+   "price_from": null,
+   "free": null,
+   "audience": [],
+   "tags": [
+    "Gratuit",
+    "Sport / Démo"
+   ],
+   "source": "Les Halles de la Cartoucherie (Toulouse)",
+   "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
+  },
+  {
    "id": "oa-55181345",
    "title": "Théâtre: Cyrano",
    "category": "theatre",
@@ -2115,7 +2210,7 @@
    "lon": 1.407387,
    "start": "2027-01-17T20:00:00",
    "end": "2027-01-17T20:00:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/la-joconde-parle-enfin-2/",
    "url": "https://halles-cartoucherie.fr/event/la-joconde-parle-enfin-2/",
    "summary": "La Joconde parle enfin et nous raconte sa vie, de sa création par Léonard de Vinci jusqu’à aujourd’hui au Louvre. Laurent Ruquier donne enfin la parole à cette star internationale à qui personne n’a jamais demandé son avis.Vous la connaissez dans La petite histoire de France ou l’avez vue récemment",
@@ -2127,8 +2222,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-48a2045f-d627-3b69-9273-035c33f64d8c",
@@ -2208,8 +2304,8 @@
    "lon": 1.407387,
    "start": "2027-01-20T20:30:00",
    "end": "2027-01-20T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
    "url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
    "page_url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
    "summary": "Grand quiz gratuit aux Halles de la Cartoucherie, à faire entre amis",
@@ -2225,7 +2321,8 @@
     "entre potes",
     "gratuit"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "wp-les-halles-de-la-cartoucherie-toulouse-dj-set-al-katz-2027-01-21-b57eebe2",
@@ -2237,7 +2334,7 @@
    "lon": 1.407387,
    "start": "2027-01-21T19:00:00",
    "end": "2027-01-21T22:30:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/dj-set-alkatz-3/",
    "url": "https://halles-cartoucherie.fr/event/dj-set-alkatz-3/",
    "summary": "Al’Katz prend les commandes des platines ! Membre du collectif toulousain Maquina et figure de la scène bass music locale, Al’Katz s’est produit dans plusieurs lieux emblématiques de la ville, notamment au Bikini, au Rex et à Interference. Déjà venu pour en décembre 2026, il nous fait l’honneur de p",
@@ -2250,8 +2347,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7FOON",
@@ -2330,7 +2428,7 @@
    "lon": 1.407387,
    "start": "2027-01-22T19:30:00",
    "end": "2027-01-22T20:30:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/the-muse-experience/",
    "url": "https://halles-cartoucherie.fr/event/the-muse-experience/",
    "summary": "THE MUSE EXPERIENCE THE MUSE EXPERIENCE est un hommage puissant et immersif à l’un des groupes les plus emblématiques du rock moderne : MUSE De Showbiz à Absolution, de Black Holes and Revelations à Unravelling et au-delà, le projet revisite les titres majeurs du groupe éponyme avec une exigence abs",
@@ -2342,8 +2440,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-65503421",
@@ -2555,7 +2654,7 @@
    "lon": 1.407387,
    "start": "2027-01-24T17:30:00",
    "end": "2027-01-24T20:00:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/we-call-it-ballet-cendrillon-2/",
    "url": "https://halles-cartoucherie.fr/event/we-call-it-ballet-cendrillon-2/",
    "summary": "We Call It Ballet revient à Toulouse avec une version spectaculaire de Cendrillon. Ce conte de fées mythique se réinvente dans un ballet éblouissant, où les danseurs se parent de costumes lumineux. Ce qui vous attend 6 danseurs talentueux de la région sur scène Des costumes lumineux pour un effet vi",
@@ -2567,8 +2666,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-90577117",
@@ -2625,8 +2725,8 @@
    "lon": 1.407387,
    "start": "2027-01-27T20:30:00",
    "end": "2027-01-27T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
    "url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
    "page_url": "https://halles-cartoucherie.fr/event/le-quizz-des-halles/2027-01-06/",
    "summary": "Grand quiz gratuit aux Halles de la Cartoucherie, à faire entre amis",
@@ -2642,7 +2742,8 @@
     "entre potes",
     "gratuit"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "tm-rZ7SnyZ1A7eZ8-",
@@ -2764,7 +2865,7 @@
    "lon": 1.407387,
    "start": "2027-01-29T20:00:00",
    "end": "2027-01-29T22:30:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/guillaume-perret-2/",
    "url": "https://halles-cartoucherie.fr/event/guillaume-perret-2/",
    "summary": "GUILLAUME PERRET La lumière frontale. La vitesse. Puis quelque chose d’invisible a commencé à redessiner les contours. Six ans après A Certain Trip, Guillaume Perret revient avec From Silence, son cinquième album : un film sonore en neuf chapitres, à la croisée du jazz électronique et de la musique",
@@ -2776,8 +2877,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7Gxo7",
@@ -2900,7 +3002,7 @@
    "lon": 1.407387,
    "start": "2027-01-30T19:30:00",
    "end": "2027-01-30T19:30:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/le-filip/",
    "url": "https://halles-cartoucherie.fr/event/le-filip/",
    "summary": "Le Filip – en rodage Une soirée tranquille ? Non, Le Filip vient d’arriver. De verres en verres, de pièces en pièces, de confessions en confidences, elle va vous faire traverser ses tunnels jusqu’au petit jour",
@@ -2912,8 +3014,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "wp-les-halles-de-la-cartoucherie-toulouse-drag-after-show-2027-01-30-22a24bd0",
@@ -2925,7 +3028,7 @@
    "lon": 1.407387,
    "start": "2027-01-30T23:00:00",
    "end": "2027-01-30T23:00:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/drag-after-show/",
    "url": "https://halles-cartoucherie.fr/event/drag-after-show/",
    "summary": "À l’issue du seul en scène de LE FILIP, la Cabane se transforme. Les gradins laissent place au dancefloor pour prolonger la soirée avec un Drag After Show aussi festif qu’explosif. Aux platines et sur scène, Mika Rambar et Belladonna prennent les commandes de la nuit. DJ sets, performances drag, lip",
@@ -2937,8 +3040,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-806bdff1-20a4-395c-8345-2dbb2204b998",
@@ -3175,7 +3279,7 @@
    "lon": 1.407387,
    "start": "2027-02-05T19:30:00",
    "end": "2027-02-05T19:30:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/leman/",
    "url": "https://halles-cartoucherie.fr/event/leman/",
    "summary": "Connu pour mêler l’énergie brute du rock et l’élégance de la pop à des textes engagés, Léman poursuit son ascension fulgurante avec son premier album remarqué “Adieu Musique”, avec les singles “Les Étoiles et “Le Chat”. Après avoir conquis le public sur les réseaux sociaux et sur scène, Léman part e",
@@ -3187,8 +3291,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-1a12de67-4779-3fe3-80f1-38c3b26090e7",
@@ -3289,7 +3394,7 @@
    "lon": 1.407387,
    "start": "2027-02-11T19:30:00",
    "end": "2027-02-11T23:00:00",
-   "image": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJraA6fhy7rhIRLE0ZhGkH8EY/photos/Af18TIrD2a_KOYJLufEg0PrgmZtRaFHimpZdk4E-YKcFjIKHeFrpJlWVz64InlCVhGkwErGFZ6VCpdlg7khRJ1ucKMqaRcqkGFSyRMdwSam72TQ9XioSws1u2GYuAhReaKkymACkkRHozNfK6gs1EW3ISen2W7eyWI1WjQhtyVC6le5XK4uJzEuIbK4F4tXk1KMQDKHOSCyY4wFgDa75TjehHkF1mn9JQvPCE-QH3CgOB6HkUzNjLF8QMRbAiI10FpV7Id75L-9npPtqbVq3NnGUkXvfRo0aXphvjTEdtFnmk2lgc6KGl-lpHfwj98J-m_hQ8bcYXma1cCqj6VwsGiVPfOJIH2DEGcCdTtJsf67hwlE67bBtNZW-h3kOAuaSTa0a7r1gy1P86Maxv5mg26LINlOL3JHHXdB_QlsIPCnYABg2Mg",
    "page_url": "https://halles-cartoucherie.fr/event/dynamite-shakers/",
    "url": "https://halles-cartoucherie.fr/event/dynamite-shakers/",
    "summary": "DYNAMITE SHAKERS Riff Regarts présente Dynamite Shakers (Rock) Les Dynamite Shakers ont choisi la difficulté, le désir, les guitares et l’aventure. Ces quatre amis ont fait un pacte dans la cour de récré : former un groupe et dessiner l’avenir. Ils sont la transmission, la relève, la volonté d’écrir",
@@ -3301,8 +3406,9 @@
    ],
    "source": "Les Halles de la Cartoucherie (Toulouse)",
    "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Les Halles de la Cartoucherie · Les Halles de la Cartoucherie · Google Maps",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-02a66f72-e82a-3506-9619-cbd4496a0708",

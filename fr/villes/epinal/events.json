@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:00:46",
+ "generated": "2026-12-15T18:51:52",
  "events": [
   {
    "id": "dt-6f19f783-c5d1-3c8f-95f0-550129a37949",
@@ -112,28 +112,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "oa-8133493",
-   "title": "D’après nature. Carnet de voyage",
-   "category": "outdoor",
-   "venue": "Archives départementales des Vosges",
-   "city": "Épinal",
-   "lat": 48.197978,
-   "lon": 6.465311,
-   "start": "2026-12-15T08:30:00",
-   "end": "2027-03-05T17:00:00",
-   "image": "https://img.openagenda.com/main/61c773bf2eff4310afa91620dc6e98e2.full.image.jpg",
-   "image_credit": "CD88",
-   "url": "https://openagenda.com/culture/events/dapres-nature-carnet-de-voyage",
-   "page_url": "https://openagenda.com/culture/events/dapres-nature-carnet-de-voyage",
-   "summary": "Après avoir parcouru sept médiathèques du département, l’exposition « D’après nature. Excursion (s) dans les Vosges » clôture son itinérance aux Archives départementales",
-   "price_from": null,
-   "free": true,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Archives départementales des Vosges)"
-  },
-  {
    "id": "dt-db129127-028b-3526-9d30-5c328ee70eb5",
    "title": "Spectacle humoristique - Pling-Klang",
    "category": "theatre",
@@ -154,6 +132,28 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "oa-8133493",
+   "title": "D’après nature. Carnet de voyage",
+   "category": "outdoor",
+   "venue": "Archives départementales des Vosges",
+   "city": "Épinal",
+   "lat": 48.197978,
+   "lon": 6.465311,
+   "start": "2026-12-16T08:30:00",
+   "end": "2027-03-05T17:00:00",
+   "image": "https://img.openagenda.com/main/61c773bf2eff4310afa91620dc6e98e2.full.image.jpg",
+   "image_credit": "CD88",
+   "url": "https://openagenda.com/culture/events/dapres-nature-carnet-de-voyage",
+   "page_url": "https://openagenda.com/culture/events/dapres-nature-carnet-de-voyage",
+   "summary": "Après avoir parcouru sept médiathèques du département, l’exposition « D’après nature. Excursion (s) dans les Vosges » clôture son itinérance aux Archives départementales",
+   "price_from": null,
+   "free": true,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Archives départementales des Vosges)"
   },
   {
    "id": "oa-45360305",
@@ -1095,8 +1095,8 @@
    "lon": 6.444018,
    "start": "2027-01-14T18:30:00",
    "end": "2027-01-14T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJfftHpoigk0cRKUz0p0Avx04/photos/Af18TIoWZTuPHKs5DlW_lyIX6rkQDz6v8qw22wkDtbEUoTcg1-iv46byt4n85-OhiwGLS1CR5fKyROpwu38bMPUKlF-hDlCrZ_1aq7d92Cx_j8SuHvh3rNbqYeh7Q8SviNeFpAMQX6HPzvPaokk6LnwuteS5n0DnmJqkEvtBeqP3oG3VVOErtKhwUiYtfF-pMcPdJA4ckKwWPYcKEwSjvRXmTQgy-N3whTJQtTKXPGX5cHK8eO594FWNR__1TK15RrJsBWyX8RIxuFhxrJMZL2fw_zdNPOoVOcl46-4xD8xKE7zLzLd-lX-bNDYqLGjVlcmV5tw-LFQz0621ge9yYBfzQFiEB9-5vGojO5EdD_QGDOULrqWnt78Ql1zlZf7dWJ4R51ymYM-kSjQiX21nFJPSDbWcWhQcqexFLJYxUpKqnYh81w",
+   "image_credit": "Photo : La Souris Verte · La Souris Verte · Google Maps",
    "url": "https://lasourisverte-epinal.fr/agenda/soiree-de-lancement/",
    "page_url": "https://lasourisverte-epinal.fr/agenda/soiree-de-lancement/",
    "summary": "Soirée gratuite avec quatre groupes locaux sur la petite scène",
@@ -1112,7 +1112,8 @@
     "concert",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-1bd9e9d6-d521-333b-9116-bfc930ed6bfe",

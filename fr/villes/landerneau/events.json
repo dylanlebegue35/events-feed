@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:01:26",
+ "generated": "2026-12-15T18:52:40",
  "events": [
   {
    "id": "dt-1ed50c86-4051-3a51-8b3b-194b6c340258",
@@ -1030,8 +1030,8 @@
    "lon": -4.2529965,
    "start": "2026-12-21T14:00:00",
    "end": "2026-12-28T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJhRvFpDuzFkgRIh0DvE4UxS4/photos/Af18TIrcL-eO2frYnjiy_aFJklrVY0nH5L_oaxWSSl9y8KfUtyU0IposFKUtKmkBvnBPKocbUIr1WBh5j-0VYxSAixrn0YuUNPYHo781LeO422pAyLiwyd4XhXCmPn3n_-cZMWf9RN4h-Y16RVFyAgtWomNiohRc0Lrt727n-YUVLCS9K2VE4rjFF9hYi1BHap78NM_IwbhRz-P-9CKe9-PvkTap2zRmqgbksHTi9klUG7veb0m-SWa6alI34lvarndtAoGhkGYUt2Q4DMJ6ozVKz0uOatvNzLr21cDJjrecL_MVC9PTPWWLYMvMeYVHDYQwbJOjr-UHiX8eheEmuWmZylNElTUKhlRyxg4la9Wjc_WfGtBRaibv_JFdwXTCmjyIrQCjmt6ttTaqAFlVuX9z2KemBfGPLWzk9WVbkpmDGeyVCw",
+   "image_credit": "Photo : La Source - Tiers-Lieu · La Source Landerneau · Google Maps",
    "url": "https://lasourcelanderneau.fr/",
    "page_url": null,
    "summary": "Tu as envie d’une pause conviviale en décembre ? À La Source, on se retrouve autour de jeux de société, d’un goûter et de bons moments à partager ! Enfants, adultes, grands-parents : tout le monde est le bienvenu pour passer un moment convivial, toutes générations confondues. 35 places maximum, sur réservation par téléphone ou via le site internet",
@@ -1040,7 +1040,8 @@
    "hours": "2 dates : lun. 21 et lun. 28 déc.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-d3055431-95fd-31aa-acaa-53db2d753107",
@@ -2345,6 +2346,50 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "oa-57114337",
+   "title": "38è Salon de sculpture",
+   "category": "talks",
+   "venue": "Mairie de Landivisiau",
+   "city": "Landivisiau",
+   "lat": 48.509194,
+   "lon": -4.068839,
+   "start": "2027-02-13T14:00:00",
+   "end": "2027-04-04T18:00:00",
+   "image": "https://img.openagenda.com/main/7137e7ad4bdd4c3da436f5054ada7db9.full.image.jpg",
+   "image_credit": null,
+   "url": "https://openagenda.com/saison-culturelle-2627/events/38e-salon-de-sculpture",
+   "page_url": "https://openagenda.com/saison-culturelle-2627/events/38e-salon-de-sculpture",
+   "summary": "Le Salon de sculpture réunit une quarantaine d’artistes et une centaine d’œuvres en matériaux variés",
+   "price_from": null,
+   "free": true,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Saison Culturelle 26/27)"
+  },
+  {
+   "id": "oa-58980537",
+   "title": "Laëtitia-May Le Guelaff - LAURÉATE DU 37È GRAND PRIX DE SCULPTURE",
+   "category": "motorsport",
+   "venue": "Espace Culturel Lucien-Prigent",
+   "city": "Landivisiau",
+   "lat": 48.510478,
+   "lon": -4.074272,
+   "start": "2027-02-13T14:00:00",
+   "end": "2027-04-04T17:30:00",
+   "image": "https://img.openagenda.com/main/9ff22b3eba7e41da99bc2b1329c504ef.full.image.jpg",
+   "image_credit": null,
+   "url": "https://openagenda.com/saison-culturelle-2627/events/laetitia-may-le-guelaff-laureate-du-37e-grand-prix-de-sculpture",
+   "page_url": "https://openagenda.com/saison-culturelle-2627/events/laetitia-may-le-guelaff-laureate-du-37e-grand-prix-de-sculpture",
+   "summary": "À travers des œuvres expressives en grès ou métal, Laëtitia-May Le Guelaff interroge notre lien à la nature, à l’enfance et aux enjeux écologiques",
+   "price_from": null,
+   "free": true,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Saison Culturelle 26/27)"
   }
  ]
 }
