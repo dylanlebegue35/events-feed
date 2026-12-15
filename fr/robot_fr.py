@@ -1297,6 +1297,14 @@ RDV_ID = re.compile(r"rdv-[a-z0-9-]{3,100}")
 RDV_PLATEFORMES = {"facebook.com", "meetup.com", "instagram.com", "shotgun.live", "helloasso.com", "billetweb.fr",
                    "eventbrite.fr", "eventbrite.com", "eventbrite.be"}
 RDV_ORGANISATEURS = {"lechabada.com", "institut-national-musichall.com", "grenobleswing.fr", "mundolingo.org"}   # organisateurs relus le 14/12
+# nuit du 15/12 : sites officiels des stations et offices de tourisme de ski, et trois salles au nom de domaine différent
+# de leur enseigne (Le PIC à Clermont, BBC à Nancy, Cité musicale de Metz), plus la Ville de Colmar (Le Grillen)
+RDV_ORGANISATEURS |= {"courchevel.com", "font-romeu.fr", "superbesse.com", "alpedhuez.com", "avoriaz.com", "cauterets.com",
+                      "chamonix.com", "chamrousse.com", "chatel.com", "flaine.com", "la-plagne.com", "laclusaz.com",
+                      "lafoliedouce.com", "legrandbornand.com", "les2alpes.com", "lesarcs.com", "lesbelleville.fr",
+                      "lesgets.com", "lesorres.com", "megeve-tourisme.fr", "meribel.net", "morzine-avoriaz.com",
+                      "pyrenees-ariegeoises.com", "saintlary.com", "sancy.com", "serre-chevalier.com", "tignes.net",
+                      "valdisere.com", "vars.com", "pic.life", "bbcnancy.fr", "citemusicale-metz.fr", "colmar.fr"}
 
 
 def hote_propre(url):
