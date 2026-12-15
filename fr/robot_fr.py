@@ -1305,6 +1305,8 @@ RDV_ORGANISATEURS |= {"courchevel.com", "font-romeu.fr", "superbesse.com", "alpe
                       "lesgets.com", "lesorres.com", "megeve-tourisme.fr", "meribel.net", "morzine-avoriaz.com",
                       "pyrenees-ariegeoises.com", "saintlary.com", "sancy.com", "serre-chevalier.com", "tignes.net",
                       "valdisere.com", "vars.com", "pic.life", "bbcnancy.fr", "citemusicale-metz.fr", "colmar.fr"}
+# nuit du 15/12, vague 2 : festival de jazz de Briançon, Archipel (Perpignan, salle El Médiator), Camji (Niort, « Moulin du Roc »)
+RDV_ORGANISATEURS |= {"altitudejazz.com", "theatredelarchipel.org", "camji.com"}
 
 
 def hote_propre(url):
