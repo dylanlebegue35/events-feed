@@ -10,7 +10,8 @@
    "lon": 4.83437,
    "dep": "69",
    "category_hint": "concert",
-   "max_dates_par_titre": 4
+   "max_dates_par_titre": 4,
+   "address": "1 Place Chardonnet, 69001 Lyon"
   },
   {
    "name": "Le Loko (Lille)",
@@ -21,7 +22,8 @@
    "lon": 3.050592,
    "dep": "59",
    "category_hint": "theatre",
-   "max_dates_par_titre": 4
+   "max_dates_par_titre": 4,
+   "address": "3 Rue du Marché, 59000 Lille"
   },
   {
    "name": "Le Metronum (Toulouse)",
@@ -31,7 +33,8 @@
    "lat": 43.641506,
    "lon": 1.450599,
    "dep": "31",
-   "category_hint": "concert"
+   "category_hint": "concert",
+   "address": "Rond-Point de Madame de Mondonville, 31200 Toulouse"
   },
   {
    "name": "Les Halles de la Cartoucherie (Toulouse)",
@@ -47,7 +50,8 @@
     "La Cabane",
     "Salle Esquirol",
     "Place de la Charte des Libertés Communales"
-   ]
+   ],
+   "address": "10 Place de la Charte des Libertés Communales, 31300 Toulouse"
   },
   {
    "name": "La Baie des Singes (Cournon-d'Auvergne)",
@@ -58,7 +62,8 @@
    "lon": 3.195123,
    "dep": "63",
    "category_hint": "theatre",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Avenue de la République, 63800 Cournon-d'Auvergne"
   },
   {
    "name": "Les Vivres de l'Art (Bordeaux)",
@@ -68,7 +73,8 @@
    "lat": 44.865246,
    "lon": -0.549191,
    "dep": "33",
-   "category_hint": "concert"
+   "category_hint": "concert",
+   "address": "16 Rue Achard, 33300 Bordeaux"
   },
   {
    "name": "Bistrot de la Scène (Dijon)",
@@ -79,7 +85,8 @@
    "lon": 5.060365,
    "dep": "21",
    "category_hint": "concert",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "203 Rue d'Auxonne, 21000 Dijon"
   },
   {
    "name": "Dice & Drink (Bordeaux)",
@@ -90,7 +97,8 @@
    "lon": -0.597841,
    "dep": "33",
    "category_hint": "culture",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "220 Cours du Maréchal Gallieni, 33000 Bordeaux"
   },
   {
    "name": "Le Local (Cergy)",
@@ -101,7 +109,8 @@
    "lon": 2.073322,
    "dep": "95",
    "category_hint": "concert",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "16 Rue Francis Combe, 95000 Cergy"
   },
   {
    "name": "Pacific Rock (Cergy)",
@@ -112,7 +121,8 @@
    "lon": 2.072132,
    "dep": "95",
    "category_hint": "concert",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "13 Rue Francis Combe, 95000 Cergy"
   },
   {
    "name": "Au Perchoir (Crolles)",
@@ -123,18 +133,20 @@
    "lon": 5.888084,
    "dep": "38",
    "category_hint": "culture",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "492 Rue des Bécasses, 38920 Crolles"
   },
   {
-   "name": "Le Pic (Dijon)",
+   "name": "Le Pic (Chenôve)",
    "url": "https://www.le-pic.net",
-   "city": "Dijon",
+   "city": "Chenôve",
    "venue": "Le Pic",
    "lat": 47.291242,
    "lon": 5.01778,
    "dep": "21",
    "category_hint": "party",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Rue Gay-Lussac, 21300 Chenôve"
   },
   {
    "name": "L'Empire (Chilly-Mazarin)",
@@ -145,7 +157,8 @@
    "lon": 2.298949,
    "dep": "91",
    "category_hint": "party",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "3 Route de Longjumeau, 91380 Chilly-Mazarin"
   },
   {
    "name": "La Tanière au coin du jeu (Grenoble)",
@@ -156,7 +169,8 @@
    "lon": 5.705618,
    "dep": "38",
    "category_hint": "culture",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "8 Rue Ampère, 38000 Grenoble"
   },
   {
    "name": "Le Bathyscaphe (La Rochelle)",
@@ -167,7 +181,8 @@
    "lon": -1.153949,
    "dep": "17",
    "category_hint": "party",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "13 Rue du Cerf-Volant, 17000 La Rochelle"
   },
   {
    "name": "Théâtre de l'Élysée (Lyon)",
@@ -178,7 +193,8 @@
    "lon": 4.842063,
    "dep": "69",
    "category_hint": "theatre",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Rue Basse Combalot, 69007 Lyon"
   },
   {
    "name": "Théâtre 100 Noms (Nantes)",
@@ -189,7 +205,8 @@
    "lon": -1.573384,
    "dep": "44",
    "category_hint": "theatre",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Quai des Antilles, 44003 Nantes"
   },
   {
    "name": "Théâtre de Jeanne (Nantes)",
@@ -200,7 +217,8 @@
    "lon": -1.575507,
    "dep": "44",
    "category_hint": "theatre",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Rue des Salorges, 44042 Nantes"
   },
   {
    "name": "L'Ortie Rousse (Rezé)",
@@ -211,7 +229,8 @@
    "lon": -1.546106,
    "dep": "44",
    "category_hint": "culture",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Rue Alsace-Lorraine, 44400 Rezé"
   },
   {
    "name": "La Pomme d'Ève (Paris)",
@@ -222,7 +241,8 @@
    "lon": 2.347901,
    "dep": "75",
    "category_hint": "party",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Rue Laplace, 75005 Paris"
   },
   {
    "name": "Petit Théâtre de Pouancé (Pouancé)",
@@ -233,7 +253,8 @@
    "lon": -1.19128,
    "dep": "49",
    "category_hint": "theatre",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Route de l'Herberie, 49420 Ombrée d'Anjou"
   },
   {
    "name": "Jamel Comedy Club (Paris)",
@@ -244,7 +265,8 @@
    "lon": 2.348509,
    "dep": "75",
    "category_hint": "theatre",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "42 Boulevard de Bonne Nouvelle, 75010 Paris"
   },
   {
    "name": "Le Bizz'art (Paris)",
@@ -255,7 +277,8 @@
    "lon": 2.366435,
    "dep": "75",
    "category_hint": "party",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "167 Quai de Valmy, 75010 Paris"
   },
   {
    "name": "Le Son de la Terre (Paris)",
@@ -266,7 +289,8 @@
    "lon": 2.351119,
    "dep": "75",
    "category_hint": "concert",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "7 Quai de Montebello, 75005 Paris"
   },
   {
    "name": "Nanna (Paris)",
@@ -277,7 +301,8 @@
    "lon": 2.349493,
    "dep": "75",
    "category_hint": "party",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Port de Montebello, 75005 Paris"
   },
   {
    "name": "Quai de la Photo (Paris)",
@@ -288,7 +313,8 @@
    "lon": 2.375202,
    "dep": "75",
    "category_hint": "culture",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "9 Port de la Gare, 75013 Paris"
   },
   {
    "name": "ADEC, Maison du Théâtre Amateur (Rennes)",
@@ -299,7 +325,8 @@
    "lon": -1.693896,
    "dep": "35",
    "category_hint": "theatre",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "45 Rue Papu, 35000 Rennes"
   },
   {
    "name": "La Passerelle (Saint-Brieuc)",
@@ -310,7 +337,8 @@
    "lon": -2.76118,
    "dep": "22",
    "category_hint": "theatre",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Rue Jouallan, 22000 Saint-Brieuc"
   },
   {
    "name": "Théâtre du Pavé (Toulouse)",
@@ -321,7 +349,8 @@
    "lon": 1.447737,
    "dep": "31",
    "category_hint": "theatre",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Rue Maran, 31400 Toulouse"
   },
   {
    "name": "Le Strapontin (Tours)",
@@ -332,7 +361,8 @@
    "lon": 0.681267,
    "dep": "37",
    "category_hint": "concert",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "23 Rue de Châteauneuf, 37000 Tours"
   },
   {
    "name": "Théâtre Montansier (Versailles)",
@@ -343,7 +373,8 @@
    "lon": 2.124097,
    "dep": "78",
    "category_hint": "theatre",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "13 Rue des Réservoirs, 78000 Versailles"
   },
   {
    "name": "Maison de Bacon (Antibes)",
@@ -354,18 +385,20 @@
    "lon": 7.139017,
    "dep": "06",
    "category_hint": "culture",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Boulevard de Bacon, 06600 Antibes"
   },
   {
-   "name": "L'Accordeur (Coutras)",
+   "name": "L'Accordeur (Saint-Denis-de-Pile)",
    "url": "https://www.laccordeurlasalle.com",
-   "city": "Coutras",
+   "city": "Saint-Denis-de-Pile",
    "venue": "L'Accordeur",
    "lat": 44.993417,
    "lon": -0.204426,
    "dep": "33",
    "category_hint": "concert",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Route de Lussac, 33910 Saint-Denis-de-Pile"
   },
   {
    "name": "Nū Lille (Lille)",
@@ -376,7 +409,8 @@
    "lon": 3.072187,
    "dep": "59",
    "category_hint": "party",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Avenue Le Corbusier, 59777 Lille"
   },
   {
    "name": "Mademoiselle Simone (Lyon)",
@@ -387,7 +421,8 @@
    "lon": 4.8278,
    "dep": "69",
    "category_hint": "concert",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "26 Cours de Verdun Perrache, 69002 Lyon"
   },
   {
    "name": "Les Incompris (Menton)",
@@ -398,7 +433,8 @@
    "lon": 7.508439,
    "dep": "06",
    "category_hint": "concert",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "7 et 8 Quai Gordon Bennett, 06500 Menton"
   },
   {
    "name": "Le Grand Réfectoire (Lyon)",
@@ -409,7 +445,8 @@
    "lon": 4.836222,
    "dep": "69",
    "category_hint": "party",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Rue Professeur Louis Paufique, 69002 Lyon"
   },
   {
    "name": "La Nouvelle Seine (Paris)",
@@ -420,7 +457,8 @@
    "lon": 2.350573,
    "dep": "75",
    "category_hint": "theatre",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "3 Quai de Montebello, 75005 Paris"
   },
   {
    "name": "Poinçon (Paris)",
@@ -431,7 +469,8 @@
    "lon": 2.325588,
    "dep": "75",
    "category_hint": "culture",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "124 Avenue du Général Leclerc, 75014 Paris"
   },
   {
    "name": "Péniche Marcounet (Paris)",
@@ -442,7 +481,8 @@
    "lon": 2.357035,
    "dep": "75",
    "category_hint": "party",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Parc Rives de Seine - Georges Pompidou, 75004 Paris"
   },
   {
    "name": "Mon Auberge (Lunel)",
@@ -453,7 +493,8 @@
    "lon": 4.163519,
    "dep": "34",
    "category_hint": "party",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "Pont de Lunel, 34400 Lunel"
   },
   {
    "name": "La Chapelle Joyeuse (Rouen)",
@@ -464,7 +505,8 @@
    "lon": 1.102396,
    "dep": "76",
    "category_hint": "concert",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "2 Rue de Joyeuse, 76000 Rouen"
   },
   {
    "name": "Banquet des Troubadours (Provins)",
@@ -475,7 +517,8 @@
    "lon": 3.295075,
    "dep": "77",
    "category_hint": "culture",
-   "max_dates_par_titre": 3
+   "max_dates_par_titre": 3,
+   "address": "14 Rue Saint-Thibault, 77160 Provins"
   }
  ]
 }

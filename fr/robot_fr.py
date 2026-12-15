@@ -1456,6 +1456,7 @@ def agendas_wordpress_fr(maintenant, horizon):
             image = e.get("image")
             out.append({**e, "title": texte(e["title"], 200), "venue": texte(s["venue"], 120), "city": texte(s["city"], 60),
                         "lat": lat, "lon": lon, "url": lien, "page_url": page,
+                        "address": texte(s.get("address"), 160) or None,
                         "_images": [image] if image else [], "image": None,
                         "image_credit": None, "hours": None, "audience": [], "_dep": str(s.get("dep") or "") or None})
         except Exception:
