@@ -573,14 +573,16 @@ def nettoyer_page(page):
     coûtaient en IA et repoussaient les vraies dates au-delà de la limite de to_text. Même résultat que
     re.sub(r"\\s(?:src|data-src|srcset|href)\\s*=\\s*([\\"'])data:.*?\\1", " ", page, flags=re.S | re.I), mais en un
     seul passage (revue adverse du 15/12, point 2 : un guillemet jamais fermé relisait toute la page à chaque attribut)."""
-    from page_text import _Prochain
-    morceaux, pos, fins = [], 0, {}
+    morceaux, pos, sans_fin = [], 0, set()
     for m in _DATA_ATTR.finditer(page):
         if m.start() < pos:
             continue
         q = m.group(1)
-        fin = fins.setdefault(q, _Prochain(page, q)).apres(m.end())
+        if q in sans_fin:                   # guillemet jamais refermé plus loin : inutile de le rechercher à nouveau
+            continue
+        fin = page.find(q, m.end())
         if fin < 0:
+            sans_fin.add(q)
             continue
         morceaux += [page[pos:m.start()], " "]
         pos = fin + 1

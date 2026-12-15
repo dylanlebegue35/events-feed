@@ -57,6 +57,14 @@ _BALISE_META = re.compile(r"<meta[^<>]*", re.I)
 _FERME_LIEN = re.compile(r"</a>", re.I)
 
 
+def _joindre(base, lien):
+    """urljoin, sans jamais planter : une adresse impossible (« http://[x ») ferait tomber toute la page."""
+    try:
+        return urljoin(base, lien)
+    except ValueError:
+        return ""
+
+
 def _attribut(balise, nom):
     """Valeur du dernier attribut « nom » d'une balise (comme l'ancienne regex gourmande), sinon None.
     Cherché dans la seule balise, déjà coupée au premier « < » ou « > » : jamais au-delà."""
@@ -99,7 +107,7 @@ def _liens(page, base):
             out.append(page[i:])
             return "".join(out)
         texte = re.sub(r"<[^<>]+>", " ", page[m.end():f.start()]).strip()
-        out.append(f"{page[i:m.start()]} [{texte}]({urljoin(base, href)}) ")
+        out.append(f"{page[i:m.start()]} [{texte}]({_joindre(base, href)}) ")
         i = pos = f.end()
 
 
@@ -116,7 +124,7 @@ def _image_principale(page):
 
 def _image_en_texte(m, base):
     src = _attribut(m.group(), "data-src|src")
-    return f" ![img]({urljoin(base, src)}) " if src else m.group()
+    return f" ![img]({_joindre(base, src)}) " if src else m.group()
 
 
 TO_TEXT_MAX_HTML = 4_000_000            # au-delà, la page est coupée (la plus grosse page lue, Marché Gare, fait 1,8 Mo)
@@ -134,5 +142,5 @@ def to_text(page, base, limit=60000):
     text = html.unescape(re.sub(r"<[^<>]+>", "\n", page))
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n\s*\n+", "\n", text).strip()
-    head = f"[image principale de la page : {urljoin(base, og)}]\n" if og else ""
+    head = f"[image principale de la page : {_joindre(base, og)}]\n" if og else ""
     return (head + text)[:limit]
