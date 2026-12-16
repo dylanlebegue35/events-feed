@@ -873,9 +873,34 @@ def meme_soiree(a, b):
         return False
 
 
+def est_valide_par_dylan(e):
+    """Un événement proposé par un organisateur et accepté par Dylan (« sub-… »). Revue adverse du 16/12, point 1 : seule la
+    version qu'il a vue sort. main() les met de côté : aucune étape ne les complète, ne les réécrit ni ne les illustre."""
+    return str(e.get("id") or "").startswith("sub-")
+
+
+def deja_propose(e, valides):
+    """e est-il déjà là, proposé par son organisateur ? Même jour, début à 2 h près, moins de 2 km, et (presque) le même titre."""
+    titre = lambda x: re.sub(r"\W+", "", x["title"].lower())
+    try:
+        return any(v["start"][:10] == e["start"][:10] and _km([v["lat"], v["lon"]], [e["lat"], e["lon"]]) < 2
+                   and abs(datetime.fromisoformat(v["start"]) - datetime.fromisoformat(e["start"][:19])) <= timedelta(hours=2)
+                   and (titre(v) == titre(e) or _same_event(v, e)) for v in valides)
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
+def meme_endroit(a, b):
+    """Même ville (écrite pareil) ou moins de 5 km : les sources ne placent pas toutes une salle au même point, et Forest
+    National est à « Bruxelles » pour l'une, à « Forest » pour l'autre."""
+    ville = lambda x: re.sub(r"\W+", "", str(x.get("city") or "").lower())
+    return bool(ville(a) and ville(a) == ville(b)) or _km([a["lat"], a["lon"]], [b["lat"], b["lon"]]) < 5
+
+
 def sans_doublons(events, noms_ia):
-    """Doublons de toute la Belgique. Les autres sources gardent la règle d'avant : à titre et jour égaux, la première date
-    de la journée. Revue adverse du 15/12, point 4 : un faux « Angèle » à 00 h 30 au Kinky Star (agenda lu par l'IA)
+    """Doublons de toute la Belgique. À titre et jour égaux et au même endroit, la première date de la journée reste (avant le
+    16/12, l'endroit ne comptait pas : le « Marché de Noël » de Liège effaçait celui de Namur). Revue adverse du 15/12,
+    point 4 : un faux « Angèle » à 00 h 30 au Kinky Star (agenda lu par l'IA)
     effaçait le vrai concert de Ticketmaster à Forest National. Une date d'un agenda lu par l'IA (source dans noms_ia)
     n'efface et n'absorbe donc jamais rien : elle n'est ajoutée qu'à la fin, si aucune fiche d'une autre source n'a le
     même titre le même jour à moins de 2 km, ni n'est la même soirée au même endroit ; deux agendas ne se dédoublonnent
@@ -884,14 +909,13 @@ def sans_doublons(events, noms_ia):
     cle = lambda e: (re.sub(r"\W+", "", e["title"].lower()), e["start"][:10])
     seen, uniq = {}, []
     for e in sorted((e for e in events if not est_ia(e)), key=lambda x: x["start"]):
-        if cle(e) not in seen:
-            seen[cle(e)] = e
+        if not any(meme_endroit(e, o) for o in seen.get(cle(e), [])):
+            seen.setdefault(cle(e), []).append(e)
             uniq.append(e)
     ias, vus = [], set()
     for e in sorted((e for e in events if est_ia(e)), key=lambda x: (x["start"], x["id"])):
         try:
-            autre = seen.get(cle(e))
-            if autre is not None and _km([autre["lat"], autre["lon"]], [e["lat"], e["lon"]]) < 2:
+            if any(_km([o["lat"], o["lon"]], [e["lat"], e["lon"]]) < 2 for o in seen.get(cle(e), [])):
                 continue
             k = cle(e) + (round(float(e["lat"]), 3), round(float(e["lon"]), 3))
         except (KeyError, TypeError, ValueError):
@@ -3166,6 +3190,9 @@ def submissions():
         if data is not None:
             store = store_des_valides(data, store)
             bilan = {"en_ligne": len(data["events"]), "publies": len(store)}
+            if data.get("kvIndisponible") is True:
+                REPORT.append({"source": "Propositions d'avant le 16/12", "ok": False,
+                               "erreur": "l'ancien stockage ne répond pas : reprises plus tard, rien n'est effacé"})
         else:
             ack, n = anciennes_propositions(store)
             bilan = {"recues": len(ack), "nouvelles": n}
@@ -3175,7 +3202,7 @@ def submissions():
         return publier(store)
     store = finis(store)
     SUBMITTED_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
-    for p in POSTERS.glob("sub-*-v*.jpg"):   # l'affiche d'un événement annulé, corrigé ou fini ne reste pas en ligne
+    for p in POSTERS.glob("sub-*.jpg"):      # l'affiche d'un événement annulé, corrigé ou fini ne reste pas en ligne
         if not any(e.get("image") == RAW_BASE + p.name for e in store):
             p.unlink()
     ACK_FILE.write_text(json.dumps(ack))     # on ne vide la boîte qu'une fois le travail bien enregistré (étape suivante)
@@ -5239,6 +5266,9 @@ def main():
         events = [e for e in events if e.get("source") not in noms_ia or not any(meme_soiree(e, r) for r in rdv)]
     except Exception as ex:
         print(f"Doublons rendez-vous / agendas : ÉCHEC ({ex})", file=sys.stderr)
+    # les événements des organisateurs, validés par Dylan, sont mis de côté ICI et reviennent tels quels juste avant l'écriture
+    valides = [e for e in events if est_valide_par_dylan(e)]
+    events = [e for e in events if not est_valide_par_dylan(e) and not deja_propose(e, valides)]
     t = time.time()
     uniq = sans_doublons(events, noms_ia)
     note_duree("Doublons", t)
@@ -5248,7 +5278,7 @@ def main():
                and not e.get("image_lieu")}
         for e in uniq:                  # on ne reprend que les vraies affiches : les photos des lieux sont rechoisies à chaque passage
             prev = old.get(e["id"])
-            if not e.get("image") and prev and not e["id"].startswith("sub-"):     # affiche retirée par l'organisateur : ne revient pas
+            if not e.get("image") and prev:
                 e["image"] = prev["image"]
     except Exception:
         pass
@@ -5292,12 +5322,13 @@ def main():
     note_duree("Photos des événements", t)
     t = time.time()
     try:                                            # 8/12/2026 : photos des hôtels (appels gratuits), seulement avec « photos_gratuites »
-        photos_hebergements(uniq)
+        photos_hebergements(uniq + valides)         # lit seulement où sont les événements
     except Exception as ex:                         # une erreur ici ne doit jamais bloquer la mise à jour des événements
         print(f"Photos des hôtels : ÉCHEC ({ex})", file=sys.stderr)
         REPORT.append({"source": "Google : photos des hôtels (gratuit)", "ok": False,
                        "erreur": str(ex).replace(os.environ.get("GOOGLE_PLACES_KEY") or "\0", "***")[:200]})
     note_duree("Photos des hôtels", t)
+    uniq = sorted(uniq + valides, key=lambda e: e["start"])      # ils reviennent : plus rien ne touche au contenu ensuite
     for e in uniq:
         fiches.finir(e)                             # lien des billets, prix cohérents, pas de champ vide
     try:                                            # combien de fiches complètes, champ par champ (fiches_completes.py)
