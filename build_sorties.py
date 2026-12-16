@@ -72,12 +72,14 @@ def e(texte):
 
 
 def lien_sur(url, https_seulement=False):
-    """Uniquement http(s), sinon rien : un lien javascript: ou data: ne doit jamais sortir."""
+    """Uniquement http(s), sinon rien : un lien javascript: ou data: ne doit jamais sortir, ni « https://vivyo.app@site-pirate.com »
+    (un identifiant devant le vrai site, qui trompe l'œil)."""
     if not isinstance(url, str) or len(url) > 2000:
         return None
     url = url.strip()
     ok = url.startswith("https://") or (not https_seulement and url.startswith("http://"))
-    return url if ok and not any(c in url for c in '"<> \n\r\t') else None
+    hote = re.split(r"[/?#]", url.split("://", 1)[-1])[0]
+    return url if ok and hote and "@" not in hote and not any(c in url for c in '"<>\\ \n\r\t') else None
 
 
 COURRIEL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")

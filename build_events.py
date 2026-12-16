@@ -3085,6 +3085,13 @@ def situer_proposition(venue, city):
     return pos
 
 
+def _lien_propose(url):
+    """Le lien d'un organisateur, tel que validé, ou None : http(s) seulement, et jamais « https://vivyo.app@site-pirate.com » (un
+    identifiant devant le vrai site, qui trompe l'œil)."""
+    m = re.match(r"https?://([^/?#]+)", url) if isinstance(url, str) else None
+    return url if m and "@" not in m[1] and not re.search(r"[\s\\]", url) else None
+
+
 def event_from_submission(it):
     """Une proposition acceptée par Dylan devient une entrée de events.json (ou None)."""
     start = datetime.fromisoformat(it["start"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Brussels")).replace(tzinfo=None)
@@ -3100,15 +3107,15 @@ def event_from_submission(it):
         (POSTERS / name).write_bytes(base64.b64decode(it["image"]))
         poster_url = RAW_BASE + name
     price = re.search(r"\d+(?:[.,]\d+)?", it.get("price") or "")
-    link = it.get("link") or ""
+    link = _lien_propose(it.get("link"))
     return {
         "id": "sub-" + it["id"],
         "title": it["title"],
         "category": it.get("category") if it.get("category") in CATEGORIES else "culture",
         "venue": venue or city, "city": city, "lat": pos[0], "lon": pos[1],
         "start": start.isoformat(timespec="seconds"), "end": end.isoformat(timespec="seconds"),
-        "image": poster_url, "page_url": link if link.startswith("http") else None,
-        "url": link if link.startswith("http") else None,
+        "image": poster_url, "page_url": link,
+        "url": link,
         "summary": (it.get("details") or "")[:300],
         "price_from": None if it.get("free") or not price else float(price.group().replace(",", ".")),
         "free": True if it.get("free") else None,
@@ -3172,7 +3179,7 @@ def event_from_valide(it):
         pos = [float(it["lat"]), float(it["lon"])]
     if not (_wp_en_belgique(pos) and in_belgium(*pos)):
         raise RuntimeError(f"hors de Belgique : {venue} {city}")     # ce fichier est belge ; l'app le reçoit par /evenements
-    link = it.get("url") if re.match(r"https?://", str(it.get("url") or "")) else None
+    link = _lien_propose(it.get("url"))
     ev = {
         "id": it["id"], "title": title, "category": it.get("category") if it.get("category") in CATEGORIES else "culture",
         "venue": venue or city, "city": city, "lat": pos[0], "lon": pos[1],
