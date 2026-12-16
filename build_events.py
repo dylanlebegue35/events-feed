@@ -6,7 +6,7 @@ Sources :
   2. Pages web de sources.json : une IA lit chaque page et en extrait les événements
      (et les agendas WordPress « The Events Calendar » de sources.json, lus directement, sans IA)
   3. manual_events.json : événements vérifiés à la main
-  4. Propositions envoyées depuis l'app et acceptées par Dylan (boîte Cloudflare, variable INBOX_TOKEN)
+  4. Événements des organisateurs, envoyés depuis l'app et acceptés par Dylan (boîte Cloudflare, variable INBOX_TOKEN)
 
 Variables d'environnement : ANTHROPIC_API_KEY (pour l'étape 2, sinon ignorée).
 Usage : python3 build_events.py
@@ -3012,6 +3012,20 @@ def _km(a, b):
     return 12742 * asin(sqrt(h))
 
 
+def situer_proposition(venue, city):
+    """La position d'une proposition sans coordonnées (ancienne app), ou une erreur si le lieu est introuvable."""
+    city_pos = geocode(None, city, world=True)
+    pos = geocode(venue, city, world=True) if venue else None
+    if pos and city_pos and _km(pos, city_pos) > 25:     # un homonyme à l'autre bout du pays : on garde la ville
+        pos = None
+    pos = pos or city_pos
+    if not pos:
+        for v in (None, venue):              # peut-être une panne de la carte : on redemandera au passage suivant
+            _geo.pop(f"{v}|{city}".lower() + "|world", None)
+        raise RuntimeError(f"lieu introuvable : {venue or ''} {city} (à corriger avec une adresse précise)")
+    return pos
+
+
 def event_from_submission(it):
     """Une proposition acceptée par Dylan devient une entrée de events.json (ou None)."""
     start = datetime.fromisoformat(it["start"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Brussels")).replace(tzinfo=None)
@@ -3019,13 +3033,7 @@ def event_from_submission(it):
     if end.date() < TODAY:
         return None
     city, venue = (it.get("city") or "").strip(), (it.get("venue") or "").strip() or None
-    city_pos = geocode(None, city, world=True)
-    pos = geocode(venue, city, world=True) if venue else None
-    if pos and city_pos and _km(pos, city_pos) > 25:     # un homonyme à l'autre bout du pays : on garde la ville
-        pos = None
-    pos = pos or city_pos
-    if not pos:
-        raise RuntimeError(f"lieu introuvable : {venue or ''} {city}")
+    pos = situer_proposition(venue, city)
     poster_url = None
     if it.get("image"):
         POSTERS.mkdir(exist_ok=True)
@@ -3050,30 +3058,149 @@ def event_from_submission(it):
     }
 
 
+# 16/12/2026 : le Worker garde maintenant les événements des organisateurs et donne la liste complète de ceux qui sont en ligne
+# en Belgique (GET /valides). On refait submitted_events.json avec elle à chaque passage : une annulation ou une correction suit
+# toute seule. Dans ce fichier, « _valide » marque ce qui vient de cette liste ; ce qui n'a pas la marque vient de l'ancien
+# circuit (/accepted puis /ack) et reste jusqu'à sa date, sauf si le Worker dit qu'il est retiré.
+def liste_valides():
+    """La liste du Worker, ou None s'il n'est pas encore à jour (404, ou « Vivyo » : sa réponse à une adresse inconnue).
+    Panne, mauvais mot de passe ou réponse illisible : une erreur, l'appelant garde ce qu'il a."""
+    r = subprocess.run(["curl", "-s", "--max-time", "60", "-H", f"Authorization: Bearer {os.environ['INBOX_TOKEN']}",
+                        "-w", "\n%{http_code}", "--", INBOX_URL + "/valides"], capture_output=True)
+    if r.returncode != 0:
+        raise RuntimeError(f"boîte de réception injoignable (curl {r.returncode})")
+    corps, _, code = r.stdout.decode("utf-8").rpartition("\n")
+    if code == "404" or (code == "200" and corps.strip() == "Vivyo"):
+        return None
+    if code != "200":
+        raise RuntimeError(f"boîte de réception : réponse {code}")
+    data = json.loads(corps)
+    if not (isinstance(data, dict) and isinstance(data.get("events"), list) and isinstance(data.get("retires"), list)):
+        raise RuntimeError("boîte de réception : liste illisible")
+    return data
+
+
+def _affiche_validee(url):
+    """Copie dans posters/ l'image d'un événement en ligne (seulement à l'adresse du Worker). Ratée : son adresse directe."""
+    m = re.fullmatch(re.escape(INBOX_URL) + r"/evt-photo\?id=(\d{10,15}-[0-9a-f]{8})&v=(\d{1,9})", url or "")
+    if not m:
+        return None
+    POSTERS.mkdir(exist_ok=True)
+    name = f"sub-{m[1]}-v{m[2]}.jpg"                  # une autre image = un autre nom ; une seule copie pour toute une série
+    if not (POSTERS / name).exists():
+        r = subprocess.run(["curl", "-s", "--max-time", "30", "--", url], capture_output=True)
+        if r.returncode != 0 or r.stdout[:3] != b"\xff\xd8\xff" or len(r.stdout) > 2_000_000:
+            return url
+        (POSTERS / name).write_bytes(r.stdout)
+    return RAW_BASE + name
+
+
+def event_from_valide(it):
+    """Un événement de la liste du Worker, recopié champ par champ (rien d'autre ne passe), ou None s'il est fini."""
+    texte = lambda k, n: "".join(c for c in str(it.get(k) or "") if not "\ud800" <= c <= "\udfff")[:n].strip()
+    prix = lambda k: float(it[k]) if isinstance(it.get(k), (int, float)) and not isinstance(it[k], bool) and 0 < it[k] <= 10_000 else None
+    if not re.fullmatch(r"sub-\d{10,15}-[0-9a-f]{8}(-\d{8})?", str(it.get("id"))):
+        raise RuntimeError("identifiant invalide")
+    start, end = datetime.strptime(it["start"], "%Y-%m-%dT%H:%M:%S"), datetime.strptime(it["end"], "%Y-%m-%dT%H:%M:%S")
+    if end.date() < TODAY:
+        return None
+    title, city, venue = texte("title", 200), texte("city", 100), texte("venue", 150)
+    if not title or not city or end < start:
+        raise RuntimeError("titre, ville ou dates manquants")
+    if it.get("lat") is None:                         # proposé depuis une ancienne app : lieu et ville en texte seulement
+        pos = situer_proposition(venue if venue != city else None, city)
+    else:
+        pos = [float(it["lat"]), float(it["lon"])]
+    if not (_wp_en_belgique(pos) and in_belgium(*pos)):
+        raise RuntimeError(f"hors de Belgique : {venue} {city}")     # ce fichier est belge ; l'app le reçoit par /evenements
+    link = it.get("url") if re.match(r"https?://", str(it.get("url") or "")) else None
+    ev = {
+        "id": it["id"], "title": title, "category": it.get("category") if it.get("category") in CATEGORIES else "culture",
+        "venue": venue or city, "city": city, "lat": pos[0], "lon": pos[1],
+        "start": start.isoformat(timespec="seconds"), "end": end.isoformat(timespec="seconds"), "time_known": True, "end_known": True,
+        "image": _affiche_validee(it.get("image")), "page_url": link, "url": link, "summary": texte("summary", 600),
+        "price_from": None if it.get("free") is True else prix("price_from"), "price_max": None if it.get("free") is True else prix("price_max"),
+        "free": True if it.get("free") is True else None, "audience": [], "tags": [], "source": "Proposé via l'app",
+    }
+    for k, n in (("organizer", 60), ("address", 200)):
+        if texte(k, n):
+            ev[k] = texte(k, n)
+    return ev
+
+
+def store_des_valides(data, store):
+    """Refait la liste à partir de celle du Worker. Un événement illisible ou au lieu introuvable ne bloque pas les autres : on garde
+    sa version d'avant s'il en avait une, et il est signalé à chaque passage."""
+    avant, neuf, vus = {e["id"]: e for e in store}, [], set()
+    for it in data["events"]:
+        ident = str(it.get("id")) if isinstance(it, dict) else "?"
+        if ident in vus:
+            continue
+        vus.add(ident)
+        try:
+            ev = event_from_valide(it)
+        except Exception as ex:
+            titre = it.get("title") if isinstance(it, dict) else "?"
+            print(f"  ! proposition {titre} : {ex}", file=sys.stderr)
+            REPORT.append({"source": f"Proposition : {titre}", "ok": False, "erreur": str(ex)[:300]})
+            ev = avant.get(ident)
+        if ev:
+            neuf.append({**ev, "_valide": True})
+    partis = vus | set(map(str, data["retires"]))
+    return neuf + [e for e in store if not e.get("_valide") and e["id"] not in partis]
+
+
 def submissions():
-    """Récupère les propositions acceptées dans la boîte et les ajoute aux événements."""
+    """Les événements proposés par les organisateurs et acceptés par Dylan. Une panne ne retire jamais rien : on rend la
+    dernière liste connue."""
     store = json.loads(SUBMITTED_STORE.read_text()) if SUBMITTED_STORE.exists() else []
+    finis = lambda l: [e for e in l if datetime.fromisoformat(e["end"]).date() >= TODAY]
+    publier = lambda l: [{k: v for k, v in e.items() if k != "_valide"} for e in finis(l)]
+    ACK_FILE.write_text("[]")                # rien à accuser tant que rien n'est pris
     if not os.environ.get("INBOX_TOKEN"):
         REPORT.append({"source": "Propositions de l'app", "ok": False, "erreur": "INBOX_TOKEN absent : ignorées"})
-        return store
+        return publier(store)
+    ack = []
+    try:
+        data = liste_valides()
+        if data is not None:
+            store = store_des_valides(data, store)
+            bilan = {"en_ligne": len(data["events"]), "publies": len(store)}
+        else:
+            ack, n = anciennes_propositions(store)
+            bilan = {"recues": len(ack), "nouvelles": n}
+    except Exception as ex:
+        print(f"  ! propositions : {ex}", file=sys.stderr)
+        REPORT.append({"source": "Propositions de l'app", "ok": False, "erreur": f"{str(ex)[:250]} (dernière liste gardée)"})
+        return publier(store)
+    store = finis(store)
+    SUBMITTED_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+    for p in POSTERS.glob("sub-*-v*.jpg"):   # l'affiche d'un événement annulé, corrigé ou fini ne reste pas en ligne
+        if not any(e.get("image") == RAW_BASE + p.name for e in store):
+            p.unlink()
+    ACK_FILE.write_text(json.dumps(ack))     # on ne vide la boîte qu'une fois le travail bien enregistré (étape suivante)
+    REPORT.append({"source": "Propositions de l'app", "ok": True, **bilan})
+    return publier(store)
+
+
+def anciennes_propositions(store):
+    """Ancien circuit, tant que le Worker n'est pas à jour : ajoute à store ce qui est accepté, rend (à accuser, nouvelles).
+    Une proposition en échec (lieu introuvable…) n'est PAS accusée : elle reste dans la boîte et dans le rapport (avant le
+    16/12, elle était effacée sans avoir été publiée)."""
     known, ack, n = {e["id"] for e in store}, [], 0
     for it in _box("/accepted"):
-        ack.append(it["id"])
-        if "sub-" + it["id"] in known:
-            continue
-        try:
-            ev = event_from_submission(it)
+        if "sub-" + it["id"] not in known:
+            try:
+                ev = event_from_submission(it)
+            except Exception as ex:
+                print(f"  ! proposition {it.get('title')} : {ex}", file=sys.stderr)
+                REPORT.append({"source": f"Proposition : {it.get('title')}", "ok": False, "erreur": str(ex)[:300]})
+                continue
             if ev:
                 store.append(ev)
                 n += 1
-        except Exception as ex:
-            print(f"  ! proposition {it.get('title')} : {ex}", file=sys.stderr)
-            REPORT.append({"source": f"Proposition : {it.get('title')}", "ok": False, "erreur": str(ex)[:300]})
-    store = [e for e in store if datetime.fromisoformat(e["end"]).date() >= TODAY]
-    SUBMITTED_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
-    ACK_FILE.write_text(json.dumps(ack))     # on ne vide la boîte qu'une fois le travail bien enregistré (étape suivante)
-    REPORT.append({"source": "Propositions de l'app", "ok": True, "recues": len(ack), "nouvelles": n})
-    return store
+        ack.append(it["id"])
+    return ack, n
 
 
 def acknowledge():
@@ -5121,7 +5248,7 @@ def main():
                and not e.get("image_lieu")}
         for e in uniq:                  # on ne reprend que les vraies affiches : les photos des lieux sont rechoisies à chaque passage
             prev = old.get(e["id"])
-            if not e.get("image") and prev:
+            if not e.get("image") and prev and not e["id"].startswith("sub-"):     # affiche retirée par l'organisateur : ne revient pas
                 e["image"] = prev["image"]
     except Exception:
         pass
