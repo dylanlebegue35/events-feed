@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:29:24",
+ "generated": "2026-12-16T14:37:25",
  "events": [
   {
    "id": "dt-0d9a5030-d9d8-3b89-a53e-e96dc42367d8",
@@ -195,28 +195,6 @@
    "price_from": null,
    "free": true,
    "hours": "Heure non précisée (voir l'office de tourisme)",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-f5fbcd75-ff28-314c-bc1e-e2b51a7ba87c",
-   "title": "Visite guidée \"Arçais, perle du Marais\"",
-   "category": "sport",
-   "venue": "Arçais",
-   "city": "Arçais",
-   "lat": 46.2978779,
-   "lon": -0.6930552,
-   "start": "2026-12-15T10:00:00",
-   "end": "2026-12-29T23:00:00",
-   "image": "https://cdt24.media.tourinsoft.eu/upload/Arcais-perle-du-marais.jpg",
-   "image_credit": "Agnès Brillatz",
-   "url": null,
-   "page_url": null,
-   "summary": "Au coeur du MARAIS POITEVIN, la Petite citée de caractère protège son architecture maraichine typique. Son grand port, son logis, ses voies d'eau, sa flore... belle découverte dans une ambiance sereine. Sur réservation. Visite proposée par Je Regarde",
-   "price_from": null,
-   "free": null,
-   "hours": "3 dates : mar. 15, mar. 22 et mar. 29 déc.",
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
@@ -1181,6 +1159,28 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "dt-f5fbcd75-ff28-314c-bc1e-e2b51a7ba87c",
+   "title": "Visite guidée \"Arçais, perle du Marais\"",
+   "category": "sport",
+   "venue": "Arçais",
+   "city": "Arçais",
+   "lat": 46.2978779,
+   "lon": -0.6930552,
+   "start": "2026-12-22T10:00:00",
+   "end": "2026-12-29T23:00:00",
+   "image": "https://cdt24.media.tourinsoft.eu/upload/Arcais-perle-du-marais.jpg",
+   "image_credit": "Agnès Brillatz",
+   "url": null,
+   "page_url": null,
+   "summary": "Au coeur du MARAIS POITEVIN, la Petite citée de caractère protège son architecture maraichine typique. Son grand port, son logis, ses voies d'eau, sa flore... belle découverte dans une ambiance sereine. Sur réservation. Visite proposée par Je Regarde",
+   "price_from": null,
+   "free": null,
+   "hours": "2 dates : mar. 22 et mar. 29 déc.",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
    "id": "dt-d24fec0c-195b-3f08-b5df-4f19bf7425ee",
    "title": "Spectacle de Noël - Le concert swing de Mamz'elle Bee à Niort",
    "category": "theatre",
@@ -1477,8 +1477,8 @@
    "lon": -0.493815,
    "start": "2027-01-13T18:30:00",
    "end": "2027-01-13T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJAUfIbDcvB0gRUiyr_RzGwZg/photos/Af18TIqOALTeAfD6LjlVENizjapnxPc4ZEIe7jiVv2Ez1mPH-qTYL8ogL1nL63ntRwqlAqgZUDoRNya93p0_b8YtfSIfkKvG2NqfNnPI29ntFT-3LWO2gzmlnmecsQbTRxb6Rz-RGZYBEQCReBRXqubQkns93qC3TTxadLuTrm1h6jvQLbWvpuNH-d17KwfEYXrT5Mmlph87Le4Eh4t5Pjg7geiFgCAPmLaOffykm-UtPtpMd5Zk2ANp0utfPPtwC611I6kD_FejR_VcPx43x1XLJ_gyQ22qGKfI4tl2RfT4VJwO8TN3Lj3qdm3jBRpMxGlMxHBcQRjtHu9O-zbIqfa6vYq_KrR-z_tcA2lPbzY3kr-I-RxlciajhwfDRG7HK2t4aCNGzFawl00yYOL2EAg-_rszqgKNnffHOg2AXndznY7-wA",
+   "image_credit": "Photo : La Cervoiserie Niort · LA CERVOISERIE NIORT · Google Maps",
    "url": "https://www.eventbrite.fr/e/billets-carton-comedy-club-la-cervoiserie-niort-79-2004767497552",
    "page_url": "https://www.eventbrite.fr/e/billets-carton-comedy-club-la-cervoiserie-niort-79-2004767497552",
    "summary": "Une soirée stand-up autour d'un verre avec de jeunes humoristes, entrée gratuite et chapeau à la sortie",
@@ -1495,7 +1495,8 @@
     "gratuit",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "tm-rZ7SnyZ1A7ek4f",
@@ -1683,8 +1684,8 @@
    "lon": -0.452125,
    "start": "2027-01-19T20:15:00",
    "end": "2027-01-19T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJffM-MDUwB0gRvG2_FsDnjgU/photos/Af18TIr3GdyMEA3KLDsvgL10s7QHz2Ls05ThR8dkPIn_kf62ZsEiZZdEcKNVNuakKPTrp_nDWzF_AlmAMwLJhh3nsVegti3_UfbAKmz8ruEpeUPXD3ugZnjIOBx9hOHuHsQJ9eYpZoSnhYWTjrRKs9uEqpcFnTjikTlb4lcV30FaP3RhGpojc7kdSTjKurpHWLz6qQOsWBV33L3_OMeMb68S8-qdhfKI6z10Fv9YNro6jYqaVNvqfceb8XxFld3XnrIR8xlcHuQvc45It7QLDOzfzQHinX_GnU3pcASuFD-MT-7M8G_9mloVEbz5rWH-naIqm3HNrAgjXXINsFGb8xGmJ2EKYTexZ6Z8E-OnyStP-yiV587W3gynQU92MquTfrGNb_8gbMkzBmunAyeuUBkxTWcd_3H_",
+   "image_credit": "Photo : Patronage Laïque de Niort · Olga ANNENKO · Google Maps",
    "url": "https://www.billetweb.fr/mardi-daline45",
    "page_url": "https://www.billetweb.fr/mardi-daline45",
    "summary": "Le rendez-vous d'improvisation mensuel d'une troupe niortaise",
@@ -1700,7 +1701,8 @@
     "impro",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-24afe50b-3035-385b-80d2-f2d08db373bc",
