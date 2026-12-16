@@ -875,19 +875,54 @@ def meme_soiree(a, b):
 
 def est_valide_par_dylan(e):
     """Un événement proposé par un organisateur et accepté par Dylan (« sub-… »). Revue adverse du 16/12, point 1 : seule la
-    version qu'il a vue sort. main() les met de côté : aucune étape ne les complète, ne les réécrit ni ne les illustre."""
+    version qu'il a vue sort. main() les met de côté : aucune étape ne les complète ni ne les réécrit depuis le web."""
     return str(e.get("id") or "").startswith("sub-")
 
 
-def deja_propose(e, valides):
-    """e est-il déjà là, proposé par son organisateur ? Même jour, début à 2 h près, moins de 2 km, et (presque) le même titre."""
+def remplacees_par_un_valide(events, valides):
+    """Enlève d'events les fiches d'autres sources qu'un organisateur a lui-même proposées et que Dylan a validées : même titre
+    (sans ponctuation ni majuscules), même jour, une heure d'écart et 1 km au plus. Un titre seulement proche : les deux restent
+    (« Jazz Night » n'est pas « Jazz Night Festival »). La version validée reste telle quelle ; si elle n'a aucun lien, elle garde
+    le lien de billetterie de l'autre. Chaque remplacement est écrit dans rapport.json."""
     titre = lambda x: re.sub(r"\W+", "", x["title"].lower())
-    try:
-        return any(v["start"][:10] == e["start"][:10] and _km([v["lat"], v["lon"]], [e["lat"], e["lon"]]) < 2
-                   and abs(datetime.fromisoformat(v["start"]) - datetime.fromisoformat(e["start"][:19])) <= timedelta(hours=2)
-                   and (titre(v) == titre(e) or _same_event(v, e)) for v in valides)
-    except (KeyError, TypeError, ValueError):
-        return False
+    gardes, faits = [], []
+    for e in events:
+        try:
+            v = next((v for v in valides if titre(v) == titre(e) and v["start"][:10] == e["start"][:10]
+                      and abs(datetime.fromisoformat(v["start"][:19]) - datetime.fromisoformat(e["start"][:19])) <= timedelta(hours=1)
+                      and _km([v["lat"], v["lon"]], [e["lat"], e["lon"]]) < 1), None)
+        except (KeyError, TypeError, ValueError):
+            v = None
+        if v is None:
+            gardes.append(e)
+            continue
+        lien = None
+        if not v.get("url") and not v.get("tickets"):
+            lien = fiches.lien_web(e.get("tickets")) or fiches.lien_billets(e.get("url"))
+            if lien:
+                v["tickets"] = lien
+        faits.append({"garde": v["id"], "enleve": e.get("id"), "titre": str(e.get("title"))[:80], "jour": e["start"][:10],
+                      "source": e.get("source"), "lien_enleve": e.get("url"), "billets_repris": lien})
+    if faits:
+        REPORT.append({"source": "Propositions de l'app : fiches remplacées", "ok": True, "nombre": len(faits), "fiches": faits})
+    return gardes
+
+
+def photo_du_lieu_des_valides(valides):
+    """Un événement validé sans affiche prend la photo de son lieu (règle de Dylan : affiche, sinon photo du lieu, sinon carte
+    Vivyo). Seulement un fichier de NOTRE dépôt, relu à l'œil (photos_lieux_evenements.json, fiches de places.json) : jamais une
+    adresse du web, qui peut changer après la validation (ext-… = copie automatique du web, refusée aussi)."""
+    sans = [v for v in valides if not v.get("image")]
+    if not sans:
+        return
+    a_nous = lambda u: _fichier_local(u) is not None and not u.rsplit("/", 1)[1].startswith("ext-")
+    regles = [dict(r, photos=p) for r in _photos_lieux_choisies() if (p := [x for x in r["photos"] if a_nous(x["image"])])]
+    index = {mots: l for mots, lieux in _index_lieux().items() if (l := [p for p in lieux if a_nous(p["image"])])}
+    ph = _Photos()
+    for v in sans:
+        url, credit = _photo_du_lieu(v, regles, index, ph)
+        if url:
+            v["image"], v["image_credit"], v["image_lieu"] = url, credit, True
 
 
 def meme_endroit(a, b):
@@ -5268,7 +5303,7 @@ def main():
         print(f"Doublons rendez-vous / agendas : ÉCHEC ({ex})", file=sys.stderr)
     # les événements des organisateurs, validés par Dylan, sont mis de côté ICI et reviennent tels quels juste avant l'écriture
     valides = [e for e in events if est_valide_par_dylan(e)]
-    events = [e for e in events if not est_valide_par_dylan(e) and not deja_propose(e, valides)]
+    events = remplacees_par_un_valide([e for e in events if not est_valide_par_dylan(e)], valides)
     t = time.time()
     uniq = sans_doublons(events, noms_ia)
     note_duree("Doublons", t)
@@ -5328,6 +5363,10 @@ def main():
         REPORT.append({"source": "Google : photos des hôtels (gratuit)", "ok": False,
                        "erreur": str(ex).replace(os.environ.get("GOOGLE_PLACES_KEY") or "\0", "***")[:200]})
     note_duree("Photos des hôtels", t)
+    try:
+        photo_du_lieu_des_valides(valides)
+    except Exception as ex:                         # sans photo, l'app montre la carte Vivyo
+        REPORT.append({"source": "Photos des lieux (propositions)", "ok": False, "erreur": str(ex)[:200]})
     uniq = sorted(uniq + valides, key=lambda e: e["start"])      # ils reviennent : plus rien ne touche au contenu ensuite
     for e in uniq:
         fiches.finir(e)                             # lien des billets, prix cohérents, pas de champ vide
