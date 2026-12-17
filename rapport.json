@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-17T03:17:15",
+  "genere": "2026-12-17T11:44:35",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -42,7 +42,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 51320,
+      "page_caracteres": 51306,
       "ia_a_trouve": 36,
       "gardes": 36,
       "ecartes": 0,
@@ -53,7 +53,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 42935,
+      "page_caracteres": 42930,
       "ia_a_trouve": 126,
       "gardes": 126,
       "ecartes": 0,
@@ -62,40 +62,46 @@
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7442,
+      "page_caracteres": 7428,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Province de Liège",
       "ok": true,
-      "page_caracteres": 13569,
-      "ia_a_trouve": 4,
+      "page_caracteres": 13539,
+      "ia_a_trouve": 3,
       "gardes": 3,
-      "ecartes": 1,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Stavelot",
       "ok": true,
-      "page_caracteres": 39509,
-      "ia_a_trouve": 1,
-      "gardes": 1,
+      "page_caracteres": 39551,
+      "ia_a_trouve": 2,
+      "gardes": 2,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13040,
-      "ia_a_trouve": 0,
-      "gardes": 0,
+      "page_caracteres": 13099,
+      "ia_a_trouve": 1,
+      "gardes": 1,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Ville de Huy",
@@ -122,16 +128,16 @@
       "ia_a_trouve": 28,
       "gardes": 28,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Théâtre de Liège",
-      "ok": false,
-      "erreur": "lecture indisponible, dernière lecture réutilisée : page presque vide (74 caractères)",
+      "ok": true,
+      "page_caracteres": 6263,
+      "ia_a_trouve": 3,
       "gardes": 3,
-      "ecartes": 0
+      "ecartes": 0,
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Opéra Royal de Wallonie",
@@ -185,8 +191,6 @@
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -196,17 +200,17 @@
       "ia_a_trouve": 2,
       "gardes": 2,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Trix (Anvers)",
       "ok": true,
-      "page_caracteres": 10232,
+      "page_caracteres": 10503,
       "ia_a_trouve": 26,
       "gardes": 26,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -216,8 +220,6 @@
       "ia_a_trouve": 17,
       "gardes": 17,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -227,19 +229,13 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Café Cabron (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 34486,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-17",
       "ia_a_trouve": 58,
       "gardes": 28,
       "ecartes": 30
@@ -248,10 +244,14 @@
       "source": "Trefpunt (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-15",
-      "ia_a_trouve": 41,
-      "gardes": 12,
-      "ecartes": 29
+      "lu_aujourd_hui": true,
+      "page_caracteres": 43060,
+      "morceaux": 1,
+      "reponses_coupees": 1,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 35,
+      "gardes": 14,
+      "ecartes": 21
     },
     {
       "source": "The Music Village (Bruxelles)",
@@ -318,11 +318,15 @@
     },
     {
       "source": "Chez Guillaume (Namur)",
-      "ok": false,
+      "ok": true,
       "agenda_ia": true,
-      "erreur": "pas encore lu",
-      "ia_a_trouve": 0,
-      "gardes": 0,
+      "lu_aujourd_hui": true,
+      "page_caracteres": 3111,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 12,
+      "gardes": 12,
       "ecartes": 0
     },
     {
@@ -339,8 +343,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 1,
-      "secondes": 53,
+      "appels_ia_du_jour": 3,
+      "secondes": 77,
       "sans_cle": false
     },
     {
@@ -352,9 +356,10 @@
     },
     {
       "source": "Le Comedy Ket (Bruxelles)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)",
-      "gardes_du_passage_precedent": 15
+      "ok": true,
+      "recus": 50,
+      "gardes": 20,
+      "mal_formes": 0
     },
     {
       "source": "Le King's Comedy Club (Bruxelles)",
@@ -379,9 +384,10 @@
     },
     {
       "source": "'t Uilekot (Herzele)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)",
-      "gardes_du_passage_precedent": 3
+      "ok": true,
+      "recus": 5,
+      "gardes": 5,
+      "mal_formes": 0
     },
     {
       "source": "Centre culturel de Nivelles",
@@ -413,9 +419,10 @@
     },
     {
       "source": "Plaza Arthouse Cinema (Mons)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)",
-      "gardes_du_passage_precedent": 23
+      "ok": true,
+      "recus": 50,
+      "gardes": 33,
+      "mal_formes": 0
     },
     {
       "source": "Les Chiroux (Liège)",
@@ -504,8 +511,8 @@
     {
       "source": "Centre culturel Stavelot Trois-Ponts",
       "ok": true,
-      "recus": 20,
-      "gardes": 18,
+      "recus": 22,
+      "gardes": 20,
       "mal_formes": 0
     },
     {
@@ -553,7 +560,7 @@
     {
       "source": "Centre culturel Haute Sambre (Thuin)",
       "ok": true,
-      "recus": 20,
+      "recus": 22,
       "gardes": 20,
       "mal_formes": 0
     },
@@ -608,9 +615,10 @@
     },
     {
       "source": "Filmhuis Klappei (Anvers)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)",
-      "gardes_du_passage_precedent": 26
+      "ok": true,
+      "recus": 42,
+      "gardes": 31,
+      "mal_formes": 0
     },
     {
       "source": "Ville de Seraing",
@@ -621,9 +629,10 @@
     },
     {
       "source": "Heemmuseum De Botermolen",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)",
-      "gardes_du_passage_precedent": 2
+      "ok": true,
+      "recus": 2,
+      "gardes": 2,
+      "mal_formes": 0
     },
     {
       "source": "Commune de Zandhoven",
@@ -657,14 +666,14 @@
       "source": "Commune de Houyet",
       "ok": true,
       "recus": 50,
-      "gardes": 12,
+      "gardes": 11,
       "mal_formes": 0
     },
     {
       "source": "Flordi",
       "ok": true,
-      "recus": 29,
-      "gardes": 26,
+      "recus": 30,
+      "gardes": 27,
       "mal_formes": 0
     },
     {
@@ -681,201 +690,15 @@
       "publies": 1
     },
     {
-      "source": "Facebook : soirée Liège",
+      "source": "Facebook (service tiers)",
       "ok": true,
-      "recus": 20,
-      "nouveaux": 3
-    },
-    {
-      "source": "Facebook : étudiants TD Liège",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Verviers",
-      "ok": true,
-      "recus": 11,
-      "nouveaux": 1
-    },
-    {
-      "source": "Facebook : étudiants TD Verviers",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Namur",
-      "ok": true,
-      "recus": 20,
-      "nouveaux": 1
-    },
-    {
-      "source": "Facebook : étudiants TD Namur",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Mons",
-      "ok": true,
-      "recus": 20,
-      "nouveaux": 7
-    },
-    {
-      "source": "Facebook : étudiants TD Mons",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Charleroi",
-      "ok": true,
-      "recus": 20,
-      "nouveaux": 5
-    },
-    {
-      "source": "Facebook : étudiants TD Charleroi",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Bruxelles",
-      "ok": true,
-      "recus": 14,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Bruxelles",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Louvain-la-Neuve",
-      "ok": true,
-      "recus": 20,
-      "nouveaux": 15
-    },
-    {
-      "source": "Facebook : étudiants TD Louvain-la-Neuve",
-      "ok": true,
-      "recus": 1,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Vielsalm",
-      "ok": true,
-      "recus": 4,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Vielsalm",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Anvers",
-      "ok": true,
-      "recus": 7,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Anvers",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Gand",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Gand",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Louvain",
-      "ok": true,
-      "recus": 13,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Louvain",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Bruges",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Bruges",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Hasselt",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Hasselt",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Tournai",
-      "ok": true,
-      "recus": 20,
-      "nouveaux": 1
-    },
-    {
-      "source": "Facebook : étudiants TD Tournai",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Arlon",
-      "ok": true,
-      "recus": 5,
-      "nouveaux": 2
-    },
-    {
-      "source": "Facebook : étudiants TD Arlon",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : Le Hangar Liège",
-      "ok": true,
-      "recus": 6,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : techno Liège",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
+      "etat": "pas encore l'heure",
+      "gardes": 119
     },
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 61
+      "fusionnes": 62
     },
     {
       "source": "Fiches Facebook",
@@ -892,7 +715,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 17,
+      "pages_lues": 91,
       "pages_lues_par_ia": 25
     },
     {
@@ -908,17 +731,289 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Arlon, Bruges, Hasselt, Namur, Mons"
+      "erreur": "villes gardées du passage précédent : Liège, Namur, Mons, Louvain-la-Neuve, Huy, Arlon, Tournai, Anvers, Gand"
+    },
+    {
+      "source": "Google : bars de Liège",
+      "ok": true,
+      "trouves": 81,
+      "gardes": 40
+    },
+    {
+      "source": "Google : bars de Bruxelles",
+      "ok": true,
+      "trouves": 136,
+      "gardes": 60
+    },
+    {
+      "source": "Google : bars de Namur",
+      "ok": true,
+      "trouves": 61,
+      "gardes": 25
+    },
+    {
+      "source": "Google : bars de Mons",
+      "ok": true,
+      "trouves": 52,
+      "gardes": 25
+    },
+    {
+      "source": "Google : bars de Louvain-la-Neuve",
+      "ok": true,
+      "trouves": 43,
+      "gardes": 16
+    },
+    {
+      "source": "Google : bars de Gand",
+      "ok": true,
+      "trouves": 114,
+      "gardes": 50
+    },
+    {
+      "source": "Google : bars de Anvers",
+      "ok": true,
+      "trouves": 150,
+      "gardes": 50
+    },
+    {
+      "source": "Google : bars de Louvain",
+      "ok": true,
+      "trouves": 64,
+      "gardes": 36
+    },
+    {
+      "source": "Google : bars de Bruges",
+      "ok": true,
+      "trouves": 79,
+      "gardes": 25
+    },
+    {
+      "source": "Google : bars de Charleroi",
+      "ok": true,
+      "trouves": 55,
+      "gardes": 18
+    },
+    {
+      "source": "Google : restaurants de Liège",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 40
+    },
+    {
+      "source": "Google : restaurants de Bruxelles",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 52
+    },
+    {
+      "source": "Google : restaurants de Namur",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 30
+    },
+    {
+      "source": "Google : restaurants de Mons",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 25
+    },
+    {
+      "source": "Google : restaurants de Louvain-la-Neuve",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 15
+    },
+    {
+      "source": "Google : restaurants de Gand",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 40
+    },
+    {
+      "source": "Google : restaurants de Anvers",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 40
+    },
+    {
+      "source": "Google : restaurants de Bruges",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 30
+    },
+    {
+      "source": "Google : restaurants de Charleroi",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 20
+    },
+    {
+      "source": "Google : restaurants de Louvain",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 30
+    },
+    {
+      "source": "Google : brunchs de Liège",
+      "ok": true,
+      "trouves": 22,
+      "gardes": 20
+    },
+    {
+      "source": "Google : brunchs de Bruxelles",
+      "ok": true,
+      "trouves": 31,
+      "gardes": 20
+    },
+    {
+      "source": "Google : brunchs de Gand",
+      "ok": true,
+      "trouves": 32,
+      "gardes": 25
+    },
+    {
+      "source": "Google : brunchs de Anvers",
+      "ok": true,
+      "trouves": 33,
+      "gardes": 25
+    },
+    {
+      "source": "Google : brunchs de Namur",
+      "ok": true,
+      "trouves": 14,
+      "gardes": 8
+    },
+    {
+      "source": "Google : brunchs de Mons",
+      "ok": true,
+      "trouves": 8,
+      "gardes": 5
+    },
+    {
+      "source": "Google : brunchs de Louvain-la-Neuve",
+      "ok": true,
+      "trouves": 5,
+      "gardes": 3
+    },
+    {
+      "source": "Google : brunchs de Louvain",
+      "ok": true,
+      "trouves": 19,
+      "gardes": 15
+    },
+    {
+      "source": "Google : brunchs de Bruges",
+      "ok": true,
+      "trouves": 31,
+      "gardes": 15
+    },
+    {
+      "source": "Google : brunchs de Charleroi",
+      "ok": true,
+      "trouves": 9,
+      "gardes": 4
+    },
+    {
+      "source": "Google : brunchs de Hasselt",
+      "ok": true,
+      "trouves": 19,
+      "gardes": 12
+    },
+    {
+      "source": "Google : brunchs de Courtrai",
+      "ok": true,
+      "trouves": 15,
+      "gardes": 10
+    },
+    {
+      "source": "Google : brunchs de Malines",
+      "ok": true,
+      "trouves": 15,
+      "gardes": 9
+    },
+    {
+      "source": "Google : brunchs de Ostende",
+      "ok": true,
+      "trouves": 10,
+      "gardes": 8
+    },
+    {
+      "source": "Google : brunchs de Tournai",
+      "ok": true,
+      "trouves": 4,
+      "gardes": 2
+    },
+    {
+      "source": "Google : brunchs de Verviers",
+      "ok": true,
+      "trouves": 3,
+      "gardes": 1
+    },
+    {
+      "source": "Google : brunchs de Wavre",
+      "ok": true,
+      "trouves": 2,
+      "gardes": 1
+    },
+    {
+      "source": "Google : brunchs de Waterloo",
+      "ok": true,
+      "trouves": 9,
+      "gardes": 6
+    },
+    {
+      "source": "Google : brunchs de Genk",
+      "ok": true,
+      "trouves": 11,
+      "gardes": 6
+    },
+    {
+      "source": "Google : brunchs de Alost",
+      "ok": true,
+      "trouves": 7,
+      "gardes": 4
+    },
+    {
+      "source": "Google : brunchs de Saint-Nicolas",
+      "ok": true,
+      "trouves": 7,
+      "gardes": 5
+    },
+    {
+      "source": "Google : brunchs de Arlon",
+      "ok": true,
+      "trouves": 1,
+      "gardes": 1
+    },
+    {
+      "source": "Google : restos et bars des communes",
+      "ok": true,
+      "erreur": null,
+      "communes_lues": 145,
+      "communes_connues": 556,
+      "lieux": 5442
+    },
+    {
+      "source": "Google : photos des lieux (gratuit)",
+      "ok": true,
+      "erreur": null,
+      "a_relire": 0,
+      "jamais_cherches": 129,
+      "a_rechercher": 0,
+      "cherches": 129,
+      "trouvees": 111,
+      "appels_gratuits": 364,
+      "restent": 0
     },
     {
       "source": "Google : notes des restos et bars",
-      "ok": true,
-      "erreur": null,
-      "lues": 102,
-      "lectures_du_mois": 3628,
+      "ok": false,
+      "erreur": "plafond des recherches du mois atteint (5000) : les lieux déjà connus sont quand même relus",
+      "lues": 78,
+      "lectures_du_mois": 3706,
       "plafond": 4300,
-      "notes_publiees": 11146,
-      "retires": 655,
+      "notes_publiees": 12039,
+      "retires": 595,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -936,35 +1031,39 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1887
+      "a_lire": 1762
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 56,
-      "en_attente_de_note": 2912
+      "publies": 43,
+      "en_attente_de_note": 2873
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 37,
-      "cartes": 3235,
-      "reservations": 354
+      "sites_lus": 150,
+      "cartes": 3319,
+      "reservations": 359
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 49
+      "fusionnes": 44
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 12999,
-      "nouvelles": 77,
-      "changent_de_lieu": 0,
-      "exemples_changent_de_lieu": [],
+      "gardees": 12982,
+      "nouvelles": 870,
+      "changent_de_lieu": 3,
+      "exemples_changent_de_lieu": [
+        "au-de-botte-tournai",
+        "le-botaniste-gand",
+        "orfeo-bruges"
+      ],
       "reservees_aux_hebergements": 3108
     },
     {
@@ -980,21 +1079,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 9517,
-      "fichiers_ecrits": 2,
+      "references": 10361,
+      "fichiers_ecrits": 256,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 3427,
-      "total": 3919,
-      "copiees_dans_posters": 0,
-      "grandes_versions": 60,
-      "photos_du_lieu": 171,
+      "avec_photo": 3456,
+      "total": 3947,
+      "copiees_dans_posters": 1,
+      "grandes_versions": 63,
+      "photos_du_lieu": 170,
       "copies_effacees": 0,
-      "pages_relues": 20,
-      "secondes": 123
+      "pages_relues": 9,
+      "secondes": 84
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -1006,19 +1105,19 @@
       "restent": null,
       "appels_gratuits": 0,
       "proposables": 1337,
-      "proposables_avec_photo": 990,
+      "proposables_avec_photo": 989,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 2042691
     }
   ],
-  "avec_image": 3428,
-  "total": 3920,
+  "avec_image": 3457,
+  "total": 3948,
   "photos": {
-    "sans_photo": 492,
+    "sans_photo": 491,
     "raisons": {
       "trop petite (334×272)": 1,
-      "aucune image": 371,
+      "aucune image": 365,
       "trop petite (440×287)": 1,
       "trop petite (454×312)": 1,
       "image trop lourde": 9,
@@ -1028,10 +1127,12 @@
       "pas une image JPEG, PNG ou WebP": 10,
       "adresse cassée (202)": 54,
       "trop petite (430×257)": 1,
-      "adresse Facebook qui expire": 6,
+      "adresse Facebook qui expire": 8,
       "trop petite (480×252)": 1,
       "trop petite (414×414)": 1,
+      "trop petite (172×80)": 3,
       "trop petite (358×200)": 5,
+      "trop petite (200×200)": 1,
       "trop petite (447×447)": 1,
       "trop petite (334×334)": 1,
       "trop petite (200×250)": 1,
@@ -1042,7 +1143,6 @@
       "trop petite (156×122)": 1,
       "trop petite (428×428)": 1,
       "trop petite (421×421)": 1,
-      "trop petite (455×230)": 1,
       "trop petite (494×494)": 1,
       "trop petite (400×399)": 1,
       "trop petite (448×448)": 1
@@ -1101,14 +1201,6 @@
         "titre": "Marché de Noël d'Aywaille",
         "lieu": "Place Joseph Thiry",
         "ville": "Aywaille",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1149958100875110",
-        "titre": "Village de Noël de Visé 2026",
-        "lieu": "Place de la Collégiale",
-        "ville": "Visé",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1401,14 +1493,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "fb-2533462740397769",
-        "titre": "📷 𝗦𝗧𝗔𝗚𝗘 𝗣𝗛𝗢𝗧𝗢 – 𝗠𝗔𝗥𝗖𝗛𝗘́ 𝗗𝗘 𝗡𝗢𝗘̈𝗟 𝗗𝗘 𝗟𝗢𝗨𝗩𝗔𝗜𝗡-𝗟𝗔-𝗡𝗘𝗨𝗩𝗘",
-        "lieu": "Louvain-la-Neuve",
-        "ville": "Louvain-la-Neuve",
-        "source": "Facebook (événement public)",
-        "raison": "aucune image"
-      },
-      {
         "id": "rdv-diner-karaoke-du-vendredi-a-la-porte-saint-denis-2026-12-18",
         "titre": "Dîner karaoké du vendredi à la Porte Saint Denis",
         "lieu": "Brasserie Porte Saint Denis",
@@ -1469,14 +1553,6 @@
         "titre": "La Roche en Hiver 2026 (village de Noël)",
         "lieu": "La Roche en Hiver (Quai de l'Ourthe)",
         "ville": "La Roche-en-Ardenne",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1894738041952298",
-        "titre": "Crack Park : Redrum Bar XXXmas",
-        "lieu": "Redrum Bar",
-        "ville": "Tournai",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1757,6 +1833,14 @@
         "titre": "Noël Bollandois",
         "lieu": "Place du Wirhet (Bolland)",
         "ville": "Herve",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2820145338380927",
+        "titre": "Flow-er live + DJ sets au Jardin Hospice (hip-hop, soul, house)",
+        "lieu": "Jardin Hospice",
+        "ville": "Bruxelles",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -2063,6 +2147,14 @@
         "ville": "Habay",
         "source": "Habay Tourisme",
         "raison": "adresse Facebook qui expire"
+      },
+      {
+        "id": "fbx-1141187115121279",
+        "titre": "Bal Pop de Noël : dimanche après-midi dansant",
+        "lieu": "Jardin Hospice",
+        "ville": "Bruxelles",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
       },
       {
         "id": "rdv-milonga-du-dimanche-a-la-mi-lune-2026-12-20",
@@ -2566,7 +2658,7 @@
         "lieu": "Flordi",
         "ville": "Gent",
         "source": "Flordi",
-        "raison": "aucune image"
+        "raison": "trop petite (172×80)"
       },
       {
         "id": "rdv-open-mic-du-mercredi-a-la-scene-2026-12-30",
@@ -2647,32 +2739,40 @@
         "ville": "Seraing",
         "source": "Facebook (extension)",
         "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1098934882912288",
+        "titre": "Réveillon du Nouvel An 2026-2027 (LMAV) au Kursaal",
+        "lieu": "Le Kursaal de Binche",
+        "ville": "Binche",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 3920,
-    "photo": 3428,
-    "debut": 3376,
-    "fin": 1760,
-    "prix": 1325,
-    "reservation": 2643,
-    "adresse": 3764
+    "total": 3948,
+    "photo": 3457,
+    "debut": 3408,
+    "fin": 1776,
+    "prix": 1345,
+    "reservation": 2672,
+    "adresse": 3791
   },
-  "minutes": 31.3,
+  "minutes": 30.5,
   "durees": {
-    "Spa-Francorchamps": 8,
+    "Spa-Francorchamps": 9,
     "Manuel": 0,
-    "Pages web (IA)": 259,
-    "Agendas WordPress": 125,
+    "Pages web (IA)": 255,
+    "Agendas WordPress": 131,
     "Dépôt": 0,
-    "Propositions de l'app": 8,
-    "Facebook (service tiers)": 508,
-    "Ticketmaster": 28,
+    "Propositions de l'app": 3,
+    "Facebook (service tiers)": 0,
+    "Ticketmaster": 30,
     "Doublons": 1,
-    "Pages des billetteries": 144,
-    "Lieux": 672,
-    "Photos des événements": 123,
+    "Pages des billetteries": 298,
+    "Lieux": 1014,
+    "Photos des événements": 84,
     "Photos des hôtels": 0
   }
 }
