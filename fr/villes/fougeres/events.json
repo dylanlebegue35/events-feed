@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T09:31:45",
+ "generated": "2026-12-18T09:14:24",
  "events": [
   {
    "id": "dt-acd73730-3b2f-3f3c-8ef8-39ecc8c0ec85",
@@ -63,28 +63,6 @@
    "price_from": null,
    "free": null,
    "hours": "Heure non précisée (voir l'office de tourisme)",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-a2bedc92-572a-3bae-9ca3-ebe953bba666",
-   "title": "Louise Thomas - Musique",
-   "category": "concert",
-   "venue": "Louvigné-du-Désert",
-   "city": "Louvigné-du-Désert",
-   "lat": 48.48142,
-   "lon": -1.12041,
-   "start": "2026-12-17T19:00:00",
-   "end": "2026-12-17T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Originaire de Bretagne, Louise Thomas vous invite à découvrir son univers folk mélancolique et envoûtant. Avec Samovar, son premier album autoproduit, elle dévoile une musique intime portée par une voix singulière et des guitares aux sonorités vintage. Entre douceur, nostalgie et émotions, laissez-vous transporter par cette artiste indépendante",
-   "price_from": null,
-   "free": null,
-   "hours": null,
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
@@ -331,6 +309,28 @@
    "price_from": null,
    "free": null,
    "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "dt-d66af1d8-4963-3e0b-b1be-4a4ddf0476e9",
+   "title": "Visite du Père Noël",
+   "category": "expo",
+   "venue": "Saint-Germain-en-Coglès",
+   "city": "Saint-Germain-en-Coglès",
+   "lat": 48.40527,
+   "lon": -1.26336,
+   "start": "2026-12-20T10:00:00",
+   "end": "2026-12-20T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Le Père Noël a, cette année encore, répondu présent à l'invitation de Germ' Anim et Cie. Il sera en visite de 10h à 13h, place Châteaubriand, au coeur du bourg, dans une ambiance musicale et de décorations festives. Installé dans son fauteuil, il se laissera photographier avec tous les enfants qui le souhaitent. Des promenades dans sa calèche vous conduiront vers la magie de Noël, sur l'esplanade de la mairie. Des jeux en bois seront à la disposition des enfants. Pour se réchauffer : café, thé",
+   "price_from": null,
+   "free": null,
+   "hours": null,
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
@@ -635,8 +635,8 @@
    "lon": -1.196154,
    "start": "2027-01-09T20:00:00",
    "end": "2027-01-09T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJMej8Wns3CUgR8oBse00E1as/photos/Af18TIqGoWipI0pe80aS5OCil4LOQxxet9E455ITh9wY6C_saUwESO_KgrvKNZTv-WDDJUURpPrF46-YGwBmiGG5xwe1UPDis3k8CLECQI3XeXm0L15tUWQqX2-BO6SU36hVyrx5zJXBaKVJJPtu3EyoJo5ekthQ6wFc5cbIYWXIYZJDU4kNTYs2f8V75Uuz6uzJ_lKH7MmVjehn8rHhtNSNpfdVjTAd6DEeEMuKREJ2Qc3xSmBu6HMMUr1TWIyTOA4VAW2Bbb8lCNTQl8fwVUVuTb3rwuh5lHpWtKTP2nHmT3Qli_9DJR9trX00z-vC7h3hVqYA-BIwIuEpWZfkWjLTJ2crDl6yl9MI-KK_yCzGCRM23g3xn0ABSEG4ghOA5ctBq9_IMXHdnbRqvFn1SB3irloeL3k",
+   "image_credit": "Photo : Centre Culturel J.Drouet · Centre Culturel Juliette Drouet de Fougères Agglomération · Google Maps",
    "url": "https://openagenda.com/fnac-spectacles/events/ben-loncle-soul-tournee",
    "page_url": "https://openagenda.com/fnac-spectacles/events/ben-loncle-soul-tournee",
    "summary": "Présenté par Caramba Culture Live.Ben l'Oncle Soul revient sur le devant de la scène avec un nouveau chapitre artistique intense et résolument moderne",
@@ -645,7 +645,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "pdl-aeec508d2bf42612",
@@ -882,8 +883,8 @@
    "lon": -1.119141,
    "start": "2027-01-23T20:00:00",
    "end": "2027-01-23T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ-3uKIgVECUgR46L4PF76tD4/photos/Af18TIrpO7Fd_b9RsgoHBnB5xhGIOgU9l4Mt81MAn2fD2RnoJBgbIocvtStWnmJoPW4ulKeJ2-f7cxnv3vN8L1hJftVH0TezrpN6Q1FXZ8_999R7VkjUpQoLx0yp3P_jIVYMLeZfKc0TRwYkzK43iVc5hEIsVqg541SC-wD1E_juWWkL8Zc7M3XVrQlqtM0ejg1c4kcde5qgA2gze_FENDUm_vyuTAlPEgLBmQogtAeESLU_UegLUhk0K6hDDIoeksRxNLOzONLKG0sgI1X_FG77kh-EobbX39xLOZf1uBMYlCsMIRUXAt4KXsNOBSAbwupyXdGSMIehOOFjxrZva-aDpGoK4Jla-TxIQvg-HGw7s6tu8ulKaXPhdu8S8km02h0KFZAU8jCWypMq8e6vuXh1W8-QPg",
+   "image_credit": "Photo : Centre Culturel Jovence · Centre culturel Jovence · Google Maps",
    "url": "https://openagenda.com/fnac-spectacles/events/sarah-anna-sale-tournee-520327",
    "page_url": "https://openagenda.com/fnac-spectacles/events/sarah-anna-sale-tournee-520327",
    "summary": "L'humour noir a sa nouvelle princesse ! Infirmière pendant 7 ans, Sarah-Anna a vu passer pas mal d'horreur et de névroses, mais ce n'est rien à côté des petites voix qui vivent dans sa tête !",
@@ -892,7 +893,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7uJA4",
@@ -950,8 +952,8 @@
    "lon": -1.245704,
    "start": "2027-01-24T15:00:00",
    "end": "2027-01-24T17:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJf_D9NxExCUgRltiLaKLmmWI/photos/Af18TIo5uY-HCNMpdBSzkQElcLNG5XhlfAYyzc8DCjzMu0itov_hJLWER37KJLVNwOEJh3Ij8q8HgXif1hXTI_kRbO3uXkWCIHDIgKLYu7eCYY8k0UqssnRf59uuca-UkNc6XJwRQC0Uyzj6XVt-795uK3Xqpcho_Lv_gBZFhgYzQufg5vOcnx9hiQeG9Zisbwov4LIdDWFlzJD24ZSb4df-ftYo-lzpWtfScnHkQnVeWOxvvrf2MzrtSTG9rMALqI5-e_Ri_VPJ5j2aeaGZqqh6Xy0F8T4xW_pGRdlLNNUrs5BY_qVrVV4NhPKArn5qtMtc25rBuNe2YPho9QU8z2cvjxppb931wIwZVqzN0teAUYXif63WHCwmP0eF1y1r3fJq5jkqhTwDrSKxXsYNkgXH6LT71NgcjZ5dg-tV0-fYqyLegw",
+   "image_credit": "Photo : SALLE POLYVALENTE DE BILLE · monivahn ratinom · Google Maps",
    "url": "https://openagenda.com/fnac-spectacles/events/ados-sur-tiktok-parents-qui-deblok-tournee",
    "page_url": "https://openagenda.com/fnac-spectacles/events/ados-sur-tiktok-parents-qui-deblok-tournee",
    "summary": "Ils grognent au lieu de parler, pensent que tout leur est dû, ont le wifi greffé à la place du cerveau et auront bientôt des touches à la place des doigts",
@@ -960,7 +962,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-26392248",
@@ -972,8 +975,8 @@
    "lon": -1.172599,
    "start": "2027-01-24T17:30:00",
    "end": "2027-01-24T19:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ8XdQFMA5CUgRqEDSn2EwNLs/photos/Af18TIpdQudbHWJBDVqVVeN8kHfP89zduQWA4wrOnahMsGNQzy19MPfMo010vA5lgG4cfHkLUBj0ux0gjCYQ9t4r47GP4dvso8lHPJaT9TwEVLyMU107FOwvurKpTlZM6w-wnT8Eba4KNkexRsgdA8PNJ5QkkydsJGdX_BBF5UMJm6dYu37VZMSNzdoXGl4lTh0HMn1OIXqCWtedk6dNjPGfL1zSt9tPDKsImbM1SJAf356TqB-FQoREjNUSXCA9P1ErpNQ_LHNbeu6R1k1C2Viy52AVcyfKW8Dy2z_Ql1rv87NlEA6LI5b14IjThBGYjdhqJxWp5-yZ7tARva5RgZ0appecnjc9uXDpQgac82R5gD4VCMEzfXEcIMu7mPeRLqA2HEhk90iki_1oK7FXJDNUW8ZyTjbE",
+   "image_credit": "Photo : Espace Aumaillerie · remi koifman · Google Maps",
    "url": "https://openagenda.com/fnac-spectacles/events/goldmen-concert-100percent-goldman-de-goldman-a-fredericks-goldman-jones-tournee-486537",
    "page_url": "https://openagenda.com/fnac-spectacles/events/goldmen-concert-100percent-goldman-de-goldman-a-fredericks-goldman-jones-tournee-486537",
    "summary": "De Goldman à Frédéricks Goldman Jones Après leur tournée événement qui a rassemblé des centaines de milliers de fans à travers la France, les GOLDMEN seront de retour en 2026 pour un nouveau show",
@@ -982,7 +985,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-34152234",

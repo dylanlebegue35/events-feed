@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T09:31:48",
+ "generated": "2026-12-18T09:14:29",
  "events": [
   {
    "id": "dt-7b8a93d5-92b1-3e07-998c-9acf2170bd8f",
@@ -76,7 +76,7 @@
    "city": "Vitré",
    "lat": 48.118048,
    "lon": -1.190237,
-   "start": "2026-12-17T09:00:00",
+   "start": "2026-12-18T09:00:00",
    "end": "2026-12-18T17:00:00",
    "image": "https://img.openagenda.com/main/8798203910e84db9bbb7d163fd719f4f.full.image.jpg",
    "image_credit": "©Vitré-Communauté",
@@ -85,7 +85,7 @@
    "summary": "Autour de photographies stéréoscopiques au format 3D (lisibles avec des lunettes adaptées), photographies et présentation sous vitrines d’appareils et objets photographiques",
    "price_from": null,
    "free": null,
-   "hours": "2 dates : jeu. 17 et ven. 18 déc.",
+   "hours": null,
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
@@ -98,7 +98,7 @@
    "city": "Vitré",
    "lat": 48.122805,
    "lon": -1.214935,
-   "start": "2026-12-17T16:00:00",
+   "start": "2026-12-18T12:00:00",
    "end": "2027-01-16T19:00:00",
    "image": "https://img.openagenda.com/main/36d6de4a352144cdae73c462e2e4c5e6.full.image.jpg",
    "image_credit": "©Lewis BALTZ Mitsubishi/Vitré, 1992 Collection de l’artothèque de Vitré Communauté.",
@@ -111,28 +111,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
-  },
-  {
-   "id": "dt-921123e0-87a3-348e-a595-cb542f60a398",
-   "title": "Ateliers d'écriture au 21b",
-   "category": "workshop",
-   "venue": "Vitré",
-   "city": "Vitré",
-   "lat": 48.12413,
-   "lon": -1.21335,
-   "start": "2026-12-17T18:30:00",
-   "end": "2027-06-17T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Ateliers d'écriture mensuels à l'atelier 21b Animés par Roseline de l'Association Relie Délie et Compagnie. Tarifs : 150€ les 10 ateliers 25€ l'unité Inscriptions auprès de l'atelier 21b",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-601c17ba-84e1-3f8a-ac0f-088608a66a71",
@@ -519,8 +497,8 @@
    "lon": -1.196154,
    "start": "2027-01-09T20:00:00",
    "end": "2027-01-09T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJMej8Wns3CUgR8oBse00E1as/photos/Af18TIqGoWipI0pe80aS5OCil4LOQxxet9E455ITh9wY6C_saUwESO_KgrvKNZTv-WDDJUURpPrF46-YGwBmiGG5xwe1UPDis3k8CLECQI3XeXm0L15tUWQqX2-BO6SU36hVyrx5zJXBaKVJJPtu3EyoJo5ekthQ6wFc5cbIYWXIYZJDU4kNTYs2f8V75Uuz6uzJ_lKH7MmVjehn8rHhtNSNpfdVjTAd6DEeEMuKREJ2Qc3xSmBu6HMMUr1TWIyTOA4VAW2Bbb8lCNTQl8fwVUVuTb3rwuh5lHpWtKTP2nHmT3Qli_9DJR9trX00z-vC7h3hVqYA-BIwIuEpWZfkWjLTJ2crDl6yl9MI-KK_yCzGCRM23g3xn0ABSEG4ghOA5ctBq9_IMXHdnbRqvFn1SB3irloeL3k",
+   "image_credit": "Photo : Centre Culturel J.Drouet · Centre Culturel Juliette Drouet de Fougères Agglomération · Google Maps",
    "url": "https://openagenda.com/fnac-spectacles/events/ben-loncle-soul-tournee",
    "page_url": "https://openagenda.com/fnac-spectacles/events/ben-loncle-soul-tournee",
    "summary": "Présenté par Caramba Culture Live.Ben l'Oncle Soul revient sur le devant de la scène avec un nouveau chapitre artistique intense et résolument moderne",
@@ -529,7 +507,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-920782",
@@ -639,6 +618,28 @@
    "price_from": null,
    "free": null,
    "hours": "5 dates : mer. 20 janv., mer. 17 févr., mer. 17 mars, mer. 14 avr. et mer. 19 mai",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "dt-921123e0-87a3-348e-a595-cb542f60a398",
+   "title": "Ateliers d'écriture au 21b",
+   "category": "workshop",
+   "venue": "Vitré",
+   "city": "Vitré",
+   "lat": 48.12413,
+   "lon": -1.21335,
+   "start": "2027-01-21T18:30:00",
+   "end": "2027-06-17T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Ateliers d'écriture mensuels à l'atelier 21b Animés par Roseline de l'Association Relie Délie et Compagnie. Tarifs : 150€ les 10 ateliers 25€ l'unité Inscriptions auprès de l'atelier 21b",
+   "price_from": null,
+   "free": null,
+   "hours": "6 dates : jeu. 21 janv., jeu. 18 févr., jeu. 18 mars, jeu. 15 avr., jeu. 20 mai et jeu. 17 juin",
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
@@ -765,8 +766,8 @@
    "lon": -1.501437,
    "start": "2027-01-23T20:30:00",
    "end": "2027-01-23T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJS942r6IpD0gR_xJ31cr-0e0/photos/Af18TIqFwi7oH_iOglChHo1TfheQ4HEOPdHs05eTfnnbw0VsqvraTW2EpIJ07XcpNzNnKC4Yx781OGU37j9tEpC3wGVC37f4aNJ7Uv9lI-j403YQzp0SFSnI0NZYDFbKhfw-xEqoQmtu3HtH5UnQHjjQMTFLudqcls2WCETIRFwcvxVMa78SD-8GkLRc-IvZnwSXsHbX6bUZzEF7D-kt1ZSGKz50Zgi10s44Y4eVwHdSL72l-hrhk14F7A6bD1P8vPufkSpQzDMVdmR5msjFYuNLLP0594vhSXyUbZ2N-O62_fG2vPEtAqtX2MKNCKVagyrrGsuOGALHMERW-QH8KKiWXGj2OiqG8jJhARs4cAn-HGwpGeQVxF0aYt-oe7Rgp7HG1R-CqtVe7rOliswADXQoOpUw4pQ",
+   "image_credit": "Photo : Le Zéphyr · isabelle marie · Google Maps",
    "url": "https://openagenda.com/fnac-spectacles/events/un-diner-dadieu-mise-en-scene-de-matthieu-delaporte-5671363",
    "page_url": "https://openagenda.com/fnac-spectacles/events/un-diner-dadieu-mise-en-scene-de-matthieu-delaporte-5671363",
    "summary": "Une pièce de Mathieu Delaporte et Alexandre De la Patellière, mise en scène par Matthieu Burnel, avec Estelle Breton, Martin Magli, Rémi Viallet.Pierre et Clotilde décident d’organiser des dîners",
@@ -775,7 +776,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-60274180",
@@ -809,8 +811,8 @@
    "lon": -1.245704,
    "start": "2027-01-24T15:00:00",
    "end": "2027-01-24T17:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJf_D9NxExCUgRltiLaKLmmWI/photos/Af18TIo5uY-HCNMpdBSzkQElcLNG5XhlfAYyzc8DCjzMu0itov_hJLWER37KJLVNwOEJh3Ij8q8HgXif1hXTI_kRbO3uXkWCIHDIgKLYu7eCYY8k0UqssnRf59uuca-UkNc6XJwRQC0Uyzj6XVt-795uK3Xqpcho_Lv_gBZFhgYzQufg5vOcnx9hiQeG9Zisbwov4LIdDWFlzJD24ZSb4df-ftYo-lzpWtfScnHkQnVeWOxvvrf2MzrtSTG9rMALqI5-e_Ri_VPJ5j2aeaGZqqh6Xy0F8T4xW_pGRdlLNNUrs5BY_qVrVV4NhPKArn5qtMtc25rBuNe2YPho9QU8z2cvjxppb931wIwZVqzN0teAUYXif63WHCwmP0eF1y1r3fJq5jkqhTwDrSKxXsYNkgXH6LT71NgcjZ5dg-tV0-fYqyLegw",
+   "image_credit": "Photo : SALLE POLYVALENTE DE BILLE · monivahn ratinom · Google Maps",
    "url": "https://openagenda.com/fnac-spectacles/events/ados-sur-tiktok-parents-qui-deblok-tournee",
    "page_url": "https://openagenda.com/fnac-spectacles/events/ados-sur-tiktok-parents-qui-deblok-tournee",
    "summary": "Ils grognent au lieu de parler, pensent que tout leur est dû, ont le wifi greffé à la place du cerveau et auront bientôt des touches à la place des doigts",
@@ -819,7 +821,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-26392248",
@@ -831,8 +834,8 @@
    "lon": -1.172599,
    "start": "2027-01-24T17:30:00",
    "end": "2027-01-24T19:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ8XdQFMA5CUgRqEDSn2EwNLs/photos/Af18TIpdQudbHWJBDVqVVeN8kHfP89zduQWA4wrOnahMsGNQzy19MPfMo010vA5lgG4cfHkLUBj0ux0gjCYQ9t4r47GP4dvso8lHPJaT9TwEVLyMU107FOwvurKpTlZM6w-wnT8Eba4KNkexRsgdA8PNJ5QkkydsJGdX_BBF5UMJm6dYu37VZMSNzdoXGl4lTh0HMn1OIXqCWtedk6dNjPGfL1zSt9tPDKsImbM1SJAf356TqB-FQoREjNUSXCA9P1ErpNQ_LHNbeu6R1k1C2Viy52AVcyfKW8Dy2z_Ql1rv87NlEA6LI5b14IjThBGYjdhqJxWp5-yZ7tARva5RgZ0appecnjc9uXDpQgac82R5gD4VCMEzfXEcIMu7mPeRLqA2HEhk90iki_1oK7FXJDNUW8ZyTjbE",
+   "image_credit": "Photo : Espace Aumaillerie · remi koifman · Google Maps",
    "url": "https://openagenda.com/fnac-spectacles/events/goldmen-concert-100percent-goldman-de-goldman-a-fredericks-goldman-jones-tournee-486537",
    "page_url": "https://openagenda.com/fnac-spectacles/events/goldmen-concert-100percent-goldman-de-goldman-a-fredericks-goldman-jones-tournee-486537",
    "summary": "De Goldman à Frédéricks Goldman Jones Après leur tournée événement qui a rassemblé des centaines de milliers de fans à travers la France, les GOLDMEN seront de retour en 2026 pour un nouveau show",
@@ -841,7 +844,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "dt-87aee21b-84ff-388d-b364-06eb7b7c700d",
@@ -861,6 +865,28 @@
    "price_from": null,
    "free": null,
    "hours": "2 dates : sam. 30 et dim. 31 janv.",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "dt-5963752b-a32c-32ab-97a4-53c3973b2f3e",
+   "title": "Quiz en famille avec les mascottes au profit de Myosotis 35",
+   "category": "family",
+   "venue": "Domloup",
+   "city": "Domloup",
+   "lat": 48.0611952,
+   "lon": -1.5218467,
+   "start": "2027-01-30T17:30:00",
+   "end": "2027-01-30T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Venez jouer en famille à un grand quiz par équipes, animé avec les mascottes de La Mascotte de Léo ! Culture générale, dessins animés, histoire : les questions s'adressent à tous les âges, dès 4 ans. Pour gagner, mieux vaut mélanger les générations, car chacun apporte ses connaissances. Chaque équipe répond avec un seul téléphone, et les résultats s'affichent en direct sur grand écran. Une séance photo avec les mascottes est prévue pendant la soirée. La soirée se déroule dans la salle des fêtes",
+   "price_from": null,
+   "free": null,
+   "hours": null,
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
