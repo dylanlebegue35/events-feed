@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-19T10:35:41",
+  "genere": "2026-12-19T15:52:03",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -8,8 +8,6 @@
       "ia_a_trouve": 33,
       "gardes": 33,
       "ecartes": 0,
-      "morceaux": 3,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -42,16 +40,18 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 49153,
-      "ia_a_trouve": 32,
-      "gardes": 32,
+      "page_caracteres": 45971,
+      "ia_a_trouve": 31,
+      "gardes": 31,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 43558,
+      "page_caracteres": 43577,
       "ia_a_trouve": 128,
       "gardes": 128,
       "ecartes": 0,
@@ -64,8 +64,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -89,10 +87,10 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 12738,
-      "ia_a_trouve": 5,
+      "page_caracteres": 12735,
+      "ia_a_trouve": 2,
       "gardes": 0,
-      "ecartes": 5,
+      "ecartes": 2,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -113,8 +111,6 @@
       "ia_a_trouve": 9,
       "gardes": 7,
       "ecartes": 2,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -133,8 +129,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -162,8 +156,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -187,9 +179,9 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6475,
-      "ia_a_trouve": 10,
-      "gardes": 10,
+      "page_caracteres": 6499,
+      "ia_a_trouve": 9,
+      "gardes": 9,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -229,8 +221,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -246,11 +236,7 @@
       "source": "Trefpunt (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 39499,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-19",
       "ia_a_trouve": 39,
       "gardes": 15,
       "ecartes": 24
@@ -295,10 +281,14 @@
       "source": "STUK (Louvain)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-16",
-      "ia_a_trouve": 12,
-      "gardes": 10,
-      "ecartes": 2
+      "lu_aujourd_hui": true,
+      "page_caracteres": 7527,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 11,
+      "gardes": 11,
+      "ecartes": 0
     },
     {
       "source": "Cactus (Bruges)",
@@ -331,7 +321,7 @@
       "source": "VK Vaartkapoen (Molenbeek)",
       "ok": false,
       "agenda_ia": true,
-      "erreur": "pas encore lu",
+      "erreur": "curl 28 pour https://www.vaartkapoen.be/en/VKconcerts",
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0
@@ -341,8 +331,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 2,
-      "secondes": 56,
+      "appels_ia_du_jour": 3,
+      "secondes": 33,
       "sans_cle": false
     },
     {
@@ -460,8 +450,8 @@
     {
       "source": "Levels Comedy Club (Gand)",
       "ok": true,
-      "recus": 6,
-      "gardes": 6,
+      "recus": 8,
+      "gardes": 8,
       "mal_formes": 0
     },
     {
@@ -713,7 +703,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 21,
+      "pages_lues": 4,
       "pages_lues_par_ia": 25
     },
     {
@@ -729,18 +719,18 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Mons, Huy, Tournai, Louvain, Bruxelles, Namur"
+      "erreur": "villes gardées du passage précédent : Liège, Arlon, Tournai, Anvers, Gand, Hasselt, Bruxelles, Mons, Louvain-la-Neuve, Huy"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 0,
+      "jamais_cherches": 3,
       "a_rechercher": 0,
-      "cherches": 0,
-      "trouvees": 0,
-      "appels_gratuits": 0,
+      "cherches": 3,
+      "trouvees": 3,
+      "appels_gratuits": 9,
       "restent": 0
     },
     {
@@ -750,8 +740,8 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 4300,
-      "notes_publiees": 9419,
-      "retires": 585,
+      "notes_publiees": 12067,
+      "retires": 507,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -769,38 +759,36 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 832
+      "a_lire": 1634
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 952,
-      "en_attente_de_note": 2853
+      "publies": 2,
+      "en_attente_de_note": 2852
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 9,
-      "cartes": 2483,
-      "reservations": 257
+      "sites_lus": 1,
+      "cartes": 3438,
+      "reservations": 372
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 42
+      "fusionnes": 41
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 13815,
-      "nouvelles": 30,
-      "changent_de_lieu": 3,
+      "gardees": 13823,
+      "nouvelles": 3,
+      "changent_de_lieu": 1,
       "exemples_changent_de_lieu": [
-        "cobra-house-anvers",
-        "la-bon-heure-charleroi",
-        "mero-anvers"
+        "la-bon-heure-charleroi"
       ],
       "reservees_aux_hebergements": 3108
     },
@@ -817,21 +805,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 10389,
-      "fichiers_ecrits": 23,
+      "references": 10388,
+      "fichiers_ecrits": 20,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 3181,
-      "total": 3753,
+      "avec_photo": 3183,
+      "total": 3755,
       "copiees_dans_posters": 0,
       "grandes_versions": 59,
-      "photos_du_lieu": 195,
+      "photos_du_lieu": 194,
       "copies_effacees": 0,
-      "pages_relues": 91,
-      "secondes": 212
+      "pages_relues": 1,
+      "secondes": 194
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -842,15 +830,15 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1299,
-      "proposables_avec_photo": 965,
+      "proposables": 1302,
+      "proposables_avec_photo": 968,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 2042691
     }
   ],
-  "avec_image": 3182,
-  "total": 3754,
+  "avec_image": 3184,
+  "total": 3756,
   "photos": {
     "sans_photo": 572,
     "raisons": {
@@ -2489,28 +2477,28 @@
     ]
   },
   "fiches": {
-    "total": 3754,
-    "photo": 3182,
-    "debut": 3244,
-    "fin": 1667,
-    "prix": 1299,
-    "reservation": 2615,
+    "total": 3756,
+    "photo": 3184,
+    "debut": 3250,
+    "fin": 1668,
+    "prix": 1324,
+    "reservation": 2617,
     "adresse": 3602
   },
-  "minutes": 19.5,
+  "minutes": 16.7,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 7,
     "Manuel": 0,
-    "Pages web (IA)": 230,
-    "Agendas WordPress": 119,
+    "Pages web (IA)": 132,
+    "Agendas WordPress": 120,
     "Dépôt": 0,
-    "Propositions de l'app": 2,
+    "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
+    "Ticketmaster": 27,
     "Doublons": 1,
-    "Pages des billetteries": 144,
-    "Lieux": 433,
-    "Photos des événements": 212,
+    "Pages des billetteries": 150,
+    "Lieux": 366,
+    "Photos des événements": 194,
     "Photos des hôtels": 0
   }
 }
