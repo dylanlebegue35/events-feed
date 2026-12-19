@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:17:31",
+ "generated": "2026-12-19T08:58:29",
  "events": [
   {
    "id": "dt-ff96cf5a-7532-35ea-936d-f5052220fc82",
@@ -163,7 +163,7 @@
    "city": "Boursay",
    "lat": 48.01833,
    "lon": 0.96891,
-   "start": "2026-12-18T00:00:00",
+   "start": "2026-12-19T00:00:00",
    "end": "2027-01-05T23:00:00",
    "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJofUBZwsL40cR8t4EOHOBJV0/photos/Af18TIozIruNP4YdwHVmUW1VMZiec82Qg-KwbBYjAQek2sbov70vW6xxaMVVEoC8zu75FEBK3pg4RBvv2sakQP3RrnwSI8ZsKyPPFYU1vXy6gLvM_HJyS4QIuU2sTwkGL7RLdkBe7Pf5CknxKJB-gaa48AI5h6Nb8YQGax8Rbeo4mOt-mCcX1E4tGlt6K5ewt_X58Diwaf_XPmtOoAGJm2Ztl45XyMxoGfrCF9xUU8imle0qosNuCuC-d_4dn92Z7G3GmR12BR5zArZst5JYOnSUnFSq7LDfZWsOeM2XyPWmxs6A4p7x1iiVU_MwDo75bEGb_JWv4v16XL_bYV6NbGyQrtJR1bDLDLgr1wa4WmAB6D8Sv-93CJVwDaweDZCXyqHEf1l-6Si7rhXehm28ECS24LtR2l8",
    "image_credit": "Photo : Maison Botanique · Emmanuel Joseph · Google Maps",
@@ -177,28 +177,6 @@
    "tags": [],
    "source": "OpenAgenda (Vendôme Tourisme)",
    "image_lieu": true
-  },
-  {
-   "id": "oa-50466505",
-   "title": "Jeu de piste de Noël",
-   "category": "family",
-   "venue": "Médiathèque Nef Europa Quartier Marescot",
-   "city": "Montoire-sur-le-Loir",
-   "lat": 47.751882,
-   "lon": 0.861182,
-   "start": "2026-12-18T15:00:00",
-   "end": "2026-12-19T13:00:00",
-   "image": "https://img.openagenda.com/main/21ffb012f11240ee9e158c11e286313b.full.image.jpg",
-   "image_credit": "Réseau des médiathèques Territoires Vendômois",
-   "url": "https://openagenda.com/territoires-vendomois/events/jeu-de-piste-de-noel",
-   "page_url": "https://openagenda.com/territoires-vendomois/events/jeu-de-piste-de-noel",
-   "summary": "« Où est passé Flocon ? » Jeu de piste de Noël à Montoire-sur-le Loir. Jeu en autonomie aux horaires d'ouverture. Pour les enfants de 6 à 10 ans",
-   "price_from": null,
-   "free": true,
-   "hours": "2 dates : ven. 18 et sam. 19 déc.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Réseau des Médiathèques du territoire Vendômois)"
   },
   {
    "id": "oa-56711011",
@@ -243,6 +221,28 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "oa-50466505",
+   "title": "Jeu de piste de Noël",
+   "category": "family",
+   "venue": "Médiathèque Nef Europa",
+   "city": "Montoire-sur-le-Loir",
+   "lat": 47.751877,
+   "lon": 0.861196,
+   "start": "2026-12-19T10:00:00",
+   "end": "2026-12-19T13:00:00",
+   "image": "https://img.openagenda.com/main/21ffb012f11240ee9e158c11e286313b.full.image.jpg",
+   "image_credit": "Réseau des médiathèques Territoires Vendômois",
+   "url": "https://openagenda.com/territoires-vendomois/events/jeu-de-piste-de-noel",
+   "page_url": "https://openagenda.com/territoires-vendomois/events/jeu-de-piste-de-noel",
+   "summary": "« Où est passé Flocon ? » Jeu de piste de Noël à Montoire-sur-le Loir. Jeu en autonomie aux horaires d'ouverture. Pour les enfants de 6 à 10 ans",
+   "price_from": null,
+   "free": true,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Réseau des médiathèques Territoires vendômois)"
   },
   {
    "id": "oa-82223881",
@@ -300,8 +300,8 @@
    "end": "2026-12-23T17:00:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/territoires-vendomois/events/exposition-face-aux-ecrans-a-souge",
-   "page_url": "https://openagenda.com/territoires-vendomois/events/exposition-face-aux-ecrans-a-souge",
+   "url": "https://openagenda.com/vendome-tourisme/events/exposition-face-aux-ecrans-a-souge",
+   "page_url": "https://openagenda.com/vendome-tourisme/events/exposition-face-aux-ecrans-a-souge",
    "summary": "Nouvelle exposition à découvrir à Sougé ! Exposition : Face aux écrans à Sougé. Cette exposition aborde en 11 panneaux les diverses problématiques liées à l’usage des écrans en fonction des",
    "price_from": null,
    "free": true,
@@ -819,26 +819,26 @@
    "source": "OpenAgenda (Val de Loire en Loir-et-Cher)"
   },
   {
-   "id": "oa-90719480",
+   "id": "oa-81358040",
    "title": "Heure du conte à Montoire-sur-le Loir",
-   "category": "family",
+   "category": "talks",
    "venue": "Médiathèque",
-   "city": "Montoire-sur-le-loir",
+   "city": "Montoire-sur-le-Loir",
    "lat": 47.751878,
    "lon": 0.861203,
    "start": "2027-01-13T16:00:00",
    "end": "2027-01-13T18:00:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/val-de-loire-en-loir-et-cher/events/heure-du-conte-a-montoire-sur-le-loir",
-   "page_url": "https://openagenda.com/val-de-loire-en-loir-et-cher/events/heure-du-conte-a-montoire-sur-le-loir",
-   "summary": "Heure du conte à Montoire-sur-le Loir",
+   "url": "https://openagenda.com/vendome-tourisme/events/heure-du-conte-a-montoire-sur-le-loir-4355568",
+   "page_url": "https://openagenda.com/vendome-tourisme/events/heure-du-conte-a-montoire-sur-le-loir-4355568",
+   "summary": "Heure du conte à la médiathèque Nef Europa ! Heure du conte à Montoire-sur-le Loir. Lecture d'histoires pour les jeunes enfants autour d'un thème. « Des histoires... Pour bien démarrer l’année ! » À",
    "price_from": null,
-   "free": null,
+   "free": true,
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Val de Loire en Loir-et-Cher)"
+   "source": "OpenAgenda (Vendôme Tourisme)"
   },
   {
    "id": "oa-30572894",
@@ -861,6 +861,28 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Val de Loire en Loir-et-Cher)"
+  },
+  {
+   "id": "oa-1527098",
+   "title": "Nuits de la lecture : une soirée autour de l'enfance",
+   "category": "party",
+   "venue": "Médiathèque Nef Europa",
+   "city": "Montoire-sur-le-Loir",
+   "lat": 47.751877,
+   "lon": 0.861196,
+   "start": "2027-01-22T15:00:00",
+   "end": "2027-01-22T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://openagenda.com/attractivite-culturelle/events/nuits-de-la-lecture-une-soiree-autour-de-lenfance",
+   "page_url": "https://openagenda.com/attractivite-culturelle/events/nuits-de-la-lecture-une-soiree-autour-de-lenfance",
+   "summary": "Lectures à voix haute, contes, quiz et soupe partagée : une soirée conviviale pour célébrer les Nuits de la lecture sur le thème de l'enfance !",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Réseau des médiathèques Territoires vendômois)"
   },
   {
    "id": "oa-15977599",
@@ -940,8 +962,8 @@
    "lon": 0.862197,
    "start": "2027-01-30T15:00:00",
    "end": "2027-03-16T20:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJz52Kl3o940cRt_Iijly6vDk/photos/Af18TIqGka6zjKs5PeY8GwxtYiduLTkGxFPoZuZNiG07AGs66va9lJwxSydJbdibJo07_LSyEsm9BeDfXwIqe_rAAqZb2n7D3FC5rxJgOOCs9h7oaqf0yjXlCrUP_yvrOKj8SxdbnJHHOxCYw1Q6w95KVOy2KYFB0pbNG_KWVUgp_wuPtBEQbbrbGUfeVZ3gP5vn15zzxv43ybxbST2dPSjO0er5HB26MtntNfFjLspbZ5ErZ-xUvAxVVm9dwu7T2srK8O22hYt3PuGlo_iki7F6nmnSrPh_AjjCmvheSL32tHSUlpJnnNWhtfoxXLTu32YhEkCouDE0RBS0fqlURPfFal1NV7vwC0uER7OCZjD-3LFYiCRgTbHqtbFY6BFbv9sbMxqRMUiG2jrMxwKgYItTKbJ77nRCAm8",
+   "image_credit": "Photo : Auditorium de l'école de musique · François TAPIEZO ART · Google Maps",
    "url": "https://openagenda.com/val-de-loire-en-loir-et-cher/events/moments-musicaux-avec-lecole-de-musique-a-montoire-sur-le-loir-4719255",
    "page_url": "https://openagenda.com/val-de-loire-en-loir-et-cher/events/moments-musicaux-avec-lecole-de-musique-a-montoire-sur-le-loir-4719255",
    "summary": "Moments musicaux avec l'école de musique à Montoire-sur-le-Loir",
@@ -950,7 +972,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Val de Loire en Loir-et-Cher)"
+   "source": "OpenAgenda (Val de Loire en Loir-et-Cher)",
+   "image_lieu": true
   },
   {
    "id": "oa-51183365",
@@ -1086,6 +1109,28 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Val de Loire en Loir-et-Cher)"
+  },
+  {
+   "id": "oa-65661104",
+   "title": "Partage de lectures",
+   "category": "talks",
+   "venue": "Médiathèque-ludothèque Agora Braye",
+   "city": "Savigny-sur-Braye",
+   "lat": 47.880386,
+   "lon": 0.80763,
+   "start": "2027-02-16T17:00:00",
+   "end": "2027-06-15T19:00:00",
+   "image": "https://img.openagenda.com/main/9fc9152edee74c318e43e2ba871feefe.full.image.jpg",
+   "image_credit": "Réseau des médiathèques Territoires Vendômois",
+   "url": "https://openagenda.com/territoires-vendomois/events/partage-de-lectures-1351185",
+   "page_url": "https://openagenda.com/territoires-vendomois/events/partage-de-lectures-1351185",
+   "summary": "Echangez autour de vos lectures",
+   "price_from": null,
+   "free": true,
+   "hours": "3 dates : mar. 16 févr., mar. 20 avr. et mar. 15 juin",
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Réseau des médiathèques Territoires vendômois)"
   }
  ]
 }
