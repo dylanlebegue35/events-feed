@@ -1309,6 +1309,8 @@ RDV_ORGANISATEURS |= {"courchevel.com", "font-romeu.fr", "superbesse.com", "alpe
 RDV_ORGANISATEURS |= {"altitudejazz.com", "theatredelarchipel.org", "camji.com"}
 # 16/12 : offices de tourisme officiels (Côte d'Azur : Auron et Isola 2000 ; Provence Verte : Brignoles)
 RDV_ORGANISATEURS |= {"explorenicecotedazur.com", "cotedazurfrance.fr", "la-provence-verte.net"}
+# 20/12 : sites officiels de Péronne, Maubeuge, Bastia (office de tourisme) et Bagnols-sur-Cèze
+RDV_ORGANISATEURS |= {"ville-peronne.fr", "ville-maubeuge.fr", "bastia-tourisme.com", "bagnolssurceze.fr"}
 # 17/12 : office de tourisme de Provins (patinoire, concert de Noël, ateliers de la Grange aux Dîmes)
 RDV_ORGANISATEURS |= {"provins.net", "aubenas-vals.com", "sisteron-alpesprovencales.fr", "ajaccio-tourisme.com", "tourisme-centrecorse.corsica", "portivechju.corsica", "pays-saint-flour.fr", "ville-ambert.fr"}   # + 8 sites officiels de la récolte du 17/12 (sancy.com et serre-chevalier.com y étaient déjà)
 
