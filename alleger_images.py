@@ -19,6 +19,10 @@ Pillow est facultatif : sans lui (robot lancé sans l'étape « pip install pill
 avant, les octets d'origine sont gardés tels quels et aucune miniature n'est faite. Aucune erreur ne remonte jamais d'ici.
 """
 import io
+import os
+import re
+import subprocess
+import sys
 import warnings
 
 try:
@@ -67,7 +71,7 @@ def _ouvrir(b):
     try:
         with warnings.catch_warnings():
             warnings.simplefilter("error", Image.DecompressionBombWarning)     # au-delà de 40 Mpx : refusée, pas décodée
-            im = Image.open(io.BytesIO(b))
+            im = Image.open(io.BytesIO(b), formats=["JPEG", "PNG", "WEBP"])     # aucun autre décodeur de Pillow
             if im.width * im.height > MAX_PIXELS:
                 return None
             marque = fmt == "jpeg" and MARQUE in (im.info.get("comment") or b"")
@@ -174,7 +178,74 @@ def miniature(b):
     return preparer(b)[2]
 
 
+# Revue de sécurité du 20/12/2026 : une image piégée peut faire planter un décodeur écrit en C (libwebp, lcms2) ou le
+# faire tourner des minutes (JPEG progressif à des milliers de passes). Le robot allège donc chaque image dans un processus
+# à part : 20 s au plus, ~1 Go de mémoire au plus. Planté ou trop long : None (le robot refuse l'image), jamais d'exception.
+DELAI_ISOLE = 20
+MEMOIRE_ISOLE = 1 << 30
+
+
+def _trame(*morceaux):
+    return b"".join(len(m).to_bytes(8, "big") + m for m in morceaux)
+
+
+def _lire_trame(b, n=3):
+    out, i = [], 0
+    for _ in range(n):
+        if i + 8 > len(b):
+            return None
+        k = int.from_bytes(b[i:i + 8], "big")
+        if i + 8 + k > len(b):
+            return None
+        out.append(b[i + 8:i + 8 + k])
+        i += 8 + k
+    return out if i == len(b) else None
+
+
+def preparer_isole(b, delai=DELAI_ISOLE, memoire=MEMOIRE_ISOLE):
+    """preparer(b) dans un processus à part (délai et mémoire limités) : (grande, extension, miniature), ou None si le
+    processus a planté, dépassé le délai ou renvoyé n'importe quoi. Sans Pillow : rien à décoder, preparer() direct."""
+    if Image is None:
+        return preparer(b)
+    try:
+        r = subprocess.run([sys.executable, __file__, "--un", str(int(memoire))], input=b, capture_output=True, timeout=delai,
+                           env=_env_sans_secrets(), cwd=os.path.dirname(os.path.abspath(__file__)))
+    except (subprocess.TimeoutExpired, OSError, ValueError):
+        return None
+    if r.returncode != 0:
+        return None
+    t = _lire_trame(r.stdout)
+    if t is None or t[1] not in (b".jpg", b".png", b".webp"):
+        return None
+    grande, ext, mini = t[0], t[1].decode(), t[2] or None
+    if format_image(grande) is None or (mini is not None and format_image(mini) != "jpeg"):
+        return None
+    return grande, ext, mini
+
+
+def _env_sans_secrets():
+    """L'environnement du robot sans ses clés (ANTHROPIC_API_KEY, INBOX_TOKEN…) : l'enfant décode des images d'Internet."""
+    return {k: v for k, v in os.environ.items() if not re.search(r"KEY|TOKEN|SECRET|PASS|AUTH|COOKIE|CRED", k, re.I)}
+
+
+def _un(memoire):
+    """Processus enfant de preparer_isole : octets sur l'entrée, trame (grande, extension, miniature) sur la sortie."""
+    try:
+        import resource
+        resource.setrlimit(resource.RLIMIT_AS, (memoire, memoire))      # Linux (robot) ; ignoré là où c'est impossible
+    except (ImportError, ValueError, OSError):
+        pass
+    b = sys.stdin.buffer.read()
+    grande, ext, mini = preparer(b)
+    sys.stdout.buffer.write(_trame(grande, ext.encode(), mini or b""))
+    sys.stdout.buffer.flush()
+
+
 def dimensions(b):
     """(largeur, hauteur) après rotation EXIF, ou None."""
     ouvert = _ouvrir(b)
     return ouvert[0].size if ouvert else None
+
+
+if __name__ == "__main__" and sys.argv[1:2] == ["--un"]:
+    _un(int(sys.argv[2]) if len(sys.argv) > 2 else MEMOIRE_ISOLE)

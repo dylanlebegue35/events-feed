@@ -223,6 +223,63 @@ verif("refusée en .webp (morceau d'adresse) → refusée en .jpg", evs[1]["imag
 refusees, morceaux, _ = B._refus_images()
 verif("_refus_images : la jumelle .jpg est refusée aussi", RAW + base + ".jpg" in refusees and "posters/ext-morceau-refuse.jpg" in morceaux)
 
+# revue de sécurité (20/12) : refus dans les DEUX sens, ancienne adresse normalisée avant le tri
+(TMP / "images_refusees.json").write_text(json.dumps({"adresses": [RAW + base + ".jpg"], "adresse_contient": ["posters/ext-refus-morceau.jpg"]}))
+evs = [{"id": "a", "title": "A", "image": RAW + base + ".png"}, {"id": "b", "title": "B", "image": RAW + base + ".webp"},
+       {"id": "c", "title": "C", "image": RAW + "ext-refus-morceau.png"}] + \
+      [{"id": f"n{i}", "title": "N", "image": f"https://exemple.be/{i}.jpg"} for i in range(40)]
+B.drop_refused_images(evs)
+verif("refus du .jpg + événement qui cite l'ancien .png → pas publiée", evs[0]["image"] is None)
+verif("refus du .jpg + ancien .webp → pas publiée ; morceau .jpg → .png refusé aussi", evs[1]["image"] is None and evs[2]["image"] is None)
+verif("les autres images ne sont pas touchées", all(e["image"] for e in evs[3:]))
+refusees, morceaux, _ = B._refus_images()
+verif("_refus_images : jumelles .png/.webp d'un refus en .jpg", {RAW + base + ".png", RAW + base + ".webp"} <= refusees
+      and "posters/ext-refus-morceau.png" in morceaux)
+evs = [{"id": "d", "title": "D", "image": RAW + "ext-autre.png"}] + [{"id": f"n{i}", "title": "N", "image": f"https://x.be/{i}.jpg"} for i in range(40)]
+(TMP / "images_refusees.json").write_text(json.dumps({"adresses": [RAW + "ext-autre.jpg"]}))
+B.drop_refused_images(evs)
+verif("refus du .jpg + .png cité alors qu'aucun fichier n'existe → pas publiée", evs[0]["image"] is None)
+
+# revue de sécurité : allègement dans un processus à part, délai, plantage, échec noté avant
+verif("preparer_isole = preparer (même résultat, processus à part)", A.preparer_isole(png_lourd) == A.preparer(png_lourd))
+verif("preparer_isole : délai dépassé → None, sans exception", A.preparer_isole(png_lourd, delai=0.001) is None)
+import os, subprocess  # noqa: E402
+os.environ["FAUX_API_KEY"], os.environ["INBOX_TOKEN_TEST"] = "secret", "secret"
+env = A._env_sans_secrets()
+verif("le processus d'allègement ne reçoit aucune clé", "FAUX_API_KEY" not in env and "INBOX_TOKEN_TEST" not in env and "PATH" in env)
+vrai_run = A.subprocess.run
+A.subprocess.run = lambda *a, **k: subprocess.CompletedProcess(a, -11, b"", b"")      # plantage C (SIGSEGV)
+verif("preparer_isole : processus planté → None", A.preparer_isole(png_lourd) is None)
+A.subprocess.run = lambda *a, **k: subprocess.CompletedProcess(a, 0, b"n'importe quoi", b"")
+verif("preparer_isole : sortie illisible → None", A.preparer_isole(png_lourd) is None)
+A.subprocess.run = lambda *a, **k: subprocess.CompletedProcess(a, -11, b"", b"")
+ph = B._Photos()
+url_p = "https://exemple.be/piegee.png"
+adr_p, _, why_p = ph._ranger(url_p, "200", png_lourd)
+verif("_ranger : allègement planté → image refusée, rien d'écrit, pas d'exception",
+      adr_p is None and "illisible" in why_p and not B._copie_existante(url_p))
+verif("_ranger : l'adresse reste en échec (pas rejouée à chaque passage)", url_p in ph.cache["echecs"] and ph._echec_recent(url_p))
+A.subprocess.run = vrai_run
+vu = {}
+vrai_isole = A.preparer_isole
+A.preparer_isole = lambda b, **k: (vu.setdefault("note", "https://exemple.be/suivie.png" in ph.cache["echecs"]), vrai_isole(b))[1]
+adr_s, _, _ = ph._ranger("https://exemple.be/suivie.png", "200", png_lourd)
+A.preparer_isole = vrai_isole
+verif("_ranger : échec noté AVANT le décodage, effacé après succès", vu.get("note") is True and adr_s
+      and "https://exemple.be/suivie.png" not in ph.cache["echecs"])
+vrai_debut = B.DEBUT_ROBOT
+B.DEBUT_ROBOT = 0
+adr_t, _, why_t = ph._ranger("https://exemple.be/tard.png", "200", png_lourd)
+B.DEBUT_ROBOT = vrai_debut
+verif("_ranger : temps du passage écoulé → pas décodée, réessayée plus tard", why_t == "pas vérifiée" and "https://exemple.be/tard.png" not in ph.cache["echecs"])
+tiff = octets(photo(900, 700), "TIFF")
+verif("format autre que JPEG/PNG/WebP (TIFF) : jamais décodé", A.preparer(tiff) == (tiff, ".jpg", None))
+# miniature périmée : l'affiche est réécrite sans nouvelle miniature → l'ancienne est effacée
+(B.POSTERS / "m").mkdir(exist_ok=True)
+(B.POSTERS / "m" / "fb-99.jpg").write_bytes(b"ancienne")
+B._ecrire_miniature("fb-99.jpg", None)
+verif("miniature pas refaite → l'ancienne est effacée", not (B.POSTERS / "m" / "fb-99.jpg").exists())
+
 # nettoyage : copie ext-* inutilisée depuis 21 jours effacée avec sa miniature ; miniature orpheline effacée
 (B.POSTERS / "m").mkdir(exist_ok=True)
 for n in ("ext-vieille.jpg", "ext-recente.jpg", "fbx-123.jpg"):
@@ -322,9 +379,14 @@ verif("adresse .png revenue d'une autre branche : réécrite en .jpg", json.load
 # ------------------------------------------------------------------ workflow
 wf = (FEED / ".github" / "workflows" / "update.yml").read_text(encoding="utf-8")
 i_pil, i_robot = wf.find("name: Installer Pillow"), wf.find("run: python3 -u build_events.py")
-bloc = wf[i_pil:i_robot]
+bloc = wf[i_pil:wf.find("- name:", i_pil)]              # l'étape Pillow seule, jusqu'à l'étape suivante
 verif("workflow : Pillow installé avant le robot, sans bloquer s'il échoue",
-      0 < i_pil < i_robot and "continue-on-error: true" in bloc and "pip install --quiet pillow" in bloc)
+      0 < i_pil < i_robot and "continue-on-error: true" in bloc and "pip install" in bloc)
+verif("workflow : Pillow épinglé (.whl seulement, empreintes vérifiées), aucun secret dans l'étape",
+      "--only-binary=:all:" in bloc and "--require-hashes -r .github/pillow.txt" in bloc and "secrets." not in bloc and "env:" not in bloc)
+epingle = (FEED / ".github" / "pillow.txt").read_text()
+verif(".github/pillow.txt : version exacte, uniquement des empreintes SHA-256",
+      "pillow==13.0.0 " in epingle and epingle.count("--hash=sha256:") >= 10 and ">=" not in epingle)
 
 verif("les vrais fichiers du dépôt n'ont pas bougé", empreinte_depot() == avant_depot)
 shutil.rmtree(TMP, ignore_errors=True)

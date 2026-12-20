@@ -3386,7 +3386,11 @@ def _fb_rehost(ev):
     name = f"{ev['id']}.jpg"
     r = subprocess.run(["curl", "-sL", "--proto", "=https", "--proto-redir", "=https", "--max-time", "30", "--", url], capture_output=True)
     if r.returncode == 0 and 3_000 < len(r.stdout) < 4_000_000 and r.stdout[:3] in (b"\xff\xd8\xff", b"\x89PN", b"RIF"):
-        grande, _, mini = _affiche_allegee(r.stdout)        # allégée (même nom en .jpg) + miniature, si Pillow est là
+        res = _affiche_allegee(r.stdout)        # allégée (même nom en .jpg) + miniature, si Pillow est là
+        if res is None:
+            ev["image"] = None                   # allègement planté ou trop long : image suspecte, pas publiée
+            return
+        grande, _, mini = res
         (POSTERS / name).write_bytes(grande)
         _ecrire_miniature(name, mini)
         ev["image"] = RAW_BASE + name
@@ -4776,6 +4780,17 @@ def _jumelle_jpg(url):
     return None
 
 
+_EXT_JUMELLES = re.compile(r"(posters/[A-Za-z0-9._-]+)\.(?:jpg|png|webp)$", re.I)
+
+
+def _jumelles(texte):
+    """Une affiche de posters/ et ses jumelles de même nom (.jpg, .png, .webp), dans les DEUX sens : l'ancien .png et le
+    .jpg allégé sont la même image (revue de sécurité du 20/12/2026). Autre adresse : elle seule."""
+    if not isinstance(texte, str) or not _EXT_JUMELLES.search(texte):
+        return {texte}
+    return {_EXT_JUMELLES.sub(r"\1" + x, texte) for x in (".jpg", ".png", ".webp")} | {texte}
+
+
 def _adresse_allegee(url):
     """L'adresse à publier pour une affiche de posters/ : son .jpg si l'ancien .png/.webp a été remplacé par l'allègement."""
     jpg = _jumelle_jpg(url)
@@ -4786,19 +4801,26 @@ def _adresse_allegee(url):
 
 def _affiche_allegee(body):
     """(octets, extension, miniature) à écrire pour cette affiche : allégée en JPEG si Pillow est là et si l'app l'affiche
-    encore (sinon les octets d'origine, extension None = celle d'origine) ; miniature None sans Pillow. Jamais d'erreur."""
+    encore (sinon les octets d'origine, extension None = celle d'origine) ; miniature None sans Pillow. L'allègement tourne
+    dans un processus à part (20 s, ~1 Go au plus) : planté ou trop long → None, image suspecte que l'appelant refuse.
+    Jamais d'erreur."""
     try:
-        grande, ext, mini = alleger_images.preparer(body)
+        res = alleger_images.preparer_isole(body)
     except Exception:
-        return body, None, None
+        res = None
+    if res is None:
+        return None
+    grande, ext, mini = res
     if grande != body and not image_valable(grande)[0]:
         return body, None, mini
     return grande, (ext if grande != body else None), mini
 
 
 def _ecrire_miniature(name, mini):
-    """Écrit la miniature de posters/<name> ; renvoie le nombre d'octets écrits."""
+    """Écrit la miniature de posters/<name> ; renvoie le nombre d'octets écrits. Pas de nouvelle miniature : l'ancienne
+    est effacée (sinon elle montrerait l'image d'avant ; l'app passe à la grande si la miniature manque)."""
     if not mini:
+        _miniature(name).unlink(missing_ok=True)
         return 0
     (POSTERS / "m").mkdir(parents=True, exist_ok=True)
     _miniature(name).write_bytes(mini)
@@ -4901,12 +4923,23 @@ class _Photos:
         if not ok:
             self.cache["echecs"][url] = {"t": TODAY.isoformat(), "raison": d}
             return None, None, d
+        if not self.temps_ok():
+            return self._pas_verifiee(url)              # temps de l'étape écoulé : allégée et copiée au passage suivant
+        # notée en échec AVANT de la décoder, effacée seulement après succès : une image qui plante ou bloque
+        # l'allègement n'est pas rejouée à chaque passage
+        self.cache["echecs"][url] = {"t": TODAY.isoformat(), "raison": "allègement interrompu"}
         # allégée en JPEG (jamais agrandie, ≤ 200 Ko visés) avec sa miniature, ou les octets d'origine sans Pillow
-        grande, ext, mini = _affiche_allegee(body)
+        res = _affiche_allegee(body)
+        if res is None:
+            raison = "image illisible (allègement planté ou trop long)"
+            self.cache["echecs"][url]["raison"] = raison
+            return None, None, raison
+        grande, ext, mini = res
         if ext:
             d = image_valable(grande)[1]
         poids = len(grande) + len(mini or b"")     # les octets réellement écrits, miniature comprise
         if self.octets + poids > PHOTOS_OCTETS or self.total + poids > PHOTOS_TOTAL:
+            self.cache["echecs"].pop(url, None)
             return self._pas_verifiee(url)              # plafond du passage ou du dépôt atteint : copiée plus tard
         POSTERS.mkdir(exist_ok=True)
         name = _nom_copie(url) + (ext or IMG_EXT[d[0]])
@@ -5103,14 +5136,13 @@ def _refus_images():
 
 
 def _avec_jumelles_jpg(urls):
-    """Adresses refusées + leur jumelle .jpg : une affiche refusée en .png reste refusée une fois allégée en .jpg (20/12/2026)."""
-    return set(urls) | {j for j in map(_jumelle_jpg, urls) if j}
+    """Adresses refusées + leurs jumelles (.png → .jpg et .jpg → .png/.webp) : refusée sous un nom, refusée sous tous."""
+    return {j for u in urls for j in _jumelles(u)}
 
 
 def _morceaux_avec_jpg(parts):
-    """Morceaux d'adresse refusés + leur version .jpg quand ils visent une affiche posters/…png|webp."""
-    plus = [re.sub(r"(posters/[A-Za-z0-9._-]+)\.(?:png|webp)$", r"\1.jpg", p, flags=re.I) for p in parts]
-    return list(dict.fromkeys(parts + plus))
+    """Morceaux d'adresse refusés + leurs jumelles quand ils visent une affiche posters/….jpg|png|webp."""
+    return list(dict.fromkeys(j for p in parts for j in sorted(_jumelles(p))))
 
 
 def _affiche_en_grand(e, ph, generiques, refusees, morceaux):
@@ -5168,7 +5200,8 @@ def _affiche_en_grand(e, ph, generiques, refusees, morceaux):
                 cands += logos
     best = None
     for c in dict.fromkeys(cands):
-        if c == cur or c in refusees or any(p in c for p in morceaux) or (c not in memes and BAD_IMG.search(c)):
+        if c == cur or any(j in refusees or any(p in j for p in morceaux) for j in _jumelles(c)) \
+                or (c not in memes and BAD_IMG.search(c)):
             continue
         url, d, _ = ph.verifier(c)
         if url and d and (best is None or max(d[1:]) > max(best[1][1:])):
@@ -5381,7 +5414,11 @@ def drop_refused_images(events):
             titles.append(re.compile(t, re.I))
         except (re.error, TypeError):           # une expression mal écrite ne doit jamais bloquer la mise à jour
             pass
-    hits = [e for e in events if (e.get("image") or "") and (e["image"] in urls or any(p in e["image"] for p in parts)
+    for e in events:                            # ancienne adresse .png/.webp d'une affiche allégée : son .jpg, AVANT le tri
+        if isinstance(e.get("image"), str):
+            e["image"] = _adresse_allegee(e["image"])
+    hits = [e for e in events if (e.get("image") or "") and (any(u in urls for u in _jumelles(e["image"]))
+                                                         or any(p in u for p in parts for u in _jumelles(e["image"]))
                                                          or any(t.search(e.get("title") or "") for t in titles))]
     # garde-fou : une règle trop large (« https:// ») viderait les images de tout le monde ; au-delà de 10 %, on ne touche à rien
     if len(hits) > 0.10 * max(1, sum(1 for e in events if e.get("image"))):
