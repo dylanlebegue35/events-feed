@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T01:47:12",
+  "generated": "2026-12-20T10:41:16",
   "events": [
     {
       "id": "web-visithuy-l-invention-cach-e-2026-05-25",
@@ -1644,7 +1644,7 @@
       "price_from": null,
       "url": "https://www.dinant-lumiere.be/d-tails-et-inscription/marche-de-noel-de-dinant-2",
       "page_url": "https://www.dinant-lumiere.be/d-tails-et-inscription/marche-de-noel-de-dinant-2",
-      "summary": "Dernier week-end du marché de Noël : chalets d'artisans, de producteurs et de bouche, jusque tard.",
+      "summary": "Grand marché de Noël en plein cœur de Dinant, avec 28 chalets d'artisans, producteurs et restauration. Il est ouvert du 4 au 20 décembre 2026 les vendredis, samedis et dimanches.",
       "image": null,
       "source": "manuel"
     },
@@ -3919,15 +3919,36 @@
       "start": "2026-12-20T11:00:00",
       "end": "2026-12-20T11:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a228d0f2a69e74fe77d3.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3222/complet-cine-ptit-dej",
-      "url": "https://www.grignoux.be/fr/evenement/3222/complet-cine-ptit-dej",
-      "summary": "Rendez-vous familial mensuel à la brasserie Sauvenière : buffet petit déjeuner à 9h, puis séance de cinéma à 11h au choix parmi quatre films (Changer l'eau des fleurs, Claude, Carmen l'oiseau rebelle, Le Noël d'Ernest & Célestine). Cet événement est complet.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3222/complet-cine-ptit-dej",
+      "url": "https://www.grignoux.be//fr/evenement/3222/complet-cine-ptit-dej",
+      "summary": "Un petit déjeuner convivial à la brasserie Sauvenière (9h), suivi à 11h d'une séance de cinéma au choix parmi « Changer l'eau des fleurs », « Claude », « Carmen, l'oiseau rebelle » et « Le Noël d'Ernest & Célestine ». L'événement est complet.",
       "price_from": 10.0,
       "free": false,
       "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "price_max": 25.0,
+      "time_known": true
+    },
+    {
+      "id": "web-les-grignoux-cin-ma-li-ge-cin-mailles-changer-l-eau-des-fleurs-2026-12-20",
+      "title": "CinéMailles : Changer l'eau des fleurs",
+      "category": "cinema",
+      "venue": "Liège",
+      "city": "Liège",
+      "lat": 50.6450944,
+      "lon": 5.5736112,
+      "start": "2026-12-20T11:00:00",
+      "end": "2026-12-20T11:00:00",
+      "image": "https://www.grignoux.be//upload/grignoux/films/3343/Changer_leau_des_fleurs_affiche.webp",
+      "page_url": "https://www.grignoux.be//fr/evenement/3202/cinemailles-changer-leau-des-fleurs",
+      "url": "https://www.grignoux.be//fr/evenement/3202/cinemailles-changer-leau-des-fleurs",
+      "summary": "Projection du film « Changer l'eau des fleurs » de Jean-Pierre Jeunet, avec Leïla Bekhti et Matthias Schoenaerts, où Violette, garde-cimetière en Bourgogne, voit un policier enquêter sur la disparition de son mari. Le public peut tricoter, broder ou crocheter pendant la séance, dans une salle aux lu",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Les Grignoux – cinéma (Liège)",
       "time_known": true
     },
     {
@@ -4075,29 +4096,6 @@
       "source": "manuel",
       "price_max": 28.0,
       "end_known": true
-    },
-    {
-      "id": "web-les-grignoux-cin-ma-li-ge-cin-mailles-changer-l-eau-des-fleurs-2026-12-20",
-      "title": "CinéMailles : Changer l'eau des fleurs",
-      "category": "workshop",
-      "venue": "Caméo",
-      "city": "Namur",
-      "lat": 50.4667124,
-      "lon": 4.8637516,
-      "start": "2026-12-20T11:00:00",
-      "end": "2026-12-20T11:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-381130cd71a9acfa1bf1.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3202/cinemailles-changer-leau-des-fleurs",
-      "url": "https://www.grignoux.be/fr/evenement/3202/cinemailles-changer-leau-des-fleurs",
-      "summary": "Projection du film « Changer l'eau des fleurs » de Jean-Pierre Jeunet, avec Leïla Bekhti et Matthias Schoenaerts : une garde-cimetière de Bourgogne voit un policier enquêter sur la disparition de son mari. Les spectateurs peuvent tricoter, broder ou crocheter pendant la séance.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "créatif"
-      ],
-      "source": "Les Grignoux – cinéma (Liège)",
-      "time_known": true
     },
     {
       "id": "wp-plaza-arthouse-cinema-mons-le-corset-2026-12-20-48e9cd59",
@@ -4978,6 +4976,27 @@
       "time_known": true
     },
     {
+      "id": "web-les-grignoux-cin-ma-li-ge-cin-sme-le-faux-soir-2026-12-20",
+      "title": "Ciné-SME : Le Faux Soir",
+      "category": "cinema",
+      "venue": "Liège",
+      "city": "Liège",
+      "lat": 50.6450944,
+      "lon": 5.5736112,
+      "start": "2026-12-20T14:15:00",
+      "end": "2026-12-20T14:15:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-275e3f7ccbbe172f0c39.jpg",
+      "page_url": "https://www.grignoux.be//fr/evenement/3221/cine-sme-le-faux-soir",
+      "url": "https://www.grignoux.be//fr/evenement/3221/cine-sme-le-faux-soir",
+      "summary": "Projection du film « Le Faux Soir » : en 1943, des résistants belges tentent d'imprimer une fausse édition du Soir, truffée d'articles ridiculisant l'occupant nazi. Séance avec sous-titres SME, accessible aux personnes sourdes et malentendantes.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Les Grignoux – cinéma (Liège)",
+      "time_known": true
+    },
+    {
       "id": "nuit2-ld-76cd264d592c10",
       "title": "Concert - Holy Ghost",
       "category": "concert",
@@ -4999,27 +5018,6 @@
       "source": "manuel",
       "time_known": true,
       "end_known": true
-    },
-    {
-      "id": "web-les-grignoux-cin-ma-li-ge-cin-sme-le-faux-soir-2026-12-20",
-      "title": "Ciné-SME : Le Faux Soir",
-      "category": "cinema",
-      "venue": "le Parc",
-      "city": "Liège",
-      "lat": 50.6461677,
-      "lon": 5.6027714,
-      "start": "2026-12-20T14:15:00",
-      "end": "2026-12-20T14:15:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-275e3f7ccbbe172f0c39.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3221/cine-sme-le-faux-soir",
-      "url": "https://www.grignoux.be/fr/evenement/3221/cine-sme-le-faux-soir",
-      "summary": "Film d'époque sur la Belgique occupée en 1943, où des résistants tentent d'imprimer une fausse édition du quotidien Le Soir, reprenant le titre et le format du vrai journal, pour ridiculiser l'occupant. La projection est accessible aux personnes sourdes et malentendantes, avec sous-titres SME.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Les Grignoux – cinéma (Liège)",
-      "time_known": true
     },
     {
       "id": "wp-filmhuis-klappei-anvers-la-v-nus-lectrique-2026-2026-12-20-955f3022",
@@ -10635,7 +10633,7 @@
       "price_from": null,
       "url": "https://www.dinant-lumiere.be/d-tails-et-inscription/balade-gourmande-lumineuse-a-anseremme-2",
       "page_url": "https://www.dinant-lumiere.be/d-tails-et-inscription/balade-gourmande-lumineuse-a-anseremme-2",
-      "summary": "Cinq institutions dinantaises vous invitent à une balade gourmande dans les rues d'Anseremme",
+      "summary": "Une balade gourmande dans les rues d'Anseremme, organisée par plusieurs institutions dinantaises les 25, 26 et 27 décembre. Le parcours traverse la Darse, illuminée par Red Sound, avec une ambiance musicale et lumineuse tout au long du trajet.",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f3a961a4d6e8b17bdcb3.jpg",
       "source": "manuel",
       "time_known": true,
@@ -15709,12 +15707,10 @@
       "image": "https://reflektor.be/wp-content/uploads/2026/11/F_trame-scaled.jpg",
       "page_url": null,
       "url": "https://shop.paylogic.com/b01d5a976cee46b0b93abe54e282b681",
-      "summary": "Soirée du Nouvel An 2027 : la boum des boomers, génération 90's, à l'OM.",
+      "summary": "Soirée du Nouvel An 2027 « La boum des boomers – Génération 90's » à l'OM.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "adult"
-      ],
+      "audience": [],
       "tags": [
         "soirée"
       ],
@@ -17397,8 +17393,8 @@
     },
     {
       "id": "web-reflektor-li-ge-le-nouvel-an-du-reflektor-curated-by-mopao-2026-12-31",
-      "title": "Le Nouvel An du Reflektor curated by Mopao",
-      "category": "concert",
+      "title": "LE NOUVEL AN DU REFLEKTOR CURATED BY @MOPAO",
+      "category": "party",
       "venue": "Reflektor",
       "city": "Liège",
       "lat": 50.6432641,
@@ -17408,7 +17404,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-519e6c4bddac2cc1378d.png",
       "page_url": "https://reflektor.be/concert/le-nouvel-an-du-reflektor-curated-by-mopao/",
       "url": "https://feverup.com/m/563650?srsltid=AY6E963ewOn0US3nIzRElyGhTsVDY0N4E-mynWRT6cEOl7J8g-H4s3kJ",
-      "summary": "Une nuit de fête du Nouvel An au Reflektor, organisée avec Mopao, mêlant R&B, hip-hop, house et eurodance aux sonorités afro, latino, caribéennes et brésiliennes. Le line-up de 23h à 6h réunit Cozy, Tari, Tala, Mopao, Major Mathilde, Riisloo et Labok.",
+      "summary": "Soirée du Nouvel An au Reflektor, organisée avec Mopao, de 23h à 6h : une nuit de fête aux sonorités afro, latino, caribéennes et brésiliennes, mêlant R&B, hip-hop, house et eurodance. Au programme : Cozy, Tari, Tala, Mopao, Major Mathilde, Riisloo et Labok.",
       "price_from": 12.0,
       "free": false,
       "audience": [
@@ -18390,7 +18386,7 @@
       "price_from": null,
       "url": "https://www.dinant-lumiere.be/d-tails-et-inscription/soiree-de-cloture-de-dinant-lumiere-feu-dartifice-3",
       "page_url": "https://www.dinant-lumiere.be/d-tails-et-inscription/soiree-de-cloture-de-dinant-lumiere-feu-dartifice-3",
-      "summary": "Descente aux flambeaux, cortège folklorique puis feu d'artifice au bord de la Meuse.",
+      "summary": "Feu d'artifice tiré des jardins du CPAS à Dinant, organisé par la Ville pour clôturer Dinant Lumière 2026. Le spectacle a lieu le 2 janvier 2027 à 22:30, avenue Winston Churchill.",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7919401b4260af0aab6d.jpg",
       "source": "manuel"
     },
@@ -19037,17 +19033,18 @@
       "lat": 50.982079,
       "lon": 4.838349,
       "start": "2027-01-03T09:00:00",
-      "end": "2027-01-03T09:00:00",
+      "end": "2027-01-03T17:00:00",
       "free": null,
       "price_from": null,
       "url": "https://www.stadsfeestzaal-aarschot.be/agenda#event-2027-01-03-strip-vinyl-cd-en-dvd-beurs",
       "page_url": "https://www.stadsfeestzaal-aarschot.be/agenda#event-2027-01-03-strip-vinyl-cd-en-dvd-beurs",
-      "summary": "Verzamelbeurs voor strips, vinyl, cd's en dvd's. Handelaars en verzamelaars uit binnen- en buitenland kopen, verkopen en ruilen een hele zondag lang.",
+      "summary": "Bourse de collectionneurs de bandes dessinées, vinyles, CD et DVD. Marchands et collectionneurs venus de Belgique et de l'étranger y achètent, vendent et échangent toute la journée.",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7f0a80fa2e3de7049422.jpg",
       "audience": [],
       "tags": [],
       "source": "manuel",
-      "time_known": true
+      "time_known": true,
+      "end_known": true
     },
     {
       "id": "wp-filmhuis-klappei-anvers-familiefilm-ontbijt-wolfy-2027-01-03-7f13a7d1",
@@ -19416,9 +19413,9 @@
         "Musique"
       ],
       "source": "Centre culturel de Rochefort",
+      "price_max": 14.0,
       "time_known": true,
-      "end_known": true,
-      "price_max": 14.0
+      "end_known": true
     },
     {
       "id": "wp-les-chiroux-li-ge-larmes-2027-01-03-8df8b0fd",
@@ -20148,7 +20145,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-59ada895c3e4ee3f793e.png",
       "page_url": "https://houyet.be/event/apres-midi-jeux-de-societe-2/",
       "url": "https://houyet.be/event/apres-midi-jeux-de-societe-2/",
-      "summary": "Venez jouer les jeudis après-midi Un moment ludique et convivial à partager ! 𝐀𝐩𝐫𝐞̀𝐬-𝐦𝐢𝐝𝐢𝐬 𝐣𝐞𝐮𝐱 𝐝𝐞 𝐬𝐨𝐜𝐢𝐞́𝐭𝐞́ avec Thérèse Van Royen Prévenez la de votre présence:",
+      "summary": "Un après-midi ludique et convivial de jeux de société, animé par Thérèse Van Royen, à la Gare de Houyet. Il est demandé de prévenir de sa présence par téléphone (0479 24 98 68) ou par e-mail (thjvr2@gmail.com).",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -20555,7 +20552,7 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-exploration-du-monde-mexique-2027-01-06",
       "title": "Exploration du monde : Mexique",
-      "category": "culture",
+      "category": "talks",
       "venue": "Liège",
       "city": "Liège",
       "lat": 50.6450944,
@@ -20563,9 +20560,9 @@
       "start": "2027-01-06T14:00:00",
       "end": "2027-01-06T14:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-db98e283d2f09cf09fb5.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3255/exploration-du-monde-mexique",
-      "url": "https://www.grignoux.be/fr/evenement/3255/exploration-du-monde-mexique",
-      "summary": "Le film « Mexique, l'écho des cités Mayas », d'Anouk Acker, suit un road-trip à la rencontre de femmes et d'hommes qui vivent aujourd'hui sur les terres mayas. On y découvre des cités surgies de la jungle, mangroves, montagnes, eaux turquoise et célébrations des morts.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3255/exploration-du-monde-mexique",
+      "url": "https://www.grignoux.be//fr/evenement/3255/exploration-du-monde-mexique",
+      "summary": "Un road-trip à travers les cités mayas, la jungle et les terres du Mexique, à travers le portrait de femmes et d'hommes qui y vivent aujourd'hui. Mangroves, montagnes, eaux turquoise et célébrations des morts aux mille couleurs sont au programme.",
       "price_from": 12.0,
       "free": false,
       "audience": [],
@@ -20860,9 +20857,9 @@
       "start": "2027-01-06T20:00:00",
       "end": "2027-01-06T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-618aa67be873e6d46501.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3258/sneak-preview",
-      "url": "https://www.grignoux.be/fr/evenement/3258/sneak-preview",
-      "summary": "Une avant-première mystère d'un film coup de cœur de la nouvelle programmation des Grignoux, dont le titre n'est pas annoncé. La séance est précédée d'une présentation du nouveau journal par un membre de l'équipe.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3258/sneak-preview",
+      "url": "https://www.grignoux.be//fr/evenement/3258/sneak-preview",
+      "summary": "Une avant-première mystère d'un film coup de cœur de la nouvelle programmation des Grignoux, précédée d'une présentation du nouveau journal par un membre de l'équipe. Les préventes seront bientôt disponibles aux caisses des cinémas.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -20881,9 +20878,9 @@
       "start": "2027-01-06T20:00:00",
       "end": "2027-01-06T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-153e8341a5e945adc2d1.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3248/pirate-movie-club-la-petite-boutique-des-horreurs-vf",
-      "url": "https://www.grignoux.be/fr/evenement/3248/pirate-movie-club-la-petite-boutique-des-horreurs-vf",
-      "summary": "Projection de La Petite Boutique des horreurs en version française : un fleuriste découvre une plante qui réclame du sang, en chantant. Le Pirate Movie Club est une séance conviviale où l'on commente et réagit en direct, présentée par Caroline Poisson.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3248/pirate-movie-club-la-petite-boutique-des-horreurs-vf",
+      "url": "https://www.grignoux.be//fr/evenement/3248/pirate-movie-club-la-petite-boutique-des-horreurs-vf",
+      "summary": "Projection de La Petite Boutique des horreurs de Frank Oz, comédie musicale d'horreur botanique, en version française. Séance du Pirate Movie Club présentée par Caroline Poisson, où le public est invité à commenter et réagir pendant le film.",
       "price_from": 7.0,
       "free": false,
       "audience": [],
@@ -21697,9 +21694,9 @@
       "start": "2027-01-07T20:00:00",
       "end": "2027-01-07T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8862dddaff2cadf7210c.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3241/gabin",
-      "url": "https://www.grignoux.be/fr/evenement/3241/gabin",
-      "summary": "Documentaire intime qui suit Gabin de ses 8 à ses 18 ans, petit dernier d'une famille de bouchers du nord de la France, tiraillé entre la reprise familiale et ses rêves. Première suivie d'une rencontre sur la relève agricole avec Astrid Ayral (FUGEA) et l'éleveur Vincent Delobel.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3241/gabin",
+      "url": "https://www.grignoux.be//fr/evenement/3241/gabin",
+      "summary": "Documentaire intime qui suit Gabin de ses 8 à ses 18 ans, fils cadet d'une famille de bouchers du nord de la France. La séance est suivie d'une rencontre sur la relève agricole avec deux intervenants.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -21995,7 +21992,9 @@
       "price_from": 11.28,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "Amai Comedy Club (Gand)",
       "end_known": true,
       "price_max": 24.6,
@@ -22253,7 +22252,7 @@
       "image": "https://reflektor.be/wp-content/uploads/2026/11/OM-Blind-Test-90s-3.png",
       "page_url": null,
       "url": "https://shop.paylogic.com/a63a8326e7de445faae0ef8a30fd458f/",
-      "summary": "Blind-test de l'OM, spécial années 90, complet.",
+      "summary": "Blind-test spécial 90s à l'OM le 8 janvier 2027 (complet).",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -23280,7 +23279,9 @@
       "price_from": 12.3,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "Amai Comedy Club (Gand)",
       "end_known": true,
       "price_max": 28.7,
@@ -23766,31 +23767,6 @@
       "end_known": true
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-intellige-2027-01-09-a96c095c",
-      "title": "Ateliers du Savoir : INTELLIGENCE ARTIFICIELLE",
-      "category": "workshop",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-01-09T10:00:00",
-      "end": "2027-01-09T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-695c24c5e1fa733eda4c.png",
-      "page_url": "https://www.centreculturelfloreffe.be/event/intelligence-artificielle-2/",
-      "url": "https://www.centreculturelfloreffe.be/event/intelligence-artificielle-2/",
-      "summary": "Quelles sont les richesses apportées par l\\'intelligence artificielle ? Quels en sont les limites ? Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point de vue. Les Ateliers du Savoir est un espace ouvert à la réflexion, à l\\'échange et au partage des",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
-    },
-    {
       "id": "fbx-1022273754259231",
       "title": "vente de bijoux pour l'association avec Moussa du Niger",
       "category": "culture",
@@ -24001,7 +23977,7 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-exploration-du-monde-mexique-2027-01-09",
       "title": "Exploration du monde : Mexique",
-      "category": "culture",
+      "category": "talks",
       "venue": "Liège",
       "city": "Liège",
       "lat": 50.6450944,
@@ -24009,9 +23985,9 @@
       "start": "2027-01-09T14:00:00",
       "end": "2027-01-09T14:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0020886a7bf3741a7be2.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3261/exploration-du-monde-mexique",
-      "url": "https://www.grignoux.be/fr/evenement/3261/exploration-du-monde-mexique",
-      "summary": "Projection du film « Mexique, l'écho des cités Mayas » d'Anouk Acker, un road-trip à la rencontre de femmes et d'hommes vivant sur les terres mayas. On y découvre cités surgies de la jungle, mangroves, montagnes, eaux turquoise et célébrations des morts.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3261/exploration-du-monde-mexique",
+      "url": "https://www.grignoux.be//fr/evenement/3261/exploration-du-monde-mexique",
+      "summary": "Road-trip documentaire d'Anouk Acker sur les cités mayas du Mexique et les femmes et hommes qui vivent aujourd'hui sur ces terres. Mangroves, montagnes, eaux turquoise et célébrations des morts aux mille couleurs composent une diversité culturelle et naturelle exceptionnelle.",
       "price_from": 12.0,
       "free": false,
       "audience": [],
@@ -24211,8 +24187,8 @@
       "lon": 4.838349,
       "start": "2027-01-09T18:00:00",
       "end": "2027-01-09T18:00:00",
-      "free": null,
-      "price_from": null,
+      "free": false,
+      "price_from": 40.0,
       "url": "https://www.stadsfeestzaal-aarschot.be/agenda#event-2027-01-09-miss-travestie-vlaams-brabant-2027",
       "page_url": "https://www.stadsfeestzaal-aarschot.be/agenda#event-2027-01-09-miss-travestie-vlaams-brabant-2027",
       "summary": "Een avond vol glitter, glamour en show: wie wordt de nieuwe Miss Travestie Vlaams-Brabant? Brons (€ 40) zijn gewone zitplaatsen. Zilver (€ 70) en Goud (€ 90) zijn plaatsen aan ronde tafels met een glas champagne en een tapasbord, Goud vlak bij de jury. De plaatsen zijn beperkt.",
@@ -24220,7 +24196,8 @@
       "audience": [],
       "tags": [],
       "source": "manuel",
-      "time_known": true
+      "time_known": true,
+      "price_max": 90.0
     },
     {
       "id": "nuit2-ld-e1e43778ffd0dd",
@@ -24646,8 +24623,8 @@
         "Musique"
       ],
       "source": "Centre culturel de Rochefort",
-      "time_known": true,
-      "price_max": 23.0
+      "price_max": 23.0,
+      "time_known": true
     },
     {
       "id": "wp-centre-culturel-d-engis-du-c-t-des-associations-l-incroy-2027-01-09-650ef7b7",
@@ -25843,6 +25820,30 @@
       "address": "Rue Ravenstein 23, Ravensteinstraat 23, Rue Ravenstein 23, 1000, Bruxelles - Brussel"
     },
     {
+      "id": "web-amai-comedy-club-gand-act-voorronde-1-2027-01-10-2bb578f2",
+      "title": "ACT - Voorronde 1",
+      "category": "theatre",
+      "venue": "Amai Comedy Club",
+      "city": "Gand",
+      "lat": 51.0562,
+      "lon": 3.717,
+      "start": "2027-01-10T20:00:00",
+      "end": "2027-01-10T22:00:00",
+      "image": "https://static.wixstatic.com/media/7e15ae_fdb6ab2eb281432a8027f82d708fbc17~mv2.png/v1/fill/w_1920,h_1080,al_c/7e15ae_fdb6ab2eb281432a8027f82d708fbc17~mv2.png",
+      "page_url": "https://www.amaicomedyclub.com/event-details/act-voorronde-1",
+      "url": "https://www.amaicomedyclub.com/event-details/act-voorronde-1",
+      "summary": "🎤 Amai Comedy Traject – Voorrondes De zoektocht naar nieuw comedytalent start hier. 8 tot 9 comedians betreden het podium, elk met 8 minuten om te laten zien dat ze een plek in de kwartfinale verdienen. Het publiek bepaalt mee wie doorgaat.",
+      "price_from": 10.25,
+      "free": false,
+      "audience": [],
+      "tags": [],
+      "source": "Amai Comedy Club (Gand)",
+      "end_known": true,
+      "price_max": 14.35,
+      "time_known": true,
+      "address": "Burgstraat 59, 9000 Gent"
+    },
+    {
       "id": "local-betch-sunday-latino-party-681",
       "title": "Sunday Latino Party",
       "category": "party",
@@ -26645,7 +26646,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-59ada895c3e4ee3f793e.png",
       "page_url": "https://houyet.be/event/apres-midi-jeux-de-societe-11/",
       "url": "https://houyet.be/event/apres-midi-jeux-de-societe-11/",
-      "summary": "Venez jouer les jeudis après-midi Un moment ludique et convivial à partager ! 𝐀𝐩𝐫𝐞̀𝐬-𝐦𝐢𝐝𝐢𝐬 𝐣𝐞𝐮𝐱 𝐝𝐞 𝐬𝐨𝐜𝐢𝐞́𝐭𝐞́ avec Thérèse Van Royen Prévenez la de votre présence:",
+      "summary": "Après-midi de jeux de société animé par Thérèse Van Royen, dans un cadre ludique et convivial. Il est demandé de prévenir de sa présence par téléphone ou par e-mail.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -26761,14 +26762,15 @@
       "start": "2027-01-12T20:00:00",
       "end": "2027-01-12T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-86c4928af2ad9ccde95e.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3239/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
-      "url": "https://www.grignoux.be/fr/evenement/3239/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
-      "summary": "Avant-première du documentaire « Fini de rire ! » sur la censure des humoristes politiques en France, des Guignols de l'info à France Inter. Suivie d'une rencontre avec Florence Mendez (humoriste) et Maïté Warland (journaliste), stands associatifs dès 19h.",
-      "price_from": null,
-      "free": null,
+      "page_url": "https://www.grignoux.be//fr/evenement/3239/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
+      "url": "https://www.grignoux.be//fr/evenement/3239/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
+      "summary": "Avant-première du documentaire « Fini de rire ! » sur la censure des humoristes politiques à la télévision française, des années 2000 à aujourd'hui. Suivie d'une rencontre avec Florence Mendez et Maïté Warland.",
+      "price_from": 8.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
+      "price_max": 8.0,
       "time_known": true
     },
     {
@@ -26968,7 +26970,7 @@
       "image": "https://reflektor.be/wp-content/uploads/2026/09/STORY_LIEGE-1-e1790235599247.jpg",
       "page_url": null,
       "url": "https://shop.paylogic.com/061bc7d41d3d40a1b68c7532b7188971/offsale",
-      "summary": "Étienne Daho joue Pop Satori et Eden à l'OM, complet.",
+      "summary": "Etienne Daho joue Pop Satori et Eden à l'OM le 13 janvier 2027 (complet).",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -27247,14 +27249,15 @@
       "start": "2027-01-13T20:00:00",
       "end": "2027-01-13T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-86c4928af2ad9ccde95e.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3240/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
-      "url": "https://www.grignoux.be/fr/evenement/3240/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
-      "summary": "Documentaire sur la censure de l'humour politique à la télévision française, des Guignols de l'info aux chroniqueurs de France Inter, de Sarkozy à Macron. Suivi d'une rencontre avec un journaliste, un membre d'un collectif associatif et un humoriste.",
-      "price_from": null,
-      "free": null,
+      "page_url": "https://www.grignoux.be//fr/evenement/3240/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
+      "url": "https://www.grignoux.be//fr/evenement/3240/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
+      "summary": "Projection du documentaire « Fini de rire ! » de Jean-Baptiste Rivoire sur la censure des humoristes politiques dans l'audiovisuel français, de Sarkozy à Macron. Suivie d'une rencontre en présence de Céline Gautier (Médor), avec stands d'associations dès 19h.",
+      "price_from": 8.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
+      "price_max": 8.0,
       "time_known": true
     },
     {
@@ -28124,9 +28127,9 @@
       "start": "2027-01-14T19:30:00",
       "end": "2027-01-14T19:30:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d42547d65f80d2c3f0dc.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3245/werwulf-la-bete-maudite",
-      "url": "https://www.grignoux.be/fr/evenement/3245/werwulf-la-bete-maudite",
-      "summary": "Dans l'Angleterre du XIIIe siècle, une bête maudite hante la ville tandis que les troupeaux sont écorchés. Film de Robert Eggers projeté dans le cadre de l'Étrange Séance au cinéma Sauvenière, avec présentation et échange en salle.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3245/werwulf-la-bete-maudite",
+      "url": "https://www.grignoux.be//fr/evenement/3245/werwulf-la-bete-maudite",
+      "summary": "Séance « L'Étrange Séance » des Grignoux au cinéma Sauvenière : projection du film d'horreur gothique « Werwulf : La Bête maudite » de Robert Eggers, situé dans l'Angleterre du XIIIe siècle. Une présentation précède le film, suivie d'un échange en salle, et chaque spectateur repart avec une fiche di",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -28512,6 +28515,32 @@
       "source": "Atrium57 (Gembloux)"
     },
     {
+      "id": "web-amai-comedy-club-gand-comedy-open-mic-nl-2027-01-14-3a5aebbe",
+      "title": "Comedy Open Mic (NL)",
+      "category": "theatre",
+      "venue": "Amai Comedy Club",
+      "city": "Gand",
+      "lat": 51.0562,
+      "lon": 3.717,
+      "start": "2027-01-14T20:30:00",
+      "end": "2027-01-14T22:30:00",
+      "image": "https://static.wixstatic.com/media/7e15ae_c1392090851845f6b539ed6faed85c36~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/7e15ae_c1392090851845f6b539ed6faed85c36~mv2.jpg",
+      "page_url": "https://www.amaicomedyclub.com/event-details/comedy-open-mic-nl-2027-01-14-20-30",
+      "url": "https://www.amaicomedyclub.com/event-details/comedy-open-mic-nl-2027-01-14-20-30",
+      "summary": "Op onze Open Mic weet je nooit wat je krijgt… en dat is net de bedoeling. Verwacht een heerlijke mix van ervaren comedians die hun nieuwste grappen komen uittesten en kersverse talenten die misschien wel voor de allereerste keer een podium beklimmen. Wie weet ontdek jij hier de volgende grote naam.",
+      "price_from": 6.15,
+      "free": false,
+      "audience": [],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Amai Comedy Club (Gand)",
+      "end_known": true,
+      "price_max": 21.53,
+      "time_known": true,
+      "address": "Burgstraat 59, 9000 Gent"
+    },
+    {
       "id": "web-the-music-village-bruxelles-jazztutta-braz-4-2027-01-14-779a20ab",
       "title": "JAZZTUTTA BRAZ 4",
       "category": "concert",
@@ -28729,7 +28758,7 @@
       "image": null,
       "page_url": "https://www.fuse.be/events/xrds27-general-sale-is-live",
       "url": "https://www.fuse.be/jan-15",
-      "summary": "Fuse presents: Main Phase & Cormac, avec ttyfal et Sarah Wanita en Room 01.",
+      "summary": "Soirée au Fuse (Room 01) avec Main Phase, Cormac, ttyfal et Sarah Wanita.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -30175,7 +30204,7 @@
       "image": null,
       "page_url": "https://www.fuse.be/events/fuse-presents-ron-albrecht-xdb-tobias-live",
       "url": "https://www.fuse.be/jan-16",
-      "summary": "Fuse presents: Ron Albrecht & XDB, Tobias (live), avec STDJ et Nina Welch en Room 01.",
+      "summary": "Soirée au Fuse (Room 01) avec Ron Albrecht & XDB, Tobias en live, STDJ et Nina Welch.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -30682,6 +30711,28 @@
       ],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "id": "web-chez-guillaume-namur-sacha-ferra-2027-01-16-2a66fa16",
+      "title": "Sacha Ferra",
+      "category": "theatre",
+      "venue": "Chez Guillaume",
+      "city": "Namur",
+      "lat": 50.4641,
+      "lon": 4.8605,
+      "start": "2027-01-16T18:30:00",
+      "end": "2027-01-16T18:30:00",
+      "image": "https://chezguillaume.be/wp-content/uploads/2026/07/sacha-rodage-affiche3t-scaled.png",
+      "page_url": "https://chezguillaume.be/evenements/sacha-ferra-2/",
+      "url": "https://chezguillaume.be/evenements/sacha-ferra-2/",
+      "summary": "Sacha Ferra présente deux sets de 30 minutes de blagues, mêlant nouvelles blagues et extraits retravaillés de son spectacle « Plat Pays », avec la découverte de l'univers d'un humoriste invité. La soirée comprend un repas servi avant le show, et la réservation est obligatoire.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Chez Guillaume (Namur)"
     },
     {
       "id": "wp-l-emporium-soir-e-blackmoor-society-2027-01-16-f5b94833",
@@ -31349,7 +31400,7 @@
       "price_from": null,
       "url": "https://www.stadsfeestzaal-aarschot.be/agenda#event-2027-01-17-binnenrommelmarkt",
       "page_url": "https://www.stadsfeestzaal-aarschot.be/agenda#event-2027-01-17-binnenrommelmarkt",
-      "summary": "Overdekte rommelmarkt met een breed aanbod aan tweedehandsspullen, en een bar met eten en drank.",
+      "summary": "Rommelmarkt couverte proposant un large choix d'articles d'occasion à dénicher. Une bar avec de quoi manger et boire est présente sur place.",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7f0a80fa2e3de7049422.jpg",
       "audience": [],
       "tags": [],
@@ -31567,6 +31618,28 @@
       "tickets": "https://reservaties.zandhoven.be/Tickets/Ticketdetail/tabid/118/Default.aspx?ActivityID=f1E3c8ZZU5c%3d"
     },
     {
+      "id": "web-les-grignoux-cin-ma-li-ge-cin-p-tit-dej-2027-01-17",
+      "title": "Ciné P'tit Dej",
+      "category": "cinema",
+      "venue": "Liège",
+      "city": "Liège",
+      "lat": 50.6450944,
+      "lon": 5.5736112,
+      "start": "2027-01-17T10:30:00",
+      "end": "2027-01-17T10:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e343a84712b53b51a45f.jpg",
+      "page_url": "https://www.grignoux.be//fr/evenement/3256/cine-ptit-dej",
+      "url": "https://www.grignoux.be//fr/evenement/3256/cine-ptit-dej",
+      "summary": "Rendez-vous familial avec un buffet petit déjeuner au Caféo dès 9h, suivi d'une séance de cinéma au choix parmi Fatherland, En haut de la pile, Carmen, l'oiseau rebelle, Quand vient la nuit... et Angry Birds 3. Le tarif de la séance seule correspond aux tarifs habituels.",
+      "price_from": 13.0,
+      "free": false,
+      "audience": [],
+      "tags": [],
+      "source": "Les Grignoux – cinéma (Liège)",
+      "price_max": 28.0,
+      "time_known": true
+    },
+    {
       "id": "fbx-893207190488240",
       "title": "8h puzzles ICAB au Palais des Congrès de Liège",
       "category": "culture",
@@ -31657,28 +31730,6 @@
       "time_known": true,
       "end_known": true,
       "address": "Sint-Pietersnieuwstraat 23, 9000 Gent"
-    },
-    {
-      "id": "web-les-grignoux-cin-ma-li-ge-cin-p-tit-dej-2027-01-17",
-      "title": "Ciné P'tit Dej",
-      "category": "cinema",
-      "venue": "Liège",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
-      "start": "2027-01-17T11:00:00",
-      "end": "2027-01-17T11:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e343a84712b53b51a45f.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3256/cine-ptit-dej",
-      "url": "https://www.grignoux.be/fr/evenement/3256/cine-ptit-dej",
-      "summary": "Rendez-vous familial au Caféo : petit déjeuner buffet dès 9h, suivi à 11h d'une séance de cinéma au choix parmi cinq films pour tous les âges. Films proposés : Fatherland, En haut de la pile, Carmen l'oiseau rebelle, L'Âge de glace : Le Réveil du volcan, Angry Birds 3.",
-      "price_from": 10.0,
-      "free": false,
-      "audience": [],
-      "tags": [],
-      "source": "Les Grignoux – cinéma (Liège)",
-      "price_max": 25.0,
-      "time_known": true
     },
     {
       "id": "fbx-1406862129184659",
@@ -31995,6 +32046,30 @@
       "time_known": true,
       "end_known": true,
       "address": "326 rue François Gay, 1150 Woluwe-Saint-Pierre"
+    },
+    {
+      "id": "web-chez-guillaume-namur-1-brunch-5-humoristes-2027-01-17-eda77a65",
+      "title": "1 brunch, 5 humoristes !",
+      "category": "theatre",
+      "venue": "Chez Guillaume",
+      "city": "Namur",
+      "lat": 50.4641,
+      "lon": 4.8605,
+      "start": "2027-01-17T15:00:00",
+      "end": "2027-01-17T15:00:00",
+      "image": "https://chezguillaume.be/wp-content/uploads/2025/02/00_G_artists_announcement-dimanche_G_3030_feed_noartist-copie-2.png",
+      "page_url": "https://chezguillaume.be/evenements/1-brunch-5-humoristes-3/",
+      "url": "https://chezguillaume.be/evenements/1-brunch-5-humoristes-3/",
+      "summary": "Un brunch sucré-salé à volonté suivi d'un spectacle d'humour, avec un humoriste qui fait rire. Le brunch se réserve par téléphone ou par mail, le spectacle en ligne ; l'événement est complet.",
+      "price_from": 15.0,
+      "free": false,
+      "audience": [],
+      "tags": [
+        "gourmand"
+      ],
+      "source": "Chez Guillaume (Namur)",
+      "price_max": 35.0,
+      "time_known": true
     },
     {
       "id": "wp-t-uilekot-herzele-bluesy-jams-muzikaal-vrij-podium-2027-01-17-1ee87af6",
@@ -32330,9 +32405,9 @@
       "start": "2027-01-18T20:00:00",
       "end": "2027-01-18T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d66296227934af650d77.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3247/play-it-again-le-labyrinthe-de-pan",
-      "url": "https://www.grignoux.be/fr/evenement/3247/play-it-again-le-labyrinthe-de-pan",
-      "summary": "Cinq ans après la victoire fasciste en Espagne, la jeune Ofelia découvre près de sa nouvelle maison un monde souterrain fantastique. Projection restaurée en 4K pour les 20 ans du film, précédée d'une introduction.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3247/play-it-again-le-labyrinthe-de-pan",
+      "url": "https://www.grignoux.be//fr/evenement/3247/play-it-again-le-labyrinthe-de-pan",
+      "summary": "Projection du film « Le Labyrinthe de Pan », en version restaurée 4K pour ses 20 ans, dans le cadre de Play it Again. En 1944, la petite Ofelia, installée à la montagne avec sa mère malade et son beau-père autoritaire, découvre près de la maison un monde souterrain fantastique.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -33173,6 +33248,28 @@
       "source": "Atrium57 (Gembloux)"
     },
     {
+      "id": "web-chez-guillaume-namur-1-soir-e-5-humoristes-2027-01-20-f4e773a9",
+      "title": "1 soirée, 5 humoristes !",
+      "category": "theatre",
+      "venue": "Chez Guillaume",
+      "city": "Namur",
+      "lat": 50.4641,
+      "lon": 4.8605,
+      "start": "2027-01-20T18:00:00",
+      "end": "2027-01-20T18:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-27031d4efa17df95115b.jpg",
+      "page_url": "https://chezguillaume.be/evenements/1-soiree-5-humoristes-3/",
+      "url": "https://chezguillaume.be/evenements/1-soiree-5-humoristes-3/",
+      "summary": "Soirée stand-up avec cinq humoristes sur une même scène, chez Guillaume. Le repas est obligatoire, la réservation des places inclut une table au restaurant, et le prix du repas n'est pas compris dans le billet.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Chez Guillaume (Namur)"
+    },
+    {
       "id": "web-botanique-bruxelles-body-horror-2027-01-20",
       "title": "Body Horror",
       "category": "concert",
@@ -33391,9 +33488,9 @@
       "start": "2027-01-20T20:00:00",
       "end": "2027-01-20T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ec0192b7762b0abc8444.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3244/foret-ivre",
-      "url": "https://www.grignoux.be/fr/evenement/3244/foret-ivre",
-      "summary": "Dans les Alpes du Nord, trois femmes solitaires, Anne, Hélène et Suzanne, se relaient pour garder un refuge au fil des saisons. Réalisé par Manon Coubia, ce film poétique est présenté en première en sa présence.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3244/foret-ivre",
+      "url": "https://www.grignoux.be//fr/evenement/3244/foret-ivre",
+      "summary": "Dans les Alpes du nord, trois femmes se relaient pour garder un refuge au fil des saisons, entre randonneurs de passage et solitudes. Le film est présenté en première en présence de la réalisatrice Manon Coubia.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -33701,9 +33798,9 @@
       "start": "2027-01-20T21:00:00",
       "end": "2027-01-20T21:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3b9fdd156737e53dd919.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3265/mercredi-swing-au-cafeo",
-      "url": "https://www.grignoux.be/fr/evenement/3265/mercredi-swing-au-cafeo",
-      "summary": "Soirée dansante swing au Caféo où l'on peut s'entraîner au lindy hop, au shag ou à d'autres danses swing. On peut aussi simplement profiter de la musique.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3265/mercredi-swing-au-cafeo",
+      "url": "https://www.grignoux.be//fr/evenement/3265/mercredi-swing-au-cafeo",
+      "summary": "Une soirée de danse swing au Caféo où l'on peut s'entraîner au lindy hop, au shag ou à d'autres danses swing. On peut aussi simplement profiter de la musique.",
       "price_from": null,
       "free": true,
       "audience": [],
@@ -34544,7 +34641,7 @@
       "image": "https://www.fuse.be/uploads/events/_1200x630_crop_center-center_82_none/0122_Color_FB.jpg?v=1797519741",
       "page_url": "https://www.fuse.be/events/fuse-presents-spekki-webu-marius-bø-timnah",
       "url": "https://www.fuse.be/jan-22",
-      "summary": "Fuse presents: Spekki Webu, Marius Bø & Timnah, avec Hysteria Temple Foundation (live) et Ampe en Room 01.",
+      "summary": "Soirée au Fuse (Room 01) avec Spekki Webu, Marius Bø, Hysteria Temple Foundation en live et Ampe.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -35676,9 +35773,9 @@
       "start": "2027-01-22T21:00:00",
       "end": "2027-01-22T21:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c452ee00c63c98ac677d.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3266/the-vipers-rhythm-band",
-      "url": "https://www.grignoux.be/fr/evenement/3266/the-vipers-rhythm-band",
-      "summary": "Concert de The Viper's Rhythm Band pour fêter la sortie de l'album « Rhythm of the Viper's ». Les préventes seront bientôt disponibles aux caisses des cinémas Grignoux.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3266/the-vipers-rhythm-band",
+      "url": "https://www.grignoux.be//fr/evenement/3266/the-vipers-rhythm-band",
+      "summary": "Concert de The Viper's Rhythm Band pour fêter la sortie de l'album « Rhythm of the Viper's ». Le spectacle commence à 21h00 le 22 janvier 2027.",
       "price_from": 13.0,
       "free": false,
       "audience": [],
@@ -35801,7 +35898,7 @@
       "price_from": null,
       "url": "https://www.stadsfeestzaal-aarschot.be/agenda#event-2027-01-23-udo-streetdance-aarschot",
       "page_url": "https://www.stadsfeestzaal-aarschot.be/agenda#event-2027-01-23-udo-streetdance-aarschot",
-      "summary": "Streetdancewedstrijd van UDO en Dancepromotions, kwalificatie voor de Belgische en Nederlandse kampioenschappen 2026-2027. Solo, duo, trio/quad, teams en battles, van beginner tot advanced en van U6 tot 25+. Zaterdag de jongere categorieën (tot U16), zondag U18, O18, 25+ en de oudercategorieën. Insc",
+      "summary": "Weekend de streetdance organisé par UDO et Dancepromotions les 23 et 24 janvier 2027, qualificatif pour les championnats belges et néerlandais 2026-2027. Solos, duos, trios/quads, équipes et battles, de débutant à avancé et de U6 à 25+ : le samedi pour les catégories jeunes (jusqu'à U16), le dimanch",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7f0a80fa2e3de7049422.jpg",
       "audience": [],
       "tags": [],
@@ -36281,9 +36378,9 @@
         "Théâtre"
       ],
       "source": "Centre culturel de Rochefort",
+      "price_max": 18.0,
       "time_known": true,
-      "end_known": true,
-      "price_max": 18.0
+      "end_known": true
     },
     {
       "id": "fbx-1652688362827740",
@@ -36762,7 +36859,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e086b8f681c76497e9ed.webp",
       "page_url": "https://www.surmars.be/agenda/2027-01/musique/giedre",
       "url": "https://www.surmars.be/agenda/2027-01/musique/giedre",
-      "summary": "Tenues kitsch, humour audacieux et candeur feinte : à mi-chemin entre concert, stand-up et théâtre, ses spectacles font rire et touchent.",
+      "summary": "Tenues kitsch, humour audacieux et candeur feinte pour révéler les absurdités de la vie, à mi-chemin entre concert, stand-up et théâtre.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -37165,6 +37262,33 @@
       ],
       "tags": [],
       "source": "manuel"
+    },
+    {
+      "id": "web-fuse-bruxelles-fuse-presents-colin-benders-live-all-night-long-2027-01-23",
+      "title": "Fuse presents: Colin Benders (live all night long)",
+      "category": "party",
+      "venue": "Fuse (Room 01)",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2027-01-23T23:00:00",
+      "end": "2027-01-24T08:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-355a84be928a577b7ccf.jpg",
+      "page_url": "https://www.fuse.be/events/fuse-presents-colin-benders-live-all-night-long",
+      "url": "https://tickets.fuse.be/fc3d5aad3c1c4db98b0036de75e8da49",
+      "summary": "Le Fuse Brussels accueille Colin Benders en live toute la nuit, en Room 01, le samedi 23 janvier 2027. La soirée se déroule de 23h00 à 08h00.",
+      "price_from": null,
+      "free": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Fuse (Bruxelles)",
+      "end_known": true,
+      "time_known": true,
+      "tickets": "https://tickets.fuse.be/fc3d5aad3c1c4db98b0036de75e8da49"
     },
     {
       "id": "nuit2-ld-c5f0aa7ee0334f",
@@ -38329,7 +38453,7 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-ce-qui-nous-restera-d-auschwitz-2027-01-25",
       "title": "Ce qui nous restera d'Auschwitz",
-      "category": "culture",
+      "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
       "lat": 50.6450944,
@@ -38337,9 +38461,9 @@
       "start": "2027-01-25T18:00:00",
       "end": "2027-01-25T18:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8901d529907582873d93.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3251/ce-qui-nous-restera-drsquoauschwitz",
-      "url": "https://www.grignoux.be/fr/evenement/3251/ce-qui-nous-restera-drsquoauschwitz",
-      "summary": "Le cinéaste liégeois Jonas Luyckx se rend à Oswieçim (Auschwitz) pour rencontrer ses habitants et interroger la transmission de la mémoire de la Shoah. Le film suit Julie Benegmos, petite-fille juive de deux rescapés, en présence du réalisateur et de la protagoniste.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3251/ce-qui-nous-restera-drsquoauschwitz",
+      "url": "https://www.grignoux.be//fr/evenement/3251/ce-qui-nous-restera-drsquoauschwitz",
+      "summary": "Le cinéaste Jonas Luyckx se rend à Oswieçim (Auschwitz) rencontrer les habitants et interroge la transmission de la mémoire. Projection unique en présence du réalisateur et de Julie Benegmos, protagoniste du film.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -38648,7 +38772,7 @@
     {
       "id": "web-mars-mons-arts-de-la-sc-ne-la-br-che-2027-01-26",
       "title": "La Brèche",
-      "category": "family",
+      "category": "theatre",
       "venue": "Théâtre le Manège",
       "city": "Mons",
       "lat": 50.4578919,
@@ -38658,7 +38782,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1b56bc0e9f596c8fb63d.webp",
       "page_url": "https://www.surmars.be/agenda/2027-01/jeune-public/la-breche",
       "url": "https://www.surmars.be/agenda/2027-01/jeune-public/la-breche",
-      "summary": "Une petite fille marionnette refuse d'être rangée dans la boîte à la fin du spectacle, et refuse que l'histoire s'achève ainsi pour sa grand-mère.",
+      "summary": "Une petite fille marionnette refuse d'être rangée dans la boîte à la fin du spectacle, et refuse aussi que l'histoire de sa grand-mère s'achève ainsi.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -38746,9 +38870,9 @@
       "start": "2027-01-26T18:00:00",
       "end": "2027-01-26T18:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-84787c2abe92e9b6c021.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3246/cine-sme-le-joueur",
-      "url": "https://www.grignoux.be/fr/evenement/3246/cine-sme-le-joueur",
-      "summary": "Ivan Katz, metteur en scène et joueur pathologique, perd la subvention de sa pièce Platonov et joue en secret au poker pour la sauver. Projection avec sous-titres SME, accessible aux personnes sourdes et malentendantes.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3246/cine-sme-le-joueur",
+      "url": "https://www.grignoux.be//fr/evenement/3246/cine-sme-le-joueur",
+      "summary": "Ivan Katz, metteur en scène et joueur pathologique, perd la subvention de sa nouvelle pièce, Platonov de Tchekhov, au jeu. Pour la sauver, il entre la nuit dans des parties clandestines de poker tout en répétant le jour ; la projection est accessible aux personnes sourdes et malentendantes (sous-tit",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -38901,9 +39025,9 @@
       "start": "2027-01-26T20:00:00",
       "end": "2027-01-26T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-29db2c3a7582576401b3.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3250/dans-les-ruches",
-      "url": "https://www.grignoux.be/fr/evenement/3250/dans-les-ruches",
-      "summary": "Projection unique du documentaire « Dans les ruches », qui suit trois mères accompagnant leurs fils atteints de bipolarité ou de schizophrénie. La séance est suivie d'une rencontre en présence du co-réalisateur Christophe Hermans, de la protagoniste Sarah Crew et de Didier De Riemaecker, coordinateu",
+      "page_url": "https://www.grignoux.be//fr/evenement/3250/dans-les-ruches",
+      "url": "https://www.grignoux.be//fr/evenement/3250/dans-les-ruches",
+      "summary": "Projection unique du documentaire « Dans les ruches », qui suit trois mères accompagnant leurs fils atteints de bipolarité ou de schizophrénie. La séance est suivie d'une rencontre avec le co-réalisateur, des protagonistes et un coordinateur de Namenta.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -39325,9 +39449,9 @@
       "start": "2027-01-27T19:30:00",
       "end": "2027-01-27T19:30:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e8c8883913d241b75712.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3242/artificial",
-      "url": "https://www.grignoux.be/fr/evenement/3242/artificial",
-      "summary": "Drame biographique sur la crise de novembre 2023 chez OpenAI, avec Andrew Garfield dans le rôle de Sam Altman, licencié puis réintégré. Il explore les questions morales du développement de l'IA, avec une présentation préalable de deux professeurs de l'UNamur.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3242/artificial",
+      "url": "https://www.grignoux.be//fr/evenement/3242/artificial",
+      "summary": "Drame biographique sur le licenciement de Sam Altman, créateur d'OpenAI, en novembre 2023, et sur les dérives de l'IA qui ont mené à la crise actuelle. Présentation avant la séance par Anthony Simonofski et Benoît Vanderose, professeurs de l'UNamur.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -39719,9 +39843,9 @@
       "start": "2027-01-28T14:00:00",
       "end": "2027-01-28T14:00:00",
       "image": "https://www.grignoux.be//upload/grignoux/event/3270/la_troisieme_nuit_og.webp",
-      "page_url": "https://www.grignoux.be/fr/evenement/3270/cineseniors-la-troisieme-nuit",
-      "url": "https://www.grignoux.be/fr/evenement/3270/cineseniors-la-troisieme-nuit",
-      "summary": "Projection du film « La Troisième Nuit », sélectionné à Cannes Première : Daniel Auteuil y revient sur un épisode méconnu de la Shoah en France, récit de désobéissance civile. Séance CinéSeniors à Namur, sur inscription préalable.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3270/cineseniors-la-troisieme-nuit",
+      "url": "https://www.grignoux.be//fr/evenement/3270/cineseniors-la-troisieme-nuit",
+      "summary": "Projection du film « La Troisième Nuit », avec Daniel Auteuil, qui évoque un épisode méconnu de la Shoah en France et un récit de désobéissance civile. Séance CinéSeniors sélectionnée par le Conseil Consultatif Communal des Aîné.e.s de Namur.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -41696,7 +41820,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6ae92256ff61aff2a26e.jpg",
       "page_url": "https://houyet.be/event/souper-innerwheel/",
       "url": "https://houyet.be/event/souper-innerwheel/",
-      "summary": "Soirée repas à la salle l\\'Aurore à Mesnil-Saint-Blaise Réservation souhaitée: tresoriebeaurainginnerwheel@gmail.com \\n",
+      "summary": "Soirée repas organisée par Innerwheel à la salle l'Aurore, à Mesnil-Saint-Blaise (Houyet). La réservation est souhaitée auprès de la trésorerie par e-mail.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -42064,8 +42188,8 @@
         "Théâtre"
       ],
       "source": "Centre culturel de Rochefort",
-      "time_known": true,
       "price_max": 23.0,
+      "time_known": true,
       "end_known": true
     },
     {
@@ -43814,9 +43938,9 @@
       "start": "2027-02-02T20:00:00",
       "end": "2027-02-02T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-28e0473f7578ee41d079.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3243/un-detour-par-diane",
-      "url": "https://www.grignoux.be/fr/evenement/3243/un-detour-par-diane",
-      "summary": "Avant-première en présence de l'équipe du film « Un détour par Diane », troisième long métrage d'Ann Sirot et Raphaël Balboni. Le film suit Diane, qui veut venger sa mère victime d'un viol, dans une comédie douce-dingue sur la relation mère-fille et le consentement.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3243/un-detour-par-diane",
+      "url": "https://www.grignoux.be//fr/evenement/3243/un-detour-par-diane",
+      "summary": "Avant-première en présence de l'équipe du film : Diane veut venger sa mère, victime d'un viol, qui ne rêve que de devenir la femme qu'elle aurait dû être. Une comédie à l'humour doux-dingue qui aborde le consentement et le dialogue entre deux générations de femmes.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -44006,7 +44130,7 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-exploration-du-monde-albanie-2027-02-03",
       "title": "Exploration du monde : Albanie",
-      "category": "culture",
+      "category": "talks",
       "venue": "Liège",
       "city": "Liège",
       "lat": 50.6450944,
@@ -44014,9 +44138,9 @@
       "start": "2027-02-03T14:00:00",
       "end": "2027-02-03T14:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fce46465aa439559ee39.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3254/exploration-du-monde-albanie",
-      "url": "https://www.grignoux.be/fr/evenement/3254/exploration-du-monde-albanie",
-      "summary": "Le film « Albanie, le souffle des Balkans » de Patrick Bureau fait découvrir ce pays longtemps coupé du monde, des rives de l'Adriatique aux montagnes du Nord. Entre Grèce et Monténégro, l'Albanie est devenue en une dizaine d'années l'eldorado des Balkans.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3254/exploration-du-monde-albanie",
+      "url": "https://www.grignoux.be//fr/evenement/3254/exploration-du-monde-albanie",
+      "summary": "Un film de Patrick Bureau qui dévoile l'Albanie, pays longtemps fermé par la dictature communiste, des rives de l'Adriatique aux montagnes du Nord. Il présente ce paradis secret coincé entre la Grèce et le Monténégro, devenu en une dizaine d'années l'eldorado des Balkans.",
       "price_from": 12.0,
       "free": false,
       "audience": [],
@@ -44206,9 +44330,9 @@
       "start": "2027-02-03T20:00:00",
       "end": "2027-02-03T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-49a1b03e46fabd6f3346.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3249/pirate-movie-club-la-revanche-dune-blonde-vf",
-      "url": "https://www.grignoux.be/fr/evenement/3249/pirate-movie-club-la-revanche-dune-blonde-vf",
-      "summary": "Le Pirate Movie Club projette « La Revanche d'une blonde » en version française, présenté par Caroline Poisson. Le public est invité à commenter, applaudir les répliques cultes et réagir pendant la séance, avec un bar proposant boissons et snacks dès 19h.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3249/pirate-movie-club-la-revanche-dune-blonde-vf",
+      "url": "https://www.grignoux.be//fr/evenement/3249/pirate-movie-club-la-revanche-dune-blonde-vf",
+      "summary": "Projection de « La Revanche d'une blonde » en version française, dans le cadre du Pirate Movie Club, ciné-club où le public est invité à commenter et réagir pendant la séance. Accueil dès 19h avec boissons, chips et gourmandises, puis projection à 20h présentée par Caroline Poisson.",
       "price_from": 7.0,
       "free": false,
       "audience": [],
@@ -44228,9 +44352,9 @@
       "start": "2027-02-03T20:00:00",
       "end": "2027-02-03T20:00:00",
       "image": "https://www.grignoux.be//upload/grignoux/films/3377/talking_to_men_who_have_sex_affiche.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3253/talking-to-men-who-have-sex",
-      "url": "https://www.grignoux.be/fr/evenement/3253/talking-to-men-who-have-sex",
-      "summary": "Projection spéciale du premier long métrage de Marie Mc Court, qui recueille les récits d'hommes de sa génération sur le sexe et le consentement, puis les confronte à une situation de violence sexuelle. Une rencontre avec la réalisatrice suit la séance.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3253/talking-to-men-who-have-sex",
+      "url": "https://www.grignoux.be//fr/evenement/3253/talking-to-men-who-have-sex",
+      "summary": "Séance spéciale du film de Marie Mc Court, qui interroge des hommes de sa génération sur la sexualité, le consentement et les violences qui peuvent s'y immiscer. La projection est suivie d'une rencontre avec la réalisatrice.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -44935,9 +45059,9 @@
       "start": "2027-02-04T20:00:00",
       "end": "2027-02-04T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-aee47a15d98bbf2beb56.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3267/jam-session",
-      "url": "https://www.grignoux.be/fr/evenement/3267/jam-session",
-      "summary": "Une jam session ouverte à tous, musiciens et mélomanes. Les musiciens peuvent venir jouer et le public peut simplement écouter. L'entrée est gratuite.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3267/jam-session",
+      "url": "https://www.grignoux.be//fr/evenement/3267/jam-session",
+      "summary": "Une jam session ouverte à tous, musiciens et mélomanes. Chacun peut venir jouer ou simplement écouter les autres musiciens.",
       "price_from": null,
       "free": true,
       "audience": [],
@@ -44956,9 +45080,9 @@
       "start": "2027-02-04T20:00:00",
       "end": "2027-02-04T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c6bbde59ac8e8d79c57f.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3252/fracture",
-      "url": "https://www.grignoux.be/fr/evenement/3252/fracture",
-      "summary": "Avant-première du film « Fracture » de Keren Kraizer, journal visuel où la cinéaste revient en Israël et interroge son identité face aux tensions politiques. Séance précédée d'une introduction de Jeremy Hamers et Joël Curtz, dans le cadre du cycle « Territoires secrets ».",
+      "page_url": "https://www.grignoux.be//fr/evenement/3252/fracture",
+      "url": "https://www.grignoux.be//fr/evenement/3252/fracture",
+      "summary": "Documentaire de Keren Kraizer, journal intime sur son retour en Israël : manifestations, familles palestiniennes, questionnements identitaires. Avant-première introduite par Jeremy Hamers et la productrice Stefanie Bodien, dans le cycle « Territoires secrets ».",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -45783,8 +45907,8 @@
       "page_url": "https://atrium57.be/agenda/passerelles-jazz-3-ninasimone/",
       "url": "https://atrium57.be/agenda/passerelles-jazz-3-ninasimone/",
       "summary": "Découvrez le biopic consacré à la chanteuse Nina Simone. Vendredi 5 février à 19h30 ATRIUM57 CAFÉ – Rue du moulin 57 à Gembloux Durant la saison 2026-2027, l’ATRIUM57 et le Jazz9 de Mazy feront équipe dans la projet PASSERELLES JAZZ ! La proposition: vous faire découvrir, au fil de 5 rendez-vous, le",
-      "price_from": null,
-      "free": null,
+      "price_from": 5.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Évènements Associatifs"
@@ -45792,7 +45916,8 @@
       "source": "Atrium57 (Gembloux)",
       "time_known": true,
       "end_known": true,
-      "address": "Rue du Moulin 57, 5030 GEMBLOUX"
+      "address": "Rue du Moulin 57, 5030 GEMBLOUX",
+      "price_max": 5.0
     },
     {
       "id": "fbx-801470409368305",
@@ -46487,7 +46612,7 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-exploration-du-monde-albanie-2027-02-06",
       "title": "Exploration du monde : Albanie",
-      "category": "culture",
+      "category": "talks",
       "venue": "Liège",
       "city": "Liège",
       "lat": 50.6450944,
@@ -46495,9 +46620,9 @@
       "start": "2027-02-06T14:00:00",
       "end": "2027-02-06T14:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8b6dcee1cb119c36b021.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3260/exploration-du-monde-albanie",
-      "url": "https://www.grignoux.be/fr/evenement/3260/exploration-du-monde-albanie",
-      "summary": "Le film de Patrick Bureau présente l'Albanie, longtemps fermée par la dictature communiste, qui s'ouvre aujourd'hui aux voyageurs. Du littoral de l'Adriatique aux montagnes du Nord, il dévoile ce pays coincé entre la Grèce et le Monténégro.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3260/exploration-du-monde-albanie",
+      "url": "https://www.grignoux.be//fr/evenement/3260/exploration-du-monde-albanie",
+      "summary": "Documentaire de Patrick Bureau sur l'Albanie, longtemps coupée du monde sous une dictature communiste, qui s'ouvre aux voyageurs. Le film dévoile des rives de l'Adriatique aux montagnes du Nord, entre la Grèce et le Monténégro.",
       "price_from": 12.0,
       "free": false,
       "audience": [],
@@ -47951,9 +48076,9 @@
       "start": "2027-02-08T20:00:00",
       "end": "2027-02-08T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-edcd099571d7222e1299.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3262/les-amants-du-pont-neuf",
-      "url": "https://www.grignoux.be/fr/evenement/3262/les-amants-du-pont-neuf",
-      "summary": "Projection du film « Les Amants du Pont-Neuf » dans une copie restaurée 4K, suivie d'une présentation par Dick Tomasovic, professeur en études cinématographiques à l'ULiège. Le film suit l'errance de Michèle, jeune peintre qui perd la vue, et d'Alex, sans-abri, sur le Pont-Neuf à Paris.",
+      "page_url": "https://www.grignoux.be//fr/evenement/3262/les-amants-du-pont-neuf",
+      "url": "https://www.grignoux.be//fr/evenement/3262/les-amants-du-pont-neuf",
+      "summary": "Projection du film « Les Amants du Pont-Neuf » dans une copie restaurée 4K, présentée par Dick Tomasovic, professeur en études cinématographiques à l'ULiège. Le film suit l'errance de Michèle, jeune peintre qui perd la vue, et d'Alex, sans-abri, sur le Pont-Neuf à Paris.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -48124,7 +48249,7 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-le-prix-du-gaz-fossile-2027-02-09",
       "title": "Le Prix du gaz fossile",
-      "category": "culture",
+      "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
       "lat": 50.6450944,
@@ -48132,9 +48257,9 @@
       "start": "2027-02-09T20:00:00",
       "end": "2027-02-09T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5ba759307f5713a647f1.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3268/le-prix-du-gaz-fossile",
-      "url": "https://www.grignoux.be/fr/evenement/3268/le-prix-du-gaz-fossile",
-      "summary": "Projection unique d'un documentaire sur la précarité énergétique en Belgique et la dépendance au gaz fossile, à travers les témoignages de personnes concernées. Elle est suivie d'une rencontre avec Christine Mahy (RWLP) et Elodie Belleflamme (Greenpeace Belgique).",
+      "page_url": "https://www.grignoux.be//fr/evenement/3268/le-prix-du-gaz-fossile",
+      "url": "https://www.grignoux.be//fr/evenement/3268/le-prix-du-gaz-fossile",
+      "summary": "Projection unique du documentaire « Le Prix du gaz fossile » sur la précarité énergétique en Belgique et la dépendance au gaz, à travers des témoignages recueillis partout dans le pays. Elle est suivie d'une rencontre avec Christine Mahy (RWLP) et Elodie Belleflamme (Greenpeace Belgique).",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -50229,31 +50354,6 @@
       "end_known": true
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-pollution-2027-02-13-c421ad79",
-      "title": "Ateliers du Savoir : POLLUTION",
-      "category": "workshop",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-02-13T10:00:00",
-      "end": "2027-02-13T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c69f3f29c452c3b99521.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/pollution/",
-      "url": "https://www.centreculturelfloreffe.be/event/pollution/",
-      "summary": "Observons à la loupe ce qui se trouve dans notre eau. À la recherche de polluants invisibles... Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point de vue. Les Ateliers du Savoir est un espace ouvert à la réflexion, à l\\'échange et au partage des idé",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
-    },
-    {
       "id": "tm-Z698xZG2Z1k40vE7z",
       "title": "K3 Superhelden Show",
       "category": "concert",
@@ -51049,7 +51149,7 @@
       "price_from": null,
       "url": "https://www.stadsfeestzaal-aarschot.be/agenda#event-2027-02-14-binnenrommelmarkt",
       "page_url": "https://www.stadsfeestzaal-aarschot.be/agenda#event-2027-02-14-binnenrommelmarkt",
-      "summary": "Overdekte rommelmarkt met een breed aanbod aan tweedehandsspullen, en een bar met eten en drank.",
+      "summary": "Overdekte rommelmarkt in de Stadsfeestzaal Aarschot met een breed aanbod aan tweedehandsspullen. Er is een bar met eten en drank.",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7f0a80fa2e3de7049422.jpg",
       "audience": [],
       "tags": [],
@@ -51068,7 +51168,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-491073284b0e5c1a8f9a.jpg",
       "page_url": "https://houyet.be/event/trail-la-houroise5/",
       "url": "https://houyet.be/event/trail-la-houroise5/",
-      "summary": "𝐋𝐚 𝐉𝐞𝐮𝐧𝐞𝐬𝐬𝐞 𝐝𝐞 𝐇𝐨𝐮𝐫 vous invite à prendre part à la 5𝐞̀𝐦𝐞 𝐞́𝐝𝐢𝐭𝐢𝐨𝐧 du Trail « 𝑳𝑨 𝑯𝑶𝑼𝑹𝑶𝑰𝑺𝑬 » Cette année encore, 𝟰 𝗱𝗶𝘀𝘁𝗮𝗻𝗰𝗲𝘀 seront au programme",
+      "summary": "La Jeunesse de Houyet organise la 5e édition du Trail « La Houroise » à Houyet, avec quatre distances au programme. L'événement a lieu le dimanche 14 février 2027, de 9 h à 17 h.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -52176,31 +52276,6 @@
         "Centre culturel Haute Sambre"
       ],
       "source": "Centre culturel Haute Sambre (Thuin)"
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-sc-nes-ouvertes-vous-le-stud-2027-02-17-f0017322",
-      "title": "SCÈNES OUVERTES – À vous le Studio !",
-      "category": "theatre",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-02-17T19:00:00",
-      "end": "2027-02-17T21:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f349e09417cc4b6e3106.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/scenes-ouvertes-2027/",
-      "url": "https://www.centreculturelfloreffe.be/event/scenes-ouvertes-2027/",
-      "summary": "Musicien·ne, humoriste, comédien·ne, slameur·euse, conteur·euse… quel que soit votre univers, cette scène est la vôtre. Venez tester de nouvelles créations, répéter dans des conditions semi-professionnelles, partager votre passion ou simplement vivre l\\'expérience de la scène devant un public bienve",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Spectacle"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
     },
     {
       "id": "fb-2429612544546916",
@@ -53499,9 +53574,9 @@
         "Musique"
       ],
       "source": "Centre culturel de Rochefort",
+      "price_max": 23.0,
       "time_known": true,
-      "end_known": true,
-      "price_max": 23.0
+      "end_known": true
     },
     {
       "id": "wp-centre-culturel-de-soignies-jean-fran-ois-zygel-2027-02-19-912e7a82",
@@ -56577,31 +56652,6 @@
       "source": "Centre culturel d'Ans"
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-documentaire-le-cin-ma-peut--2027-02-26-9745262e",
-      "title": "DOCUMENTAIRE : Le Cinéma peut-il encore Sauver le Monde ?",
-      "category": "culture",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-02-26T20:00:00",
-      "end": "2027-02-26T21:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-976d1d8d07c9fcbc5040.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/cinema-sauver-le-monde/",
-      "url": "https://www.centreculturelfloreffe.be/event/cinema-sauver-le-monde/",
-      "summary": "DOCUMENTAIRE : Le Cinéma peut-il encore Sauver le Monde ? Documentaire suivi d’une rencontre avec les auteurs Serge Nagels et Philippe Reynaert Le 26 février 1969 sortait sur les écrans un film de Costa Gravas qui allait bouleverser les rapports du cinéma et de la politique ! L’immense succès de “Z”",
-      "price_from": 5.0,
-      "free": false,
-      "audience": [],
-      "tags": [
-        "Cinéma"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "price_max": 5.0,
-      "time_known": true,
-      "end_known": true
-    },
-    {
       "id": "tm-Z698xZG2Z1krpjsq8",
       "title": "The BLUESBONES (B)",
       "category": "concert",
@@ -57192,8 +57242,8 @@
         "Théâtre"
       ],
       "source": "Centre culturel de Rochefort",
-      "time_known": true,
       "price_max": 14.0,
+      "time_known": true,
       "end_known": true
     },
     {
@@ -58289,9 +58339,7 @@
       "summary": "Pony Pony Run Run, groupe pop français des années 2010 (tube « Hey You »), revient après dix ans d'absence avec de nouveaux titres, ses hits et un show au final explosif. Concert le 4 mars 2027 au Reflektor, dans le cadre d'une tournée.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/351bd441de3b42be96c54a25410a21a6/"
@@ -58934,30 +58982,6 @@
         "Centre culturel Haute Sambre"
       ],
       "source": "Centre culturel Haute Sambre (Thuin)"
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-qu-importe-le-flocon-canaill-2027-03-05-ea8e5a43",
-      "title": "“Qu’importe le flocon !” – Canaillous Floreffois",
-      "category": "theatre",
-      "venue": "Salle Communale de Floreffe",
-      "city": "Floreffe",
-      "lat": 50.4335699,
-      "lon": 4.7612044,
-      "start": "2027-03-05T20:00:00",
-      "end": "2027-03-07T23:59:59",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e2920ae6039568067eb3.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/canaillous-floreffois-2027/",
-      "url": "https://www.centreculturelfloreffe.be/event/canaillous-floreffois-2027/",
-      "summary": "La troupe des Canaillous Floreffois Théâtre Amateur – Comédie en 2 actes d’Anny Lescalier Mise en scène et adaptée par Luc Vandevorst et Natacha Glibert 5-6-7 MARS 20h (vendredi et samedi) – 15h (dimanche) Suite à une tempête de neige inattendue, les routes sont bloquées et des automobilistes en dét",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Spectacle"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "address": "Rue Joseph Piret 12, 5150 Floreffe",
-      "time_known": true
     },
     {
       "id": "web-op-ra-royal-de-wallonie-hubi-ka-le-baiser-2027-03-05",
@@ -61422,31 +61446,6 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-d-mocrati-2027-03-13-e2af2ac5",
-      "title": "Ateliers du Savoir : DÉMOCRATIE",
-      "category": "workshop",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-03-13T10:00:00",
-      "end": "2027-03-13T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c69f3f29c452c3b99521.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/democratie-3/",
-      "url": "https://www.centreculturelfloreffe.be/event/democratie-3/",
-      "summary": "Analysons ensemble ce qui cache dans le discours et comment il met en faille la démocratie. Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point de vue. Les Ateliers du Savoir est un espace ouvert à la réflexion, à l\\'échange et au partage des idées. ",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
-    },
-    {
       "id": "fb-1494656599096089",
       "title": "BelHabitat - Charleroi 2027",
       "category": "fair",
@@ -62359,9 +62358,9 @@
         "Jeune-public"
       ],
       "source": "Centre culturel de Rochefort",
+      "price_max": 40.0,
       "time_known": true,
-      "end_known": true,
-      "price_max": 40.0
+      "end_known": true
     },
     {
       "id": "fbx-920644587576238",
@@ -62791,31 +62790,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-la-courbe-du-u-2027-03-15-cca58509",
-      "title": "LA COURBE DU U",
-      "category": "theatre",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-03-15T20:00:00",
-      "end": "2027-03-15T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ccb0cfabecdd37791703.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/courbe-du-u/",
-      "url": "https://www.centreculturelfloreffe.be/event/courbe-du-u/",
-      "summary": "Au cours du mariage de son fils, Martine est amenée à se livrer sans pudeur, avec humour et tendresse. Le public est alors plongé au cœur de ses réflexions de quinqua célibataire, de ses peurs, ses joies, ses déboires. La courbe du U jette un regard sans complaisance sur ce que vivent les femmes à p",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Spectacle"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
     },
     {
       "id": "tm-Z698xZG2Z16eek0VkZ",
@@ -63383,7 +63357,7 @@
       "lat": 50.1600843,
       "lon": 5.2238843,
       "start": "2027-03-17T20:00:00",
-      "end": "2027-03-17T23:30:00",
+      "end": "2027-03-17T21:30:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c29b0ee2875682fc51fe.png",
       "page_url": "https://www.ccrochefort.be/calendrier/bugul-noz/",
       "url": "https://www.ccrochefort.be/bugul-noz/",
@@ -63395,9 +63369,9 @@
         "Musique"
       ],
       "source": "Centre culturel de Rochefort",
+      "price_max": 18.0,
       "time_known": true,
-      "end_known": true,
-      "price_max": 18.0
+      "end_known": true
     },
     {
       "id": "tm-Z698xZG2Z1kfVONQ9",
@@ -65027,9 +65001,7 @@
       "summary": "Concert du groupe post-punk The Chameleons au Reflektor, le 21 mars 2027, avec leurs guitares éthérées et des titres issus de leurs albums cultes des années 80. Réputés pour leurs performances live intenses et chargées d'émotion, ils sont revenus en 2021 autour de Mark Burgess et Reg Smithies.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/3c859bbfa60b40a69566b9a4144a45f8"
@@ -66100,8 +66072,8 @@
         "Musique"
       ],
       "source": "Centre culturel de Rochefort",
-      "time_known": true,
       "price_max": 23.0,
+      "time_known": true,
       "end_known": true
     },
     {
@@ -66404,31 +66376,6 @@
       "tags": [],
       "source": "Le Forum (Liège)",
       "time_known": true
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-la-rivi-re-2027-03-26-5ab0da7a",
-      "title": "LA RIVIÈRE",
-      "category": "concert",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-03-26T20:00:00",
-      "end": "2027-03-26T21:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c5578b391e73c19ff750.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/la-riviere-2/",
-      "url": "https://www.centreculturelfloreffe.be/event/la-riviere-2/",
-      "summary": "LA RIVIÈRE Concert (piano, cordes, voix) – Chansons Folk Pop World Bini et Flow mélangent leurs deux univers dans un duo enchanteur ! “La rivière” c’est le duo de deux chanteuses belges, Bini et Flow, qui ont mélangé leurs deux univers. Celui de Bini fait de vie quotidienne, d’amour, d’espoir et de",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Concert"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
     },
     {
       "id": "tm-Z698xZG2Z1kGxvI_o",
@@ -66819,7 +66766,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d4fe29e5ba4f774433e1.jpg",
       "page_url": "https://houyet.be/event/marche-adeps-a-finnevaux/",
       "url": "https://houyet.be/event/marche-adeps-a-finnevaux/",
-      "summary": "Marche Adeps à Hulsonniaux organisé par InnerWheel 5-10-15-20 km https://marches.sport-adeps.be/marche/hulsonniaux-marche-dimanche-28-mars-2027 \\n",
+      "summary": "Marche Adeps organisée par InnerWheel à Hulsonniaux (commune de Houyet), le dimanche 28 mars 2027. Des parcours de 5, 10, 15 et 20 km sont proposés.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -67678,8 +67625,8 @@
         "Musique"
       ],
       "source": "Centre culturel de Rochefort",
-      "time_known": true,
-      "price_max": 8.0
+      "price_max": 8.0,
+      "time_known": true
     },
     {
       "id": "wp-centre-culturel-de-soignies-alice-on-the-roof-2027-04-02-520805d6",
@@ -67812,31 +67759,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-what-the-fun-2027-04-02-60fd7259",
-      "title": "WHAT THE FUN !",
-      "category": "theatre",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-04-02T20:30:00",
-      "end": "2027-04-02T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-64737db243572eeba5f3.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/what-the-fun-2026-2/",
-      "url": "https://www.centreculturelfloreffe.be/event/what-the-fun-2026-2/",
-      "summary": "WHAT THE FUN ! Stand-up, seul en scène, humour La référence belge du Stand Up Comedy à l’américaine débarque à Floreffe. Découvrez un cocktail de jeunes talents servis sur un plateau d’humour ! Le Stand Up, c’est un show humoristique sans décor et sans quatrième mur, où le comédien se retrouve seul",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Spectacle"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
     },
     {
       "id": "fb-1911510007159227",
@@ -69305,31 +69227,6 @@
       "tags": [],
       "source": "manuel",
       "time_known": true
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-science-e-2027-04-10-1c875489",
-      "title": "Ateliers du Savoir : SCIENCE ET POLITIQUE",
-      "category": "workshop",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-04-10T10:00:00",
-      "end": "2027-04-10T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c69f3f29c452c3b99521.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/science-et-politique/",
-      "url": "https://www.centreculturelfloreffe.be/event/science-et-politique/",
-      "summary": "Pour apprendre et mieux comprendre “SCIENCE ET POLITIQUE : quels liens ?” Avec Louis Droussin, doctorant en sciences politiques – UNamur Quels sont les liens entre la science et la politique ? Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point de vu",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
     },
     {
       "id": "wp-centre-culturel-stavelot-trois-ponts-weekend-d-criture-r-2027-04-10-c062a5b4",
@@ -70986,8 +70883,8 @@
       "page_url": "https://atrium57.be/agenda/passerelles-jazz-4/",
       "url": "https://atrium57.be/agenda/passerelles-jazz-4/",
       "summary": "ATELIER D’ÉCRITURE À L’ACADÉMIE VICTOR DE BECKER Samedi 17 avril à 10h30 ACADÉMIE VICTOR DE BECKER – Rue Gustave Docq 32 à Gembloux Durant la saison 2026-2027, l’ATRIUM57 et le Jazz9 de Mazy feront équipe dans la projet PASSERELLES JAZZ ! La proposition: vous faire découvrir, au fil de 5 rendez-vous",
-      "price_from": null,
-      "free": null,
+      "price_from": 5.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Évènements Associatifs"
@@ -70995,7 +70892,8 @@
       "source": "Atrium57 (Gembloux)",
       "time_known": true,
       "end_known": true,
-      "address": "Rue Gustave Docq 32, 5030 Gembloux"
+      "address": "Rue Gustave Docq 32, 5030 Gembloux",
+      "price_max": 5.0
     },
     {
       "id": "tm-LvZ18QiCCVNSexIBLxIuC",
@@ -73635,7 +73533,9 @@
       "summary": "Le trio américain The Wildwoods, originaire de Lincoln (Nebraska), joue du folk et de l'americana à sensibilité indie, dans l'esprit de Nickel Creek et Gillian Welch, autour de son album Dear Meadowlark (2025). Le concert a lieu au Regina Club.",
       "price_from": null,
       "free": null,
-      "audience": [],
+      "audience": [
+        "young"
+      ],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/63cfcc413b7d40b2b48494d4ee5ee22b/"
@@ -74024,7 +73924,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d4fe29e5ba4f774433e1.jpg",
       "page_url": "https://houyet.be/event/marche-adeps-de-ciergnon/",
       "url": "https://houyet.be/event/marche-adeps-de-ciergnon/",
-      "summary": "Marche Adeps organisée par les Marmozets de la Lesse https://marches.sport-adeps.be/marche/ciergnon-marche-dimanche-09-mai-2027 \\n",
+      "summary": "Marche Adeps organisée par les Marmozets de la Lesse à Ciergnon (commune de Houyet), le dimanche 9 mai 2027. Il s'agit d'une randonnée pédestre classée dans la catégorie Sports & randonnées.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -74649,31 +74549,6 @@
       "source": "Ticketmaster",
       "tickets": "https://www.ticketmaster.be/event/2027-totalenergies-6h-of-spa-%7C-saturday-tickets/1530222412",
       "address": "Route du Circuit, 55, 4970 Francorchamps"
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-justice-f-2027-05-15-b316b8f0",
-      "title": "Ateliers du Savoir : JUSTICE FISCALE",
-      "category": "workshop",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-05-15T10:00:00",
-      "end": "2027-05-15T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c69f3f29c452c3b99521.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/justice-fiscale-2/",
-      "url": "https://www.centreculturelfloreffe.be/event/justice-fiscale-2/",
-      "summary": "Pour apprendre et mieux comprendre “JUSTICE FISCALE : rêve ou réalité” Avec l’asbl FINANCITÉ Qu’en est-il de la justice fiscale ? Dans la pratique, est-elle réaliste ou fantasmée ? Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point de vue. Les Ateli",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
     },
     {
       "id": "fbx-949501788177720",
@@ -76949,31 +76824,6 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-pauvret-2027-06-12-e5bfd565",
-      "title": "Ateliers du Savoir : PAUVRETÉ",
-      "category": "workshop",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-06-12T10:00:00",
-      "end": "2027-06-12T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c69f3f29c452c3b99521.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/pauvrete/",
-      "url": "https://www.centreculturelfloreffe.be/event/pauvrete/",
-      "summary": "Pour apprendre et mieux comprendre “La lutte des PAUVRES pour leurs droits” Avec Luc LEFEBVRE et des militants de Lutte-Solidarité-Travail Comment s’organise la lutte des pauvres pour leurs droits ? Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
-    },
-    {
       "id": "wp-centre-culturel-stavelot-trois-ponts-atelier-astronomiqu-2027-06-12-117581d5",
       "title": "Atelier astronomique",
       "category": "workshop",
@@ -77287,32 +77137,6 @@
       "price_max": 22.0,
       "price_presale": 18.0,
       "price_door": 22.0
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-f-te-de-la-musique-floreffe-2027-06-19-ad9f70fd",
-      "title": "Fête de la Musique à FLOREFFE !",
-      "category": "concert",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-06-19T17:00:00",
-      "end": "2027-06-19T23:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-16b2b67fcfe07a764727.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/fete-de-la-musique-2027/",
-      "url": "https://www.centreculturelfloreffe.be/event/fete-de-la-musique-2027/",
-      "summary": "Fête musicale en plein cœur de Floreffe ! Festival de Concerts Pour la 5ième année consécutive, la Fête de la Musique revient à Floreffe le samedi 19 juin prochain avec une programmation pêchue et une forte empreinte locale ! Rendez-vous sur le site du STUDIO, au pied de la magnifique Abbaye quasi-m",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Concert",
-        "Festivités"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
     },
     {
       "id": "web-le-forum-li-ge-match-de-gala-du-festival-improli-geois-2027-06-19",
@@ -77956,32 +77780,6 @@
       "address": "Route du Circuit, 55, 4970 Francorchamps"
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-c-est-la-f-te-au-parc-de-fra-2027-08-27-c4401197",
-      "title": "C’est la FÊTE au PARC de Franière",
-      "category": "party",
-      "venue": "Centre Culturel de Floreffe",
-      "city": "Franière",
-      "lat": 50.4351988,
-      "lon": 4.733207,
-      "start": "2027-08-27T17:30:00",
-      "end": "2027-08-27T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1ef63f2019dbffa31ce8.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/fete-au-parc-2026-2/",
-      "url": "https://www.centreculturelfloreffe.be/event/fete-au-parc-2026-2/",
-      "summary": "Pour clôturer la saison et nos stages d’été, on vous invite en fin de journée à profiter de l’ambiance chill du parc. C’est gratuit, c’est sans réservation, ceux qui sont venus l’an dernier vous le recommanderont chaudement, on vous attend à partir de 17h30. Il y aura à boire, à manger, bref tout ce",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Festivités",
-        "Spectacle"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Chemin privé 1, 5150 Franière"
-    },
-    {
       "id": "fbx-2293087061466988",
       "title": "De Grote Braderie 2027",
       "category": "fair",
@@ -78209,9 +78007,7 @@
       "summary": "Concert du groupe de rock britannique The Mission, formé en 1985 et auteur de titres comme « Wasteland » et « Tower of Strength ». Reformé en 2011, le groupe a vendu plus de cinq millions d’albums dans le monde.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)"
     },
