@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-20T10:41:16",
+  "genere": "2026-12-20T16:04:53",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -8,8 +8,6 @@
       "ia_a_trouve": 32,
       "gardes": 32,
       "ecartes": 0,
-      "morceaux": 3,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -33,16 +31,18 @@
     {
       "source": "VisitHuy",
       "ok": true,
-      "page_caracteres": 5923,
+      "page_caracteres": 5963,
       "ia_a_trouve": 9,
       "gardes": 8,
       "ecartes": 1,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 55503,
+      "page_caracteres": 52291,
       "ia_a_trouve": 30,
       "gardes": 30,
       "ecartes": 0,
@@ -53,7 +53,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 43278,
+      "page_caracteres": 43276,
       "ia_a_trouve": 127,
       "gardes": 127,
       "ecartes": 0,
@@ -62,10 +62,12 @@
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7502,
+      "page_caracteres": 7420,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -89,10 +91,10 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 12874,
-      "ia_a_trouve": 2,
-      "gardes": 0,
-      "ecartes": 2,
+      "page_caracteres": 13208,
+      "ia_a_trouve": 5,
+      "gardes": 1,
+      "ecartes": 4,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -158,8 +160,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -223,8 +223,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -249,10 +247,14 @@
       "source": "The Music Village (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-18",
-      "ia_a_trouve": 61,
-      "gardes": 59,
-      "ecartes": 2
+      "lu_aujourd_hui": true,
+      "page_caracteres": 24493,
+      "morceaux": 1,
+      "reponses_coupees": 1,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 36,
+      "gardes": 36,
+      "ecartes": 0
     },
     {
       "source": "Kavka (Anvers)",
@@ -276,11 +278,7 @@
       "source": "Amai Comedy Club (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 6959,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-20",
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0
@@ -316,11 +314,7 @@
       "source": "Chez Guillaume (Namur)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 3162,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-20",
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0
@@ -329,7 +323,7 @@
       "source": "VK Vaartkapoen (Molenbeek)",
       "ok": false,
       "agenda_ia": true,
-      "erreur": "pas encore lu",
+      "erreur": "curl 28 pour https://www.vaartkapoen.be/en/VKconcerts",
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0
@@ -339,8 +333,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 4,
-      "secondes": 28,
+      "appels_ia_du_jour": 5,
+      "secondes": 65,
       "sans_cle": false
     },
     {
@@ -443,9 +437,10 @@
     },
     {
       "source": "Visit Saint-Hubert",
-      "ok": false,
-      "erreur": "curl 28 pour https://visitsainthubert.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-20",
-      "gardes_du_passage_precedent": 0
+      "ok": true,
+      "recus": 0,
+      "gardes": 0,
+      "mal_formes": 0
     },
     {
       "source": "Bar Fino (La Panne)",
@@ -667,8 +662,8 @@
     {
       "source": "Flordi",
       "ok": true,
-      "recus": 28,
-      "gardes": 26,
+      "recus": 29,
+      "gardes": 27,
       "mal_formes": 0
     },
     {
@@ -681,8 +676,8 @@
     {
       "source": "Propositions de l'app",
       "ok": true,
-      "en_ligne": 1,
-      "publies": 1
+      "en_ligne": 0,
+      "publies": 0
     },
     {
       "source": "Facebook (service tiers)",
@@ -710,7 +705,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 6,
+      "pages_lues": 2,
       "pages_lues_par_ia": 25
     },
     {
@@ -721,23 +716,23 @@
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 29
+      "appliquees": 30
     },
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Hasselt, Huy, Arlon, Tournai, Anvers, Gand, Louvain"
+      "erreur": "villes gardées du passage précédent : Liège, Charleroi, Louvain-la-Neuve, Arlon, Anvers, Louvain, Bruges, Hasselt, Mons"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 1,
+      "jamais_cherches": 21,
       "a_rechercher": 0,
-      "cherches": 1,
-      "trouvees": 0,
-      "appels_gratuits": 1,
+      "cherches": 21,
+      "trouvees": 6,
+      "appels_gratuits": 40,
       "restent": 0
     },
     {
@@ -747,8 +742,8 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 4300,
-      "notes_publiees": 9431,
-      "retires": 606,
+      "notes_publiees": 11999,
+      "retires": 607,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -766,38 +761,35 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 827
+      "a_lire": 1623
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 945,
-      "en_attente_de_note": 2854
+      "publies": 2,
+      "en_attente_de_note": 2853
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 1,
-      "cartes": 2483,
-      "reservations": 257
+      "sites_lus": 18,
+      "cartes": 3434,
+      "reservations": 370
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 40
+      "fusionnes": 42
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 13827,
-      "nouvelles": 24,
-      "changent_de_lieu": 2,
-      "exemples_changent_de_lieu": [
-        "chez-riz-namur",
-        "felicita-namur"
-      ],
+      "gardees": 13830,
+      "nouvelles": 21,
+      "changent_de_lieu": 0,
+      "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
     },
     {
@@ -813,21 +805,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 10403,
-      "fichiers_ecrits": 20,
+      "references": 10406,
+      "fichiers_ecrits": 22,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 3001,
-      "total": 3544,
+      "avec_photo": 2977,
+      "total": 3522,
       "copiees_dans_posters": 0,
       "grandes_versions": 58,
-      "photos_du_lieu": 196,
+      "photos_du_lieu": 197,
       "copies_effacees": 0,
-      "pages_relues": 0,
-      "secondes": 234
+      "pages_relues": 2,
+      "secondes": 137
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -838,20 +830,20 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1259,
+      "proposables": 1260,
       "proposables_avec_photo": 940,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 2042691
     }
   ],
-  "avec_image": 3002,
-  "total": 3545,
+  "avec_image": 2977,
+  "total": 3522,
   "photos": {
-    "sans_photo": 543,
+    "sans_photo": 545,
     "raisons": {
       "trop petite (334×272)": 1,
-      "aucune image": 293,
+      "aucune image": 294,
       "jamais vérifiable": 129,
       "trop petite (320×240)": 1,
       "pas une image JPEG, PNG ou WebP": 11,
@@ -860,7 +852,7 @@
       "image trop lourde": 6,
       "adresse Facebook qui expire": 8,
       "trop petite (414×414)": 1,
-      "trop petite (172×80)": 3,
+      "trop petite (172×80)": 4,
       "trop petite (300×147)": 7,
       "trop petite (358×200)": 5,
       "trop petite (200×200)": 1,
@@ -1138,14 +1130,6 @@
         "ville": "Rumst",
         "source": "manuel",
         "raison": "jamais vérifiable"
-      },
-      {
-        "id": "web-visithuy-les-brunchs-de-joe-s-cookers-2026-12-20",
-        "titre": "Les brunchs de Joe's Cookers",
-        "lieu": "Huy",
-        "ville": "Huy",
-        "source": "VisitHuy",
-        "raison": "aucune image"
       },
       {
         "id": "web-visithuy-il-cello-en-concert-2026-12-20",
@@ -1446,7 +1430,7 @@
       {
         "id": "web-visithuy-tr-sor-de-la-coll-giale-2026-12-22",
         "titre": "Trésor de la Collégiale",
-        "lieu": "Collégiale Notre-Dame",
+        "lieu": "Huy",
         "ville": "Huy",
         "source": "VisitHuy",
         "raison": "aucune image"
@@ -1953,6 +1937,14 @@
         "lieu": "Rue de Visé 778, Jupille",
         "ville": "Liège",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "web-visithuy-visites-guid-es-aux-flambeaux-2026-12-28",
+        "titre": "Visites guidées aux flambeaux",
+        "lieu": "Huy",
+        "ville": "Huy",
+        "source": "VisitHuy",
         "raison": "aucune image"
       },
       {
@@ -2476,38 +2468,38 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-2195428188026885",
-        "titre": "Nieuwjaarsborrel de la ville de Bruges sur la Burg",
-        "lieu": "Burg",
-        "ville": "Bruges",
-        "source": "Facebook (extension)",
+        "id": "web-pays-de-herve-escape-game-du-pays-de-herve-2027-01-03",
+        "titre": "Escape Game du Pays de Herve",
+        "lieu": "Maison du Tourisme du Pays de Herve",
+        "ville": "Herve",
+        "source": "Pays de Herve",
         "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 3545,
-    "photo": 3002,
-    "debut": 3070,
-    "fin": 1573,
-    "prix": 1269,
-    "reservation": 2522,
-    "adresse": 3395
+    "total": 3522,
+    "photo": 2977,
+    "debut": 3056,
+    "fin": 1577,
+    "prix": 1274,
+    "reservation": 2500,
+    "adresse": 3371
   },
-  "minutes": 18.9,
+  "minutes": 16.5,
   "durees": {
-    "Spa-Francorchamps": 9,
+    "Spa-Francorchamps": 6,
     "Manuel": 0,
-    "Pages web (IA)": 172,
-    "Agendas WordPress": 145,
+    "Pages web (IA)": 151,
+    "Agendas WordPress": 118,
     "Dépôt": 0,
-    "Propositions de l'app": 3,
+    "Propositions de l'app": 2,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 27,
+    "Ticketmaster": 24,
     "Doublons": 1,
-    "Pages des billetteries": 110,
-    "Lieux": 429,
-    "Photos des événements": 234,
+    "Pages des billetteries": 114,
+    "Lieux": 435,
+    "Photos des événements": 137,
     "Photos des hôtels": 0
   }
 }
