@@ -1001,7 +1001,7 @@ def manual():
     """Événements manuels (dont les relevés Facebook) ; un événement mal daté est ignoré seul, jamais toute la liste."""
     out = []
     for e in json.loads((HERE / "manual_events.json").read_text())["events"]:
-        e = dict(e)
+        e = interesses_valides(dict(e))
         try:    # revue du 24/11 : un seul événement mal daté (relevé Facebook…) ne doit pas faire tomber tous les manuels
             if not e.get("title") or datetime.fromisoformat(e["end"]) < datetime.fromisoformat(e["start"]):
                 print(f"  ! manuel ignoré (fin avant début ou sans titre) : {str(e.get('id'))[:40]}", file=sys.stderr)
@@ -4300,6 +4300,19 @@ def enrich_from_pages(events, limit=300, ai_limit=25):
     REPORT.append({"source": "Pages des billetteries", "ok": True, "pages_lues": fetched, "pages_lues_par_ia": asked})
 
 
+_JOUR_RELEVE = re.compile(r"\d{4}-\d{2}-\d{2}$")
+
+
+def interesses_valides(e):
+    """Nombre d'intéressés relevé sur Facebook (un minimum, jamais arrondi) et date du relevé : les deux ou aucun.
+    Jamais 0 ni vide pour « inconnu » : un champ illisible est retiré (20/12/2026, champs `interested` et `interested_at`)."""
+    n, jour = e.get("interested"), e.get("interested_at")
+    if isinstance(n, bool) or not isinstance(n, int) or n < 1 or not isinstance(jour, str) or not _JOUR_RELEVE.match(jour):
+        e.pop("interested", None)
+        e.pop("interested_at", None)
+    return e
+
+
 def _richness(e):
     """Pour choisir la meilleure fiche entre deux doublons."""
     return (e.get("source") == "manuel", bool(e.get("image")), e.get("price_from") is not None or bool(e.get("free")),
@@ -4332,6 +4345,10 @@ def merge_duplicates(events):
             continue
         merged += 1
         best, other = (e, twin) if _richness(e) > _richness(twin) else (twin, e)
+        interesses_valides(best)
+        interesses_valides(other)
+        if (other.get("interested") or 0) > (best.get("interested") or 0):      # le chiffre Facebook reste sur la fiche retenue
+            best["interested"], best["interested_at"] = other["interested"], other["interested_at"]
         if other["id"].startswith("web-le-forum"):      # le titre français du site, pas celui de la billetterie (« Swan Lake »)
             best["title"] = other["title"]
         for k in ("image", "image_credit", "url", "page_url", "end"):
