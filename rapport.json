@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-20T16:04:53",
+  "genere": "2026-12-20T20:33:50",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -31,9 +31,9 @@
     {
       "source": "VisitHuy",
       "ok": true,
-      "page_caracteres": 5963,
-      "ia_a_trouve": 9,
-      "gardes": 8,
+      "page_caracteres": 5958,
+      "ia_a_trouve": 8,
+      "gardes": 7,
       "ecartes": 1,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -42,7 +42,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 52291,
+      "page_caracteres": 50754,
       "ia_a_trouve": 30,
       "gardes": 30,
       "ecartes": 0,
@@ -53,7 +53,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 43276,
+      "page_caracteres": 43280,
       "ia_a_trouve": 127,
       "gardes": 127,
       "ecartes": 0,
@@ -66,8 +66,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -91,10 +89,10 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13208,
-      "ia_a_trouve": 5,
+      "page_caracteres": 13210,
+      "ia_a_trouve": 1,
       "gardes": 1,
-      "ecartes": 4,
+      "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -129,10 +127,12 @@
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 6263,
+      "page_caracteres": 6244,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -210,10 +210,12 @@
     {
       "source": "Het Depot (Louvain)",
       "ok": true,
-      "page_caracteres": 7759,
+      "page_caracteres": 7377,
       "ia_a_trouve": 16,
       "gardes": 16,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -247,11 +249,7 @@
       "source": "The Music Village (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 24493,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-20",
       "ia_a_trouve": 36,
       "gardes": 36,
       "ecartes": 0
@@ -296,10 +294,14 @@
       "source": "Cactus (Bruges)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-17",
-      "ia_a_trouve": 46,
+      "lu_aujourd_hui": true,
+      "page_caracteres": 22198,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 44,
       "gardes": 12,
-      "ecartes": 34
+      "ecartes": 32
     },
     {
       "source": "Magasin 4 (Bruxelles)",
@@ -333,8 +335,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 5,
-      "secondes": 65,
+      "appels_ia_du_jour": 6,
+      "secondes": 49,
       "sans_cle": false
     },
     {
@@ -705,7 +707,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 2,
+      "pages_lues": 0,
       "pages_lues_par_ia": 25
     },
     {
@@ -721,18 +723,18 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Charleroi, Louvain-la-Neuve, Arlon, Anvers, Louvain, Bruges, Hasselt, Mons"
+      "erreur": "villes gardées du passage précédent : Liège, Anvers, Gand, Louvain, Bruges, Hasselt, Verviers, Arlon"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": true,
       "erreur": null,
       "a_relire": 0,
-      "jamais_cherches": 21,
+      "jamais_cherches": 1,
       "a_rechercher": 0,
-      "cherches": 21,
-      "trouvees": 6,
-      "appels_gratuits": 40,
+      "cherches": 1,
+      "trouvees": 0,
+      "appels_gratuits": 1,
       "restent": 0
     },
     {
@@ -742,8 +744,8 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 4300,
-      "notes_publiees": 11999,
-      "retires": 607,
+      "notes_publiees": 9397,
+      "retires": 596,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -761,33 +763,33 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1623
+      "a_lire": 843
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 2,
-      "en_attente_de_note": 2853
+      "publies": 939,
+      "en_attente_de_note": 2854
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 18,
-      "cartes": 3434,
-      "reservations": 370
+      "sites_lus": 1,
+      "cartes": 2471,
+      "reservations": 254
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 42
+      "fusionnes": 39
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 13830,
-      "nouvelles": 21,
+      "gardees": 13800,
+      "nouvelles": 28,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
@@ -805,21 +807,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 10406,
-      "fichiers_ecrits": 22,
+      "references": 10370,
+      "fichiers_ecrits": 26,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2977,
-      "total": 3522,
+      "avec_photo": 2983,
+      "total": 3526,
       "copiees_dans_posters": 0,
       "grandes_versions": 58,
       "photos_du_lieu": 197,
       "copies_effacees": 0,
-      "pages_relues": 2,
-      "secondes": 137
+      "pages_relues": 0,
+      "secondes": 176
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -837,14 +839,14 @@
       "octets": 2042691
     }
   ],
-  "avec_image": 2977,
-  "total": 3522,
+  "avec_image": 2983,
+  "total": 3526,
   "photos": {
-    "sans_photo": 545,
+    "sans_photo": 543,
     "raisons": {
       "trop petite (334×272)": 1,
-      "aucune image": 294,
       "jamais vérifiable": 129,
+      "aucune image": 293,
       "trop petite (320×240)": 1,
       "pas une image JPEG, PNG ou WebP": 11,
       "trop petite (480×252)": 1,
@@ -852,7 +854,7 @@
       "image trop lourde": 6,
       "adresse Facebook qui expire": 8,
       "trop petite (414×414)": 1,
-      "trop petite (172×80)": 4,
+      "trop petite (172×80)": 3,
       "trop petite (300×147)": 7,
       "trop petite (358×200)": 5,
       "trop petite (200×200)": 1,
@@ -882,14 +884,6 @@
         "ville": "Bruxelles",
         "source": "Recyclart (Bruxelles)",
         "raison": "trop petite (334×272)"
-      },
-      {
-        "id": "web-visithuy-hivernales-au-jardin-du-cur-2026-12-05",
-        "titre": "Hivernales au jardin du curé",
-        "lieu": "Huy",
-        "ville": "Huy",
-        "source": "VisitHuy",
-        "raison": "aucune image"
       },
       {
         "id": "nuit-be-mine-on-ice-a-beringen-2026-12-06",
@@ -1430,7 +1424,7 @@
       {
         "id": "web-visithuy-tr-sor-de-la-coll-giale-2026-12-22",
         "titre": "Trésor de la Collégiale",
-        "lieu": "Huy",
+        "lieu": "Collégiale Notre-Dame",
         "ville": "Huy",
         "source": "VisitHuy",
         "raison": "aucune image"
@@ -2474,32 +2468,40 @@
         "ville": "Herve",
         "source": "Pays de Herve",
         "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2195428188026885",
+        "titre": "Nieuwjaarsborrel de la ville de Bruges sur la Burg",
+        "lieu": "Burg",
+        "ville": "Bruges",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 3522,
-    "photo": 2977,
-    "debut": 3056,
+    "total": 3526,
+    "photo": 2983,
+    "debut": 3071,
     "fin": 1577,
-    "prix": 1274,
-    "reservation": 2500,
-    "adresse": 3371
+    "prix": 1289,
+    "reservation": 2504,
+    "adresse": 3377
   },
-  "minutes": 16.5,
+  "minutes": 17.3,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 8,
     "Manuel": 0,
-    "Pages web (IA)": 151,
-    "Agendas WordPress": 118,
+    "Pages web (IA)": 164,
+    "Agendas WordPress": 127,
     "Dépôt": 0,
-    "Propositions de l'app": 2,
+    "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
-    "Doublons": 1,
-    "Pages des billetteries": 114,
-    "Lieux": 435,
-    "Photos des événements": 137,
+    "Ticketmaster": 31,
+    "Doublons": 0,
+    "Pages des billetteries": 138,
+    "Lieux": 391,
+    "Photos des événements": 176,
     "Photos des hôtels": 0
   }
 }
