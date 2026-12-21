@@ -58,9 +58,10 @@ def ecoule(limite):
 
 def note(source, **kw):
     if "erreur" in kw:            # le rapport est public : pas d'adresse signée ni de texte arbitraire d'une source
-        erreur, cle = str(kw["erreur"]), (os.environ.get("TICKETMASTER_KEY") or "").strip()
-        if cle:                   # ceinture en plus : la clé du passage n'est jamais recopiée
-            erreur = erreur.replace(cle, "***").replace(quote(cle), "***")
+        erreur = str(kw["erreur"])
+        for cle in ((os.environ.get(v) or "").strip() for v in ("TICKETMASTER_KEY", "ANTHROPIC_API_KEY")):
+            if cle:               # ceinture en plus : les clés du passage ne sont jamais recopiées
+                erreur = erreur.replace(cle, "***").replace(quote(cle), "***")
         kw["erreur"] = re.sub(r"[^\w\s:().,'/=+-]", " ", URL_SIGNEE.sub(" [adresse retirée] ", erreur))[:200]
     RAPPORT["sources"].append(dict(source=source, **kw))
     print(f"[{(time.time() - DEBUT) / 60:.1f} min] {source} : " + ", ".join(f"{k}={v}" for k, v in kw.items()), flush=True)
@@ -1289,7 +1290,7 @@ def facebook_fr(maintenant, horizon):
 # date écrite par le lieu. Le fichier est écrit à la main : il est quand même contrôlé fiche par fiche.
 RDV_FILE = FR / "rendez_vous.json"
 RDV_SOURCE = "Site officiel du lieu"
-RDV_MAX = 2000                 # fiches lues au plus (145 le 14/12)
+RDV_MAX = 2000                 # fiches lues au plus (145 le 14/12, 1 316 le 15/12 ; au-delà, signalé dans le rapport)
 RDV_ID = re.compile(r"rdv-[a-z0-9-]{3,100}")
 # fr/rendez_vous.json est écrit à partir de recherches faites par des IA : un lien n'est publié que s'il mène au site du lieu
 # (son nom dans le domaine), à une grande plateforme, ou à un organisateur relu à la main (revue adverse du 14/12, point 7 :
@@ -1338,18 +1339,49 @@ def meme_site(url, site):
     return h == base or h.endswith("." + base)
 
 
+# revue de sécurité du 15/12 (nuit) : « nom du lieu dans le domaine » acceptait n'importe quelle extension
+# (« lachouette-gratuit.top/paye » pour La Chouette, « comedy.xyz » pour un comedy club) et les domaines en punycode
+# (sosies visuels) ; une plateforme acceptait aussi ses redirecteurs (« l.facebook.com/l.php?u=… »)
+RDV_EXTENSIONS = {"fr", "com", "org", "net", "eu", "info", "coop", "bar", "pub", "corsica", "bzh", "paris", "alsace", "camp",
+                  "life", "live", "art", "club", "be", "ch", "lu", "de", "es", "it", "mc",
+                  "brussels", "gent", "vlaanderen", "nl"}         # la Belgique relit ses rendez-vous avec la même règle (tests/tester_hebdo.py)
+
+
 def rdv_lien_ok(url, venue):
     h = hote_propre(url)
     if not h:
         return False
     labels = h.split(".")
+    if any(x.startswith("xn--") for x in labels):
+        return False
     racine = ".".join(labels[-2:])
-    if racine in RDV_PLATEFORMES or racine in RDV_ORGANISATEURS:
+    if racine in RDV_PLATEFORMES:
+        return h in (racine, "www." + racine)
+    if racine in RDV_ORGANISATEURS:
         return True
+    if labels[-1] not in RDV_EXTENSIONS:
+        return False
     nom = re.sub(r"[^a-z0-9]", "", labels[-2])
     mots = [w for w in re.findall(r"[a-z0-9]+", plat(venue)) if len(w) >= 4]
     compact = re.sub(r"[^a-z0-9]", "", plat(venue))
     return len(nom) >= 4 and (any(w in nom for w in mots) or bool(compact) and (compact in nom or nom in compact))
+
+
+# revue de sécurité du 15/12 (nuit) : 8 séances de Malraux (Chambéry) avaient la position de la place François-Mitterrand de
+# La Roche-sur-Yon (géocodage sur le seul nom de rue) et seraient sorties en Vendée. Une position loin du département de son
+# code postal, ou loin de la ville ouverte qui porte le nom de sa « city », est une erreur : la fiche est sautée.
+RDV_ECART_DEP_KM = 150         # du centre du département (pondéré par la population) au bout du plus grand : ~120 km
+RDV_ECART_VILLE_KM = 25        # stations de ski comprises (centre de station : 6 km au plus, 15/12)
+
+
+def rdv_position_ok(s, lat, lon, vs, deps):
+    cp = re.search(r"\b\d{5}\b", str(s.get("address") or ""))
+    dep = deps.get(code_departement(cp=cp.group(0))) if cp else None
+    if dep and km(lat, lon, float(dep["lat"]), float(dep["lon"])) > RDV_ECART_DEP_KM:
+        return False
+    nom = plat(s.get("city"))
+    memes = [v for v in vs if nom and plat(v["nom"]) == nom]
+    return not memes or min(km(lat, lon, v["lat"], v["lon"]) for v in memes) <= RDV_ECART_VILLE_KM
 
 
 def rendez_vous_fr(maintenant, horizon):
@@ -1361,6 +1393,10 @@ def rendez_vous_fr(maintenant, horizon):
     fiches = d.get("events") if isinstance(d, dict) else None
     if not isinstance(fiches, list):
         raise ValueError("rendez_vous.json sans liste « events »")
+    if len(fiches) > RDV_MAX:
+        note("Rendez-vous réguliers : fiches au-delà de RDV_MAX, ignorées", ok=False, evenements=len(fiches) - RDV_MAX)
+    vs = villes()
+    deps = {str(x["code"]): x for x in departements() if isinstance(x.get("lat"), (int, float)) and isinstance(x.get("lon"), (int, float))}
     out, vus = [], set()
     aujourd_hui, be.TODAY = be.TODAY, maintenant.date()      # hebdo compte les semaines à partir d'aujourd'hui (Paris)
     try:
@@ -1381,7 +1417,8 @@ def rendez_vous_fr(maintenant, horizon):
                         continue
                     lat, lon = float(s["lat"]), float(s["lon"])
                     titre = texte(s.get("title"), 200)
-                    if not titre or s["id"] in vus or pas_une_sortie(titre) or not rdv_lien_ok(s.get("url"), s.get("venue")):
+                    if not titre or s["id"] in vus or pas_une_sortie(titre) or not rdv_lien_ok(s.get("url"), s.get("venue")) \
+                            or not rdv_position_ok(s, lat, lon, vs, deps):
                         continue
                     page = s.get("page_url") if rdv_lien_ok(s.get("page_url"), s.get("venue")) else s.get("url")
                     vus.add(s["id"])
@@ -1472,6 +1509,71 @@ def agendas_wordpress_fr(maintenant, horizon):
     if ailleurs:
         note("Agendas WordPress : dates hors du lieu de l'agenda, jetées", ok=False, evenements=ailleurs)
     return out, pannes
+
+
+# Agendas HTML de salles lus par l'IA (14/12/2026) : même lecture et mêmes garde-fous que les agendas belges
+# (build_events.agendas_ia : une lecture par jour, plafond d'appels, salle/ville/position de la config, liens du site).
+AGENDAS_IA_FILE = FR / "agendas_ia.json"
+AGENDAS_IA_CACHE = FR / "cache" / "agendas_ia.json"   # enregistré avec fr/ par update-fr.yml
+AGENDAS_IA_PLAFOND = 18        # appels à l'IA par jour au plus (17 agendas, un appel chacun) : 0,18 $ par jour dans le pire cas
+AGENDAS_IA_SECONDES = 6 * 60   # plus de nouvelle lecture après 6 min dans cette étape (≈ 3 min d'habitude)
+
+
+_NOMS_AGENDAS_IA = None
+
+
+def noms_agendas_ia():
+    """Noms de tous les agendas de fr/agendas_ia.json (ouverts ou non) : leurs dates, même reprises du fichier d'avant,
+    ne remplacent jamais celles d'une autre source (ecrire_zone)."""
+    global _NOMS_AGENDAS_IA
+    if _NOMS_AGENDAS_IA is None:
+        try:
+            _NOMS_AGENDAS_IA = frozenset(str(s["name"]) for s in (lire_json(AGENDAS_IA_FILE, {}).get("agendas") or [])
+                                         if isinstance(s, dict) and s.get("name"))
+        except Exception:
+            _NOMS_AGENDAS_IA = frozenset()
+    return _NOMS_AGENDAS_IA
+
+
+def agendas_ia_fr_config():
+    """Les agendas valables de fr/agendas_ia.json : https, en France, près d'une ville ouverte."""
+    return [s for s in (lire_json(AGENDAS_IA_FILE, {}).get("agendas") or []) if be.agenda_ia_valable(s)
+            and s.get("enabled", True) and hote_propre(s.get("url")) and _en_france((s.get("lat"), s.get("lon")))
+            and villes_dans_le_rayon(float(s["lat"]), float(s["lon"]), villes())]
+
+
+def agendas_ia_fr(maintenant, horizon, rdv=()):
+    """Les dates des agendas lus par l'IA, au format du robot France. Sans clé ANTHROPIC_API_KEY, aucune page n'est lue
+    (la dernière lecture de 4 jours au plus est reprise). Une date qu'un rendez-vous vérifié publie déjà (même salle, même
+    soir) est sautée."""
+    cfg = agendas_ia_fr_config()
+    cache = lire_json(AGENDAS_IA_CACHE, {})
+    cache = cache if isinstance(cache, dict) else {}
+    evs, lignes = be.agendas_ia(cfg, cache, lambda: ecrire_json(AGENDAS_IA_CACHE, cache, indent=0, trie=True),
+                                plafond=AGENDAS_IA_PLAFOND, a_lire=lambda s, i: True, secondes=AGENDAS_IA_SECONDES,
+                                fini=lambda: ecoule(FIN_SOURCES + 6 * 60), cle=bool(os.environ.get("ANTHROPIC_API_KEY")),
+                                aujourd_hui=maintenant.date())
+    par_nom = {s["name"]: s for s in cfg}
+    out, deja = [], 0
+    for e in evs:
+        try:
+            s = par_nom[e["source"]]
+            debut, fin = datetime.fromisoformat(e["start"]), datetime.fromisoformat(e["end"])
+            mots = e.get("tags") or ()
+            if fin < maintenant or debut > horizon or pas_une_sortie(e["title"], mots=mots) \
+                    or ENFANTS.search(f"{e['title']} {' '.join(mots)}"):
+                continue
+            if any(be.meme_soiree(e, r) for r in rdv):
+                deja += 1
+                continue
+            image = e.get("image")
+            out.append({**e, "title": texte(e["title"], 200), "venue": texte(e["venue"], 120), "city": texte(s["city"], 60),
+                        "summary": texte(e.get("summary"), 300) or texte(e["title"], 200),
+                        "_images": [image] if image else [], "image": None, "image_credit": None, "hours": None,
+                        "_dep": str(s.get("dep") or "") or None})
+        except Exception:
+            continue
+    return out, lignes, deja
 
 
 def _mots_proches(a, b):
@@ -2159,6 +2261,7 @@ LIEN_NU = re.compile(r"\b[a-z0-9-]{2,}\.(?:com|fr|be|net|org|io|ly|me|gl|eu|app|
                      r"click|ru|cn|su|tv|biz|live|store|fun|club|vip|win|bet|ws|pw|icu|sbs|cfd|lol|buzz|mobi)(?:/\S*)?\b", re.I)
 # revue de sécurité du 1/12 (étape 4) : contact par messagerie ou pseudo, typique des arnaques
 CONTACT = re.compile(r"whats ?app|telegram|t\.me/|snapchat|\bsnap ?:|(?<![\w.])@[a-z0-9_.]{3,}", re.I)
+TELEPHONE = re.compile(r"\+\d[\d\s.\-()]{7,}\d|(?<!\d)0[1-9](?:[\s.\-]?\d{2}){4}(?!\d)")    # 15/12 : +33 6 12…, 06 12 34 56 78
 
 
 def propre(e):
@@ -2188,6 +2291,19 @@ def propre(e):
     for f in ("venue", "city", "hours"):
         if e.get(f) and piege(e[f]):
             e[f] = None
+    # revue de sécurité du 15/12 (nuit) : « price_note » (affiché à la place du prix), « address » et les étiquettes échappaient
+    # à ce contrôle : une fiche écrite par une IA ou un agenda piraté y glissait « Paiement par WhatsApp +33 6… » ou un lien.
+    # Un prix « 10 / 12 / 15 € » reste : seuls un lien, une adresse mail, une messagerie ou un numéro de téléphone font retirer le champ.
+    contact = lambda t: re.search(r"https?:|www\.|\S@\S+\.\w", large(t), re.I) or LIEN_NU.search(large(t)) \
+        or CONTACT.search(large(t)) or TELEPHONE.search(large(t))
+    for f, n in (("price_note", 80), ("address", 160)):
+        if e.get(f) is not None:
+            e[f] = texte(e[f], n) or None
+            if e[f] and contact(e[f]):
+                e[f] = None
+    if "tags" in e:
+        e["tags"] = [t for t in (texte(t, 40) for t in (e["tags"] if isinstance(e["tags"], list) else [])[:12] if isinstance(t, str))
+                     if t and not contact(t)][:4]
     # crédit photo : « @photographe » ou « studio.com » est une vraie signature d'auteur ; un numéro, un lien, une messagerie
     # ou un domaine « .top/.ru… » ne l'est pas
     c_ = large(e.get("image_credit"))
@@ -2232,28 +2348,49 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
         # adverse du 14/12, point 5 : « Open mic stand-up du mardi au Loko » et « LOKO OPEN MIC » le même soir)
         autres = [e for e in evs if e.get("source") != RDV_SOURCE]
         evs = [e for e in evs if e.get("source") != RDV_SOURCE or not rdv_deja_publie(e, autres)]
-    vus, uniq = set(), []
+    vus, uniq = {}, []
     # à titre et jour égaux, la fiche gardée est celle de la source la plus fiable (Ticketmaster, Que faire à Paris,
     # offices de tourisme), jamais celle d'un agenda OpenAgenda ouvert à tous (revue de sécurité du 1/12, étape 4)
-    rang = lambda x: next((k for k, src in enumerate(("Ticketmaster", "Que faire à Paris", "DATAtourisme", "Pays de la Loire",
-                                                      "OpenAgenda", "Facebook"))
-                           if str(x.get("source", "")).startswith(src)), 6)
+    # 15/12 (revue adverse, point 4) : une date d'un agenda lu par l'IA passe après toutes les autres, n'efface jamais la
+    # fiche d'une autre source ni celle d'un autre agenda ailleurs (même titre, même jour : jetée seulement à moins de 2 km
+    # d'une fiche d'une autre source, sinon gardée à son propre endroit)
+    noms_ia = noms_agendas_ia()
+    de_ia = lambda x: x.get("source") in noms_ia
+    rang = lambda x: 7 if de_ia(x) else next((k for k, src in enumerate(("Ticketmaster", "Que faire à Paris", "DATAtourisme",
+                                                                          "Pays de la Loire", "OpenAgenda", "Facebook"))
+                                              if str(x.get("source", "")).startswith(src)), 6)
     for e in sorted(evs, key=lambda x: (x["start"][:10], rang(x), x["start"], x["id"])):
         k = (re.sub(r"\W+", "", plat(e["title"])), e["start"][:10])
+        if de_ia(e):
+            autre = vus.get(k)
+            try:
+                if autre is not None and be._km([autre["lat"], autre["lon"]], [e["lat"], e["lon"]]) < 2:
+                    continue
+                k += (round(float(e["lat"]), 3), round(float(e["lon"]), 3))
+            except (KeyError, TypeError, ValueError):
+                continue
         if k not in vus:
-            vus.add(k)
+            vus[k] = e
             uniq.append(e)
     uniq.sort(key=lambda x: (x["start"], x["id"]))
     # une fiche Facebook (créée par n'importe qui) ne se fond jamais dans la fiche d'une autre source et ne la remplace
-    # jamais : « … - billets » au même endroit prenait la place de la fiche officielle (deuxième avis du 7/12)
+    # jamais : « … - billets » au même endroit prenait la place de la fiche officielle (deuxième avis du 7/12) ; une date
+    # d'un agenda lu par l'IA non plus (15/12), et elle ne se fond pas non plus dans une fiche Facebook
     de_fb = lambda x: str(x.get("source", "")).startswith("Facebook")
-    fbs = [e for e in uniq if de_fb(e)]
-    uniq = be.merge_duplicates([e for e in uniq if not de_fb(e)])
+    ias = [e for e in uniq if de_ia(e)]
+    fbs = [e for e in uniq if de_fb(e) and not de_ia(e)]
+    uniq = be.merge_duplicates([e for e in uniq if not de_fb(e) and not de_ia(e)])
     if fbs:
         par_jour = {}
         for e in uniq:
             par_jour.setdefault(e["start"][:10], []).append(e)
         uniq += [f for f in be.merge_duplicates(fbs) if not any(be._same_event(o, f) for o in par_jour.get(f["start"][:10], []))]
+        uniq.sort(key=lambda x: (x["start"], x["id"]))
+    if ias:
+        par_jour = {}
+        for e in uniq:
+            par_jour.setdefault(e["start"][:10], []).append(e)
+        uniq += [f for f in ias if not any(be._same_event(o, f) for o in par_jour.get(f["start"][:10], []))]
         uniq.sort(key=lambda x: (x["start"], x["id"]))
     # n'importe qui peut ouvrir un agenda OpenAgenda : un seul agenda ne peut pas remplir tout un fichier et en chasser les
     # autres événements (revue de sécurité du 1/12, étape 4 ; le plus gros agenda réel, Shotgun à Paris, en a 289)
@@ -2451,8 +2588,26 @@ def main(choix=()):
             n += 1 if ranger_tout(e) else 0
         note("Rendez-vous réguliers (fr/rendez_vous.json)", evenements=len(evs), ranges=n, deja_publies=deja)
     except Exception as ex:
+        evs = []
         panne(RDV_SOURCE)
         note("Rendez-vous réguliers (fr/rendez_vous.json)", ok=False, erreur=str(ex)[:200])
+    # 3 ter) agendas HTML de salles lus par l'IA (fr/agendas_ia.json), une fois par jour, après Ticketmaster (qui s'arrête à
+    # FIN_SOURCES) et après les rendez-vous (une même soirée n'est publiée qu'une fois, par le rendez-vous vérifié)
+    t = time.time()
+    try:
+        evs_ia, lignes, deja = agendas_ia_fr(maintenant, horizon, rdv=evs)
+        n = sum(1 for e in evs_ia if ranger_tout(e))
+        for l_ in lignes:
+            if not l_.get("ok"):
+                print(f"  ! {l_.get('source')} : {l_.get('erreur')}", file=sys.stderr)
+        bilan = lignes[-1] if lignes else {}
+        note("Agendas lus par l'IA (fr/agendas_ia.json)", evenements=len(evs_ia), ranges=n, deja_publies=deja,
+             appels_ia_du_jour=bilan.get("appels_ia_du_jour"), sans_cle=bilan.get("sans_cle"),
+             en_panne=sorted(str(l_.get("source")) for l_ in lignes[:-1] if not l_.get("ok")), secondes=round(time.time() - t))
+    except Exception as ex:
+        for s_ in agendas_ia_fr_config():
+            panne_agenda(s_)
+        note("Agendas lus par l'IA (fr/agendas_ia.json)", ok=False, erreur=str(ex)[:200])
 
     # petites villes complétées jusqu'à 25 km avec ce que le passage a déjà lu (seulement au passage complet, où l'on a tout)
     completees = {}

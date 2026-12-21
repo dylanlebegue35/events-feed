@@ -52,6 +52,8 @@ LIEUX_SURS = {
     "Sainte-Lucie De Porto-Vecchio, France": (41.69980, 9.34758, "Zonza"),
     "Cathédrale Santa Maria Assunta Ajaccio": (41.91738, 8.73785, "Ajaccio"),
     "San Carlu Jean Baptiste Caraffa Bastia": (42.69520, 9.44774, "Bastia"),
+    # amarrée « Port d'Aval, en face d'UniLaSalle » (son site) : position = le milieu de la rue du Port d'Aval (géocodeur officiel, 15/12)
+    "Péniche Célestine Amiens": (49.898204, 2.293064, "Amiens"),
 }
 # gardée malgré peu d'intéressés sur cette page : le même marché de Noël en affiche 34 sur son autre page
 GARDES_A_LA_MAIN = {"1075455905567623"}
@@ -65,8 +67,17 @@ CATS_FB = [("workshop", r"^\W*(atelier|stage)s?\b"), ("party", r"bachata|salsa|k
            ("geek", r"cluedo|puzzle|jeux de soci[ée]t[ée]"), ("concert", r"symphoni|orchestre|\bonl\b|\bcnsmd\b|candlelight|tribute")]
 
 
-def categorie_fb(titre):
-    return next((c for c, rx in CATS_FB if re.search(rx, titre, re.I)), None) or R.categorie(titre)
+# salles dont le programme est fait de concerts : un titre « Miossec + Championne » (sans le mot « concert ») y reste un concert
+SALLES_CONCERT = re.compile(r"lune des pirates|p[ée]niche c[ée]lestine|brewpub la filature", re.I)
+
+
+def categorie_fb(titre, lieu=""):
+    cat = next((c for c, rx in CATS_FB if re.search(rx, titre, re.I)), None) or R.categorie(titre)
+    if cat == "culture" and re.search(r"comedy club|stand-?up|\bimpro", titre, re.I):
+        return "theatre"
+    if cat == "culture" and SALLES_CONCERT.search(lieu or ""):
+        return "concert"
+    return cat
 
 
 def propre_lieu(lieu):
@@ -77,7 +88,7 @@ def propre_lieu(lieu):
 
 
 def lignes(c):
-    return [re.sub(r"[  ]", " ", str(x)).strip() for x in (c.get("t") or []) if str(x).strip() != "Voir les détails"]
+    return [re.sub(r"[  ]", " ", str(x)).strip() for x in (c.get("t") or []) if str(x).strip() not in ("", "Voir les détails")]
 
 
 def une_date(s, auj):
@@ -298,7 +309,8 @@ def trier(brut, auj, villes, communes, lieux_de, deja):
         if debut.date() > horizon:
             raisons["dans plus de 60 jours"] += 1
             continue
-        if interet(stats) < 5 and not BILLETTERIE.search(titre) and str(fid) not in GARDES_A_LA_MAIN:
+        # "officiel" : carte lue sur la page Facebook du lieu lui-même (relevé par lieu) : pas de compteur d'intéressés à exiger
+        if interet(stats) < 5 and not BILLETTERIE.search(titre) and str(fid) not in GARDES_A_LA_MAIN and not c.get("officiel"):
             raisons["moins de 5 intéressés"] += 1
             continue
         if R.fb_interdit(titre, lieu):          # avant le géocodeur : rien de personnel ne lui est envoyé
@@ -324,7 +336,7 @@ def trier(brut, auj, villes, communes, lieux_de, deja):
             continue
         lat, lon, commune, precision = pos
         # une adresse à numéro sans lieu public connu peut être un domicile : 10 intéressés au moins (5 ailleurs)
-        if precision == "adresse" and re.match(r"^\s*\d", lieu) and interet(stats) < 10:
+        if precision == "adresse" and re.match(r"^\s*\d", lieu) and interet(stats) < 10 and not c.get("officiel"):
             raisons["adresse seule avec moins de 10 intéressés"] += 1
             continue
         # même titre et même jour déjà connus à moins de 15 km (pas dans toute la France)
@@ -337,7 +349,7 @@ def trier(brut, auj, villes, communes, lieux_de, deja):
             raisons["hors de France"] += 1
             continue
         vus.add(cle)
-        cat = categorie_fb(titre)
+        cat = categorie_fb(titre, lieu)
         nom_lieu = propre_lieu(lieu)
         garde.append({
             "id": f"fb-{fid}", "title": titre, "category": cat, "venue": R.texte(nom_lieu, 120) or commune, "city": commune,

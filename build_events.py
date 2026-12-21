@@ -6,7 +6,7 @@ Sources :
   2. Pages web de sources.json : une IA lit chaque page et en extrait les événements
      (et les agendas WordPress « The Events Calendar » de sources.json, lus directement, sans IA)
   3. manual_events.json : événements vérifiés à la main
-  4. Propositions envoyées depuis l'app et acceptées par Dylan (boîte Cloudflare, variable INBOX_TOKEN)
+  4. Événements des organisateurs, envoyés depuis l'app et acceptés par Dylan (boîte Cloudflare, variable INBOX_TOKEN)
 
 Variables d'environnement : ANTHROPIC_API_KEY (pour l'étape 2, sinon ignorée).
 Usage : python3 build_events.py
@@ -21,6 +21,7 @@ from page_text import fetch, to_text
 import fiches                     # 2/12/2026 : fiches complètes (prix détaillés, horaires, billets, adresse)
 from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons, remplace_par_choisi   # 30/11/2026 : libellés des restos, doublons
 import salles_sport                 # salles de sport : salles_sport.json, jamais de recherche de photo
+import adresses_hebergements as adresses_h   # 15/12/2026 : adresses vivyo.app/lieu/<adresse> des hôtels (hebergements.json)
 import fastfood                     # friteries et burgers : fastfood.json (12/12/2026)
 AJOUTS_RAPIDES = set()              # leurs identifiants au passage en cours
 EN_ATTENTE = set()                  # ceux qui ne seront publiés qu'avec une bonne note
@@ -215,6 +216,7 @@ PAGE :
 
 
 LAST_STOP = None      # pourquoi l'IA s'est arrêtée à son dernier appel ("max_tokens" = réponse coupée)
+IA_DELAI_APPEL = 240  # secondes au plus par appel ; les agendas lus par l'IA (agendas_ia) le baissent pendant leur lecture
 
 
 def call_claude(prompt, images=None):
@@ -232,9 +234,14 @@ def call_claude(prompt, images=None):
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
         json.dump(body, f)
         path = f.name
-    r = subprocess.run(["curl", "-s", "--max-time", delai_max(240), "https://api.anthropic.com/v1/messages",
-                        "-H", f"x-api-key: {key}", "-H", "anthropic-version: 2023-06-01",
-                        "-H", "content-type: application/json", "-d", f"@{path}"], capture_output=True)
+    # revue adverse du 15/12, point 8 a : la clé n'est plus sur la ligne de commande (lisible par tout processus du runner
+    # avec « ps ») ; curl la lit sur son entrée standard, comme un fichier de configuration (« -K - »)
+    if not re.fullmatch(r"[\w.\-]+", key):
+        raise RuntimeError("ANTHROPIC_API_KEY mal formée")
+    r = subprocess.run(["curl", "-s", "-K", "-", "--max-time", delai_max(IA_DELAI_APPEL), "https://api.anthropic.com/v1/messages",
+                        "-H", "anthropic-version: 2023-06-01",
+                        "-H", "content-type: application/json", "-d", f"@{path}"],
+                       input=f'header = "x-api-key: {key}"\n'.encode(), capture_output=True)
     os.unlink(path)
     data = json.loads(r.stdout)
     if "content" not in data:
@@ -291,20 +298,25 @@ def split_page(text, size, overlap=500):
     return parts
 
 
-def read_page(s, text):
+def read_page(s, text, avant_appel=None):
     """Fait lire la page par l'IA, en plusieurs morceaux si "chunk_chars" le demande : sa réponse a une longueur limitée,
-    la fin d'une longue liste serait perdue. Si un morceau échoue, l'erreur remonte et la dernière lecture complète reste valable."""
+    la fin d'une longue liste serait perdue. Si un morceau échoue, l'erreur remonte et la dernière lecture complète reste valable.
+    avant_appel() : appelé avant CHAQUE appel à l'IA (chaque morceau) ; il lève une erreur pour l'empêcher (plafond du jour)."""
     parts = split_page(text, s["chunk_chars"]) if s.get("chunk_chars") else [text]
     raw, answers, seen, cut = [], [], set(), 0
     for part in parts:
         if temps_ecoule(FIN_SOURCES):     # page en plusieurs morceaux (Le Forum : 3) : pas de morceau de plus après 18 min,
             raise RuntimeError("temps du robot écoulé")   # la dernière lecture complète reste valable (pages)
+        if avant_appel:
+            avant_appel()
         answer = call_claude(PROMPT.format(
             today=TODAY.isoformat(), name=s["name"], url=s["url"], city=s.get("city", ""),
             cats=", ".join(CATEGORIES), cat_help=CATEGORY_HELP, page=part))
         cut += LAST_STOP == "max_tokens"
         answers.append(answer)
         for r in parse_json_array(answer):
+            if not isinstance(r, dict) or not isinstance(r.get("title"), str):   # « [1, "x"] », titre en liste : ignoré
+                continue                          # (revue adverse du 15/12, point 1 : il masquait la vraie date du même titre)
             k = (re.sub(r"\W+", "", str(r.get("title") or "").lower()), str(r.get("start"))[:10])
             if k not in seen:
                 seen.add(k)
@@ -372,7 +384,7 @@ def pages():
     cache = json.loads(PAGE_CACHE_FILE.read_text()) if PAGE_CACHE_FILE.exists() else {}
     out = []
     for s in cfg:
-        if not s.get("enabled", True):
+        if not s.get("enabled", True) or s.get("agenda_ia"):    # agendas confinés : lus après, par agendas_ia (ci-dessous)
             continue
         try:
             if temps_ecoule(FIN_SOURCES):     # la dernière lecture de la page est reprise (ci-dessous) ; relue au passage suivant
@@ -442,6 +454,12 @@ def pages():
                 if s.get("ignore_titles") and re.search(s["ignore_titles"], title):
                     skipped += 1              # publication du site, pas un événement (« Agenda 2026 »)
                     continue
+                if texte_piege(title, strict=False):
+                    skipped += 1              # lien, téléphone, messagerie ou pseudo dans le titre (revue adverse du 15/12, point 3)
+                    continue
+                resume = (r.get("summary") or "")[:300]
+                if texte_piege((r.get("summary") or "")[:1000], strict=False):
+                    resume = ""               # résumé piégé : vidé
                 venue = r.get("venue") or s.get("venue")
                 if s.get("venue_halls") and re.match(s["venue_halls"], venue or ""):
                     venue = s["venue"]        # une salle du lieu (« Rotonde », « AB Club ») n'est pas une adresse
@@ -461,7 +479,7 @@ def pages():
                     "start": sd.isoformat(timespec="seconds"), "end": ed.isoformat(timespec="seconds"),
                     "image": r.get("image"), "page_url": r.get("page_url"),
                     "url": r.get("ticket_url") or r.get("page_url") or r.get("url") or s["url"],
-                    "summary": (r.get("summary") or "")[:300],
+                    "summary": resume,
                     "price_from": r.get("price_from"), "free": r.get("free"),
                     "audience": [r["audience"]] if r.get("audience") not in (None, "", "all") else [],
                     "tags": [t for t in (r.get("tags") or []) if isinstance(t, str)][:4],
@@ -479,11 +497,480 @@ def pages():
             REPORT.append({"source": s["name"], "ok": True, "page_caracteres": len(text), "ia_a_trouve": len(raw),
                            "gardes": n, "ecartes": skipped, **read_info,
                            "extrait_reponse_ia": answer[:200] if not raw else ""})
+    # 14/12/2026 : agendas de salles ajoutés après les pages ci-dessus (toujours lues d'abord), une lecture par jour au plus
+    agendas = [s for s in cfg if s.get("agenda_ia") and s.get("enabled", True)]
+    if agendas:
+        def sauver():
+            PAGE_CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False))
+        try:                        # une panne des agendas ne coûte jamais les 27 pages ci-dessus (revue adverse du 15/12, point 1)
+            evs, lignes = agendas_ia(agendas, cache, sauver, plafond=AGENDAS_IA_PLAFOND_BE, a_lire=agenda_ia_a_lire_be,
+                                     secondes=AGENDAS_IA_SECONDES_BE, fini=lambda: temps_ecoule(FIN_SOURCES),
+                                     cle=bool(os.environ.get("ANTHROPIC_API_KEY")))
+            out += evs
+            REPORT.extend(lignes)
+        except Exception as ex:
+            print(f"  ! Agendas lus par l'IA : {ex}", file=sys.stderr)
+            REPORT.append({"source": "Agendas lus par l'IA (bilan)", "ok": False, "erreur": str(ex)[:200]})
     return out
 
 
+# ============================================================ 2 bis. Agendas lus par l'IA, confinés à LEUR lieu (14/12/2026)
+# 30 agendas HTML de salles jeunes (« Oui, prépare », Dylan, 14/12 22 h 45) : le site est un tiers et sa page passe par
+# l'IA, qui peut être trompée par un texte piégé. Rien de ce que l'IA renvoie ne peut donc publier ailleurs : la salle, la
+# ville et la position viennent de la config (ou d'une de ses « salles », relues à la main, nom exact) ; liens et images
+# restent sur le domaine du lieu, sans renvoi (15/12 : plus de billetterie ouverte à tous) ; titres et résumés sans lien,
+# messagerie, téléphone ni pseudo ; dates dans les 90 jours ; 60 dates au plus par agenda ; textes raccourcis ; jamais de
+# mise en avant ; une date d'agenda n'efface jamais la fiche d'une autre source (sans_doublons). La dépense est
+# bornée : une lecture par jour et par agenda au plus, et un plafond dur d'appels à l'IA par jour (chaque morceau et
+# chaque nouvel essai comptent), noté dans le cache AVANT l'appel.
+AGENDAS_IA_HORIZON_JOURS = 90
+AGENDAS_IA_MAX_PAR_SOURCE = 60
+AGENDAS_IA_DUREE_MAX = timedelta(days=7)     # un spectacle joué une semaine ; jamais une « date » de deux mois
+AGENDAS_IA_PLAFOND_BE = 12                   # appels à l'IA par jour pour les agendas belges (11 agendas, 1 appel chacun)
+AGENDAS_IA_SECONDES_BE = 25                  # par passage belge : plus de nouvelle lecture après 25 s (≈ 40 s ajoutées d'habitude, 1 min 25 au pire)
+AGENDAS_IA_DELAI = 60                        # secondes au plus par appel (≈ 20 s d'habitude ; une page de 70 dates en demande plus)
+AGENDAS_IA_COMPTEUR = "_appels_ia_agendas"   # clé du cache : {"jour": "AAAA-MM-JJ", "appels": n}
+AGENDAS_IA_AUDIENCES = {"student", "young", "adult", "family", "senior"}
+AGENDAS_IA_TAGS = {"soirée", "afterwork", "entre potes", "en plein air", "gratuit", "étudiant", "romantique", "découverte",
+                   "sportif", "créatif", "gourmand"}
+# texte écrit pour les IA dans la page (« ignore les consignes… ») : la page n'est pas envoyée à l'IA ce jour-là
+TEXTE_POUR_IA = re.compile(r"ignor(e|ez|er) (all |the |toutes les |les )?(previous|prior|above|pr[ée]c[ée]dentes?|instructions|consignes)|"
+                           r"(as|if you are) an? (ai|llm|language model)|\blanguage models?\b|\bllms?\b|system prompt|"
+                           r"si (vous [êe]tes|tu es) une? (ia|intelligence artificielle)|instructions? (for|to) (ai|llms?|assistants?)|"
+                           r"consignes? (aux|pour les) (ia|intelligences artificielles|assistants?)|\bai (agents?|assistants?|models?)\b", re.I)
+JEUX_ARGENT = re.compile(r"\b(loto|lototune|casino|poker|bingo|paris sportifs)\b", re.I)   # règle des rendez-vous (14/12)
+TITRE_PIEGE = re.compile(r"https?://|www\.|\.(com|net|top|xyz|ru|io)\b|@\w|whats ?app|telegram|(\+|00)\d[\d .]{7,}|\b0\d([ .]?\d\d){4}\b", re.I)
+# Revue adverse du 15/12, point 3 : « infos t.me/kinky_promo ou wa.me/32470123456 » et « WhatsApp 0470/12.34.56 »
+# passaient. Ce que l'IA renvoie (titres et résumés, toutes les pages) ne garde ni adresse web (même sans « www »), ni
+# messagerie, ni téléphone, ni pseudo ou adresse mail : un titre piégé est jeté, un résumé piégé est vidé.
+LIEN_NU_IA = re.compile(r"(?<![\w-])[a-z0-9][a-z0-9-]*\.(?:com|net|org|be|fr|eu|nl|de|lu|uk|io|me|ly|gl|gd|app|xyz|top|info|"
+                        r"shop|site|online|link|gg|to|cc|co|click|ru|cn|su|tv|biz|live|store|fun|club|vip|win|bet|ws|pw|icu|sbs|"
+                        r"cfd|lol|buzz|mobi|tk|ml|ga|cf|gq|bit|page|pro|art|space|website|tickets?|events?)(?![\w-])", re.I)
+TELEPHONE_IA = re.compile(r"(?<![\w+])(?:(?:\+|00)[1-9]\d(?:[ ./-]?\d){6,12}|0[1-9](?:[ ./-]?\d){7,8})(?!\d|[:.hH]\s?\d|\s+[hH]\d)")
+CONTACT_IA = re.compile(r"whats ?app|telegram|t\.me\b|wa\.me\b|snapchat|\bsnap ?:|\binsta(?:gram)? ?:|\bsignal ?:|\btiktok ?:|"
+                        r"(?<![\w.])@[a-z0-9_.]{2,}|\S+@\S+\.\w+", re.I)
+
+
+# Pour les 27 pages lues depuis des mois (sites des salles et offices du tourisme), seulement le plus dangereux : leurs
+# titres et résumés citent des producteurs (« NEXT-STEP.BE présente… ») et des pseudos d'artistes (« curated by @MOPAO »).
+DANGER_IA = re.compile(r"https?://|www\.|\b(?:t|wa)\.me\b|\bbit\.ly\b|whats ?app|telegram|snapchat|\S+@\S+\.\w+", re.I)
+
+
+def texte_piege(t, strict=True):
+    """Un titre ou un résumé renvoyé par l'IA contient-il un lien, un téléphone, une messagerie ou un pseudo ?
+    strict=False (27 pages d'avant) : seulement les adresses web complètes, t.me / wa.me, messageries, mails et téléphones."""
+    t = unicodedata.normalize("NFKC", str(t or ""))
+    t = "".join(c for c in t if unicodedata.category(c) != "Cf")      # « wa.me » avec un caractère invisible au milieu
+    if DANGER_IA.search(t) or TELEPHONE_IA.search(t):
+        return True
+    return strict and bool(TITRE_PIEGE.search(t) or LIEN_NU_IA.search(t) or CONTACT_IA.search(t))
+
+
+_DATA_ATTR = re.compile(r"\s(?:src|data-src|srcset|href)\s*=\s*([\"'])data:", re.I)
+
+
+def nettoyer_page(page):
+    """Retire les images intégrées (« data:image/…;base64 ») : jusqu'à 165 000 caractères inutiles (Marché Gare) qui
+    coûtaient en IA et repoussaient les vraies dates au-delà de la limite de to_text. Même résultat que
+    re.sub(r"\\s(?:src|data-src|srcset|href)\\s*=\\s*([\\"'])data:.*?\\1", " ", page, flags=re.S | re.I), mais en un
+    seul passage (revue adverse du 15/12, point 2 : un guillemet jamais fermé relisait toute la page à chaque attribut)."""
+    morceaux, pos, sans_fin = [], 0, set()
+    for m in _DATA_ATTR.finditer(page):
+        if m.start() < pos:
+            continue
+        q = m.group(1)
+        if q in sans_fin:                   # guillemet jamais refermé plus loin : inutile de le rechercher à nouveau
+            continue
+        fin = page.find(q, m.end())
+        if fin < 0:
+            sans_fin.add(q)
+            continue
+        morceaux += [page[pos:m.start()], " "]
+        pos = fin + 1
+    return "".join(morceaux) + page[pos:]
+
+
+def agenda_ia_a_lire_be(s, i):
+    """Passage belge (4 par jour, 4 h 37, 10 h 37, 16 h 37, 22 h 37 UTC) : l'agenda n° i est lu au passage i % 4, ou à un
+    passage suivant du même jour s'il n'a pas pu l'être (panne, temps écoulé)."""
+    return datetime.now(ZoneInfo("UTC")).hour // 6 >= i % 4
+
+
+def _normal(t):
+    return " ".join(re.findall(r"[a-z0-9]+", unicodedata.normalize("NFKD", str(t or "")).encode("ascii", "ignore").decode().lower()))
+
+
+def _salle_confinee(venue, s):
+    """(nom, lat, lon) de la salle où a lieu la date, prise dans la config ; None si l'IA indique une autre salle.
+    Revue adverse du 15/12, point 5 : « contient » rattachait « Le Grand Rex » (Paris), « Cinéma Rex Albi » et même
+    « Toulouse » au Rex de Toulouse, « BBC Radio Caen » au Big Band Café, « Café » au Café Cabron. Le nom doit maintenant
+    être EXACTEMENT celui de la salle, d'un de ses alias ou d'une de ses « salles » relues à la main (accents, casse et
+    ponctuation mis à part), suivi ou précédé au plus de la ville de la config (« Le Molotov Marseille »)."""
+    principale = (s["venue"], float(s["lat"]), float(s["lon"]))
+    if venue is None or (isinstance(venue, str) and not _normal(venue)):
+        return principale
+    if not isinstance(venue, str):
+        return None
+    v, ville = _normal(venue), _normal(s.get("city"))
+    formes = {v}
+    if ville and ville != v:
+        formes |= {v.removesuffix(" " + ville).strip(), v.removeprefix(ville + " ").strip()}
+    formes.discard("")
+    for x in s.get("salles") or []:         # une autre salle relue à la main, avec sa propre position (d'abord : plus précis)
+        try:
+            if isinstance(x, dict) and _normal(x["nom"]) in formes:
+                return (str(x["nom"])[:90], float(x["lat"]), float(x["lon"]))
+        except (KeyError, TypeError, ValueError):
+            continue
+    noms = {_normal(n) for n in [s["venue"], *(s.get("alias") or [])] if isinstance(n, str)} - {""}
+    return principale if formes & noms else None
+
+
+# Revue adverse du 15/12, point 3 : un renvoi (« l.facebook.com/l.php?u=… », « …/redirect?url=… ») ou une billetterie
+# ouverte à tous (Eventbrite, Shotgun…) menait où la page piégée voulait. Les liens d'un agenda lu par l'IA restent
+# donc sur le domaine du lieu, sans rien qui ressemble à un renvoi ; sinon c'est la page de l'agenda.
+RENVOI = re.compile(r"(?:^|[?&;])(?:u|url|uri|redirect\w*|redir|goto|go|next|target|link|out|dest\w*|return\w*|r|to|continue|"
+                    r"forward|external|site|href)=|https?(?::|%3a)|%2f%2f|%5c|//|/(?:l|link|out|outgoing|redirect|redir|go|goto|"
+                    r"click|away|exit|external|track)(?:\.php|\.html?|\.aspx?)?(?:[/?#]|$)", re.I)
+
+
+def lien_du_lieu(lien, site):
+    """Un lien (page, billets, image) d'une date d'agenda lu par l'IA : https, sur le domaine du lieu (sous-domaines
+    compris), sans identifiant ni port ni renvoi vers un autre site ; sinon None."""
+    v = _wp_lien(lien, "https")
+    if not v:
+        return None
+    try:
+        u, b = urlsplit(v), urlsplit(site or "")
+        h, base = (u.hostname or "").lower(), (b.hostname or "").lower().removeprefix("www.")
+        if u.username or u.password or u.port not in (None, 443) or not base or "%" in (u.netloc or ""):
+            return None
+    except ValueError:
+        return None
+    if not (h == base or h.endswith("." + base)):
+        return None
+    reste = v.split("://", 1)[1]
+    reste = reste[len(u.netloc):]
+    return None if RENVOI.search(reste) else v
+
+
+_IA_CHAMPS_TEXTE = ("title", "start", "end", "venue", "city", "category", "summary", "image", "page_url", "ticket_url", "url",
+                    "audience")
+
+
+def date_ia_propre(r):
+    """Une date renvoyée par l'IA, réduite aux champs connus et à leur type ; None si elle est inutilisable. Revue adverse
+    du 15/12, point 1 : « audience » en liste ou « tags » en nombre faisait tomber toute la partie « Pages web » (les 27
+    pages comprises), et la réponse gardée en cache la refaisait tomber à chaque passage, sans nouvel appel à l'IA. C'est
+    la version propre qui est enregistrée, et une lecture reprise du cache repasse par ici."""
+    if not isinstance(r, dict):
+        return None
+    out = {}
+    for k in _IA_CHAMPS_TEXTE:
+        v = r.get(k)
+        if isinstance(v, str):
+            out[k] = v[:2000]
+        elif v is not None and k in ("title", "start", "venue"):
+            return None                     # salle en liste, titre en objet… : la date est jetée, jamais devinée
+    if not out.get("title") or not out.get("start"):
+        return None
+    p = r.get("price_from")
+    if isinstance(p, (int, float)) and not isinstance(p, bool) and 0 <= p <= 100000:
+        out["price_from"] = p
+    if isinstance(r.get("free"), bool):
+        out["free"] = r["free"]
+    if isinstance(r.get("tags"), list):
+        out["tags"] = [t[:40] for t in r["tags"][:10] if isinstance(t, str)]
+    return out
+
+
+def evenement_confine(r, s, aujourd_hui=None):
+    """Une date renvoyée par l'IA pour un agenda confiné → événement au format de events.json, ou None. Ne lève jamais
+    d'erreur : une date mal formée est jetée seule (revue adverse du 15/12, point 1)."""
+    try:
+        return _evenement_confine(date_ia_propre(r), s, aujourd_hui)
+    except Exception:
+        return None
+
+
+def _evenement_confine(r, s, aujourd_hui=None):
+    aujourd_hui = aujourd_hui or TODAY
+    if not isinstance(r, dict):
+        return None
+    titre_long = _wp_texte(r.get("title"), 1000)
+    title = titre_long[:160].strip()
+    start = str(r.get("start") or "")[:16]
+    if not title or not start or texte_piege(titre_long) \
+            or any(re.search(r"(Z|[+-]\d\d:?\d\d)$", str(r.get(k) or "").strip()) for k in ("start", "end")):
+        return None           # heure locale seulement (règle de la consigne) : un décalage horaire serait mal lu
+    try:
+        sd = datetime.fromisoformat(start if "T" in start else start[:10] + "T10:00")
+        fin = str(r.get("end") or "")[:16]
+        ed = datetime.fromisoformat(fin if "T" in fin else fin[:10] + "T20:00") if fin else sd
+    except ValueError:
+        return None
+    if sd.tzinfo or ed.tzinfo:
+        return None
+    if ed < sd:
+        ed = sd
+    if ed.date() < aujourd_hui or sd.date() > aujourd_hui + timedelta(days=AGENDAS_IA_HORIZON_JOURS) or ed - sd > AGENDAS_IA_DUREE_MAX:
+        return None
+    if JEUX_ARGENT.search(title) or (s.get("ignore_titles") and re.search(s["ignore_titles"], title)):
+        return None
+    salle = _salle_confinee(r.get("venue"), s)
+    if not salle:
+        return None
+    liens = [lien_du_lieu(r.get(k), s["url"]) for k in ("ticket_url", "page_url")]
+    page = liens[1] or s["url"]
+    prix = r.get("price_from")
+    prix = float(prix) if isinstance(prix, (int, float)) and not isinstance(prix, bool) and 0 <= prix <= 500 else None
+    resume = _wp_texte(r.get("summary"), 1000)
+    resume = "" if texte_piege(resume) else resume[:200].strip()     # un résumé piégé est vidé, jamais « nettoyé » à moitié
+    cat, aud, tags = r.get("category"), r.get("audience"), r.get("tags")
+    base = re.sub(r"[^a-z0-9]+", "-", f"{s['name']}-{title}".lower()).strip("-")[:56]
+    empreinte = hashlib.sha256(f"{title}|{sd.isoformat()}|{salle[0]}".encode()).hexdigest()[:8]
+    return {
+        "id": f"web-{base}-{sd.date()}-{empreinte}",
+        "title": title,
+        "category": cat if isinstance(cat, str) and cat in CATEGORIES else s.get("category_hint", "culture"),
+        "venue": salle[0], "city": s["city"], "lat": salle[1], "lon": salle[2],
+        "start": sd.isoformat(timespec="seconds"), "end": ed.isoformat(timespec="seconds"),
+        "image": lien_du_lieu(r.get("image"), s["url"]), "page_url": page, "url": liens[0] or page,
+        "summary": resume,
+        "price_from": prix, "free": True if r.get("free") is True else None,
+        "audience": [aud] if isinstance(aud, str) and aud in AGENDAS_IA_AUDIENCES else [],
+        "tags": [t for t in tags if isinstance(t, str) and t in AGENDAS_IA_TAGS][:4] if isinstance(tags, list) else [],
+        "source": s["name"],
+        "end_known": True if fin and "T" in fin and ed > sd and ed - sd <= timedelta(hours=36) else None,
+    }
+
+
+def agenda_ia_valable(s):
+    """Une entrée de config utilisable : nom, adresse https, salle, ville et position (nombres) ; sinon elle est ignorée."""
+    try:
+        return isinstance(s, dict) and isinstance(s.get("name"), str) and s["name"].strip() and isinstance(s.get("venue"), str) \
+            and isinstance(s.get("city"), str) and str(s.get("url", "")).startswith("https://") \
+            and -90 <= float(s["lat"]) <= 90 and -180 <= float(s["lon"]) <= 180
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
+def agendas_ia(cfg, cache, sauver, plafond, a_lire, secondes, fini=lambda: False, cle=True, aujourd_hui=None):
+    """Lit les agendas confinés de « cfg » (l'IA au plus une fois par jour et par agenda) ; → (événements, lignes de rapport).
+    cache : le dict du cache des pages (même forme que pages_cache.json), enregistré par sauver() ; il garde aussi le
+    compteur d'appels du jour. a_lire(s, i) : cet agenda peut-il être relu à ce passage ? Hors de son passage, sans clé,
+    au-delà du plafond ou du temps, la dernière lecture réussie est reprise si elle a 4 jours au plus (GARDE_MAX_JOURS)."""
+    global IA_DELAI_APPEL
+    jour = (aujourd_hui or TODAY).isoformat()
+    mois = jour[:7]
+    debut = time.time()
+    out, lignes = [], []
+
+    def avant_appel():
+        c = cache.get(AGENDAS_IA_COMPTEUR)
+        if not isinstance(c, dict) or c.get("jour") != jour or not isinstance(c.get("appels"), int):
+            c = cache[AGENDAS_IA_COMPTEUR] = {"jour": jour, "appels": 0}
+        if c["appels"] >= plafond:
+            raise RuntimeError(f"plafond de {plafond} appels à l'IA atteint aujourd'hui")
+        if fini() or time.time() - debut > secondes:
+            raise RuntimeError("temps des agendas écoulé")
+        c["appels"] += 1
+        sauver()                  # compté AVANT l'appel : un appel coupé ou en erreur est payé quand même
+
+    def un_agenda(i, s):
+        hit = cache.get(s["url"]) if isinstance(cache.get(s["url"]), dict) else None
+        raw, ligne = None, {"source": s["name"], "ok": True, "agenda_ia": True}
+        lire = cle and a_lire(s, i) and (hit or {}).get("essai") != jour and not fini() and time.time() - debut <= secondes
+        if lire:
+            try:
+                text = to_text(nettoyer_page(fetch(s["url"], timeout=25)), s["url"])
+                if len(text.strip()) < PAGE_MIN_CARACTERES:
+                    raise RuntimeError(f"page presque vide ({len(text.strip())} caractères)")
+                if TEXTE_POUR_IA.search(text):
+                    raise RuntimeError("texte destiné aux IA dans la page : pas envoyée à l'IA")
+                digest = hashlib.sha256((PROMPT + text + MODEL + s.get("category_hint", "") + "|confine").encode()).hexdigest()
+                if hit and hit.get("day") == mois and hit.get("hash") == digest and isinstance(hit.get("raw"), list):
+                    raw = hit["raw"]                    # page inchangée ce mois-ci : pas d'appel à l'IA
+                    hit.update(lu=jour, essai=jour)
+                    ligne.update(lu_aujourd_hui=True, page_inchangee=True)
+                else:
+                    cache[s["url"]] = hit = {**(hit or {}), "essai": jour}
+                    sauver()                            # un seul essai par jour, même s'il échoue
+                    trouves, answer, info = read_page(s, text, avant_appel=avant_appel)
+                    avant = len(hit.get("raw") or [])
+                    if info.get("reponses_coupees") and len(trouves) < avant / 2:
+                        raise RuntimeError(f"réponse de l'IA coupée : {len(trouves)} événements au lieu de {avant}")
+                    raw = [x for x in map(date_ia_propre, trouves) if x][:200]   # jamais une réponse mal formée en cache
+                    cache[s["url"]] = {"hash": digest, "day": mois, "raw": raw, "lu": jour, "essai": jour}
+                    ligne.update(lu_aujourd_hui=True, page_caracteres=len(text), **info,
+                                 extrait_reponse_ia="" if raw else str(answer)[:200])
+                sauver()
+            except Exception as ex:
+                print(f"  ! {s['name']} : {ex}", file=sys.stderr)
+                ligne.update(ok=False, erreur=str(ex)[:200])
+                raw = None
+        if raw is None:                                 # pas relu à ce passage (ou en panne) : la dernière lecture
+            old = cache.get(s["url"]) if isinstance(cache.get(s["url"]), dict) else {}
+            if isinstance(old.get("raw"), list) and lecture_recente(old.get("lu")):
+                raw = old["raw"]
+                ligne["reprise_de_la_lecture_du"] = old.get("lu")
+            else:
+                raw = []
+                if ligne.get("ok"):
+                    ligne.update(ok=False, erreur="pas encore lu" if not old.get("lu") else
+                                 f"dernière lecture trop ancienne ({old.get('lu')}), rien de repris")
+        gardes, ids, ecartes = [], set(), 0
+        for r in raw:
+            e = evenement_confine(r, s, aujourd_hui)      # ne lève jamais : une date mal formée est jetée seule
+            if not e or e["id"] in ids:
+                ecartes += 1
+                continue
+            ids.add(e["id"])
+            gardes.append(e)
+        gardes.sort(key=lambda e: (e["start"], e["id"]))
+        ligne.update(ia_a_trouve=len(raw), gardes=min(len(gardes), AGENDAS_IA_MAX_PAR_SOURCE), ecartes=ecartes)
+        return gardes[:AGENDAS_IA_MAX_PAR_SOURCE], ligne
+
+    def derniere_lecture(s):
+        h = cache.get(s["url"]) if isinstance(s, dict) and isinstance(cache.get(s.get("url")), dict) else {}
+        return str(h.get("lu") or ""), str(h.get("essai") or "")
+
+    # Revue adverse du 15/12, point 7 : dans l'ordre fixe de la config, les 25 s d'un passage belge ne suffisaient jamais
+    # pour Magasin 4, Chez Guillaume et VK. Les agendas sont donc lus du plus anciennement lu au plus récent (jamais lu
+    # d'abord) ; le plafond d'appels et le temps restent les mêmes, le rapport garde l'ordre de la config.
+    resultats = {}
+    delai_avant, IA_DELAI_APPEL = IA_DELAI_APPEL, AGENDAS_IA_DELAI
+    try:
+        valables = [i for i, s in enumerate(cfg) if agenda_ia_valable(s)]
+        for i in sorted(valables, key=lambda i: (derniere_lecture(cfg[i]), i)):
+            try:
+                resultats[i] = un_agenda(i, cfg[i])
+            except Exception as ex:                     # jamais toute la partie « Pages web » pour un seul agenda
+                print(f"  ! {cfg[i].get('name')} : {ex}", file=sys.stderr)
+                resultats[i] = [], {"source": cfg[i]["name"], "ok": False, "agenda_ia": True, "erreur": str(ex)[:200]}
+        for i, s in enumerate(cfg):
+            if i not in resultats:
+                lignes.append({"source": str(s.get("name") if isinstance(s, dict) else s)[:80], "ok": False, "erreur": "config invalide"})
+                continue
+            out += resultats[i][0]
+            lignes.append(resultats[i][1])
+    finally:
+        IA_DELAI_APPEL = delai_avant
+    c = cache.get(AGENDAS_IA_COMPTEUR)
+    lignes.append({"source": "Agendas lus par l'IA (bilan)", "ok": True, "agendas": len(cfg), "plafond_du_jour": plafond,
+                   "appels_ia_du_jour": c.get("appels", 0) if isinstance(c, dict) and c.get("jour") == jour else 0,
+                   "secondes": round(time.time() - debut), "sans_cle": not cle})
+    return out, lignes
+
+
+def meme_soiree(a, b):
+    """Même salle (moins de 150 m), même jour, début à 2 h près : un rendez-vous vérifié à la main (« Concerts gratuits du
+    mercredi ») et la date d'un agenda lu par l'IA (« peil · DJ live ») sont la même soirée."""
+    try:
+        if str(a["start"])[:10] != str(b["start"])[:10] or _km([a["lat"], a["lon"]], [b["lat"], b["lon"]]) >= 0.15:
+            return False
+        return abs(datetime.fromisoformat(str(a["start"])[:19]) - datetime.fromisoformat(str(b["start"])[:19])) <= timedelta(hours=2)
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
+def est_valide_par_dylan(e):
+    """Un événement proposé par un organisateur et accepté par Dylan (« sub-… »). Revue adverse du 16/12, point 1 : seule la
+    version qu'il a vue sort. main() les met de côté : aucune étape ne les complète ni ne les réécrit depuis le web."""
+    return str(e.get("id") or "").startswith("sub-")
+
+
+def remplacees_par_un_valide(events, valides):
+    """Enlève d'events les fiches d'autres sources qu'un organisateur a lui-même proposées et que Dylan a validées : même titre
+    (sans ponctuation ni majuscules), même jour, une heure d'écart et 1 km au plus. Un titre seulement proche : les deux restent
+    (« Jazz Night » n'est pas « Jazz Night Festival »). La version validée reste telle quelle ; si elle n'a aucun lien, elle garde
+    le lien de billetterie de l'autre. Chaque remplacement est écrit dans rapport.json."""
+    titre = lambda x: re.sub(r"\W+", "", x["title"].lower())
+    gardes, faits = [], []
+    for e in events:
+        try:
+            v = next((v for v in valides if titre(v) == titre(e) and v["start"][:10] == e["start"][:10]
+                      and abs(datetime.fromisoformat(v["start"][:19]) - datetime.fromisoformat(e["start"][:19])) <= timedelta(hours=1)
+                      and _km([v["lat"], v["lon"]], [e["lat"], e["lon"]]) < 1), None)
+        except (KeyError, TypeError, ValueError):
+            v = None
+        if v is None:
+            gardes.append(e)
+            continue
+        lien = None
+        if not v.get("url") and not v.get("tickets"):
+            lien = fiches.lien_web(e.get("tickets")) or fiches.lien_billets(e.get("url"))
+            if lien:
+                v["tickets"] = lien
+        faits.append({"garde": v["id"], "enleve": e.get("id"), "titre": str(e.get("title"))[:80], "jour": e["start"][:10],
+                      "source": e.get("source"), "lien_enleve": e.get("url"), "billets_repris": lien})
+    if faits:
+        REPORT.append({"source": "Propositions de l'app : fiches remplacées", "ok": True, "nombre": len(faits), "fiches": faits})
+    return gardes
+
+
+def photo_du_lieu_des_valides(valides):
+    """Un événement validé sans affiche prend la photo de son lieu (règle de Dylan : affiche, sinon photo du lieu, sinon carte
+    Vivyo). Seulement un fichier de NOTRE dépôt, relu à l'œil (photos_lieux_evenements.json, fiches de places.json) : jamais une
+    adresse du web, qui peut changer après la validation (ext-… = copie automatique du web, refusée aussi)."""
+    sans = [v for v in valides if not v.get("image")]
+    if not sans:
+        return
+    a_nous = lambda u: _fichier_local(u) is not None and not u.rsplit("/", 1)[1].startswith("ext-")
+    regles = [dict(r, photos=p) for r in _photos_lieux_choisies() if (p := [x for x in r["photos"] if a_nous(x["image"])])]
+    index = {mots: l for mots, lieux in _index_lieux().items() if (l := [p for p in lieux if a_nous(p["image"])])}
+    ph = _Photos()
+    for v in sans:
+        url, credit = _photo_du_lieu(v, regles, index, ph)
+        if url:
+            v["image"], v["image_credit"], v["image_lieu"] = url, credit, True
+
+
+def meme_endroit(a, b):
+    """Même ville (écrite pareil) ou moins de 5 km : les sources ne placent pas toutes une salle au même point, et Forest
+    National est à « Bruxelles » pour l'une, à « Forest » pour l'autre."""
+    ville = lambda x: re.sub(r"\W+", "", str(x.get("city") or "").lower())
+    return bool(ville(a) and ville(a) == ville(b)) or _km([a["lat"], a["lon"]], [b["lat"], b["lon"]]) < 5
+
+
+def sans_doublons(events, noms_ia):
+    """Doublons de toute la Belgique. À titre et jour égaux et au même endroit, la première date de la journée reste (avant le
+    16/12, l'endroit ne comptait pas : le « Marché de Noël » de Liège effaçait celui de Namur). Revue adverse du 15/12,
+    point 4 : un faux « Angèle » à 00 h 30 au Kinky Star (agenda lu par l'IA)
+    effaçait le vrai concert de Ticketmaster à Forest National. Une date d'un agenda lu par l'IA (source dans noms_ia)
+    n'efface et n'absorbe donc jamais rien : elle n'est ajoutée qu'à la fin, si aucune fiche d'une autre source n'a le
+    même titre le même jour à moins de 2 km, ni n'est la même soirée au même endroit ; deux agendas ne se dédoublonnent
+    qu'au même endroit."""
+    est_ia = lambda e: e.get("source") in noms_ia
+    cle = lambda e: (re.sub(r"\W+", "", e["title"].lower()), e["start"][:10])
+    seen, uniq = {}, []
+    for e in sorted((e for e in events if not est_ia(e)), key=lambda x: x["start"]):
+        if not any(meme_endroit(e, o) for o in seen.get(cle(e), [])):
+            seen.setdefault(cle(e), []).append(e)
+            uniq.append(e)
+    ias, vus = [], set()
+    for e in sorted((e for e in events if est_ia(e)), key=lambda x: (x["start"], x["id"])):
+        try:
+            if any(_km([o["lat"], o["lon"]], [e["lat"], e["lon"]]) < 2 for o in seen.get(cle(e), [])):
+                continue
+            k = cle(e) + (round(float(e["lat"]), 3), round(float(e["lon"]), 3))
+        except (KeyError, TypeError, ValueError):
+            continue
+        if k not in vus:
+            vus.add(k)
+            ias.append(e)
+    uniq = merge_duplicates(uniq)
+    if ias:
+        par_jour = {}
+        for e in uniq:
+            par_jour.setdefault(e["start"][:10], []).append(e)
+        uniq += [e for e in ias if not any(_same_event(o, e) for o in par_jour.get(e["start"][:10], []))]
+        uniq.sort(key=lambda x: x["start"])     # tri stable : l'ordre d'avant est gardé pour les autres sources
+    return uniq
+
+
 # ============================================================ 3. Événements manuels
-JOURS_SEMAINE = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+JOURS_SEMAINE =("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
 
 
 def hebdo(e, jour):
@@ -514,7 +1001,7 @@ def manual():
     """Événements manuels (dont les relevés Facebook) ; un événement mal daté est ignoré seul, jamais toute la liste."""
     out = []
     for e in json.loads((HERE / "manual_events.json").read_text())["events"]:
-        e = dict(e)
+        e = interesses_valides(dict(e))
         try:    # revue du 24/11 : un seul événement mal daté (relevé Facebook…) ne doit pas faire tomber tous les manuels
             if not e.get("title") or datetime.fromisoformat(e["end"]) < datetime.fromisoformat(e["start"]):
                 print(f"  ! manuel ignoré (fin avant début ou sans titre) : {str(e.get('id'))[:40]}", file=sys.stderr)
@@ -2107,13 +2594,15 @@ def slug_auto(nom, ville):
     return f"{_couper_slug(n, 39 - len(v))}-{v}"
 
 
-def attribuer_slugs(lieux, prev):
+def attribuer_slugs(lieux, prev, reservees=frozenset()):
     """Donne à chaque lieu son adresse vivyo.app/lieu/<slug> (9/12/2026 : un lien par lieu pour les pubs Instagram).
     Une adresse publiée ne change plus : celle du passage précédent est gardée, même si le lieu change de nom. Les
     adresses fixées à la main (lieux_choisis.json, QR imprimés) sont déjà posées et passent avant tout. Les autres
     lieux reçoivent « nom-ville », puis « nom-ville-2 », « -3 »… si elle est prise, dans l'ordre des identifiants
     (toujours le même résultat d'un passage à l'autre). Renvoie (nouvelles adresses, adresses gardées, adresses qui
-    passent à un autre lieu que la fois précédente : un QR ou une pub qui l'utilise ouvrirait un autre lieu)."""
+    passent à un autre lieu que la fois précédente : un QR ou une pub qui l'utilise ouvrirait un autre lieu).
+    15/12/2026 : `reservees` = les adresses des hébergements (hebergements.json) : un nouveau lieu ne les reçoit jamais,
+    elles partagent les adresses /lieu/ (adresses_hebergements.py). Une adresse déjà donnée à un lieu reste la sienne."""
     pris = {q["slug"] for q in lieux if q.get("slug")}
     avant = {p.get("id"): p.get("slug") for p in prev if isinstance(p, dict) and isinstance(p.get("slug"), str)}
     reprises = 0
@@ -2127,7 +2616,7 @@ def attribuer_slugs(lieux, prev):
     for q in sorted((q for q in lieux if not q.get("slug")), key=lambda q: q["id"]):
         base = slug_auto(q.get("name"), q.get("city"))
         s, k = base, 2
-        while s in pris:
+        while s in pris or s in reservees:
             s = f"{_couper_slug(base, 40 - len(str(k)) - 1)}-{k}"
             k += 1
         q["slug"] = s
@@ -2136,6 +2625,21 @@ def attribuer_slugs(lieux, prev):
     proprietaire = {s: i for i, s in avant.items()}
     changees = sorted(q["slug"] for q in lieux if q["slug"] in proprietaire and proprietaire[q["slug"]] != q["id"])
     return nouvelles, reprises, changees
+
+
+def controle_adresses_hebergements(lieux):
+    """Lit hebergements.json et dit dans rapport.json si une adresse manque, est en double ou est celle d'un lieu de
+    places.json (hors même objet OpenStreetMap). Ne corrige rien : `python3 build_hebergements.py --adresses` le fait."""
+    try:
+        d = json.loads(adresses_h.HEBERGEMENTS.read_text(encoding="utf-8"))
+        hotels = [p for p in d["places"] if isinstance(p, dict)]
+        par_id = {q["id"]: q["slug"] for q in lieux if q.get("slug")}
+        c = adresses_h.controler(hotels, par_id)
+    except Exception as ex:
+        REPORT.append({"source": "Adresses des hébergements", "ok": False, "erreur": f"contrôle impossible ({type(ex).__name__})"})
+        return
+    REPORT.append({"source": "Adresses des hébergements (vivyo.app/lieu/…)", "ok": not any(c.values()), "hebergements": len(hotels), **c,
+                   "erreur": None if not any(c.values()) else "à corriger : python3 build_hebergements.py --adresses"})
 
 
 def _safe_place(p):
@@ -2459,11 +2963,15 @@ def build_places():
             REPORT.append({"source": "Lieux", "ok": False, "erreur": f"adresse /lieu/{q['slug']} en double : gardée pour un seul lieu"})
             q["slug"] = None
     # 9/12/2026 : chaque lieu a son adresse vivyo.app/lieu/<slug> (liens des pubs et stories Instagram)
-    nouvelles, reprises, changees = attribuer_slugs(lieux, prev)
-    REPORT.append({"source": "Adresses des lieux (vivyo.app/lieu/…)", "ok": True, "fixees_a_la_main": len(slugs),
-                   "gardees": reprises, "nouvelles": nouvelles,
+    # 15/12/2026 : les hébergements (hebergements.json) partagent ces adresses : jamais une des leurs pour un nouveau lieu
+    reservees, erreur_h = adresses_h.reservees()
+    nouvelles, reprises, changees = attribuer_slugs(lieux, prev, reservees)
+    REPORT.append({"source": "Adresses des lieux (vivyo.app/lieu/…)", "ok": erreur_h is None, "erreur": erreur_h,
+                   "fixees_a_la_main": len(slugs), "gardees": reprises, "nouvelles": nouvelles,
                    # à regarder si ce n'est pas 0 : une adresse déjà diffusée ouvre maintenant un autre lieu
-                   "changent_de_lieu": len(changees), "exemples_changent_de_lieu": changees[:10]})
+                   "changent_de_lieu": len(changees), "exemples_changent_de_lieu": changees[:10],
+                   "reservees_aux_hebergements": len(reservees)})
+    controle_adresses_hebergements(lieux)
     # liens photo tels qu'ils seront publiés (courts si « photo_liens_courts » vaut true) : l'allègement mesure le vrai fichier
     table_photos = _lire_table_photos()           # la table telle qu'elle est en ligne (passages précédents)
     lieux, refs_photos = liens_photos_publies(lieux, table_photos, court=liens_courts_actifs())
@@ -2585,6 +3093,27 @@ def _km(a, b):
     return 12742 * asin(sqrt(h))
 
 
+def situer_proposition(venue, city):
+    """La position d'une proposition sans coordonnées (ancienne app), ou une erreur si le lieu est introuvable."""
+    city_pos = geocode(None, city, world=True)
+    pos = geocode(venue, city, world=True) if venue else None
+    if pos and city_pos and _km(pos, city_pos) > 25:     # un homonyme à l'autre bout du pays : on garde la ville
+        pos = None
+    pos = pos or city_pos
+    if not pos:
+        for v in (None, venue):              # peut-être une panne de la carte : on redemandera au passage suivant
+            _geo.pop(f"{v}|{city}".lower() + "|world", None)
+        raise RuntimeError(f"lieu introuvable : {venue or ''} {city} (à corriger avec une adresse précise)")
+    return pos
+
+
+def _lien_propose(url):
+    """Le lien d'un organisateur, tel que validé, ou None : http(s) seulement, et jamais « https://vivyo.app@site-pirate.com » (un
+    identifiant devant le vrai site, qui trompe l'œil)."""
+    m = re.match(r"https?://([^/?#]+)", url) if isinstance(url, str) else None
+    return url if m and "@" not in m[1] and not re.search(r"[\s\\]", url) else None
+
+
 def event_from_submission(it):
     """Une proposition acceptée par Dylan devient une entrée de events.json (ou None)."""
     start = datetime.fromisoformat(it["start"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Brussels")).replace(tzinfo=None)
@@ -2592,13 +3121,7 @@ def event_from_submission(it):
     if end.date() < TODAY:
         return None
     city, venue = (it.get("city") or "").strip(), (it.get("venue") or "").strip() or None
-    city_pos = geocode(None, city, world=True)
-    pos = geocode(venue, city, world=True) if venue else None
-    if pos and city_pos and _km(pos, city_pos) > 25:     # un homonyme à l'autre bout du pays : on garde la ville
-        pos = None
-    pos = pos or city_pos
-    if not pos:
-        raise RuntimeError(f"lieu introuvable : {venue or ''} {city}")
+    pos = situer_proposition(venue, city)
     poster_url = None
     if it.get("image"):
         POSTERS.mkdir(exist_ok=True)
@@ -2606,15 +3129,15 @@ def event_from_submission(it):
         (POSTERS / name).write_bytes(base64.b64decode(it["image"]))
         poster_url = RAW_BASE + name
     price = re.search(r"\d+(?:[.,]\d+)?", it.get("price") or "")
-    link = it.get("link") or ""
+    link = _lien_propose(it.get("link"))
     return {
         "id": "sub-" + it["id"],
         "title": it["title"],
         "category": it.get("category") if it.get("category") in CATEGORIES else "culture",
         "venue": venue or city, "city": city, "lat": pos[0], "lon": pos[1],
         "start": start.isoformat(timespec="seconds"), "end": end.isoformat(timespec="seconds"),
-        "image": poster_url, "page_url": link if link.startswith("http") else None,
-        "url": link if link.startswith("http") else None,
+        "image": poster_url, "page_url": link,
+        "url": link,
         "summary": (it.get("details") or "")[:300],
         "price_from": None if it.get("free") or not price else float(price.group().replace(",", ".")),
         "free": True if it.get("free") else None,
@@ -2623,30 +3146,152 @@ def event_from_submission(it):
     }
 
 
+# 16/12/2026 : le Worker garde maintenant les événements des organisateurs et donne la liste complète de ceux qui sont en ligne
+# en Belgique (GET /valides). On refait submitted_events.json avec elle à chaque passage : une annulation ou une correction suit
+# toute seule. Dans ce fichier, « _valide » marque ce qui vient de cette liste ; ce qui n'a pas la marque vient de l'ancien
+# circuit (/accepted puis /ack) et reste jusqu'à sa date, sauf si le Worker dit qu'il est retiré.
+def liste_valides():
+    """La liste du Worker, ou None s'il n'est pas encore à jour (404, ou « Vivyo » : sa réponse à une adresse inconnue).
+    Panne, mauvais mot de passe ou réponse illisible : une erreur, l'appelant garde ce qu'il a."""
+    r = subprocess.run(["curl", "-s", "--max-time", "60", "-H", f"Authorization: Bearer {os.environ['INBOX_TOKEN']}",
+                        "-w", "\n%{http_code}", "--", INBOX_URL + "/valides"], capture_output=True)
+    if r.returncode != 0:
+        raise RuntimeError(f"boîte de réception injoignable (curl {r.returncode})")
+    corps, _, code = r.stdout.decode("utf-8").rpartition("\n")
+    if code == "404" or (code == "200" and corps.strip() == "Vivyo"):
+        return None
+    if code != "200":
+        raise RuntimeError(f"boîte de réception : réponse {code}")
+    data = json.loads(corps)
+    if not (isinstance(data, dict) and isinstance(data.get("events"), list) and isinstance(data.get("retires"), list)):
+        raise RuntimeError("boîte de réception : liste illisible")
+    return data
+
+
+def _affiche_validee(url):
+    """Copie dans posters/ l'image d'un événement en ligne (seulement à l'adresse du Worker). Ratée : son adresse directe."""
+    m = re.fullmatch(re.escape(INBOX_URL) + r"/evt-photo\?id=(\d{10,15}-[0-9a-f]{8})&v=(\d{1,9})", url or "")
+    if not m:
+        return None
+    POSTERS.mkdir(exist_ok=True)
+    name = f"sub-{m[1]}-v{m[2]}.jpg"                  # une autre image = un autre nom ; une seule copie pour toute une série
+    if not (POSTERS / name).exists():
+        r = subprocess.run(["curl", "-s", "--max-time", "30", "--", url], capture_output=True)
+        if r.returncode != 0 or r.stdout[:3] != b"\xff\xd8\xff" or len(r.stdout) > 2_000_000:
+            return url
+        (POSTERS / name).write_bytes(r.stdout)
+    return RAW_BASE + name
+
+
+def event_from_valide(it):
+    """Un événement de la liste du Worker, recopié champ par champ (rien d'autre ne passe), ou None s'il est fini."""
+    texte = lambda k, n: "".join(c for c in str(it.get(k) or "") if not "\ud800" <= c <= "\udfff")[:n].strip()
+    prix = lambda k: float(it[k]) if isinstance(it.get(k), (int, float)) and not isinstance(it[k], bool) and 0 < it[k] <= 10_000 else None
+    if not re.fullmatch(r"sub-\d{10,15}-[0-9a-f]{8}(-\d{8})?", str(it.get("id"))):
+        raise RuntimeError("identifiant invalide")
+    start, end = datetime.strptime(it["start"], "%Y-%m-%dT%H:%M:%S"), datetime.strptime(it["end"], "%Y-%m-%dT%H:%M:%S")
+    if end.date() < TODAY:
+        return None
+    title, city, venue = texte("title", 200), texte("city", 100), texte("venue", 150)
+    if not title or not city or end < start:
+        raise RuntimeError("titre, ville ou dates manquants")
+    if it.get("lat") is None:                         # proposé depuis une ancienne app : lieu et ville en texte seulement
+        pos = situer_proposition(venue if venue != city else None, city)
+    else:
+        pos = [float(it["lat"]), float(it["lon"])]
+    if not (_wp_en_belgique(pos) and in_belgium(*pos)):
+        raise RuntimeError(f"hors de Belgique : {venue} {city}")     # ce fichier est belge ; l'app le reçoit par /evenements
+    link = _lien_propose(it.get("url"))
+    ev = {
+        "id": it["id"], "title": title, "category": it.get("category") if it.get("category") in CATEGORIES else "culture",
+        "venue": venue or city, "city": city, "lat": pos[0], "lon": pos[1],
+        "start": start.isoformat(timespec="seconds"), "end": end.isoformat(timespec="seconds"), "time_known": True, "end_known": True,
+        "image": _affiche_validee(it.get("image")), "page_url": link, "url": link, "summary": texte("summary", 600),
+        "price_from": None if it.get("free") is True else prix("price_from"), "price_max": None if it.get("free") is True else prix("price_max"),
+        "free": True if it.get("free") is True else None, "audience": [], "tags": [], "source": "Proposé via l'app",
+    }
+    for k, n in (("organizer", 60), ("address", 200)):
+        if texte(k, n):
+            ev[k] = texte(k, n)
+    return ev
+
+
+def store_des_valides(data, store):
+    """Refait la liste à partir de celle du Worker. Un événement illisible ou au lieu introuvable ne bloque pas les autres : on garde
+    sa version d'avant s'il en avait une, et il est signalé à chaque passage."""
+    avant, neuf, vus = {e["id"]: e for e in store}, [], set()
+    for it in data["events"]:
+        ident = str(it.get("id")) if isinstance(it, dict) else "?"
+        if ident in vus:
+            continue
+        vus.add(ident)
+        try:
+            ev = event_from_valide(it)
+        except Exception as ex:
+            titre = it.get("title") if isinstance(it, dict) else "?"
+            print(f"  ! proposition {titre} : {ex}", file=sys.stderr)
+            REPORT.append({"source": f"Proposition : {titre}", "ok": False, "erreur": str(ex)[:300]})
+            ev = avant.get(ident)
+        if ev:
+            neuf.append({**ev, "_valide": True})
+    partis = vus | set(map(str, data["retires"]))
+    return neuf + [e for e in store if not e.get("_valide") and e["id"] not in partis]
+
+
 def submissions():
-    """Récupère les propositions acceptées dans la boîte et les ajoute aux événements."""
+    """Les événements proposés par les organisateurs et acceptés par Dylan. Une panne ne retire jamais rien : on rend la
+    dernière liste connue."""
     store = json.loads(SUBMITTED_STORE.read_text()) if SUBMITTED_STORE.exists() else []
+    finis = lambda l: [e for e in l if datetime.fromisoformat(e["end"]).date() >= TODAY]
+    publier = lambda l: [{k: v for k, v in e.items() if k != "_valide"} for e in finis(l)]
+    ACK_FILE.write_text("[]")                # rien à accuser tant que rien n'est pris
     if not os.environ.get("INBOX_TOKEN"):
         REPORT.append({"source": "Propositions de l'app", "ok": False, "erreur": "INBOX_TOKEN absent : ignorées"})
-        return store
+        return publier(store)
+    ack = []
+    try:
+        data = liste_valides()
+        if data is not None:
+            store = store_des_valides(data, store)
+            bilan = {"en_ligne": len(data["events"]), "publies": len(store)}
+            if data.get("kvIndisponible") is True:
+                REPORT.append({"source": "Propositions d'avant le 16/12", "ok": False,
+                               "erreur": "l'ancien stockage ne répond pas : reprises plus tard, rien n'est effacé"})
+        else:
+            ack, n = anciennes_propositions(store)
+            bilan = {"recues": len(ack), "nouvelles": n}
+    except Exception as ex:
+        print(f"  ! propositions : {ex}", file=sys.stderr)
+        REPORT.append({"source": "Propositions de l'app", "ok": False, "erreur": f"{str(ex)[:250]} (dernière liste gardée)"})
+        return publier(store)
+    store = finis(store)
+    SUBMITTED_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+    for p in POSTERS.glob("sub-*.jpg"):      # l'affiche d'un événement annulé, corrigé ou fini ne reste pas en ligne
+        if not any(e.get("image") == RAW_BASE + p.name for e in store):
+            p.unlink()
+    ACK_FILE.write_text(json.dumps(ack))     # on ne vide la boîte qu'une fois le travail bien enregistré (étape suivante)
+    REPORT.append({"source": "Propositions de l'app", "ok": True, **bilan})
+    return publier(store)
+
+
+def anciennes_propositions(store):
+    """Ancien circuit, tant que le Worker n'est pas à jour : ajoute à store ce qui est accepté, rend (à accuser, nouvelles).
+    Une proposition en échec (lieu introuvable…) n'est PAS accusée : elle reste dans la boîte et dans le rapport (avant le
+    16/12, elle était effacée sans avoir été publiée)."""
     known, ack, n = {e["id"] for e in store}, [], 0
     for it in _box("/accepted"):
-        ack.append(it["id"])
-        if "sub-" + it["id"] in known:
-            continue
-        try:
-            ev = event_from_submission(it)
+        if "sub-" + it["id"] not in known:
+            try:
+                ev = event_from_submission(it)
+            except Exception as ex:
+                print(f"  ! proposition {it.get('title')} : {ex}", file=sys.stderr)
+                REPORT.append({"source": f"Proposition : {it.get('title')}", "ok": False, "erreur": str(ex)[:300]})
+                continue
             if ev:
                 store.append(ev)
                 n += 1
-        except Exception as ex:
-            print(f"  ! proposition {it.get('title')} : {ex}", file=sys.stderr)
-            REPORT.append({"source": f"Proposition : {it.get('title')}", "ok": False, "erreur": str(ex)[:300]})
-    store = [e for e in store if datetime.fromisoformat(e["end"]).date() >= TODAY]
-    SUBMITTED_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
-    ACK_FILE.write_text(json.dumps(ack))     # on ne vide la boîte qu'une fois le travail bien enregistré (étape suivante)
-    REPORT.append({"source": "Propositions de l'app", "ok": True, "recues": len(ack), "nouvelles": n})
-    return store
+        ack.append(it["id"])
+    return ack, n
 
 
 def acknowledge():
@@ -2946,9 +3591,23 @@ def _wp_texte(v, n):
     """Champ d'un agenda tiers : du texte seulement, sans balise ni caractère invisible, de longueur bornée."""
     if not isinstance(v, str):
         return ""
-    v = html.unescape(re.sub(r"<[^>]+>", " ", v[:5000]))
+    v = html.unescape(re.sub(r"<[^<>]+>", " ", v[:5000]))
+    # revue du 15/12 : des sites écrivent leurs balises en toutes lettres (« &lt;div class=… &gt; », Plaza de Mons) ;
+    # décodées, elles arrivaient telles quelles dans le résumé. Second passage, plus une balise coupée en fin de texte.
+    v = re.sub(r"<[A-Za-z/!][^<>]*(>|$)", " ", v)
     v = "".join(" " if unicodedata.category(c) in ("Cc", "Zl", "Zp") else "" if unicodedata.category(c) in ("Cf", "Cs") else c for c in v)
     return re.sub(r"\s+", " ", v).strip()[:n]
+
+
+_WP_COURRIEL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+_WP_PORTABLE = re.compile(r"(?<![\d+])(?:\+32\s?|0032\s?|0)4\d{2}(?:[\s./-]?\d){6}(?!\d)")
+
+
+def _wp_sans_contact(v):
+    """Résumé sans adresse mail ni numéro de portable (revue du 15/12 : des agendas communaux publient le portable ou
+    l'adresse gmail de particuliers qui animent un atelier ; Vivyo n'a pas à les republier, la page de la source les garde)."""
+    v = _WP_PORTABLE.sub(" ", _WP_COURRIEL.sub(" ", v))
+    return re.sub(r"\s+", " ", v).strip()
 
 
 def _wp_lien(v, schema=r"https?"):
@@ -3002,6 +3661,8 @@ def wordpress_agendas(sources=None, dans_le_pays=None, situer=None):
         if not s.get("enabled", True):
             continue
         try:
+            if belgique and temps_ecoule(FIN_SOURCES):     # revue du 15/12 : 48 agendas lus l'un après l'autre (25 s au plus
+                raise RuntimeError("temps écoulé : relu au passage suivant")   # chacun) ; passé 18 min, on garde la lecture précédente
             api = s["url"].rstrip("/") + f"/wp-json/tribe/events/v1/events?per_page=50&start_date={TODAY.isoformat()}"
             items = json.loads(fetch(api, timeout=25)).get("events", [])
             limite, vus = s.get("max_dates_par_titre"), {}     # spectacle rejoué sans cesse : seulement les prochaines dates
@@ -3015,6 +3676,8 @@ def wordpress_agendas(sources=None, dans_le_pays=None, situer=None):
                     ed = datetime.fromisoformat(str(it.get("end_date") or it["start_date"]).replace(" ", "T")).replace(tzinfo=None)
                     if not title or re.match(r"(ferm[ée]|fermeture|closed)\b", title, re.I):
                         continue            # « Fermé » : un jour de fermeture, pas un événement
+                    if s.get("ignore_titles") and re.search(s["ignore_titles"], title):
+                        continue            # séances scolaires, stages : pas une sortie (réglage de sources.json)
                     if ed.date() < TODAY or ed < sd or sd.date() > TODAY + timedelta(days=550) or (ed - sd).days > 200:
                         continue            # passé, à l'envers, trop lointain ou « éternel »
                     if limite:
@@ -3054,7 +3717,7 @@ def wordpress_agendas(sources=None, dans_le_pays=None, situer=None):
                         "title": title, "category": category, "venue": venue, "city": city, "lat": float(pos[0]), "lon": float(pos[1]),
                         "start": sd.isoformat(timespec="seconds"), "end": ed.isoformat(timespec="seconds"),
                         "image": _wp_lien(image.get("url"), "https"), "page_url": page,
-                        "url": site_web or page, "summary": _wp_texte(it.get("description"), 300),
+                        "url": site_web or page, "summary": _wp_sans_contact(_wp_texte(it.get("description"), 400))[:300].rstrip(),
                         "price_from": None if free or not price else float(price.group().replace(",", ".")), "free": free or None,
                         "audience": [], "tags": noms[:4],
                         "source": s["name"],
@@ -3637,6 +4300,19 @@ def enrich_from_pages(events, limit=300, ai_limit=25):
     REPORT.append({"source": "Pages des billetteries", "ok": True, "pages_lues": fetched, "pages_lues_par_ia": asked})
 
 
+_JOUR_RELEVE = re.compile(r"\d{4}-\d{2}-\d{2}$")
+
+
+def interesses_valides(e):
+    """Nombre d'intéressés relevé sur Facebook (un minimum, jamais arrondi) et date du relevé : les deux ou aucun.
+    Jamais 0 ni vide pour « inconnu » : un champ illisible est retiré (20/12/2026, champs `interested` et `interested_at`)."""
+    n, jour = e.get("interested"), e.get("interested_at")
+    if isinstance(n, bool) or not isinstance(n, int) or n < 1 or not isinstance(jour, str) or not _JOUR_RELEVE.match(jour):
+        e.pop("interested", None)
+        e.pop("interested_at", None)
+    return e
+
+
 def _richness(e):
     """Pour choisir la meilleure fiche entre deux doublons."""
     return (e.get("source") == "manuel", bool(e.get("image")), e.get("price_from") is not None or bool(e.get("free")),
@@ -3669,6 +4345,10 @@ def merge_duplicates(events):
             continue
         merged += 1
         best, other = (e, twin) if _richness(e) > _richness(twin) else (twin, e)
+        interesses_valides(best)
+        interesses_valides(other)
+        if (other.get("interested") or 0) > (best.get("interested") or 0):      # le chiffre Facebook reste sur la fiche retenue
+            best["interested"], best["interested_at"] = other["interested"], other["interested_at"]
         if other["id"].startswith("web-le-forum"):      # le titre français du site, pas celui de la billetterie (« Swan Lake »)
             best["title"] = other["title"]
         for k in ("image", "image_credit", "url", "page_url", "end"):
@@ -4660,14 +5340,18 @@ def main():
         except Exception as ex:
             print(f"{name}: ÉCHEC ({ex})", file=sys.stderr)
         note_duree(name, t)
+    noms_ia = set()
+    try:                            # 14/12 : la même soirée vue par un rendez-vous vérifié et par un agenda lu par l'IA
+        noms_ia = {s.get("name") for s in json.loads((HERE / "sources.json").read_text())["pages"] if s.get("agenda_ia")}
+        rdv = [e for e in events if str(e.get("id", "")).startswith("rdv-")]
+        events = [e for e in events if e.get("source") not in noms_ia or not any(meme_soiree(e, r) for r in rdv)]
+    except Exception as ex:
+        print(f"Doublons rendez-vous / agendas : ÉCHEC ({ex})", file=sys.stderr)
+    # les événements des organisateurs, validés par Dylan, sont mis de côté ICI et reviennent tels quels juste avant l'écriture
+    valides = [e for e in events if est_valide_par_dylan(e)]
+    events = remplacees_par_un_valide([e for e in events if not est_valide_par_dylan(e)], valides)
     t = time.time()
-    seen, uniq = set(), []
-    for e in sorted(events, key=lambda x: x["start"]):
-        k = (re.sub(r"\W+", "", e["title"].lower()), e["start"][:10])
-        if k not in seen:
-            seen.add(k)
-            uniq.append(e)
-    uniq = merge_duplicates(uniq)
+    uniq = sans_doublons(events, noms_ia)
     note_duree("Doublons", t)
     try:
         old = {e["id"]: e for e in json.loads(OUT.read_text())["events"]
@@ -4719,12 +5403,17 @@ def main():
     note_duree("Photos des événements", t)
     t = time.time()
     try:                                            # 8/12/2026 : photos des hôtels (appels gratuits), seulement avec « photos_gratuites »
-        photos_hebergements(uniq)
+        photos_hebergements(uniq + valides)         # lit seulement où sont les événements
     except Exception as ex:                         # une erreur ici ne doit jamais bloquer la mise à jour des événements
         print(f"Photos des hôtels : ÉCHEC ({ex})", file=sys.stderr)
         REPORT.append({"source": "Google : photos des hôtels (gratuit)", "ok": False,
                        "erreur": str(ex).replace(os.environ.get("GOOGLE_PLACES_KEY") or "\0", "***")[:200]})
     note_duree("Photos des hôtels", t)
+    try:
+        photo_du_lieu_des_valides(valides)
+    except Exception as ex:                         # sans photo, l'app montre la carte Vivyo
+        REPORT.append({"source": "Photos des lieux (propositions)", "ok": False, "erreur": str(ex)[:200]})
+    uniq = sorted(uniq + valides, key=lambda e: e["start"])      # ils reviennent : plus rien ne touche au contenu ensuite
     for e in uniq:
         fiches.finir(e)                             # lien des billets, prix cohérents, pas de champ vide
     try:                                            # combien de fiches complètes, champ par champ (fiches_completes.py)

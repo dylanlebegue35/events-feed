@@ -41,7 +41,8 @@ jobs:
           python-version: "3.12"
       - name: Événements des villes de France
         env:
-          TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}   # la seule clé utile ; sans elle, Ticketmaster est sauté
+          TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}   # sans elle, Ticketmaster est sauté
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }} # agendas lus par l'IA (fr/agendas_ia.json, plafond par jour) ; sans elle, sautés
         run: python3 -u fr/robot_fr.py
       - name: Enregistrer (seulement fr/)
         env:

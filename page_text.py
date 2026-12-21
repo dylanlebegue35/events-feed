@@ -48,17 +48,99 @@ def fetch(url, timeout=30, max_octets=None):
     return corps.decode("utf-8", errors="ignore")
 
 
+BLOCS_SANS_TEXTE = ("script", "style", "noscript", "svg", "nav", "footer", "header")
+_OUVRE_BLOC = re.compile(r"<(" + "|".join(BLOCS_SANS_TEXTE) + r")\b", re.I)
+_FERME_BLOC = {t: re.compile(r"</" + t + ">", re.I) for t in BLOCS_SANS_TEXTE}
+_BALISE_A = re.compile(r"<a[^<>]*>", re.I)
+_BALISE_IMG = re.compile(r"<img[^<>]*>", re.I)
+_BALISE_META = re.compile(r"<meta[^<>]*", re.I)
+_FERME_LIEN = re.compile(r"</a>", re.I)
+
+
+def _joindre(base, lien):
+    """urljoin, sans jamais planter : une adresse impossible (« http://[x ») ferait tomber toute la page."""
+    try:
+        return urljoin(base, lien)
+    except ValueError:
+        return ""
+
+
+def _attribut(balise, nom):
+    """Valeur du dernier attribut « nom » d'une balise (comme l'ancienne regex gourmande), sinon None.
+    Cherché dans la seule balise, déjà coupée au premier « < » ou « > » : jamais au-delà."""
+    vals = re.findall(r"(?:" + nom + r')=["\']([^"\'<>]+)["\']', balise[2:], re.I)
+    return vals[-1] if vals else None
+
+
+def _sans_blocs(page):
+    """Retire <script>…</script>, <nav>…</nav>… en un seul passage. Revue du 15/12 : la regex « <nav\\b.*?</nav> »
+    relisait toute la page à chaque « <nav » jamais fermé (80 Ko piégés : 5 s, 1 Mo : plusieurs minutes, 10 Mo : des
+    heures, robot bloqué sans que le délai de curl n'y puisse rien). Comme avant, un bloc jamais fermé reste dans le texte."""
+    out, i, sans_fin = [], 0, set()
+    while True:
+        m = _OUVRE_BLOC.search(page, i)
+        if not m:
+            out.append(page[i:])
+            return "".join(out)
+        t = m.group(1).lower()
+        f = None if t in sans_fin else _FERME_BLOC[t].search(page, m.end())
+        if not f:                       # jamais fermé : plus la peine de chercher la fin de ce bloc-là
+            sans_fin.add(t)
+            out.append(page[i:m.end()])
+            i = m.end()
+            continue
+        out.append(page[i:m.start()] + " ")
+        i = f.end()
+
+
+def _liens(page, base):
+    """[texte](url) pour chaque lien, en un seul passage (même raison : « (.*?)</a> » relisait la page à chaque lien)."""
+    out, i, pos = [], 0, 0
+    while True:
+        m = _BALISE_A.search(page, pos)
+        href = _attribut(m.group(), "href") if m else None
+        if m and not href:              # <a> sans lien (ancre…) : laissé tel quel
+            pos = m.end()
+            continue
+        f = _FERME_LIEN.search(page, m.end()) if m else None
+        if not f:                       # plus de lien fermé dans la suite de la page
+            out.append(page[i:])
+            return "".join(out)
+        texte = re.sub(r"<[^<>]+>", " ", page[m.end():f.start()]).strip()
+        out.append(f"{page[i:m.start()]} [{texte}]({_joindre(base, href)}) ")
+        i = pos = f.end()
+
+
+def _image_principale(page):
+    for m in _BALISE_META.finditer(page):
+        b = m.group()
+        p = re.search(r'property=["\']og:image["\']', b, re.I)
+        if p:
+            c = re.findall(r'content=["\']([^"\'<>]+)', b[p.end() + 1:], re.I)   # écrit après « property » (comme avant)
+            if c:
+                return c[-1]
+    return None
+
+
+def _image_en_texte(m, base):
+    src = _attribut(m.group(), "data-src|src")
+    return f" ![img]({_joindre(base, src)}) " if src else m.group()
+
+
+TO_TEXT_MAX_HTML = 4_000_000            # au-delà, la page est coupée (la plus grosse page lue, Marché Gare, fait 1,8 Mo)
+
+
 def to_text(page, base, limit=60000):
-    page = re.sub(r"<(script|style|noscript|svg|nav|footer|header)\b.*?</\1>", " ", page, flags=re.S | re.I)
-    og = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', page, re.I)
+    """Texte d'une page. Toutes les recherches restent proportionnelles à la taille de la page (revue du 15/12) :
+    une balise s'arrête au premier « < » ou « > », jamais au bout d'une page piégée."""
+    page = page[:TO_TEXT_MAX_HTML]
+    page = _sans_blocs(page)
+    og = _image_principale(page)
     # garde les liens et images sous forme [texte](url) / ![](url)
-    page = re.sub(r'<img[^>]+(?:data-src|src)=["\']([^"\']+)["\'][^>]*>',
-                  lambda m: f" ![img]({urljoin(base, m.group(1))}) ", page, flags=re.I)
-    page = re.sub(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>',
-                  lambda m: f" [{re.sub('<[^>]+>', ' ', m.group(2)).strip()}]({urljoin(base, m.group(1))}) ",
-                  page, flags=re.S | re.I)
-    text = html.unescape(re.sub(r"<[^>]+>", "\n", page))
+    page = _BALISE_IMG.sub(lambda m: _image_en_texte(m, base), page)
+    page = _liens(page, base)
+    text = html.unescape(re.sub(r"<[^<>]+>", "\n", page))
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n\s*\n+", "\n", text).strip()
-    head = f"[image principale de la page : {urljoin(base, og.group(1))}]\n" if og else ""
+    head = f"[image principale de la page : {_joindre(base, og)}]\n" if og else ""
     return (head + text)[:limit]
