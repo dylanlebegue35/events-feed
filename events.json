@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-21T01:53:41",
+  "generated": "2026-12-21T12:35:11",
   "events": [
+    {
+      "id": "web-grand-curtius-li-ge-espace-c-sar-franck-2022-01-12",
+      "title": "Espace César Franck",
+      "category": "expo",
+      "venue": "Grand Curtius",
+      "city": "Liège",
+      "lat": 50.6471353,
+      "lon": 5.5835333,
+      "start": "2022-01-12T10:00:00",
+      "end": "2027-03-07T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-25b6819a3ceb63183c98.jpg",
+      "page_url": "https://www.grandcurtius.be/fr/actualites/exposition/un-espace-cesar-franck-au-grand-curtius",
+      "url": "https://www.grandcurtius.be/fr/actualites/exposition/un-espace-cesar-franck-au-grand-curtius",
+      "summary": "Dans le parcours du Grand Curtius, on découvre la console de l'orgue Cavaillé-Coll de César Franck, le manuscrit des Variations symphoniques et le piano Serrurier-Bovy. Un piano Erard ayant appartenu au compositeur et des documents anciens complètent l'exposition.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "découverte"
+      ],
+      "source": "Grand Curtius (Liège)"
+    },
     {
       "id": "web-visithuy-l-invention-cach-e-2026-05-25",
       "title": "L'invention cachée",
@@ -204,7 +226,7 @@
       "start": "2026-11-20T10:00:00",
       "end": "2026-12-27T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/choisie-huy-maison-pere-noel.jpg",
-      "page_url": "https://www.huy.be/agenda/maison-du-pere-noel-des-associations?u=aa2686cdb0184105a2e2a3f19f00854a",
+      "page_url": null,
       "url": "https://www.visithuy.be",
       "summary": "La Maison du Père Noël se déroule à Huy du 20 novembre au 27 décembre 2026. La page annonce seulement « un programme riche d'animations », sans précision sur les activités proposées.",
       "price_from": null,
@@ -233,6 +255,28 @@
       "price_from": null,
       "free": null,
       "audience": [],
+      "tags": [],
+      "source": "Ville de Huy"
+    },
+    {
+      "id": "web-ville-de-huy-maison-du-p-re-no-l-des-associations-2026-11-20",
+      "title": "Maison du Père Noël des Associations",
+      "category": "family",
+      "venue": "Maison du Père Noël",
+      "city": "Huy",
+      "lat": 50.5030983,
+      "lon": 5.1730226,
+      "start": "2026-11-20T10:00:00",
+      "end": "2026-12-27T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5e45f10c7e2a674d1b5a.jpg",
+      "page_url": "https://www.huy.be/agenda/maison-du-pere-noel-des-associations?u=aa2686cdb0184105a2e2a3f19f00854a",
+      "url": "https://www.huy.be/agenda/maison-du-pere-noel-des-associations?u=aa2686cdb0184105a2e2a3f19f00854a",
+      "summary": "La Maison du Père Noël des Associations est ouverte du 20 novembre au 27 décembre.",
+      "price_from": null,
+      "free": null,
+      "audience": [
+        "family"
+      ],
       "tags": [],
       "source": "Ville de Huy"
     },
@@ -1784,6 +1828,26 @@
       "interested_at": "2026-12-20"
     },
     {
+      "id": "web-grand-curtius-li-ge-expo-sur-les-murs-4-par-le-mus-e-hors-les-murs-2026-12-21",
+      "title": "Expo « Sur les murs #4 » par Le Musée Hors les Murs",
+      "category": "expo",
+      "venue": "Grand Curtius",
+      "city": "Liège",
+      "lat": 50.6471353,
+      "lon": 5.5835333,
+      "start": "2026-12-21T10:00:00",
+      "end": "2027-01-10T20:00:00",
+      "image": "https://www.grandcurtius.be/sites/default/files/styles/hd/public/2026-11/bandeau%20titre%20sur_les_murs_S_2025_dec_Curtius_0.jpg?itok=Iqn5kPW0",
+      "page_url": "https://www.grandcurtius.be/fr/actualites/exposition/expo-sur-les-murs-4-par-le-musee-hors-les-murs",
+      "url": "https://www.grandcurtius.be/fr/actualites/exposition/expo-sur-les-murs-4-par-le-musee-hors-les-murs",
+      "summary": "Exposition à la Galerie vitrée du Grand Curtius présentant les créations des participants aux ateliers autour d'une enseigne historique de la Compagnie des Wagons-Lits liée à Angleur. Ouverte jusqu'au 10 janvier 2027, de 10h à 18h sauf le mardi.",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [],
+      "source": "Grand Curtius (Liège)"
+    },
+    {
       "id": "nuit2-ld-9bea49fc0f2fc1",
       "title": "Dieren vieren kerst",
       "category": "culture",
@@ -1962,7 +2026,32 @@
       "tags": [
         "Action",
         "Animation",
-        "Aventure",
+        "Aventure"
+      ],
+      "source": "Plaza Arthouse Cinema (Mons)",
+      "time_known": true,
+      "end_known": true
+    },
+    {
+      "id": "wp-plaza-arthouse-cinema-mons-carmen-l-oiseau-rebelle-2026-12-21-6761bd03",
+      "title": "Carmen, l’oiseau rebelle",
+      "category": "cinema",
+      "venue": "Plaza Arthouse Cinema",
+      "city": "Mons",
+      "lat": 50.4553269,
+      "lon": 3.9534425,
+      "start": "2026-12-21T11:00:00",
+      "end": "2026-12-21T12:50:00",
+      "image": "https://plaza-mons.be/wp-content/uploads/2026/12/carmen-loiseau-rebelle-scaled.jpeg",
+      "page_url": "https://plaza-mons.be/film/carmen-loiseau-rebelle/2026-12-21",
+      "url": "https://plaza-mons.be/film/carmen-loiseau-rebelle/2026-12-21",
+      "summary": "Bande annonce Bande annonce",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Animation",
+        "Drame",
         "Nouveauté"
       ],
       "source": "Plaza Arthouse Cinema (Mons)",
@@ -2546,8 +2635,7 @@
       "free": null,
       "audience": [],
       "tags": [
-        "Drame",
-        "Nouveauté"
+        "Drame"
       ],
       "source": "Plaza Arthouse Cinema (Mons)",
       "time_known": true,
@@ -2856,8 +2944,7 @@
       "audience": [],
       "tags": [
         "Drame",
-        "Film Historique",
-        "Nouveauté"
+        "Film Historique"
       ],
       "source": "Plaza Arthouse Cinema (Mons)",
       "time_known": true,
@@ -3033,8 +3120,7 @@
       "audience": [],
       "tags": [
         "Drame",
-        "Film Historique",
-        "Nouveauté"
+        "Film Historique"
       ],
       "source": "Plaza Arthouse Cinema (Mons)",
       "time_known": true,
@@ -3439,6 +3525,32 @@
       "end_known": true
     },
     {
+      "id": "wp-plaza-arthouse-cinema-mons-carmen-l-oiseau-rebelle-2026-12-22-dada7406",
+      "title": "Carmen, l’oiseau rebelle",
+      "category": "cinema",
+      "venue": "Plaza Arthouse Cinema",
+      "city": "Mons",
+      "lat": 50.4553269,
+      "lon": 3.9534425,
+      "start": "2026-12-22T11:00:00",
+      "end": "2026-12-22T12:50:00",
+      "image": "https://plaza-mons.be/wp-content/uploads/2026/12/carmen-loiseau-rebelle-scaled.jpeg",
+      "page_url": "https://plaza-mons.be/film/carmen-loiseau-rebelle/2026-12-22",
+      "url": "https://plaza-mons.be/film/carmen-loiseau-rebelle/2026-12-22",
+      "summary": "Bande annonce Bande annonce",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Animation",
+        "Drame",
+        "Nouveauté"
+      ],
+      "source": "Plaza Arthouse Cinema (Mons)",
+      "time_known": true,
+      "end_known": true
+    },
+    {
       "id": "fb-4680016355566183",
       "title": "Cours de Yoga à Louvain-la-Neuve",
       "category": "wellness",
@@ -3738,8 +3850,7 @@
       "audience": [],
       "tags": [
         "Drame",
-        "Film Historique",
-        "Nouveauté"
+        "Film Historique"
       ],
       "source": "Plaza Arthouse Cinema (Mons)",
       "time_known": true,
@@ -4422,8 +4533,7 @@
       "audience": [],
       "tags": [
         "Drame",
-        "Film Historique",
-        "Nouveauté"
+        "Film Historique"
       ],
       "source": "Plaza Arthouse Cinema (Mons)",
       "time_known": true,
@@ -4635,8 +4745,7 @@
       "free": null,
       "audience": [],
       "tags": [
-        "Drame",
-        "Nouveauté"
+        "Drame"
       ],
       "source": "Plaza Arthouse Cinema (Mons)",
       "time_known": true,
@@ -4869,6 +4978,52 @@
       "source": "Facebook (extension)",
       "interested": 39,
       "interested_at": "2026-12-17"
+    },
+    {
+      "id": "web-ville-de-huy-samy-le-magicien-spectacle-de-magie-2026-12-23",
+      "title": "Samy le magicien - Spectacle de magie",
+      "category": "family",
+      "venue": "Maison du Père Noël",
+      "city": "Huy",
+      "lat": 50.5030983,
+      "lon": 5.1730226,
+      "start": "2026-12-23T10:00:00",
+      "end": "2026-12-23T10:00:00",
+      "image": null,
+      "page_url": "https://www.huy.be/agenda/samy-le-magicien-spectacle-de-magie-maison-du-pere?u=77c662826a304627a6969508b45c0984",
+      "url": "https://www.huy.be/agenda/samy-le-magicien-spectacle-de-magie-maison-du-pere?u=77c662826a304627a6969508b45c0984",
+      "summary": "Spectacle de magie de Samy le magicien à la Maison du Père Noël.",
+      "price_from": null,
+      "free": null,
+      "audience": [
+        "family"
+      ],
+      "tags": [],
+      "source": "Ville de Huy"
+    },
+    {
+      "id": "wp-plaza-arthouse-cinema-mons-ast-rix-le-royaume-de-nubie-2026-12-23-f1d6e136",
+      "title": "Astérix – Le Royaume de Nubie",
+      "category": "cinema",
+      "venue": "Plaza Arthouse Cinema",
+      "city": "Mons",
+      "lat": 50.4553269,
+      "lon": 3.9534425,
+      "start": "2026-12-23T11:00:00",
+      "end": "2026-12-23T12:46:00",
+      "image": "https://plaza-mons.be/wp-content/uploads/2026/12/astrix-fr-rgb-m-original.jpg",
+      "page_url": "https://plaza-mons.be/film/asterix-le-royaume-de-nubie-2/2026-12-23",
+      "url": "https://plaza-mons.be/film/asterix-le-royaume-de-nubie-2/2026-12-23",
+      "summary": "Bande annonce Bande annonce",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Nouveauté"
+      ],
+      "source": "Plaza Arthouse Cinema (Mons)",
+      "time_known": true,
+      "end_known": true
     },
     {
       "id": "fbx-1502647714930217",
@@ -5407,6 +5562,30 @@
       "source": "Facebook (extension)",
       "interested": 8,
       "interested_at": "2026-12-17"
+    },
+    {
+      "id": "wp-plaza-arthouse-cinema-mons-camembert-2026-12-23-40c61704",
+      "title": "Camembert",
+      "category": "cinema",
+      "venue": "Plaza Arthouse Cinema",
+      "city": "Mons",
+      "lat": 50.4553269,
+      "lon": 3.9534425,
+      "start": "2026-12-23T18:00:00",
+      "end": "2026-12-23T19:51:00",
+      "image": "https://plaza-mons.be/wp-content/uploads/2026/12/camembert-cineart-def-original.jpg",
+      "page_url": "https://plaza-mons.be/film/camembert/2026-12-23",
+      "url": "https://plaza-mons.be/film/camembert/2026-12-23",
+      "summary": "Bande annonce Bande annonce",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Nouveauté"
+      ],
+      "source": "Plaza Arthouse Cinema (Mons)",
+      "time_known": true,
+      "end_known": true
     },
     {
       "id": "fbx-1864317068343885",
@@ -6712,7 +6891,7 @@
     {
       "id": "web-trefpunt-gand-kerst-links-van-de-kerk-uw-favoriete-kerst-2026-12-24-8f16f07e",
       "title": "Kerst // Links van de kerk: uw favoriete kerststal",
-      "category": "culture",
+      "category": "theatre",
       "venue": "Trefpunt Café",
       "city": "Gand",
       "lat": 51.0561,
@@ -7970,6 +8149,46 @@
       "source": "Facebook (extension)",
       "interested": 109,
       "interested_at": "2026-12-20"
+    },
+    {
+      "id": "web-ville-de-huy-ylitis-spectacle-musical-avec-le-duo-sloucha-2026-12-26",
+      "title": "Ylitis - Spectacle musical avec le Duo Slouchaï",
+      "category": "concert",
+      "venue": "Maison du Père Noël",
+      "city": "Huy",
+      "lat": 50.5030983,
+      "lon": 5.1730226,
+      "start": "2026-12-26T10:00:00",
+      "end": "2026-12-26T10:00:00",
+      "image": null,
+      "page_url": "https://www.huy.be/agenda/ylitis-spectacle-musical-avec-le-duo-slouchai?u=c19a152087774045934d264e74f8c7d1",
+      "url": "https://www.huy.be/agenda/ylitis-spectacle-musical-avec-le-duo-slouchai?u=c19a152087774045934d264e74f8c7d1",
+      "summary": "Spectacle musical Ylitis avec le Duo Slouchaï à la Maison du Père Noël.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ville de Huy"
+    },
+    {
+      "id": "web-ville-de-huy-no-l-au-th-tre-pas-de-trois-2026-12-26",
+      "title": "Noël au Théâtre - Pas de Trois",
+      "category": "theatre",
+      "venue": "Huy",
+      "city": "Huy",
+      "lat": 50.5180856,
+      "lon": 5.2408138,
+      "start": "2026-12-26T10:00:00",
+      "end": "2026-12-26T10:00:00",
+      "image": null,
+      "page_url": "https://www.huy.be/agenda/noel-au-theatre-pas-de-trois?u=0c9a812970ae4d06a610b3c3ae4c9206",
+      "url": "https://www.huy.be/agenda/noel-au-theatre-pas-de-trois?u=0c9a812970ae4d06a610b3c3ae4c9206",
+      "summary": "Spectacle « Pas de Trois » proposé dans le cadre de « Noël au Théâtre ».",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ville de Huy"
     },
     {
       "id": "fbx-2134248463842304",
@@ -9756,10 +9975,10 @@
       "id": "web-fuse-bruxelles-fuse-presents-imprint-night-w-deniro-markus-suckut-border-one-dow",
       "title": "Fuse presents: Imprint night w/ Deniro, Markus Suckut, Border One & Downside",
       "category": "party",
-      "venue": "Fuse (Room 01)",
+      "venue": "Fuse Brussels",
       "city": "Bruxelles",
-      "lat": 50.8467372,
-      "lon": 4.352493,
+      "lat": 50.8353591,
+      "lon": 4.3447628,
       "start": "2026-12-26T23:00:00",
       "end": "2026-12-27T08:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-4a1d1b20d4700fba2063.png",
@@ -10512,6 +10731,28 @@
       "source": "Facebook (extension)",
       "interested": 14,
       "interested_at": "2026-12-20"
+    },
+    {
+      "id": "web-ville-de-huy-projection-de-dessins-anim-s-internationaux-2026-12-27",
+      "title": "Projection de dessins animés internationaux",
+      "category": "cinema",
+      "venue": "Maison du Père Noël",
+      "city": "Huy",
+      "lat": 50.5030983,
+      "lon": 5.1730226,
+      "start": "2026-12-27T10:00:00",
+      "end": "2026-12-27T10:00:00",
+      "image": null,
+      "page_url": "https://www.huy.be/agenda/projection-de-dessins-animes-internationaux-maison?u=ec65737053184cc0b320d491782e3548",
+      "url": "https://www.huy.be/agenda/projection-de-dessins-animes-internationaux-maison?u=ec65737053184cc0b320d491782e3548",
+      "summary": "Projection de dessins animés internationaux à la Maison du Père Noël.",
+      "price_from": null,
+      "free": null,
+      "audience": [
+        "family"
+      ],
+      "tags": [],
+      "source": "Ville de Huy"
     },
     {
       "id": "local-betch-betch-brunch-668",
@@ -12004,6 +12245,26 @@
       "source": "VisitHuy"
     },
     {
+      "id": "web-ville-de-huy-marche-guid-e-aux-flambeaux-dans-le-vieux-huy-2026-12-28",
+      "title": "Marche guidée aux flambeaux dans le Vieux Huy",
+      "category": "culture",
+      "venue": "Huy",
+      "city": "Huy",
+      "lat": 50.5180856,
+      "lon": 5.2408138,
+      "start": "2026-12-28T10:00:00",
+      "end": "2026-12-30T20:00:00",
+      "image": null,
+      "page_url": "https://www.huy.be/agenda/marche-guidee-aux-flambeaux-dans-le-vieux-huy?u=8294fbffb4c149258110fc899089763f",
+      "url": "https://www.huy.be/agenda/marche-guidee-aux-flambeaux-dans-le-vieux-huy?u=8294fbffb4c149258110fc899089763f",
+      "summary": "Marche guidée aux flambeaux dans le Vieux Huy, du 28 au 30 décembre.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ville de Huy"
+    },
+    {
       "id": "nuit2-ld-c96e0ab408e649",
       "title": "Keramiek : Ouder-kind kleiworkshop vanaf 8 jaar",
       "category": "workshop",
@@ -12317,7 +12578,6 @@
       "free": true,
       "audience": [],
       "tags": [
-        "soirée",
         "gratuit"
       ],
       "source": "Trefpunt (Gand)"
@@ -13927,7 +14187,7 @@
       "image": null,
       "page_url": null,
       "url": "https://shop.paylogic.com/b01d5a976cee46b0b93abe54e282b681",
-      "summary": "Soirée du Nouvel An 2027 « La boum des boomers – Génération 90's » à l'OM.",
+      "summary": "Nouvel An 2027 : la Boum des Boomers, génération 90's, à l'OM.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -14486,7 +14746,9 @@
       "price_from": 35.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "Théâtre de Liège",
       "end_known": true,
       "price_max": 55.0,
@@ -16131,13 +16393,11 @@
       "end": "2027-01-01T06:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-519e6c4bddac2cc1378d.png",
       "page_url": "https://reflektor.be/concert/le-nouvel-an-du-reflektor-curated-by-mopao/",
-      "url": "https://feverup.com/m/563650?srsltid=AY6E963ewOn0US3nIzRElyGhTsVDY0N4E-mynWRT6cEOl7J8g-H4s3kJ",
+      "url": "https://shop.paylogic.com/cf4442a96e5240328230aecc35edb4bf/",
       "summary": "Soirée du Nouvel An au Reflektor, organisée avec Mopao, de 23h à 6h : une nuit de fête aux sonorités afro, latino, caribéennes et brésiliennes, mêlant R&B, hip-hop, house et eurodance. Au programme : Cozy, Tari, Tala, Mopao, Major Mathilde, Riisloo et Labok.",
       "price_from": 12.0,
       "free": false,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [
         "soirée"
       ],
@@ -16145,16 +16405,16 @@
       "end_known": true,
       "price_max": 18.0,
       "time_known": true,
-      "tickets": "https://feverup.com/m/563650?srsltid=AY6E963ewOn0US3nIzRElyGhTsVDY0N4E-mynWRT6cEOl7J8g-H4s3kJ"
+      "tickets": "https://shop.paylogic.com/cf4442a96e5240328230aecc35edb4bf/"
     },
     {
       "id": "web-fuse-bruxelles-fuse-presents-nye-w-len-faki-steffi-2026-12-31",
       "title": "Fuse presents: NYE w/ Len Faki & Steffi",
       "category": "party",
-      "venue": "Fuse (Room 01)",
+      "venue": "Fuse Brussels",
       "city": "Bruxelles",
-      "lat": 50.8467372,
-      "lon": 4.352493,
+      "lat": 50.8353591,
+      "lon": 4.3447628,
       "start": "2026-12-31T23:00:00",
       "end": "2027-01-01T07:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-19aa7fc5b0fed3145f12.jpg",
@@ -16332,7 +16592,7 @@
       "image": null,
       "page_url": "https://trefpuntfestival.be/programma/kom-aftellen-bij-trefpunt",
       "url": "https://trefpuntfestival.be/programma/kom-aftellen-bij-trefpunt",
-      "summary": "Compte à rebours du Nouvel An au Trefpunt Café pour passer la nouvelle année en fin de soirée.",
+      "summary": "Compter à rebours ensemble au café Trefpunt pour le réveillon du Nouvel An.",
       "price_from": null,
       "free": true,
       "audience": [],
@@ -18587,7 +18847,7 @@
     {
       "id": "web-pays-de-herve-escape-game-du-pays-de-herve-2027-01-03",
       "title": "Escape Game du Pays de Herve",
-      "category": "geek",
+      "category": "family",
       "venue": "Maison du Tourisme du Pays de Herve",
       "city": "Herve",
       "lat": 50.6423916,
@@ -18655,8 +18915,8 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "wp-oyou-marchin-no-l-au-th-tre-obi-par-la-cie-artouzimut-11-2027-01-03-64427d71",
-      "title": "Noël au théâtre : « OBI » par la Cie Artouzimut (11h)",
+      "id": "wp-oyou-marchin-complet-no-l-au-th-tre-obi-par-la-cie-artou-2027-01-03-e6c361dc",
+      "title": "COMPLET ! Noël au théâtre : « OBI » par la Cie Artouzimut (11h)",
       "category": "theatre",
       "venue": "OYOU",
       "city": "Marchin",
@@ -18667,7 +18927,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5bbaa6ca07b2437682cf.png",
       "page_url": "https://www.oyou.be/evenements/noel-au-theatre-obi-par-la-cie-artouzimut-11h/",
       "url": "https://www.oyou.be/evenements/noel-au-theatre-obi-par-la-cie-artouzimut-11h/",
-      "summary": "Théâtre d’objet et musique Des histoires qui se déroulent au ﬁl des rouleaux de tissus multicolores. Petites histoires de rien du tout, pour le plaisir d’être là, ensemble, de savourer des nuages qui passent, une libellule qui se pose, des chemins qui se croisent. Moment théâtral ponctué de moments",
+      "summary": "Attention ! La représentation de 11h est complète. Par contre, il reste des places pour la représentation de 14h30 . Théâtre d’objet et musique Des histoires qui se déroulent au ﬁl des rouleaux de tissus multicolores. Petites histoires de rien du tout, pour le plaisir d’être là, ensemble, de savoure",
       "price_from": 5.0,
       "free": null,
       "audience": [],
@@ -18742,7 +19002,7 @@
     },
     {
       "id": "web-grand-curtius-li-ge-cr-amus-e-fabrique-ton-violon-fantastique-2027-01-03",
-      "title": "CréaMusée : fabrique ton violon fantastique",
+      "title": "Créamusée : Fabrique ton violon fantastique",
       "category": "workshop",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -18753,7 +19013,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a1353719b0b3b42aacf5.jpg",
       "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
       "url": "https://www.grandcurtius.be/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
-      "summary": "Les enfants de 6 à 12 ans, accompagnés, fabriquent un violon imaginaire à partir de carton, papier, matériaux de récupération et éléments décoratifs, inspiré de l'exposition « Quand Paganini rencontre Ysaÿe ». L'atelier gratuit se déroule au Grand Curtius, à Liège.",
+      "summary": "Atelier créatif pour enfants de 6 à 12 ans accompagnés : chacun fabrique un violon imaginaire (fleuri, monstrueux, féerique, baroque, etc.) à partir de carton, papier, matériaux de récupération et éléments décoratifs. L'activité est inspirée de l'exposition « Quand Paganini rencontre Ysaÿe : les vio",
       "price_from": null,
       "free": true,
       "audience": [
@@ -18898,6 +19158,28 @@
       "tickets": "https://www.ticketmaster.be/event/mon-premier-casse-noisette-tickets/1739859865",
       "address": "Place Raymond Lemaire, 1, 1348 Louvain-la-Neuve",
       "time_known": true
+    },
+    {
+      "id": "wp-oyou-marchin-no-l-au-th-tre-obi-par-la-cie-artouzimut-14-2027-01-03-f9321fbf",
+      "title": "Noël au théâtre : « OBI » par la Cie Artouzimut (14h30)",
+      "category": "theatre",
+      "venue": "OYOU",
+      "city": "Marchin",
+      "lat": 50.4654569,
+      "lon": 5.2371514,
+      "start": "2027-01-03T14:30:00",
+      "end": "2027-01-03T15:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5bbaa6ca07b2437682cf.png",
+      "page_url": "https://www.oyou.be/evenements/noel-au-theatre-obi-par-la-cie-artouzimut-14h30-copy/",
+      "url": "https://www.oyou.be/evenements/noel-au-theatre-obi-par-la-cie-artouzimut-14h30-copy/",
+      "summary": "Théâtre d’objet et musique Des histoires qui se déroulent au ﬁl des rouleaux de tissus multicolores. Petites histoires de rien du tout, pour le plaisir d’être là, ensemble, de savourer des nuages qui passent, une libellule qui se pose, des chemins qui se croisent. Moment théâtral ponctué de moments",
+      "price_from": 5.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Jeunesse"
+      ],
+      "source": "OYOU (Marchin)"
     },
     {
       "id": "fbx-1659863865512650",
@@ -19495,7 +19777,7 @@
       "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/b50042f7f147fc6d",
       "page_url": "https://www.abconcerts.be/fr/agenda/ambtenarenbal-2027/a10Qw00000FDTYJIA5",
       "url": "https://www.abconcerts.be/fr/agenda/ambtenarenbal-2027/a10Qw00000FDTYJIA5",
-      "summary": "Bal du Nouvel An à l'AB, avec billets disponibles au guichet.",
+      "summary": "Bal du Nouvel An à l'AB Grande salle.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -20296,17 +20578,17 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-exploration-du-monde-mexique-2027-01-06",
       "title": "Exploration du monde : Mexique",
-      "category": "culture",
-      "venue": "Liège",
+      "category": "talks",
+      "venue": "Caméo",
       "city": "Liège",
       "lat": 50.6450944,
       "lon": 5.5736112,
       "start": "2027-01-06T14:00:00",
       "end": "2027-01-06T14:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-db98e283d2f09cf09fb5.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3255/exploration-du-monde-mexique",
-      "url": "https://www.grignoux.be//fr/evenement/3255/exploration-du-monde-mexique",
-      "summary": "Un road-trip à travers les cités mayas, la jungle et les terres du Mexique, à travers le portrait de femmes et d'hommes qui y vivent aujourd'hui. Mangroves, montagnes, eaux turquoise et célébrations des morts aux mille couleurs sont au programme.",
+      "image": "https://www.grignoux.be/upload/grignoux/event/3255/explo_mexique_headersite.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3255/exploration-du-monde-mexique",
+      "url": "https://www.grignoux.be/fr/evenement/3255/exploration-du-monde-mexique",
+      "summary": "Le film « Mexique, l'écho des cités Mayas », d'Anouk Acker, suit un road-trip à la rencontre de femmes et d'hommes qui vivent aujourd'hui sur les terres mayas. On y découvre des cités surgies de la jungle, mangroves, montagnes, eaux turquoise et célébrations des morts.",
       "price_from": 12.0,
       "free": false,
       "audience": [],
@@ -20706,16 +20988,16 @@
       "id": "web-les-grignoux-cin-ma-li-ge-sneak-preview-2027-01-06",
       "title": "Sneak Preview",
       "category": "cinema",
-      "venue": "Liège",
+      "venue": "Caméo",
       "city": "Liège",
       "lat": 50.6450944,
       "lon": 5.5736112,
       "start": "2027-01-06T20:00:00",
       "end": "2027-01-06T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-618aa67be873e6d46501.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3258/sneak-preview",
-      "url": "https://www.grignoux.be//fr/evenement/3258/sneak-preview",
-      "summary": "Une avant-première mystère d'un film coup de cœur de la nouvelle programmation des Grignoux, précédée d'une présentation du nouveau journal par un membre de l'équipe. Les préventes seront bientôt disponibles aux caisses des cinémas.",
+      "image": "https://www.grignoux.be/upload/grignoux/event/3258/sneakpreview_headersite.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3258/sneak-preview",
+      "url": "https://www.grignoux.be/fr/evenement/3258/sneak-preview",
+      "summary": "Une avant-première mystère d'un film coup de cœur de la nouvelle programmation des Grignoux, dont le titre n'est pas annoncé. La séance est précédée d'une présentation du nouveau journal par un membre de l'équipe.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -20734,9 +21016,9 @@
       "start": "2027-01-06T20:00:00",
       "end": "2027-01-06T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-153e8341a5e945adc2d1.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3248/pirate-movie-club-la-petite-boutique-des-horreurs-vf",
-      "url": "https://www.grignoux.be//fr/evenement/3248/pirate-movie-club-la-petite-boutique-des-horreurs-vf",
-      "summary": "Projection de La Petite Boutique des horreurs de Frank Oz, comédie musicale d'horreur botanique, en version française. Séance du Pirate Movie Club présentée par Caroline Poisson, où le public est invité à commenter et réagir pendant le film.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3248/pirate-movie-club-la-petite-boutique-des-horreurs-vf",
+      "url": "https://www.grignoux.be/fr/evenement/3248/pirate-movie-club-la-petite-boutique-des-horreurs-vf",
+      "summary": "Projection de La Petite Boutique des horreurs en version française : un fleuriste découvre une plante qui réclame du sang, en chantant. Le Pirate Movie Club est une séance conviviale où l'on commente et réagit en direct, présentée par Caroline Poisson.",
       "price_from": 7.0,
       "free": false,
       "audience": [],
@@ -21079,6 +21361,29 @@
       "recurrence": "weekly:wednesday",
       "hours": "Chaque mercredi dès 20 h 15",
       "source": "manuel"
+    },
+    {
+      "id": "wp-filmhuis-klappei-anvers-rosebush-pruning-2026-2027-01-06-c2f76451",
+      "title": "Rosebush pruning (2026)",
+      "category": "cinema",
+      "venue": "Filmhuis Klappei",
+      "city": "Antwerpen",
+      "lat": 51.2211541,
+      "lon": 4.4290692,
+      "start": "2027-01-06T20:15:00",
+      "end": "2027-01-06T22:30:00",
+      "image": "https://klappei.be/wp-content/uploads/2026/12/rosebush-pruning-2026.jpg",
+      "page_url": "https://klappei.be/event/rosebush-pruning-2026/",
+      "url": "https://Klappei.stager.co/shop/default/events/111736089",
+      "summary": "ROSEBUSH PRUNING is een uitzinnige, zwarte satire met een sterrencast, over de waanzin van de patriarchale familie. Regisseur Karim Aïnouz verfilmde een script van Efthimis Filippou, die regelmatig samenwerkte met Yorgos Lanthimos. Zo schreef Filippou DOGTOOTH, KINDS OF KINDNESS en THE LOBSTER. Voor",
+      "price_from": 2.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Film"
+      ],
+      "source": "Filmhuis Klappei (Anvers)",
+      "tickets": "https://Klappei.stager.co/shop/default/events/111736089"
     },
     {
       "id": "fbx-1381876497396308",
@@ -21746,16 +22051,16 @@
       "id": "web-les-grignoux-cin-ma-li-ge-gabin-2027-01-07",
       "title": "Gabin",
       "category": "cinema",
-      "venue": "Liège",
+      "venue": "Caméo",
       "city": "Liège",
       "lat": 50.6450944,
       "lon": 5.5736112,
       "start": "2027-01-07T20:00:00",
       "end": "2027-01-07T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8862dddaff2cadf7210c.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3241/gabin",
-      "url": "https://www.grignoux.be//fr/evenement/3241/gabin",
-      "summary": "Documentaire intime qui suit Gabin de ses 8 à ses 18 ans, fils cadet d'une famille de bouchers du nord de la France. La séance est suivie d'une rencontre sur la relève agricole avec deux intervenants.",
+      "image": "https://www.grignoux.be/upload/grignoux/event/3241/gabin_headersite.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3241/gabin",
+      "url": "https://www.grignoux.be/fr/evenement/3241/gabin",
+      "summary": "Documentaire intime qui suit Gabin de ses 8 à ses 18 ans, petit dernier d'une famille de bouchers du nord de la France, tiraillé entre la reprise familiale et ses rêves. Première suivie d'une rencontre sur la relève agricole avec Astrid Ayral (FUGEA) et l'éleveur Vincent Delobel.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -22315,7 +22620,7 @@
       "image": null,
       "page_url": null,
       "url": "https://shop.paylogic.com/a63a8326e7de445faae0ef8a30fd458f/",
-      "summary": "Blind-test spécial 90s à l'OM le 8 janvier 2027 (complet).",
+      "summary": "Blind-test de l'OM, spécial 90s, le 8 janvier 2027.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -22324,6 +22629,29 @@
       ],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/a63a8326e7de445faae0ef8a30fd458f/"
+    },
+    {
+      "id": "web-reflektor-li-ge-nouvel-an-2027-la-boum-des-boomers-g-n-ration-90-s-2027-01-08",
+      "title": "Nouvel An 2027 : La boum des boomers – Génération 90's",
+      "category": "party",
+      "venue": "OM",
+      "city": "Liège",
+      "lat": 50.6073612,
+      "lon": 5.5364634,
+      "start": "2027-01-08T10:00:00",
+      "end": "2027-01-08T10:00:00",
+      "image": null,
+      "page_url": null,
+      "url": "https://shop.paylogic.com/b01d5a976cee46b0b93abe54e282b681",
+      "summary": "Une boum nostalgique spéciale années 90 pour fêter le Nouvel An 2027.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Reflektor (Liège)",
+      "tickets": "https://shop.paylogic.com/b01d5a976cee46b0b93abe54e282b681"
     },
     {
       "id": "wp-filmhuis-klappei-anvers-koffieklap-solidair-caf-2027-01-08-0895dc60",
@@ -24213,31 +24541,26 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-intellige-2027-01-09-a96c095c",
-      "title": "Ateliers du Savoir : INTELLIGENCE ARTIFICIELLE",
+      "id": "fbx-2094902221164622",
+      "title": "INTELLIGENCE ARTIFICIELLE - Ateliers du Savoir",
       "category": "workshop",
-      "venue": "Studio",
+      "venue": "Studio - Rue du Séminaire 4 5150 Floreffe",
       "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
+      "lat": 50.4316818,
+      "lon": 4.7594482,
       "start": "2027-01-09T10:00:00",
-      "end": "2027-01-09T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-695c24c5e1fa733eda4c.png",
-      "page_url": "https://www.centreculturelfloreffe.be/event/intelligence-artificielle-2/",
-      "url": "https://www.centreculturelfloreffe.be/event/intelligence-artificielle-2/",
-      "summary": "Quelles sont les richesses apportées par l\\'intelligence artificielle ? Quels en sont les limites ? Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point de vue. Les Ateliers du Savoir est un espace ouvert à la réflexion, à l\\'échange et au partage des",
+      "end": "2027-01-09T13:00:00",
+      "image": null,
+      "page_url": "https://www.facebook.com/events/2094902221164622/",
+      "url": "https://www.facebook.com/events/2094902221164622/",
+      "summary": "",
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
+      "tags": [],
+      "source": "Facebook (extension)",
       "interested": 28,
-      "interested_at": "2026-12-17",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
+      "interested_at": "2026-12-17"
     },
     {
       "id": "fbx-1137093428921848",
@@ -24300,9 +24623,34 @@
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "découverte"
+      ],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/e528734395f748d29122d4fd79f121c5"
+    },
+    {
+      "id": "web-reflektor-li-ge-blind-test-de-l-om-sp-cial-90s-2027-01-09",
+      "title": "Blind-test de l'OM : spécial 90s",
+      "category": "party",
+      "venue": "OM",
+      "city": "Liège",
+      "lat": 50.6073612,
+      "lon": 5.5364634,
+      "start": "2027-01-09T10:00:00",
+      "end": "2027-01-09T10:00:00",
+      "image": null,
+      "page_url": null,
+      "url": "https://shop.paylogic.com/a63a8326e7de445faae0ef8a30fd458f/",
+      "summary": "Blind-test spécial années 90 à l'OM, affiché complet (sold out).",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Reflektor (Liège)",
+      "tickets": "https://shop.paylogic.com/a63a8326e7de445faae0ef8a30fd458f/"
     },
     {
       "id": "wp-centre-culturel-d-ans-chemin-31-atelier-cr-atif-claire-l-2027-01-09-b12ec859",
@@ -24603,17 +24951,17 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-exploration-du-monde-mexique-2027-01-09",
       "title": "Exploration du monde : Mexique",
-      "category": "culture",
-      "venue": "Liège",
+      "category": "talks",
+      "venue": "le Parc",
       "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
+      "lat": 50.6461677,
+      "lon": 5.6027714,
       "start": "2027-01-09T14:00:00",
       "end": "2027-01-09T14:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0020886a7bf3741a7be2.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3261/exploration-du-monde-mexique",
-      "url": "https://www.grignoux.be//fr/evenement/3261/exploration-du-monde-mexique",
-      "summary": "Road-trip documentaire d'Anouk Acker sur les cités mayas du Mexique et les femmes et hommes qui vivent aujourd'hui sur ces terres. Mangroves, montagnes, eaux turquoise et célébrations des morts aux mille couleurs composent une diversité culturelle et naturelle exceptionnelle.",
+      "image": "https://www.grignoux.be/upload/grignoux/event/3261/explo_mexique_headersite2.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3261/exploration-du-monde-mexique",
+      "url": "https://www.grignoux.be/fr/evenement/3261/exploration-du-monde-mexique",
+      "summary": "Projection du film « Mexique, l'écho des cités Mayas » d'Anouk Acker, un road-trip à la rencontre de femmes et d'hommes vivant sur les terres mayas. On y découvre cités surgies de la jungle, mangroves, montagnes, eaux turquoise et célébrations des morts.",
       "price_from": 12.0,
       "free": false,
       "audience": [],
@@ -27271,6 +27619,26 @@
       "source": "manuel"
     },
     {
+      "id": "wp-flordi-xr-cinema-how-to-live-on-earth-2027-01-10-c1ebde7a",
+      "title": "XR Cinema: How to Live on Earth",
+      "category": "concert",
+      "venue": "Flordi",
+      "city": "Gent",
+      "lat": 51.0642696,
+      "lon": 3.7289401,
+      "start": "2027-01-10T20:00:00",
+      "end": "2027-01-10T21:30:00",
+      "image": "https://flordi.be/wp-content/uploads/2026/12/270110_Howtoliveonearth.jpg",
+      "page_url": "https://flordi.be/event/xr-cinema-how-to-live-on-earth/",
+      "url": "https://flordi.be/event/xr-cinema-how-to-live-on-earth/",
+      "summary": "Zondagavond 10 januari wordt de documentaire “How to Live on Earth” getoond in cinema Flordi, een documentaire gepresenteerd door Benedict Cumberbatch. 🌍️ 3 years of XR Cinema ❤️ “A visionary feature documentary that explores our vital connection to nature and its role in our future. Presented by Be",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Flordi"
+    },
+    {
       "id": "web-the-music-village-bruxelles-chrystel-wautier-tribute-to--2027-01-10-82aa8e8c",
       "title": "Chrystel Wautier Tribute to Norah Jones",
       "category": "concert",
@@ -27854,11 +28222,8 @@
       "summary": "Ruby Rant & the Raves is een kleine wervelwind van Honky Tonk en Rockabilly! Cactussen, steelguitars en vliegende schotels razen voorbij op deze muzikale roadtrip.",
       "price_from": null,
       "free": true,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [
-        "soirée",
         "gratuit"
       ],
       "source": "Trefpunt (Gand)"
@@ -27974,8 +28339,8 @@
       "interested_at": "2026-12-20"
     },
     {
-      "id": "web-ancienne-belgique-bruxelles-tienne-daho-chante-pop-satori-eden-2027-01-12",
-      "title": "Étienne Daho chante « Pop Satori & Eden »",
+      "id": "web-ancienne-belgique-bruxelles-tienne-daho-2027-01-12",
+      "title": "Étienne Daho",
       "category": "concert",
       "venue": "Ancienne Belgique",
       "city": "Bruxelles",
@@ -27986,7 +28351,7 @@
       "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/b50042f7f147fc6d",
       "page_url": "https://www.abconcerts.be/fr/agenda/etienne-daho/a10Qw00000GNkk6IAD",
       "url": "https://www.abconcerts.be/fr/agenda/etienne-daho/a10Qw00000GNkk6IAD",
-      "summary": "Étienne Daho chante « Pop Satori & Eden » à l'AB Grande salle (complet).",
+      "summary": "Étienne Daho chante « Pop Satori & Eden ».",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -28343,23 +28708,22 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-fini-de-rire-l-humour-politique-au-garde-vous-2027-01-",
       "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
-      "category": "talks",
-      "venue": "Liège",
+      "category": "cinema",
+      "venue": "le Parc",
       "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
+      "lat": 50.6461677,
+      "lon": 5.6027714,
       "start": "2027-01-12T20:00:00",
       "end": "2027-01-12T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-86c4928af2ad9ccde95e.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3239/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
-      "url": "https://www.grignoux.be//fr/evenement/3239/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
-      "summary": "Avant-première du documentaire « Fini de rire ! » sur la censure des humoristes politiques à la télévision française, des années 2000 à aujourd'hui. Suivie d'une rencontre avec Florence Mendez et Maïté Warland.",
-      "price_from": 8.0,
-      "free": false,
+      "image": "https://www.grignoux.be/upload/grignoux/event/3239/fini_de_rire_headersite2.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3239/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
+      "url": "https://www.grignoux.be/fr/evenement/3239/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
+      "summary": "Avant-première du documentaire « Fini de rire ! » sur la censure des humoristes politiques en France, des Guignols de l'info à France Inter. Suivie d'une rencontre avec Florence Mendez (humoriste) et Maïté Warland (journaliste), stands associatifs dès 19h.",
+      "price_from": null,
+      "free": null,
       "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
-      "price_max": 8.0,
       "time_known": true
     },
     {
@@ -28549,25 +28913,27 @@
       "time_known": true
     },
     {
-      "id": "web-reflektor-li-ge-etienne-daho-joue-pop-satori-et-eden-2027-01-13",
-      "title": "ETIENNE DAHO JOUE POP SATORI ET EDEN",
+      "id": "web-reflektor-li-ge-the-jazz-room-un-voyage-au-c-ur-de-la-nouvelle-orl-ans-2027-01-1",
+      "title": "The Jazz Room : un voyage au cœur de La Nouvelle-Orléans",
       "category": "concert",
-      "venue": "OM",
+      "venue": "Reflektor",
       "city": "Liège",
-      "lat": 50.6073612,
-      "lon": 5.5364634,
+      "lat": 50.6432641,
+      "lon": 5.5679468,
       "start": "2027-01-13T10:00:00",
       "end": "2027-01-13T10:00:00",
-      "image": "https://reflektor.be/wp-content/uploads/2026/09/STORY_LIEGE-1-e1790235599247.jpg",
+      "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/cca2e3d537ecaf73",
       "page_url": null,
-      "url": "https://shop.paylogic.com/061bc7d41d3d40a1b68c7532b7188971/offsale",
-      "summary": "Etienne Daho joue Pop Satori et Eden à l'OM le 13 janvier 2027 (complet).",
+      "url": "https://feverup.com/m/563650?srsltid=AY6E963ewOn0US3nIzRElyGhTsVDY0N4E-mynWRT6cEOl7J8g-H4s3kJ",
+      "summary": "The Jazz Room, un voyage musical au cœur de La Nouvelle-Orléans au Reflektor.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/061bc7d41d3d40a1b68c7532b7188971/offsale"
+      "image_credit": "Reflektor · Chris Paggen · Google Maps",
+      "image_lieu": true,
+      "tickets": "https://feverup.com/m/563650?srsltid=AY6E963ewOn0US3nIzRElyGhTsVDY0N4E-mynWRT6cEOl7J8g-H4s3kJ"
     },
     {
       "id": "web-ancienne-belgique-bruxelles-lelee-jelena-peto-evi-2027-01-13",
@@ -28585,9 +28951,7 @@
       "summary": "Double bill slovène riche en énergie et en émotions intenses.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
       "address": "AB Anspachlaan 110 1000 Brussel",
@@ -28726,8 +29090,8 @@
       "page_url": "https://whalll.be/evenement/hola-frida/",
       "url": "https://whalll.be/evenement/hola-frida/",
       "summary": "[et_pb_section fb_built= »1″ custom_padding_last_edited= »on|phone » admin_label= »section » _builder_version= »4.18.0″ custom_padding= »0px||||| » custom_padding_tablet= »0px||||| » custom_padding_phone= »0px||0px||true|false » collapsed= »off » global_colors_info= »{} »][et_pb_row column_structure",
-      "price_from": null,
-      "free": null,
+      "price_from": 7.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Ciné-goûter",
@@ -28737,7 +29101,8 @@
       ],
       "source": "Whalll (Woluwe-Saint-Pierre)",
       "time_known": true,
-      "end_known": true
+      "end_known": true,
+      "price_max": 7.0
     },
     {
       "id": "wp-commune-de-woluwe-saint-pierre-sans-chichi-2027-01-13-0971b5df",
@@ -28924,23 +29289,22 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-fini-de-rire-l-humour-politique-au-garde-vous-2027-01-",
       "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
-      "category": "talks",
-      "venue": "Liège",
+      "category": "cinema",
+      "venue": "Caméo",
       "city": "Liège",
       "lat": 50.6450944,
       "lon": 5.5736112,
       "start": "2027-01-13T20:00:00",
       "end": "2027-01-13T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-86c4928af2ad9ccde95e.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3240/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
-      "url": "https://www.grignoux.be//fr/evenement/3240/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
-      "summary": "Projection du documentaire « Fini de rire ! » de Jean-Baptiste Rivoire sur la censure des humoristes politiques dans l'audiovisuel français, de Sarkozy à Macron. Suivie d'une rencontre en présence de Céline Gautier (Médor), avec stands d'associations dès 19h.",
-      "price_from": 8.0,
-      "free": false,
+      "image": "https://www.grignoux.be/upload/grignoux/event/3240/fini_de_rire_headersite.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3240/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
+      "url": "https://www.grignoux.be/fr/evenement/3240/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
+      "summary": "Documentaire sur la censure de l'humour politique à la télévision française, des Guignols de l'info aux chroniqueurs de France Inter, de Sarkozy à Macron. Suivi d'une rencontre avec un journaliste, un membre d'un collectif associatif et un humoriste.",
+      "price_from": null,
+      "free": null,
       "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
-      "price_max": 8.0,
       "time_known": true
     },
     {
@@ -29226,6 +29590,29 @@
       "image_lieu": true
     },
     {
+      "id": "wp-filmhuis-klappei-anvers-obsession-2026-2027-01-13-e10cf047",
+      "title": "Obsession (2026)",
+      "category": "cinema",
+      "venue": "Filmhuis Klappei",
+      "city": "Antwerpen",
+      "lat": 51.2211541,
+      "lon": 4.4290692,
+      "start": "2027-01-13T20:15:00",
+      "end": "2027-01-13T22:30:00",
+      "image": "https://klappei.be/wp-content/uploads/2026/12/obsession-2025.jpg",
+      "page_url": "https://klappei.be/event/obsession-2025/",
+      "url": "https://Klappei.stager.co/shop/default/events/111736090",
+      "summary": "Bear is al heel lang verliefd op zijn jeugdvriendin Nikki. Toevallig houdt hij een sieraad met bovennatuurlijke krachten vast wanneer hij een romantische relatie met haar wenst. Eindelijk beantwoordt Nikki zijn liefde, waardoor Bear, die over het dolle heen is, niet meteen doorheeft dat zijn vriendi",
+      "price_from": 2.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Film"
+      ],
+      "source": "Filmhuis Klappei (Anvers)",
+      "tickets": "https://Klappei.stager.co/shop/default/events/111736090"
+    },
+    {
       "id": "nuit2-ld-6f606b1f482d06",
       "title": "Wachtzaam - Met Dirk De Wachter, Bram Nolf en Daan Vandewalle",
       "category": "culture",
@@ -29468,9 +29855,7 @@
       "summary": "Maître du dub, chanteur et compositeur britannique, inspiré par le post-punk, la new wave et la scène club mancunienne des années 80.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
       "address": "AB Anspachlaan 110 1000 Bruxelles",
@@ -29490,7 +29875,7 @@
       "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/b50042f7f147fc6d",
       "page_url": "https://www.abconcerts.be/fr/agenda/suzane/a10Qw00000G0L1hIAF",
       "url": "https://www.abconcerts.be/fr/agenda/suzane/a10Qw00000G0L1hIAF",
-      "summary": "Concert de Suzane à l'AB Grande salle (complet).",
+      "summary": "Concert de Suzane à l'AB Grande salle.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -30022,27 +30407,6 @@
       "end_known": true
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-werwulf-la-b-te-maudite-2027-01-14",
-      "title": "Werwulf : La Bête maudite",
-      "category": "cinema",
-      "venue": "Liège",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
-      "start": "2027-01-14T19:30:00",
-      "end": "2027-01-14T19:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d42547d65f80d2c3f0dc.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3245/werwulf-la-bete-maudite",
-      "url": "https://www.grignoux.be//fr/evenement/3245/werwulf-la-bete-maudite",
-      "summary": "Séance « L'Étrange Séance » des Grignoux au cinéma Sauvenière : projection du film d'horreur gothique « Werwulf : La Bête maudite » de Robert Eggers, situé dans l'Angleterre du XIIIe siècle. Une présentation précède le film, suivie d'un échange en salle, et chaque spectateur repart avec une fiche di",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Les Grignoux – cinéma (Liège)",
-      "time_known": true
-    },
-    {
       "id": "web-stuk-louvain-beyond-music-10-2027-01-14-6a4f6902",
       "title": "Beyond Music #10",
       "category": "concert",
@@ -30351,7 +30715,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-109131970659cd05ef1c.webp",
       "page_url": "https://www.surmars.be/agenda/2027-01/musique/le-cor-dans-toutes-ses-emotions",
       "url": "https://www.surmars.be/agenda/2027-01/musique/le-cor-dans-toutes-ses-emotions",
-      "summary": "Grâce à Felix Klieser, découvrez le cor dans toute sa richesse, dialoguant avec l'orchestre dans des œuvres du classicisme viennois.",
+      "summary": "Felix Klieser fait découvrir le cor comme une voix chantante et expressive, dialoguant avec l'orchestre dans des œuvres du classicisme viennois.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -30884,16 +31248,16 @@
       "id": "web-fuse-bruxelles-fuse-presents-main-phase-cormac-2027-01-15",
       "title": "Fuse presents: Main Phase & Cormac",
       "category": "party",
-      "venue": "Fuse (Room 01)",
+      "venue": "Fuse Brussels",
       "city": "Bruxelles",
-      "lat": 50.8467372,
-      "lon": 4.352493,
+      "lat": 50.8353591,
+      "lon": 4.3447628,
       "start": "2027-01-15T10:00:00",
       "end": "2027-01-15T10:00:00",
-      "image": null,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Fuse_blaasstraat.jpg/1280px-Fuse_blaasstraat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://www.fuse.be/events/xrds27-general-sale-is-live",
       "url": "https://www.fuse.be/jan-15",
-      "summary": "Soirée au Fuse (Room 01) avec Main Phase, Cormac, ttyfal et Sarah Wanita.",
+      "summary": "Soirée Fuse avec Main Phase, Cormac, ttyfal et Sarah Wanita en Room 01.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -30902,7 +31266,9 @@
       "tags": [
         "soirée"
       ],
-      "source": "Fuse (Bruxelles)"
+      "source": "Fuse (Bruxelles)",
+      "image_credit": "Fuse · karmakolle / Wikimedia Commons, CC BY-SA 4.0",
+      "image_lieu": true
     },
     {
       "id": "web-recyclart-bruxelles-recyclart-x-kiosk-radio-2027-01-15",
@@ -30929,29 +31295,6 @@
       "source": "Recyclart (Bruxelles)"
     },
     {
-      "id": "web-ancienne-belgique-bruxelles-imminence-august-burns-red-2027-01-15",
-      "title": "Imminence + August Burns Red",
-      "category": "concert",
-      "venue": "Ancienne Belgique",
-      "city": "Bruxelles",
-      "lat": 50.8470454,
-      "lon": 4.3492674,
-      "start": "2027-01-15T10:00:00",
-      "end": "2027-01-15T10:00:00",
-      "image": "https://d12xfkzf9kx8ij.cloudfront.net/a0KQw00000OH4CfMAL_1240x720.jpg",
-      "page_url": "https://www.abconcerts.be/fr/agenda/imminence/a10Qw00000FCUrJIAX",
-      "url": "https://www.abconcerts.be/fr/agenda/imminence/a10Qw00000FCUrJIAX",
-      "summary": "Live in Concert – Axis Mundi: Europe 2027. Live with String Quartet",
-      "price_from": null,
-      "free": null,
-      "audience": [
-        "young"
-      ],
-      "tags": [],
-      "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Brussel"
-    },
-    {
       "id": "web-ancienne-belgique-bruxelles-bellaire-2027-01-15",
       "title": "Bellaire",
       "category": "concert",
@@ -30967,12 +31310,31 @@
       "summary": "Des samples de jazz à la soulful house.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
       "address": "AB Anspachlaan 110 1000 Bruxelles"
+    },
+    {
+      "id": "web-ancienne-belgique-bruxelles-imminence-august-burns-red-2027-01-15",
+      "title": "Imminence + August Burns Red",
+      "category": "concert",
+      "venue": "Ancienne Belgique",
+      "city": "Bruxelles",
+      "lat": 50.8470454,
+      "lon": 4.3492674,
+      "start": "2027-01-15T10:00:00",
+      "end": "2027-01-15T10:00:00",
+      "image": "https://d12xfkzf9kx8ij.cloudfront.net/a0KQw00000OH4CfMAL_1240x720.jpg",
+      "page_url": "https://www.abconcerts.be/fr/agenda/imminence/a10Qw00000FCUrJIAX",
+      "url": "https://www.abconcerts.be/fr/agenda/imminence/a10Qw00000FCUrJIAX",
+      "summary": "Live in Concert – Axis Mundi: Europe 2027. Live with String Quartet.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ancienne Belgique (Bruxelles)",
+      "address": "AB Anspachlaan 110 1000 Brussel"
     },
     {
       "id": "web-trix-anvers-bleech-9-3-2027-01-15",
@@ -32041,13 +32403,15 @@
       "page_url": "https://whalll.be/evenement/le-cas-pucine/",
       "url": "https://whalll.be/evenement/le-cas-pucine/",
       "summary": "[et_pb_section fb_built= »1″ custom_padding_last_edited= »on|phone » admin_label= »section » _builder_version= »4.18.0″ custom_padding= »0px||||| » custom_padding_tablet= »0px||||| » custom_padding_phone= »0px||0px||true|false » collapsed= »off » global_colors_info= »{} »][et_pb_row column_structure",
-      "price_from": null,
-      "free": null,
+      "price_from": 36.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Humour"
       ],
-      "source": "Whalll (Woluwe-Saint-Pierre)"
+      "source": "Whalll (Woluwe-Saint-Pierre)",
+      "price_max": 36.0,
+      "time_known": true
     },
     {
       "id": "wp-centre-culturel-de-soignies-anu-junnonen-tuur-florizoone-2027-01-15-2564fcf9",
@@ -32823,16 +33187,16 @@
       "id": "web-fuse-bruxelles-fuse-presents-ron-albrecht-xdb-tobias-live-2027-01-16",
       "title": "Fuse presents: Ron Albrecht & XDB, Tobias (live)",
       "category": "party",
-      "venue": "Fuse (Room 01)",
+      "venue": "Fuse Brussels",
       "city": "Bruxelles",
-      "lat": 50.8467372,
-      "lon": 4.352493,
+      "lat": 50.8353591,
+      "lon": 4.3447628,
       "start": "2027-01-16T10:00:00",
       "end": "2027-01-16T10:00:00",
-      "image": null,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Fuse_blaasstraat.jpg/1280px-Fuse_blaasstraat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://www.fuse.be/events/fuse-presents-ron-albrecht-xdb-tobias-live",
       "url": "https://www.fuse.be/jan-16",
-      "summary": "Soirée au Fuse (Room 01) avec Ron Albrecht & XDB, Tobias en live, STDJ et Nina Welch.",
+      "summary": "Soirée Fuse avec Ron Albrecht & XDB, Tobias en live, STDJ et Nina Welch en Room 01.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -32841,7 +33205,9 @@
       "tags": [
         "soirée"
       ],
-      "source": "Fuse (Bruxelles)"
+      "source": "Fuse (Bruxelles)",
+      "image_credit": "Fuse · karmakolle / Wikimedia Commons, CC BY-SA 4.0",
+      "image_lieu": true
     },
     {
       "id": "web-het-depot-louvain-young-gun-silver-fox-smith-liddle-2027-01-16",
@@ -32933,8 +33299,8 @@
       "source": "VK Vaartkapoen (Molenbeek)"
     },
     {
-      "id": "web-grand-curtius-li-ge-la-crim-en-2027-maigret-toujours-d-actualit-2027-01-16",
-      "title": "La Crim' en 2027 : Maigret, toujours d'actualité ?",
+      "id": "web-grand-curtius-li-ge-conf-rence-la-crim-en-2027-maigret-toujours-d-actualit-2027-",
+      "title": "Conférence « La Crim' en 2027 : Maigret, toujours d'actualité ? »",
       "category": "talks",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -32945,15 +33311,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-72c35cf01b8c987b9fed.jpg",
       "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/conference-la-crim-en-2027-maigret-toujours-dactualite",
       "url": "https://www.grandcurtius.be/fr/actualites/agenda/conference-la-crim-en-2027-maigret-toujours-dactualite",
-      "summary": "Conférence de François Périlleux, ancien patron de la Crim' de Liège, sur les méthodes d'enquête sur les homicides, les apports de la science (ADN, balistique, toxicologie) et la pertinence de Maigret. Présentée à l'auditorium du Grand Curtius, avec anecdotes.",
+      "summary": "François Périlleux, ancien patron de la Crim' de Liège, présente les méthodes d'enquête sur les homicides : médecine légale, ADN, balistique, toxicologie et organisation des services de police. Il interroge aussi la modernité du commissaire Maigret de Georges Simenon, à travers des anecdotes.",
       "price_from": 5.0,
       "free": false,
       "audience": [
         "adult"
       ],
-      "tags": [
-        "découverte"
-      ],
+      "tags": [],
       "source": "Grand Curtius (Liège)",
       "end_known": true,
       "price_max": 5.0,
@@ -35107,30 +35471,6 @@
       "tickets": "https://reservaties.zandhoven.be/Tickets/Ticketdetail/tabid/118/Default.aspx?ActivityID=f1E3c8ZZU5c%3d"
     },
     {
-      "id": "web-les-grignoux-cin-ma-li-ge-cin-p-tit-dej-2027-01-17",
-      "title": "Ciné P'tit Dej",
-      "category": "cinema",
-      "venue": "Liège",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
-      "start": "2027-01-17T10:30:00",
-      "end": "2027-01-17T10:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e343a84712b53b51a45f.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3256/cine-ptit-dej",
-      "url": "https://www.grignoux.be//fr/evenement/3256/cine-ptit-dej",
-      "summary": "Rendez-vous familial avec un buffet petit déjeuner au Caféo dès 9h, suivi d'une séance de cinéma au choix parmi Fatherland, En haut de la pile, Carmen, l'oiseau rebelle, Quand vient la nuit... et Angry Birds 3. Le tarif de la séance seule correspond aux tarifs habituels.",
-      "price_from": 13.0,
-      "free": false,
-      "audience": [
-        "family"
-      ],
-      "tags": [],
-      "source": "Les Grignoux – cinéma (Liège)",
-      "price_max": 28.0,
-      "time_known": true
-    },
-    {
       "id": "fbx-893207190488240",
       "title": "8h puzzles ICAB au Palais des Congrès de Liège",
       "category": "culture",
@@ -35243,6 +35583,30 @@
       "time_known": true,
       "end_known": true,
       "address": "Sint-Pietersnieuwstraat 23, 9000 Gent"
+    },
+    {
+      "id": "web-les-grignoux-cin-ma-li-ge-cin-p-tit-dej-2027-01-17",
+      "title": "Ciné P'tit Dej",
+      "category": "family",
+      "venue": "Liège",
+      "city": "Liège",
+      "lat": 50.6450944,
+      "lon": 5.5736112,
+      "start": "2027-01-17T11:00:00",
+      "end": "2027-01-17T11:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e343a84712b53b51a45f.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3256/cine-ptit-dej",
+      "url": "https://www.grignoux.be/fr/evenement/3256/cine-ptit-dej",
+      "summary": "Rendez-vous familial au Caféo : petit déjeuner buffet dès 9h, suivi à 11h d'une séance de cinéma au choix parmi cinq films pour tous les âges. Films proposés : Fatherland, En haut de la pile, Carmen l'oiseau rebelle, L'Âge de glace : Le Réveil du volcan, Angry Birds 3.",
+      "price_from": 10.0,
+      "free": false,
+      "audience": [
+        "family"
+      ],
+      "tags": [],
+      "source": "Les Grignoux – cinéma (Liège)",
+      "price_max": 25.0,
+      "time_known": true
     },
     {
       "id": "fbx-1406862129184659",
@@ -35842,8 +36206,8 @@
       "page_url": "https://whalll.be/evenement/coucou-cest-la-guerre-3/",
       "url": "https://whalll.be/evenement/coucou-cest-la-guerre-3/",
       "summary": "[et_pb_section fb_built= »1″ custom_padding_last_edited= »on|phone » admin_label= »section » _builder_version= »4.21.0″ custom_padding= »0px||||| » custom_padding_tablet= »0px||||| » custom_padding_phone= »0px||0px||true|false » collapsed= »off » global_colors_info= »{} »][et_pb_row column_structure",
-      "price_from": null,
-      "free": null,
+      "price_from": 20.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Comédie musicale",
@@ -35854,7 +36218,8 @@
       "source": "Whalll (Woluwe-Saint-Pierre)",
       "time_known": true,
       "end_known": true,
-      "address": "Avenue Charles Thielemans 93, 1150 Bruxelles"
+      "address": "Avenue Charles Thielemans 93, 1150 Bruxelles",
+      "price_max": 36.0
     },
     {
       "id": "wp-syndicat-d-initiative-de-theux-th-tre-grand-dire-2027-01-17-0e9e3c0f",
@@ -36138,9 +36503,9 @@
       "start": "2027-01-18T20:00:00",
       "end": "2027-01-18T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d66296227934af650d77.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3247/play-it-again-le-labyrinthe-de-pan",
-      "url": "https://www.grignoux.be//fr/evenement/3247/play-it-again-le-labyrinthe-de-pan",
-      "summary": "Projection du film « Le Labyrinthe de Pan », en version restaurée 4K pour ses 20 ans, dans le cadre de Play it Again. En 1944, la petite Ofelia, installée à la montagne avec sa mère malade et son beau-père autoritaire, découvre près de la maison un monde souterrain fantastique.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3247/play-it-again-le-labyrinthe-de-pan",
+      "url": "https://www.grignoux.be/fr/evenement/3247/play-it-again-le-labyrinthe-de-pan",
+      "summary": "Cinq ans après la victoire fasciste en Espagne, la jeune Ofelia découvre près de sa nouvelle maison un monde souterrain fantastique. Projection restaurée en 4K pour les 20 ans du film, précédée d'une introduction.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -36279,6 +36644,50 @@
       "time_known": true
     },
     {
+      "id": "web-botanique-bruxelles-carolina-deslandes-2027-01-19",
+      "title": "Carolina Deslandes",
+      "category": "concert",
+      "venue": "Botanique",
+      "city": "Bruxelles",
+      "lat": 50.8535292,
+      "lon": 4.3659372,
+      "start": "2027-01-19T10:00:00",
+      "end": "2027-01-19T10:00:00",
+      "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/e38d62d317e0040d",
+      "page_url": "https://botanique.be/fr/concert/carolina-deslandes-2027",
+      "url": "https://botanique.be/fr/concert/carolina-deslandes-2027#tickets-widget",
+      "summary": "Une figure majeure de la chanson portugaise présente ses titres en trio acoustique avec guitare et violoncelle.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Botanique (Bruxelles)",
+      "image_credit": "Botanique · Le Botanique · Google Maps",
+      "image_lieu": true
+    },
+    {
+      "id": "web-botanique-bruxelles-gwenifer-raymond-2027-01-19",
+      "title": "Gwenifer Raymond",
+      "category": "concert",
+      "venue": "Botanique",
+      "city": "Bruxelles",
+      "lat": 50.8535292,
+      "lon": 4.3659372,
+      "start": "2027-01-19T10:00:00",
+      "end": "2027-01-19T10:00:00",
+      "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/e38d62d317e0040d",
+      "page_url": "https://botanique.be/fr/concert/gwenifer-raymond-2027",
+      "url": "https://botanique.be/fr/concert/gwenifer-raymond-2027#tickets-widget",
+      "summary": "Compositions instrumentales galloises aux accents sombres, entre contemplation et folk horror.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Botanique (Bruxelles)",
+      "image_credit": "Botanique · Le Botanique · Google Maps",
+      "image_lieu": true
+    },
+    {
       "id": "fbx-1606882697788380",
       "title": "Concert de midi – Sonia Wieder-Atherton | Suites de danses",
       "category": "concert",
@@ -36390,50 +36799,6 @@
       "source": "Facebook (extension)",
       "interested": 10,
       "interested_at": "2026-12-17"
-    },
-    {
-      "id": "web-botanique-bruxelles-carolina-deslandes-2027-01-19",
-      "title": "Carolina Deslandes",
-      "category": "concert",
-      "venue": "Botanique",
-      "city": "Bruxelles",
-      "lat": 50.8535292,
-      "lon": 4.3659372,
-      "start": "2027-01-19T18:30:00",
-      "end": "2027-01-19T18:30:00",
-      "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/e38d62d317e0040d",
-      "page_url": "https://botanique.be/fr/concert/carolina-deslandes-2027",
-      "url": "https://botanique.be/fr/concert/carolina-deslandes-2027#tickets-widget",
-      "summary": "Une figure majeure de la chanson portugaise, elle présentera ses titres en trio acoustique avec guitare et violoncelle",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Botanique (Bruxelles)",
-      "image_credit": "Botanique · Le Botanique · Google Maps",
-      "image_lieu": true
-    },
-    {
-      "id": "web-botanique-bruxelles-gwenifer-raymond-2027-01-19",
-      "title": "Gwenifer Raymond",
-      "category": "concert",
-      "venue": "Botanique",
-      "city": "Bruxelles",
-      "lat": 50.8535292,
-      "lon": 4.3659372,
-      "start": "2027-01-19T18:30:00",
-      "end": "2027-01-19T18:30:00",
-      "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/e38d62d317e0040d",
-      "page_url": "https://botanique.be/fr/concert/gwenifer-raymond-2027",
-      "url": "https://botanique.be/fr/concert/gwenifer-raymond-2027#tickets-widget",
-      "summary": "Compositions instrumentales galloises aux accents sombres entre contemplation et folk horror",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Botanique (Bruxelles)",
-      "image_credit": "Botanique · Le Botanique · Google Maps",
-      "image_lieu": true
     },
     {
       "title": "Alors on danse ? au Delta",
@@ -36826,6 +37191,30 @@
       "end_known": true
     },
     {
+      "id": "web-botanique-bruxelles-body-horror-2027-01-20",
+      "title": "Body Horror",
+      "category": "concert",
+      "venue": "Botanique",
+      "city": "Bruxelles",
+      "lat": 50.8535292,
+      "lon": 4.3659372,
+      "start": "2027-01-20T10:00:00",
+      "end": "2027-01-20T10:00:00",
+      "image": "https://botanique.be/sites/default/files/styles/event_overview/public/2026-09/PRESS%20PIC1.jpg?itok=eNJWmqlE",
+      "page_url": "https://botanique.be/fr/concert/body-horror-2027",
+      "url": "https://botanique.be/fr/concert/body-horror-2027#tickets-widget",
+      "summary": "Collision post-punk, rave et énergie industrielle dans un chaos aussi dansant que dévastateur.",
+      "price_from": null,
+      "free": null,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Botanique (Bruxelles)"
+    },
+    {
       "id": "web-trix-anvers-comeback-kid-2027-01-20",
       "title": "Comeback Kid",
       "category": "concert",
@@ -36861,7 +37250,7 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mons_-_th%C3%A9%C3%A2tre_Le_Man%C3%A8ge_-_2020-07-02_-_02.jpg/1280px-Mons_-_th%C3%A9%C3%A2tre_Le_Man%C3%A8ge_-_2020-07-02_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://www.surmars.be/agenda/2027-01/danse/bocson",
       "url": "https://www.surmars.be/agenda/2027-01/danse/bocson",
-      "summary": "Pour cette deuxième création chorégraphique, la compagnie francobelge La Drache explore les liens entre corps féminins, territoires et bouleversements climatiques.",
+      "summary": "La compagnie La Drache explore les liens entre corps féminins, territoires et bouleversements climatiques dans cette création chorégraphique.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -36897,7 +37286,7 @@
     },
     {
       "id": "web-grand-curtius-li-ge-cin-mus-e-anna-et-vincent-la-premi-re-fan-de-van-gogh-2027-0",
-      "title": "CinéMusée : Anna et Vincent, la première fan de Van Gogh",
+      "title": "Cinémusée : Anna et Vincent, la première fan de Van Gogh",
       "category": "cinema",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -36908,14 +37297,17 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f67d533e6b0c16b3c261.jpg",
       "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/cinemusee-anna-et-vincent-la-premiere-fan-de-van-gogh",
       "url": "https://www.grandcurtius.be/fr/actualites/agenda/cinemusee-anna-et-vincent-la-premiere-fan-de-van-gogh",
-      "summary": "Projection du film « Anna et Vincent – La Première Fan de Van Gogh » (2015, 62 min) à l'auditorium du Grand Curtius. Le film retrace la personnalité d'Anna Boch, peintre et mécène qui acheta une toile de Van Gogh de son vivant.",
+      "summary": "Projection du film de Françoise Levie (62', 2015) sur Anna Boch, peintre et mécène belge qui achète à Van Gogh, en 1890, l'unique toile qu'il vendra de son vivant. Le film retrace la personnalité méconnue de cette riche héritière et sa relation avec l'œuvre du peintre.",
       "price_from": 3.0,
       "free": false,
-      "audience": [],
+      "audience": [
+        "adult"
+      ],
       "tags": [
         "découverte"
       ],
       "source": "Grand Curtius (Liège)",
+      "price_max": 3.0,
       "time_known": true
     },
     {
@@ -37119,28 +37511,6 @@
         "soirée"
       ],
       "source": "Chez Guillaume (Namur)"
-    },
-    {
-      "id": "web-botanique-bruxelles-body-horror-2027-01-20",
-      "title": "Body Horror",
-      "category": "concert",
-      "venue": "Botanique",
-      "city": "Bruxelles",
-      "lat": 50.8535292,
-      "lon": 4.3659372,
-      "start": "2027-01-20T18:30:00",
-      "end": "2027-01-20T18:30:00",
-      "image": "https://botanique.be/sites/default/files/styles/event_overview/public/2026-09/PRESS%20PIC1.jpg?itok=eNJWmqlE",
-      "page_url": "https://botanique.be/fr/concert/body-horror-2027",
-      "url": "https://botanique.be/fr/concert/body-horror-2027#tickets-widget",
-      "summary": "Collision post-punk, rave et énergie industrielle dans un chaos aussi dansant que dévastateur",
-      "price_from": null,
-      "free": null,
-      "audience": [
-        "young"
-      ],
-      "tags": [],
-      "source": "Botanique (Bruxelles)"
     },
     {
       "id": "wp-flordi-school-for-moral-ambition-meet-up-in-gent-2027-01-20-36a87090",
@@ -37385,9 +37755,9 @@
       "start": "2027-01-20T20:00:00",
       "end": "2027-01-20T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ec0192b7762b0abc8444.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3244/foret-ivre",
-      "url": "https://www.grignoux.be//fr/evenement/3244/foret-ivre",
-      "summary": "Dans les Alpes du nord, trois femmes se relaient pour garder un refuge au fil des saisons, entre randonneurs de passage et solitudes. Le film est présenté en première en présence de la réalisatrice Manon Coubia.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3244/foret-ivre",
+      "url": "https://www.grignoux.be/fr/evenement/3244/foret-ivre",
+      "summary": "Dans les Alpes du Nord, trois femmes solitaires, Anne, Hélène et Suzanne, se relaient pour garder un refuge au fil des saisons. Réalisé par Manon Coubia, ce film poétique est présenté en première en sa présence.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -37731,6 +38101,29 @@
       "time_known": true
     },
     {
+      "id": "wp-filmhuis-klappei-anvers-the-christophers-2025-2027-01-20-dd353eb8",
+      "title": "The Christophers (2025)",
+      "category": "cinema",
+      "venue": "Filmhuis Klappei",
+      "city": "Antwerpen",
+      "lat": 51.2211541,
+      "lon": 4.4290692,
+      "start": "2027-01-20T20:15:00",
+      "end": "2027-01-20T22:30:00",
+      "image": "https://klappei.be/wp-content/uploads/2026/12/the-christophers-2025.jpg",
+      "page_url": "https://klappei.be/event/the-christophers-2025/",
+      "url": "https://Klappei.stager.co/shop/default/events/111736092",
+      "summary": "Met Ian McKellen en Michaela Coel (I May Destroy You) brengt regisseur Steven Soderbergh (Ocean’s Eleven) twee bijzonder sterke acteurs samen in The Christophers, een geestige komedie met een scherpe blik op familiebanden en de grillen van het ouder worden. Julian Sklar (Ian McKellen) was ooit een g",
+      "price_from": 2.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Film"
+      ],
+      "source": "Filmhuis Klappei (Anvers)",
+      "tickets": "https://Klappei.stager.co/shop/default/events/111736092"
+    },
+    {
       "id": "fbx-1849690442952711",
       "title": "De Kloe ✘ Afsnis",
       "category": "culture",
@@ -37777,16 +38170,16 @@
       "id": "web-les-grignoux-cin-ma-li-ge-mercredi-swing-au-caf-o-2027-01-20",
       "title": "Mercredi Swing au Caféo",
       "category": "concert",
-      "venue": "Liège",
+      "venue": "Caféo",
       "city": "Liège",
       "lat": 50.6450944,
       "lon": 5.5736112,
       "start": "2027-01-20T21:00:00",
       "end": "2027-01-20T21:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3b9fdd156737e53dd919.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3265/mercredi-swing-au-cafeo",
-      "url": "https://www.grignoux.be//fr/evenement/3265/mercredi-swing-au-cafeo",
-      "summary": "Une soirée de danse swing au Caféo où l'on peut s'entraîner au lindy hop, au shag ou à d'autres danses swing. On peut aussi simplement profiter de la musique.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3265/mercredi-swing-au-cafeo",
+      "url": "https://www.grignoux.be/fr/evenement/3265/mercredi-swing-au-cafeo",
+      "summary": "Soirée dansante swing au Caféo où l'on peut s'entraîner au lindy hop, au shag ou à d'autres danses swing. On peut aussi simplement profiter de la musique.",
       "price_from": null,
       "free": true,
       "audience": [],
@@ -37819,6 +38212,27 @@
       "source": "Café Cabron (Anvers)"
     },
     {
+      "id": "web-reflektor-li-ge-etienne-daho-joue-pop-satori-et-eden-2027-01-21",
+      "title": "Etienne Daho joue Pop Satori et Eden",
+      "category": "concert",
+      "venue": "OM",
+      "city": "Liège",
+      "lat": 50.6073612,
+      "lon": 5.5364634,
+      "start": "2027-01-21T10:00:00",
+      "end": "2027-01-21T10:00:00",
+      "image": null,
+      "page_url": null,
+      "url": "https://shop.paylogic.com/061bc7d41d3d40a1b68c7532b7188971/offsale",
+      "summary": "Étienne Daho interprète les albums Pop Satori et Eden à l'OM, concert affiché complet (sold out).",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Reflektor (Liège)",
+      "tickets": "https://shop.paylogic.com/061bc7d41d3d40a1b68c7532b7188971/offsale"
+    },
+    {
       "id": "nuit2-ld-eb5feade459f67",
       "title": "Il ne faut pas vendre la peau de l’homme",
       "category": "culture",
@@ -37839,6 +38253,31 @@
       "tags": [],
       "source": "manuel",
       "time_known": true
+    },
+    {
+      "id": "wp-commune-de-chaudfontaine-conf-rence-histoire-de-l-art-2027-01-21-d71d67d1",
+      "title": "Conférence Histoire de l’art",
+      "category": "culture",
+      "venue": "Espace Beaufays",
+      "city": "Chaudfontaine",
+      "lat": 50.5523797,
+      "lon": 5.6582327,
+      "start": "2027-01-21T14:00:00",
+      "end": "2027-01-21T16:00:00",
+      "image": null,
+      "page_url": "https://www.chaudfontaine.be/evenement/conference-histoire-de-lart/2027-01-21/",
+      "url": "https://www.chaudfontaine.be/evenement/conference-histoire-de-lart/2027-01-21/",
+      "summary": "Conférencière : Ana Garcia, historienne de l’art Jeudi 21 janvier 2027 La Renaissance en Espagne et en France Nouvelles représentations dans un monde qui s’ouvre à l’humanisme et à la science. Jeudi 18 février 2027 Après la raison, l’émotion L’art baroque, une esthétique du mouvement qui souffle sur",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Conférence"
+      ],
+      "source": "Commune de Chaudfontaine",
+      "time_known": true,
+      "end_known": true,
+      "address": "Voie de l'Air Pur, 227, 4052 Chaudfontaine"
     },
     {
       "title": "Nocturne du Musée L",
@@ -38860,16 +39299,16 @@
       "id": "web-fuse-bruxelles-fuse-presents-spekki-webu-marius-b-timnah-2027-01-22",
       "title": "Fuse presents: Spekki Webu, Marius Bø & Timnah",
       "category": "party",
-      "venue": "Fuse (Room 01)",
+      "venue": "Fuse Brussels",
       "city": "Bruxelles",
-      "lat": 50.8467372,
-      "lon": 4.352493,
+      "lat": 50.8353591,
+      "lon": 4.3447628,
       "start": "2027-01-22T10:00:00",
       "end": "2027-01-22T10:00:00",
       "image": "https://www.fuse.be/uploads/events/_1200x630_crop_center-center_82_none/0122_Color_FB.jpg?v=1797519741",
       "page_url": "https://www.fuse.be/events/fuse-presents-spekki-webu-marius-bø-timnah",
       "url": "https://www.fuse.be/jan-22",
-      "summary": "Soirée au Fuse (Room 01) avec Spekki Webu, Marius Bø, Hysteria Temple Foundation en live et Ampe.",
+      "summary": "Soirée Fuse avec Spekki Webu, Marius Bø, Hysteria Temple Foundation en live et Ampe en Room 01.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -39862,7 +40301,9 @@
       "audience": [
         "young"
       ],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "Rockerill (Charleroi)",
       "price_max": 15.0,
       "time_known": true,
@@ -39909,8 +40350,8 @@
       "page_url": "https://whalll.be/evenement/giedre/",
       "url": "https://whalll.be/evenement/giedre/",
       "summary": "[et_pb_section fb_built= »1″ custom_padding_last_edited= »on|phone » admin_label= »section » _builder_version= »4.18.0″ custom_padding= »0px||||| » custom_padding_tablet= »0px||||| » custom_padding_phone= »0px||0px||true|false » collapsed= »off » global_colors_info= »{} »][et_pb_row column_structure",
-      "price_from": null,
-      "free": null,
+      "price_from": 28.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Humour",
@@ -39919,7 +40360,8 @@
       "source": "Whalll (Woluwe-Saint-Pierre)",
       "time_known": true,
       "end_known": true,
-      "address": "Avenue Charles Thielemans 93, 1150 Bruxelles"
+      "address": "Avenue Charles Thielemans 93, 1150 Bruxelles",
+      "price_max": 35.0
     },
     {
       "id": "wp-commune-de-zandhoven-jazza-jejo-2027-01-22-38f072b9",
@@ -40181,9 +40623,9 @@
       "start": "2027-01-22T21:00:00",
       "end": "2027-01-22T21:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c452ee00c63c98ac677d.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3266/the-vipers-rhythm-band",
-      "url": "https://www.grignoux.be//fr/evenement/3266/the-vipers-rhythm-band",
-      "summary": "Concert de The Viper's Rhythm Band pour fêter la sortie de l'album « Rhythm of the Viper's ». Le spectacle commence à 21h00 le 22 janvier 2027.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3266/the-vipers-rhythm-band",
+      "url": "https://www.grignoux.be/fr/evenement/3266/the-vipers-rhythm-band",
+      "summary": "Concert de The Viper's Rhythm Band pour fêter la sortie de l'album « Rhythm of the Viper's ». Les préventes seront bientôt disponibles aux caisses des cinémas Grignoux.",
       "price_from": 13.0,
       "free": false,
       "audience": [],
@@ -40978,6 +41420,28 @@
       "source": "Facebook (extension)",
       "interested": 7,
       "interested_at": "2026-12-17"
+    },
+    {
+      "id": "wp-commune-de-chaudfontaine-expo-impulsion-tr-sors-naturels-2027-01-23-3e2103b7",
+      "title": "Expo Impulsion : Trésors naturels",
+      "category": "expo",
+      "venue": "Galerie de la Gare",
+      "city": "Chaudfontaine",
+      "lat": 50.5823347,
+      "lon": 5.6304271,
+      "start": "2027-01-23T14:00:00",
+      "end": "2027-01-24T18:00:00",
+      "image": "https://www.chaudfontaine.be/wp-content/uploads/2026/12/RM6.jpg",
+      "page_url": "https://www.chaudfontaine.be/evenement/expo-impulsion-tresors-naturels/2027-01-23/",
+      "url": "https://www.chaudfontaine.be/evenement/expo-impulsion-tresors-naturels/2027-01-23/",
+      "summary": "Immersion dans la biodiversité de Chaudfontaine et de la Wallonie – Par le collectif Regards Multiples Plongez au cœur de la nature locale avec l’exposition Trésors naturels ! Le temps de deux week-ends, la Galerie de la Gare de Chaudfontaine s’immerge dans le vivant. À travers cette exposition inéd",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Exposition"
+      ],
+      "source": "Commune de Chaudfontaine"
     },
     {
       "id": "fbx-4456614757913622",
@@ -42129,7 +42593,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e086b8f681c76497e9ed.webp",
       "page_url": "https://www.surmars.be/agenda/2027-01/musique/giedre",
       "url": "https://www.surmars.be/agenda/2027-01/musique/giedre",
-      "summary": "Tenues kitsch, humour audacieux et candeur feinte pour révéler les absurdités de la vie, à mi-chemin entre concert, stand-up et théâtre.",
+      "summary": "Entre concert, stand-up et théâtre, GiedRé mêle tenues kitsch, humour audacieux et candeur feinte pour révéler les absurdités de la vie.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -42583,10 +43047,10 @@
       "id": "web-fuse-bruxelles-fuse-presents-colin-benders-live-all-night-long-2027-01-23",
       "title": "Fuse presents: Colin Benders (live all night long)",
       "category": "party",
-      "venue": "Fuse (Room 01)",
+      "venue": "Fuse Brussels",
       "city": "Bruxelles",
-      "lat": 50.8467372,
-      "lon": 4.352493,
+      "lat": 50.8353591,
+      "lon": 4.3447628,
       "start": "2027-01-23T23:00:00",
       "end": "2027-01-24T08:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-355a84be928a577b7ccf.jpg",
@@ -44017,9 +44481,9 @@
       "start": "2027-01-25T18:00:00",
       "end": "2027-01-25T18:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8901d529907582873d93.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3251/ce-qui-nous-restera-drsquoauschwitz",
-      "url": "https://www.grignoux.be//fr/evenement/3251/ce-qui-nous-restera-drsquoauschwitz",
-      "summary": "Le cinéaste Jonas Luyckx se rend à Oswieçim (Auschwitz) rencontrer les habitants et interroge la transmission de la mémoire. Projection unique en présence du réalisateur et de Julie Benegmos, protagoniste du film.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3251/ce-qui-nous-restera-drsquoauschwitz",
+      "url": "https://www.grignoux.be/fr/evenement/3251/ce-qui-nous-restera-drsquoauschwitz",
+      "summary": "Le cinéaste liégeois Jonas Luyckx se rend à Oswieçim (Auschwitz) pour rencontrer ses habitants et interroger la transmission de la mémoire de la Shoah. Le film suit Julie Benegmos, petite-fille juive de deux rescapés, en présence du réalisateur et de la protagoniste.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -44141,7 +44605,7 @@
       "url": "https://woluwe1150.be/event/lundi-de-la-sante-le-mal-de-dos/",
       "summary": "Le Docteur Virginie Fraselle, responsable de l’École du dos des Cliniques universitaires Saint-Luc, abordera le mal de dos et l’importance de la prévention. Elle aura pour objectif de sensibiliser aux facteurs de risque, d’informer sur les causes des douleurs dorsales et de présenter les solutions d",
       "price_from": null,
-      "free": null,
+      "free": true,
       "audience": [],
       "tags": [
         "Conférence",
@@ -44263,7 +44727,6 @@
       "free": true,
       "audience": [],
       "tags": [
-        "soirée",
         "gratuit"
       ],
       "source": "Trefpunt (Gand)"
@@ -44400,7 +44863,7 @@
     {
       "id": "web-mars-mons-arts-de-la-sc-ne-la-br-che-2027-01-26",
       "title": "La Brèche",
-      "category": "theatre",
+      "category": "family",
       "venue": "Théâtre le Manège",
       "city": "Mons",
       "lat": 50.4578919,
@@ -44410,7 +44873,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1b56bc0e9f596c8fb63d.webp",
       "page_url": "https://www.surmars.be/agenda/2027-01/jeune-public/la-breche",
       "url": "https://www.surmars.be/agenda/2027-01/jeune-public/la-breche",
-      "summary": "Une petite fille marionnette refuse d'être rangée dans la boîte à la fin du spectacle, et refuse aussi que l'histoire de sa grand-mère s'achève ainsi.",
+      "summary": "Une petite fille marionnette refuse d'être rangée dans la boîte à la fin du spectacle, dans une histoire sur la vie et la famille.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -44498,9 +44961,9 @@
       "start": "2027-01-26T18:00:00",
       "end": "2027-01-26T18:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-84787c2abe92e9b6c021.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3246/cine-sme-le-joueur",
-      "url": "https://www.grignoux.be//fr/evenement/3246/cine-sme-le-joueur",
-      "summary": "Ivan Katz, metteur en scène et joueur pathologique, perd la subvention de sa nouvelle pièce, Platonov de Tchekhov, au jeu. Pour la sauver, il entre la nuit dans des parties clandestines de poker tout en répétant le jour ; la projection est accessible aux personnes sourdes et malentendantes (sous-tit",
+      "page_url": "https://www.grignoux.be/fr/evenement/3246/cine-sme-le-joueur",
+      "url": "https://www.grignoux.be/fr/evenement/3246/cine-sme-le-joueur",
+      "summary": "Ivan Katz, metteur en scène et joueur pathologique, perd la subvention de sa pièce Platonov et joue en secret au poker pour la sauver. Projection avec sous-titres SME, accessible aux personnes sourdes et malentendantes.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -44653,9 +45116,9 @@
       "start": "2027-01-26T20:00:00",
       "end": "2027-01-26T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-29db2c3a7582576401b3.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3250/dans-les-ruches",
-      "url": "https://www.grignoux.be//fr/evenement/3250/dans-les-ruches",
-      "summary": "Projection unique du documentaire « Dans les ruches », qui suit trois mères accompagnant leurs fils atteints de bipolarité ou de schizophrénie. La séance est suivie d'une rencontre avec le co-réalisateur, des protagonistes et un coordinateur de Namenta.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3250/dans-les-ruches",
+      "url": "https://www.grignoux.be/fr/evenement/3250/dans-les-ruches",
+      "summary": "Projection unique du documentaire « Dans les ruches », qui suit trois mères accompagnant leurs fils atteints de bipolarité ou de schizophrénie. La séance est suivie d'une rencontre en présence du co-réalisateur Christophe Hermans, de la protagoniste Sarah Crew et de Didier De Riemaecker, coordinateu",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -44752,7 +45215,7 @@
       "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/dc2d549173f843f8",
       "page_url": "https://www.surmars.be/agenda/2027-01/musique/schnittke-en-echos",
       "url": "https://www.surmars.be/agenda/2027-01/musique/schnittke-en-echos",
-      "summary": "Une soirée où les cordes murmurent, interrogent et osent, avec le Message de Yanov-Yanovski et deux créations d'Alexander Popov et Magdalena Garbecka.",
+      "summary": "Une soirée de cordes mêlant le Message de Yanov-Yanovski et deux créations signées Alexander Popov et Magdalena Garbecka.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -45128,9 +45591,9 @@
       "start": "2027-01-27T19:30:00",
       "end": "2027-01-27T19:30:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e8c8883913d241b75712.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3242/artificial",
-      "url": "https://www.grignoux.be//fr/evenement/3242/artificial",
-      "summary": "Drame biographique sur le licenciement de Sam Altman, créateur d'OpenAI, en novembre 2023, et sur les dérives de l'IA qui ont mené à la crise actuelle. Présentation avant la séance par Anthony Simonofski et Benoît Vanderose, professeurs de l'UNamur.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3242/artificial",
+      "url": "https://www.grignoux.be/fr/evenement/3242/artificial",
+      "summary": "Drame biographique sur la crise de novembre 2023 chez OpenAI, avec Andrew Garfield dans le rôle de Sam Altman, licencié puis réintégré. Il explore les questions morales du développement de l'IA, avec une présentation préalable de deux professeurs de l'UNamur.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -45412,13 +45875,15 @@
       "page_url": "https://whalll.be/evenement/ceci-nest-pas-une-religion-live-magazine/",
       "url": "https://whalll.be/evenement/ceci-nest-pas-une-religion-live-magazine/",
       "summary": "[et_pb_section fb_built= »1″ custom_padding_last_edited= »on|phone » admin_label= »section » _builder_version= »4.18.0″ custom_padding= »0px||||| » custom_padding_tablet= »0px||||| » custom_padding_phone= »0px||0px||true|false » collapsed= »off » global_colors_info= »{} »][et_pb_row column_structure",
-      "price_from": null,
-      "free": null,
+      "price_from": 15.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Conférence"
       ],
-      "source": "Whalll (Woluwe-Saint-Pierre)"
+      "source": "Whalll (Woluwe-Saint-Pierre)",
+      "price_max": 25.0,
+      "time_known": true
     },
     {
       "id": "wp-levels-comedy-club-gand-de-comedy-roulette-show-2027-01-27-27a03ae1",
@@ -45612,9 +46077,9 @@
       "start": "2027-01-28T14:00:00",
       "end": "2027-01-28T14:00:00",
       "image": null,
-      "page_url": "https://www.grignoux.be//fr/evenement/3270/cineseniors-la-troisieme-nuit",
-      "url": "https://www.grignoux.be//fr/evenement/3270/cineseniors-la-troisieme-nuit",
-      "summary": "Projection du film « La Troisième Nuit », avec Daniel Auteuil, qui évoque un épisode méconnu de la Shoah en France et un récit de désobéissance civile. Séance CinéSeniors sélectionnée par le Conseil Consultatif Communal des Aîné.e.s de Namur.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3270/cineseniors-la-troisieme-nuit",
+      "url": "https://www.grignoux.be/fr/evenement/3270/cineseniors-la-troisieme-nuit",
+      "summary": "Projection du film « La Troisième Nuit », sélectionné à Cannes Première : Daniel Auteuil y revient sur un épisode méconnu de la Shoah en France, récit de désobéissance civile. Séance CinéSeniors à Namur, sur inscription préalable.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -48154,6 +48619,28 @@
       "interested_at": "2026-12-17"
     },
     {
+      "id": "wp-commune-de-chaudfontaine-expo-impulsion-tr-sors-naturels-2027-01-30-16664e16",
+      "title": "Expo Impulsion : Trésors naturels",
+      "category": "expo",
+      "venue": "Galerie de la Gare",
+      "city": "Chaudfontaine",
+      "lat": 50.5823347,
+      "lon": 5.6304271,
+      "start": "2027-01-30T14:00:00",
+      "end": "2027-01-31T18:00:00",
+      "image": "https://www.chaudfontaine.be/wp-content/uploads/2026/12/RM6.jpg",
+      "page_url": "https://www.chaudfontaine.be/evenement/expo-impulsion-tresors-naturels/2027-01-30/",
+      "url": "https://www.chaudfontaine.be/evenement/expo-impulsion-tresors-naturels/2027-01-30/",
+      "summary": "Immersion dans la biodiversité de Chaudfontaine et de la Wallonie – Par le collectif Regards Multiples Plongez au cœur de la nature locale avec l’exposition Trésors naturels ! Le temps de deux week-ends, la Galerie de la Gare de Chaudfontaine s’immerge dans le vivant. À travers cette exposition inéd",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Exposition"
+      ],
+      "source": "Commune de Chaudfontaine"
+    },
+    {
       "id": "wp-flordi-party-funk-the-system-2027-01-30-c72a3647",
       "title": "Party: Funk The System",
       "category": "party",
@@ -48960,7 +49447,7 @@
     },
     {
       "id": "web-grand-curtius-li-ge-concert-paganini-inspiration-2027-01-30",
-      "title": "Concert Paganini, inspiration",
+      "title": "Concert « Paganini, inspiration »",
       "category": "concert",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -48971,13 +49458,11 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ff624ac16097b4430570.jpg",
       "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/concert-paganini-inspiration",
       "url": "https://www.grandcurtius.be/fr/actualites/agenda/concert-paganini-inspiration",
-      "summary": "Concert de flûte et guitare (Amélie Debecq, Magali Rischette) avec le compositeur Andrea Talmelli : des œuvres inédites dédiées à Paganini ou inspirées de son univers. Il s'inscrit dans l'exposition « Quand Paganini rencontre Ysaÿe » au Grand Curtius.",
+      "summary": "Concert de flûte et guitare (Amélie Debecq, Magali Rischette) présentant des œuvres inédites dédiées à Paganini ou inspirées par son univers, avec le compositeur Andrea Talmelli. Il a lieu à l'Auditorium du Grand Curtius, à Liège.",
       "price_from": 15.0,
       "free": false,
       "audience": [],
-      "tags": [
-        "découverte"
-      ],
+      "tags": [],
       "source": "Grand Curtius (Liège)",
       "time_known": true
     },
@@ -50683,7 +51168,6 @@
       "free": true,
       "audience": [],
       "tags": [
-        "soirée",
         "gratuit"
       ],
       "source": "Trefpunt (Gand)"
@@ -50770,8 +51254,8 @@
       "page_url": "https://whalll.be/evenement/un-simple-accident/",
       "url": "https://whalll.be/evenement/un-simple-accident/",
       "summary": "[et_pb_section fb_built= »1″ custom_padding_last_edited= »on|phone » admin_label= »section » _builder_version= »4.18.0″ custom_padding= »0px||||| » custom_padding_tablet= »0px||||| » custom_padding_phone= »0px||0px||true|false » collapsed= »off » global_colors_info= »{} »][et_pb_row column_structure",
-      "price_from": null,
-      "free": null,
+      "price_from": 6.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Ciné du mardi",
@@ -50780,7 +51264,8 @@
       "source": "Whalll (Woluwe-Saint-Pierre)",
       "time_known": true,
       "end_known": true,
-      "address": "Avenue Charles Thielemans 93, 1150 Bruxelles"
+      "address": "Avenue Charles Thielemans 93, 1150 Bruxelles",
+      "price_max": 7.0
     },
     {
       "id": "fbx-1956744158639939",
@@ -51023,9 +51508,9 @@
       "start": "2027-02-02T20:00:00",
       "end": "2027-02-02T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-28e0473f7578ee41d079.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3243/un-detour-par-diane",
-      "url": "https://www.grignoux.be//fr/evenement/3243/un-detour-par-diane",
-      "summary": "Avant-première en présence de l'équipe du film : Diane veut venger sa mère, victime d'un viol, qui ne rêve que de devenir la femme qu'elle aurait dû être. Une comédie à l'humour doux-dingue qui aborde le consentement et le dialogue entre deux générations de femmes.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3243/un-detour-par-diane",
+      "url": "https://www.grignoux.be/fr/evenement/3243/un-detour-par-diane",
+      "summary": "Avant-première en présence de l'équipe du film « Un détour par Diane », troisième long métrage d'Ann Sirot et Raphaël Balboni. Le film suit Diane, qui veut venger sa mère victime d'un viol, dans une comédie douce-dingue sur la relation mère-fille et le consentement.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -51158,8 +51643,8 @@
       "page_url": "https://whalll.be/evenement/le-mexique/",
       "url": "https://whalll.be/evenement/le-mexique/",
       "summary": "[et_pb_section fb_built= »1″ custom_padding_last_edited= »on|phone » admin_label= »section » _builder_version= »4.18.0″ custom_padding= »0px||||| » custom_padding_tablet= »0px||||| » custom_padding_phone= »0px||0px||true|false » collapsed= »off » global_colors_info= »{} »][et_pb_row column_structure",
-      "price_from": null,
-      "free": null,
+      "price_from": 10.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Conférence",
@@ -51168,7 +51653,8 @@
       "source": "Whalll (Woluwe-Saint-Pierre)",
       "time_known": true,
       "end_known": true,
-      "address": "Avenue Charles Thielemans 93, 1150 Bruxelles"
+      "address": "Avenue Charles Thielemans 93, 1150 Bruxelles",
+      "price_max": 10.0
     },
     {
       "id": "wp-centre-culturel-stavelot-trois-ponts-vous-fr-res-humains-2027-02-02-c5224bd1",
@@ -51239,7 +51725,7 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-exploration-du-monde-albanie-2027-02-03",
       "title": "Exploration du monde : Albanie",
-      "category": "culture",
+      "category": "talks",
       "venue": "Liège",
       "city": "Liège",
       "lat": 50.6450944,
@@ -51247,9 +51733,9 @@
       "start": "2027-02-03T14:00:00",
       "end": "2027-02-03T14:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fce46465aa439559ee39.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3254/exploration-du-monde-albanie",
-      "url": "https://www.grignoux.be//fr/evenement/3254/exploration-du-monde-albanie",
-      "summary": "Un film de Patrick Bureau qui dévoile l'Albanie, pays longtemps fermé par la dictature communiste, des rives de l'Adriatique aux montagnes du Nord. Il présente ce paradis secret coincé entre la Grèce et le Monténégro, devenu en une dizaine d'années l'eldorado des Balkans.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3254/exploration-du-monde-albanie",
+      "url": "https://www.grignoux.be/fr/evenement/3254/exploration-du-monde-albanie",
+      "summary": "Le film « Albanie, le souffle des Balkans » de Patrick Bureau fait découvrir ce pays longtemps coupé du monde, des rives de l'Adriatique aux montagnes du Nord. Entre Grèce et Monténégro, l'Albanie est devenue en une dizaine d'années l'eldorado des Balkans.",
       "price_from": 12.0,
       "free": false,
       "audience": [],
@@ -51439,9 +51925,9 @@
       "start": "2027-02-03T20:00:00",
       "end": "2027-02-03T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-49a1b03e46fabd6f3346.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3249/pirate-movie-club-la-revanche-dune-blonde-vf",
-      "url": "https://www.grignoux.be//fr/evenement/3249/pirate-movie-club-la-revanche-dune-blonde-vf",
-      "summary": "Projection de « La Revanche d'une blonde » en version française, dans le cadre du Pirate Movie Club, ciné-club où le public est invité à commenter et réagir pendant la séance. Accueil dès 19h avec boissons, chips et gourmandises, puis projection à 20h présentée par Caroline Poisson.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3249/pirate-movie-club-la-revanche-dune-blonde-vf",
+      "url": "https://www.grignoux.be/fr/evenement/3249/pirate-movie-club-la-revanche-dune-blonde-vf",
+      "summary": "Le Pirate Movie Club projette « La Revanche d'une blonde » en version française, présenté par Caroline Poisson. Le public est invité à commenter, applaudir les répliques cultes et réagir pendant la séance, avec un bar proposant boissons et snacks dès 19h.",
       "price_from": 7.0,
       "free": false,
       "audience": [],
@@ -51461,9 +51947,9 @@
       "start": "2027-02-03T20:00:00",
       "end": "2027-02-03T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2b6d9f782f4ac965e431.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3253/talking-to-men-who-have-sex",
-      "url": "https://www.grignoux.be//fr/evenement/3253/talking-to-men-who-have-sex",
-      "summary": "Séance spéciale du film de Marie Mc Court, qui interroge des hommes de sa génération sur la sexualité, le consentement et les violences qui peuvent s'y immiscer. La projection est suivie d'une rencontre avec la réalisatrice.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3253/talking-to-men-who-have-sex",
+      "url": "https://www.grignoux.be/fr/evenement/3253/talking-to-men-who-have-sex",
+      "summary": "Projection spéciale du premier long métrage de Marie Mc Court, qui recueille les récits d'hommes de sa génération sur le sexe et le consentement, puis les confronte à une situation de violence sexuelle. Une rencontre avec la réalisatrice suit la séance.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -52325,9 +52811,9 @@
       "start": "2027-02-04T20:00:00",
       "end": "2027-02-04T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-aee47a15d98bbf2beb56.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3267/jam-session",
-      "url": "https://www.grignoux.be//fr/evenement/3267/jam-session",
-      "summary": "Une jam session ouverte à tous, musiciens et mélomanes. Chacun peut venir jouer ou simplement écouter les autres musiciens.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3267/jam-session",
+      "url": "https://www.grignoux.be/fr/evenement/3267/jam-session",
+      "summary": "Une jam session ouverte à tous, musiciens et mélomanes. Les musiciens peuvent venir jouer et le public peut simplement écouter. L'entrée est gratuite.",
       "price_from": null,
       "free": true,
       "audience": [],
@@ -52346,9 +52832,9 @@
       "start": "2027-02-04T20:00:00",
       "end": "2027-02-04T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c6bbde59ac8e8d79c57f.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3252/fracture",
-      "url": "https://www.grignoux.be//fr/evenement/3252/fracture",
-      "summary": "Documentaire de Keren Kraizer, journal intime sur son retour en Israël : manifestations, familles palestiniennes, questionnements identitaires. Avant-première introduite par Jeremy Hamers et la productrice Stefanie Bodien, dans le cycle « Territoires secrets ».",
+      "page_url": "https://www.grignoux.be/fr/evenement/3252/fracture",
+      "url": "https://www.grignoux.be/fr/evenement/3252/fracture",
+      "summary": "Avant-première du film « Fracture » de Keren Kraizer, journal visuel où la cinéaste revient en Israël et interroge son identité face aux tensions politiques. Séance précédée d'une introduction de Jeremy Hamers et Joël Curtz, dans le cadre du cycle « Territoires secrets ».",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -53765,9 +54251,7 @@
       "summary": "Rockerill Dub Session ouvrira ses portes au Sound System Rising Sun et au collectif Red Lighta Crew. Artistes et ingés son imprégnés des sonorités roots et Dub jamaïcaines. Elle mettra en présence les artistes liégeois : Daddy Cookiz, Stoneman, Soldado et Mox'High. Cette soirée sera organisée en col",
       "price_from": 12,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Rockerill (Charleroi)",
       "price_max": 12.0,
@@ -54037,7 +54521,7 @@
       "lon": 5.512348,
       "start": "2027-02-05T20:30:00",
       "end": "2027-02-05T20:30:00",
-      "image": null,
+      "image": "https://i0.wp.com/www.centreculturelans.be/wp-content/uploads/2026/12/1000032829.jpg?fit=1448%2C959&ssl=1",
       "page_url": "https://www.centreculturelans.be/agenda/jazz-papayazz/",
       "url": "https://www.centreculturelans.be/agenda/jazz-papayazz/",
       "summary": "Un cocktail musical coloré aux sonorités caribéennes, colombiennes et cubaines Papayazz est né de la rencontre artistique entre la chanteuse colombienne Marcela Bohórquez et le trompettiste belge Pierre Malempré, qui ont mis en musique leurs ressentis, emprunts de déracinement culturel, de part et d",
@@ -54313,9 +54797,7 @@
       "summary": "Double affiche au Reflektor : le duo rock belge Black Box Revelation, qui mêle guitares blues rock et sonorités électroniques, puis Petite Noir et Youniss avec leur avant-pop brute et accrocheuse.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/339752fbb7534d6ab2858c66698909c5"
@@ -54538,17 +55020,17 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-exploration-du-monde-albanie-2027-02-06",
       "title": "Exploration du monde : Albanie",
-      "category": "culture",
-      "venue": "Liège",
+      "category": "talks",
+      "venue": "le Parc",
       "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
+      "lat": 50.6461677,
+      "lon": 5.6027714,
       "start": "2027-02-06T14:00:00",
       "end": "2027-02-06T14:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8b6dcee1cb119c36b021.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3260/exploration-du-monde-albanie",
-      "url": "https://www.grignoux.be//fr/evenement/3260/exploration-du-monde-albanie",
-      "summary": "Documentaire de Patrick Bureau sur l'Albanie, longtemps coupée du monde sous une dictature communiste, qui s'ouvre aux voyageurs. Le film dévoile des rives de l'Adriatique aux montagnes du Nord, entre la Grèce et le Monténégro.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3260/exploration-du-monde-albanie",
+      "url": "https://www.grignoux.be/fr/evenement/3260/exploration-du-monde-albanie",
+      "summary": "Le film de Patrick Bureau présente l'Albanie, longtemps fermée par la dictature communiste, qui s'ouvre aujourd'hui aux voyageurs. Du littoral de l'Adriatique aux montagnes du Nord, il dévoile ce pays coincé entre la Grèce et le Monténégro.",
       "price_from": 12.0,
       "free": false,
       "audience": [],
@@ -56645,9 +57127,9 @@
       "start": "2027-02-08T20:00:00",
       "end": "2027-02-08T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-edcd099571d7222e1299.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3262/les-amants-du-pont-neuf",
-      "url": "https://www.grignoux.be//fr/evenement/3262/les-amants-du-pont-neuf",
-      "summary": "Projection du film « Les Amants du Pont-Neuf » dans une copie restaurée 4K, présentée par Dick Tomasovic, professeur en études cinématographiques à l'ULiège. Le film suit l'errance de Michèle, jeune peintre qui perd la vue, et d'Alex, sans-abri, sur le Pont-Neuf à Paris.",
+      "page_url": "https://www.grignoux.be/fr/evenement/3262/les-amants-du-pont-neuf",
+      "url": "https://www.grignoux.be/fr/evenement/3262/les-amants-du-pont-neuf",
+      "summary": "Projection du film « Les Amants du Pont-Neuf » dans une copie restaurée 4K, suivie d'une présentation par Dick Tomasovic, professeur en études cinématographiques à l'ULiège. Le film suit l'errance de Michèle, jeune peintre qui perd la vue, et d'Alex, sans-abri, sur le Pont-Neuf à Paris.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -56916,9 +57398,9 @@
       "start": "2027-02-09T20:00:00",
       "end": "2027-02-09T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5ba759307f5713a647f1.jpg",
-      "page_url": "https://www.grignoux.be//fr/evenement/3268/le-prix-du-gaz-fossile",
-      "url": "https://www.grignoux.be//fr/evenement/3268/le-prix-du-gaz-fossile",
-      "summary": "Projection unique du documentaire « Le Prix du gaz fossile » sur la précarité énergétique en Belgique et la dépendance au gaz, à travers des témoignages recueillis partout dans le pays. Elle est suivie d'une rencontre avec Christine Mahy (RWLP) et Elodie Belleflamme (Greenpeace Belgique).",
+      "page_url": "https://www.grignoux.be/fr/evenement/3268/le-prix-du-gaz-fossile",
+      "url": "https://www.grignoux.be/fr/evenement/3268/le-prix-du-gaz-fossile",
+      "summary": "Projection unique d'un documentaire sur la précarité énergétique en Belgique et la dépendance au gaz fossile, à travers les témoignages de personnes concernées. Elle est suivie d'une rencontre avec Christine Mahy (RWLP) et Elodie Belleflamme (Greenpeace Belgique).",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -59622,31 +60104,6 @@
       "end_known": true
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-pollution-2027-02-13-c421ad79",
-      "title": "Ateliers du Savoir : POLLUTION",
-      "category": "workshop",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-02-13T10:00:00",
-      "end": "2027-02-13T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c69f3f29c452c3b99521.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/pollution/",
-      "url": "https://www.centreculturelfloreffe.be/event/pollution/",
-      "summary": "Observons à la loupe ce qui se trouve dans notre eau. À la recherche de polluants invisibles... Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point de vue. Les Ateliers du Savoir est un espace ouvert à la réflexion, à l\\'échange et au partage des idé",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
-    },
-    {
       "id": "tm-Z698xZG2Z1k40vE7z",
       "title": "K3 Superhelden Show",
       "category": "concert",
@@ -60477,8 +60934,8 @@
       "page_url": "https://whalll.be/evenement/les-fils-du-facteur/",
       "url": "https://whalll.be/evenement/les-fils-du-facteur/",
       "summary": "[et_pb_section fb_built= »1″ custom_padding_last_edited= »on|phone » admin_label= »section » _builder_version= »4.27.5″ custom_padding= »0px||||| » custom_padding_tablet= »0px||||| » custom_padding_phone= »0px||0px||true|false » collapsed= »off » global_colors_info= »{} »][et_pb_row column_structure",
-      "price_from": null,
-      "free": null,
+      "price_from": 22.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Chanson française",
@@ -60487,7 +60944,8 @@
       ],
       "source": "Whalll (Woluwe-Saint-Pierre)",
       "time_known": true,
-      "end_known": true
+      "end_known": true,
+      "price_max": 25.0
     },
     {
       "id": "wp-centre-culturel-de-ch-n-e-richarichar-concert-2027-02-13-0c524411",
@@ -60675,7 +61133,7 @@
     {
       "id": "tm-Z698xZG2Z16vZA4KGs",
       "title": "Bankzitters 2027",
-      "category": "concert",
+      "category": "theatre",
       "venue": "AFAS Dome",
       "city": "Merksem (Antwerpen)",
       "lat": 51.23024,
@@ -61789,7 +62247,6 @@
       "free": true,
       "audience": [],
       "tags": [
-        "soirée",
         "gratuit"
       ],
       "source": "Trefpunt (Gand)"
@@ -62068,6 +62525,28 @@
       "source": "manuel"
     },
     {
+      "id": "wp-commune-de-chaudfontaine-conf-rence-la-d-couverte-des-mo-2027-02-16-771475dc",
+      "title": "Conférence – À la découverte des mollusques",
+      "category": "culture",
+      "venue": "Espace Beaufays",
+      "city": "Chaudfontaine",
+      "lat": 50.5523797,
+      "lon": 5.6582327,
+      "start": "2027-02-16T19:30:00",
+      "end": "2027-02-16T22:00:00",
+      "image": "https://www.chaudfontaine.be/wp-content/uploads/2026/12/Mollusque-scaled-e1797851052219.jpg",
+      "page_url": "https://www.chaudfontaine.be/evenement/conference-a-la-decouverte-des-mollusques/",
+      "url": "https://www.chaudfontaine.be/evenement/conference-a-la-decouverte-des-mollusques/",
+      "summary": "Pour beaucoup d’amoureux de la nature et des jardins, les mollusques sont des animaux peu connus et sans grand intérêt. Au mieux, on connaît l’escargot de Bourgogne et le petit-gris, peut-être l’escargot jaune à bandes noires. Pour les limaces, on considère que la limace tigrée et la petite limace n",
+      "price_from": 2.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Conférence"
+      ],
+      "source": "Commune de Chaudfontaine"
+    },
+    {
       "id": "fbx-1883612912984946",
       "title": "de volksjury \\ De millennium case (première)",
       "category": "theatre",
@@ -62285,31 +62764,6 @@
         "Centre culturel Haute Sambre"
       ],
       "source": "Centre culturel Haute Sambre (Thuin)"
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-sc-nes-ouvertes-vous-le-stud-2027-02-17-f0017322",
-      "title": "SCÈNES OUVERTES – À vous le Studio !",
-      "category": "theatre",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-02-17T19:00:00",
-      "end": "2027-02-17T21:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f349e09417cc4b6e3106.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/scenes-ouvertes-2027/",
-      "url": "https://www.centreculturelfloreffe.be/event/scenes-ouvertes-2027/",
-      "summary": "Musicien·ne, humoriste, comédien·ne, slameur·euse, conteur·euse… quel que soit votre univers, cette scène est la vôtre. Venez tester de nouvelles créations, répéter dans des conditions semi-professionnelles, partager votre passion ou simplement vivre l\\'expérience de la scène devant un public bienve",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Spectacle"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
     },
     {
       "id": "fb-2429612544546916",
@@ -62624,8 +63078,8 @@
       "free": true,
       "audience": [],
       "tags": [
-        "découverte",
-        "gratuit"
+        "gratuit",
+        "découverte"
       ],
       "source": "Trefpunt (Gand)"
     },
@@ -62780,6 +63234,32 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "id": "wp-commune-de-chaudfontaine-conf-rence-histoire-de-l-art-2027-02-18-0ab7751a",
+      "title": "Conférence Histoire de l’art",
+      "category": "culture",
+      "venue": "Espace Beaufays",
+      "city": "Chaudfontaine",
+      "lat": 50.5523797,
+      "lon": 5.6582327,
+      "start": "2027-02-18T14:00:00",
+      "end": "2027-02-18T16:00:00",
+      "image": null,
+      "page_url": "https://www.chaudfontaine.be/evenement/conference-histoire-de-lart/2027-02-18/",
+      "url": "https://www.chaudfontaine.be/evenement/conference-histoire-de-lart/2027-02-18/",
+      "summary": "Conférencière : Ana Garcia, historienne de l’art Jeudi 21 janvier 2027 La Renaissance en Espagne et en France Nouvelles représentations dans un monde qui s’ouvre à l’humanisme et à la science. Jeudi 18 février 2027 Après la raison, l’émotion L’art baroque, une esthétique du mouvement qui souffle sur",
+      "price_from": 25.0,
+      "free": false,
+      "audience": [],
+      "tags": [
+        "Conférence"
+      ],
+      "source": "Commune de Chaudfontaine",
+      "time_known": true,
+      "end_known": true,
+      "address": "Voie de l'Air Pur, 227, 4052 Chaudfontaine",
+      "price_max": 30.0
     },
     {
       "title": "Nocturne du Musée L",
@@ -64053,6 +64533,28 @@
       "end_known": true
     },
     {
+      "id": "wp-commune-de-chaudfontaine-marche-des-para-commandos-de-li-2027-02-20-a5db95bb",
+      "title": "Marche des Para-Commandos de Liège",
+      "category": "flea",
+      "venue": "Source O Rama – RSI",
+      "city": "Chaudfontaine",
+      "lat": 50.5823347,
+      "lon": 5.6304271,
+      "start": "2027-02-20T07:00:00",
+      "end": "2027-02-20T12:00:00",
+      "image": "https://www.chaudfontaine.be/wp-content/uploads/2026/12/Marche-Para-commandos-20-et-21-02-e1797851262233.jpg",
+      "page_url": "https://www.chaudfontaine.be/evenement/marche-des-para-commandos-de-liege/2027-02-20/",
+      "url": "https://www.chaudfontaine.be/evenement/marche-des-para-commandos-de-liege/2027-02-20/",
+      "summary": "Prêts à relever le défi ? Rejoignez-nous pour une marche conviviale et sportive au départ de Source O Rama – Visit Chaudfontaine, organisée par l’Amicale des Para-Commandos de Liège ! Ouvert à tous : Familles, amis, sportifs ou simples amateurs de nature, chacun trouvera une distance adaptée à son n",
+      "price_from": 1.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Balade"
+      ],
+      "source": "Commune de Chaudfontaine"
+    },
+    {
       "id": "fbx-1612574000575878",
       "title": "Cultures Geek (événement gratuit)",
       "category": "culture",
@@ -64819,6 +65321,28 @@
       "source": "manuel"
     },
     {
+      "id": "wp-commune-de-chaudfontaine-marche-des-para-commandos-de-li-2027-02-21-e02eca37",
+      "title": "Marche des Para-Commandos de Liège",
+      "category": "flea",
+      "venue": "Source O Rama – RSI",
+      "city": "Chaudfontaine",
+      "lat": 50.5823347,
+      "lon": 5.6304271,
+      "start": "2027-02-21T07:00:00",
+      "end": "2027-02-21T12:00:00",
+      "image": "https://www.chaudfontaine.be/wp-content/uploads/2026/12/Marche-Para-commandos-20-et-21-02-e1797851262233.jpg",
+      "page_url": "https://www.chaudfontaine.be/evenement/marche-des-para-commandos-de-liege/2027-02-21/",
+      "url": "https://www.chaudfontaine.be/evenement/marche-des-para-commandos-de-liege/2027-02-21/",
+      "summary": "Prêts à relever le défi ? Rejoignez-nous pour une marche conviviale et sportive au départ de Source O Rama – Visit Chaudfontaine, organisée par l’Amicale des Para-Commandos de Liège ! Ouvert à tous : Familles, amis, sportifs ou simples amateurs de nature, chacun trouvera une distance adaptée à son n",
+      "price_from": 1.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Balade"
+      ],
+      "source": "Commune de Chaudfontaine"
+    },
+    {
       "id": "nuit2-ld-1f0f1fd02cc3c8",
       "title": "SoulCollage® - Workshop Creaxe najaar 2026",
       "category": "workshop",
@@ -65507,7 +66031,6 @@
       "free": true,
       "audience": [],
       "tags": [
-        "soirée",
         "gratuit"
       ],
       "source": "Trefpunt (Gand)"
@@ -66731,7 +67254,7 @@
       "end": "2027-02-26T20:00:00",
       "image": null,
       "page_url": "https://www.rockerill.com/agenda/hell-is-here-stuck-up-this-is-not-yours-fractures-54033/",
-      "url": "https://www.rockerill.com/agenda/hell-is-here-stuck-up-this-is-not-yours-fractures-54033/",
+      "url": "https://shop.utick.net/?pos=ROCKERILL&module=CATALOGUE",
       "summary": "T'aimes le Hardcore? Plus particulièrement le HxC sans concession des 90's? Alors cette soirée est absolument faite pour toi avec un line-up 100% wallon: Stuck Up, This is not Yours et Fractures!",
       "price_from": 12,
       "free": null,
@@ -66742,7 +67265,8 @@
       "source": "Rockerill (Charleroi)",
       "price_max": 12.0,
       "time_known": true,
-      "address": "Rue de la Providence 136, 6030 Marchienne-au-Pont"
+      "address": "Rue de la Providence 136, 6030 Marchienne-au-Pont",
+      "tickets": "https://shop.utick.net/?pos=ROCKERILL&module=CATALOGUE"
     },
     {
       "id": "wp-th-tre-le-poche-charleroi-du-26-au-28-f-vrier-th-tre-des-2027-02-26-730e4441",
@@ -66785,31 +67309,6 @@
       "audience": [],
       "tags": [],
       "source": "Centre culturel d'Ans"
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-documentaire-le-cin-ma-peut--2027-02-26-9745262e",
-      "title": "DOCUMENTAIRE : Le Cinéma peut-il encore Sauver le Monde ?",
-      "category": "culture",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-02-26T20:00:00",
-      "end": "2027-02-26T21:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-976d1d8d07c9fcbc5040.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/cinema-sauver-le-monde/",
-      "url": "https://www.centreculturelfloreffe.be/event/cinema-sauver-le-monde/",
-      "summary": "DOCUMENTAIRE : Le Cinéma peut-il encore Sauver le Monde ? Documentaire suivi d’une rencontre avec les auteurs Serge Nagels et Philippe Reynaert Le 26 février 1969 sortait sur les écrans un film de Costa Gravas qui allait bouleverser les rapports du cinéma et de la politique ! L’immense succès de “Z”",
-      "price_from": 5.0,
-      "free": false,
-      "audience": [],
-      "tags": [
-        "Cinéma"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "price_max": 5.0,
-      "time_known": true,
-      "end_known": true
     },
     {
       "id": "wp-commune-de-zandhoven-jazza-ferre-van-keirsbilck-2027-02-26-1b196b01",
@@ -68226,30 +68725,6 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "wp-commune-de-chaudfontaine-atelier-histoire-s-de-cr-er-5-1-2027-03-03-c395feb1",
-      "title": "Atelier Histoire(s) de créer (5-12 ans)",
-      "category": "workshop",
-      "venue": "Bibliothèque d’Embourg",
-      "city": "Embourg (Chaudfontaine)",
-      "lat": 50.59236,
-      "lon": 5.60598,
-      "start": "2027-03-03T10:00:00",
-      "end": "2027-03-03T12:00:00",
-      "image": null,
-      "page_url": "https://www.chaudfontaine.be/evenement/atelier-histoires-de-creer-5-12-ans/",
-      "url": "https://www.chaudfontaine.be/evenement/atelier-histoires-de-creer-5-12-ans/",
-      "summary": "Viens créer dans notre « petit fabrique autour du Livre ». Histoires et créations autour du fil : broderie, collages de feutrines, tissage. Réservation : https://forms.cloud.microsoft/e/7G1NiiAPbc Info : 04.361.56.69",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Animation bibliothèque"
-      ],
-      "source": "Commune de Chaudfontaine",
-      "time_known": true,
-      "end_known": true
-    },
-    {
       "id": "web-cactus-bruges-trixie-whitley-2027-03-03-c2253f3c",
       "title": "Trixie Whitley",
       "category": "concert",
@@ -69144,30 +69619,6 @@
         "Centre culturel Haute Sambre"
       ],
       "source": "Centre culturel Haute Sambre (Thuin)"
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-qu-importe-le-flocon-canaill-2027-03-05-ea8e5a43",
-      "title": "“Qu’importe le flocon !” – Canaillous Floreffois",
-      "category": "theatre",
-      "venue": "Salle Communale de Floreffe",
-      "city": "Floreffe",
-      "lat": 50.4335699,
-      "lon": 4.7612044,
-      "start": "2027-03-05T20:00:00",
-      "end": "2027-03-07T23:59:59",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e2920ae6039568067eb3.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/canaillous-floreffois-2027/",
-      "url": "https://www.centreculturelfloreffe.be/event/canaillous-floreffois-2027/",
-      "summary": "La troupe des Canaillous Floreffois Théâtre Amateur – Comédie en 2 actes d’Anny Lescalier Mise en scène et adaptée par Luc Vandevorst et Natacha Glibert 5-6-7 MARS 20h (vendredi et samedi) – 15h (dimanche) Suite à une tempête de neige inattendue, les routes sont bloquées et des automobilistes en dét",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Spectacle"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "address": "Rue Joseph Piret 12, 5150 Floreffe",
-      "time_known": true
     },
     {
       "id": "web-op-ra-royal-de-wallonie-hubi-ka-le-baiser-2027-03-05",
@@ -70268,32 +70719,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "wp-commune-de-chaudfontaine-atelier-voix-et-viens-0-3-ans-1-2027-03-09-a9893ef1",
-      "title": "Atelier Voix et viens (0-3 ans + 1 adulte)",
-      "category": "workshop",
-      "venue": "Bibliothèque d’Embourg",
-      "city": "Embourg (Chaudfontaine)",
-      "lat": 50.59236,
-      "lon": 5.60598,
-      "start": "2027-03-09T10:00:00",
-      "end": "2027-03-09T11:00:00",
-      "image": "https://www.chaudfontaine.be/wp-content/uploads/2025/06/Voix-et-viens.jpg-e1750930518738.png",
-      "page_url": "https://www.chaudfontaine.be/evenement/atelier-voix-et-viens-0-3-ans-1-adulte-2/2027-03-09/",
-      "url": "https://www.chaudfontaine.be/evenement/atelier-voix-et-viens-0-3-ans-1-adulte-2/2027-03-09/",
-      "summary": "Voyage au fil des pages De la surprise, des mots, du beau et de l’émerveillement… La simplicité d’un moment à partager autour du Livre. Prix : 10€ par duo Réservation : https://forms.cloud.microsoft/e/f7tKe50gnV Info : 04.361.56.69",
-      "price_from": 10.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Animation bibliothèque"
-      ],
-      "source": "Commune de Chaudfontaine",
-      "price_max": 10.0,
-      "time_known": true,
-      "end_known": true,
-      "address": "Voie de l'Ardenne, 78, 4053 Embourg (Chaudfontaine)"
     },
     {
       "title": "Alors on danse ? au Delta",
@@ -71649,31 +72074,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-d-mocrati-2027-03-13-e2af2ac5",
-      "title": "Ateliers du Savoir : DÉMOCRATIE",
-      "category": "workshop",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-03-13T10:00:00",
-      "end": "2027-03-13T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c69f3f29c452c3b99521.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/democratie-3/",
-      "url": "https://www.centreculturelfloreffe.be/event/democratie-3/",
-      "summary": "Analysons ensemble ce qui cache dans le discours et comment il met en faille la démocratie. Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point de vue. Les Ateliers du Savoir est un espace ouvert à la réflexion, à l\\'échange et au partage des idées. ",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
     },
     {
       "id": "fb-1494656599096089",
@@ -73064,32 +73464,6 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-la-courbe-du-u-2027-03-15-cca58509",
-      "title": "LA COURBE DU U",
-      "category": "theatre",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-03-15T20:00:00",
-      "end": "2027-03-15T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ccb0cfabecdd37791703.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/courbe-du-u/",
-      "url": "https://www.centreculturelfloreffe.be/event/courbe-du-u/",
-      "summary": "Au cours du mariage de son fils, Martine est amenée à se livrer sans pudeur, avec humour et tendresse. Le public est alors plongé au cœur de ses réflexions de quinqua célibataire, de ses peurs, ses joies, ses déboires. La courbe du U jette un regard sans complaisance sur ce que vivent les femmes à p",
-      "price_from": 13.0,
-      "free": false,
-      "audience": [],
-      "tags": [
-        "Spectacle"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe",
-      "price_max": 16.0
-    },
-    {
       "id": "tm-Z698xZG2Z16eek0VkZ",
       "title": "Blanco White",
       "category": "concert",
@@ -73294,7 +73668,7 @@
       "lon": 4.371341,
       "start": "2027-03-16T20:00:00",
       "end": "2027-03-16T21:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f70918fe743c681585fd.jpg",
+      "image": "https://www.theatremarni.com/IMG/jpg/260910-cv-adja-36.jpg",
       "page_url": "https://www.theatremarni.com/innerforest?id_evenement=4250",
       "url": "https://www.theatremarni.com/innerforest?id_evenement=4250",
       "summary": "Julien Tassin, Erwin Vann et Jean-Marc Butty en trio, pour le River Jazz Festival.",
@@ -73302,7 +73676,9 @@
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Le Marni (site officiel)"
+      "source": "Le Marni (site officiel)",
+      "image_credit": "Théâtre Marni",
+      "image_lieu": true
     },
     {
       "id": "fbx-2151356575727010",
@@ -73892,8 +74268,8 @@
       "free": true,
       "audience": [],
       "tags": [
-        "créatif",
-        "gratuit"
+        "gratuit",
+        "créatif"
       ],
       "source": "Trefpunt (Gand)"
     },
@@ -74913,7 +75289,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7026945a368591d6afea.jpg",
       "page_url": "https://www.rockerill.com/agenda/massacres-fest-2027-52622/",
       "url": "https://shop.utick.net/?pos=ROCKERILL&module=CATALOGUE",
-      "summary": "Festival avec une dizaine de groupes belges dont Adolina, MMUURR, Sport Doen, Big Fat Lukum et Ultraphallus, plus Punky Buster vs Evil Dick et DJ Boods. Ouverture à 14:00.",
+      "summary": "Festival avec Adolina, MMUURR, Sport Doen, Big Fat Lukum, Ultraphallus, Die Morde, Giac Taylor, Baby Fire, The K, 6Exhance et Punky Buster vs Evil Dick (ouverture 14:00).",
       "price_from": 20,
       "free": null,
       "audience": [
@@ -76699,32 +77075,6 @@
       "time_known": true
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-la-rivi-re-2027-03-26-5ab0da7a",
-      "title": "LA RIVIÈRE",
-      "category": "concert",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-03-26T20:00:00",
-      "end": "2027-03-26T21:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c5578b391e73c19ff750.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/la-riviere-2/",
-      "url": "https://www.centreculturelfloreffe.be/event/la-riviere-2/",
-      "summary": "LA RIVIÈRE Concert (piano, cordes, voix) – Chansons Folk Pop World Bini et Flow mélangent leurs deux univers dans un duo enchanteur ! “La rivière” c’est le duo de deux chanteuses belges, Bini et Flow, qui ont mélangé leurs deux univers. Celui de Bini fait de vie quotidienne, d’amour, d’espoir et de",
-      "price_from": 13.0,
-      "free": false,
-      "audience": [],
-      "tags": [
-        "Concert"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe",
-      "price_max": 16.0
-    },
-    {
       "id": "tm-Z698xZG2Z1kGxvI_o",
       "title": "Erhan Demirci \"Made in Cité\"",
       "category": "theatre",
@@ -77711,9 +78061,7 @@
       "summary": "Deux groupes de tribute grunge, Aberdeen (Nirvana) et Them Bones (Alice in Chains), recréent en acoustique les sessions MTV Unplugged de 1993 et 1996. Au programme : Come As You Are, Where Did You Sleep Last Night, Nutshell ou Down in a Hole.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/6b2f7e085a54458b8c02904f813c26f1"
@@ -78108,32 +78456,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-what-the-fun-2027-04-02-60fd7259",
-      "title": "WHAT THE FUN !",
-      "category": "theatre",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-04-02T20:30:00",
-      "end": "2027-04-02T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-64737db243572eeba5f3.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/what-the-fun-2026-2/",
-      "url": "https://www.centreculturelfloreffe.be/event/what-the-fun-2026-2/",
-      "summary": "WHAT THE FUN ! Stand-up, seul en scène, humour La référence belge du Stand Up Comedy à l’américaine débarque à Floreffe. Découvrez un cocktail de jeunes talents servis sur un plateau d’humour ! Le Stand Up, c’est un show humoristique sans décor et sans quatrième mur, où le comédien se retrouve seul",
-      "price_from": 13.0,
-      "free": false,
-      "audience": [],
-      "tags": [
-        "Spectacle"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe",
-      "price_max": 16.0
     },
     {
       "id": "fb-1911510007159227",
@@ -79647,31 +79969,6 @@
       "tags": [],
       "source": "manuel",
       "time_known": true
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-science-e-2027-04-10-1c875489",
-      "title": "Ateliers du Savoir : SCIENCE ET POLITIQUE",
-      "category": "workshop",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-04-10T10:00:00",
-      "end": "2027-04-10T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c69f3f29c452c3b99521.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/science-et-politique/",
-      "url": "https://www.centreculturelfloreffe.be/event/science-et-politique/",
-      "summary": "Pour apprendre et mieux comprendre “SCIENCE ET POLITIQUE : quels liens ?” Avec Louis Droussin, doctorant en sciences politiques – UNamur Quels sont les liens entre la science et la politique ? Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point de vu",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
     },
     {
       "id": "wp-centre-culturel-stavelot-trois-ponts-weekend-d-criture-r-2027-04-10-c062a5b4",
@@ -81878,6 +82175,28 @@
       "price_door": 9.0
     },
     {
+      "id": "tm-Z698xZG2Z1k_v4auk",
+      "title": "Nacim Haddad",
+      "category": "theatre",
+      "venue": "Cirque Royal - Koninklijk Circus",
+      "city": "Brussels",
+      "lat": 50.84906,
+      "lon": 4.36565,
+      "start": "2027-04-18T18:00:00",
+      "end": "2027-04-18T18:00:00",
+      "image": "https://s1.ticketm.net/dam/a/b2c/81cae804-fc84-4e47-bd5a-01fc50449b2c_RETINA_PORTRAIT_16_9.jpg",
+      "url": "https://www.ticketmaster.be/event/nacim-haddad-tickets/641549346",
+      "summary": "Nacim Haddad est un artiste, producteur et entrepreneur culturel marocain, à l'origine d'une nouvelle dynamique dans la scène musicale marocaine contemporaine. Docteur en physique, il incarne une trajectoire rare où rigueur scientifique et vision artistique se rencontrent. Son parcours international",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/nacim-haddad-tickets/641549346",
+      "address": "R de l'Enseignement-Onderrichtsstraat 81, 1000 Brussels",
+      "time_known": true
+    },
+    {
       "id": "tm-Z698xZG2Z1kvNaO18",
       "title": "Bohemian Rhapsody",
       "category": "concert",
@@ -83123,28 +83442,6 @@
       "time_known": true
     },
     {
-      "id": "tm-Z698xZG2Z16vG6_6QF",
-      "title": "K-Pop Live",
-      "category": "theatre",
-      "venue": "Cirque Royal - Koninklijk Circus",
-      "city": "Brussels",
-      "lat": 50.84906,
-      "lon": 4.36565,
-      "start": "2027-04-25T15:00:00",
-      "end": "2027-04-25T15:00:00",
-      "image": "https://s1.ticketm.net/dam/a/eb9/d357e0e3-9762-416d-ac87-32aec1d02eb9_RETINA_PORTRAIT_16_9.jpg",
-      "url": "https://www.ticketmaster.be/event/k-pop-live-tickets/1307647688",
-      "summary": "K-POP LIVE --- le phénomène qui a conquis le monde entier. Un show à l'énergie électrique : jeux de lumière et effets pyrotechniques à couper le souffle, écrans géants qui s'embrasent, chorégraphies pointues et performances scéniques explosives. Au programme, les plus grands tubes mondiaux : Katseye",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/k-pop-live-tickets/1307647688",
-      "address": "R de l'Enseignement-Onderrichtsstraat 81, 1000 Brussels",
-      "time_known": true
-    },
-    {
       "id": "web-het-depot-louvain-fun-lovin-criminals-2027-04-25",
       "title": "Fun Lovin' Criminals",
       "category": "concert",
@@ -84057,9 +84354,7 @@
       "summary": "Le trio américain The Wildwoods, originaire de Lincoln (Nebraska), joue du folk et de l'americana à sensibilité indie, dans l'esprit de Nickel Creek et Gillian Welch, autour de son album Dear Meadowlark (2025). Le concert a lieu au Regina Club.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/63cfcc413b7d40b2b48494d4ee5ee22b/"
@@ -84148,26 +84443,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "web-reflektor-li-ge-axelle-red-report-2027-05-07",
-      "title": "Axelle Red – report",
-      "category": "concert",
-      "venue": "OM",
-      "city": "Liège",
-      "lat": 50.6073612,
-      "lon": 5.5364634,
-      "start": "2027-05-07T10:00:00",
-      "end": "2027-05-07T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3cec0e99ea9cc99c8f28.jpg",
-      "page_url": "https://reflektor.be/concert/axelle-red-report/",
-      "url": "https://reflektor.be/concert/axelle-red-report/",
-      "summary": "Concert d'Axelle Red, figure de la pop et de la soul européennes, reporté au vendredi 7 mai 2027 à l'OM, où le public retrouvera ses grands titres comme Sensualité ou Parce que c'est toi. Les tickets déjà achetés restent valables pour cette nouvelle date.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Reflektor (Liège)"
     },
     {
       "id": "wp-centre-culturel-de-beloeil-les-dames-de-broc-liande-cont-2027-05-07-b50c7e58",
@@ -84298,9 +84573,7 @@
       "summary": "Concert de SUNN O))) le 8 mai 2027 à l'OM. Deux expériences VIP sont proposées en plus des billets standard : accès aux 20 dernières minutes des balances, avec accès prioritaire ou poster dédicacé, pass laminé et tote bag selon la formule.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://my.weezevent.com/pleymo"
@@ -85076,31 +85349,6 @@
       "address": "Route du Circuit, 55, 4970 Francorchamps"
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-justice-f-2027-05-15-b316b8f0",
-      "title": "Ateliers du Savoir : JUSTICE FISCALE",
-      "category": "workshop",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-05-15T10:00:00",
-      "end": "2027-05-15T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c69f3f29c452c3b99521.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/justice-fiscale-2/",
-      "url": "https://www.centreculturelfloreffe.be/event/justice-fiscale-2/",
-      "summary": "Pour apprendre et mieux comprendre “JUSTICE FISCALE : rêve ou réalité” Avec l’asbl FINANCITÉ Qu’en est-il de la justice fiscale ? Dans la pratique, est-elle réaliste ou fantasmée ? Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point de vue. Les Ateli",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
-    },
-    {
       "id": "fbx-949501788177720",
       "title": "«La milonga de los Milongueros» & Anniversaire d’Elma avec DJ El Huracan (Joe Switten) @ La Louvière",
       "category": "party",
@@ -85291,6 +85539,27 @@
       "source": "Facebook (événement public)",
       "classified": true,
       "time_known": true
+    },
+    {
+      "id": "web-reflektor-li-ge-mathieu-boogaerts-2027-05-19",
+      "title": "Mathieu Boogaerts",
+      "category": "concert",
+      "venue": "Regina Club",
+      "city": "Liège",
+      "lat": 50.6450944,
+      "lon": 5.5736112,
+      "start": "2027-05-19T10:00:00",
+      "end": "2027-05-19T10:00:00",
+      "image": "https://reflektor.be/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.45.56-1-scaled-e1797846421445.jpeg",
+      "page_url": "https://reflektor.be/concert/mathieu-boogaerts/",
+      "url": "https://shop.paylogic.com/0b3a70cb74c64001afe5840bafa91633",
+      "summary": "Mathieu Boogaerts se produit seul avec sa guitare au Regina Club pour un concert de chanson française. Il interprète un florilège de son répertoire, avec des chansons anciennes, récentes et inédites.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Reflektor (Liège)",
+      "tickets": "https://shop.paylogic.com/0b3a70cb74c64001afe5840bafa91633"
     },
     {
       "id": "fbx-932377239900897",
@@ -87381,31 +87650,6 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-pauvret-2027-06-12-e5bfd565",
-      "title": "Ateliers du Savoir : PAUVRETÉ",
-      "category": "workshop",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-06-12T10:00:00",
-      "end": "2027-06-12T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c69f3f29c452c3b99521.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/pauvrete/",
-      "url": "https://www.centreculturelfloreffe.be/event/pauvrete/",
-      "summary": "Pour apprendre et mieux comprendre “La lutte des PAUVRES pour leurs droits” Avec Luc LEFEBVRE et des militants de Lutte-Solidarité-Travail Comment s’organise la lutte des pauvres pour leurs droits ? Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
-    },
-    {
       "id": "wp-centre-culturel-stavelot-trois-ponts-atelier-astronomiqu-2027-06-12-117581d5",
       "title": "Atelier astronomique",
       "category": "workshop",
@@ -87721,32 +87965,6 @@
       "price_door": 22.0
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-f-te-de-la-musique-floreffe-2027-06-19-ad9f70fd",
-      "title": "Fête de la Musique à FLOREFFE !",
-      "category": "concert",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-06-19T17:00:00",
-      "end": "2027-06-19T23:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-16b2b67fcfe07a764727.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/fete-de-la-musique-2027/",
-      "url": "https://www.centreculturelfloreffe.be/event/fete-de-la-musique-2027/",
-      "summary": "Fête musicale en plein cœur de Floreffe ! Festival de Concerts Pour la 5ième année consécutive, la Fête de la Musique revient à Floreffe le samedi 19 juin prochain avec une programmation pêchue et une forte empreinte locale ! Rendez-vous sur le site du STUDIO, au pied de la magnifique Abbaye quasi-m",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Concert",
-        "Festivités"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
-    },
-    {
       "id": "web-le-forum-li-ge-match-de-gala-du-festival-improli-geois-2027-06-19",
       "title": "MATCH DE GALA DU FESTIVAL IMPROLIÉGEOIS",
       "category": "theatre",
@@ -88043,6 +88261,28 @@
       "time_known": true
     },
     {
+      "id": "tm-Z698xZG2Z16vZbv0Ox",
+      "title": "Ommegang",
+      "category": "family",
+      "venue": "Grand-Place of Brussels",
+      "city": "Brussels",
+      "lat": 50.84698,
+      "lon": 4.35182,
+      "start": "2027-06-30T20:45:00",
+      "end": "2027-07-02T20:45:00",
+      "image": "https://s1.ticketm.net/dam/a/be8/2d4a2860-5901-4b03-bae2-a9f0decfbbe8_RETINA_PORTRAIT_16_9.jpg",
+      "url": "https://www.ticketmaster.be/event/ommegang-tickets/1018064822",
+      "summary": "On Wednesday, 30 June and Friday, 2 July 2027, Brussels' Grand-Place will be transformed into an open-air theatre, offering you an extraordinary historical and spectacular experience. Step into the heart of the 16th century and relive one of the most remarkable episodes in Brussels' history! More th",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/ommegang-tickets/1018064822",
+      "address": "Entrance: rue Charles Buls, 1000 Brussels",
+      "time_known": true
+    },
+    {
       "id": "tm-Z698xZG2Z1kAwfIPF",
       "title": "Baudet'Stival 2027 | Thursday",
       "category": "concert",
@@ -88209,9 +88449,7 @@
       "summary": "DJ Shadow, pionnier du sampling et figure du hip-hop instrumental, présente pour la première fois un live entièrement consacré à son album culte Endtroducing…, pour fêter ses 30 ans. Le concert a lieu le 7 juillet 2027.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://shop.paylogic.com/4709e400677e4260946cccdb69f4c7cc/"
@@ -88386,32 +88624,6 @@
       "source": "Ticketmaster",
       "tickets": "https://www.ticketmaster.be/event/kid--disabled-ticket-elms-4-hours-of-spa-francorchamps-tickets/1272766705",
       "address": "Route du Circuit, 55, 4970 Francorchamps"
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-c-est-la-f-te-au-parc-de-fra-2027-08-27-c4401197",
-      "title": "C’est la FÊTE au PARC de Franière",
-      "category": "party",
-      "venue": "Centre Culturel de Floreffe",
-      "city": "Franière",
-      "lat": 50.4351988,
-      "lon": 4.733207,
-      "start": "2027-08-27T17:30:00",
-      "end": "2027-08-27T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1ef63f2019dbffa31ce8.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/fete-au-parc-2026-2/",
-      "url": "https://www.centreculturelfloreffe.be/event/fete-au-parc-2026-2/",
-      "summary": "Pour clôturer la saison et nos stages d’été, on vous invite en fin de journée à profiter de l’ambiance chill du parc. C’est gratuit, c’est sans réservation, ceux qui sont venus l’an dernier vous le recommanderont chaudement, on vous attend à partir de 17h30. Il y aura à boire, à manger, bref tout ce",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Festivités",
-        "Spectacle"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Chemin privé 1, 5150 Franière"
     },
     {
       "id": "fbx-2293087061466988",
@@ -89060,9 +89272,7 @@
       "summary": "Concert du groupe français de nu metal Pleymo, formé en 1997, qui mêle rock, metal et hip-hop. Le groupe est réputé pour ses concerts explosifs et son lien direct avec le public.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)"
     },
@@ -89298,16 +89508,14 @@
       "end": "2027-11-26T10:00:00",
       "image": null,
       "page_url": "https://reflektor.be/concert/hilight-tribe-luneris/",
-      "url": "https://shop.paylogic.com/67695b92454e494d9e940c9cbc6f1b98",
+      "url": "https://shotgun.live/fr/events/hilight-tribe-luneris-om",
       "summary": "Concert de Hilight Tribe, pionniers de la Natural Trance, qui marie instruments du monde et électro jouée en live, avec Luneris à l'affiche. Sur scène : des dizaines d'instruments, un light show immersif et une énergie communicative.",
       "price_from": null,
       "free": null,
-      "audience": [
-        "young"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Reflektor (Liège)",
-      "tickets": "https://shop.paylogic.com/67695b92454e494d9e940c9cbc6f1b98"
+      "tickets": "https://shotgun.live/fr/events/hilight-tribe-luneris-om"
     },
     {
       "id": "web-le-forum-li-ge-abba-gold-the-concert-show-2027-11-26",
