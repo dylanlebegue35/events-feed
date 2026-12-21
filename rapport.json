@@ -1,16 +1,12 @@
 {
-  "genere": "2026-12-21T12:35:11",
+  "genere": "2026-12-21T23:30:46",
   "sources": [
     {
       "source": "Reflektor (Liège)",
-      "ok": true,
-      "page_caracteres": 13589,
-      "ia_a_trouve": 36,
-      "gardes": 35,
-      "ecartes": 1,
-      "morceaux": 3,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": ""
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://www.reflektor.be",
+      "gardes": 13,
+      "ecartes": 1
     },
     {
       "source": "Les Ardentes (Liège)",
@@ -19,9 +15,7 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Tourisme Spa",
@@ -44,7 +38,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 52168,
+      "page_caracteres": 60000,
       "ia_a_trouve": 26,
       "gardes": 26,
       "ecartes": 0,
@@ -55,7 +49,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 43270,
+      "page_caracteres": 43277,
       "ia_a_trouve": 127,
       "gardes": 127,
       "ecartes": 0,
@@ -80,7 +74,7 @@
     {
       "source": "Stavelot",
       "ok": true,
-      "page_caracteres": 39146,
+      "page_caracteres": 39286,
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
@@ -91,10 +85,10 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13140,
-      "ia_a_trouve": 4,
+      "page_caracteres": 13139,
+      "ia_a_trouve": 3,
       "gardes": 1,
-      "ecartes": 3,
+      "ecartes": 2,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -106,17 +100,15 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10717,
+      "page_caracteres": 10203,
       "ia_a_trouve": 9,
-      "gardes": 8,
-      "ecartes": 1,
+      "gardes": 6,
+      "ecartes": 3,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -124,22 +116,20 @@
     {
       "source": "Village de Noël (Liège)",
       "ok": true,
-      "page_caracteres": 14549,
+      "page_caracteres": 14038,
       "ia_a_trouve": 18,
       "gardes": 18,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Théâtre de Liège",
-      "ok": true,
-      "page_caracteres": 6263,
-      "ia_a_trouve": 3,
-      "gardes": 3,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Théâtre de Liège",
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : page presque vide (74 caractères)",
+      "gardes": 3,
+      "ecartes": 0
     },
     {
       "source": "Opéra Royal de Wallonie",
@@ -157,8 +147,6 @@
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -168,8 +156,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -197,29 +183,21 @@
       "ia_a_trouve": 8,
       "gardes": 8,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Botanique (Bruxelles)",
-      "ok": true,
-      "page_caracteres": 4111,
-      "ia_a_trouve": 3,
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://botanique.be/fr/agenda",
       "gardes": 3,
-      "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": ""
+      "ecartes": 0
     },
     {
       "source": "Trix (Anvers)",
-      "ok": true,
-      "page_caracteres": 10609,
-      "ia_a_trouve": 26,
-      "gardes": 26,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://www.trixonline.be",
+      "gardes": 21,
+      "ecartes": 0
     },
     {
       "source": "Het Depot (Louvain)",
@@ -237,8 +215,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -254,11 +230,7 @@
       "source": "Trefpunt (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 39768,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-21",
       "ia_a_trouve": 36,
       "gardes": 15,
       "ecartes": 21
@@ -267,15 +239,20 @@
       "source": "The Music Village (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-20",
-      "ia_a_trouve": 36,
-      "gardes": 35,
-      "ecartes": 1
+      "lu_aujourd_hui": true,
+      "page_caracteres": 24523,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 61,
+      "gardes": 60,
+      "ecartes": 0
     },
     {
       "source": "Kavka (Anvers)",
-      "ok": true,
+      "ok": false,
       "agenda_ia": true,
+      "erreur": "page presque vide (15 caractères)",
       "reprise_de_la_lecture_du": "2026-12-19",
       "ia_a_trouve": 34,
       "gardes": 18,
@@ -301,8 +278,9 @@
     },
     {
       "source": "STUK (Louvain)",
-      "ok": true,
+      "ok": false,
       "agenda_ia": true,
+      "erreur": "curl 92 pour https://www.stuk.be/nl/agenda",
       "reprise_de_la_lecture_du": "2026-12-19",
       "ia_a_trouve": 11,
       "gardes": 9,
@@ -349,23 +327,21 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 2,
-      "secondes": 57,
+      "appels_ia_du_jour": 3,
+      "secondes": 49,
       "sans_cle": false
     },
     {
       "source": "Le Hangar (Liège)",
-      "ok": true,
-      "recus": 0,
-      "gardes": 0,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://lehangar.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-21",
+      "gardes_du_passage_precedent": 0
     },
     {
       "source": "Le Comedy Ket (Bruxelles)",
-      "ok": true,
-      "recus": 50,
-      "gardes": 21,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 17
     },
     {
       "source": "Le King's Comedy Club (Bruxelles)",
@@ -383,24 +359,21 @@
     },
     {
       "source": "4AD (Dixmude)",
-      "ok": true,
-      "recus": 16,
-      "gardes": 16,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 92 pour https://www.4ad.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-21",
+      "gardes_du_passage_precedent": 9
     },
     {
       "source": "'t Uilekot (Herzele)",
-      "ok": true,
-      "recus": 4,
-      "gardes": 4,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 2
     },
     {
       "source": "Centre culturel de Nivelles",
-      "ok": true,
-      "recus": 50,
-      "gardes": 49,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://ccnivelles.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-21",
+      "gardes_du_passage_precedent": 22
     },
     {
       "source": "Centre culturel de Rochefort",
@@ -425,10 +398,9 @@
     },
     {
       "source": "Plaza Arthouse Cinema (Mons)",
-      "ok": true,
-      "recus": 50,
-      "gardes": 35,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 32
     },
     {
       "source": "Les Chiroux (Liège)",
@@ -460,31 +432,29 @@
     },
     {
       "source": "Bar Fino (La Panne)",
-      "ok": true,
-      "recus": 2,
-      "gardes": 2,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 92 pour https://barfino.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-21",
+      "gardes_du_passage_precedent": 2
     },
     {
       "source": "Levels Comedy Club (Gand)",
       "ok": true,
-      "recus": 8,
-      "gardes": 8,
+      "recus": 9,
+      "gardes": 9,
       "mal_formes": 0
     },
     {
       "source": "Office du tourisme d'Ath",
       "ok": true,
-      "recus": 2,
-      "gardes": 2,
+      "recus": 5,
+      "gardes": 5,
       "mal_formes": 0
     },
     {
       "source": "Radar Event Hall (Lokeren)",
-      "ok": true,
-      "recus": 4,
-      "gardes": 4,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 92 pour https://radareventhall.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-21",
+      "gardes_du_passage_precedent": 3
     },
     {
       "source": "Centre culturel d'Ans",
@@ -559,8 +529,8 @@
     {
       "source": "Centre culturel de Beauraing",
       "ok": true,
-      "recus": 17,
-      "gardes": 17,
+      "recus": 22,
+      "gardes": 22,
       "mal_formes": 0
     },
     {
@@ -621,10 +591,9 @@
     },
     {
       "source": "Filmhuis Klappei (Anvers)",
-      "ok": true,
-      "recus": 38,
-      "gardes": 28,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 23
     },
     {
       "source": "Ville de Seraing",
@@ -635,17 +604,15 @@
     },
     {
       "source": "Heemmuseum De Botermolen",
-      "ok": true,
-      "recus": 2,
-      "gardes": 2,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://debotermolen.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-21",
+      "gardes_du_passage_precedent": 2
     },
     {
       "source": "Commune de Zandhoven",
-      "ok": true,
-      "recus": 50,
-      "gardes": 28,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 92 pour https://zandhoven.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-21",
+      "gardes_du_passage_precedent": 20
     },
     {
       "source": "Commune de Brunehaut",
@@ -677,15 +644,14 @@
     },
     {
       "source": "Flordi",
-      "ok": true,
-      "recus": 30,
-      "gardes": 28,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://flordi.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-21",
+      "gardes_du_passage_precedent": 23
     },
     {
       "source": "L'Emporium",
       "ok": true,
-      "recus": 23,
+      "recus": 24,
       "gardes": 11,
       "mal_formes": 0
     },
@@ -704,7 +670,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 51
+      "fusionnes": 47
     },
     {
       "source": "Fiches Facebook",
@@ -721,7 +687,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 19,
+      "pages_lues": 9,
       "pages_lues_par_ia": 25
     },
     {
@@ -737,7 +703,7 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Gand, Louvain, Hasselt, Bruxelles, Namur, Mons, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai"
+      "erreur": "villes gardées du passage précédent : Liège, Arlon, Tournai, Bruges, Hasselt, Bruxelles, Namur, Mons, Charleroi, Louvain-la-Neuve, Verviers, Huy"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
@@ -758,8 +724,8 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 4300,
-      "notes_publiees": 9413,
-      "retires": 563,
+      "notes_publiees": 12056,
+      "retires": 534,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -777,33 +743,33 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 821
+      "a_lire": 1617
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 889,
-      "en_attente_de_note": 2852
+      "publies": 2,
+      "en_attente_de_note": 2851
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 2,
-      "cartes": 2481,
-      "reservations": 255
+      "sites_lus": 13,
+      "cartes": 3427,
+      "reservations": 370
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 38
+      "fusionnes": 42
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 13831,
-      "nouvelles": 1,
+      "gardees": 13829,
+      "nouvelles": 28,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
@@ -821,21 +787,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 10401,
+      "references": 10403,
       "fichiers_ecrits": 1,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2834,
-      "total": 4029,
+      "avec_photo": 2797,
+      "total": 3982,
       "copiees_dans_posters": 0,
-      "grandes_versions": 57,
-      "photos_du_lieu": 225,
+      "grandes_versions": 51,
+      "photos_du_lieu": 254,
       "copies_effacees": 0,
-      "pages_relues": 60,
-      "secondes": 205
+      "pages_relues": 39,
+      "secondes": 292
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -853,16 +819,17 @@
       "octets": 2042691
     }
   ],
-  "avec_image": 2834,
-  "total": 4029,
+  "avec_image": 2797,
+  "total": 3982,
   "photos": {
-    "sans_photo": 1195,
+    "sans_photo": 1185,
     "raisons": {
       "trop petite (334×272)": 1,
-      "jamais vérifiable": 198,
-      "aucune image": 930,
+      "jamais vérifiable": 135,
+      "aucune image": 933,
       "trop petite (414×414)": 1,
       "trop petite (398×257)": 1,
+      "adresse cassée (202)": 51,
       "trop petite (430×257)": 3,
       "adresse Facebook qui expire": 7,
       "trop petite (430×232)": 1,
@@ -870,19 +837,18 @@
       "trop petite (172×80)": 3,
       "trop petite (300×147)": 7,
       "trop petite (358×200)": 5,
+      "trop petite (30×30)": 3,
       "trop petite (200×200)": 1,
-      "trop petite (447×447)": 1,
       "trop petite (334×334)": 1,
       "trop petite (320×213)": 2,
       "trop petite (200×250)": 1,
       "trop petite (275×147)": 3,
-      "trop petite (318×269)": 2,
+      "trop petite (318×269)": 1,
       "trop petite (480×480)": 1,
       "trop petite (414×310)": 1,
       "trop petite (335×471)": 1,
       "trop petite (378×378)": 1,
-      "pas une image JPEG, PNG ou WebP": 9,
-      "trop petite (156×122)": 1,
+      "pas une image JPEG, PNG ou WebP": 8,
       "trop petite (428×428)": 1,
       "trop petite (421×421)": 1,
       "adresse cassée (400)": 2,
@@ -1442,7 +1408,7 @@
         "lieu": "Bibliothèque de la Ville de Jodoigne",
         "ville": "1370 Jodoigne",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-ld-70ecf83e6cde2e",
@@ -2495,28 +2461,28 @@
     ]
   },
   "fiches": {
-    "total": 4029,
-    "photo": 2834,
-    "debut": 3487,
-    "fin": 1509,
-    "prix": 1245,
-    "reservation": 2457,
-    "adresse": 3894
+    "total": 3982,
+    "photo": 2797,
+    "debut": 3473,
+    "fin": 1494,
+    "prix": 1224,
+    "reservation": 2407,
+    "adresse": 3845
   },
-  "minutes": 18.9,
+  "minutes": 16.0,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 7,
     "Manuel": 0,
-    "Pages web (IA)": 282,
-    "Agendas WordPress": 114,
+    "Pages web (IA)": 191,
+    "Agendas WordPress": 145,
     "Dépôt": 0,
-    "Propositions de l'app": 2,
+    "Propositions de l'app": 4,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
+    "Ticketmaster": 27,
     "Doublons": 1,
-    "Pages des billetteries": 133,
-    "Lieux": 363,
-    "Photos des événements": 205,
+    "Pages des billetteries": 145,
+    "Lieux": 148,
+    "Photos des événements": 292,
     "Photos des hôtels": 0
   }
 }
