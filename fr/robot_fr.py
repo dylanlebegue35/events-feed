@@ -1316,6 +1316,8 @@ RDV_ORGANISATEURS |= {"ville-peronne.fr", "ville-maubeuge.fr", "bastia-tourisme.
 RDV_ORGANISATEURS |= {"provins.net", "aubenas-vals.com", "sisteron-alpesprovencales.fr", "ajaccio-tourisme.com", "tourisme-centrecorse.corsica", "portivechju.corsica", "pays-saint-flour.fr", "ville-ambert.fr"}   # + 8 sites officiels de la récolte du 17/12 (sancy.com et serre-chevalier.com y étaient déjà)
 # 21/12 : offices de tourisme (Nîmes et Gard, Compiègne, Poitiers, Mulhouse), agglomération de Compiègne, Grand Poitiers, villes de Saint-Étienne et Thiers
 RDV_ORGANISATEURS |= {"nimes-tourisme.com", "tourismegard.com", "agglo-compiegne.fr", "compiegne-pierrefonds.fr", "visitpoitiers.fr", "grandpoitiers.fr", "tourisme-mulhouse.com", "saint-etienne.fr", "ville-thiers.fr"}
+# 22/12 : Ariège Pyrénées Tourisme (Ax-les-Thermes) et Alpes de Haute Provence Tourisme (Digne, Manosque)
+RDV_ORGANISATEURS |= {"ariegepyrenees.com", "tourisme-alpes-haute-provence.com"}
 
 
 def hote_propre(url):
