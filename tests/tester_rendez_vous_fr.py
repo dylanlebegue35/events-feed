@@ -167,6 +167,7 @@ def faux_fetch(url, timeout=30):
         {"title": "Concert de mars", "start_date": "2027-03-30 20:00:00", "end_date": "2027-03-30 23:00:00"}]})
 
 
+R.be.TODAY = maintenant.date()     # la lecture des agendas compte à partir d'aujourd'hui : sans ça, ce test datait du 17/12 et tombait depuis le 18/12
 R.be.fetch = faux_fetch
 evs, pannes = R.agendas_wordpress_fr(maintenant, horizon)
 verif("agendas : seuls les agendas https en France sont lus", sorted(u.split("/")[2] for u in lus) == ["bar.example", "casse.example"])
@@ -312,6 +313,10 @@ verif("15/12 : un vrai prix « 10 / 12 / 15 € » reste", q and q.get("price_no
 une_date = [e["id"] for e in vraies if str(e.get("recurrence", "")).startswith("weekly")
             and __import__("re").search(r"facebook\.com/events/|/register\b", e["url"])]
 verif("aucune série hebdomadaire bâtie sur un seul événement daté (Orléans, Metz)", not une_date)
+# 23/12 : 6 identifiants en double dans le lot du jour ; le robot saute la deuxième fiche en silence (une séance jamais publiée)
+vus_id = [e["id"] for e in vraies]
+doubles = sorted({i for i in vus_id if vus_id.count(i) > 1})
+verif(f"23/12 : aucun identifiant en double dans fr/rendez_vous.json ({doubles[:5]})", not doubles)
 
 shutil.rmtree(TMP, ignore_errors=True)
 print(f"{ok}/{ok + ko} contrôles OK")
