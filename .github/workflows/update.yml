@@ -45,6 +45,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # 20/12/2026 : les affiches copiées dans posters/ sont allégées en JPEG (≤ 200 Ko visés) avec une miniature
+      # (alleger_images.py). Si cette installation échoue, le robot copie les images telles quelles, comme avant.
+      # Revue de sécurité du 20/12 : version exacte, fichier .whl seulement (jamais de compilation), empreintes SHA-256
+      # vérifiées (.github/pillow.txt) ; aucun secret dans cette étape.
+      - name: Installer Pillow (allègement des images)
+        continue-on-error: true
+        run: pip install --quiet --only-binary=:all: --require-hashes -r .github/pillow.txt
       - name: Lire les sources et construire events.json
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

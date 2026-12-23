@@ -23,6 +23,7 @@ from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_dou
 import salles_sport                 # salles de sport : salles_sport.json, jamais de recherche de photo
 import adresses_hebergements as adresses_h   # 15/12/2026 : adresses vivyo.app/lieu/<adresse> des hôtels (hebergements.json)
 import fastfood                     # friteries et burgers : fastfood.json (12/12/2026)
+import alleger_images               # 20/12/2026 : affiches en JPEG léger + miniature (Pillow facultatif : sans lui, comme avant)
 AJOUTS_RAPIDES = set()              # leurs identifiants au passage en cours
 EN_ATTENTE = set()                  # ceux qui ne seront publiés qu'avec une bonne note
 
@@ -3385,7 +3386,13 @@ def _fb_rehost(ev):
     name = f"{ev['id']}.jpg"
     r = subprocess.run(["curl", "-sL", "--proto", "=https", "--proto-redir", "=https", "--max-time", "30", "--", url], capture_output=True)
     if r.returncode == 0 and 3_000 < len(r.stdout) < 4_000_000 and r.stdout[:3] in (b"\xff\xd8\xff", b"\x89PN", b"RIF"):
-        (POSTERS / name).write_bytes(r.stdout)
+        res = _affiche_allegee(r.stdout)        # allégée (même nom en .jpg) + miniature, si Pillow est là
+        if res is None:
+            ev["image"] = None                   # allègement planté ou trop long : image suspecte, pas publiée
+            return
+        grande, _, mini = res
+        (POSTERS / name).write_bytes(grande)
+        _ecrire_miniature(name, mini)
         ev["image"] = RAW_BASE + name
     else:
         ev["image"] = None
@@ -4744,12 +4751,80 @@ def _nom_copie(url):
 
 
 def _copie_existante(url):
-    """La copie déjà faite d'une image extérieure (posters/ext-<empreinte>.jpg|png|webp), ou None."""
+    """La copie déjà faite d'une image extérieure (posters/ext-<empreinte>.jpg|png|webp), ou None. Le .jpg d'abord :
+    une copie allégée (alleger_images.py, 20/12/2026) remplace l'ancien .png ou .webp sous le même nom en .jpg."""
     base = _nom_copie(url)
     for ext in (".jpg", ".png", ".webp"):
         if (POSTERS / (base + ext)).exists():
             return POSTERS / (base + ext)
     return None
+
+
+# 20/12/2026 (Dylan : « quand je capte mal le réseau, des photos ne chargent pas, ça fait cheap ») : chaque affiche écrite
+# dans posters/ est allégée en JPEG (alleger_images.py, si Pillow est installé) et reçoit une miniature
+# posters/m/<nom sans extension>.jpg (~20 Ko) que l'app montre d'abord. Un .png ou un .webp allégé devient un .jpg du même
+# nom : les anciennes adresses en .png/.webp (fichiers de décisions, events.json d'hier, autres branches) restent
+# reconnues ci-dessous, et alleger_depot.py les réécrit dans tous les fichiers.
+_EXT_ALLEGEABLE = re.compile(r"\.(?:png|webp)$", re.I)     # un .jpeg allégé garde son nom
+
+
+def _miniature(name):
+    """posters/m/<nom sans extension>.jpg : la miniature de l'affiche posters/<name>."""
+    return POSTERS / "m" / (Path(name).stem + ".jpg")
+
+
+def _jumelle_jpg(url):
+    """L'adresse en .jpg d'une affiche de posters/ en .png/.webp (celle qu'elle a une fois allégée), sinon None."""
+    if isinstance(url, str) and url.startswith(RAW_BASE) and _EXT_ALLEGEABLE.search(url):
+        return _EXT_ALLEGEABLE.sub(".jpg", url)
+    return None
+
+
+_EXT_JUMELLES = re.compile(r"(posters/[A-Za-z0-9._-]+)\.(?:jpg|png|webp)$", re.I)
+
+
+def _jumelles(texte):
+    """Une affiche de posters/ et ses jumelles de même nom (.jpg, .png, .webp), dans les DEUX sens : l'ancien .png et le
+    .jpg allégé sont la même image (revue de sécurité du 20/12/2026). Autre adresse : elle seule."""
+    if not isinstance(texte, str) or not _EXT_JUMELLES.search(texte):
+        return {texte}
+    return {_EXT_JUMELLES.sub(r"\1" + x, texte) for x in (".jpg", ".png", ".webp")} | {texte}
+
+
+def _adresse_allegee(url):
+    """L'adresse à publier pour une affiche de posters/ : son .jpg si l'ancien .png/.webp a été remplacé par l'allègement."""
+    jpg = _jumelle_jpg(url)
+    if jpg and not (POSTERS / url[len(RAW_BASE):]).exists() and (POSTERS / jpg[len(RAW_BASE):]).exists():
+        return jpg
+    return url
+
+
+def _affiche_allegee(body):
+    """(octets, extension, miniature) à écrire pour cette affiche : allégée en JPEG si Pillow est là et si l'app l'affiche
+    encore (sinon les octets d'origine, extension None = celle d'origine) ; miniature None sans Pillow. L'allègement tourne
+    dans un processus à part (20 s, ~1 Go au plus) : planté ou trop long → None, image suspecte que l'appelant refuse.
+    Jamais d'erreur."""
+    try:
+        res = alleger_images.preparer_isole(body)
+    except Exception:
+        res = None
+    if res is None:
+        return None
+    grande, ext, mini = res
+    if grande != body and not image_valable(grande)[0]:
+        return body, None, mini
+    return grande, (ext if grande != body else None), mini
+
+
+def _ecrire_miniature(name, mini):
+    """Écrit la miniature de posters/<name> ; renvoie le nombre d'octets écrits. Pas de nouvelle miniature : l'ancienne
+    est effacée (sinon elle montrerait l'image d'avant ; l'app passe à la grande si la miniature manque)."""
+    if not mini:
+        _miniature(name).unlink(missing_ok=True)
+        return 0
+    (POSTERS / "m").mkdir(parents=True, exist_ok=True)
+    _miniature(name).write_bytes(mini)
+    return len(mini)
 
 
 def _lire_local(path):
@@ -4781,7 +4856,8 @@ class _Photos:
                 self.cache[k] = {}
         self.t0 = time.time()
         self.essais = self.pages_lues = self.copiees = self.octets = 0
-        self.total = sum(f.stat().st_size for f in POSTERS.glob("ext-*")) if POSTERS.exists() else 0
+        # copies ext-… et leurs miniatures (posters/m/ext-…) : le plafond PHOTOS_TOTAL compte les deux
+        self.total = sum(f.stat().st_size for motif in ("ext-*", "m/ext-*") for f in POSTERS.glob(motif)) if POSTERS.exists() else 0
 
     def temps_ok(self):
         now = time.time()
@@ -4799,6 +4875,7 @@ class _Photos:
         si elle vient d'un autre site), (adresse, None, "pas vérifiée") si on ne peut pas savoir cette fois-ci (site
         momentanément indisponible, temps écoulé), (None, None, raison) si elle est cassée, trop petite, ou pas une image."""
         if isinstance(url, str) and url.startswith(RAW_ROOT):
+            url = _adresse_allegee(url)             # ancien .png/.webp remplacé par son .jpg allégé : le .jpg
             path = _fichier_local(url)
             if path is None:
                 return None, None, "adresse refusée"
@@ -4846,13 +4923,30 @@ class _Photos:
         if not ok:
             self.cache["echecs"][url] = {"t": TODAY.isoformat(), "raison": d}
             return None, None, d
-        if self.octets + len(body) > PHOTOS_OCTETS or self.total + len(body) > PHOTOS_TOTAL:
+        if not self.temps_ok():
+            return self._pas_verifiee(url)              # temps de l'étape écoulé : allégée et copiée au passage suivant
+        # notée en échec AVANT de la décoder, effacée seulement après succès : une image qui plante ou bloque
+        # l'allègement n'est pas rejouée à chaque passage
+        self.cache["echecs"][url] = {"t": TODAY.isoformat(), "raison": "allègement interrompu"}
+        # allégée en JPEG (jamais agrandie, ≤ 200 Ko visés) avec sa miniature, ou les octets d'origine sans Pillow
+        res = _affiche_allegee(body)
+        if res is None:
+            raison = "image illisible (allègement planté ou trop long)"
+            self.cache["echecs"][url]["raison"] = raison
+            return None, None, raison
+        grande, ext, mini = res
+        if ext:
+            d = image_valable(grande)[1]
+        poids = len(grande) + len(mini or b"")     # les octets réellement écrits, miniature comprise
+        if self.octets + poids > PHOTOS_OCTETS or self.total + poids > PHOTOS_TOTAL:
+            self.cache["echecs"].pop(url, None)
             return self._pas_verifiee(url)              # plafond du passage ou du dépôt atteint : copiée plus tard
         POSTERS.mkdir(exist_ok=True)
-        name = _nom_copie(url) + IMG_EXT[d[0]]
-        (POSTERS / name).write_bytes(body)           # les octets d'origine : ni agrandie, ni recompressée
-        self.octets += len(body)
-        self.total += len(body)
+        name = _nom_copie(url) + (ext or IMG_EXT[d[0]])
+        (POSTERS / name).write_bytes(grande)
+        _ecrire_miniature(name, mini)
+        self.octets += poids
+        self.total += poids
         self.cache["vues"][name] = TODAY.isoformat()
         self.cache["echecs"].pop(url, None)
         self.cache["attente"].pop(url, None)
@@ -5037,8 +5131,18 @@ def _refus_images():
             titres.append(re.compile(t, re.I))
         except (re.error, TypeError):
             pass
-    return ({u for u in cfg.get("adresses", []) if isinstance(u, str)},
-            [p for p in cfg.get("adresse_contient", []) if isinstance(p, str) and len(p) >= 12], titres)
+    return (_avec_jumelles_jpg({u for u in cfg.get("adresses", []) if isinstance(u, str)}),
+            _morceaux_avec_jpg([p for p in cfg.get("adresse_contient", []) if isinstance(p, str) and len(p) >= 12]), titres)
+
+
+def _avec_jumelles_jpg(urls):
+    """Adresses refusées + leurs jumelles (.png → .jpg et .jpg → .png/.webp) : refusée sous un nom, refusée sous tous."""
+    return {j for u in urls for j in _jumelles(u)}
+
+
+def _morceaux_avec_jpg(parts):
+    """Morceaux d'adresse refusés + leurs jumelles quand ils visent une affiche posters/….jpg|png|webp."""
+    return list(dict.fromkeys(j for p in parts for j in sorted(_jumelles(p))))
 
 
 def _affiche_en_grand(e, ph, generiques, refusees, morceaux):
@@ -5096,7 +5200,8 @@ def _affiche_en_grand(e, ph, generiques, refusees, morceaux):
                 cands += logos
     best = None
     for c in dict.fromkeys(cands):
-        if c == cur or c in refusees or any(p in c for p in morceaux) or (c not in memes and BAD_IMG.search(c)):
+        if c == cur or any(j in refusees or any(p in j for p in morceaux) for j in _jumelles(c)) \
+                or (c not in memes and BAD_IMG.search(c)):
             continue
         url, d, _ = ph.verifier(c)
         if url and d and (best is None or max(d[1:]) > max(best[1][1:])):
@@ -5234,8 +5339,15 @@ def photo_pour_chaque_evenement(events):
     for f in POSTERS.glob("ext-*") if POSTERS.exists() else []:
         if f.name not in utilisees and ph.cache["vues"].get(f.name, "") < limite:
             f.unlink(missing_ok=True)
+            _miniature(f.name).unlink(missing_ok=True)
             ph.cache["vues"].pop(f.name, None)
             effacees += 1
+    # miniature dont l'affiche n'existe plus (copie effacée, proposition annulée, affiche Facebook écartée…) : effacée aussi
+    if (POSTERS / "m").is_dir():
+        noms = {f.stem for f in POSTERS.iterdir() if f.is_file()}
+        for m in (POSTERS / "m").glob("*.jpg"):
+            if m.stem not in noms:
+                m.unlink(missing_ok=True)
     ph.cache["vues"] = {k: v for k, v in ph.cache["vues"].items() if (POSTERS / k).exists()}
     ph.enregistrer()
     REPORT.append({"source": "Photos des événements", "ok": True, "avec_photo": sum(1 for e in events if e.get("image")),
@@ -5294,15 +5406,19 @@ def drop_refused_images(events):
     except (OSError, ValueError) as ex:
         REPORT.append({"source": "Images refusées à la relecture", "ok": False, "erreur": str(ex)[:120]})
         return
-    urls = {u for u in cfg.get("adresses", []) if isinstance(u, str)}
-    parts = [p for p in cfg.get("adresse_contient", []) if isinstance(p, str) and len(p) >= 12]
+    urls = _avec_jumelles_jpg({u for u in cfg.get("adresses", []) if isinstance(u, str)})
+    parts = _morceaux_avec_jpg([p for p in cfg.get("adresse_contient", []) if isinstance(p, str) and len(p) >= 12])
     titles = []
     for t in cfg.get("titre_sans_image", []):
         try:
             titles.append(re.compile(t, re.I))
         except (re.error, TypeError):           # une expression mal écrite ne doit jamais bloquer la mise à jour
             pass
-    hits = [e for e in events if (e.get("image") or "") and (e["image"] in urls or any(p in e["image"] for p in parts)
+    for e in events:                            # ancienne adresse .png/.webp d'une affiche allégée : son .jpg, AVANT le tri
+        if isinstance(e.get("image"), str):
+            e["image"] = _adresse_allegee(e["image"])
+    hits = [e for e in events if (e.get("image") or "") and (any(u in urls for u in _jumelles(e["image"]))
+                                                         or any(p in u for p in parts for u in _jumelles(e["image"]))
                                                          or any(t.search(e.get("title") or "") for t in titles))]
     # garde-fou : une règle trop large (« https:// ») viderait les images de tout le monde ; au-delà de 10 %, on ne touche à rien
     if len(hits) > 0.10 * max(1, sum(1 for e in events if e.get("image"))):
