@@ -1,27 +1,36 @@
 {
- "generated": "2026-12-23T09:50:31",
+ "generated": "2026-12-23T12:58:53",
  "events": [
   {
-   "id": "oa-25914426",
-   "title": "Eveil Musical",
-   "category": "family",
-   "venue": "Centre Montagne",
-   "city": "Villar-Saint-Pancrace",
-   "lat": 44.871131,
-   "lon": 6.630228,
+   "id": "rdv-marche-de-noel-briancon-2026-12-23",
+   "title": "Marché de Noël de Briançon",
+   "category": "fair",
+   "venue": "Parking du Marché couvert",
+   "city": "Briançon",
+   "lat": 44.8978,
+   "lon": 6.6353,
    "start": "2026-12-23T10:00:00",
-   "end": "2027-03-03T11:00:00",
-   "image": "https://img.openagenda.com/main/df3fe3a94cfc490780d2f8715aad32b4.full.image.jpg",
-   "image_credit": "Simon Rochetain",
-   "url": "https://openagenda.com/la-poemerie/events/eveil-musical-8341923",
-   "page_url": "https://openagenda.com/la-poemerie/events/eveil-musical-8341923",
-   "summary": "Un moment parent-enfant pour jouer avec les sons et faire de la musique ensemble",
-   "price_from": 5.0,
-   "free": null,
-   "hours": "2 dates : mer. 23 déc. et mer. 3 mars",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (La Poèmerie)"
+   "end": "2026-12-23T19:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/marche-noel",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/marche-noel",
+   "summary": "Marché de Noël de Briançon avec stands d'artisans et animations du jour : dédicace des Diables Rouges, concert des Mells à 17 h et DJ Galancia",
+   "price_from": null,
+   "free": true,
+   "price_note": "Accès libre",
+   "hours": "De 10 h à 19 h",
+   "address": "Rue Colaud, 05100 Briançon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "marché de Noël",
+    "famille",
+    "Noël",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "rdv-ski-de-nuit-a-briancon-piste-vauban-plateau-de-pralong-briancon-2026-12-23",
@@ -48,6 +57,65 @@
    ],
    "tags": [
     "ski de nuit",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-karaoke-sisters-pub-saint-chaffrey-2026-12-23",
+   "title": "Karaoké au Sisters Pub",
+   "category": "party",
+   "venue": "Sister's pub",
+   "city": "Saint-Chaffrey",
+   "lat": 44.9331,
+   "lon": 6.5867,
+   "start": "2026-12-23T22:00:00",
+   "end": "2026-12-24T01:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/karaoke-sisters-pub",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/karaoke-sisters-pub",
+   "summary": "Soirée karaoké au Sisters Pub de Chantemerle, avec des hits à chanter à tue-tête",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": "À partir de 22 h",
+   "address": "Centre commercial du Serre d'Aigle - Chantemerle, 05330 Saint-Chaffrey",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "karaoké",
+    "soirée",
+    "station"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-creations-glacees-art-neiges-chantemerle-2026-12-24",
+   "title": "Créations glacées « Art'Neiges » à Chantemerle",
+   "category": "culture",
+   "venue": "Place du Téléphérique",
+   "city": "Saint-Chaffrey",
+   "lat": 44.9326,
+   "lon": 6.5887,
+   "start": "2026-12-24T09:00:00",
+   "end": "2026-12-24T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/creations-glacees-art-neiges",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/creations-glacees-art-neiges",
+   "summary": "Créations de glace éphémères façonnées sur la place du Téléphérique, de 9 h à 12 h et de 14 h à 18 h",
+   "price_from": null,
+   "free": true,
+   "price_note": "Gratuit",
+   "hours": "9 h – 12 h, 14 h – 18 h",
+   "address": "Place du Téléphérique, Chantemerle, 05330 Saint-Chaffrey",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "glace",
     "gratuit"
    ],
    "source": "Site officiel du lieu"
@@ -83,8 +151,68 @@
    "image_lieu": true
   },
   {
+   "id": "rdv-after-ski-chaumiere-briancon-2026-12-24",
+   "title": "After-ski live music à la Chaumière",
+   "category": "party",
+   "venue": "La Chaumière (au pied de la télécabine Prorel)",
+   "city": "Briançon",
+   "lat": 44.8964,
+   "lon": 6.63072,
+   "start": "2026-12-24T17:00:00",
+   "end": "2026-12-24T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/after-ski-chaumiere",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/after-ski-chaumiere",
+   "summary": "La Chaumière propose un après-ski festif avec musique live ou DJ : After-ski avec DJ Bond (électro, tech house)",
+   "price_from": null,
+   "free": true,
+   "price_note": "Entrée libre",
+   "hours": "De 17 h à 20 h",
+   "address": "5 Avenue René Froger, 05100 Briançon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "after-ski",
+    "musique",
+    "station",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-creations-glacees-art-neiges-chantemerle-2026-12-25",
+   "title": "Créations glacées « Art'Neiges » à Chantemerle",
+   "category": "culture",
+   "venue": "Place du Téléphérique",
+   "city": "Saint-Chaffrey",
+   "lat": 44.9326,
+   "lon": 6.5887,
+   "start": "2026-12-25T09:00:00",
+   "end": "2026-12-25T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/creations-glacees-art-neiges",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/creations-glacees-art-neiges",
+   "summary": "Créations de glace éphémères façonnées sur la place du Téléphérique, de 9 h à 12 h et de 14 h à 18 h",
+   "price_from": null,
+   "free": true,
+   "price_note": "Gratuit",
+   "hours": "9 h – 12 h, 14 h – 18 h",
+   "address": "Place du Téléphérique, Chantemerle, 05330 Saint-Chaffrey",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "glace",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-concert-en-terrasse-dalan-crosley-a-la-grotte-serre-chevalier-12-26",
-   "title": "Concert en terrasse d’Alan Crosley à La Grotte",
+   "title": "Après-ski Aperol à La Grotte",
    "category": "concert",
    "venue": "La Grotte, Serre Chevalier",
    "city": "Serre Chevalier",
@@ -96,7 +224,7 @@
    "image_credit": "Photo : La Grotte, Serre Chevalier · La Grotte Serre Chevalier · Google Maps",
    "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/concert-terrasse-grotte",
    "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/concert-terrasse-grotte",
-   "summary": "Concert en terrasse d’Alan Crosley à La Grotte",
+   "summary": "Après-ski sur la terrasse de La Grotte, à partir de 16 h",
    "price_from": null,
    "free": true,
    "price_note": null,
@@ -111,6 +239,67 @@
    ],
    "source": "Site officiel du lieu",
    "image_lieu": true
+  },
+  {
+   "id": "rdv-afterski-concert-live-chazelay-la-salle-les-alpes-2026-12-26",
+   "title": "Afterski avec concert live au Chazelay",
+   "category": "concert",
+   "venue": "Le Chazelay",
+   "city": "La Salle-les-Alpes",
+   "lat": 44.94286,
+   "lon": 6.55766,
+   "start": "2026-12-26T17:00:00",
+   "end": "2026-12-26T20:00:00",
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5_u2oGf6iUcRRNUlIB9Q9PM/photos/Af18TIrsLA7LBCVcItbawnV023OSHvIGM8cvrDhSejR9pfkkBufoGWZEgmHjRLPQ7myq9Rp_BKv-ddn3YAX1n40fowiSBgYr-oJviNxZBjOXRqYprthK4Hr236TkbxTh0PU3GqN5IHaVyDwqtlKWDZhit9vaqxLKlzH2JYbsvnbr4oLC66s8r5JX1AZXkEZuglRzvbUXfTe-4UYWV994vEcI8rxvUTc3Cvf_2Jl72KjgOSc_myMaEUjDWcFARHBpWZPqT1I0pYx742Z8bIO2wujOV9JwNQXEoSTTYuMNHY_7wPtAYp9YrTWqt_hFeRwke3B5qKx1bHu5M3aqid8LzeilTbE8AzHpWbGg9wxRMqVShSsvqgbcm7mcAxjlFQ1zbJxiPd2bFFbCUJ7fJFtL71JLye7Ee0k",
+   "image_credit": "Photo : Le Chazelay · Le Chazelay · Google Maps",
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/afterski-concert-live-chazelay",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/afterski-concert-live-chazelay",
+   "summary": "Afterski au pied des pistes avec concert live, tous les jours jusqu'à 20 h. Gratuit, parking gratuit",
+   "price_from": null,
+   "free": true,
+   "price_note": "Gratuit",
+   "hours": "jusqu'à 20 h",
+   "address": "447 Route du Bez, 05240 La Salle-les-Alpes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "afterski",
+    "concert live",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-dj-set-sisters-pub-saint-chaffrey-2026-12-26",
+   "title": "DJ set au Sisters Pub",
+   "category": "party",
+   "venue": "Sister's pub",
+   "city": "Saint-Chaffrey",
+   "lat": 44.9331,
+   "lon": 6.5867,
+   "start": "2026-12-26T22:00:00",
+   "end": "2026-12-27T01:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/dj-set-sisters-pub",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/dj-set-sisters-pub",
+   "summary": "Soirée DJ set au Sisters Pub de Chantemerle avec DJ MR Jaz (soul, funk, groove, house)",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": "À partir de 22 h",
+   "address": "Centre commercial du Serre d'Aigle - Chantemerle, 05330 Saint-Chaffrey",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "dj",
+    "soirée",
+    "station"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "rdv-soiree-avec-dj-samaras-au-bowling-de-briancon-bowling-de-briancon-briancon-2026-12-26",
@@ -143,8 +332,37 @@
    "image_lieu": true
   },
   {
+   "id": "rdv-marche-couvert-briancon-matin-2026-12-27",
+   "title": "Marché couvert de Briançon",
+   "category": "fair",
+   "venue": "Marché couvert",
+   "city": "Briançon",
+   "lat": 44.8978,
+   "lon": 6.6353,
+   "start": "2026-12-27T08:00:00",
+   "end": "2026-12-27T12:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/marche-couvert-159",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/marche-couvert-159",
+   "summary": "Marché riche en saveurs avec de nombreux producteurs, tous les mercredis et dimanches matin",
+   "price_from": null,
+   "free": true,
+   "price_note": "Accès libre",
+   "hours": "le matin",
+   "address": "Rue Général Colaud, 05100 Briançon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "marché",
+    "mercredi et dimanche"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-concert-en-terrasse-dalan-crosley-a-la-grotte-serre-chevalier-12-27",
-   "title": "Concert en terrasse d’Alan Crosley à La Grotte",
+   "title": "DJ Aldente, Omizs et Alejandro Saxo à La Grotte",
    "category": "concert",
    "venue": "La Grotte, Serre Chevalier",
    "city": "Serre Chevalier",
@@ -156,7 +374,7 @@
    "image_credit": "Photo : La Grotte, Serre Chevalier · La Grotte Serre Chevalier · Google Maps",
    "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/concert-terrasse-grotte",
    "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/concert-terrasse-grotte",
-   "summary": "Concert en terrasse d’Alan Crosley à La Grotte",
+   "summary": "Après-ski avec DJ Aldente, Omizs et Alejandro Saxo sur la terrasse de La Grotte, à partir de 16 h",
    "price_from": null,
    "free": true,
    "price_note": null,
@@ -173,8 +391,98 @@
    "image_lieu": true
   },
   {
+   "id": "rdv-afterski-concert-live-chazelay-la-salle-les-alpes-2026-12-28",
+   "title": "Afterski avec concert live au Chazelay",
+   "category": "concert",
+   "venue": "Le Chazelay",
+   "city": "La Salle-les-Alpes",
+   "lat": 44.94286,
+   "lon": 6.55766,
+   "start": "2026-12-28T17:00:00",
+   "end": "2026-12-28T20:00:00",
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5_u2oGf6iUcRRNUlIB9Q9PM/photos/Af18TIrsLA7LBCVcItbawnV023OSHvIGM8cvrDhSejR9pfkkBufoGWZEgmHjRLPQ7myq9Rp_BKv-ddn3YAX1n40fowiSBgYr-oJviNxZBjOXRqYprthK4Hr236TkbxTh0PU3GqN5IHaVyDwqtlKWDZhit9vaqxLKlzH2JYbsvnbr4oLC66s8r5JX1AZXkEZuglRzvbUXfTe-4UYWV994vEcI8rxvUTc3Cvf_2Jl72KjgOSc_myMaEUjDWcFARHBpWZPqT1I0pYx742Z8bIO2wujOV9JwNQXEoSTTYuMNHY_7wPtAYp9YrTWqt_hFeRwke3B5qKx1bHu5M3aqid8LzeilTbE8AzHpWbGg9wxRMqVShSsvqgbcm7mcAxjlFQ1zbJxiPd2bFFbCUJ7fJFtL71JLye7Ee0k",
+   "image_credit": "Photo : Le Chazelay · Le Chazelay · Google Maps",
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/afterski-concert-live-chazelay",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/afterski-concert-live-chazelay",
+   "summary": "Afterski au pied des pistes avec concert live, tous les jours jusqu'à 20 h. Gratuit, parking gratuit",
+   "price_from": null,
+   "free": true,
+   "price_note": "Gratuit",
+   "hours": "jusqu'à 20 h",
+   "address": "447 Route du Bez, 05240 La Salle-les-Alpes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "afterski",
+    "concert live",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-concert-alpen-bar-le-monetier-les-bains-2026-12-28",
+   "title": "Concert à l'Alpen Bar",
+   "category": "concert",
+   "venue": "Alpen Bar",
+   "city": "Le Monêtier-les-Bains",
+   "lat": 44.9782,
+   "lon": 6.5093,
+   "start": "2026-12-28T18:00:00",
+   "end": "2026-12-28T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/concert-alpen-bar",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/concert-alpen-bar",
+   "summary": "Concert de Les mains dans les poches à l'Alpen Bar, au Monêtier-les-Bains",
+   "price_from": null,
+   "free": true,
+   "price_note": "Entrée libre",
+   "hours": "De 18 h à 20 h",
+   "address": "174 route de Grenoble, 05220 Le Monêtier-les-Bains",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert",
+    "bar",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-jazz-manouche-rock-noir-la-salle-les-alpes-2026-12-28",
+   "title": "Soirée jazz manouche au Rock Noir",
+   "category": "party",
+   "venue": "Hôtel Le Rock Noir",
+   "city": "La Salle-les-Alpes",
+   "lat": 44.9433,
+   "lon": 6.565,
+   "start": "2026-12-28T19:30:00",
+   "end": "2026-12-28T21:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/soiree-jazz-manouche-rock-noir",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/soiree-jazz-manouche-rock-noir",
+   "summary": "Soirée de jazz manouche avec Charli Garcia à l'hôtel Le Rock Noir, sur réservation",
+   "price_from": null,
+   "free": false,
+   "price_note": "Sur réservation à la réception ou par téléphone",
+   "hours": "De 19 h 30 à 21 h 30",
+   "address": "1 Place de l'Aravet, 05240 La Salle-les-Alpes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "jazz",
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-concert-en-terrasse-dalan-crosley-a-la-grotte-serre-chevalier-12-29",
-   "title": "Concert en terrasse d’Alan Crosley à La Grotte",
+   "title": "DJ Aldente, Omizs et Alejandro Saxo à La Grotte",
    "category": "concert",
    "venue": "La Grotte, Serre Chevalier",
    "city": "Serre Chevalier",
@@ -186,7 +494,7 @@
    "image_credit": "Photo : La Grotte, Serre Chevalier · La Grotte Serre Chevalier · Google Maps",
    "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/concert-terrasse-grotte",
    "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/concert-terrasse-grotte",
-   "summary": "Concert en terrasse d’Alan Crosley à La Grotte",
+   "summary": "Après-ski avec DJ Aldente, Omizs et Alejandro Saxo sur la terrasse de La Grotte, à partir de 16 h",
    "price_from": null,
    "free": true,
    "price_note": null,
@@ -233,8 +541,37 @@
    "image_lieu": true
   },
   {
+   "id": "rdv-marche-couvert-briancon-matin-2026-12-30",
+   "title": "Marché couvert de Briançon",
+   "category": "fair",
+   "venue": "Marché couvert",
+   "city": "Briançon",
+   "lat": 44.8978,
+   "lon": 6.6353,
+   "start": "2026-12-30T08:00:00",
+   "end": "2026-12-30T12:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/marche-couvert-159",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/marche-couvert-159",
+   "summary": "Marché riche en saveurs avec de nombreux producteurs, tous les mercredis et dimanches matin",
+   "price_from": null,
+   "free": true,
+   "price_note": "Accès libre",
+   "hours": "le matin",
+   "address": "Rue Général Colaud, 05100 Briançon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "marché",
+    "mercredi et dimanche"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-concert-en-terrasse-dalan-crosley-a-la-grotte-serre-chevalier-12-30",
-   "title": "Concert en terrasse d’Alan Crosley à La Grotte",
+   "title": "DJ Balzac et DJ Omizs à La Grotte",
    "category": "concert",
    "venue": "La Grotte, Serre Chevalier",
    "city": "Serre Chevalier",
@@ -246,7 +583,7 @@
    "image_credit": "Photo : La Grotte, Serre Chevalier · La Grotte Serre Chevalier · Google Maps",
    "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/concert-terrasse-grotte",
    "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/concert-terrasse-grotte",
-   "summary": "Concert en terrasse d’Alan Crosley à La Grotte",
+   "summary": "Soirée DJ sur la terrasse de La Grotte, à partir de 16 h",
    "price_from": null,
    "free": true,
    "price_note": null,
@@ -258,6 +595,37 @@
    "tags": [
     "concert",
     "après-ski"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-afterski-concert-live-chazelay-la-salle-les-alpes-2026-12-30",
+   "title": "Afterski avec concert live au Chazelay",
+   "category": "concert",
+   "venue": "Le Chazelay",
+   "city": "La Salle-les-Alpes",
+   "lat": 44.94286,
+   "lon": 6.55766,
+   "start": "2026-12-30T17:00:00",
+   "end": "2026-12-30T20:00:00",
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5_u2oGf6iUcRRNUlIB9Q9PM/photos/Af18TIrsLA7LBCVcItbawnV023OSHvIGM8cvrDhSejR9pfkkBufoGWZEgmHjRLPQ7myq9Rp_BKv-ddn3YAX1n40fowiSBgYr-oJviNxZBjOXRqYprthK4Hr236TkbxTh0PU3GqN5IHaVyDwqtlKWDZhit9vaqxLKlzH2JYbsvnbr4oLC66s8r5JX1AZXkEZuglRzvbUXfTe-4UYWV994vEcI8rxvUTc3Cvf_2Jl72KjgOSc_myMaEUjDWcFARHBpWZPqT1I0pYx742Z8bIO2wujOV9JwNQXEoSTTYuMNHY_7wPtAYp9YrTWqt_hFeRwke3B5qKx1bHu5M3aqid8LzeilTbE8AzHpWbGg9wxRMqVShSsvqgbcm7mcAxjlFQ1zbJxiPd2bFFbCUJ7fJFtL71JLye7Ee0k",
+   "image_credit": "Photo : Le Chazelay · Le Chazelay · Google Maps",
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/afterski-concert-live-chazelay",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/afterski-concert-live-chazelay",
+   "summary": "Afterski au pied des pistes avec concert live, tous les jours jusqu'à 20 h. Gratuit, parking gratuit",
+   "price_from": null,
+   "free": true,
+   "price_note": "Gratuit",
+   "hours": "jusqu'à 20 h",
+   "address": "447 Route du Bez, 05240 La Salle-les-Alpes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "afterski",
+    "concert live",
+    "gratuit"
    ],
    "source": "Site officiel du lieu",
    "image_lieu": true
@@ -344,6 +712,360 @@
    "source": "OpenAgenda (La Poèmerie)"
   },
   {
+   "id": "rdv-after-ski-chaumiere-briancon-2026-12-31",
+   "title": "After-ski live music à la Chaumière",
+   "category": "party",
+   "venue": "La Chaumière (au pied de la télécabine Prorel)",
+   "city": "Briançon",
+   "lat": 44.8964,
+   "lon": 6.63072,
+   "start": "2026-12-31T17:00:00",
+   "end": "2027-01-01T01:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/after-ski-chaumiere",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/after-ski-chaumiere",
+   "summary": "La Chaumière propose un après-ski festif avec musique live ou DJ : After-ski et soirée avec DJ Stach (house, électro, funk)",
+   "price_from": null,
+   "free": true,
+   "price_note": "Entrée libre",
+   "hours": "De 17 h à 1 h",
+   "address": "5 Avenue René Froger, 05100 Briançon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "after-ski",
+    "musique",
+    "station",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-afterski-concert-live-chazelay-la-salle-les-alpes-2027-01-02",
+   "title": "Afterski avec concert live au Chazelay",
+   "category": "concert",
+   "venue": "Le Chazelay",
+   "city": "La Salle-les-Alpes",
+   "lat": 44.94286,
+   "lon": 6.55766,
+   "start": "2027-01-02T17:00:00",
+   "end": "2027-01-02T20:00:00",
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5_u2oGf6iUcRRNUlIB9Q9PM/photos/Af18TIrsLA7LBCVcItbawnV023OSHvIGM8cvrDhSejR9pfkkBufoGWZEgmHjRLPQ7myq9Rp_BKv-ddn3YAX1n40fowiSBgYr-oJviNxZBjOXRqYprthK4Hr236TkbxTh0PU3GqN5IHaVyDwqtlKWDZhit9vaqxLKlzH2JYbsvnbr4oLC66s8r5JX1AZXkEZuglRzvbUXfTe-4UYWV994vEcI8rxvUTc3Cvf_2Jl72KjgOSc_myMaEUjDWcFARHBpWZPqT1I0pYx742Z8bIO2wujOV9JwNQXEoSTTYuMNHY_7wPtAYp9YrTWqt_hFeRwke3B5qKx1bHu5M3aqid8LzeilTbE8AzHpWbGg9wxRMqVShSsvqgbcm7mcAxjlFQ1zbJxiPd2bFFbCUJ7fJFtL71JLye7Ee0k",
+   "image_credit": "Photo : Le Chazelay · Le Chazelay · Google Maps",
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/afterski-concert-live-chazelay",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/afterski-concert-live-chazelay",
+   "summary": "Afterski au pied des pistes avec concert live, tous les jours jusqu'à 20 h. Gratuit, parking gratuit",
+   "price_from": null,
+   "free": true,
+   "price_note": "Gratuit",
+   "hours": "jusqu'à 20 h",
+   "address": "447 Route du Bez, 05240 La Salle-les-Alpes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "afterski",
+    "concert live",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-apres-ski-royal-saint-chaffrey-2027-01-02",
+   "title": "Soirée après-ski au Royal",
+   "category": "party",
+   "venue": "Le Royal",
+   "city": "Saint-Chaffrey",
+   "lat": 44.9333,
+   "lon": 6.5871,
+   "start": "2027-01-02T18:00:00",
+   "end": "2027-01-02T21:00:00",
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJoZaY4sL6iUcRPXjjVTxcTOQ/photos/Af18TIoHa5zomqmn9ZxIEQeVmDwbV2n17o76q48IrY02Ae1HdB1TX6-imBYGLI5aLvk7eIK27TyTc94ckbQnnUJiMq_Co9Mv_4fzkihJMwsCUmIb-8UpaY_Do8wWC2OyRPk5o8n2zaAT88cHppNMnHTyKLGyKv9bQQ0CTx-LARLGjYuqDobM6FLdIRIVFmZKnW4IGFcGcmwwIatTsH1Ss60-YwPuPu999IID_JjXE4oUxKeb1EWSHf7y30tJ-wPgBDYoAZXGOsXDn_mXzdY0qRP3lU-NpNIzZzlO5u3Su7kgDPCq3DZuDfHa91JEPVbL9bFqU1K4TrbX3Xamv82DycZXnIA9-rbJ_cfhY10_1d_oYj9-XM7jun_sVJ0ntH85nEErUhDT-HNiYwVedrekp6REFFiBWSCg3CC_Dt_OWoxd5nYH",
+   "image_credit": "Photo : Le Royal · Le ROYAL à Serre Chevalier · Google Maps",
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/soiree-apres-ski-royal",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/soiree-apres-ski-royal",
+   "summary": "Soirée après-ski au Royal, à Chantemerle, animée par Krisio",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": "À partir de 18 h",
+   "address": "Place du Téléphérique - Chantemerle, 05330 Saint-Chaffrey",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "after-ski",
+    "soirée",
+    "station"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-marche-couvert-briancon-matin-2027-01-03",
+   "title": "Marché couvert de Briançon",
+   "category": "fair",
+   "venue": "Marché couvert",
+   "city": "Briançon",
+   "lat": 44.8978,
+   "lon": 6.6353,
+   "start": "2027-01-03T08:00:00",
+   "end": "2027-01-03T12:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/marche-couvert-159",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/marche-couvert-159",
+   "summary": "Marché riche en saveurs avec de nombreux producteurs, tous les mercredis et dimanches matin",
+   "price_from": null,
+   "free": true,
+   "price_note": "Accès libre",
+   "hours": "le matin",
+   "address": "Rue Général Colaud, 05100 Briançon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "marché",
+    "mercredi et dimanche"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-hockey-diables-rouges-briancon-2027-01-03",
+   "title": "Match de hockey : Diables Rouges vs Anglet",
+   "category": "sport",
+   "venue": "Patinoire René Froger",
+   "city": "Briançon",
+   "lat": 44.889635,
+   "lon": 6.629415,
+   "start": "2027-01-03T16:30:00",
+   "end": "2027-01-03T19:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/match-hockey-diables-rouges",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/match-hockey-diables-rouges",
+   "summary": "Match de hockey sur glace des Diables Rouges de Briançon contre Anglet",
+   "price_from": null,
+   "free": false,
+   "price_note": "Billets en vente en ligne",
+   "hours": "À partir de 16 h 30",
+   "address": "37 rue Georges Bermond Gonnet, 05100 Briançon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "hockey",
+    "match",
+    "sport"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-after-ski-chaumiere-briancon-2027-01-07",
+   "title": "After-ski live music à la Chaumière",
+   "category": "party",
+   "venue": "La Chaumière (au pied de la télécabine Prorel)",
+   "city": "Briançon",
+   "lat": 44.8964,
+   "lon": 6.63072,
+   "start": "2027-01-07T17:00:00",
+   "end": "2027-01-07T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/after-ski-chaumiere",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/after-ski-chaumiere",
+   "summary": "La Chaumière propose un après-ski festif avec musique live ou DJ : After-ski avec DJ Dennis (disco, house, dance)",
+   "price_from": null,
+   "free": true,
+   "price_note": "Entrée libre",
+   "hours": "De 17 h à 20 h",
+   "address": "5 Avenue René Froger, 05100 Briançon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "after-ski",
+    "musique",
+    "station",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-concert-alpen-bar-le-monetier-les-bains-2027-01-07",
+   "title": "Concert à l'Alpen Bar",
+   "category": "concert",
+   "venue": "Alpen Bar",
+   "city": "Le Monêtier-les-Bains",
+   "lat": 44.9782,
+   "lon": 6.5093,
+   "start": "2027-01-07T18:00:00",
+   "end": "2027-01-07T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/concert-alpen-bar",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/concert-alpen-bar",
+   "summary": "Concert de Phil musicien à l'Alpen Bar, au Monêtier-les-Bains",
+   "price_from": null,
+   "free": true,
+   "price_note": "Entrée libre",
+   "hours": "De 18 h à 20 h",
+   "address": "174 route de Grenoble, 05220 Le Monêtier-les-Bains",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert",
+    "bar",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-dj-set-sisters-pub-saint-chaffrey-2027-01-08",
+   "title": "DJ set au Sisters Pub",
+   "category": "party",
+   "venue": "Sister's pub",
+   "city": "Saint-Chaffrey",
+   "lat": 44.9331,
+   "lon": 6.5867,
+   "start": "2027-01-08T22:00:00",
+   "end": "2027-01-09T02:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/dj-set-sisters-pub",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/dj-set-sisters-pub",
+   "summary": "Soirée DJ set au Sisters Pub de Chantemerle avec DJ Van Domac",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": "De 22 h à 2 h",
+   "address": "Centre commercial du Serre d'Aigle - Chantemerle, 05330 Saint-Chaffrey",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "dj",
+    "soirée",
+    "station"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "dt-c16c4e2d-d9b9-3dce-bb41-9ffec7adb092",
+   "title": "Alpi Serre Che",
+   "category": "sport",
+   "venue": "Front de neige",
+   "city": "Le Monêtier-les-Bains",
+   "lat": 44.97195,
+   "lon": 6.507659,
+   "start": "2027-01-09T17:00:00",
+   "end": "2027-01-10T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://serrecheglacier.com/alpi-serre-che/",
+   "page_url": null,
+   "summary": "Coupe de France de ski alpinisme en format individuel",
+   "price_from": null,
+   "free": null,
+   "hours": "2 dates : sam. 9 et dim. 10 janv.",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-jazz-manouche-rock-noir-la-salle-les-alpes-2027-01-11",
+   "title": "Soirée jazz manouche au Rock Noir",
+   "category": "party",
+   "venue": "Hôtel Le Rock Noir",
+   "city": "La Salle-les-Alpes",
+   "lat": 44.9433,
+   "lon": 6.565,
+   "start": "2027-01-11T19:30:00",
+   "end": "2027-01-11T21:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/soiree-jazz-manouche-rock-noir",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/soiree-jazz-manouche-rock-noir",
+   "summary": "Soirée de jazz manouche avec Charli Garcia à l'hôtel Le Rock Noir, sur réservation",
+   "price_from": null,
+   "free": false,
+   "price_note": "Sur réservation à la réception ou par téléphone",
+   "hours": "De 19 h 30 à 21 h 30",
+   "address": "1 Place de l'Aravet, 05240 La Salle-les-Alpes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "jazz",
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-diner-concert-stabatio-le-monetier-les-bains-2027-01-15",
+   "title": "Dîner concert au Stabatio",
+   "category": "concert",
+   "venue": "Stabatio",
+   "city": "Le Monêtier-les-Bains",
+   "lat": 44.9757,
+   "lon": 6.509,
+   "start": "2027-01-15T19:00:00",
+   "end": "2027-01-15T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/diner-concert-stabatio",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/diner-concert-stabatio",
+   "summary": "Dîner concert dans une ambiance smooth jazz avec Frank Solo au Stabatio",
+   "price_from": null,
+   "free": false,
+   "price_note": "Réservation par téléphone",
+   "hours": "De 19 h à 22 h 30",
+   "address": "376 route de Grenoble, 05220 Le Monêtier-les-Bains",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "jazz",
+    "dîner",
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-hockey-diables-rouges-briancon-2027-01-15",
+   "title": "Match de hockey : Diables Rouges vs Cergy-Pontoise",
+   "category": "sport",
+   "venue": "Patinoire René Froger",
+   "city": "Briançon",
+   "lat": 44.889635,
+   "lon": 6.629415,
+   "start": "2027-01-15T20:00:00",
+   "end": "2027-01-15T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/match-hockey-diables-rouges",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/match-hockey-diables-rouges",
+   "summary": "Match de hockey sur glace des Diables Rouges de Briançon contre Cergy-Pontoise",
+   "price_from": null,
+   "free": false,
+   "price_note": "Billets en vente en ligne",
+   "hours": "À partir de 20 h",
+   "address": "37 rue Georges Bermond Gonnet, 05100 Briançon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "hockey",
+    "match",
+    "sport"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-ice-kart-trophy-course-de-karting-sur-glace-circuit-de-kart-sur-glace-de-serre-chevalier-saint-c",
    "title": "Ice Kart Trophy : course de karting sur glace",
    "category": "sport",
@@ -374,6 +1096,50 @@
    "source": "Site officiel du lieu"
   },
   {
+   "id": "dt-9bde1989-9a69-37e6-9e99-eb6776917ad2",
+   "title": "Snowrugby au col du Lautaret",
+   "category": "sport",
+   "venue": "Col du Lautaret",
+   "city": "Villar-d'Arêne",
+   "lat": 45.034568,
+   "lon": 6.404693,
+   "start": "2027-01-16T09:30:00",
+   "end": "2027-01-16T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Et si on se retrouvait pour cette nouvelle édition du Snowrubgy ? C'est au col du Lautaret que les joueurs et joueuses s'affronteront une nouvelle fois sur neige, dans ce lieu mythique des Hautes-Alpes !",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "dt-df636008-6d5f-3c74-9ac9-4ea5eb9919ce",
+   "title": "14ème édition de l’Ice Kart Trophy",
+   "category": "sport",
+   "venue": "Circuit de kart sur glace de Serre Chevalier",
+   "city": "Saint-Chaffrey",
+   "lat": 44.935367,
+   "lon": 6.583201,
+   "start": "2027-01-16T10:00:00",
+   "end": "2027-01-16T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Qui seront les vainqueurs de la 14ème saison de l'Ice Kart Trophy ?",
+   "price_from": null,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
    "id": "rdv-snow-rugby-2027-au-col-du-lautaret-col-du-lautaret-le-monetier-les-bains-2027-01-16",
    "title": "Snow Rugby 2027 au col du Lautaret",
    "category": "sport",
@@ -402,6 +1168,29 @@
     "entre potes"
    ],
    "source": "Site officiel du lieu"
+  },
+  {
+   "id": "dt-6d99963a-2a2f-37b4-878b-4281fccc4d1e",
+   "title": "Championnat de France de ski de fond des Sapeurs Pompiers",
+   "category": "sport",
+   "venue": "ESF Névache",
+   "city": "Névache",
+   "lat": 45.017913,
+   "lon": 6.632303,
+   "start": "2027-01-16T15:00:00",
+   "end": "2027-01-17T23:00:00",
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJf0b14hvuiUcRdx3QnMXYFFE/photos/Af18TIpAsibU1Ox4fV2W6y0o2ltZGzu4AaEUL-NIqq2wakK6cC5ieU7KD07vNjs8eDmYT0q2M2zID6Wo1Q8fXMLQvtvMJ8KAdmZkH4lHqJuejXdGbvxumGOwND8I73KhwqfJT3faOloeF3w2PUvodGL_tbxsZBkn65MJXtQplC71uHZs7W5Y2KIi4_UpRZRMCCygibK4SU1J9kTiajT48mrkK0rmOsxm49gyKEsER_1WiwhfOBsujCGcgVLRmMzBUoeMfK4s9d4ZbN7OrypHwIzHTGTqLUI_744aGrIvaJTyp8upRtY5jpNps46c2tPQPHU3U9jutQaZ6UcoAyQuZPlWaV3DnkXksh1rUgoZzFovkh6zQpB7V3Kq7h-h6vZXAwL6jd6Epv7QuIIOryAJ93dTmS3XR9A",
+   "image_credit": "Photo : ESF Névache · Ecole de Ski Névache · Google Maps",
+   "url": null,
+   "page_url": null,
+   "summary": "La majestueuse vallée de la Clarée et le village nordique de Névache ouvrent leurs traces pour le Championnat de France de Ski de Fond des Sapeurs-Pompiers ! Au programme : courses de biathlon (finale en nocturne), soirée festive et course en skating !",
+   "price_from": null,
+   "free": null,
+   "hours": "2 dates : sam. 16 et dim. 17 janv.",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "rdv-altitude-jazz-nuit-sauvage-briancon-brass-salle-du-dome-le-monetier-les-bain-2027-01-16",
@@ -435,33 +1224,26 @@
    "source": "Site officiel du lieu"
   },
   {
-   "id": "rdv-serre-che-snow-trail-la-nocturne-de-8-km-la-salle-les-alpes-village-la-salle-les-alpes-2027-01-1",
-   "title": "Serre Che Snow Trail : la nocturne de 8 km",
+   "id": "dt-7c42a1c6-cf53-3f5b-ae5a-db43951e1b82",
+   "title": "Serre Che Snow Trail",
    "category": "sport",
-   "venue": "La Salle-les-Alpes (village)",
+   "venue": "Départ village de la Salle",
    "city": "La Salle-les-Alpes",
-   "lat": 44.94547,
-   "lon": 6.56344,
-   "start": "2027-01-16T18:00:00",
-   "end": "2027-01-16T21:00:00",
+   "lat": 44.946448,
+   "lon": 6.559257,
+   "start": "2027-01-16T17:00:00",
+   "end": "2027-01-17T23:00:00",
    "image": null,
    "image_credit": null,
-   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/serre-che-snow-trail",
-   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/serre-che-snow-trail",
-   "summary": "Course nocturne de 8 km sous les lumières des villages de la vallée (16 ans minimum)",
+   "url": "https://trail-serre-chevalier.com/",
+   "page_url": null,
+   "summary": "Vivez l’aventure 100 % nature à plus de 2000 m d'altitude à l’occasion de la 10ème édition !",
    "price_from": null,
    "free": null,
-   "price_note": null,
-   "hours": "À 18 h",
-   "address": "Village de La Salle, 05240 La Salle-les-Alpes",
-   "audience": [
-    "young"
-   ],
-   "tags": [
-    "trail",
-    "nocturne"
-   ],
-   "source": "Site officiel du lieu"
+   "hours": "2 dates : sam. 16 et dim. 17 janv.",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "rdv-altitude-jazz-nuit-sauvage-the-big-tusk-salle-du-dome-le-monetier-les-bain-2027-01-16",
@@ -616,6 +1398,28 @@
     "gratuit"
    ],
    "source": "Site officiel du lieu"
+  },
+  {
+   "id": "dt-7f7fc4a5-5602-3478-a498-f179adc8573e",
+   "title": "Ice Climbing Écrins",
+   "category": "sport",
+   "venue": "Gymnase du Quartz",
+   "city": "L'Argentière-la-Bessée",
+   "lat": 44.782692,
+   "lon": 6.555767,
+   "start": "2027-01-21T10:00:00",
+   "end": "2027-01-24T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "L'événement majeur dans le monde de l'escalade sur glace : une rencontre internationale, des ateliers, un salon de professionnels, une coupe d'Europe, des festivités, festival off de films de Montagne et d’Aventure ! Programme >",
+   "price_from": 50.0,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "rdv-altitude-jazz-warm-up-celia-tiab-le-rock-noir-la-salle-les-alpes-2027-01-21",
@@ -832,6 +1636,36 @@
    "source": "Site officiel du lieu"
   },
   {
+   "id": "rdv-pump-track-battle-open-ski-et-snow-au-monetier-parking-des-grands-bains-2027-01-24",
+   "title": "Pump Track Battle : open ski et snow au Monêtier",
+   "category": "sport",
+   "venue": "Parking des Grands Bains",
+   "city": "Le Monêtier-les-Bains",
+   "lat": 44.9735,
+   "lon": 6.50583,
+   "start": "2027-01-24T11:30:00",
+   "end": "2027-01-24T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/pump-track-battle",
+   "page_url": "https://www.serre-chevalier.com/fr/sortir-se-divertir/animations/pump-track-battle",
+   "summary": "Duels de pump track sur deux parcours parallèles : contest snowboard le samedi, open ski et snow le dimanche",
+   "price_from": 5.0,
+   "free": false,
+   "price_note": "Participation 5 €, places limitées",
+   "hours": "À 11 h 30 (horaires précis à venir)",
+   "address": "Route des Bains, 05220 Le Monêtier-les-Bains",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "pump track",
+    "snowboard",
+    "entre potes"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-altitude-jazz-club-1-jet-whistle-theatre-du-brianconnais-briancon-2027-01-25",
    "title": "Altitude Jazz club #1 : Jet Whistle",
    "category": "concert",
@@ -1018,6 +1852,28 @@
    ],
    "source": "Site officiel du lieu",
    "image_lieu": true
+  },
+  {
+   "id": "dt-4c2412d6-e051-3320-acf3-4daa0520272a",
+   "title": "Snowkite Masters",
+   "category": "sport",
+   "venue": "Col du Lautaret",
+   "city": "Le Monêtier-les-Bains",
+   "lat": 45.03458,
+   "lon": 6.406292,
+   "start": "2027-01-28T09:00:00",
+   "end": "2027-01-31T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Championnat de France de snowkite freestyle & une free race au Col du Lautaret. Soyez prêts à lever les yeux au ciel !",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "rdv-snowkite-masters-au-col-du-lautaret-col-du-lautaret-le-monetier-les-bains-2027-01-28",
@@ -1320,6 +2176,28 @@
     "glisse"
    ],
    "source": "Site officiel du lieu"
+  },
+  {
+   "id": "dt-9cf14bf3-c0c7-3f3b-a2aa-23b4e3435107",
+   "title": "Course régionale de ski",
+   "category": "sport",
+   "venue": "Centre Montagne",
+   "city": "Villar-Saint-Pancrace",
+   "lat": 44.87,
+   "lon": 6.6279,
+   "start": "2027-01-31T10:00:00",
+   "end": "2027-01-31T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Le domaine nordique de Villard-Saint-Pancrace accueille une course régionale de ski de fond !",
+   "price_from": null,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "rdv-demo-ski-show-et-feu-dartifice-a-la-salle-les-alpes-piste-mickey-la-salle-les-alpes-2027-02-11",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T09:47:57",
+ "generated": "2026-12-23T12:56:49",
  "events": [
   {
    "id": "dt-759bb720-057b-38d4-ae98-9d9fd102efd2",
@@ -151,6 +151,28 @@
    "price_from": null,
    "free": true,
    "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "dt-f9d6a228-7910-3acb-8d62-203bdc1f982d",
+   "title": "Chasse aux trésors de Noël : à la découverte de l'Eclat de Mulhouse",
+   "category": "sport",
+   "venue": "Mulhouse",
+   "city": "Mulhouse",
+   "lat": 47.746810798272,
+   "lon": 7.33874681600798,
+   "start": "2026-11-25T10:00:00",
+   "end": "2027-01-06T23:00:00",
+   "image": "https://opendata.tourisme-alsace.info/photos/mulhouse/photos/234009000_1_800x600.jpg",
+   "image_credit": "© Bénédicte Wirth",
+   "url": null,
+   "page_url": null,
+   "summary": "Partez à la découverte de Mulhouse et collectez les indices disséminés à travers les rues et les ruelles de la capitale des étoffes alsaciennes ! Une dizaine d'énigmes vous guidera jusqu'au trésor... Affûtez vos yeux et soyez attentifs aux détails ! La feuille de jeu est disponible à l'Office de Tourisme. Une récompense est à la clé pour ceux et celles qui auront trouvé le nom du trésor !",
+   "price_from": null,
+   "free": true,
+   "hours": "5 dates : mer. 25 nov., jeu. 24, lun. 28, jeu. 31 déc. et sam. 2 janv.",
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
@@ -349,28 +371,6 @@
    "price_from": null,
    "free": null,
    "hours": "2 dates : sam. 19 déc. et ven. 1 janv.",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-f9d6a228-7910-3acb-8d62-203bdc1f982d",
-   "title": "Chasse aux trésors de Noël : à la découverte de l'Eclat de Mulhouse",
-   "category": "sport",
-   "venue": "Mulhouse",
-   "city": "Mulhouse",
-   "lat": 47.746810798272,
-   "lon": 7.33874681600798,
-   "start": "2026-12-20T10:00:00",
-   "end": "2027-01-06T23:00:00",
-   "image": "https://opendata.tourisme-alsace.info/photos/mulhouse/photos/234009000_1_800x600.jpg",
-   "image_credit": "© Bénédicte Wirth",
-   "url": null,
-   "page_url": null,
-   "summary": "Partez à la découverte de Mulhouse et collectez les indices disséminés à travers les rues et les ruelles de la capitale des étoffes alsaciennes ! Une dizaine d'énigmes vous guidera jusqu'au trésor... Affûtez vos yeux et soyez attentifs aux détails ! La feuille de jeu est disponible à l'Office de Tourisme. Une récompense est à la clé pour ceux et celles qui auront trouvé le nom du trésor !",
-   "price_from": null,
-   "free": true,
-   "hours": "5 dates : dim. 20, jeu. 24, lun. 28, jeu. 31 déc. et sam. 2 janv.",
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
@@ -1456,6 +1456,35 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-concert-candlelight-a-la-cite-du-train-mulhouse-2027-01-15",
+   "title": "Concert Candlelight à la Cité du Train",
+   "category": "concert",
+   "venue": "Cité du Train",
+   "city": "Mulhouse",
+   "lat": 47.749805,
+   "lon": 7.293975,
+   "start": "2027-01-15T19:30:00",
+   "end": "2027-01-15T20:30:00",
+   "image": "https://static.wixstatic.com/media/afe22b_ec0aa84b189a4cfa90359d0baf7334d8%7Emv2_d_5468_3645_s_4_2.jpg/v1/fit/w_2500,h_1330,al_c/afe22b_ec0aa84b189a4cfa90359d0baf7334d8%7Emv2_d_5468_3645_s_4_2.jpg",
+   "image_credit": "Photo : Cité du train",
+   "url": "https://www.tourisme-mulhouse.com/a-faire-sur-place/agenda-et-grand-evenements/tout-lagenda/concert-candlelight-a-la-cite-du-train-mulhouse-fr-5930497/",
+   "page_url": "https://www.tourisme-mulhouse.com/a-faire-sur-place/agenda-et-grand-evenements/tout-lagenda/concert-candlelight-a-la-cite-du-train-mulhouse-fr-5930497/",
+   "summary": "Concert à la bougie au milieu des locomotives",
+   "price_from": 19.0,
+   "free": false,
+   "price_note": "De 19 à 49 €",
+   "hours": "19 h 30 à 20 h 30",
+   "address": "2 rue Alfred de Glehn, 68200 Mulhouse",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "bougies"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7ayqF",
    "title": "Gauvain Sers",
    "category": "concert",
@@ -2076,6 +2105,63 @@
    "image_lieu": true
   },
   {
+   "id": "rdv-masterclass-dantoine-bashung-last-train-au-nouma-mulhouse-2027-01-30",
+   "title": "Masterclass d’Antoine Bashung (Last Train) au Nouma",
+   "category": "culture",
+   "venue": "Noumatrouff",
+   "city": "Mulhouse",
+   "lat": 47.761333,
+   "lon": 7.333291,
+   "start": "2027-01-30T14:00:00",
+   "end": "2027-01-30T17:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.noumatrouff.fr/",
+   "page_url": "https://www.noumatrouff.fr/",
+   "summary": "Masterclass avec le batteur de Last Train. Heure de fin estimée",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": "14 h",
+   "address": "Noumatrouff, rue Alain Bashung, 68100 Mulhouse",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "batterie"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-concert-candlelight-a-la-cite-du-train-mulhouse-2027-01-30",
+   "title": "Concert Candlelight à la Cité du Train",
+   "category": "concert",
+   "venue": "Cité du Train",
+   "city": "Mulhouse",
+   "lat": 47.749805,
+   "lon": 7.293975,
+   "start": "2027-01-30T19:30:00",
+   "end": "2027-01-30T20:30:00",
+   "image": "https://static.wixstatic.com/media/afe22b_ec0aa84b189a4cfa90359d0baf7334d8%7Emv2_d_5468_3645_s_4_2.jpg/v1/fit/w_2500,h_1330,al_c/afe22b_ec0aa84b189a4cfa90359d0baf7334d8%7Emv2_d_5468_3645_s_4_2.jpg",
+   "image_credit": "Photo : Cité du train",
+   "url": "https://www.tourisme-mulhouse.com/a-faire-sur-place/agenda-et-grand-evenements/tout-lagenda/concert-candlelight-a-la-cite-du-train-mulhouse-fr-5930497/",
+   "page_url": "https://www.tourisme-mulhouse.com/a-faire-sur-place/agenda-et-grand-evenements/tout-lagenda/concert-candlelight-a-la-cite-du-train-mulhouse-fr-5930497/",
+   "summary": "Concert à la bougie au milieu des locomotives",
+   "price_from": 19.0,
+   "free": false,
+   "price_note": "De 19 à 49 €",
+   "hours": "19 h 30 à 20 h 30",
+   "address": "2 rue Alfred de Glehn, 68200 Mulhouse",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "bougies"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
    "id": "dt-905e63b2-e8c1-3178-a66a-90d6e32d4b35",
    "title": "Théâtre en alsacien \"A DODDLIGA NOHRECHT",
    "category": "theatre",
@@ -2118,6 +2204,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-secrets-de-beatmaker-festival-momix-au-nouma-mulhouse-2027-02-03",
+   "title": "Secrets de beatmaker (festival Momix) au Nouma",
+   "category": "culture",
+   "venue": "Noumatrouff",
+   "city": "Mulhouse",
+   "lat": 47.761333,
+   "lon": 7.333291,
+   "start": "2027-02-03T16:30:00",
+   "end": "2027-02-03T19:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.noumatrouff.fr/",
+   "page_url": "https://www.noumatrouff.fr/",
+   "summary": "Spectacle autour du beatmaking dans le cadre du festival Momix. Heure de fin estimée",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": "16 h 30",
+   "address": "Noumatrouff, rue Alain Bashung, 68100 Mulhouse",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "beatmaking"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-93403222",
@@ -2297,6 +2411,64 @@
    "time_known": true
   },
   {
+   "id": "rdv-festivitas-salon-des-voyages-saveurs-et-vins-mulhouse-2027-02-06",
+   "title": "Festivitas : salon des voyages, saveurs et vins",
+   "category": "fair",
+   "venue": "Parc des Expositions",
+   "city": "Mulhouse",
+   "lat": 47.764466,
+   "lon": 7.335488,
+   "start": "2027-02-06T10:00:00",
+   "end": "2027-02-06T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.tourisme-mulhouse.com/a-faire-sur-place/agenda-et-grand-evenements/tout-lagenda/festivitas-salon-des-voyages-des-saveurs-et-des-vins-mulhouse-fr-3839531/",
+   "page_url": "https://www.tourisme-mulhouse.com/a-faire-sur-place/agenda-et-grand-evenements/tout-lagenda/festivitas-salon-des-voyages-des-saveurs-et-des-vins-mulhouse-fr-3839531/",
+   "summary": "Salon au Parc Expo : voyages, gastronomie et vins",
+   "price_from": 6.0,
+   "free": false,
+   "price_note": "6 €, gratuit pour les moins de 16 ans",
+   "hours": "10 h à 20 h",
+   "address": "120 rue Lefebvre, 68100 Mulhouse",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "salon"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-xpression-dub-4-au-noumatrouff-mulhouse-2027-02-06",
+   "title": "Xpression Dub #4 au Noumatrouff",
+   "category": "party",
+   "venue": "Noumatrouff",
+   "city": "Mulhouse",
+   "lat": 47.761333,
+   "lon": 7.333291,
+   "start": "2027-02-06T20:00:00",
+   "end": "2027-02-06T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.noumatrouff.fr/",
+   "page_url": "https://www.noumatrouff.fr/",
+   "summary": "Nuit dub : Brain Damage x Sir Jean, Alpha Steppa, Bass Trooperz, Full Dub... Portes à 20 h. Heure de fin estimée",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": "20 h",
+   "address": "Noumatrouff, rue Alain Bashung, 68100 Mulhouse",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "dub",
+    "électro",
+    "soirée"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-6a382e83-08a3-364c-b35f-914f06e62e9f",
    "title": "Spectacle cabaret : « Danse-moi une histoire »",
    "category": "theatre",
@@ -2317,6 +2489,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-festivitas-salon-des-voyages-saveurs-et-vins-mulhouse-2027-02-07",
+   "title": "Festivitas : salon des voyages, saveurs et vins",
+   "category": "fair",
+   "venue": "Parc des Expositions",
+   "city": "Mulhouse",
+   "lat": 47.764466,
+   "lon": 7.335488,
+   "start": "2027-02-07T10:00:00",
+   "end": "2027-02-07T17:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.tourisme-mulhouse.com/a-faire-sur-place/agenda-et-grand-evenements/tout-lagenda/festivitas-salon-des-voyages-des-saveurs-et-des-vins-mulhouse-fr-3839531/",
+   "page_url": "https://www.tourisme-mulhouse.com/a-faire-sur-place/agenda-et-grand-evenements/tout-lagenda/festivitas-salon-des-voyages-des-saveurs-et-des-vins-mulhouse-fr-3839531/",
+   "summary": "Salon au Parc Expo : voyages, gastronomie et vins",
+   "price_from": 6.0,
+   "free": false,
+   "price_note": "6 €, gratuit pour les moins de 16 ans",
+   "hours": "10 h à 17 h 30",
+   "address": "120 rue Lefebvre, 68100 Mulhouse",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "salon"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7GF8f",
@@ -2569,6 +2769,35 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-concert-candlelight-a-la-cite-du-train-mulhouse-2027-02-14",
+   "title": "Concert Candlelight à la Cité du Train",
+   "category": "concert",
+   "venue": "Cité du Train",
+   "city": "Mulhouse",
+   "lat": 47.749805,
+   "lon": 7.293975,
+   "start": "2027-02-14T19:30:00",
+   "end": "2027-02-14T20:30:00",
+   "image": "https://static.wixstatic.com/media/afe22b_ec0aa84b189a4cfa90359d0baf7334d8%7Emv2_d_5468_3645_s_4_2.jpg/v1/fit/w_2500,h_1330,al_c/afe22b_ec0aa84b189a4cfa90359d0baf7334d8%7Emv2_d_5468_3645_s_4_2.jpg",
+   "image_credit": "Photo : Cité du train",
+   "url": "https://www.tourisme-mulhouse.com/a-faire-sur-place/agenda-et-grand-evenements/tout-lagenda/concert-candlelight-a-la-cite-du-train-mulhouse-fr-5930497/",
+   "page_url": "https://www.tourisme-mulhouse.com/a-faire-sur-place/agenda-et-grand-evenements/tout-lagenda/concert-candlelight-a-la-cite-du-train-mulhouse-fr-5930497/",
+   "summary": "Concert à la bougie au milieu des locomotives",
+   "price_from": 19.0,
+   "free": false,
+   "price_note": "De 19 à 49 €",
+   "hours": "19 h 30 à 20 h 30",
+   "address": "2 rue Alfred de Glehn, 68200 Mulhouse",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "bougies"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-32074918",
