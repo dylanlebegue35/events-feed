@@ -51,7 +51,9 @@ jobs:
       # vérifiées (.github/pillow.txt) ; aucun secret dans cette étape.
       - name: Installer Pillow (allègement des images)
         continue-on-error: true
-        run: pip install --quiet --only-binary=:all: --require-hashes -r .github/pillow.txt
+        # « | » obligatoire : « :all: » sur une seule ligne rend tout le fichier illisible pour GitHub (robot arrêté du 22 au 23/12/2026)
+        run: |
+          pip install --quiet --only-binary=:all: --require-hashes -r .github/pillow.txt
       - name: Lire les sources et construire events.json
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
