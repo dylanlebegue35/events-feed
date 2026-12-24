@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:58:33",
+ "generated": "2026-12-24T09:48:50",
  "events": [
   {
    "id": "dt-4d81d00a-0d77-3a55-adc2-9d20a73d704e",
@@ -22,28 +22,6 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "oa-23253536",
-   "title": "Les ateliers du mercredi",
-   "category": "workshop",
-   "venue": "Musée des Beaux-Arts de Draguignan",
-   "city": "draguignan",
-   "lat": 43.424583,
-   "lon": 6.75637,
-   "start": "2026-12-23T14:00:00",
-   "end": "2027-03-31T16:00:00",
-   "image": "https://img.openagenda.com/main/c5873fd7a64b424fb1ea8c057bbbbfc1.full.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/var-tourisme/events/les-ateliers-du-mercredi-9826420",
-   "page_url": "https://openagenda.com/var-tourisme/events/les-ateliers-du-mercredi-9826420",
-   "summary": "Les ateliers proposent de diversifier les approches plastiques des roches rouges et des collections du musée. Chaque mercredi - Durée : 2h Tarif : 3€/enfant - 6€/adultes",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Musée des Beaux-Arts de Draguignan)"
   },
   {
    "id": "oa-44809530",
@@ -89,6 +67,28 @@
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)",
    "image_lieu": true
+  },
+  {
+   "id": "oa-23253536",
+   "title": "Les ateliers du mercredi",
+   "category": "workshop",
+   "venue": "Musée des Beaux-Arts de Draguignan",
+   "city": "draguignan",
+   "lat": 43.424583,
+   "lon": 6.75637,
+   "start": "2026-12-30T14:00:00",
+   "end": "2027-03-31T16:00:00",
+   "image": "https://img.openagenda.com/main/c5873fd7a64b424fb1ea8c057bbbbfc1.full.image.jpg",
+   "image_credit": null,
+   "url": "https://openagenda.com/var-tourisme/events/les-ateliers-du-mercredi-9826420",
+   "page_url": "https://openagenda.com/var-tourisme/events/les-ateliers-du-mercredi-9826420",
+   "summary": "Les ateliers proposent de diversifier les approches plastiques des roches rouges et des collections du musée. Chaque mercredi - Durée : 2h Tarif : 3€/enfant - 6€/adultes",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Musée des Beaux-Arts de Draguignan)"
   },
   {
    "id": "oa-93497880",
@@ -419,7 +419,7 @@
    "image_credit": null,
    "url": "https://www.ticketmaster.fr/fr/manifestation/c-est-pas-facile-d-etre-heureux-billet/idmanif/672994/idseance/4425307",
    "page_url": null,
-   "summary": "C EST PAS FACILE D ETRE HEUREUX à Sainte-Maxime, ESPACE ROBERT MANUEL",
+   "summary": "C EST PAS FACILE D ETRE HEUREUX à Fréjus, ESPACE ROBERT MANUEL",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -600,7 +600,7 @@
    "image_credit": null,
    "url": "https://www.ticketmaster.fr/fr/manifestation/l-education-de-rita-billet/idmanif/673047/idseance/4425557",
    "page_url": null,
-   "summary": "L EDUCATION DE RITA à Sainte-Maxime, ESPACE ROBERT MANUEL",
+   "summary": "L EDUCATION DE RITA à Fréjus, ESPACE ROBERT MANUEL",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -641,8 +641,8 @@
    "lon": 6.585628,
    "start": "2027-02-07T09:00:00",
    "end": "2027-02-07T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJJw4VsBvGzhIRzZtmjcdr2HM/photos/Af18TIp_rU7OXEydD4oy9GqdwsNLzwkP7xh5iB5e8MYGeGVrHpLPggiPYSEjssMpgLCHQJz6MgF86czXRPoaTy5fQovPKi9VQQmnMfWqNs0V7E-tFrcevnv9glyHdh4x5cTDoMP7qPPMJZNNlq2xLZyCVz0FJds7CjpQqv7nVjhLmA5YHcojSDYAD08Aecu14h4JXsWpAza3Jpo3fOZkyB90eSSw-5yBy1SD78q8TL1kobsk2NzaaY5pkNo-Nqwi3_Uzcu6dE1nx87zvYra61dNDtT3HiYdbO2MOQhd6qzZQCgzIJDTk08UtSSMx8DaQln300pOYESNpyArNt9uwiq9X85tzNtsOsGLhTwV5L-NG7M7CX-LRVAUpD20SsIr5nXIpUwhftOBcB57LladI6z7ZPfocHg",
+   "image_credit": "Photo : Table d'orientation de l'office de tourisme · Office de tourisme de Gassin · Google Maps",
    "url": null,
    "page_url": null,
    "summary": "Participez à La Gassinoise, un événement sportif proposant une course et une marche nordique sur un parcours de 10,5 km. Une belle occasion de se dépasser et de profiter d’un rendez-vous sportif dans le cadre du village de Gassin",
@@ -651,7 +651,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-84230025",
