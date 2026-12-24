@@ -1,14 +1,12 @@
 {
-  "genere": "2026-12-24T03:13:13",
+  "genere": "2026-12-24T12:14:52",
   "sources": [
     {
       "source": "Reflektor (Liège)",
-      "ok": true,
-      "page_caracteres": 13548,
-      "ia_a_trouve": 36,
-      "gardes": 35,
-      "ecartes": 1,
-      "extrait_reponse_ia": ""
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : réponse de l'IA coupée : 14 événements au lieu de 36",
+      "gardes": 14,
+      "ecartes": 1
     },
     {
       "source": "Les Ardentes (Liège)",
@@ -40,7 +38,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 52556,
+      "page_caracteres": 52542,
       "ia_a_trouve": 27,
       "gardes": 27,
       "ecartes": 0,
@@ -51,7 +49,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 43280,
+      "page_caracteres": 43270,
       "ia_a_trouve": 127,
       "gardes": 127,
       "ecartes": 0,
@@ -85,7 +83,7 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13039,
+      "page_caracteres": 12985,
       "ia_a_trouve": 2,
       "gardes": 2,
       "ecartes": 0,
@@ -105,10 +103,12 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10717,
+      "page_caracteres": 10937,
       "ia_a_trouve": 9,
       "gardes": 7,
       "ecartes": 2,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -118,8 +118,6 @@
       "ia_a_trouve": 15,
       "gardes": 15,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -219,18 +217,20 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Café Cabron (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-21",
-      "ia_a_trouve": 35,
-      "gardes": 16,
-      "ecartes": 19
+      "lu_aujourd_hui": true,
+      "page_caracteres": 35878,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 62,
+      "gardes": 30,
+      "ecartes": 32
     },
     {
       "source": "Trefpunt (Gand)",
@@ -263,11 +263,7 @@
       "source": "Kinky Star (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 5118,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-24",
       "ia_a_trouve": 11,
       "gardes": 11,
       "ecartes": 0
@@ -276,9 +272,13 @@
       "source": "Amai Comedy Club (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-20",
-      "ia_a_trouve": 6,
-      "gardes": 6,
+      "lu_aujourd_hui": true,
+      "page_caracteres": 7068,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 5,
+      "gardes": 5,
       "ecartes": 0
     },
     {
@@ -303,11 +303,7 @@
       "source": "Magasin 4 (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 8808,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-24",
       "ia_a_trouve": 17,
       "gardes": 10,
       "ecartes": 7
@@ -316,7 +312,8 @@
       "source": "Chez Guillaume (Namur)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-20",
+      "lu_aujourd_hui": true,
+      "page_inchangee": true,
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0
@@ -335,8 +332,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 2,
-      "secondes": 33,
+      "appels_ia_du_jour": 4,
+      "secondes": 66,
       "sans_cle": false
     },
     {
@@ -488,9 +485,10 @@
     },
     {
       "source": "Syndicat d'initiative de Theux",
-      "ok": false,
-      "erreur": "curl 28 pour https://www.sitheux.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-24",
-      "gardes_du_passage_precedent": 8
+      "ok": true,
+      "recus": 50,
+      "gardes": 26,
+      "mal_formes": 0
     },
     {
       "source": "Habay Tourisme",
@@ -706,7 +704,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 126,
+      "pages_lues": 6,
       "pages_lues_par_ia": 25
     },
     {
@@ -722,7 +720,267 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Charleroi, Gand, Bruxelles, Namur, Mons"
+      "erreur": "villes gardées du passage précédent : Bruges, Bruxelles, Namur, Mons, Charleroi, Huy"
+    },
+    {
+      "source": "Google : bars de Liège",
+      "ok": true,
+      "trouves": 82,
+      "gardes": 40
+    },
+    {
+      "source": "Google : bars de Bruxelles",
+      "ok": true,
+      "trouves": 145,
+      "gardes": 60
+    },
+    {
+      "source": "Google : bars de Namur",
+      "ok": true,
+      "trouves": 61,
+      "gardes": 25
+    },
+    {
+      "source": "Google : bars de Mons",
+      "ok": true,
+      "trouves": 51,
+      "gardes": 25
+    },
+    {
+      "source": "Google : bars de Louvain-la-Neuve",
+      "ok": true,
+      "trouves": 44,
+      "gardes": 16
+    },
+    {
+      "source": "Google : bars de Gand",
+      "ok": true,
+      "trouves": 114,
+      "gardes": 50
+    },
+    {
+      "source": "Google : bars de Anvers",
+      "ok": true,
+      "trouves": 139,
+      "gardes": 50
+    },
+    {
+      "source": "Google : bars de Louvain",
+      "ok": true,
+      "trouves": 61,
+      "gardes": 36
+    },
+    {
+      "source": "Google : bars de Bruges",
+      "ok": true,
+      "trouves": 80,
+      "gardes": 25
+    },
+    {
+      "source": "Google : bars de Charleroi",
+      "ok": true,
+      "trouves": 55,
+      "gardes": 18
+    },
+    {
+      "source": "Google : restaurants de Liège",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 40
+    },
+    {
+      "source": "Google : restaurants de Bruxelles",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 51
+    },
+    {
+      "source": "Google : restaurants de Namur",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 30
+    },
+    {
+      "source": "Google : restaurants de Mons",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 25
+    },
+    {
+      "source": "Google : restaurants de Louvain-la-Neuve",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 15
+    },
+    {
+      "source": "Google : restaurants de Gand",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 40
+    },
+    {
+      "source": "Google : restaurants de Anvers",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 40
+    },
+    {
+      "source": "Google : restaurants de Bruges",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 30
+    },
+    {
+      "source": "Google : restaurants de Charleroi",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 20
+    },
+    {
+      "source": "Google : restaurants de Louvain",
+      "ok": true,
+      "trouves": 60,
+      "gardes": 30
+    },
+    {
+      "source": "Google : brunchs de Liège",
+      "ok": true,
+      "trouves": 24,
+      "gardes": 21
+    },
+    {
+      "source": "Google : brunchs de Bruxelles",
+      "ok": true,
+      "trouves": 30,
+      "gardes": 19
+    },
+    {
+      "source": "Google : brunchs de Gand",
+      "ok": true,
+      "trouves": 32,
+      "gardes": 25
+    },
+    {
+      "source": "Google : brunchs de Anvers",
+      "ok": true,
+      "trouves": 32,
+      "gardes": 24
+    },
+    {
+      "source": "Google : brunchs de Namur",
+      "ok": true,
+      "trouves": 14,
+      "gardes": 8
+    },
+    {
+      "source": "Google : brunchs de Mons",
+      "ok": true,
+      "trouves": 7,
+      "gardes": 4
+    },
+    {
+      "source": "Google : brunchs de Louvain-la-Neuve",
+      "ok": true,
+      "trouves": 5,
+      "gardes": 3
+    },
+    {
+      "source": "Google : brunchs de Louvain",
+      "ok": true,
+      "trouves": 19,
+      "gardes": 15
+    },
+    {
+      "source": "Google : brunchs de Bruges",
+      "ok": true,
+      "trouves": 31,
+      "gardes": 15
+    },
+    {
+      "source": "Google : brunchs de Charleroi",
+      "ok": true,
+      "trouves": 9,
+      "gardes": 4
+    },
+    {
+      "source": "Google : brunchs de Hasselt",
+      "ok": true,
+      "trouves": 18,
+      "gardes": 12
+    },
+    {
+      "source": "Google : brunchs de Courtrai",
+      "ok": true,
+      "trouves": 15,
+      "gardes": 10
+    },
+    {
+      "source": "Google : brunchs de Malines",
+      "ok": true,
+      "trouves": 15,
+      "gardes": 10
+    },
+    {
+      "source": "Google : brunchs de Ostende",
+      "ok": true,
+      "trouves": 10,
+      "gardes": 8
+    },
+    {
+      "source": "Google : brunchs de Tournai",
+      "ok": true,
+      "trouves": 4,
+      "gardes": 2
+    },
+    {
+      "source": "Google : brunchs de Verviers",
+      "ok": true,
+      "trouves": 3,
+      "gardes": 1
+    },
+    {
+      "source": "Google : brunchs de Wavre",
+      "ok": true,
+      "trouves": 2,
+      "gardes": 1
+    },
+    {
+      "source": "Google : brunchs de Waterloo",
+      "ok": true,
+      "trouves": 9,
+      "gardes": 6
+    },
+    {
+      "source": "Google : brunchs de Genk",
+      "ok": true,
+      "trouves": 11,
+      "gardes": 6
+    },
+    {
+      "source": "Google : brunchs de Alost",
+      "ok": true,
+      "trouves": 7,
+      "gardes": 4
+    },
+    {
+      "source": "Google : brunchs de Saint-Nicolas",
+      "ok": true,
+      "trouves": 8,
+      "gardes": 5
+    },
+    {
+      "source": "Google : brunchs de Arlon",
+      "ok": true,
+      "trouves": 1,
+      "gardes": 1
+    },
+    {
+      "source": "Google : restos et bars des communes",
+      "ok": true,
+      "erreur": null,
+      "communes_lues": 145,
+      "communes_connues": 556,
+      "lieux": 6344
     },
     {
       "source": "Google : photos des lieux (gratuit)",
@@ -743,8 +1001,8 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 4300,
-      "notes_publiees": 9407,
-      "retires": 586,
+      "notes_publiees": 10187,
+      "retires": 581,
       "exemples_retires": [
         "Ans palace (Liège) : 3.8",
         "Barev (Liège) : 3.6",
@@ -762,35 +1020,40 @@
         "Le Wembley (Liège) : 3.9",
         "Royal Daring Club de Cointe (Liège) : 3.9"
       ],
-      "a_lire": 1914
+      "a_lire": 1376
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 914,
+      "publies": 933,
       "en_attente_de_note": 2851
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 0,
-      "cartes": 2478,
-      "reservations": 255
+      "sites_lus": 150,
+      "cartes": 2548,
+      "reservations": 254
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 43
+      "fusionnes": 49
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 13830,
-      "nouvelles": 0,
-      "changent_de_lieu": 0,
-      "exemples_changent_de_lieu": [],
+      "gardees": 13719,
+      "nouvelles": 877,
+      "changent_de_lieu": 4,
+      "exemples_changent_de_lieu": [
+        "asian-bowl-louvain",
+        "cobra-house-anvers",
+        "le-chti-rol-leuze-en-hainaut",
+        "mero-anvers"
+      ],
       "reservees_aux_hebergements": 3108
     },
     {
@@ -804,23 +1067,29 @@
       "erreur": null
     },
     {
+      "source": "Lieux allégés",
+      "ok": true,
+      "retires": 529,
+      "raison": "places.json gardé sous 7500 Ko : restos et bars les moins sûrs retirés"
+    },
+    {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 10395,
-      "fichiers_ecrits": 201,
+      "references": 10672,
+      "fichiers_ecrits": 255,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2949,
-      "total": 3915,
-      "copiees_dans_posters": 10,
+      "avec_photo": 2948,
+      "total": 3925,
+      "copiees_dans_posters": 5,
       "grandes_versions": 53,
-      "photos_du_lieu": 134,
-      "copies_effacees": 23,
-      "pages_relues": 72,
-      "secondes": 63
+      "photos_du_lieu": 135,
+      "copies_effacees": 0,
+      "pages_relues": 1,
+      "secondes": 10
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -831,27 +1100,26 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1350,
-      "proposables_avec_photo": 985,
+      "proposables": 1351,
+      "proposables_avec_photo": 986,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 2042691
     }
   ],
-  "avec_image": 2949,
-  "total": 3915,
+  "avec_image": 2948,
+  "total": 3925,
   "photos": {
-    "sans_photo": 966,
+    "sans_photo": 977,
     "raisons": {
       "trop petite (334×272)": 1,
-      "aucune image": 863,
+      "aucune image": 874,
       "adresse Facebook qui expire": 7,
       "image trop lourde": 5,
       "trop petite (172×80)": 3,
       "jamais vérifiable": 50,
       "trop petite (300×147)": 7,
       "trop petite (358×200)": 5,
-      "trop petite (200×200)": 1,
       "trop petite (447×447)": 1,
       "trop petite (334×334)": 1,
       "trop petite (320×213)": 2,
@@ -865,6 +1133,7 @@
       "trop petite (428×428)": 1,
       "pas une image JPEG, PNG ou WebP": 3,
       "trop petite (421×421)": 1,
+      "trop petite (455×230)": 1,
       "trop petite (494×494)": 1,
       "adresse cassée (400)": 1,
       "trop petite (400×399)": 1,
@@ -2474,28 +2743,28 @@
     ]
   },
   "fiches": {
-    "total": 3915,
-    "photo": 2949,
-    "debut": 3391,
-    "fin": 1444,
-    "prix": 1233,
-    "reservation": 2436,
-    "adresse": 3775
+    "total": 3925,
+    "photo": 2948,
+    "debut": 3421,
+    "fin": 1459,
+    "prix": 1257,
+    "reservation": 2446,
+    "adresse": 3791
   },
-  "minutes": 18.6,
+  "minutes": 21.6,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 144,
-    "Agendas WordPress": 140,
+    "Pages web (IA)": 234,
+    "Agendas WordPress": 109,
     "Dépôt": 0,
     "Propositions de l'app": 2,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
+    "Ticketmaster": 23,
     "Doublons": 1,
-    "Pages des billetteries": 355,
-    "Lieux": 376,
-    "Photos des événements": 63,
+    "Pages des billetteries": 126,
+    "Lieux": 782,
+    "Photos des événements": 10,
     "Photos des hôtels": 0
   }
 }
