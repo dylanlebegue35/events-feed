@@ -1,12 +1,14 @@
 {
-  "genere": "2026-12-25T03:04:31",
+  "genere": "2026-12-25T12:01:30",
   "sources": [
     {
       "source": "Reflektor (Liège)",
-      "ok": false,
-      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://www.reflektor.be",
-      "gardes": 15,
-      "ecartes": 0
+      "ok": true,
+      "page_caracteres": 13407,
+      "ia_a_trouve": 35,
+      "gardes": 35,
+      "ecartes": 0,
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Les Ardentes (Liège)",
@@ -38,9 +40,9 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 46230,
-      "ia_a_trouve": 28,
-      "gardes": 28,
+      "page_caracteres": 46216,
+      "ia_a_trouve": 27,
+      "gardes": 27,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -49,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 43277,
+      "page_caracteres": 43269,
       "ia_a_trouve": 127,
       "gardes": 127,
       "ecartes": 0,
@@ -83,10 +85,10 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 12591,
-      "ia_a_trouve": 1,
+      "page_caracteres": 12589,
+      "ia_a_trouve": 4,
       "gardes": 1,
-      "ecartes": 0,
+      "ecartes": 3,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -103,10 +105,12 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10203,
+      "page_caracteres": 10403,
       "ia_a_trouve": 9,
       "gardes": 7,
       "ecartes": 2,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -116,8 +120,6 @@
       "ia_a_trouve": 15,
       "gardes": 15,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -217,17 +219,15 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Café Cabron (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 35924,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-25",
       "ia_a_trouve": 62,
       "gardes": 31,
       "ecartes": 31
@@ -236,7 +236,11 @@
       "source": "Trefpunt (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-21",
+      "lu_aujourd_hui": true,
+      "page_caracteres": 39499,
+      "morceaux": 1,
+      "reponses_coupees": 1,
+      "extrait_reponse_ia": "",
       "ia_a_trouve": 36,
       "gardes": 14,
       "ecartes": 22
@@ -327,8 +331,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 1,
-      "secondes": 53,
+      "appels_ia_du_jour": 2,
+      "secondes": 58,
       "sans_cle": false
     },
     {
@@ -375,9 +379,10 @@
     },
     {
       "source": "Centre culturel de Nivelles",
-      "ok": false,
-      "erreur": "curl 28 pour https://ccnivelles.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-25",
-      "gardes_du_passage_precedent": 24
+      "ok": true,
+      "recus": 50,
+      "gardes": 49,
+      "mal_formes": 0
     },
     {
       "source": "Centre culturel de Rochefort",
@@ -444,10 +449,9 @@
     },
     {
       "source": "Levels Comedy Club (Gand)",
-      "ok": true,
-      "recus": 8,
-      "gardes": 8,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://levelscomedyclub.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-25",
+      "gardes_du_passage_precedent": 8
     },
     {
       "source": "Office du tourisme d'Ath",
@@ -542,10 +546,9 @@
     },
     {
       "source": "Centre culturel Haute Sambre (Thuin)",
-      "ok": true,
-      "recus": 21,
-      "gardes": 19,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://www.centreculturelhautesambre.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-25",
+      "gardes_du_passage_precedent": 11
     },
     {
       "source": "Centre culturel de Beloeil",
@@ -556,10 +559,9 @@
     },
     {
       "source": "Centre culturel de Floreffe",
-      "ok": true,
-      "recus": 0,
-      "gardes": 0,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://centreculturelfloreffe.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-25",
+      "gardes_du_passage_precedent": 0
     },
     {
       "source": "La Ferme Rose (Uccle)",
@@ -591,10 +593,9 @@
     },
     {
       "source": "Le Harby (Quevaucamps)",
-      "ok": true,
-      "recus": 2,
-      "gardes": 1,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://pasdlayau.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-25",
+      "gardes_du_passage_precedent": 1
     },
     {
       "source": "Filmhuis Klappei (Anvers)",
@@ -647,10 +648,9 @@
     },
     {
       "source": "Commune de Houyet",
-      "ok": true,
-      "recus": 50,
-      "gardes": 15,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://houyet.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-25",
+      "gardes_du_passage_precedent": 10
     },
     {
       "source": "Flordi",
@@ -681,7 +681,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 52
+      "fusionnes": 55
     },
     {
       "source": "Fiches Facebook",
@@ -698,7 +698,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 55,
+      "pages_lues": 2,
       "pages_lues_par_ia": 25
     },
     {
@@ -714,19 +714,19 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Namur, Verviers"
+      "erreur": "villes gardées du passage précédent : Anvers, Bruges, Huy"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": false,
       "erreur": "HTTP 403",
       "a_relire": 0,
-      "jamais_cherches": 3,
+      "jamais_cherches": 5,
       "a_rechercher": 0,
       "cherches": 0,
       "trouvees": 0,
-      "appels_gratuits": 3,
-      "restent": 3
+      "appels_gratuits": 5,
+      "restent": 5
     },
     {
       "source": "Google : notes des restos et bars",
@@ -735,8 +735,8 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 4300,
-      "notes_publiees": 10100,
-      "retires": 691,
+      "notes_publiees": 10099,
+      "retires": 641,
       "exemples_retires": [
         "Taverne pause café (Liège) : 3.8",
         "Taverne-Grill Le Flot (Liège) : 3.9",
@@ -754,37 +754,35 @@
         "Mendy's (Liège) : 3.8",
         "Tian Tian (Liège) : 3.9"
       ],
-      "a_lire": 1411
+      "a_lire": 1413
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 1003,
-      "en_attente_de_note": 2839
+      "publies": 982,
+      "en_attente_de_note": 2840
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 131,
-      "cartes": 2702,
-      "reservations": 267
+      "sites_lus": 1,
+      "cartes": 2701,
+      "reservations": 266
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 53
+      "fusionnes": 51
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14587,
-      "nouvelles": 18,
-      "changent_de_lieu": 1,
-      "exemples_changent_de_lieu": [
-        "moment-liege"
-      ],
+      "gardees": 14605,
+      "nouvelles": 2,
+      "changent_de_lieu": 0,
+      "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
     },
     {
@@ -801,20 +799,20 @@
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
       "references": 11163,
-      "fichiers_ecrits": 255,
+      "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2914,
-      "total": 3880,
-      "copiees_dans_posters": 8,
+      "avec_photo": 2942,
+      "total": 3908,
+      "copiees_dans_posters": 1,
       "grandes_versions": 54,
       "photos_du_lieu": 137,
-      "copies_effacees": 37,
-      "pages_relues": 10,
-      "secondes": 17
+      "copies_effacees": 0,
+      "pages_relues": 0,
+      "secondes": 7
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -825,25 +823,26 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1348,
-      "proposables_avec_photo": 983,
+      "proposables": 1344,
+      "proposables_avec_photo": 980,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 2042691
     }
   ],
-  "avec_image": 2914,
-  "total": 3880,
+  "avec_image": 2942,
+  "total": 3908,
   "photos": {
     "sans_photo": 966,
     "raisons": {
-      "aucune image": 865,
+      "aucune image": 864,
       "adresse Facebook qui expire": 7,
       "image trop lourde": 5,
       "trop petite (172×80)": 3,
       "jamais vérifiable": 50,
       "trop petite (300×147)": 7,
       "trop petite (358×200)": 5,
+      "trop petite (447×447)": 1,
       "trop petite (334×334)": 1,
       "trop petite (320×213)": 2,
       "trop petite (200×250)": 1,
@@ -2466,28 +2465,28 @@
     ]
   },
   "fiches": {
-    "total": 3880,
-    "photo": 2914,
-    "debut": 3404,
-    "fin": 1444,
-    "prix": 1250,
-    "reservation": 2417,
-    "adresse": 3743
+    "total": 3908,
+    "photo": 2942,
+    "debut": 3413,
+    "fin": 1438,
+    "prix": 1281,
+    "reservation": 2449,
+    "adresse": 3774
   },
-  "minutes": 19.5,
+  "minutes": 16.0,
   "durees": {
-    "Spa-Francorchamps": 7,
+    "Spa-Francorchamps": 6,
     "Manuel": 0,
-    "Pages web (IA)": 153,
-    "Agendas WordPress": 120,
+    "Pages web (IA)": 169,
+    "Agendas WordPress": 158,
     "Dépôt": 0,
     "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 31,
+    "Ticketmaster": 27,
     "Doublons": 1,
-    "Pages des billetteries": 249,
-    "Lieux": 585,
-    "Photos des événements": 17,
+    "Pages des billetteries": 124,
+    "Lieux": 460,
+    "Photos des événements": 7,
     "Photos des hôtels": 0
   }
 }
