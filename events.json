@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-25T12:01:30",
+  "generated": "2026-12-25T21:41:13",
   "events": [
     {
-      "id": "web-grand-curtius-li-ge-l-espace-c-sar-franck-2022-01-12",
-      "title": "L'Espace César Franck",
+      "id": "web-grand-curtius-li-ge-espace-c-sar-franck-2022-01-12",
+      "title": "Espace César Franck",
       "category": "expo",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -12,9 +12,9 @@
       "start": "2022-01-12T10:00:00",
       "end": "2027-03-07T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-25b6819a3ceb63183c98.jpg",
-      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/exposition/un-espace-cesar-franck-au-grand-curtius",
-      "url": "https://www.grandcurtius.be/index.php/fr/actualites/exposition/un-espace-cesar-franck-au-grand-curtius",
-      "summary": "Situé dans le parcours permanent du Grand Curtius à Liège, cet espace présente la console d'orgue Cavaillé-Coll de César Franck, le manuscrit des Variations symphoniques et le piano Serrurier-Bovy. Un piano Erard ayant appartenu au compositeur y est exposé depuis 2023.",
+      "page_url": "https://www.grandcurtius.be/fr/actualites/exposition/un-espace-cesar-franck-au-grand-curtius",
+      "url": "https://www.grandcurtius.be/fr/actualites/exposition/un-espace-cesar-franck-au-grand-curtius",
+      "summary": "Dans le parcours du Grand Curtius, on découvre la console de l'orgue Cavaillé-Coll de César Franck, le manuscrit des Variations symphoniques et le piano Serrurier-Bovy. Un piano Erard ayant appartenu au compositeur et des documents anciens complètent l'exposition.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -95,9 +95,9 @@
       "start": "2026-10-16T10:00:00",
       "end": "2027-03-07T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/grand-curtius-paganini-portrait.jpg",
-      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/exposition/quand-paganini-rencontre-ysaye-les-violons-des-diables",
-      "url": "https://www.grandcurtius.be/index.php/fr/actualites/exposition/quand-paganini-rencontre-ysaye-les-violons-des-diables",
-      "summary": "Au Grand Curtius de Liège, l'exposition présente la guitare de Paganini, des manuscrits autographes et quatorze archets historiques. Elle retrace la filiation de Paganini à Ysaÿe au sein de l'École liégeoise du violon.",
+      "page_url": "https://www.grandcurtius.be/fr/actualites/exposition/quand-paganini-rencontre-ysaye-les-violons-des-diables",
+      "url": "https://www.grandcurtius.be/fr/actualites/exposition/quand-paganini-rencontre-ysaye-les-violons-des-diables",
+      "summary": "L'exposition du Grand Curtius à Liège retrace l'héritage de Niccolò Paganini et son influence sur l'École liégeoise du violon. On y voit manuscrits autographes, guitare personnelle de Paganini et quatorze archets historiques des 18e et 19e siècles.",
       "price_from": 1.25,
       "free": false,
       "audience": [],
@@ -105,7 +105,6 @@
         "découverte"
       ],
       "source": "Grand Curtius (Liège)",
-      "time_known": true,
       "image_credit": "Grand Curtius – Ville de Liège"
     },
     {
@@ -1608,28 +1607,6 @@
       "end_known": true
     },
     {
-      "id": "tm-Z698xZG2Z1kASodoo",
-      "title": "Grand Brussels Christmas Circus",
-      "category": "theatre",
-      "venue": "Place Eugène Flagey",
-      "city": "Brussels",
-      "lat": 50.82787,
-      "lon": 4.3721,
-      "start": "2026-12-25T16:00:00",
-      "end": "2027-01-03T15:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-83641a86225c27fa9d39.jpg",
-      "url": "https://www.ticketmaster.be/event/grand-brussels-christmas-circus-tickets/173443451",
-      "summary": "Welcome to the 15th edition of the Grand Brussels Christmas Circus at the Flagey Square in Ixelles, featuring a brand-new show created by Alexandre Bouglione! For this anniversary edition, no effort or expense has been spared to deliver an even more spectacular and unforgettable experience. Join us ",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/grand-brussels-christmas-circus-tickets/173443451",
-      "address": "Place Eugène Flagey, 1050 Brussels",
-      "time_known": true
-    },
-    {
       "id": "wp-plaza-arthouse-cinema-mons-un-peu-avant-minuit-2026-12-25-6ff7c160",
       "title": "Un peu avant minuit",
       "category": "cinema",
@@ -2096,7 +2073,9 @@
       "price_from": 23.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 23.0,
       "time_known": true
@@ -3315,6 +3294,28 @@
       "audience": [],
       "tags": [],
       "source": "manuel",
+      "time_known": true
+    },
+    {
+      "id": "tm-Z698xZG2Z1kuOZ3_k",
+      "title": "Grand Brussels Christmas Circus",
+      "category": "theatre",
+      "venue": "Place Eugène Flagey",
+      "city": "Brussels",
+      "lat": 50.82787,
+      "lon": 4.3721,
+      "start": "2026-12-26T14:30:00",
+      "end": "2027-01-03T15:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-83641a86225c27fa9d39.jpg",
+      "url": "https://www.ticketmaster.be/event/grand-brussels-christmas-circus-tickets/360012646",
+      "summary": "Welcome to the 15th edition of the Grand Brussels Christmas Circus at the Flagey Square in Ixelles, featuring a brand-new show created by Alexandre Bouglione! For this anniversary edition, no effort or expense has been spared to deliver an even more spectacular and unforgettable experience. Join us ",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/grand-brussels-christmas-circus-tickets/360012646",
+      "address": "Place Eugène Flagey, 1050 Brussels",
       "time_known": true
     },
     {
@@ -4629,7 +4630,9 @@
       "price_from": 25.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 25.0,
       "time_known": true
@@ -7263,7 +7266,9 @@
       "price_from": 22.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 22.0,
       "time_known": true
@@ -7846,7 +7851,9 @@
       "price_from": 20.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 22.0,
       "time_known": true
@@ -8516,7 +8523,9 @@
       "price_from": 23.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 23.0,
       "time_known": true
@@ -8951,29 +8960,6 @@
       "price_max": 8.0
     },
     {
-      "id": "wp-flordi-hiphop-met-nieuw-talent-2026-12-30-82e08a46",
-      "title": "Hiphop met nieuw talent!",
-      "category": "culture",
-      "venue": "Flordi",
-      "city": "Gent",
-      "lat": 51.0642696,
-      "lon": 3.7289401,
-      "start": "2026-12-30T19:00:00",
-      "end": "2026-12-30T23:30:00",
-      "image": null,
-      "page_url": "https://flordi.be/event/hiphop-met-nieuw-talent/",
-      "url": "https://flordi.be/event/hiphop-met-nieuw-talent/",
-      "summary": "Vanavond brengen nieuwe talenten brengen hun verhaal on stage Meer info volgt! \\n",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Flordi",
-      "time_known": true,
-      "end_known": true,
-      "address": "Sint-Salvatorstraat 5, 9000 Gent"
-    },
-    {
       "title": "Open mic du mercredi à La Scène",
       "category": "theatre",
       "venue": "La Scène",
@@ -9124,6 +9110,29 @@
       "source": "manuel"
     },
     {
+      "id": "wp-flordi-hiphop-gent-op-de-kaart-2026-12-30-1784c037",
+      "title": "Hiphop: Gent op de kaart",
+      "category": "culture",
+      "venue": "Flordi",
+      "city": "Gent",
+      "lat": 51.0642696,
+      "lon": 3.7289401,
+      "start": "2026-12-30T20:00:00",
+      "end": "2026-12-31T03:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5638de971d53e94a0b02.jpg",
+      "page_url": "https://flordi.be/event/hiphop-gent-op-de-kaart/",
+      "url": "https://flordi.be/event/hiphop-gent-op-de-kaart/",
+      "summary": "Vanavond brengen nieuwe talenten brengen hun verhaal on stage! \\n",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Flordi",
+      "time_known": true,
+      "end_known": true,
+      "address": "Sint-Salvatorstraat 5, 9000 Gent"
+    },
+    {
       "id": "tm-Z698xZG2Z16eZIZZvw",
       "title": "Helmut Lotti Goes Classic",
       "category": "concert",
@@ -9221,7 +9230,9 @@
       "price_from": 22.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 22.0,
       "time_known": true
@@ -11653,7 +11664,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-60c20fd2a4612a689c89.jpg",
       "page_url": "https://flordi.be/event/new-year-party/",
       "url": "https://flordi.be/event/new-year-party/",
-      "summary": "Let’s celebrate the New Year together in Flordi! More info coming soon!! Line up: 23h – 01u: Garreth Mc Mullan 01u – 03u: Sammy 03u – 05u: .. Around Midnight we’ll dance on the street with our Bulgarian neighbours! Listen Sammy: https://on.soundcloud.com/9YrmWCE7JV2HZPcRjj",
+      "summary": "Let’s celebrate the New Year together in Flordi! More info coming soon!! Line up: 23h – 01u: Garreth Mc Mullan: Tropical and soulful music selector: a musical journey through South America, Africa, the Caribbean, the Middle East and beyond. 01u – 03u: Sammy: Eclectic dj/selector drifting between a w",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -12583,7 +12594,9 @@
       "price_from": 25.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 25.0,
       "time_known": true
@@ -13609,7 +13622,9 @@
       "price_from": 25.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 25.0,
       "time_known": true
@@ -14272,8 +14287,8 @@
       "city": "Herve",
       "lat": 50.63916,
       "lon": 5.7931012,
-      "start": "2027-01-03T10:00:00",
-      "end": "2027-01-03T10:00:00",
+      "start": "2027-01-03T10:30:00",
+      "end": "2027-01-03T10:30:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d8662b1a62f4fdd58b23.jpg",
       "page_url": "https://www.paysdeherve.be/agenda/EVT-A1-000E-0C6E&type=9",
       "url": "https://www.paysdeherve.be/agenda/EVT-A1-000E-0C6E&type=9",
@@ -14417,9 +14432,9 @@
       "interested_at": "2026-12-20"
     },
     {
-      "id": "web-grand-curtius-li-ge-cr-amus-e-fabrique-ton-violon-fantastique-2027-01-03",
-      "title": "Créamusée : Fabrique ton violon fantastique",
-      "category": "workshop",
+      "id": "web-grand-curtius-li-ge-creamus-e-fabrique-ton-violon-fantastique-2027-01-03",
+      "title": "Creamusée : fabrique ton violon fantastique",
+      "category": "family",
       "venue": "Grand Curtius",
       "city": "Liège",
       "lat": 50.6471353,
@@ -14427,9 +14442,9 @@
       "start": "2027-01-03T14:00:00",
       "end": "2027-01-03T16:30:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a1353719b0b3b42aacf5.jpg",
-      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
-      "url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
-      "summary": "Les enfants de 6 à 12 ans, accompagnés, fabriquent un violon imaginaire en carton, papier et matériaux de récupération, inspiré de l'exposition « Quand Paganini rencontre Ysaÿe ». Au Grand Curtius de Liège, l'atelier est accessible de 14h00 à 16h30, à votre convenance.",
+      "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
+      "url": "https://www.grandcurtius.be/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
+      "summary": "Les enfants de 6 à 12 ans, accompagnés, fabriquent à partir de carton, papier et matériaux de récupération un violon imaginaire inspiré de l'exposition « Quand Paganini rencontre Ysaÿe ». L'atelier est gratuit, comme les musées de Liège le premier dimanche du mois.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -15085,7 +15100,9 @@
       "price_from": 23.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 23.0,
       "time_known": true
@@ -15203,27 +15220,6 @@
       "interested_at": "2026-12-17"
     },
     {
-      "id": "web-ancienne-belgique-bruxelles-ambtenarenbal-2027-2027-01-04",
-      "title": "Ambtenarenbal 2027",
-      "category": "party",
-      "venue": "Ancienne Belgique",
-      "city": "Bruxelles",
-      "lat": 50.8470454,
-      "lon": 4.3492674,
-      "start": "2027-01-04T10:00:00",
-      "end": "2027-01-04T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3f2bf0b00a4679f48b5f.jpg",
-      "page_url": "https://www.abconcerts.be/fr/agenda/ambtenarenbal-2027/a10Qw00000FDTYJIA5",
-      "url": "https://www.abconcerts.be/fr/agenda/ambtenarenbal-2027/a10Qw00000FDTYJIA5",
-      "summary": "Bal du Nouvel An à l'AB Grande salle.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Bruxelles"
-    },
-    {
       "id": "wp-les-chiroux-li-ge-larmes-2027-01-04-b2e8157b",
       "title": "Larmes",
       "category": "theatre",
@@ -15248,6 +15244,29 @@
       "end_known": true,
       "address": "Place des Carmes, 8, 4000 Liège",
       "price_max": 6.0
+    },
+    {
+      "id": "web-ancienne-belgique-bruxelles-ambtenarenbal-2027-2027-01-04",
+      "title": "Ambtenarenbal 2027",
+      "category": "party",
+      "venue": "Ancienne Belgique",
+      "city": "Bruxelles",
+      "lat": 50.8470454,
+      "lon": 4.3492674,
+      "start": "2027-01-04T13:00:00",
+      "end": "2027-01-04T13:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3f2bf0b00a4679f48b5f.jpg",
+      "page_url": "https://www.abconcerts.be/fr/agenda/ambtenarenbal-2027/a10Qw00000FDTYJIA5",
+      "url": "https://www.abconcerts.be/fr/agenda/ambtenarenbal-2027/a10Qw00000FDTYJIA5",
+      "summary": "Bal du Nouvel An, aussi appelé « bal des fonctionnaires », organisé selon la tradition le premier jour ouvrable de l'année à l'AB Grande salle. Ouvert à tous, il se déroule debout avec des places assises limitées, et les billets s'achètent à la billetterie le jour même.",
+      "price_from": 8.6,
+      "free": false,
+      "audience": [],
+      "tags": [],
+      "source": "Ancienne Belgique (Bruxelles)",
+      "address": "AB Anspachlaan 110 1000 Bruxelles",
+      "price_max": 10.0,
+      "time_known": true
     },
     {
       "id": "nuit2-ld-59452bcdb6ae74",
@@ -16531,7 +16550,9 @@
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "découverte"
+      ],
       "source": "Les Grignoux – cinéma (Liège)",
       "time_known": true
     },
@@ -17033,7 +17054,9 @@
       "price_from": 23.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 23.0,
       "time_known": true
@@ -17244,7 +17267,7 @@
       "price_note": null,
       "url": "https://leposte.brussels/",
       "page_url": "https://leposte.brussels/",
-      "summary": "Bar-concerts dans les anciennes casernes des Marolles, suivi d'une jam.",
+      "summary": "Le Poste, bar-concerts situé place du Jeu de Balle dans les Marolles à Bruxelles, propose les jeudis et vendredis de 18h à minuit des concerts suivis de jams. La programmation est éclectique et ouverte, avec aussi des plateaux radio en public et des rencontres.",
       "image": null,
       "audience": [
         "young"
@@ -17256,7 +17279,9 @@
       "id": "rdv-concerts-et-jam-du-jeudi-au-poste-2027-01-07",
       "recurrence": "weekly:thursday",
       "hours": "Chaque jeudi dès 18 h",
-      "source": "manuel"
+      "source": "manuel",
+      "time_known": true,
+      "end_known": true
     },
     {
       "id": "fbx-1767409100987646",
@@ -17412,7 +17437,7 @@
       "price_note": null,
       "url": "https://lefridgebruxelles.be/billetterie/",
       "page_url": "https://lefridgebruxelles.be/billetterie/",
-      "summary": "Humoristes en rodage, en début de soirée.",
+      "summary": "Open mic hebdomadaire au Fridge Comedy Club à Bruxelles, tous les jeudis à 19h00, dans l'univers du stand-up et de l'humour. La page ne précise pas le programme détaillé de la soirée.",
       "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/6bc5186faa8a96b8",
       "audience": [
         "young"
@@ -17424,6 +17449,7 @@
       "recurrence": "weekly:thursday",
       "hours": "Chaque jeudi dès 19 h",
       "source": "manuel",
+      "time_known": true,
       "image_credit": "Fridge Comedy Club · Laurent Boschloos · Google Maps",
       "image_lieu": true,
       "tickets": "https://lefridgebruxelles.be/billetterie/"
@@ -17877,7 +17903,7 @@
       "price_note": null,
       "url": "https://lefridgebruxelles.be/billetterie/",
       "page_url": "https://lefridgebruxelles.be/billetterie/",
-      "summary": "Plateau stand-up hebdomadaire près de la gare du Midi.",
+      "summary": "Soirée Comedy Love au Fridge Comedy Club de Bruxelles, programmée tous les jeudis à 20h30 et présentée comme une soirée d'ambiance autour du stand-up. La page ne précise ni les artistes de la soirée ni les tarifs.",
       "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/6bc5186faa8a96b8",
       "audience": [
         "young"
@@ -17889,6 +17915,7 @@
       "recurrence": "weekly:thursday",
       "hours": "Chaque jeudi dès 20 h 30",
       "source": "manuel",
+      "time_known": true,
       "image_credit": "Fridge Comedy Club · Laurent Boschloos · Google Maps",
       "image_lieu": true,
       "tickets": "https://lefridgebruxelles.be/billetterie/"
@@ -17955,7 +17982,9 @@
       "price_from": 23.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 23.0,
       "time_known": true
@@ -18401,7 +18430,7 @@
       "price_note": null,
       "url": "https://leposte.brussels/",
       "page_url": "https://leposte.brussels/",
-      "summary": "Concert puis jam sur la place du Jeu de Balle.",
+      "summary": "Le Poste, bar-concerts du quartier des Marolles à Bruxelles, propose des concerts suivis de jams les jeudis et vendredis de 18h à minuit. La page ne mentionne pas la date du 8 janvier 2027 ni les tarifs.",
       "image": null,
       "audience": [
         "young"
@@ -18413,7 +18442,9 @@
       "id": "rdv-concerts-et-jam-du-vendredi-au-poste-2027-01-08",
       "recurrence": "weekly:friday",
       "hours": "Chaque vendredi dès 18 h",
-      "source": "manuel"
+      "source": "manuel",
+      "time_known": true,
+      "end_known": true
     },
     {
       "id": "nuit2-ld-b7530ab3ecaf76",
@@ -19659,7 +19690,9 @@
       "price_from": 24.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 24.0,
       "time_known": true
@@ -20515,7 +20548,7 @@
       "id": "web-les-grignoux-cin-ma-li-ge-exploration-du-monde-mexique-2027-01-09",
       "title": "Exploration du monde : Mexique",
       "category": "cinema",
-      "venue": "le Parc",
+      "venue": "Le Parc",
       "city": "Liège",
       "lat": 50.6461677,
       "lon": 5.6027714,
@@ -21698,7 +21731,9 @@
       "price_from": 26.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 26.0,
       "time_known": true
@@ -22504,8 +22539,8 @@
       "interested_at": "2026-12-17"
     },
     {
-      "id": "web-grand-curtius-li-ge-visite-en-famille-li-ge-au-moyen-ge-2027-01-10",
-      "title": "Visite en famille : Liège au Moyen Âge",
+      "id": "web-grand-curtius-li-ge-visite-enfants-li-ge-au-moyen-ge-2027-01-10",
+      "title": "Visite enfants : Liège au Moyen Âge",
       "category": "family",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -22514,9 +22549,9 @@
       "start": "2027-01-10T14:00:00",
       "end": "2027-01-10T14:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-bb55aea97be9ed343dbb.jpg",
-      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/visite-enfants-liege-au-moyen-age",
-      "url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/visite-enfants-liege-au-moyen-age",
-      "summary": "Visite guidée pour les enfants de 6 à 12 ans accompagnés d'un adulte, pour découvrir Liège au Moyen Âge à travers les œuvres du musée. Les participants observent les sculptures et découvrent des figures comme Notger, saint Lambert ou le chevalier Antoine.",
+      "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/visite-enfants-liege-au-moyen-age",
+      "url": "https://www.grandcurtius.be/fr/actualites/agenda/visite-enfants-liege-au-moyen-age",
+      "summary": "Visite pour enfants de 6 à 12 ans accompagnés d'un adulte, au Grand Curtius, pour découvrir Liège au Moyen Âge à travers les œuvres du musée. Les participants observent les sculptures et découvrent des personnages comme Notger ou saint Lambert, pendant 1h30.",
       "price_from": 6.0,
       "free": false,
       "audience": [
@@ -22526,7 +22561,6 @@
         "découverte"
       ],
       "source": "Grand Curtius (Liège)",
-      "price_max": 10.0,
       "time_known": true
     },
     {
@@ -23237,7 +23271,9 @@
       "price_from": 23.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 23.0,
       "time_known": true
@@ -24033,13 +24069,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3dee782c2778501b7468.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/etienne-daho/a10Qw00000GNkk6IAD",
       "url": "https://www.abconcerts.be/fr/agenda/etienne-daho/a10Qw00000GNkk6IAD",
-      "summary": "Étienne Daho chante « Pop Satori & Eden ».",
-      "price_from": null,
-      "free": null,
+      "summary": "Étienne Daho interprète intégralement les albums « Pop Satori » (40 ans) et « Eden » (30 ans), revisités avec des arrangements pop et électro. Au programme : des titres emblématiques comme « Épaule Tattoo » ou « Soudain », à l'AB Grande salle.",
+      "price_from": 52.6,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Brussel"
+      "address": "AB Anspachlaan 110 1000 Brussel",
+      "price_max": 65.0
     },
     {
       "id": "web-mars-mons-arts-de-la-sc-ne-toutes-les-choses-g-niales-2027-01-12",
@@ -24387,9 +24424,9 @@
     },
     {
       "id": "web-les-grignoux-cin-ma-li-ge-fini-de-rire-l-humour-politique-au-garde-vous-2027-01-",
-      "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
+      "title": "Fini de rire ! L’humour politique au garde-à-vous ?",
       "category": "cinema",
-      "venue": "le Parc",
+      "venue": "Le Parc",
       "city": "Liège",
       "lat": 50.6461677,
       "lon": 5.6027714,
@@ -24398,12 +24435,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a72acdcddcbe4f44c105.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3239/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
       "url": "https://www.grignoux.be/fr/evenement/3239/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
-      "summary": "Avant-première du documentaire « Fini de rire ! » sur la censure des humoristes politiques en France, des Guignols de l'info à France Inter. Suivie d'une rencontre avec Florence Mendez (humoriste) et Maïté Warland (journaliste), stands associatifs dès 19h.",
-      "price_from": null,
-      "free": null,
+      "summary": "Avant-première du documentaire « Fini de rire ! », qui retrace la censure de l'humour politique dans l'audiovisuel français, de Sarkozy à Macron. Elle est suivie d'une rencontre avec l'humoriste Florence Mendez et la journaliste Maïté Warland, avec stands associatifs et verre de l'amitié dès 19h.",
+      "price_from": 8.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
+      "price_max": 8.0,
       "time_known": true
     },
     {
@@ -24681,13 +24719,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f297eb1b38b2dd153e73.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/lelee/a10Qw00000J3IS6IAN",
       "url": "https://www.abconcerts.be/fr/agenda/lelee/a10Qw00000J3IS6IAN",
-      "summary": "Double bill slovène riche en énergie et en émotions intenses.",
-      "price_from": null,
-      "free": null,
+      "summary": "Double concert à l'AB Club réunissant le trio transbalkanique Lelee, au son indie pop et punk DIY, et l'auteure serbe Jelena Petošević. Au programme : guitares indie, voix mêlées et chansons ironiques et mélodieuses.",
+      "price_from": 15.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Brussel"
+      "address": "AB Anspachlaan 110 1000 Brussel",
+      "price_max": 18.0
     },
     {
       "id": "wp-tourisme-couvin-th-tre-des-marionnettes-2027-01-13-fabda4cf",
@@ -25101,7 +25140,7 @@
     },
     {
       "id": "web-les-grignoux-cin-ma-li-ge-fini-de-rire-l-humour-politique-au-garde-vous-2027-01-",
-      "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
+      "title": "Fini de rire ! L’humour politique au garde-à-vous ?",
       "category": "cinema",
       "venue": "Caméo",
       "city": "Liège",
@@ -25112,12 +25151,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c64321bf3170364c0af1.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3240/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
       "url": "https://www.grignoux.be/fr/evenement/3240/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
-      "summary": "Documentaire sur la censure de l'humour politique à la télévision française, des Guignols de l'info aux chroniqueurs de France Inter, de Sarkozy à Macron. Suivi d'une rencontre avec un journaliste, un membre d'un collectif associatif et un humoriste.",
-      "price_from": null,
-      "free": null,
+      "summary": "Projection du documentaire « Fini de rire ! » sur la censure des humoristes politiques à la télévision française, de Sarkozy à Macron. Suivie d'une rencontre en présence de la journaliste Céline Gautier et d'un humoriste, dans le cadre de la rentrée associative.",
+      "price_from": 8.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
+      "price_max": 8.0,
       "time_known": true
     },
     {
@@ -25534,8 +25574,8 @@
       "end_known": true
     },
     {
-      "id": "web-the-music-village-bruxelles-carte-blanche-to-wouter-van--2027-01-13-74b30464",
-      "title": "Carte Blanche to Wouter Van Den Broeck, Organ trio",
+      "id": "web-the-music-village-bruxelles-carte-blanche-to-wouter-van--2027-01-13-56e2c1b6",
+      "title": "Carte Blanche to Wouter Van Den Broeck - Organ trio",
       "category": "concert",
       "venue": "The Music Village",
       "city": "Bruxelles",
@@ -25546,11 +25586,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-08c433a782e0936d3f5e.jpg",
       "page_url": "https://www.themusicvillage.com/en/concerts/2027-01-13-20-30",
       "url": "https://www.themusicvillage.com/en/concerts/2027-01-13-20-30",
-      "summary": "Concert du trio d'orgue Hammond de Wouter Van den Broeck, avec Thomas De Cock à la guitare et Kobe Gregoir à la batterie, dans la lignée du blues, du hard bop et du soul jazz. Un jazz soul aux groove entraînants, aux mélodies profondes et aux échanges improvisés.",
-      "price_from": 21.0,
+      "summary": "Trio d'orgue Hammond formé de Wouter Van den Broeck (orgue), Thomas De Cock (guitare) et Kobe Gregoir (batterie), en hommage au son classique du genre. Jazz soul et groovy, inspiré du blues, du hard bop et du soul jazz, avec beaucoup d'improvisation.",
+      "price_from": 23.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 23.0,
       "time_known": true
@@ -25756,13 +25798,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-58ee52a116ada9f3b8fd.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/joe-yorke/a10Qw00000PRtYHIA1",
       "url": "https://www.abconcerts.be/fr/agenda/joe-yorke/a10Qw00000PRtYHIA1",
-      "summary": "Maître du dub, chanteur et compositeur britannique, inspiré par le post-punk, la new wave et la scène club mancunienne des années 80.",
-      "price_from": null,
-      "free": null,
+      "summary": "Le chanteur et compositeur britannique Joe Yorke présente un concert de dub, roots et rocksteady, inspiré par le post-punk, la new wave et la scène club mancunienne. La première partie est assurée par Mad Codiouf, dans le format debout de l'AB Club.",
+      "price_from": 18.2,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Bruxelles"
+      "address": "AB Anspachlaan 110 1000 Bruxelles",
+      "price_max": 22.0
     },
     {
       "id": "web-ancienne-belgique-bruxelles-suzane-2027-01-14",
@@ -25777,13 +25820,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-94878b511eeafd836641.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/suzane/a10Qw00000G0L1hIAF",
       "url": "https://www.abconcerts.be/fr/agenda/suzane/a10Qw00000G0L1hIAF",
-      "summary": "Concert de Suzane à l'AB Grande salle (complet).",
-      "price_from": null,
-      "free": null,
+      "summary": "Concert de Suzane à l'AB Grande salle, en format debout avec places assises limitées. L'artiste y présente la tournée 2025-2026 et ses albums « Toï Toï » et « Caméo ».",
+      "price_from": 30.4,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Bruxelles"
+      "address": "AB Anspachlaan 110 1000 Bruxelles",
+      "price_max": 38.0
     },
     {
       "id": "web-trix-anvers-floor-jansen-2027-01-14",
@@ -25937,7 +25981,7 @@
       "price_note": null,
       "url": "https://leposte.brussels/",
       "page_url": "https://leposte.brussels/",
-      "summary": "Bar-concerts dans les anciennes casernes des Marolles, suivi d'une jam.",
+      "summary": "Le Poste, tiers-lieu des Marolles à Bruxelles, se transforme en bar-concerts les jeudis et vendredis soir. Le jeudi, on y écoute des concerts suivis d'une jam session, dans une programmation éclectique.",
       "image": null,
       "audience": [
         "young"
@@ -25949,7 +25993,9 @@
       "id": "rdv-concerts-et-jam-du-jeudi-au-poste-2027-01-14",
       "recurrence": "weekly:thursday",
       "hours": "Chaque jeudi dès 18 h",
-      "source": "manuel"
+      "source": "manuel",
+      "time_known": true,
+      "end_known": true
     },
     {
       "id": "nuit2-maison-culturelle-de-quaregnon-atelier-djing-2027-01-14-d8daf2d8",
@@ -26991,7 +27037,9 @@
       "price_from": 23.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 23.0,
       "time_known": true
@@ -27348,30 +27396,6 @@
       "interested_at": "2026-12-17"
     },
     {
-      "id": "web-fuse-bruxelles-fuse-presents-main-phase-cormac-2027-01-15",
-      "title": "Fuse presents: Main Phase & Cormac",
-      "category": "party",
-      "venue": "Fuse Brussels",
-      "city": "Bruxelles",
-      "lat": 50.8353591,
-      "lon": 4.3447628,
-      "start": "2027-01-15T10:00:00",
-      "end": "2027-01-15T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c614dd01a5552f36515e.jpg",
-      "page_url": "https://www.fuse.be/events/xrds27-general-sale-is-live",
-      "url": "https://www.fuse.be/jan-15",
-      "summary": "Soirée Fuse avec Main Phase, Cormac, ttyfal et Sarah Wanita en Room 01.",
-      "price_from": null,
-      "free": null,
-      "audience": [
-        "young"
-      ],
-      "tags": [
-        "soirée"
-      ],
-      "source": "Fuse (Bruxelles)"
-    },
-    {
       "id": "web-recyclart-bruxelles-recyclart-x-kiosk-radio-2027-01-15",
       "title": "Recyclart x Kiosk Radio",
       "category": "party",
@@ -27408,13 +27432,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a2b6773ea3a017a261e2.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/bellaire/a10Qw00000HoT6fIAF",
       "url": "https://www.abconcerts.be/fr/agenda/bellaire/a10Qw00000HoT6fIAF",
-      "summary": "Des samples de jazz à la soulful house (complet).",
-      "price_from": null,
-      "free": null,
+      "summary": "Bellaire, héritier de la house funky des années 90, propose un concert de house soulful nourri de samples de jazz et de hip-hop, à l'AB Club. Le concert est complet et une liste d'attente est proposée.",
+      "price_from": 13.6,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Bruxelles"
+      "address": "AB Anspachlaan 110 1000 Bruxelles",
+      "price_max": 17.0
     },
     {
       "id": "web-ancienne-belgique-bruxelles-imminence-august-burns-red-2027-01-15",
@@ -27429,13 +27454,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a40efb90f5b69c8a3d36.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/imminence/a10Qw00000FCUrJIAX",
       "url": "https://www.abconcerts.be/fr/agenda/imminence/a10Qw00000FCUrJIAX",
-      "summary": "Live in Concert – Axis Mundi: Europe 2027. Live with String Quartet.",
-      "price_from": null,
-      "free": null,
+      "summary": "Le groupe Imminence présente son concert « Axis Mundi: Europe 2027 », avec un quatuor à cordes en live, et August Burns Red à l'affiche. Le chanteur et violoniste Eddie Berg y mêle riffs de guitare puissants, violon classique et passages de chant clair ou agressif.",
+      "price_from": 40.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)",
-      "address": "AB Anspachlaan 110 1000 Brussel"
+      "address": "AB Anspachlaan 110 1000 Brussel",
+      "price_max": 50.0
     },
     {
       "id": "web-trix-anvers-bleech-9-3-2027-01-15",
@@ -28805,7 +28831,9 @@
       "price_from": 23.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 23.0,
       "time_known": true
@@ -28962,6 +28990,35 @@
       ],
       "source": "manuel",
       "id": "rdv-friday4you-chez-dance4you-2027-01-15"
+    },
+    {
+      "id": "web-fuse-bruxelles-fuse-presents-main-phase-cormac-2027-01-15",
+      "title": "Fuse presents: Main Phase & Cormac",
+      "category": "party",
+      "venue": "Fuse Brussels",
+      "city": "Bruxelles",
+      "lat": 50.8353591,
+      "lon": 4.3447628,
+      "start": "2027-01-15T23:00:00",
+      "end": "2027-01-16T08:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c614dd01a5552f36515e.jpg",
+      "page_url": "https://www.fuse.be/events/xrds27-general-sale-is-live",
+      "url": "https://www.fuse.be/jan-15",
+      "summary": "Soirée techno au Fuse Brussels, en Room 01, avec les sets de Main Phase, Cormac, ttyfal et Sarah Wanita. L'événement dure de 23:00 à 08:00 et les billets sont vendus 20 € en prévente et 25 € sur place.",
+      "price_from": 20.0,
+      "free": false,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Fuse (Bruxelles)",
+      "end_known": true,
+      "price_max": 25.0,
+      "price_presale": 20.0,
+      "price_door": 25.0,
+      "time_known": true
     },
     {
       "id": "nuit2-ld-f7cf54204b25a9",
@@ -29304,30 +29361,6 @@
       "interested_at": "2026-12-17"
     },
     {
-      "id": "web-fuse-bruxelles-fuse-presents-ron-albrecht-xdb-tobias-live-2027-01-16",
-      "title": "Fuse presents: Ron Albrecht & XDB, Tobias (live)",
-      "category": "party",
-      "venue": "Fuse Brussels",
-      "city": "Bruxelles",
-      "lat": 50.8353591,
-      "lon": 4.3447628,
-      "start": "2027-01-16T10:00:00",
-      "end": "2027-01-16T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-813834f6750d2cd67b1a.jpg",
-      "page_url": "https://www.fuse.be/events/fuse-presents-ron-albrecht-xdb-tobias-live",
-      "url": "https://www.fuse.be/jan-16",
-      "summary": "Soirée Fuse avec Ron Albrecht & XDB, Tobias en live, STDJ et Nina Welch en Room 01.",
-      "price_from": null,
-      "free": null,
-      "audience": [
-        "young"
-      ],
-      "tags": [
-        "soirée"
-      ],
-      "source": "Fuse (Bruxelles)"
-    },
-    {
       "id": "web-het-depot-louvain-young-gun-silver-fox-smith-liddle-2027-01-16",
       "title": "Young Gun Silver Fox + Smith & Liddle",
       "category": "concert",
@@ -29407,9 +29440,9 @@
       "start": "2027-01-16T10:30:00",
       "end": "2027-01-16T12:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-72c35cf01b8c987b9fed.jpg",
-      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/conference-la-crim-en-2027-maigret-toujours-dactualite",
-      "url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/conference-la-crim-en-2027-maigret-toujours-dactualite",
-      "summary": "Conférence de François Périlleux, ancien patron de la Crim' de Liège, sur les méthodes d'enquête en homicide (médecine légale, ADN, balistique). Elle interroge aussi la pertinence du commissaire Maigret de Simenon.",
+      "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/conference-la-crim-en-2027-maigret-toujours-dactualite",
+      "url": "https://www.grandcurtius.be/fr/actualites/agenda/conference-la-crim-en-2027-maigret-toujours-dactualite",
+      "summary": "Conférence de François Périlleux, ancien patron de la Crim' de Liège, sur les méthodes d'enquête sur les homicides, les apports de la science (ADN, balistique, toxicologie) et la pertinence de Maigret. Présentée à l'auditorium du Grand Curtius, avec anecdotes.",
       "price_from": 5.0,
       "free": false,
       "audience": [
@@ -30815,28 +30848,6 @@
       "time_known": true
     },
     {
-      "id": "tm-Z698xZG2Z1koU_e4_",
-      "title": "François Pirette – Six/Seven",
-      "category": "theatre",
-      "venue": "Théâtre Royal",
-      "city": "Mons",
-      "lat": 50.45429,
-      "lon": 3.95193,
-      "start": "2027-01-16T20:00:00",
-      "end": "2027-01-17T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-50efa7f94b46352b2f60.jpg",
-      "url": "https://www.ticketmaster.be/event/francois-pirette--six-seven-tickets/476642559",
-      "summary": "Avec << Six-Seven >> (sa tournée se jouera à cheval sur 2026 et 2027), François Pirette démontre une fois encore que, même s'il est sur la route depuis plus de quarante ans, ses préoccupations sont avant tout tournées vers la << gen Z >>, d'autant que c'est elle qui sera bientôt appelée à financer s",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Ticketmaster",
-      "tickets": "https://www.ticketmaster.be/event/francois-pirette--six-seven-tickets/476642559",
-      "address": "Grand Place, 7000 Mons",
-      "time_known": true
-    },
-    {
       "id": "tm-Z698xZG2Z16vxFQ_uo",
       "title": "Arnaud Tsamere",
       "category": "theatre",
@@ -30856,6 +30867,28 @@
       "source": "Ticketmaster",
       "tickets": "https://www.ticketmaster.be/event/arnaud-tsamere-tickets/1888699351",
       "address": "R de l'Enseignement-Onderrichtsstraat 81, 1000 Brussels",
+      "time_known": true
+    },
+    {
+      "id": "tm-Z698xZG2Z1koU_e4_",
+      "title": "François Pirette – Six/Seven",
+      "category": "theatre",
+      "venue": "Théâtre Royal",
+      "city": "Mons",
+      "lat": 50.45429,
+      "lon": 3.95193,
+      "start": "2027-01-16T20:00:00",
+      "end": "2027-01-17T20:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-50efa7f94b46352b2f60.jpg",
+      "url": "https://www.ticketmaster.be/event/francois-pirette--six-seven-tickets/476642559",
+      "summary": "Avec << Six-Seven >> (sa tournée se jouera à cheval sur 2026 et 2027), François Pirette démontre une fois encore que, même s'il est sur la route depuis plus de quarante ans, ses préoccupations sont avant tout tournées vers la << gen Z >>, d'autant que c'est elle qui sera bientôt appelée à financer s",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Ticketmaster",
+      "tickets": "https://www.ticketmaster.be/event/francois-pirette--six-seven-tickets/476642559",
+      "address": "Grand Place, 7000 Mons",
       "time_known": true
     },
     {
@@ -31072,7 +31105,9 @@
       "price_from": 24.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 24.0,
       "time_known": true
@@ -31190,6 +31225,35 @@
       "time_known": true,
       "end_known": true,
       "address": "Gentse Steenweg 144, 9160 Lokeren"
+    },
+    {
+      "id": "web-fuse-bruxelles-fuse-presents-ron-albrecht-xdb-tobias-live-2027-01-16",
+      "title": "Fuse presents: Ron Albrecht & XDB, Tobias (live)",
+      "category": "party",
+      "venue": "Fuse Brussels",
+      "city": "Bruxelles",
+      "lat": 50.8353591,
+      "lon": 4.3447628,
+      "start": "2027-01-16T23:00:00",
+      "end": "2027-01-17T08:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-813834f6750d2cd67b1a.jpg",
+      "page_url": "https://www.fuse.be/events/fuse-presents-ron-albrecht-xdb-tobias-live",
+      "url": "https://www.fuse.be/jan-16",
+      "summary": "Soirée de musique électronique au Fuse Brussels, en Room 01, avec Ron Albrecht & XDB, Tobias (en live), STDJ et Nina Welch. L'événement se déroule de 23:00 à 08:00.",
+      "price_from": 20.0,
+      "free": false,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Fuse (Bruxelles)",
+      "end_known": true,
+      "price_max": 25.0,
+      "price_presale": 20.0,
+      "price_door": 25.0,
+      "time_known": true
     },
     {
       "id": "nuit2-ld-6731180d291ad3",
@@ -31734,7 +31798,7 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-cin-p-tit-dej-2027-01-17",
       "title": "Ciné P'tit Dej",
-      "category": "family",
+      "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
       "lat": 50.6450944,
@@ -31747,9 +31811,7 @@
       "summary": "Rendez-vous familial au Caféo : petit déjeuner buffet dès 9h, suivi à 11h d'une séance de cinéma au choix parmi cinq films pour tous les âges. Films proposés : Fatherland, En haut de la pile, Carmen l'oiseau rebelle, L'Âge de glace : Le Réveil du volcan, Angry Birds 3.",
       "price_from": 10.0,
       "free": false,
-      "audience": [
-        "family"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "price_max": 25.0,
@@ -32594,7 +32656,9 @@
       "price_from": 24.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 24.0,
       "time_known": true
@@ -32768,7 +32832,9 @@
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "time_known": true
     },
@@ -33331,7 +33397,9 @@
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "time_known": true
     },
@@ -33439,9 +33507,9 @@
       "start": "2027-01-20T12:30:00",
       "end": "2027-01-20T12:30:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f67d533e6b0c16b3c261.jpg",
-      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/cinemusee-anna-et-vincent-la-premiere-fan-de-van-gogh",
-      "url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/cinemusee-anna-et-vincent-la-premiere-fan-de-van-gogh",
-      "summary": "Ce film de 62 minutes retrace l'histoire d'Anna Boch, peintre et mécène, qui achète en 1890 la seule toile de Van Gogh vendue de son vivant. Il fait découvrir cette femme méconnue, passionnée d'art, au cœur de la vie artistique de son époque.",
+      "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/cinemusee-anna-et-vincent-la-premiere-fan-de-van-gogh",
+      "url": "https://www.grandcurtius.be/fr/actualites/agenda/cinemusee-anna-et-vincent-la-premiere-fan-de-van-gogh",
+      "summary": "Projection du film de Françoise Levie (62', 2015) sur Anna Boch, peintre et mécène belge qui achète à Van Gogh, en 1890, l'unique toile qu'il vendra de son vivant. Le film retrace la personnalité méconnue de cette riche héritière et sa relation avec l'œuvre du peintre.",
       "price_from": 3.0,
       "free": false,
       "audience": [],
@@ -34328,7 +34396,9 @@
       "price_from": 23.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 23.0,
       "time_known": true
@@ -35351,7 +35421,9 @@
       "price_from": 23.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 23.0,
       "time_known": true
@@ -35559,30 +35631,6 @@
       "source": "Facebook (extension)",
       "interested": 287,
       "interested_at": "2026-12-20"
-    },
-    {
-      "id": "web-fuse-bruxelles-fuse-presents-spekki-webu-marius-b-timnah-2027-01-22",
-      "title": "Fuse presents: Spekki Webu, Marius Bø & Timnah",
-      "category": "party",
-      "venue": "Fuse Brussels",
-      "city": "Bruxelles",
-      "lat": 50.8353591,
-      "lon": 4.3447628,
-      "start": "2027-01-22T10:00:00",
-      "end": "2027-01-22T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a231d3ec096ddd37ece9.jpg",
-      "page_url": "https://www.fuse.be/events/fuse-presents-spekki-webu-marius-bø-timnah",
-      "url": "https://www.fuse.be/jan-22",
-      "summary": "Soirée Fuse avec Spekki Webu, Marius Bø, Hysteria Temple Foundation en live et Ampe en Room 01.",
-      "price_from": null,
-      "free": null,
-      "audience": [
-        "young"
-      ],
-      "tags": [
-        "soirée"
-      ],
-      "source": "Fuse (Bruxelles)"
     },
     {
       "id": "wp-flordi-bezoek-novacitis-li-ge-2027-01-22-2b9bbc12",
@@ -36873,7 +36921,9 @@
       "price_from": 25.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 25.0,
       "time_known": true
@@ -37065,6 +37115,35 @@
       ],
       "tags": [],
       "source": "manuel"
+    },
+    {
+      "id": "web-fuse-bruxelles-fuse-presents-spekki-webu-marius-b-timnah-2027-01-22",
+      "title": "Fuse presents: Spekki Webu, Marius Bø & Timnah",
+      "category": "party",
+      "venue": "Fuse Brussels",
+      "city": "Bruxelles",
+      "lat": 50.8353591,
+      "lon": 4.3447628,
+      "start": "2027-01-22T23:00:00",
+      "end": "2027-01-23T08:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a231d3ec096ddd37ece9.jpg",
+      "page_url": "https://www.fuse.be/events/fuse-presents-spekki-webu-marius-bø-timnah",
+      "url": "https://www.fuse.be/jan-22",
+      "summary": "Soirée en club à Fuse Brussels (Room 01) avec Spekki Webu, Marius Bø, Hysteria Temple Foundation (en live) et Ampe, le titre mentionnant aussi Timnah. L'événement dure de 23h00 à 08h00.",
+      "price_from": 20.0,
+      "free": false,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Fuse (Bruxelles)",
+      "end_known": true,
+      "price_max": 25.0,
+      "price_presale": 20.0,
+      "price_door": 25.0,
+      "time_known": true
     },
     {
       "id": "nuit2-ld-1467b40aee4af8",
@@ -39206,7 +39285,9 @@
       "price_from": 26.0,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "soirée"
+      ],
       "source": "The Music Village (Bruxelles)",
       "price_max": 26.0,
       "time_known": true
@@ -40691,12 +40772,16 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-aee05727e6c97714aea3.jpg",
       "page_url": "https://www.themusicvillage.com/en/concerts/2027-01-24-20-30",
       "url": "https://www.themusicvillage.com/en/concerts/2027-01-24-20-30",
-      "summary": "Concert Gypsy Jazz avec le quartet de Sam Opstaele, dans le cadre de Swing Music Week.",
-      "price_from": null,
-      "free": null,
+      "summary": "Le Sam Opstaele Quartet joue du jazz manouche dans la lignée de Django Reinhardt et Stéphane Grappelli, avec guitare, clarinette et saxophone, guitare rythmique et contrebasse. Le concert mêle virtuosité et énergie pour évoquer l'âge d'or du jazz parisien.",
+      "price_from": 21.0,
+      "free": false,
       "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
+      "tags": [
+        "soirée"
+      ],
+      "source": "The Music Village (Bruxelles)",
+      "price_max": 23.0,
+      "time_known": true
     },
     {
       "id": "wp-centre-culturel-de-beauraing-antigone-vs-cr-on-2027-01-25-51ae7ff4",
@@ -40834,7 +40919,7 @@
     },
     {
       "id": "web-les-grignoux-cin-ma-li-ge-ce-qui-nous-restera-d-auschwitz-2027-01-25",
-      "title": "Ce qui nous restera d'Auschwitz",
+      "title": "Ce qui nous restera d’Auschwitz",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -40845,7 +40930,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9806b0bcdccc502f99da.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3251/ce-qui-nous-restera-drsquoauschwitz",
       "url": "https://www.grignoux.be/fr/evenement/3251/ce-qui-nous-restera-drsquoauschwitz",
-      "summary": "Le cinéaste liégeois Jonas Luyckx se rend à Oswieçim (Auschwitz) pour rencontrer ses habitants et interroger la transmission de la mémoire de la Shoah. Le film suit Julie Benegmos, petite-fille juive de deux rescapés, en présence du réalisateur et de la protagoniste.",
+      "summary": "Projection unique du film de Jonas Luyckx, qui se rend à Oswieçim (Auschwitz) pour rencontrer ses habitants et interroger la transmission de la mémoire. En présence du réalisateur et de Julie Benegmos, petite-fille de deux rescapés des camps.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -41060,12 +41145,15 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-33e77f82b338d98921dc.jpg",
       "page_url": "https://www.themusicvillage.com/en/concerts/2027-01-25-20-30",
       "url": "https://www.themusicvillage.com/en/concerts/2027-01-25-20-30",
-      "summary": "Afro Jazz Jam : Afro Jazz Fusion.",
+      "summary": "Le quartet de Brice Ndjana, bassiste camerounais, joue des compositions afro-jazz, fusion et musiques du monde, où le bikutsi rencontre le jazz et la polyrythmie. Le concert présente le projet « I Found Myself », festif, technique et dansant.",
       "price_from": null,
-      "free": null,
+      "free": true,
       "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
+      "tags": [
+        "soirée"
+      ],
+      "source": "The Music Village (Bruxelles)",
+      "time_known": true
     },
     {
       "id": "web-trefpunt-gand-maandagconcert-dominguero-tango-trio-2027-01-25-fae2a0f7",
@@ -41679,12 +41767,15 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-933127fd232313afb978.jpg",
       "page_url": "https://www.themusicvillage.com/en/concerts/2027-01-26-20-30",
       "url": "https://www.themusicvillage.com/en/concerts/2027-01-26-20-30",
-      "summary": "Jazz Jam : rencontre musicale entre les cultures de Philly Joe Jones et Sheng.",
+      "summary": "Concert de jazz mêlant le sheng, orgue à bouche chinois à anches libres, au piano, à la contrebasse et à la batterie, inspiré de Philly Joe Jones. Le spectacle explore le dialogue entre rythmes jazz, improvisation et traditions musicales orientales.",
       "price_from": null,
-      "free": null,
+      "free": true,
       "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
+      "tags": [
+        "soirée"
+      ],
+      "source": "The Music Village (Bruxelles)",
+      "time_known": true
     },
     {
       "id": "wp-habay-tourisme-b-b-bouquine-comptines-racontines-babilla-2027-01-27-c6e24672",
@@ -42383,12 +42474,16 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0982773cb1008b1b3658.jpg",
       "page_url": "https://www.themusicvillage.com/en/concerts/2027-01-27-20-30",
       "url": "https://www.themusicvillage.com/en/concerts/2027-01-27-20-30",
-      "summary": "Carte blanche à Wouter Van den Broeck, en trio avec piano.",
-      "price_from": null,
-      "free": null,
+      "summary": "Le pianiste Wouter Van den Broeck interprète un trio de jazz formé pour l'occasion avec Géraud Portal (basse) et Oscar Georges (batterie). Au programme : des standards de jazz, des compositions de grandes figures du jazz et du matériel original.",
+      "price_from": 23.0,
+      "free": false,
       "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
+      "tags": [
+        "soirée"
+      ],
+      "source": "The Music Village (Bruxelles)",
+      "price_max": 23.0,
+      "time_known": true
     },
     {
       "id": "wp-cohop-etterbeek-champions-league-on-tap-2027-01-27-a9804ba0",
@@ -43122,12 +43217,16 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e1f29366f1db28575b71.jpg",
       "page_url": "https://www.themusicvillage.com/en/concerts/2027-01-28-20-30",
       "url": "https://www.themusicvillage.com/en/concerts/2027-01-28-20-30",
-      "summary": "Concert Vocal Jazz : Igor Gehenot invite Adinda Hertmans.",
-      "price_from": null,
-      "free": null,
+      "summary": "Le pianiste Igor Gehenot accueille la chanteuse Adinda Hertmans, lauréate du Prix Toots Thielemans, pour un concert de jazz vocal délicat, avec Sal La Rocca (contrebasse) et Antoine Pierre (batterie). Une rencontre entre piano romantique et voix claire du jazz belge.",
+      "price_from": 23.0,
+      "free": false,
       "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
+      "tags": [
+        "soirée"
+      ],
+      "source": "The Music Village (Bruxelles)",
+      "price_max": 23.0,
+      "time_known": true
     },
     {
       "id": "web-caf-cabron-anvers-stryke-2027-01-28-b7edb1b0",
@@ -44546,12 +44645,16 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9b67acecfc21867ca626.jpg",
       "page_url": "https://www.themusicvillage.com/en/concerts/2027-01-29-20-30",
       "url": "https://www.themusicvillage.com/en/concerts/2027-01-29-20-30",
-      "summary": "Hommage à Stevie Wonder avec Armando Luongo, invitant Stephane Belmondo et d'autres.",
-      "price_from": null,
-      "free": null,
+      "summary": "Le batteur italien Armando Luongo et la légende de la trompette jazz Stéphane Belmondo proposent un concert mêlant arrangements de Stevie Wonder, compositions originales et standards de jazz. Ils sont accompagnés de Domenico Sanna au piano et Victor Foulon à la contrebasse.",
+      "price_from": 26.0,
+      "free": false,
       "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
+      "tags": [
+        "soirée"
+      ],
+      "source": "The Music Village (Bruxelles)",
+      "price_max": 26.0,
+      "time_known": true
     },
     {
       "id": "fbx-1711737217277736",
@@ -45961,7 +46064,7 @@
     },
     {
       "id": "web-grand-curtius-li-ge-concert-paganini-inspiration-2027-01-30",
-      "title": "Concert « Paganini, inspiration »",
+      "title": "Concert Paganini, inspiration",
       "category": "concert",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -45970,9 +46073,9 @@
       "start": "2027-01-30T20:00:00",
       "end": "2027-01-30T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ff624ac16097b4430570.jpg",
-      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/concert-paganini-inspiration",
-      "url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/concert-paganini-inspiration",
-      "summary": "Concert de flûte et guitare présentant des œuvres inédites dédiées à Paganini ou inspirées par son univers, en présence du compositeur Andrea Talmelli. Il a lieu à l'Auditorium du Grand Curtius, dans le cadre de l'exposition « Quand Paganini rencontre Ysaÿe ».",
+      "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/concert-paganini-inspiration",
+      "url": "https://www.grandcurtius.be/fr/actualites/agenda/concert-paganini-inspiration",
+      "summary": "Concert de flûte et guitare (Amélie Debecq, Magali Rischette) avec le compositeur Andrea Talmelli : des œuvres inédites dédiées à Paganini ou inspirées de son univers. Il s'inscrit dans l'exposition « Quand Paganini rencontre Ysaÿe » au Grand Curtius.",
       "price_from": 15.0,
       "free": false,
       "audience": [],
@@ -45980,7 +46083,6 @@
         "découverte"
       ],
       "source": "Grand Curtius (Liège)",
-      "price_max": 15.0,
       "time_known": true
     },
     {
@@ -46177,12 +46279,16 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-95749e5e1dcdaa0246ac.jpg",
       "page_url": "https://www.themusicvillage.com/en/concerts/2027-01-30-20-30",
       "url": "https://www.themusicvillage.com/en/concerts/2027-01-30-20-30",
-      "summary": "Concert de jazz : Armando Luongo invite Stephane Belmondo, compositions et standards.",
-      "price_from": null,
-      "free": null,
+      "summary": "Le trompettiste Stephane Belmondo et le batteur Armando Luongo, accompagnés de Domenico Sanna au piano et Victor Foulon à la contrebasse, interprètent un choix de standards et quelques compositions originales. Un concert de jazz riche en surprises.",
+      "price_from": 26.0,
+      "free": false,
       "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
+      "tags": [
+        "soirée"
+      ],
+      "source": "The Music Village (Bruxelles)",
+      "price_max": 26.0,
+      "time_known": true
     },
     {
       "id": "fbx-2159290498012350",
@@ -47457,12 +47563,16 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-296b32d3f3a0aea4b9cf.jpg",
       "page_url": "https://www.themusicvillage.com/en/concerts/2027-01-31-20-30",
       "url": "https://www.themusicvillage.com/en/concerts/2027-01-31-20-30",
-      "summary": "Concert de jazz mêlé à la pop par Mozes & Kaltenecker.",
-      "price_from": null,
-      "free": null,
+      "summary": "Le duo formé de la chanteuse Tamara Mozes et du pianiste Zsolt Kaltenecker présente son album Sub Rosa. Il propose aussi des relectures de titres pop et rock (Beatles, Sting, Björk, Pink Floyd), mêlant art-pop, rock et improvisation jazz.",
+      "price_from": 23.0,
+      "free": false,
       "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
+      "tags": [
+        "soirée"
+      ],
+      "source": "The Music Village (Bruxelles)",
+      "price_max": 23.0,
+      "time_known": true
     },
     {
       "id": "nuit2-centre-culturel-de-hannut-vaague-2027-02-01-6629c60f",
@@ -47745,12 +47855,15 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6c0dc532846103c33d03.jpg",
       "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-01-20-30",
       "url": "https://www.themusicvillage.com/en/concerts/2027-02-01-20-30",
-      "summary": "Groove Jam : soirée soul et funk « Let the music take you higher ».",
+      "summary": "Concert de soul et funk avec Natacha Wuyts (chant), Christophe Pons (guitare), Fabrizio Erba (basse) et Toto Poznantek (batterie). Le concert est suivi d'un jam session.",
       "price_from": null,
-      "free": null,
+      "free": true,
       "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
+      "tags": [
+        "soirée"
+      ],
+      "source": "The Music Village (Bruxelles)",
+      "time_known": true
     },
     {
       "id": "web-trefpunt-gand-maandagconcert-floss-2027-02-01-38122c2b",
@@ -48301,26 +48414,6 @@
       "tickets": "https://www.ticketmaster.be/event/the-nutcracker-%7C-ballet-and-orchestra-tickets/1870335325",
       "address": "Het Zand 34, 8000 Brugge",
       "time_known": true
-    },
-    {
-      "id": "web-the-music-village-bruxelles-geoffrey-fiorese-trio-2027-02-02-4758ff4c",
-      "title": "Geoffrey Fiorese trio",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-02T20:30:00",
-      "end": "2027-02-02T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c82676d4078d6aade090.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-02-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-02-20-30",
-      "summary": "Jazz Jam avec le trio de Geoffrey Fiorese.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
     },
     {
       "id": "nuit2-ld-8dad83664a79d1",
@@ -48981,26 +49074,6 @@
       "tickets": "https://www.ticketmaster.be/event/nawell-madani-tickets/1270845938",
       "address": "Avenue Victor Rousseau 208, 1190 Forest (Brussels)",
       "time_known": true
-    },
-    {
-      "id": "web-the-music-village-bruxelles-belgian-quartet-de-looze-knu-2027-02-03-ee70a639",
-      "title": "Belgian Quartet - De Looze / Knuets / Rahola / Hurty",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-03T20:30:00",
-      "end": "2027-02-03T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d2df0ed724cc3b8c1aa0.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-03-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-03-20-30",
-      "summary": "Carte blanche à Basile Rahola et Pierre Hurty, avec le Belgian Quartet.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
     },
     {
       "id": "nuit2-ld-4085c77ad78eea",
@@ -52722,26 +52795,6 @@
       "tickets": "https://muziekclub4ad.stager.co/shop/default/events/111725795"
     },
     {
-      "id": "web-the-music-village-bruxelles-the-billie-holiday-songbook-2027-02-06-bc44c488",
-      "title": "The Billie Holiday Songbook",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-06T20:30:00",
-      "end": "2027-02-06T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8a9c176d2a3f149443d5.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-06-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-06-20-30",
-      "summary": "Concert Swing autour du répertoire de Billie Holiday.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
-    },
-    {
       "id": "fbx-1723593202773161",
       "title": "VV- Sexion (post punk) + LPTS (punk)",
       "category": "culture",
@@ -53940,26 +53993,6 @@
       "interested_at": "2026-12-20"
     },
     {
-      "id": "web-the-music-village-bruxelles-orisha-the-voodoo-machine-2027-02-08-54c41656",
-      "title": "ORISHA & THE VOODOO MACHINE",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-08T20:30:00",
-      "end": "2027-02-08T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ef6a6349897d95feaeb3.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-08-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-08-20-30",
-      "summary": "Afro Jazz Jam avec Orisha & The Voodoo Machine.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
-    },
-    {
       "id": "web-caf-cabron-anvers-lieven-stockx-2027-02-08-8a7f1ca7",
       "title": "Lieven Stockx",
       "category": "concert",
@@ -54441,26 +54474,6 @@
       "source": "Facebook (extension)",
       "interested": 224,
       "interested_at": "2026-12-20"
-    },
-    {
-      "id": "web-the-music-village-bruxelles-tribute-to-michel-petruccian-2027-02-09-216dba91",
-      "title": "Tribute to Michel Petrucciani",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-09T20:30:00",
-      "end": "2027-02-09T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c8dd14d4aaa7af0f5aef.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-09-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-09-20-30",
-      "summary": "Jazz Jam, hommage à Michel Petrucciani, dans le cadre de TRIBUTES WEEK.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
     },
     {
       "id": "fbx-1854002933400309",
@@ -55082,26 +55095,6 @@
       "tickets": "https://www.ticketmaster.be/event/-le-pere--avec-pierre-arditi-et-irene-jacob-tickets/1560783837",
       "address": "R de l'Enseignement-Onderrichtsstraat 81, 1000 Brussels",
       "time_known": true
-    },
-    {
-      "id": "web-the-music-village-bruxelles-french-quartet-power-to-the--2027-02-10-14ce0e4f",
-      "title": "French Quartet - Power To The People (Tribute To Joe Henderson)",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-10T20:30:00",
-      "end": "2027-02-10T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a661ba7f0682b367c821.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-10-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-10-20-30",
-      "summary": "Carte blanche à Basile Rahola et Pierre Hurty, hommage à Joe Henderson, dans le cadre de TRIBUTES WEEK.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
     },
     {
       "id": "web-caf-cabron-anvers-babylon-2027-02-10-17f7a521",
@@ -55793,26 +55786,6 @@
       "source": "Facebook (extension)",
       "interested": 8,
       "interested_at": "2026-12-17"
-    },
-    {
-      "id": "web-the-music-village-bruxelles-tribute-to-oscar-peterson-2027-02-11-95ac6790",
-      "title": "Tribute to Oscar Peterson",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-11T20:30:00",
-      "end": "2027-02-11T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2510722f56b3c83dd894.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-11-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-11-20-30",
-      "summary": "Hommage à Oscar Peterson, dans le cadre de TRIBUTES WEEK.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
     },
     {
       "id": "web-caf-cabron-anvers-sequences-2027-02-11-8233837a",
@@ -56844,26 +56817,6 @@
       "time_known": true,
       "end_known": true,
       "tickets": "https://lehangar.be/"
-    },
-    {
-      "id": "web-the-music-village-bruxelles-jean-van-lint-s-tribute-to-s-2027-02-12-3beec5b6",
-      "title": "Jean Van Lint's tribute to Sinatra",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-12T20:30:00",
-      "end": "2027-02-12T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2dad13b1efa8e450c582.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-12-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-12-20-30",
-      "summary": "Hommage à Sinatra par Jean Van Lint, dans le cadre de TRIBUTES WEEK.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
     },
     {
       "id": "fbx-1037389006086745",
@@ -58164,26 +58117,6 @@
       "time_known": true
     },
     {
-      "id": "web-the-music-village-bruxelles-swing-with-legends-the-rat-p-2027-02-13-dedd945c",
-      "title": "Swing With Legends: The Rat Pack Tribute",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-13T20:30:00",
-      "end": "2027-02-13T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0f34ed99baa6bade7b05.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-13-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-13-20-30",
-      "summary": "Concert Vocal Jazz, hommage au Rat Pack, dans le cadre de TRIBUTES WEEK.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
-    },
-    {
       "id": "fbx-877769478693151",
       "title": "Iskander Moon in De Casino!",
       "category": "concert",
@@ -59262,26 +59195,6 @@
       "time_known": true
     },
     {
-      "id": "web-the-music-village-bruxelles-circuito-abierto-2027-02-15-82eb276b",
-      "title": "Circuito Abierto",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-15T20:30:00",
-      "end": "2027-02-15T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-77b4a317a0bb4decf57f.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-15-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-15-20-30",
-      "summary": "Latin Jazz Jam avec Circuito Abierto.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
-    },
-    {
       "id": "web-trefpunt-gand-maandagconcert-reno-2027-02-15-9a57fff0",
       "title": "Maandagconcert // Reno",
       "category": "concert",
@@ -59687,26 +59600,6 @@
       "tickets": "https://www.ticketmaster.be/event/georgian-national-ballet-sukhishvili-tickets/160402005",
       "address": "Theaterplein 1, 2000 Antwerp",
       "time_known": true
-    },
-    {
-      "id": "web-the-music-village-bruxelles-leandro-zurzolo-quartet-2027-02-16-90f128b0",
-      "title": "Leandro Zurzolo Quartet",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-16T20:30:00",
-      "end": "2027-02-16T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ff19946876e1d9f07bed.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-16-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-16-20-30",
-      "summary": "Jazz Jam avec le quartet de Leandro Zurzolo.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
     },
     {
       "id": "nuit2-ld-c7035eb6b54788",
@@ -60132,26 +60025,6 @@
       "source": "Facebook (extension)",
       "interested": 137,
       "interested_at": "2026-12-20"
-    },
-    {
-      "id": "web-the-music-village-bruxelles-good-vibes-quartet-feat-elly-2027-02-17-18b98bb1",
-      "title": "Good Vibes Quartet - Feat. Elly Brouckmans & Tristan Bernoud",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-17T20:30:00",
-      "end": "2027-02-17T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1dd91e4c39d6aa9e45a0.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-17-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-17-20-30",
-      "summary": "Carte blanche à Basile Rahola et Pierre Hurty, avec le Good Vibes Quartet et des invités.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
     },
     {
       "id": "web-trefpunt-gand-hatched-stijn-demuynck-viktor-perdieus-2027-02-17-1e3eb76a",
@@ -60980,26 +60853,6 @@
       "source": "Atrium57 (Gembloux)"
     },
     {
-      "id": "web-the-music-village-bruxelles-sax-hammond-summit-2027-02-18-92b8ce58",
-      "title": "Sax Hammond Summit !",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-18T20:30:00",
-      "end": "2027-02-18T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-80e8f9ac89ed1e65a972.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-18-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-18-20-30",
-      "summary": "Concert de jazz standards : Sax Hammond Summit.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
-    },
-    {
       "id": "nuit2-ld-15374d0a8b2c22",
       "title": "Tutu Puoane & Ewout Pierreux",
       "category": "culture",
@@ -61623,26 +61476,6 @@
       "interested_at": "2026-12-17",
       "image_credit": "L'Entrepôt · Jeremy Trossat · Google Maps",
       "image_lieu": true
-    },
-    {
-      "id": "web-the-music-village-bruxelles-chrystel-wautier-gospel-quin-2027-02-19-edebf59a",
-      "title": "Chrystel Wautier Gospel Quintet",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-19T20:30:00",
-      "end": "2027-02-19T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a8b23cdb814ef911e61a.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-19-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-19-20-30",
-      "summary": "Concert Swing avec le quintet gospel de Chrystel Wautier.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
     },
     {
       "id": "wp-flordi-dj-set-electro-vinyl-tape-2027-02-19-c618358e",
@@ -62978,26 +62811,6 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "web-the-music-village-bruxelles-super-ska-tribute-to-the-ska-2027-02-21-52312d53",
-      "title": "Super Ska tribute to the Skatalites",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-21T20:30:00",
-      "end": "2027-02-21T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1e01e8613f698d6bdd32.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-21-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-21-20-30",
-      "summary": "Concert ska, jazz et reggae en hommage aux Skatalites, par Super Ska.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
-    },
-    {
       "id": "nuit2-centre-culturel-de-hannut-cr-ation-de-jeux-de-soci-t-2027-02-22-b37081b6",
       "title": "Création de jeux de société",
       "category": "culture",
@@ -63190,26 +63003,6 @@
       "tickets": "https://www.ticketmaster.be/event/tim-ripper-owens-tickets/627424450",
       "address": "Place du Martyr, 16, 4800 Verviers",
       "time_known": true
-    },
-    {
-      "id": "web-the-music-village-bruxelles-skander-toine-s-afro-latin-g-2027-02-22-7047c912",
-      "title": "Skander & Toine's Afro-Latin groove band",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-22T20:30:00",
-      "end": "2027-02-22T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-bd95e38d419946d33c67.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-22-20-31",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-22-20-31",
-      "summary": "Afro Latin Jam avec le groupe afro-latin groove de Skander et Toine.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
     },
     {
       "id": "web-trefpunt-gand-maandagconcert-ricky-maddocks-2027-02-22-1a69d692",
@@ -63756,26 +63549,6 @@
       "time_known": true
     },
     {
-      "id": "web-the-music-village-bruxelles-pianio-trio-montana-rahola-h-2027-02-24-1f536c20",
-      "title": "Pianio Trio - Montana / Rahola / Hurty",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-24T20:30:00",
-      "end": "2027-02-24T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-408698390d1fa59268f6.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-24-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-24-20-30",
-      "summary": "Carte blanche à Basile Rahola et Pierre Hurty, en trio piano avec Montana.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
-    },
-    {
       "id": "fbx-1602184244713419",
       "title": "Serge Simonart - Rock 'n' Roll Stories in De Casino!",
       "category": "concert",
@@ -64152,26 +63925,6 @@
       "time_known": true
     },
     {
-      "id": "web-the-music-village-bruxelles-val-rie-chane-tef-akoda-kreo-2027-02-25-52d5faf0",
-      "title": "Valérie Chane tef // AKODA Kreol Jazz (feat. Géraldine Laurent)",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-25T20:30:00",
-      "end": "2027-02-25T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d9c0cb9410a3403a430a.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-25-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-25-20-30",
-      "summary": "Concert Kreol Jazz de Valérie Chane tef, avec Géraldine Laurent.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
-    },
-    {
       "id": "web-caf-cabron-anvers-cal-neva-2027-02-25-a7a6fc43",
       "title": "Cal Neva",
       "category": "concert",
@@ -64330,6 +64083,28 @@
       "source": "Facebook (extension)",
       "interested": 392,
       "interested_at": "2026-12-17"
+    },
+    {
+      "id": "wp-centre-culturel-haute-sambre-thuin-cin-club-lobbes-un-mo-2027-02-26-c5019890",
+      "title": "Ciné-club à Lobbes : Un monde merveilleux",
+      "category": "culture",
+      "venue": "Salon communal de Lobbes",
+      "city": "Lobbes",
+      "lat": 50.3539308,
+      "lon": 4.2386582,
+      "start": "2027-02-26T19:00:00",
+      "end": "2027-02-26T22:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b23024307b3cae50cfac.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/cine-club-a-lobbes-un-monde-merveilleux/",
+      "url": "http://www.centreculturelhautesambre.be/events/",
+      "summary": "De Giulio Callegari avec Blanche Gardin et Laly Mercier, comédie satirique de science-fiction, 2025, 1h18. Dans un futur un peu trop proche où les humains dépendent des robots, Max, une ancienne prof réfractaire à la technologie, vivote avec sa fille grâce à des petites combines. Elle a un plan : ki",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Centre culturel Haute Sambre"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
     },
     {
       "id": "fbx-1956935221936770",
@@ -64817,26 +64592,6 @@
       "tickets": "https://www.ticketmaster.be/event/gaspar-claus-tickets/1709964940",
       "address": "Place Polyvalente, 1348 Louvain-la-Neuve",
       "time_known": true
-    },
-    {
-      "id": "web-the-music-village-bruxelles-stochelo-rosenberg-2027-02-26-54d0cdc0",
-      "title": "Stochelo Rosenberg",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-26T20:30:00",
-      "end": "2027-02-26T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-db34fa907e9d563880aa.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-26-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-26-20-30",
-      "summary": "Concert Gypsy Jazz avec Stochelo Rosenberg.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
     },
     {
       "id": "web-cactus-bruges-the-reytons-2027-02-27-2cfdb466",
@@ -65915,26 +65670,6 @@
       "time_known": true
     },
     {
-      "id": "web-the-music-village-bruxelles-nawajo-s-band-2027-02-28-d6afccbe",
-      "title": "Nawajo's Band",
-      "category": "concert",
-      "venue": "The Music Village",
-      "city": "Bruxelles",
-      "lat": 50.8469,
-      "lon": 4.351,
-      "start": "2027-02-28T20:30:00",
-      "end": "2027-02-28T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d53c2eefa9d30aeddb4b.jpg",
-      "page_url": "https://www.themusicvillage.com/en/concerts/2027-02-28-20-30",
-      "url": "https://www.themusicvillage.com/en/concerts/2027-02-28-20-30",
-      "summary": "Concert Afro Jazz avec le Nawajo's Band.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "The Music Village (Bruxelles)"
-    },
-    {
       "id": "wp-filmhuis-klappei-anvers-mom6-make-it-to-mark-debat-rond--2027-03-01-de843d85",
       "title": "MOM6*: Make it to mark + debat rond digitaal welzijn bij jongeren",
       "category": "cinema",
@@ -66950,6 +66685,28 @@
       "source": "manuel",
       "time_known": true,
       "price_max": 37.0
+    },
+    {
+      "id": "wp-centre-culturel-haute-sambre-thuin-expo-32-mon-seul-d-si-2027-03-05-ff560c6b",
+      "title": "Expo#32 « À mon seul désir » par É l é n o i r e D o r é & créations de l’espace femmes de « Vie Féminine Charleroi Thuin »",
+      "category": "expo",
+      "venue": "Salles polyvalentes du Centre culturel Haute Sambre",
+      "city": "Thuin",
+      "lat": 50.3397445,
+      "lon": 4.2870475,
+      "start": "2027-03-05T19:00:00",
+      "end": "2027-03-27T17:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7d28eeaa779ed0855e92.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/expo32-a-mon-seul-desir-par-e-l-e-n-o-i-r-e-d-o-r-e-creations-de-lespace-femmes-de-vie-feminine-charleroi-thuin/",
+      "url": "https://www.facebook.com/profile.php?id=100064623104481",
+      "summary": "En collaboration avec l’espace femmes de Vie Féminine , cycle Femmes en Sambre. Double exposition mêlant des créations réalisées par l’espace femmes de Thuin, lié à Vie Féminine, et des œuvres d’ É l é n o i r e D o r é, dans le cadre du cycle « Femmes en Sambre » autour de la journée des Droits des",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Centre culturel Haute Sambre"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
     },
     {
       "id": "web-op-ra-royal-de-wallonie-hubi-ka-le-baiser-2027-03-05",
@@ -68397,6 +68154,28 @@
       "time_known": true
     },
     {
+      "id": "wp-centre-culturel-haute-sambre-thuin-exploration-du-monde--2027-03-10-fe6b323a",
+      "title": "Exploration du Monde « Les Naxi aux confins de la Chine »",
+      "category": "culture",
+      "venue": "Salle « L’Arcadia »",
+      "city": "Thuillies",
+      "lat": 50.3055495,
+      "lon": 4.339145,
+      "start": "2027-03-10T19:00:00",
+      "end": "2027-03-10T21:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6dc8aab62fca844c005d.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/exploration-du-monde-les-naxi-aux-confins-de-la-chine/",
+      "url": "https://www.centreculturelhautesambre.be/event/exploration-du-monde-les-naxi-aux-confins-de-la-chine/",
+      "summary": "Film présenté par Patrick Mathé. Plonger au cœur des traditions millénaires, dans la région du « pays des femmes », le pays des Naxi, à la recherche de la splendeur passée, confrontée à la modernisation rapide du pays. Partir sur les pas de Joseph Rock, un explorateur qui vécut en Chine entre 1920 e",
+      "price_from": 12.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Centre culturel Haute Sambre"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
+    },
+    {
       "id": "fbx-899995659586500",
       "title": "Hans Cools - 'Zolang de voorraad strekt' - Genk",
       "category": "theatre",
@@ -69465,6 +69244,28 @@
       "end_known": true
     },
     {
+      "id": "wp-centre-culturel-haute-sambre-thuin-workshop-vaisselle-et-2027-03-13-f6bd588b",
+      "title": "Workshop : Vaisselle et empreinte",
+      "category": "workshop",
+      "venue": "Salles polyvalentes du Centre culturel Haute Sambre",
+      "city": "Thuin",
+      "lat": 50.3397445,
+      "lon": 4.2870475,
+      "start": "2027-03-13T13:00:00",
+      "end": "2027-03-13T16:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-908e00c2d65c5902ef1b.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/workshop-vaisselle-et-empreinte/",
+      "url": "https://www.centreculturelhautesambre.be/events/",
+      "summary": "Modeler la terre et y inscrire de la nature pour façonner utilitaire (Pour tous à partir de 12 ans) Le samedi 13 mars de 13h à 16h au Centre culturel Haute Sambre, Rue des Nobles, 32 – 6530 Thuin. P.A.F. : 30€ Infos et réservations : – 071/59.71.04 – www.centreculturelhautesambre.be",
+      "price_from": 30.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "C.E.C. LaSouris QuiCrée"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
+    },
+    {
       "id": "fbx-1086723287755894",
       "title": "Visite de l'exposition Pierre Tombal en présence de l'auteur & séance de dédicace",
       "category": "expo",
@@ -70167,6 +69968,30 @@
       "source": "manuel"
     },
     {
+      "id": "wp-commune-de-houyet-marche-adeps-de-houyet-2027-03-14-506df3e4",
+      "title": "Marche Adeps de Houyet",
+      "category": "flea",
+      "venue": "Ecole de Houyet",
+      "city": "Houyet",
+      "lat": 50.2280787,
+      "lon": 5.0089023,
+      "start": "2027-03-14T00:00:00",
+      "end": "2027-03-14T23:59:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d4fe29e5ba4f774433e1.jpg",
+      "page_url": "https://houyet.be/event/marche-adeps-de-houyet/",
+      "url": "https://houyet.be/event/marche-adeps-de-houyet/",
+      "summary": "Marche adeps à Houyet, au départ de l'École de Houyet (rue de l'Hileau 17), avec des parcours de 5, 10, 15 et 20 km. L'événement est classé dans la catégorie Sports & randonnées.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Sports & randonnées"
+      ],
+      "source": "Commune de Houyet",
+      "end_known": true,
+      "address": "Rue de l'Hileau 17, 5560 Houyet"
+    },
+    {
       "id": "wp-commune-de-brunehaut-45e-bourse-des-collectionneurs-2027-03-14-a8f2dd4c",
       "title": "45e Bourse des Collectionneurs",
       "category": "culture",
@@ -70235,6 +70060,32 @@
       "time_known": true,
       "end_known": true,
       "address": "Avenue des Thermes 78B, 4050 Chaudfontaine"
+    },
+    {
+      "id": "wp-centre-culturel-haute-sambre-thuin-cin-familles-lobbes-s-2027-03-14-c37c9242",
+      "title": "Ciné-Familles à Lobbes : Sirocco et le Royaume des Courants",
+      "category": "culture",
+      "venue": "Salles polyvalentes du Centre culturel Haute Sambre",
+      "city": "Thuin",
+      "lat": 50.3397445,
+      "lon": 4.2870475,
+      "start": "2027-03-14T10:00:00",
+      "end": "2027-03-14T12:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b95dbd6f80365ed57a1c.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/cine-familles-sirocco/",
+      "url": "https://www.centreculturelhautesambre.be/events/",
+      "summary": "De Benoît Chieux, aventure, 2023, 1h15. Alors qu’elles sont gardées chez Agnès, Juliette et Carmen sont transportées dans le monde fantastique d’un livre écrit par elle. Transformées en chat, elles sont faites prisonnières par un roi batracien, qui offre l’une en mariage à son fils, et l’autre à une",
+      "price_from": 5.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Centre culturel Haute Sambre"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)",
+      "price_max": 5.0,
+      "time_known": true,
+      "end_known": true,
+      "address": "Rue des Nobles, 32, 6530 Thuin"
     },
     {
       "id": "wp-centre-culturel-de-beauraing-dimanche-du-livre-2027-03-14-824de2c8",
@@ -71855,6 +71706,28 @@
       "source": "Whalll (Woluwe-Saint-Pierre)",
       "time_known": true,
       "address": "Avenue du Chant d'Oiseau 40, 1150 Bruxelles"
+    },
+    {
+      "id": "wp-centre-culturel-haute-sambre-thuin-ap-ro-graines-2027-03-19-2dc588f0",
+      "title": "Apéro-Graines",
+      "category": "culture",
+      "venue": "Salles polyvalentes du Centre culturel Haute Sambre",
+      "city": "Thuin",
+      "lat": 50.3397445,
+      "lon": 4.2870475,
+      "start": "2027-03-19T17:00:00",
+      "end": "2027-03-19T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d2b60bf4782c64e8a9a4.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/apero-graines-4/",
+      "url": "https://www.centreculturelhautesambre.be/events/",
+      "summary": "Vous connaissez les grainothèques … ? Nous vous proposons le même principe mais autour d’un petit verre, discussions et échanges. Un moment convivial de partages, de conseils, de plantes et de graines en bonne compagnie. (Pour tous). Vendredi 19 mars 2027 à partir de 17h au Centre culturel Haute Sam",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "C.E.C. LaSouris QuiCrée"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
     },
     {
       "id": "fbx-1762855681641919",
@@ -74277,6 +74150,28 @@
       "source": "manuel"
     },
     {
+      "id": "wp-centre-culturel-haute-sambre-thuin-cin-club-thuin-emilia-2027-03-26-aac9294a",
+      "title": "Ciné-club à Thuin : Emilia Pérez",
+      "category": "culture",
+      "venue": "Salles polyvalentes du Centre culturel Haute Sambre",
+      "city": "Thuin",
+      "lat": 50.3397445,
+      "lon": 4.2870475,
+      "start": "2027-03-26T19:00:00",
+      "end": "2027-03-26T21:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6e8d2fef9045ff693182.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/cine-club-a-thuin-emilia-perez/",
+      "url": "https://www.centreculturelhautesambre.be/events/",
+      "summary": "De Jacques Audiard avec Karla Sofia Gascon, Selena Gomez, Zoe Saldaña et Adriana Paz, drame musical, 2024, 2h12. Surqualifiée et surexploitée, Rita use de ses talents d’avocate au service d’un gros cabinet plus enclin à blanchir des criminels qu’à servir la justice. Mais une porte de sortie inespéré",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Centre culturel Haute Sambre"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
+    },
+    {
       "id": "nuit2-zik-zak-ittre-king-king-uk-2027-03-26-441eab7d",
       "title": "King King (UK)",
       "category": "concert",
@@ -74643,6 +74538,28 @@
       "source": "Centre culturel de Soignies"
     },
     {
+      "id": "wp-centre-culturel-haute-sambre-thuin-spectacle-humour-il-t-2027-03-27-38540977",
+      "title": "Spectacle humour « Il était une joie » par Laetitia Mampaka",
+      "category": "theatre",
+      "venue": "Salle « L’Arcadia »",
+      "city": "Thuillies",
+      "lat": 50.3055495,
+      "lon": 4.339145,
+      "start": "2027-03-27T20:00:00",
+      "end": "2027-03-27T22:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-59aa365dd7c382692c12.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/spectacle-humour-il-etait-une-joie-par-laetitia-mampaka/",
+      "url": "https://www.centreculturelhautesambre.be/events/",
+      "summary": "Une soirée sous le signe de la joie et de l’humour ! Un conte parodique moderne : « Une histoire royale pas comme les autres » Couronnée par les médias comme la reine de l’éloquence et passée par les scènes prestigieuses du Montreux Comedy Festival, Laetitia Mampaka propose ici un univers singulier.",
+      "price_from": 15.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Centre culturel Haute Sambre"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
+    },
+    {
       "id": "tm-Z698xZG2Z16v8z7gpd",
       "title": "EASY LOVER Tribute to PHIL COLLINS & GENESIS",
       "category": "concert",
@@ -74734,6 +74651,29 @@
       "end_known": true,
       "address": "Groenlaan 41, 9550 Herzele",
       "price_max": 10.0
+    },
+    {
+      "id": "wp-commune-de-houyet-marche-adeps-innerwhell-hulsonniaux-2027-03-28-c959bb97",
+      "title": "Marche adeps InnerWhell à Hulsonniaux",
+      "category": "flea",
+      "venue": "Houyet",
+      "city": "Houyet",
+      "lat": 50.1901302,
+      "lon": 5.0060602,
+      "start": "2027-03-28T00:00:00",
+      "end": "2027-03-28T23:59:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d4fe29e5ba4f774433e1.jpg",
+      "page_url": "https://houyet.be/event/marche-adeps-a-finnevaux/",
+      "url": "https://houyet.be/event/marche-adeps-a-finnevaux/",
+      "summary": "Marche Adeps organisée par InnerWheel à Hulsonniaux (commune de Houyet), le dimanche 28 mars 2027. Des parcours de 5, 10, 15 et 20 km sont proposés.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Sports & randonnées"
+      ],
+      "source": "Commune de Houyet",
+      "end_known": true
     },
     {
       "id": "nuit2-ld-a1cc680855a210",
@@ -79182,6 +79122,29 @@
       "tickets": "https://muziekclub4ad.stager.co/shop/default/events/111726840"
     },
     {
+      "id": "wp-commune-de-houyet-la-balade-du-coeur-2027-04-18-9f25c436",
+      "title": "La balade du coeur",
+      "category": "culture",
+      "venue": "Houyet",
+      "city": "Houyet",
+      "lat": 50.1901302,
+      "lon": 5.0060602,
+      "start": "2027-04-18T00:00:00",
+      "end": "2027-04-18T23:59:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a122059dd7e3735e3c74.jpg",
+      "page_url": "https://houyet.be/event/la-balade-du-coeur/",
+      "url": "https://houyet.be/event/la-balade-du-coeur/",
+      "summary": "Dimanche 18 avril à Haut-bois (Gesves) L’asbl un coeur poru la vie invite à sa 10ème balade du coeur Pour cette édition anniversaire, nous retrouverons les passionnés de belles mécaniques mais surtout celles et ceux qui souhaitent partager une belle journée au profit des enfants. L’apéritif sera pri",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Festivités & vie locale"
+      ],
+      "source": "Commune de Houyet",
+      "end_known": true
+    },
+    {
       "id": "nuit2-maison-culturelle-de-quaregnon-babysses-2027-04-18-8e7d40d6",
       "title": "Babysses",
       "category": "theatre",
@@ -81174,6 +81137,30 @@
       "end_known": true
     },
     {
+      "id": "wp-commune-de-houyet-marche-adeps-de-celles-2027-05-01-994acbaa",
+      "title": "Marche Adeps de Celles",
+      "category": "flea",
+      "venue": "Salle la Mirande – Celles",
+      "city": "Houyet",
+      "lat": 50.2284403,
+      "lon": 5.0077205,
+      "start": "2027-05-01T08:00:00",
+      "end": "2027-05-01T23:59:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d4fe29e5ba4f774433e1.jpg",
+      "page_url": "https://houyet.be/event/marche-adeps-de-celles/",
+      "url": "https://houyet.be/event/marche-adeps-de-celles/",
+      "summary": "Marche Adeps organisée au départ de la salle La Mirande à Celles, dans la commune de Houyet, classée dans les sports et randonnées. Les départs ont lieu de 8h à 18h, le samedi 1er mai 2027.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Sports & randonnées"
+      ],
+      "source": "Commune de Houyet",
+      "end_known": true,
+      "time_known": true
+    },
+    {
       "id": "fbx-1376493407783520",
       "title": "VGT in de kijker",
       "category": "talks",
@@ -82009,6 +81996,29 @@
       "tickets": "https://www.ticketmaster.be/event/william-boeva-drift-tickets/769426759",
       "address": "Trichterheideweg, 3500 Hasselt",
       "time_known": true
+    },
+    {
+      "id": "wp-commune-de-houyet-marche-adeps-de-ciergnon-2027-05-09-72f8161b",
+      "title": "Marche Adeps de Ciergnon",
+      "category": "flea",
+      "venue": "Houyet",
+      "city": "Houyet",
+      "lat": 50.1901302,
+      "lon": 5.0060602,
+      "start": "2027-05-09T00:00:00",
+      "end": "2027-05-09T23:59:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d4fe29e5ba4f774433e1.jpg",
+      "page_url": "https://houyet.be/event/marche-adeps-de-ciergnon/",
+      "url": "https://houyet.be/event/marche-adeps-de-ciergnon/",
+      "summary": "Marche Adeps organisée par les Marmozets de la Lesse à Ciergnon (commune de Houyet), le dimanche 9 mai 2027. Il s'agit d'une randonnée pédestre classée dans la catégorie Sports & randonnées.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Sports & randonnées"
+      ],
+      "source": "Commune de Houyet",
+      "end_known": true
     },
     {
       "id": "nuit2-ld-0e18c585b875d5",
