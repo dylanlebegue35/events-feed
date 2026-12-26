@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-25T21:41:13",
+  "genere": "2026-12-26T02:45:08",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -40,7 +40,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 42819,
+      "page_caracteres": 55804,
       "ia_a_trouve": 27,
       "gardes": 27,
       "ecartes": 0,
@@ -51,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 43272,
+      "page_caracteres": 43269,
       "ia_a_trouve": 127,
       "gardes": 127,
       "ecartes": 0,
@@ -69,9 +69,7 @@
     {
       "source": "Province de Liège",
       "ok": false,
-      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://www.provincedeliege.be",
-      "gardes": 3,
-      "ecartes": 0
+      "erreur": "dernière lecture réussie trop ancienne (2026-12-21), rien de repris : curl 28 pour https://www.provincedeliege.be"
     },
     {
       "source": "Stavelot",
@@ -85,7 +83,7 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 12590,
+      "page_caracteres": 12587,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
@@ -105,10 +103,10 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10203,
+      "page_caracteres": 10443,
       "ia_a_trouve": 9,
-      "gardes": 7,
-      "ecartes": 2,
+      "gardes": 6,
+      "ecartes": 3,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -118,8 +116,8 @@
       "ok": true,
       "page_caracteres": 13634,
       "ia_a_trouve": 15,
-      "gardes": 15,
-      "ecartes": 0,
+      "gardes": 13,
+      "ecartes": 2,
       "extrait_reponse_ia": ""
     },
     {
@@ -163,8 +161,8 @@
       "ok": true,
       "page_caracteres": 41353,
       "ia_a_trouve": 5,
-      "gardes": 4,
-      "ecartes": 1,
+      "gardes": 3,
+      "ecartes": 2,
       "extrait_reponse_ia": ""
     },
     {
@@ -192,8 +190,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -221,6 +217,8 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -245,14 +243,10 @@
       "source": "The Music Village (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 23048,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-25",
       "ia_a_trouve": 38,
-      "gardes": 38,
-      "ecartes": 0
+      "gardes": 37,
+      "ecartes": 1
     },
     {
       "source": "Kavka (Anvers)",
@@ -267,7 +261,11 @@
       "source": "Kinky Star (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-24",
+      "lu_aujourd_hui": true,
+      "page_caracteres": 5130,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
       "ia_a_trouve": 11,
       "gardes": 11,
       "ecartes": 0
@@ -296,17 +294,21 @@
       "agenda_ia": true,
       "reprise_de_la_lecture_du": "2026-12-24",
       "ia_a_trouve": 44,
-      "gardes": 13,
-      "ecartes": 31
+      "gardes": 14,
+      "ecartes": 30
     },
     {
       "source": "Magasin 4 (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-24",
-      "ia_a_trouve": 17,
+      "lu_aujourd_hui": true,
+      "page_caracteres": 9130,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 18,
       "gardes": 11,
-      "ecartes": 6
+      "ecartes": 7
     },
     {
       "source": "Chez Guillaume (Namur)",
@@ -321,7 +323,7 @@
       "source": "VK Vaartkapoen (Molenbeek)",
       "ok": false,
       "agenda_ia": true,
-      "erreur": "curl 28 pour https://www.vaartkapoen.be/en/VKconcerts",
+      "erreur": "dernière lecture trop ancienne (2026-12-20), rien de repris",
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0
@@ -331,8 +333,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 3,
-      "secondes": 62,
+      "appels_ia_du_jour": 2,
+      "secondes": 37,
       "sans_cle": false
     },
     {
@@ -346,7 +348,7 @@
       "source": "Le Comedy Ket (Bruxelles)",
       "ok": true,
       "recus": 50,
-      "gardes": 23,
+      "gardes": 26,
       "mal_formes": 0
     },
     {
@@ -409,7 +411,7 @@
       "source": "Plaza Arthouse Cinema (Mons)",
       "ok": true,
       "recus": 50,
-      "gardes": 33,
+      "gardes": 34,
       "mal_formes": 0
     },
     {
@@ -576,7 +578,7 @@
     {
       "source": "Heemhuis Amalia van Solms",
       "ok": false,
-      "erreur": "curl 92 pour https://amaliavansolms.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-25",
+      "erreur": "curl 92 pour https://amaliavansolms.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-26",
       "gardes_du_passage_precedent": 0,
       "derniere_lecture_reussie": "inconnue"
     },
@@ -647,7 +649,7 @@
       "source": "Commune de Chaudfontaine",
       "ok": true,
       "recus": 50,
-      "gardes": 14,
+      "gardes": 15,
       "mal_formes": 0
     },
     {
@@ -691,19 +693,19 @@
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 304,
+      "fiches": 300,
       "annules": 1,
-      "heures": 300,
-      "fins": 148,
-      "billets": 156,
-      "adresses": 108,
-      "positions": 160,
-      "prix": 43
+      "heures": 296,
+      "fins": 145,
+      "billets": 154,
+      "adresses": 106,
+      "positions": 157,
+      "prix": 42
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 1,
+      "pages_lues": 23,
       "pages_lues_par_ia": 25
     },
     {
@@ -720,13 +722,13 @@
       "source": "Google : photos des lieux (gratuit)",
       "ok": false,
       "erreur": "HTTP 403",
-      "a_relire": 0,
-      "jamais_cherches": 6,
+      "a_relire": 116,
+      "jamais_cherches": 9,
       "a_rechercher": 0,
       "cherches": 0,
       "trouvees": 0,
       "appels_gratuits": 6,
-      "restent": 6
+      "restent": 125
     },
     {
       "source": "Google : notes des restos et bars",
@@ -735,26 +737,26 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 4300,
-      "notes_publiees": 10101,
-      "retires": 709,
+      "notes_publiees": 9776,
+      "retires": 672,
       "exemples_retires": [
-        "Taverne pause café (Liège) : 3.8",
-        "Taverne-Grill Le Flot (Liège) : 3.9",
-        "Lunch Garden (Liège) : 3.8",
-        "Marco Polo (Liège) : 3.8",
-        "Le Vaudrée 1 (Liège) : 3.9",
-        "La Capitainerie (Liège) : 3.9",
-        "Atahualpa (Liège) : 3.9",
-        "Hong Kong Wok (Liège) : 3.8",
-        "La Cité du Dragon (Liège) : 3.9",
-        "Le Wok d'Asie (Liège) : 3.8",
-        "Le Queen Mary (Liège) : 3.9",
-        "Le Tertre (Liège) : 3.9",
-        "Mikasa (Liège) : 3.9",
-        "Mendy's (Liège) : 3.8",
-        "Tian Tian (Liège) : 3.9"
+        "Lunch Garden (Tournai) : 3.8",
+        "Pizzeria Adriatic (Tournai) : 3.1",
+        "Le Boudoir (Tournai) : 3.8",
+        "Chez Cheng (Tournai) : 3.8",
+        "L'Original Pizza (Tournai) : 3.9",
+        "Tiffany's (Tournai) : 3.8",
+        "Lombardia (Anvers) : 3.9",
+        "Brasserie 1920 (Anvers) : 3.8",
+        "Mandarin (Anvers) : 3.9",
+        "Berlin (Anvers) : 3.8",
+        "Muradim (Anvers) : 3.9",
+        "Ninja (Anvers) : 3.7",
+        "'t Hof van Eden (Anvers) : 3.5",
+        "Sushi Palace (Takeaway) (Anvers) : 3.8",
+        "Kaiseki (Anvers) : 3.9"
       ],
-      "a_lire": 1415
+      "a_lire": 1418
     },
     {
       "source": "Friteries et fast-food",
@@ -765,8 +767,8 @@
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 0,
-      "cartes": 2702,
+      "sites_lus": 15,
+      "cartes": 2706,
       "reservations": 267
     },
     {
@@ -779,10 +781,15 @@
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14607,
-      "nouvelles": 2,
-      "changent_de_lieu": 0,
-      "exemples_changent_de_lieu": [],
+      "gardees": 14605,
+      "nouvelles": 41,
+      "changent_de_lieu": 4,
+      "exemples_changent_de_lieu": [
+        "le-clou-dore-namur",
+        "le-metropole-namur",
+        "le-passage-namur",
+        "moment-liege"
+      ],
       "reservees_aux_hebergements": 3108
     },
     {
@@ -798,21 +805,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 11163,
-      "fichiers_ecrits": 0,
+      "references": 11195,
+      "fichiers_ecrits": 255,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2936,
-      "total": 3901,
+      "avec_photo": 2923,
+      "total": 3881,
       "copiees_dans_posters": 1,
       "grandes_versions": 88,
       "photos_du_lieu": 137,
-      "copies_effacees": 0,
-      "pages_relues": 33,
-      "secondes": 53
+      "copies_effacees": 26,
+      "pages_relues": 8,
+      "secondes": 36
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -823,19 +830,19 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1348,
-      "proposables_avec_photo": 983,
+      "proposables": 1345,
+      "proposables_avec_photo": 980,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 2042691
     }
   ],
-  "avec_image": 2936,
-  "total": 3901,
+  "avec_image": 2923,
+  "total": 3881,
   "photos": {
-    "sans_photo": 965,
+    "sans_photo": 958,
     "raisons": {
-      "aucune image": 864,
+      "aucune image": 857,
       "adresse Facebook qui expire": 7,
       "image trop lourde": 5,
       "jamais vérifiable": 50,
@@ -915,78 +922,6 @@
         "titre": "Ciné-Famille de Noël 2026",
         "lieu": "Place du Bronze 15, La Roche-en-Ardenne, Belgium",
         "ville": "La Roche-en-Ardenne",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1454466486883529",
-        "titre": "Merry Christmas with Jefken (Comme Ça)",
-        "lieu": "Comme Ça Aalst",
-        "ville": "Alost",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2356597764745169",
-        "titre": "Noël aux Jeux : The Family After Party",
-        "lieu": "Jeux d'Hiver",
-        "ville": "Bruxelles",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1520816619995743",
-        "titre": "🎄 L’After Dinde au Nauti 🦃",
-        "lieu": "Rue de Montigny 104, 6000 Charleroi, Belgium",
-        "ville": "Charleroi",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1662273771447796",
-        "titre": "Passage du Père Noël Bray Levant de Mons",
-        "lieu": "rue de Beaulieu 4, 7130",
-        "ville": "Binche",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-991801433732102",
-        "titre": "Masse Critique Namur - 🎅Le Père Nöel est un cycliste 🚲",
-        "lieu": "Place d'Armes, 5000 Namur, Belgique",
-        "ville": "Namur",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2062912024668170",
-        "titre": "Le Père Noël est-il un Bouchonneux?",
-        "lieu": "quai Marché au Poisson 23, 7500 Tournai, Belgium",
-        "ville": "Tournai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1063575612719072",
-        "titre": "Les vendredis de l'impro — 25 décembre",
-        "lieu": "Rue du Pont d'Yves 36, 5650 Walcourt, Belgique",
-        "ville": "Walcourt",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-918636057905135",
-        "titre": "Chrismas Cale",
-        "lieu": "2 rue de gembloux, 1450 Chastre, Belgium",
-        "ville": "Chastre",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1889907635501189",
-        "titre": "Kerstquiz Ypsilon 2026",
-        "lieu": "Jeugdhuis Ypsilon",
-        "ville": "Alost",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -2461,32 +2396,104 @@
         "ville": "Chaudfontaine",
         "source": "Facebook (extension)",
         "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2821816754881879",
+        "titre": "Atelier « Les bocaux & conserves » à Éghezée",
+        "lieu": "Rue de Winée 15, 5310 Éghezée, Belgium",
+        "ville": "Éghezée",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1899960844328361",
+        "titre": "YLITYS [NOËL AU THÉÂTRE]",
+        "lieu": "Place du Châtelet 7a, 4960 Malmédy, Belgium",
+        "ville": "Malmedy",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1109686675427982",
+        "titre": "Choucroute du Nouvel An + karaoké autotuné",
+        "lieu": "PULP Brasserie Urbaine",
+        "ville": "Liège",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1453439106503526",
+        "titre": "Karaoké ou pas OK + DJ SET",
+        "lieu": "Rue François Hittelet, 156A, 5190 Jemeppe-sur-Sambre, Belgiu",
+        "ville": "Jemeppe-sur-Sambre",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-40498814029733280",
+        "titre": "La Corr’Huy’da",
+        "lieu": "Rue des Trois-Ponts, 2, Huy, Belgique",
+        "ville": "Huy",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1860073975342237",
+        "titre": "Souper choucroute",
+        "lieu": "Rue Docteur Fontaine 14, 7050 Jurbise, Belgium",
+        "ville": "Jurbise",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2387712375297442",
+        "titre": "Ultra Tagada",
+        "lieu": "2 rue de Corroy, 1325 Chaumont-Gistoux, Belgium",
+        "ville": "Chaumont-Gistoux",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-salon-de-tango-2027-01-02",
+        "titre": "Salon de tango",
+        "lieu": "Danshuis De Ingang",
+        "ville": "Gand",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-4692660437647902",
+        "titre": "Back to 2000's à Hannut (Helmut Fritz et Boris)",
+        "lieu": "Marché couvert d'Hannut",
+        "ville": "Hannut",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 3901,
-    "photo": 2936,
-    "debut": 3406,
-    "fin": 1451,
-    "prix": 1310,
-    "reservation": 2441,
-    "adresse": 3762
+    "total": 3881,
+    "photo": 2923,
+    "debut": 3401,
+    "fin": 1441,
+    "prix": 1324,
+    "reservation": 2431,
+    "adresse": 3741
   },
-  "minutes": 10.2,
+  "minutes": 9.7,
   "durees": {
-    "Spa-Francorchamps": 12,
+    "Spa-Francorchamps": 9,
     "Manuel": 0,
-    "Pages web (IA)": 168,
-    "Agendas WordPress": 131,
+    "Pages web (IA)": 145,
+    "Agendas WordPress": 127,
     "Dépôt": 0,
     "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 25,
-    "Doublons": 1,
-    "Pages des billetteries": 117,
-    "Lieux": 99,
-    "Photos des événements": 53,
+    "Ticketmaster": 27,
+    "Doublons": 0,
+    "Pages des billetteries": 144,
+    "Lieux": 88,
+    "Photos des événements": 36,
     "Photos des hôtels": 0
   }
 }
