@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T02:45:08",
+  "generated": "2026-12-26T11:27:21",
   "events": [
     {
       "id": "web-visithuy-l-invention-cach-e-2026-05-25",
@@ -33,17 +33,17 @@
       "start": "2026-10-16T10:00:00",
       "end": "2027-03-07T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/grand-curtius-paganini-portrait.jpg",
-      "page_url": "https://www.grandcurtius.be/index%2ephp/fr/actualites/exposition/quand-paganini-rencontre-ysaye-les-violons-des-diables",
-      "url": "https://www.grandcurtius.be/index%2ephp/fr/actualites/exposition/quand-paganini-rencontre-ysaye-les-violons-des-diables",
-      "summary": "Exposition au Grand Curtius de Liège (16 oct. 2026 – 7 mars 2027) sur l'héritage de Niccolò Paganini et son influence sur l'école liégeoise du violon. On y voit manuscrits autographes, guitare personnelle de Paganini, instruments historiques et quatorze archets anciens.",
-      "price_from": 6.0,
+      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/exposition/quand-paganini-rencontre-ysaye-les-violons-des-diables",
+      "url": "https://www.grandcurtius.be/index.php/fr/actualites/exposition/quand-paganini-rencontre-ysaye-les-violons-des-diables",
+      "summary": "Au Grand Curtius de Liège, l'exposition présente la guitare de Paganini, des manuscrits autographes et quatorze archets historiques. Elle retrace la filiation de Paganini à Ysaÿe au sein de l'École liégeoise du violon.",
+      "price_from": 1.25,
       "free": false,
       "audience": [],
       "tags": [
         "découverte"
       ],
       "source": "Grand Curtius (Liège)",
-      "price_max": 10.0,
+      "time_known": true,
       "image_credit": "Grand Curtius – Ville de Liège"
     },
     {
@@ -4061,7 +4061,7 @@
     {
       "id": "web-caf-cabron-anvers-gigi-d-antonio-2026-12-26-3db0dcaa",
       "title": "Gigi d'Antonio",
-      "category": "party",
+      "category": "concert",
       "venue": "Café Cabron",
       "city": "Anvers",
       "lat": 51.2212,
@@ -4071,7 +4071,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Soirée au Café Cabron avec Gigi d'Antonio, en DJ set et en live.",
+      "summary": "Soirée DJ et live au muziekcafé Cabron, à Anvers.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -13623,10 +13623,7 @@
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [
-        "découverte",
-        "entre potes"
-      ],
+      "tags": [],
       "source": "Pays de Herve"
     },
     {
@@ -13772,9 +13769,9 @@
       "start": "2027-01-03T14:00:00",
       "end": "2027-01-03T16:30:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a1353719b0b3b42aacf5.jpg",
-      "page_url": "https://www.grandcurtius.be/index%2ephp/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
-      "url": "https://www.grandcurtius.be/index%2ephp/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
-      "summary": "Atelier créatif pour enfants de 6 à 12 ans accompagnés : chacun fabrique un violon imaginaire avec carton, papier et matériaux de récupération. Inspiré de l'exposition « Quand Paganini rencontre Ysaÿe », il a lieu au Grand Curtius, à Liège.",
+      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
+      "url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
+      "summary": "Les enfants de 6 à 12 ans, accompagnés, créent à partir de carton, papier et matériaux de récupération un violon imaginaire inspiré de l'exposition « Quand Paganini rencontre Ysaÿe ». L'atelier est gratuit au Grand Curtius, à Liège, avec réservation en ligne.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -16499,11 +16496,11 @@
       "lat": 50.8763707,
       "lon": 4.3374357,
       "start": "2027-01-07T10:00:00",
-      "end": "2027-01-07T10:00:00",
+      "end": "2027-01-07T11:30:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b71eecea6856b7e7c6d0.jpg",
       "page_url": "https://www.abconcerts.be/fr/agenda/gelukkig-zijn-sessie-gc-essegem/a10Qw00000PrqenIAB",
       "url": "https://www.abconcerts.be/fr/agenda/gelukkig-zijn-sessie-gc-essegem/a10Qw00000PrqenIAB",
-      "summary": "Pratiquez le néerlandais à Bruxelles en chantant !",
+      "summary": "Séance de chant collectif pour pratiquer le néerlandais sur des classiques néerlandophones, accompagnée d'un pianiste et d'un chef de chœur, avec paroles et boisson fournies. Ouverte à tous, sans talent requis, sur inscription obligatoire.",
       "price_from": null,
       "free": true,
       "audience": [],
@@ -16511,7 +16508,9 @@
         "gratuit"
       ],
       "source": "Ancienne Belgique (Bruxelles)",
-      "address": "rue Leopold I 1090 Jette 1090 Jette"
+      "end_known": true,
+      "address": "rue Leopold I 1090 Jette 1090 Jette",
+      "time_known": true
     },
     {
       "id": "nuit2-ld-7465b4868f2d9c",
@@ -18889,8 +18888,8 @@
       "lon": 4.323195,
       "start": "2027-01-08T20:30:00",
       "end": "2027-01-08T23:00:00",
-      "free": null,
-      "price_from": null,
+      "free": false,
+      "price_from": 15.0,
       "url": "https://ploef.eu/fr/events/concert-de-chanson-metissee-yanu/",
       "page_url": "https://ploef.eu/fr/events/concert-de-chanson-metissee-yanu/",
       "summary": "Yanu revient chez PLOEF! Au départ d'un groupe jouant exclusivement de la percussion africaine, Yanu s'est petit à petit enrichi de nouveaux musiciens et donc, de nouveaux univers musicaux menant ainsi vers une \"world infusion\", mélange de musiques du monde comme la bossa, la samba, le reggae, le fu",
@@ -18899,7 +18898,8 @@
       "tags": [],
       "source": "manuel",
       "time_known": true,
-      "end_known": true
+      "end_known": true,
+      "price_max": 15.0
     },
     {
       "id": "nuit2-ld-6945458980294c",
@@ -21888,8 +21888,8 @@
       "interested_at": "2026-12-17"
     },
     {
-      "id": "web-grand-curtius-li-ge-visite-enfants-li-ge-au-moyen-ge-2027-01-10",
-      "title": "Visite enfants : Liège au Moyen Âge",
+      "id": "web-grand-curtius-li-ge-visite-en-famille-li-ge-au-moyen-ge-2027-01-10",
+      "title": "Visite en famille : Liège au Moyen Âge",
       "category": "family",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -21898,9 +21898,9 @@
       "start": "2027-01-10T14:00:00",
       "end": "2027-01-10T14:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-bb55aea97be9ed343dbb.jpg",
-      "page_url": "https://www.grandcurtius.be/index%2ephp/fr/actualites/agenda/visite-enfants-liege-au-moyen-age",
-      "url": "https://www.grandcurtius.be/index%2ephp/fr/actualites/agenda/visite-enfants-liege-au-moyen-age",
-      "summary": "Visite guidée pour les enfants de 6 à 12 ans, accompagnés d'un adulte, qui explore Liège au Moyen Âge à travers les œuvres du musée. Les enfants observent et questionnent les sculptures et découvrent l'histoire de la cité médiévale, de Notger à saint Lambert.",
+      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/visite-enfants-liege-au-moyen-age",
+      "url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/visite-enfants-liege-au-moyen-age",
+      "summary": "Visite guidée pour les enfants de 6 à 12 ans accompagnés d'un adulte, pour découvrir Liège au Moyen Âge à travers les œuvres du musée. Les participants observent les sculptures et découvrent des figures comme Notger, saint Lambert ou le chevalier Antoine.",
       "price_from": 6.0,
       "free": false,
       "audience": [
@@ -23774,7 +23774,7 @@
     },
     {
       "id": "web-les-grignoux-cin-ma-li-ge-fini-de-rire-l-humour-politique-au-garde-vous-2027-01-",
-      "title": "Fini de rire ! L’humour politique au garde-à-vous ?",
+      "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
       "category": "cinema",
       "venue": "le Parc",
       "city": "Liège",
@@ -23785,13 +23785,12 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a72acdcddcbe4f44c105.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3239/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
       "url": "https://www.grignoux.be/fr/evenement/3239/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
-      "summary": "Avant-première du documentaire « Fini de rire ! », qui retrace la censure de l'humour politique dans l'audiovisuel français, de Sarkozy à Macron. Elle est suivie d'une rencontre avec l'humoriste Florence Mendez et la journaliste Maïté Warland, avec stands associatifs et verre de l'amitié dès 19h.",
-      "price_from": 8.0,
-      "free": false,
+      "summary": "Avant-première du documentaire « Fini de rire ! » sur la censure des humoristes politiques en France, des Guignols de l'info à France Inter. Suivie d'une rencontre avec Florence Mendez (humoriste) et Maïté Warland (journaliste), stands associatifs dès 19h.",
+      "price_from": null,
+      "free": null,
       "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
-      "price_max": 8.0,
       "time_known": true
     },
     {
@@ -24537,7 +24536,7 @@
     },
     {
       "id": "web-les-grignoux-cin-ma-li-ge-fini-de-rire-l-humour-politique-au-garde-vous-2027-01-",
-      "title": "Fini de rire ! L’humour politique au garde-à-vous ?",
+      "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
       "category": "cinema",
       "venue": "Caméo",
       "city": "Liège",
@@ -24548,13 +24547,12 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c64321bf3170364c0af1.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3240/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
       "url": "https://www.grignoux.be/fr/evenement/3240/fini-de-rire-lrsquohumour-politique-au-garde-a-vous-",
-      "summary": "Projection du documentaire « Fini de rire ! » sur la censure des humoristes politiques à la télévision française, de Sarkozy à Macron. Suivie d'une rencontre en présence de la journaliste Céline Gautier et d'un humoriste, dans le cadre de la rentrée associative.",
-      "price_from": 8.0,
-      "free": false,
+      "summary": "Documentaire sur la censure de l'humour politique à la télévision française, des Guignols de l'info aux chroniqueurs de France Inter, de Sarkozy à Macron. Suivi d'une rencontre avec un journaliste, un membre d'un collectif associatif et un humoriste.",
+      "price_from": null,
+      "free": null,
       "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
-      "price_max": 8.0,
       "time_known": true
     },
     {
@@ -27295,7 +27293,7 @@
       "price_from": null,
       "url": "https://ploef.eu/fr/events/vernissage-de-lexpo-le-blanc-nexiste-pas-jean-luc-neckelbrouck/",
       "page_url": "https://ploef.eu/fr/events/vernissage-de-lexpo-le-blanc-nexiste-pas-jean-luc-neckelbrouck/",
-      "summary": "Hommage à Jean-Luc : L'œuvre d'une vie tout en sensibilité exposée à Jette À l'approche du troisième anniversaire de sa disparition en mars prochain, l’univers artistique de Jean-Luc s’invite à Jette, la commune où il vivait, pour un hommage vibrant. Près de trois ans après son départ, cet artiste p",
+      "summary": "Vernissage de l'exposition « Le blanc n'existe pas », hommage au peintre Jean-Luc Neckelbrouck, avec des huiles sur toile : paysages de Venise, du lac Balaton et du Sud de la France, et une série de trois tableaux de l'église de Laeken. L'exposition est visible pendant les heures d'ouverture de PLOE",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d00aea1dd5e57c97e6a5.jpg",
       "audience": [],
       "tags": [],
@@ -28942,8 +28940,8 @@
       "address": "Route Charlemagne 20, Couvin"
     },
     {
-      "id": "web-grand-curtius-li-ge-la-crim-en-2027-maigret-toujours-d-actualit-2027-01-16",
-      "title": "La Crim' en 2027 : Maigret, toujours d'actualité ?",
+      "id": "web-grand-curtius-li-ge-conf-rence-la-crim-en-2027-maigret-toujours-d-actualit-2027-",
+      "title": "Conférence : La Crim' en 2027, Maigret toujours d'actualité ?",
       "category": "talks",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -28952,14 +28950,12 @@
       "start": "2027-01-16T10:30:00",
       "end": "2027-01-16T12:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-72c35cf01b8c987b9fed.jpg",
-      "page_url": "https://www.grandcurtius.be/index%2ephp/fr/actualites/agenda/conference-la-crim-en-2027-maigret-toujours-dactualite",
-      "url": "https://www.grandcurtius.be/index%2ephp/fr/actualites/agenda/conference-la-crim-en-2027-maigret-toujours-dactualite",
-      "summary": "Conférence de François Périlleux, ancien patron de la Crim' de Liège, sur les méthodes d'enquête en homicide : médecine légale, ADN, balistique, toxicologie. Elle interroge aussi l'actualité du commissaire Maigret de Georges Simenon face aux méthodes modernes.",
+      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/conference-la-crim-en-2027-maigret-toujours-dactualite",
+      "url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/conference-la-crim-en-2027-maigret-toujours-dactualite",
+      "summary": "Conférence de François Périlleux, ancien patron de la Crim' de Liège, sur les méthodes d'enquête en homicide : médecine légale, ADN, balistique, toxicologie. Elle questionne aussi la pertinence du commissaire Maigret de Simenon face aux pratiques policières actuelles.",
       "price_from": 5.0,
       "free": false,
-      "audience": [
-        "adult"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Grand Curtius (Liège)",
       "end_known": true,
@@ -29245,7 +29241,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-219e552e85b37f8e448c.jpg",
       "page_url": "https://www.lemporium.be/activite/ligue-bloodbowl-4/2027-01-16/",
       "url": "https://www.lemporium.be/activite-figurines/",
-      "summary": "5e saison Une rencontre par mois 1/2 finale : samedi 22 mai finale : samedi 5 juin",
+      "summary": "Journée de la 5e saison de la Ligue Bloodbowl, un jeu de figurines, à L'Emporium à Lobbes, avec une rencontre par mois. La saison se conclut par une 1/2 finale le samedi 22 mai et une finale le samedi 5 juin.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -29918,7 +29914,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8f92e4e20fa225a116dc.jpg",
       "page_url": "https://www.lemporium.be/activite/soiree-blackmoor-society-10/2027-01-16/",
       "url": "https://www.facebook.com/groups/457094646117647",
-      "summary": "Soirée Club de jeux de rôles Plus d’infos sur le groupe Facebook Blackmoor Society",
+      "summary": "Soirée du club de jeux de rôles Blackmoor Society, organisée par L'Emporium à Lobbes, dans le cadre de la série de soirées du même nom. Plus d'informations sont disponibles sur le groupe Facebook Blackmoor Society.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -30947,7 +30943,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-be70a630accb6bd13664.jpg",
       "page_url": "https://www.lemporium.be/activite/figurines-games-day-2/2027-01-17/",
       "url": "https://www.lemporium.be/activite-figurines/",
-      "summary": "",
+      "summary": "Journée « Figurines Games Day » organisée par L'Emporium à Lobbes, de 8 h à 17 h, dans la catégorie Figurines. La page ne détaille pas le programme ni les activités proposées.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -33010,7 +33006,7 @@
     },
     {
       "id": "web-grand-curtius-li-ge-cin-mus-e-anna-et-vincent-la-premi-re-fan-de-van-gogh-2027-0",
-      "title": "Cinémusée : Anna et Vincent, la première fan de Van Gogh",
+      "title": "CinéMusée : Anna et Vincent, la première fan de Van Gogh",
       "category": "cinema",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -33019,14 +33015,12 @@
       "start": "2027-01-20T12:30:00",
       "end": "2027-01-20T12:30:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f67d533e6b0c16b3c261.jpg",
-      "page_url": "https://www.grandcurtius.be/index%2ephp/fr/actualites/agenda/cinemusee-anna-et-vincent-la-premiere-fan-de-van-gogh",
-      "url": "https://www.grandcurtius.be/index%2ephp/fr/actualites/agenda/cinemusee-anna-et-vincent-la-premiere-fan-de-van-gogh",
-      "summary": "Séance Cinémusée au Grand Curtius : projection du film de Françoise Levie (2015, 62 min) sur Anna Boch, peintre et mécène qui acheta une toile à Van Gogh de son vivant. Le film retrace la personnalité méconnue de cette artiste et sa place dans la vie artistique de son époque.",
+      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/cinemusee-anna-et-vincent-la-premiere-fan-de-van-gogh",
+      "url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/cinemusee-anna-et-vincent-la-premiere-fan-de-van-gogh",
+      "summary": "Ce film de Françoise Levie (62 min, 2015) retrace l'histoire d'Anna Boch, peintre et mécène belge qui achète en 1890 l'unique toile que Van Gogh vendra de son vivant. Il explore la personnalité méconnue de cette riche héritière passionnée de peinture.",
       "price_from": 3.0,
       "free": false,
-      "audience": [
-        "adult"
-      ],
+      "audience": [],
       "tags": [
         "découverte"
       ],
@@ -33919,7 +33913,7 @@
       "id": "web-les-grignoux-cin-ma-li-ge-mercredi-swing-au-caf-o-2027-01-20",
       "title": "Mercredi Swing au Caféo",
       "category": "concert",
-      "venue": "Liège",
+      "venue": "Caféo",
       "city": "Liège",
       "lat": 50.6450944,
       "lon": 5.5736112,
@@ -33975,12 +33969,11 @@
       "url": "https://www.cafecabron.be/",
       "summary": "Hardcore sludge punk au Café Cabron.",
       "price_from": null,
-      "free": true,
+      "free": null,
       "audience": [
         "young"
       ],
       "tags": [
-        "gratuit",
         "soirée"
       ],
       "source": "Café Cabron (Anvers)"
@@ -34954,7 +34947,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Garage punk rock énergique au Café Cabron.",
+      "summary": "Sweaty garage punk rock au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -34979,7 +34972,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Groupe belge de rock'n'roll au groove vintage et à l'énergie moderne.",
+      "summary": "Belgian rock ’n’ roll band blending vintage groove with modern punch.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -37156,7 +37149,7 @@
       "url": "https://www.lemporium.be/activite/apres-midi-jeux-en-famille-15/",
       "summary": "Venez passer un moment en famille à l’Emporium ! Profitez de cette après-midi pour (re)découvrir le bar à jeux de l’Emporium, venez déguster une pâtisserie et partager un moment en ludique en famille ou entre amis. accès gratuit et sans inscription (consommations à prévoir dans le salon de thé)",
       "price_from": null,
-      "free": null,
+      "free": true,
       "audience": [],
       "tags": [
         "Activité jeux de société",
@@ -40432,7 +40425,7 @@
     },
     {
       "id": "web-les-grignoux-cin-ma-li-ge-ce-qui-nous-restera-d-auschwitz-2027-01-25",
-      "title": "Ce qui nous restera d’Auschwitz",
+      "title": "Ce qui nous restera d'Auschwitz",
       "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
@@ -40443,7 +40436,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9806b0bcdccc502f99da.jpg",
       "page_url": "https://www.grignoux.be/fr/evenement/3251/ce-qui-nous-restera-drsquoauschwitz",
       "url": "https://www.grignoux.be/fr/evenement/3251/ce-qui-nous-restera-drsquoauschwitz",
-      "summary": "Projection unique du film de Jonas Luyckx, qui se rend à Oswieçim (Auschwitz) pour rencontrer ses habitants et interroger la transmission de la mémoire. En présence du réalisateur et de Julie Benegmos, petite-fille de deux rescapés des camps.",
+      "summary": "Le cinéaste liégeois Jonas Luyckx se rend à Oswieçim (Auschwitz) pour rencontrer ses habitants et interroger la transmission de la mémoire de la Shoah. Le film suit Julie Benegmos, petite-fille juive de deux rescapés, en présence du réalisateur et de la protagoniste.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -42758,7 +42751,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Post-punk alternatif au Café Cabron.",
+      "summary": "Alternative post-punk au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -42783,7 +42776,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Crock (cunty rock) avec violoncelle, batterie lourde et guitares rugueuses.",
+      "summary": "Crock (cunty rock) avec violoncelle, batterie lourde et guitares, au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -45583,7 +45576,7 @@
     },
     {
       "id": "web-grand-curtius-li-ge-concert-paganini-inspiration-2027-01-30",
-      "title": "Concert Paganini, inspiration",
+      "title": "Concert : Paganini, inspiration",
       "category": "concert",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -45592,14 +45585,12 @@
       "start": "2027-01-30T20:00:00",
       "end": "2027-01-30T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ff624ac16097b4430570.jpg",
-      "page_url": "https://www.grandcurtius.be/index%2ephp/fr/actualites/agenda/concert-paganini-inspiration",
-      "url": "https://www.grandcurtius.be/index%2ephp/fr/actualites/agenda/concert-paganini-inspiration",
-      "summary": "Concert de flûte et guitare (Amélie Debecq, Magali Rischette) : œuvres inédites dédiées à Paganini ou inspirées par son univers, avec le compositeur invité Andrea Talmelli. Il a lieu à l'Auditorium du Grand Curtius, sur réservation obligatoire.",
+      "page_url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/concert-paganini-inspiration",
+      "url": "https://www.grandcurtius.be/index.php/fr/actualites/agenda/concert-paganini-inspiration",
+      "summary": "Amélie Debecq (flûte) et Magali Rischette (guitare) interprètent des œuvres inédites inspirées par Paganini, en présence du compositeur Andrea Talmelli. Concert organisé dans le cadre de l'exposition « Quand Paganini rencontre Ysaÿe ».",
       "price_from": 15.0,
       "free": false,
-      "audience": [
-        "adult"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Grand Curtius (Liège)",
       "price_max": 15.0,
@@ -49631,7 +49622,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Hardcore et punk néerlandais au Café Cabron.",
+      "summary": "Dutch hardcore/punk au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -49656,7 +49647,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Punk, hard rock et rock alternatif au Café Cabron.",
+      "summary": "Punk, hard et alternative rock au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -51267,7 +51258,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-219e552e85b37f8e448c.jpg",
       "page_url": "https://www.lemporium.be/activite/ligue-bloodbowl-4/2027-02-06/",
       "url": "https://www.lemporium.be/activite-figurines/",
-      "summary": "5e saison Une rencontre par mois 1/2 finale : samedi 22 mai finale : samedi 5 juin",
+      "summary": "Ligue Bloodbowl en figurines, 5e saison, avec une rencontre par mois à L'Emporium à Lobbes. La demi-finale est prévue le samedi 22 mai et la finale le samedi 5 juin.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -51598,7 +51589,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8f92e4e20fa225a116dc.jpg",
       "page_url": "https://www.lemporium.be/activite/soiree-blackmoor-society-10/2027-02-06/",
       "url": "https://www.facebook.com/groups/457094646117647",
-      "summary": "Soirée Club de jeux de rôles Plus d’infos sur le groupe Facebook Blackmoor Society",
+      "summary": "Soirée club de jeux de rôles organisée à L'Emporium, à Lobbes, dans le cadre de la série Soirée Blackmoor Society. Plus d'informations sur le groupe Facebook Blackmoor Society.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -52439,7 +52430,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-be70a630accb6bd13664.jpg",
       "page_url": "https://www.lemporium.be/activite/figurines-games-day-2/2027-02-07/",
       "url": "https://www.lemporium.be/activite-figurines/",
-      "summary": "",
+      "summary": "Journée « Figurines Games Day » organisée par L'Emporium à Lobbes (rue de l'Entreville 11A), dans la catégorie Figurines. L'événement se déroule de 8 h 00 à 17 h 00 le 7 février 2027.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -53527,7 +53518,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Set de modular synth noise au Café Cabron.",
+      "summary": "Modular synth noise au Café Cabron.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -53539,8 +53530,8 @@
       "source": "Café Cabron (Anvers)"
     },
     {
-      "id": "web-caf-cabron-anvers-elphor-va-sortie-ep-2027-02-08-ce124a15",
-      "title": "Elphor Va (sortie EP)",
+      "id": "web-caf-cabron-anvers-elphor-va-ep-release-2027-02-08-65525ffd",
+      "title": "Elphor Va (EP release)",
       "category": "concert",
       "venue": "Café Cabron",
       "city": "Anvers",
@@ -53551,7 +53542,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Duo néo-industriel anversois, release de l'EP « Uncer Giedd » au Café Cabron.",
+      "summary": "Antwerp-based neo-industrial duo, release de l'EP, au Café Cabron.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -53565,7 +53556,7 @@
     {
       "id": "web-caf-cabron-anvers-hypnoskull-2027-02-08-24d1fb95",
       "title": "Hypnoskull",
-      "category": "party",
+      "category": "concert",
       "venue": "Café Cabron",
       "city": "Anvers",
       "lat": 51.2212,
@@ -53575,7 +53566,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Patrick Stevens, pionnier belge de la techno industrielle, au Café Cabron.",
+      "summary": "Belgian industrial techno pioneer Patrick Stevens au Café Cabron.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -54631,7 +54622,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Trio punk brut anversois au Café Cabron.",
+      "summary": "Raw Antwerp punk trio au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -55322,7 +55313,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Noise inspiré du dark metal au Café Cabron.",
+      "summary": "Dark metal inspired noise au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -55347,7 +55338,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Duo de metal instrumental au Café Cabron.",
+      "summary": "Instrumental metal duo au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -56205,8 +56196,8 @@
       "lon": 4.323195,
       "start": "2027-02-12T20:30:00",
       "end": "2027-02-12T23:00:00",
-      "free": null,
-      "price_from": null,
+      "free": false,
+      "price_from": 15.0,
       "url": "https://ploef.eu/fr/events/concert-jazz-attilio-sepe-group/",
       "page_url": "https://ploef.eu/fr/events/concert-jazz-attilio-sepe-group/",
       "summary": "Le groupe Attilio Sepe est un ensemble de jazz contemporain dirigé par le saxophoniste italien Attilio Sepe, actif sur la scène européenne. Le quatuor — composé d'Attilio Sepe au saxophone, de Marco Marcelletti aux claviers, de Federico Pecoraro à la basse et de Gert-Jan Dreessen à la batterie — dév",
@@ -56215,7 +56206,8 @@
       "tags": [],
       "source": "manuel",
       "time_known": true,
-      "end_known": true
+      "end_known": true,
+      "price_max": 15.0
     },
     {
       "id": "fbx-1142028392096267",
@@ -59611,7 +59603,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Concert funk/soul au Café Cabron.",
+      "summary": "Funk/soul au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -60961,8 +60953,8 @@
       "lon": 4.323195,
       "start": "2027-02-19T20:30:00",
       "end": "2027-02-19T23:00:00",
-      "free": null,
-      "price_from": null,
+      "free": false,
+      "price_from": 15.0,
       "url": "https://ploef.eu/fr/events/concert-anu-junnonen-et-tuur-florizoone/",
       "page_url": "https://ploef.eu/fr/events/concert-anu-junnonen-et-tuur-florizoone/",
       "summary": "Tuur Florizoone et Anu Junnonen présentent leur premier album en duo, White Paper, fruit de 25 ans d’amitié et de collaborations musicales. Cet album, qui rassemble cette histoire partagée en douze chansons sensibles, respire la proximité, la vulnérabilité et une forte interaction, qui laisse devine",
@@ -60971,7 +60963,8 @@
       "tags": [],
       "source": "manuel",
       "time_known": true,
-      "end_known": true
+      "end_known": true,
+      "price_max": 15.0
     },
     {
       "id": "fbx-2214983889231380",
@@ -62163,8 +62156,8 @@
       "lon": 4.323195,
       "start": "2027-02-21T16:00:00",
       "end": "2027-02-21T18:00:00",
-      "free": null,
-      "price_from": null,
+      "free": false,
+      "price_from": 15.0,
       "url": "https://ploef.eu/fr/events/concert-lucie-valentine-chanson-francaise/",
       "page_url": "https://ploef.eu/fr/events/concert-lucie-valentine-chanson-francaise/",
       "summary": "Lucie pour la lumière, Valentine pour l’amour. Ces deux noms, reflets de l’âme et du cœur, définissent la quête artistique de Valentine. La musique a toujours été une nécessité pour éclairer l’obscurité, mais avant d’atteindre cette clarté, elle a dû traverser un chemin tumultueux, un parcours fait ",
@@ -62173,7 +62166,8 @@
       "tags": [],
       "source": "manuel",
       "time_known": true,
-      "end_known": true
+      "end_known": true,
+      "price_max": 15.0
     },
     {
       "id": "nuit2-ld-da9e626c4e0613",
@@ -63133,28 +63127,6 @@
       "source": "manuel"
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-cin-bidouille-de-3-5-ans-2027-02-25-e0690abe",
-      "title": "Ciné-Bidouille – de 3 à 5 ans",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-02-25T00:00:00",
-      "end": "2027-02-25T23:59:59",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e6c5f4cfda434e615a97.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Ateliers ciné jeune public Vous cherchez une sortie en famille qui change du quotidien ? Ciné-Bidouille, c’est bien plus qu’une simple séance de cinéma. C’est une véritable immersion où l’écran n’est que le début de l’aventure ! Chaque séance commence par la découverte d’un superbe film sur grand éc",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Cinéma"
-      ],
-      "source": "Centre culturel de Nivelles"
-    },
-    {
       "id": "web-cactus-bruges-iskander-moon-2027-02-25-310202c9",
       "title": "Iskander Moon",
       "category": "concert",
@@ -63425,28 +63397,6 @@
       "time_known": true
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-claude-debussy-1862-1918-sym-2027-02-25-bfcf3615",
-      "title": "Claude Debussy (1862-1918), Symbolisme et Modernité",
-      "category": "culture",
-      "venue": "Ciné4",
-      "city": "Nivelles",
-      "lat": 50.5976463,
-      "lon": 4.32176,
-      "start": "2027-02-25T20:00:00",
-      "end": "2027-02-25T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6069df6e49737ad7ba91.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Crédit photo : © Harold Noben Une conférence musicale de et par Jean-Marc Onkelinx , Musicologue-conférencier, Professeur d’histoire de la musique. Résumé « L’écoute active de la musique est un extraordinaire moyen d’apprendre à ressentir profondément les messages que nous ont transmis les génies de",
-      "price_from": 8.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Musique classique"
-      ],
-      "source": "Centre culturel de Nivelles"
-    },
-    {
       "id": "tm-Z698xZG2Z1Ap4sog",
       "title": "Beth Hart",
       "category": "theatre",
@@ -63481,7 +63431,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Chansons sombres et rêveuses, voix lentes et guitares dream pop.",
+      "summary": "Moody, dreamy songs with slow vocals and dreamy guitars au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -63506,7 +63456,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Pop rock old school au Café Cabron.",
+      "summary": "Old school pop rock au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -63890,32 +63840,6 @@
       "audience": [],
       "tags": [],
       "source": "Centre culturel d'Ans"
-    },
-    {
-      "id": "wp-commune-de-zandhoven-jazza-ferre-van-keirsbilck-2027-02-26-1b196b01",
-      "title": "JAZZA: FERRE VAN KEIRSBILCK",
-      "category": "concert",
-      "venue": "Harmonielokaal Zandhoven",
-      "city": "Zandhoven",
-      "lat": 51.2147918,
-      "lon": 4.6595103,
-      "start": "2027-02-26T20:00:00",
-      "end": "2027-02-26T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-19eaed46777989fec81f.jpg",
-      "page_url": "https://www.zandhoven.be/activiteit/jazza-ferre-van-keirsbilck/",
-      "url": "https://reservaties.zandhoven.be/Tickets.aspx",
-      "summary": "Gratis optredens van 22 januari tot 19 maart vanaf 20u in verschillende locaties in groot Zandhoven. \\n",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Cultuur",
-        "Muziek"
-      ],
-      "source": "Commune de Zandhoven",
-      "time_known": true,
-      "end_known": true,
-      "address": "Schriekweg 5a, 2240 Zandhoven"
     },
     {
       "id": "tm-Z698xZG2Z1krpjsq8",
@@ -64423,26 +64347,24 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-cabaret-des-voix-2027-02-27-442723b4",
-      "title": "Cabaret des voix",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
+      "id": "fbx-1449414697307492",
+      "title": "Le cabaret des voix - 120 choristes et 5 artistes de cabaret !",
+      "category": "concert",
+      "venue": "Centre Culturel de Nivelles - Waux-Hall",
       "city": "Nivelles",
       "lat": 50.59789,
       "lon": 4.3224715,
       "start": "2027-02-27T20:00:00",
-      "end": "2027-02-27T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-485e41704c2ed7a28d70.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Quand 120 choristes rencontrent 5 artistes de cabaret pour un spectacle exceptionnel ! Laissez-vous emporter par un show original où les frontières de la musique, de la performance et du cabaret volent en éclats, le tout mis en scène par Sasha Delongueil ! Sur scène, vous retrouverez Séléné, choeur",
-      "price_from": 20.0,
+      "end": "2027-02-27T23:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1449414697307492.jpg",
+      "page_url": "https://www.facebook.com/events/1449414697307492/",
+      "url": "https://www.facebook.com/events/1449414697307492/",
+      "summary": "",
+      "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [
-        "Musique"
-      ],
-      "source": "Centre culturel de Nivelles"
+      "tags": [],
+      "source": "Facebook (extension)"
     },
     {
       "id": "fbx-1364094985695750",
@@ -64620,59 +64542,6 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "wp-4ad-dixmude-rim-akandoh-jnr-amamere-2027-02-27-6573bbbe",
-      "title": "Rim Akandoh Jnr & Amamere",
-      "category": "concert",
-      "venue": "Muziekclub 4AD",
-      "city": "Diksmuide",
-      "lat": 51.034275,
-      "lon": 2.8599799,
-      "start": "2027-02-27T20:30:00",
-      "end": "2027-02-27T23:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-00a6f5f7212c7bdb8a39.jpg",
-      "page_url": "https://www.4ad.be/event/rim-akandoh-jnr-amamere/",
-      "url": "https://muziekclub4ad.stager.co/shop/default/events/111712635",
-      "summary": "Rim Akandoh Jnr & Amamere (gh) Swingende mix van Ghanese traditie en moderne invloeden. Amamere is het swingende muziekproject van drummer en componist Rim Akandoh Jnr. Ze brengen een frisse wind in de highlife-traditie door die kenmerkende klanken uit de jaren 70 te mengen met een vintage, afro-fun",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Concert",
-        "Staand concert"
-      ],
-      "source": "4AD (Dixmude)",
-      "time_known": true,
-      "end_known": true,
-      "address": "Kleine Dijk 57, 8600 Diksmuide",
-      "tickets": "https://muziekclub4ad.stager.co/shop/default/events/111712635"
-    },
-    {
-      "id": "wp-t-uilekot-herzele-ave-de-barro-2027-02-27-18d2d775",
-      "title": "Ave de Barro",
-      "category": "concert",
-      "venue": "’t Uilekot vzw",
-      "city": "Herzele",
-      "lat": 50.8699917,
-      "lon": 3.8988564,
-      "start": "2027-02-27T20:30:00",
-      "end": "2027-02-27T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-fe3838a3a986a4c9b6bf.jpg",
-      "page_url": "https://uilekot.org/event/ave-de-barro/",
-      "url": "https://uilekot.org/event/ave-de-barro/",
-      "summary": "Laat jou op zaterdag 27 februari meeslepen door de bolero’s en ranchero’s van Ave de Barro met de betoverende stem van Denisse Vargas. Ervaar de magie van hun optreden, doorleefd tot in de diepste zieleroerselen van de Mexicaanse traditie. Denisse Vargas groeide op in Durango , het noorden van Mexic",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Café",
-        "Concert"
-      ],
-      "source": "'t Uilekot (Herzele)",
-      "time_known": true,
-      "end_known": true,
-      "address": "Groenlaan 41, 9550 Herzele"
-    },
-    {
       "id": "fbx-2391273278278171",
       "title": "Peaches • Concertzaal, De Vooruit",
       "category": "concert",
@@ -64781,32 +64650,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "wp-commune-de-zandhoven-aperitiefconcert-altt-quartet-2027-02-28-55355a04",
-      "title": "Aperitiefconcert : Altt Quartet",
-      "category": "concert",
-      "venue": "Den Blijk",
-      "city": "Zandhoven",
-      "lat": 51.2147918,
-      "lon": 4.6595103,
-      "start": "2027-02-28T11:00:00",
-      "end": "2027-02-28T11:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-630069f84fa84b779efd.jpg",
-      "page_url": "https://www.zandhoven.be/activiteit/aperitiefconcert-altt-quartet/",
-      "url": "https://reservaties.zandhoven.be/Tickets/Ticketdetail/tabid/118/Default.aspx?ActivityID=WQK0M%2bh%2bF4s%3d",
-      "summary": "Van sprankelend hoog tot fluweelzacht laag. Vier koperblazers, één kleurrijk geluid. Extra informatie Annulatievoorwaarden: Aangekochte tickets worden niet terugbetaald. Terugbetaling is enkel mogelijk wanneer de organisator het evenement annuleert of de datum, locatie of inhoud ervan wijzigt. Je ma",
-      "price_from": 10.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Cultuur",
-        "Muziek"
-      ],
-      "source": "Commune de Zandhoven",
-      "price_max": 10.0,
-      "end_known": true,
-      "tickets": "https://reservaties.zandhoven.be/Tickets/Ticketdetail/tabid/118/Default.aspx?ActivityID=WQK0M%2bh%2bF4s%3d"
     },
     {
       "id": "web-trefpunt-gand-open-hart-2027-02-28-1ce77941",
@@ -64995,28 +64838,6 @@
       "time_known": true
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-cabaret-des-voix-2027-02-28-2dc7e355",
-      "title": "Cabaret des voix",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-02-28T15:00:00",
-      "end": "2027-02-28T15:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-485e41704c2ed7a28d70.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Quand 120 choristes rencontrent 5 artistes de cabaret pour un spectacle exceptionnel ! Laissez-vous emporter par un show original où les frontières de la musique, de la performance et du cabaret volent en éclats, le tout mis en scène par Sasha Delongueil ! Sur scène, vous retrouverez Séléné, choeur",
-      "price_from": 20.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Musique"
-      ],
-      "source": "Centre culturel de Nivelles"
-    },
-    {
       "id": "wp-centre-culturel-d-ans-le-coin-des-associations-bal-folk--2027-02-28-1b228868",
       "title": "|LE COIN DES ASSOCIATIONS| BAL FOLK – Bal Carnaval avec La Rawette",
       "category": "culture",
@@ -65059,6 +64880,26 @@
       "time_known": true
     },
     {
+      "id": "fbx-1701431501352752",
+      "title": "Le cabaret des voix - 120 choristes et 5 artistes de cabaret !",
+      "category": "concert",
+      "venue": "Centre Culturel de Nivelles - Waux-Hall",
+      "city": "Nivelles",
+      "lat": 50.59789,
+      "lon": 4.3224715,
+      "start": "2027-02-28T15:30:00",
+      "end": "2027-02-28T18:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1701431501352752.jpg",
+      "page_url": "https://www.facebook.com/events/1701431501352752/",
+      "url": "https://www.facebook.com/events/1701431501352752/",
+      "summary": "",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Facebook (extension)"
+    },
+    {
       "id": "web-caf-cabron-anvers-apokalypso-2027-02-28-2b92bc35",
       "title": "Apokalypso",
       "category": "concert",
@@ -65071,7 +64912,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Collectif anversois de jazz moderne, dans le cadre des sunday afternoon shows.",
+      "summary": "Sunday afternoon show : modern jazz, An Antwerp collective celebrating the inevitable apocalypse.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -65212,30 +65053,6 @@
       "tickets": "https://www.ticketmaster.be/event/night-fever-a-tribute-to-the-bee-gees-nights-on-broadway-tickets/540988982",
       "address": "Trichterheideweg, 3500 Hasselt",
       "time_known": true
-    },
-    {
-      "id": "wp-filmhuis-klappei-anvers-mom6-make-it-to-mark-debat-rond--2027-03-01-de843d85",
-      "title": "MOM6*: Make it to mark + debat rond digitaal welzijn bij jongeren",
-      "category": "cinema",
-      "venue": "Filmhuis Klappei",
-      "city": "Antwerpen",
-      "lat": 51.2211541,
-      "lon": 4.4290692,
-      "start": "2027-03-01T19:30:00",
-      "end": "2027-03-01T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b9ca4a4568ef33fc9cdd.jpg",
-      "page_url": "https://klappei.be/event/mom6-make-it-to-mark-debat-rond-digitaal-welzijn-bij-jongeren/",
-      "url": "https://Klappei.stager.co/shop/default/events/111701007",
-      "summary": "Er is veel te zeggen over de digitale leefwereld van jongeren. Vanuit Young Fenix zijn we enorm geïnteresseerd in de invloed daarvan op het mentaal welzijn van jongeren. En we zijn niet de enigen: CM gaf de opdracht voor de film Make It to Mark. Daarin trekken de ‘Boring Boys’ naar Silicon Valley, i",
-      "price_from": 2.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Film",
-        "Filmvertoning"
-      ],
-      "source": "Filmhuis Klappei (Anvers)",
-      "tickets": "https://Klappei.stager.co/shop/default/events/111701007"
     },
     {
       "id": "fbx-4469026190003188",
@@ -65433,28 +65250,6 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "wp-commune-de-zandhoven-lezing-dr-luc-colemont-darmkanker-2027-03-03-b600b96a",
-      "title": "Lezing Dr. Luc Colemont: darmkanker",
-      "category": "culture",
-      "venue": "Den Blijk",
-      "city": "Zandhoven",
-      "lat": 51.2147918,
-      "lon": 4.6595103,
-      "start": "2027-03-03T20:00:00",
-      "end": "2027-03-03T21:30:00",
-      "image": null,
-      "page_url": "https://www.zandhoven.be/activiteit/lezing-dr-luc-colemont-darmkanker/",
-      "url": "https://reservaties.zandhoven.be/Tickets.aspx",
-      "summary": "Wat kun je doen om het risico op darmkanker te verkleinen? Tijdens deze lezing vertelt Dr. Luc Colemont over preventie en vroegtijdige opsporing. Je krijgt waardevolle tips om goed voor jezelf te zorgen. De deuren openen om 19.30 uur. De opbrengst gaat volledig naar vzw Stop Darmkanker.",
-      "price_from": 5.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Lezing"
-      ],
-      "source": "Commune de Zandhoven"
-    },
-    {
       "id": "tm-Z698xZG2Z1kAwaNbv",
       "title": "BONOBO // DISTANCE IN STATIC",
       "category": "concert",
@@ -65531,7 +65326,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Post-punk et new wave au Café Cabron.",
+      "summary": "Postpunk/new wave au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -65588,28 +65383,6 @@
       "audience": [],
       "tags": [],
       "source": "manuel"
-    },
-    {
-      "id": "wp-centre-culturel-de-nivelles-cin-bidouille-de-6-10-ans-2027-03-04-73d2a211",
-      "title": "Ciné-Bidouille – de 6 à 10 ans",
-      "category": "culture",
-      "venue": "Ciné4",
-      "city": "Nivelles",
-      "lat": 50.5976463,
-      "lon": 4.32176,
-      "start": "2027-03-04T00:00:00",
-      "end": "2027-03-04T23:59:59",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7ebbc1428b395543211b.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Ateliers ciné jeune public Vous cherchez une sortie en famille qui change du quotidien ? Ciné-Bidouille, c’est bien plus qu’une simple séance de cinéma. C’est une véritable immersion où l’écran n’est que le début de l’aventure ! Chaque séance commence par la découverte d’un superbe film sur grand éc",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Cinéma"
-      ],
-      "source": "Centre culturel de Nivelles"
     },
     {
       "id": "web-reflektor-li-ge-pony-pony-run-run-exsonvaldes-2027-03-04",
@@ -65745,30 +65518,6 @@
       "end_known": true
     },
     {
-      "id": "wp-filmhuis-klappei-anvers-zondag-de-negenste-2026-2027-03-04-228d3b75",
-      "title": "Zondag de Negenste (2026)",
-      "category": "cinema",
-      "venue": "Filmhuis Klappei",
-      "city": "Antwerpen",
-      "lat": 51.2211541,
-      "lon": 4.4290692,
-      "start": "2027-03-04T19:00:00",
-      "end": "2027-03-04T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ca1bb4f7e0b7dc5a7050.jpg",
-      "page_url": "https://klappei.be/event/zondag-de-negenste-2026/",
-      "url": "https://Klappei.stager.co/shop/default/events/111733525",
-      "summary": "Zondag de Negenste brengt het verhaal van de broers Horst (Josse De Pauw) en Franz (Peter Van den Begin) die elkaar na een leven vol gemiste kansen terugzien. Horst lijdt aan een gebrek aan levensvreugde en Alzheimer. Franz heeft geld nodig en hoopt op zijn broers erfenis. Ook Andrea, de grote liefd",
-      "price_from": 2.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Film",
-        "Taal"
-      ],
-      "source": "Filmhuis Klappei (Anvers)",
-      "tickets": "https://Klappei.stager.co/shop/default/events/111733525"
-    },
-    {
       "id": "web-magasin-4-bruxelles-orchestre-tout-puissant-marcel-ducha-2027-03-04-691bdfb2",
       "title": "Orchestre Tout Puissant Marcel Duchamp (CH)",
       "category": "concert",
@@ -65902,29 +65651,6 @@
       "source": "manuel"
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-laurence-bibot-bobonne-star-2027-03-04-efd7afe2",
-      "title": "Laurence Bibot – Bobonne Star",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-03-04T20:00:00",
-      "end": "2027-03-04T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-01b92c2af730a4ce8d50.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Crédit photo : © Vivien Ghiron Pour parler de son statut de grand-mère, de son métier, du Roi Philippe, des pères et de danse classique, Laurence Bibot alterne humour et émotion avec justesse. « Bobonne Star » lui ressemble, c’est un clown, parfois triste, souvent à pleurer de rire. – L’Echo Résumé",
-      "price_from": 10.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Humour",
-        "Seul en scène"
-      ],
-      "source": "Centre culturel de Nivelles"
-    },
-    {
       "id": "tm-Z698xZG2Z16v4FqE7d",
       "title": "The Lord of the Rings & The Hobbit – A Symphonic Experience",
       "category": "concert",
@@ -66048,7 +65774,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Funk punk au Café Cabron.",
+      "summary": "Funkpunk au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -66187,28 +65913,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "wp-centre-culturel-de-nivelles-la-loire-royale-et-rebelle-2027-03-05-0ff96491",
-      "title": "La Loire, royale et rebelle",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-03-05T18:30:00",
-      "end": "2027-03-05T18:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e603d921de2972206c71.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Le monde se découvre autrement quand il se raconte. Depuis plus de 75 ans, Exploration du Monde fait voyager les esprits à travers les récits, les images et les émotions de celles et ceux qui partent à la rencontre de notre planète. Une invitation à voir plus loin, à écouter autrement, à renouer ave",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Exploration du Monde"
-      ],
-      "source": "Centre culturel de Nivelles"
     },
     {
       "id": "nuit2-ld-dd37645411f500",
@@ -66449,31 +66153,6 @@
         "CCPC"
       ],
       "source": "Centre culturel du Pays des Collines"
-    },
-    {
-      "id": "wp-commune-de-zandhoven-jazza-jazz-pop-rock-ensembles-podiu-2027-03-05-a30fd140",
-      "title": "JAZZA: JAZZ POP ROCK ENSEMBLES Podiumacademie",
-      "category": "concert",
-      "venue": "Den Blijk",
-      "city": "Zandhoven",
-      "lat": 51.2147918,
-      "lon": 4.6595103,
-      "start": "2027-03-05T20:00:00",
-      "end": "2027-03-05T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-19eaed46777989fec81f.jpg",
-      "page_url": "https://www.zandhoven.be/activiteit/jazza-jazz-pop-rock-ensembles-podiumacademie/",
-      "url": "https://www.zandhoven.be/activiteit/jazza-jazz-pop-rock-ensembles-podiumacademie/",
-      "summary": "Gratis optredens van 22 januari tot 19 maart vanaf 20u in verschillende locaties in groot Zandhoven. \\n",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Cultuur",
-        "Muziek"
-      ],
-      "source": "Commune de Zandhoven",
-      "time_known": true,
-      "end_known": true
     },
     {
       "id": "tm-Z698xZG2Z1k8_7gbS",
@@ -66889,28 +66568,6 @@
       "tags": [],
       "source": "manuel",
       "price_max": 10.0
-    },
-    {
-      "id": "wp-centre-culturel-de-nivelles-la-girolle-chante-disney-2027-03-06-3dc7a657",
-      "title": "La Girolle chante Disney",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-03-06T20:00:00",
-      "end": "2027-03-06T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ff4b3a97b3c0ab0cb132.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Redécouvrez les plus belles chansons de Disney à travers un spectacle de chant choral et musical empreint de magie et d’émotions, pour petits et grands. Un spectacle de chant choral pour petits et grands. La Girolle de Loverval vous invite à plonger dans l’univers féériques de Disney le samedi 6 mar",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Musique"
-      ],
-      "source": "Centre culturel de Nivelles"
     },
     {
       "id": "wp-centre-culturel-de-beauraing-ainulindal-2027-03-06-40fd448c",
@@ -68178,7 +67835,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Punk, ska et reggae au Café Cabron.",
+      "summary": "Punk/ska/reggae au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -68191,8 +67848,8 @@
       "source": "Café Cabron (Anvers)"
     },
     {
-      "id": "web-caf-cabron-anvers-cabin-in-the-garden-2027-03-11-f8d9252c",
-      "title": "Cabin in the Garden",
+      "id": "web-caf-cabron-anvers-cabin-in-the-garden-2027-03-11-925e160c",
+      "title": "Cabin In The Garden",
       "category": "concert",
       "venue": "Café Cabron",
       "city": "Anvers",
@@ -68203,7 +67860,7 @@
       "image": null,
       "page_url": "https://www.cafecabron.be/",
       "url": "https://www.cafecabron.be/",
-      "summary": "Punk, ska, indie et surf au Café Cabron.",
+      "summary": "Punk/ska/indie/surf au Café Cabron.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -68482,28 +68139,6 @@
       "page_url": "https://www.leforum.be/spectacle_202703122000.html"
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-casserolade-au-ch-teau-de-mo-2027-03-12-caca0137",
-      "title": "Casserolade au château de Molinwez",
-      "category": "theatre",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-03-12T20:00:00",
-      "end": "2027-03-12T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2add27aad457129904bc.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Résumé La Compagnie du Comble s’invite au château de Monsieur le Vicomte. Au sous-sol, royaume de la domesticité, la température grimpe : on prépare le grand moment de l’année. Les cuisinières ronflent (les appareils, pas les chefs… quoique…), le majordome s’arrache les cheveux, les femmes de chambr",
-      "price_from": 12.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Théâtre"
-      ],
-      "source": "Centre culturel de Nivelles"
-    },
-    {
       "id": "wp-centre-culturel-de-soignies-puggy-2027-03-12-eeea7a9d",
       "title": "Puggy",
       "category": "concert",
@@ -68693,7 +68328,7 @@
       "price_from": null,
       "url": "https://ploef.eu/fr/events/concert-trouveur-seifert/",
       "page_url": "https://ploef.eu/fr/events/concert-trouveur-seifert/",
-      "summary": "Plus d'info d'ici peu...",
+      "summary": "Concert intitulé « Trouveur & Seifert » à PLOEF!, le vendredi 12 mars 2027. La page indique seulement que plus d'informations seront communiquées prochainement.",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9ee81661521fa2f9acfc.jpg",
       "audience": [],
       "tags": [],
@@ -69249,28 +68884,6 @@
       "tickets": "https://www.eventbrite.be/e/punchlines-on-tap-stand-up-comedy-showcase-tickets-2001689194264"
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-casserolade-au-ch-teau-de-mo-2027-03-13-7ab16dba",
-      "title": "Casserolade au château de Molinwez",
-      "category": "theatre",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-03-13T20:00:00",
-      "end": "2027-03-13T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2add27aad457129904bc.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Résumé La Compagnie du Comble s’invite au château de Monsieur le Vicomte. Au sous-sol, royaume de la domesticité, la température grimpe : on prépare le grand moment de l’année. Les cuisinières ronflent (les appareils, pas les chefs… quoique…), le majordome s’arrache les cheveux, les femmes de chambr",
-      "price_from": 12.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Théâtre"
-      ],
-      "source": "Centre culturel de Nivelles"
-    },
-    {
       "id": "wp-th-tre-le-poche-charleroi-samedi-13-mars-th-tre-j-habite-2027-03-13-d0a87d0e",
       "title": "Samedi 13 mars – Théâtre : J’habite chez ma cousine",
       "category": "theatre",
@@ -69724,28 +69337,6 @@
       "tags": [],
       "source": "manuel",
       "time_known": true
-    },
-    {
-      "id": "wp-centre-culturel-de-nivelles-casserolade-au-ch-teau-de-mo-2027-03-14-cb35693f",
-      "title": "Casserolade au château de Molinwez",
-      "category": "theatre",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-03-14T15:00:00",
-      "end": "2027-03-14T15:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2add27aad457129904bc.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Résumé La Compagnie du Comble s’invite au château de Monsieur le Vicomte. Au sous-sol, royaume de la domesticité, la température grimpe : on prépare le grand moment de l’année. Les cuisinières ronflent (les appareils, pas les chefs… quoique…), le majordome s’arrache les cheveux, les femmes de chambr",
-      "price_from": 12.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Théâtre"
-      ],
-      "source": "Centre culturel de Nivelles"
     },
     {
       "id": "wp-centre-culturel-d-engis-othmane-moumen-parti-en-fum-e-2027-03-14-b550a771",
@@ -70858,27 +70449,6 @@
       "address": "Avenue du Chant d'Oiseau 40, 1150 Bruxelles"
     },
     {
-      "id": "wp-flordi-swapp-night-met-talentswapp-2027-03-18-da202f43",
-      "title": "Swapp Night – met TalentSwapp",
-      "category": "culture",
-      "venue": "Flordi",
-      "city": "Gent",
-      "lat": 51.0642696,
-      "lon": 3.7289401,
-      "start": "2027-03-18T19:00:00",
-      "end": "2027-03-18T21:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ace4e20540c023db63a0.png",
-      "page_url": "https://flordi.be/event/swapp-night-met-talentswapp/",
-      "url": "https://flordi.be/event/swapp-night-met-talentswapp/",
-      "summary": "Welkom op de Swapp Night! Via Talent Swapp ontdekken swappers hun eigen talenten, leren je nieuwe mensen kennen en versterken ze hun netwerk en zelfvertrouwen. Via offline events willen we zoveel mogelijk mensen bereiken zodat ze hun eigen talenten in kaart kunnen brengen en die kunnen ruilen. Via T",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Flordi",
-      "address": "Sint-Salvatorstraat 5, 9000 Gent"
-    },
-    {
       "id": "web-trefpunt-gand-drink-draw-2027-03-18-09e10853",
       "title": "Drink & Draw",
       "category": "workshop",
@@ -71613,8 +71183,8 @@
       "lon": 4.323195,
       "start": "2027-03-19T20:30:00",
       "end": "2027-03-19T23:00:00",
-      "free": null,
-      "price_from": null,
+      "free": false,
+      "price_from": 15.0,
       "url": "https://ploef.eu/fr/events/concert-coeur-libre-chanson-francaise/",
       "page_url": "https://ploef.eu/fr/events/concert-coeur-libre-chanson-francaise/",
       "summary": "Un hommage vivant aux voix féminines françaises des années 60 — un univers yéyé, chanson, garage rock, pop et swing, porté par une chanteuse, 4 musiciens et une mise en scène pleine d'émotions. On écoute, on sourit, on est touché… … tant ces chansons d’hier restent étonnamment actuelles! Jacqueline ",
@@ -71623,7 +71193,8 @@
       "tags": [],
       "source": "manuel",
       "time_known": true,
-      "end_known": true
+      "end_known": true,
+      "price_max": 15.0
     },
     {
       "id": "tm-Z698xZG2Z1kx3r4ZY",
@@ -72090,28 +71661,6 @@
       "image_lieu": true
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-andr-lamy-45-ans-de-carri-re-2027-03-20-c7d1577e",
-      "title": "André Lamy – 45 ans de carrière",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-03-20T20:00:00",
-      "end": "2027-03-20T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-35895b1523fa33ff2ef4.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Pour ses 45 ans de scène, André Lamy s’offre un nouveau spectacle Pour ses 45 ans de scène, André Lamy s’offre un nouveau spectacle d’imitations et de Revue de presse dont il a le secret. Pour son 26ᵉ « seul en scène », il reprendra ses imitations cultes, ainsi que de nouvelles, qui seront autant de",
-      "price_from": 31.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Humour"
-      ],
-      "source": "Centre culturel de Nivelles"
-    },
-    {
       "id": "wp-centre-culturel-de-soignies-we-want-miles-2027-03-20-a28af838",
       "title": "We want Miles",
       "category": "concert",
@@ -72179,32 +71728,6 @@
       "tickets": "https://www.ticketmaster.be/event/lipstick-b-hommage-a-daniel-balavoine-tickets/1320847826",
       "address": "Place du Martyr, 16, 4800 Verviers",
       "time_known": true
-    },
-    {
-      "id": "wp-4ad-dixmude-nero-kane-2027-03-20-5b0aaf53",
-      "title": "Nero Kane",
-      "category": "concert",
-      "venue": "Begijnhof",
-      "city": "Diksmuide",
-      "lat": 51.0354652,
-      "lon": 2.8630032,
-      "start": "2027-03-20T20:30:00",
-      "end": "2027-03-20T23:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a660cb088ea110be1110.jpg",
-      "page_url": "https://www.4ad.be/event/nero-kane/",
-      "url": "https://muziekclub4ad.stager.co/shop/default/events/111727566",
-      "summary": "Nero Kane (it) Italiaanse songwriter brengt duistere, rituele folk in de kapel van het Diksmuidse Begijnhof. Nero Kane heeft zichzelf op de kaart gezet met een unieke en persoonlijke stijl waarbij kernwoorden als catharsis, woestijn, pastoraal en psychedelisch op de bingokaart staan. Samen met compa",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Concert",
-        "Kapelconcert"
-      ],
-      "source": "4AD (Dixmude)",
-      "time_known": true,
-      "end_known": true,
-      "tickets": "https://muziekclub4ad.stager.co/shop/default/events/111727566"
     },
     {
       "id": "tm-Z698xZG2Z1kFP_08P",
@@ -72417,28 +71940,6 @@
       "time_known": true,
       "end_known": true,
       "address": "rue Longue, 170, 1150 Bruxelles"
-    },
-    {
-      "id": "wp-centre-culturel-de-nivelles-la-machine-des-enfants-2027-03-21-73118eb5",
-      "title": "La Machine des enfants",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-03-21T14:30:00",
-      "end": "2027-03-21T14:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-bc7e27d7a503517e739e.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Crédit image : © Les Jolies Productions Théâtre drôle et musical pour les enfants ! Un inventeur fou a conçu une machine extraordinaire : un véritable distributeur de bonheur pour les enfants ! Un levier « comptine » , un curseur « théâtre » , un bouton « chanson »… et une multitude de connexions in",
-      "price_from": 17.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Jeune public"
-      ],
-      "source": "Centre culturel de Nivelles"
     },
     {
       "id": "nuit2-centre-culturel-bruegel-ma-petite-cuisine-2027-03-21-15--2027-03-21-c94314d4",
@@ -72900,28 +72401,6 @@
       "image_lieu": true
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-ch-teau-faible-l-pop-e-minab-2027-03-23-dd8c66a4",
-      "title": "Château faible, l’épopée minable",
-      "category": "theatre",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-03-23T20:00:00",
-      "end": "2027-03-23T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f2a622f0a12221c954f5.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Retrouvez nos preux peureux près de chez vous ! Résumé Année 1234, tout baigne au royaume d’Ambroisie. Au plus haut sommet de la plus petite colline s’élève un château très fort que rien ne peut ébranler… à part peut-être un pet de mouche. Ah ! Le Moyen-Âge, ses chevaliers, ses dragons, ses joutes…",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Théâtre"
-      ],
-      "source": "Centre culturel de Nivelles"
-    },
-    {
       "id": "wp-whalll-woluwe-saint-pierre-la-loire-2027-03-23-945fb636",
       "title": "La Loire",
       "category": "theatre",
@@ -73056,30 +72535,6 @@
       "source": "Cactus (Bruges)",
       "image_credit": "Cactus Club",
       "image_lieu": true
-    },
-    {
-      "id": "wp-commune-de-zandhoven-lezing-phishing-2027-03-24-e8484a53",
-      "title": "Lezing: Phishing!",
-      "category": "culture",
-      "venue": "Den Blijk",
-      "city": "Zandhoven",
-      "lat": 51.2147918,
-      "lon": 4.6595103,
-      "start": "2027-03-24T13:30:00",
-      "end": "2027-03-24T15:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e2e9a358cd05c206801b.jpg",
-      "page_url": "https://www.zandhoven.be/activiteit/lezing-phishing/",
-      "url": "https://reservaties.zandhoven.be/Tickets.aspx",
-      "summary": "Gratis Interactieve lezing Laat je niet vangen! Ook de seniorenraad zet phishing op de agenda. Op woensdag 24 maart 2027 om 13.30 uur kan je deelnemen aan de interactieve lezing ‘Laat je niet vangen’, gegeven door Wouter Van Dyck. Hij is senior vormingsmedewerker bij Beweging vzw en trok al op heel",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Infosessie"
-      ],
-      "source": "Commune de Zandhoven",
-      "time_known": true,
-      "end_known": true
     },
     {
       "id": "wp-centre-culturel-de-beloeil-le-tour-du-monde-en-80-sons-c-2027-03-24-0d871d14",
@@ -73459,28 +72914,6 @@
       "tags": [],
       "source": "Le Forum (Liège)",
       "time_known": true
-    },
-    {
-      "id": "wp-centre-culturel-de-nivelles-alexandre-scriabine-1872-191-2027-03-25-e8215978",
-      "title": "Alexandre Scriabine (1872-1915), Au-delà de l’Extase",
-      "category": "culture",
-      "venue": "Ciné4",
-      "city": "Nivelles",
-      "lat": 50.5976463,
-      "lon": 4.32176,
-      "start": "2027-03-25T20:00:00",
-      "end": "2027-03-25T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6069df6e49737ad7ba91.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Crédit photo : © Harold Noben Une conférence musicale de et par Jean-Marc Onkelinx , Musicologue-conférencier, Professeur d’histoire de la musique. Résumé « L’écoute active de la musique est un extraordinaire moyen d’apprendre à ressentir profondément les messages que nous ont transmis les génies de",
-      "price_from": 8.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Musique classique"
-      ],
-      "source": "Centre culturel de Nivelles"
     },
     {
       "id": "wp-centre-culturel-de-rochefort-concert-oenologique-2027-03-25-4e4b2550",
@@ -73920,33 +73353,6 @@
       "time_known": true
     },
     {
-      "id": "wp-4ad-dixmude-sietep-gabriel-rios-augusto-bracho-ruben-sam-2027-03-26-ac35c103",
-      "title": "Sietepè: Gabriel Rios + Augusto Bracho + Ruben Samama (try-out)",
-      "category": "concert",
-      "venue": "Muziekclub 4AD",
-      "city": "Diksmuide",
-      "lat": 51.034275,
-      "lon": 2.8599799,
-      "start": "2027-03-26T20:30:00",
-      "end": "2027-03-26T23:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-86a3ebd9487ff0e4621d.jpg",
-      "page_url": "https://www.4ad.be/event/sietepe-gabriel-rios-augusto-bracho-ruben-samama-try-out/",
-      "url": "https://muziekclub4ad.stager.co/shop/default/events/111704556",
-      "summary": "Sietepè: Gabriel Rios + Augusto Bracho + Ruben Samama Muzikale reizigers uit Puerto Rico, Venezuela en Nederland laten hun werelden botsen. Uitverkocht! Géén tickets aan de deur! Laat je niet oplichten en koop enkel doorverkooptickets via Ticketswap . De uitgebreide discografie van Gabriel Rios is i",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Concert",
-        "Staand concert"
-      ],
-      "source": "4AD (Dixmude)",
-      "time_known": true,
-      "end_known": true,
-      "address": "Kleine Dijk 57, 8600 Diksmuide",
-      "tickets": "https://muziekclub4ad.stager.co/shop/default/events/111704556"
-    },
-    {
       "id": "wp-centre-culturel-d-engis-cycle-blues-nathan-james-usa-2027-03-26-1e0f47da",
       "title": "Cycle Blues – Nathan James (USA)",
       "category": "concert",
@@ -74205,33 +73611,6 @@
       "time_known": true
     },
     {
-      "id": "wp-t-uilekot-herzele-remko-van-damme-robert-johnson-de-ziel-2027-03-27-297b8b93",
-      "title": "Remko Van Damme ~ Robert Johnson, de ziel van de Deltablues",
-      "category": "concert",
-      "venue": "’t Uilekot vzw",
-      "city": "Herzele",
-      "lat": 50.8699917,
-      "lon": 3.8988564,
-      "start": "2027-03-27T20:30:00",
-      "end": "2027-03-27T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ebd9383f38651369bf6f.jpg",
-      "page_url": "https://uilekot.org/event/remko-van-damme-robert-johnson-de-ziel-van-de-deltablues/",
-      "url": "https://uilekot.org/event/remko-van-damme-robert-johnson-de-ziel-van-de-deltablues/",
-      "summary": "Op zaterdag 27 maart is Remko Van Damme om 20u30 te gast in ’t Uilekot. Naast auteur is hij ook bluesmuzikant, die als one-man band al sinds 2018 speelt onder de naam Black Label , geïnspireerd door de Delta Blues. Op deze avond zorgt hij voor een muzikale boekvoorstelling, waarbij hij een ode breng",
-      "price_from": 10.0,
-      "free": false,
-      "audience": [],
-      "tags": [
-        "Concert",
-        "Lezing"
-      ],
-      "source": "'t Uilekot (Herzele)",
-      "time_known": true,
-      "end_known": true,
-      "address": "Groenlaan 41, 9550 Herzele",
-      "price_max": 10.0
-    },
-    {
       "id": "wp-commune-de-houyet-marche-adeps-innerwhell-hulsonniaux-2027-03-28-c959bb97",
       "title": "Marche adeps InnerWhell à Hulsonniaux",
       "category": "flea",
@@ -74381,12 +73760,13 @@
       "price_from": null,
       "url": "https://ploef.eu/fr/events/concert-jazz-tkts-4t/",
       "page_url": "https://ploef.eu/fr/events/concert-jazz-tkts-4t/",
-      "summary": "Plus d'info d'ici peu...",
+      "summary": "Concert de jazz « TKTS 4T » au PLOEF!, le dimanche 28 mars 2027. Plus d'informations seront communiquées prochainement sur la page de l'événement.",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9ee81661521fa2f9acfc.jpg",
       "audience": [],
       "tags": [],
       "source": "manuel",
-      "end_known": true
+      "end_known": true,
+      "time_known": true
     },
     {
       "id": "wp-les-chiroux-li-ge-penka-la-vache-bulgare-2027-03-28-e9b934bc",
@@ -74626,29 +74006,6 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-atelier-cr-atif-2027-03-31-01d8597a",
-      "title": "Atelier créatif",
-      "category": "workshop",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-03-31T14:00:00",
-      "end": "2027-03-31T17:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ed09bb2f42a0d98d7ca1.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Les ateliers d’arts plastiques au Centre culturel de Nivelles Chaque dernier mercredi du mois, place à la créativité ! En petits groupes et autour de thématiques variées, les ateliers sont l’occasion d’expérimenter différentes disciplines : gravure, collage, dessin, sculpture, couture, céramique, pe",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Arts plastiques",
-        "Atelier"
-      ],
-      "source": "Centre culturel de Nivelles"
-    },
-    {
       "id": "nuit2-ld-a56cf519a8da81",
       "title": "Un clown au pays de la musique classique – Mozart et ses amis",
       "category": "culture",
@@ -74670,28 +74027,6 @@
       "source": "manuel",
       "price_max": 9.0,
       "time_known": true
-    },
-    {
-      "id": "wp-centre-culturel-de-nivelles-une-travers-e-2027-03-31-7e992b74",
-      "title": "Une traversée",
-      "category": "party",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-03-31T20:00:00",
-      "end": "2027-03-31T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f20fe0de23d8aeea0354.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Crédit photo : © Natacha Belova Résumé Dans les ruines de sa maison, détruite par la guerre, une jeune enfant joue avec un chaton. Par des histoires fantastiques qu’elle se raconte, elle cherche à appréhender ce nouveau monde de l’autre côté du miroir et se lance dans un jeu de survie, où les compro",
-      "price_from": 10.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Marionnette"
-      ],
-      "source": "Centre culturel de Nivelles"
     },
     {
       "id": "tm-Z698xZG2Z16v7xZtxa",
@@ -74913,28 +74248,6 @@
       "tickets": "https://www.ticketmaster.be/event/2026-27-babymonster-world-tour-choom-in-brussels-tickets/1526083616",
       "address": "Avenue Victor Rousseau 208, 1190 Forest (Brussels)",
       "time_known": true
-    },
-    {
-      "id": "wp-centre-culturel-de-nivelles-la-voix-du-m-kong-du-tibet-a-2027-04-02-a8f7fe58",
-      "title": "La voix du Mékong, du Tibet au Hô Minh",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-04-02T18:30:00",
-      "end": "2027-04-02T18:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5f4a83bf36a4d9608fdc.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Le monde se découvre autrement quand il se raconte. Depuis plus de 75 ans, Exploration du Monde fait voyager les esprits à travers les récits, les images et les émotions de celles et ceux qui partent à la rencontre de notre planète. Une invitation à voir plus loin, à écouter autrement, à renouer ave",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Exploration du Monde"
-      ],
-      "source": "Centre culturel de Nivelles"
     },
     {
       "id": "fbx-1180682027817881",
@@ -75238,28 +74551,6 @@
       "time_known": true,
       "classified": true,
       "price_max": 14.0
-    },
-    {
-      "id": "web-trix-anvers-samhain-2027-2027-04-03",
-      "title": "SAMHAIN 2027",
-      "category": "concert",
-      "venue": "Trix",
-      "city": "Anvers",
-      "lat": 51.2195776,
-      "lon": 4.4483726,
-      "start": "2027-04-03T10:00:00",
-      "end": "2027-04-04T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f1328d8252bcf776312b.webp",
-      "page_url": "https://www.trixonline.be/nl/event/samhain-2027-1",
-      "url": "https://www.trixonline.be/nl/event/samhain-2027-1",
-      "summary": "Na eerdere succesvolle edities van het Samhain festival in de Muziekodroom te Hasselt, de Muziekgieterij in Maastricht en in 2025 en 2026 voor de eerste twee keren in Trix keert het festival ook in 2027 terug naar Trix: op zaterdag 3 en zondag 4 april!Net als de afgelopen edities kan je ook nu weer ",
-      "price_from": null,
-      "free": null,
-      "audience": [
-        "young"
-      ],
-      "tags": [],
-      "source": "Trix (Anvers)"
     },
     {
       "id": "fb-1806645983651300",
@@ -75762,30 +75053,6 @@
       "time_known": true
     },
     {
-      "id": "wp-filmhuis-klappei-anvers-mom7-push-gesprek-wie-kan-den-da-2027-04-05-f94f899b",
-      "title": "MOM7*: Push + gesprek: Wie kan Den Dam nog betalen?",
-      "category": "cinema",
-      "venue": "Filmhuis Klappei",
-      "city": "Antwerpen",
-      "lat": 51.2211541,
-      "lon": 4.4290692,
-      "start": "2027-04-05T19:30:00",
-      "end": "2027-04-05T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0f678b22ae6a67729431.jpg",
-      "page_url": "https://klappei.be/event/mom7-push-gesprek-wie-kan-den-dam-nog-betalen/",
-      "url": "https://Klappei.stager.co/shop/default/events/111701009",
-      "summary": "Kunnen we het nog betalen om in onze eigen stad/buurt te leven? Herkennen we onze buren nog? Buurten staan onder druk van vastgoedontwikkeling. Het recht op huisvesting kan niet voor iedereen gegarandeerd worden. Hoe komt dit, welke factoren spelen mee, en wat kunnen we eraan doen? De film neemt je",
-      "price_from": 2.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Film",
-        "Filmvertoning"
-      ],
-      "source": "Filmhuis Klappei (Anvers)",
-      "tickets": "https://Klappei.stager.co/shop/default/events/111701009"
-    },
-    {
       "id": "fbx-1164138076036242",
       "title": "The Flaming Lips in De Roma",
       "category": "concert",
@@ -75960,28 +75227,6 @@
       "image_lieu": true
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-fast-2027-04-06-fc734c61",
-      "title": "FAST",
-      "category": "theatre",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-04-06T20:00:00",
-      "end": "2027-04-06T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3bec5edc3ac403b243a2.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Crédit photo : © Ryszard Karcz Fast [Peut-on se réapproprier ses désirs dans une société de consommation ?] Résumé « Avant, je mettais trois minutes pour m’habiller. Maintenant, je prends trois minutes, juste pour choisir mes chaussettes. » Quand Didier Poiteaux commence ses recherches sur la fast f",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Théâtre"
-      ],
-      "source": "Centre culturel de Nivelles"
-    },
-    {
       "id": "wp-les-chiroux-li-ge-ylitys-2027-04-07-e98efc2f",
       "title": "Ylitys",
       "category": "theatre",
@@ -76099,28 +75344,6 @@
       "classified": true,
       "time_known": true,
       "end_known": true
-    },
-    {
-      "id": "wp-centre-culturel-de-nivelles-fast-2027-04-07-2f9dea78",
-      "title": "FAST",
-      "category": "theatre",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-04-07T19:00:00",
-      "end": "2027-04-07T19:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3bec5edc3ac403b243a2.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Crédit photo : © Ryszard Karcz Fast [Peut-on se réapproprier ses désirs dans une société de consommation ?] Résumé « Avant, je mettais trois minutes pour m’habiller. Maintenant, je prends trois minutes, juste pour choisir mes chaussettes. » Quand Didier Poiteaux commence ses recherches sur la fast f",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Théâtre"
-      ],
-      "source": "Centre culturel de Nivelles"
     },
     {
       "id": "local-marni-4194-20270407-2000",
@@ -77369,29 +76592,6 @@
       "tickets": "https://shop.utick.net/?pos=LEDELTA&module=ACTIVITYSERIEDETAILS&s=72D8B4AC-C731-BCEB-DE37-4BEF544198CD"
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-jerome-de-warz-e-va-au-diabl-2027-04-11-87a77305",
-      "title": "Jerome de Warzée – Va au Diable",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-04-11T16:30:00",
-      "end": "2027-04-11T18:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-29f943c0431f31eacd90.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://www.billetweb.fr/jerome-de-warzee-va-au-diable2",
-      "summary": "Un voyage au pays des enfers, porté par un rire intelligent, acide, sans concession… Un spectacle qui gratte là où ça fait mal… et ça fait du bien. Depuis la nuit des temps, l’Homme cherche un coupable à ses pires instincts. Un responsable idéal : le Diable. Dans ce nouveau seul-en-scène féroce et s",
-      "price_from": 25.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Humour"
-      ],
-      "source": "Centre culturel de Nivelles",
-      "tickets": "https://www.billetweb.fr/jerome-de-warzee-va-au-diable2"
-    },
-    {
       "id": "fbx-1724507542493165",
       "title": "Jordan Rakei in De Roma",
       "category": "concert",
@@ -77404,6 +76604,26 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1724507542493165.jpg",
       "page_url": "https://www.facebook.com/events/1724507542493165/",
       "url": "https://www.facebook.com/events/1724507542493165/",
+      "summary": "",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Facebook (extension)"
+    },
+    {
+      "id": "fbx-1029053636458618",
+      "title": "JÉRÔME DE WARZÉE - VA AU DIABLE - Nivelles (BE)",
+      "category": "theatre",
+      "venue": "Centre Culturel de Nivelles - Waux-Hall",
+      "city": "Nivelles",
+      "lat": 50.59789,
+      "lon": 4.3224715,
+      "start": "2027-04-11T20:00:00",
+      "end": "2027-04-11T23:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-1029053636458618.jpg",
+      "page_url": "https://www.facebook.com/events/1029053636458618/",
+      "url": "https://www.facebook.com/events/1029053636458618/",
       "summary": "",
       "price_from": null,
       "free": null,
@@ -77607,28 +76827,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "wp-centre-culturel-de-nivelles-chromatique-2027-04-14-72a64729",
-      "title": "Chromatique",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-04-14T15:00:00",
-      "end": "2027-04-14T15:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f4c87c4a3b5b3849a7cd.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Crédit photo : © Constance Proux Résumé Inspirés par Le Carnaval des animaux (1886) de Camille Saint-Saëns, le musicien Marc Melià et la chorégraphe Louise Baduel proposent une relecture colorée et inventive de l’oeuvre, dans une version « pop-électro ». Ensemble, ils façonnent un écosystème scéniqu",
-      "price_from": 8.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Jeune public"
-      ],
-      "source": "Centre culturel de Nivelles"
     },
     {
       "id": "wp-habay-tourisme-les-histoires-ressorts-lectures-la-biblio-2027-04-14-4d25aef3",
@@ -78223,8 +77421,8 @@
       "lon": 4.323195,
       "start": "2027-04-16T20:30:00",
       "end": "2027-04-17T00:00:00",
-      "free": null,
-      "price_from": null,
+      "free": false,
+      "price_from": 15.0,
       "url": "https://ploef.eu/fr/events/concert-de-chanson-francaise-bleu-renard/",
       "page_url": "https://ploef.eu/fr/events/concert-de-chanson-francaise-bleu-renard/",
       "summary": "Sous couvert de douces nappes de voix et le sourire en coin, Bleu Renard vous entrechoque mine de rien. Il balade son minois entre trip hop, rock et buissons de bossa ou de funk. Un OMNI bruxellois, poétique et provocateur. Nora (écriture, composition, chant) Jay (composition, écriture, guitare) Bas",
@@ -78232,34 +77430,9 @@
       "audience": [],
       "tags": [],
       "source": "manuel",
-      "end_known": true
-    },
-    {
-      "id": "wp-4ad-dixmude-dez-mona-try-out-2027-04-16-2d51af5d",
-      "title": "Dez Mona (try-out)",
-      "category": "concert",
-      "venue": "Muziekclub 4AD",
-      "city": "Diksmuide",
-      "lat": 51.034275,
-      "lon": 2.8599799,
-      "start": "2027-04-16T20:30:00",
-      "end": "2027-04-16T23:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-955d6206a2e017bdb0ce.jpg",
-      "page_url": "https://www.4ad.be/event/dez-mona-try-out/",
-      "url": "https://muziekclub4ad.stager.co/shop/default/events/111730163",
-      "summary": "Dez Mona (try-out) Ontdek het nieuwe, intrigerende hoofdstuk van Gregory Frateur en co. Een nieuw hoofdstuk van Dez Mona? Daar beginnen onze muzikale oren meteen van te wapperen. In het voorjaar van 2027 keert de band terug met hun tiende studioalbum en een vernieuwde muzikale dynamiek. De jarenlang",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Concert",
-        "Staand concert"
-      ],
-      "source": "4AD (Dixmude)",
-      "time_known": true,
       "end_known": true,
-      "address": "Kleine Dijk 57, 8600 Diksmuide",
-      "tickets": "https://muziekclub4ad.stager.co/shop/default/events/111730163"
+      "price_max": 15.0,
+      "time_known": true
     },
     {
       "id": "nuit2-ld-f1895196a70e99",
@@ -78674,33 +77847,6 @@
       "end_known": true
     },
     {
-      "id": "wp-4ad-dixmude-bloom-ruin-luster-2027-04-17-ded9775d",
-      "title": "Bloom & Ruin + Luster",
-      "category": "concert",
-      "venue": "Muziekclub 4AD",
-      "city": "Diksmuide",
-      "lat": 51.034275,
-      "lon": 2.8599799,
-      "start": "2027-04-17T20:30:00",
-      "end": "2027-04-17T23:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d6dacd96ede2819ca6de.jpg",
-      "page_url": "https://www.4ad.be/event/bloom-ruin-luster/",
-      "url": "https://muziekclub4ad.stager.co/shop/default/events/111726840",
-      "summary": "Bloom & Ruin (ca/bt) Experimenteel project van Efrim Manuel Menuck (GY!BE) en Tashi Dorji. Bloom & Ruin is de liefdesbaby tussen Efrim Manuel Menuck , ons zeer bekend als de medeoprichter van Godspeed You! Black Emperor en Thee Silver Mt. Zion Memorial Orchestra , en de Bhutanese gitarist en improvi",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Concert",
-        "Staand concert"
-      ],
-      "source": "4AD (Dixmude)",
-      "time_known": true,
-      "end_known": true,
-      "address": "Kleine Dijk 57, 8600 Diksmuide",
-      "tickets": "https://muziekclub4ad.stager.co/shop/default/events/111726840"
-    },
-    {
       "id": "wp-commune-de-houyet-la-balade-du-coeur-2027-04-18-9f25c436",
       "title": "La balade du coeur",
       "category": "culture",
@@ -78745,28 +77891,6 @@
         "Théatre"
       ],
       "source": "manuel"
-    },
-    {
-      "id": "web-trix-anvers-shovel-dance-collective-2027-04-18",
-      "title": "Shovel Dance Collective",
-      "category": "concert",
-      "venue": "Trix",
-      "city": "Anvers",
-      "lat": 51.2195776,
-      "lon": 4.4483726,
-      "start": "2027-04-18T10:00:00",
-      "end": "2027-04-18T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-bee1050cf5270003457a.webp",
-      "page_url": "https://www.trixonline.be/nl/event/shovel-dance-collective",
-      "url": "https://www.trixonline.be/nl/event/shovel-dance-collective",
-      "summary": "Met hun negendelige bezetting, aanstekelijke mix van folk en experiment en gloednieuwe plaat Everything in Readiness op Glitterbeat laat Shovel Dance Collective zien hoe springlevend traditionele muziek vandaag kan klinken.",
-      "price_from": null,
-      "free": null,
-      "audience": [
-        "young"
-      ],
-      "tags": [],
-      "source": "Trix (Anvers)"
     },
     {
       "id": "nuit2-ld-cb17e53c2b9ab1",
@@ -79169,28 +78293,6 @@
       "source": "manuel",
       "image_credit": "Centre culturel Bruegel · Centre culturel Bruegel · Google Maps",
       "image_lieu": true
-    },
-    {
-      "id": "wp-centre-culturel-de-nivelles-novland-2027-04-21-3cbe2ed5",
-      "title": "noVLand",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-04-21T20:00:00",
-      "end": "2027-04-21T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c73f0dc99d8afc488b17.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Crédit photo : © Anton Lachky Company NoVLand est une petite merveille, une ode sublime et palpitante à la danse et la liberté.[…] Un spectacle immanquable ! – La Libre Résumé Nous sommes en l’an 3000 sur la Terre, et plus personne ne sait qu’un jour, les humains ont parlé, se sont raconté des histo",
-      "price_from": 10.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Danse"
-      ],
-      "source": "Centre culturel de Nivelles"
     },
     {
       "id": "fb-1625880991928535",
@@ -80414,28 +79516,6 @@
       "time_known": true
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-cin-bidouille-de-3-5-ans-2027-04-29-e274bac7",
-      "title": "Ciné-Bidouille – de 3 à 5 ans",
-      "category": "culture",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-04-29T00:00:00",
-      "end": "2027-04-29T23:59:59",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e6c5f4cfda434e615a97.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Ateliers ciné jeune public Vous cherchez une sortie en famille qui change du quotidien ? Ciné-Bidouille, c’est bien plus qu’une simple séance de cinéma. C’est une véritable immersion où l’écran n’est que le début de l’aventure ! Chaque séance commence par la découverte d’un superbe film sur grand éc",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Cinéma"
-      ],
-      "source": "Centre culturel de Nivelles"
-    },
-    {
       "id": "tm-Z698xZG2Z1k8Ekkf6",
       "title": "The World of Hans Zimmer",
       "category": "concert",
@@ -80661,8 +79741,8 @@
       "lon": 4.323195,
       "start": "2027-04-30T20:30:00",
       "end": "2027-05-01T00:00:00",
-      "free": null,
-      "price_from": null,
+      "free": false,
+      "price_from": 15.0,
       "url": "https://ploef.eu/fr/events/concert-jazz-david-janeway-trio/",
       "page_url": "https://ploef.eu/fr/events/concert-jazz-david-janeway-trio/",
       "summary": "Pianiste de jazz chevronné, David Janeway a grandi à Détroit, mais il vit à New York depuis plusieurs décennies. David est un musicien accompli qui apporte une richesse de talent et de caractère à son jeu, pouvant aller du jazz traditionnel au jazz contemporain, en passant par le free swing ou le la",
@@ -80670,7 +79750,9 @@
       "audience": [],
       "tags": [],
       "source": "manuel",
-      "end_known": true
+      "end_known": true,
+      "price_max": 15.0,
+      "time_known": true
     },
     {
       "id": "nuit2-ld-b4bc36e2e91056",
@@ -80760,29 +79842,6 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "web-trix-anvers-jadu-heart-2027-05-01",
-      "title": "Jadu Heart",
-      "category": "concert",
-      "venue": "Trix",
-      "city": "Anvers",
-      "lat": 51.2195776,
-      "lon": 4.4483726,
-      "start": "2027-05-01T10:00:00",
-      "end": "2027-05-01T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7e5cbf3f914f8451ccc5.webp",
-      "page_url": "https://www.trixonline.be/nl/event/jadu-heart",
-      "url": "https://www.trixonline.be/nl/event/jadu-heart",
-      "summary": "Le duo Jadu Heart (Diva et Alex) mêle électronique woozy, guitares déchirées et beats puissants, avec une touche psychédélique. Le concert puise dans l'album POST HEAVEN (2025) et présente des nouveautés, dont le single « That's Life ».",
-      "price_from": 23.0,
-      "free": false,
-      "audience": [
-        "young"
-      ],
-      "tags": [],
-      "source": "Trix (Anvers)",
-      "price_max": 26.0
-    },
-    {
       "id": "tm-Z698xZG2Z1ka7Pd09",
       "title": "Nachtwacht Show: Het Duistere Elixir",
       "category": "theatre",
@@ -80805,28 +79864,6 @@
       "time_known": true
     },
     {
-      "id": "wp-centre-culturel-de-nivelles-mamma-mia-la-f-te-recommence-2027-05-01-b2c85023",
-      "title": "Mamma Mia : La fête recommence!",
-      "category": "party",
-      "venue": "Centre Culturel de Nivelles",
-      "city": "Nivelles",
-      "lat": 50.59789,
-      "lon": 4.3224715,
-      "start": "2027-05-01T16:00:00",
-      "end": "2027-05-01T16:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1a3c2e238e3370499e60.jpg",
-      "page_url": "https://ccnivelles.be",
-      "url": "https://ccnivelles.be",
-      "summary": "Crédit image : © Leo Studio Paris & Enzo En Grèce, Sophie invite secrètement trois hommes à son mariage pour découvrir son père. Entre amour, secrets et tubes d’ABBA, la fête promet des surprises ! Une comédie musicale pleine de bonne humeur Le soleil de la Grèce, les plus grands tubes d’ABBA et une",
-      "price_from": 29.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Musique"
-      ],
-      "source": "Centre culturel de Nivelles"
-    },
-    {
       "id": "tm-Z698xZG2Z16vOeOabF",
       "title": "Gala Al IKHLAS — Première édition",
       "category": "family",
@@ -80847,31 +79884,6 @@
       "tickets": "https://www.ticketmaster.be/event/gala-al-ikhlas--premiere-edition-tickets/1802809608",
       "address": "Quai de Mariemont 53, 1080 Sint-Jans-Molenbeek",
       "time_known": true
-    },
-    {
-      "id": "wp-radar-event-hall-lokeren-club-hardcore-reunited-celebrat-2027-05-01-9dd37a1a",
-      "title": "Club Hardcore REUNITED – Celebrating 30 Years",
-      "category": "party",
-      "venue": "GROTE ZAAL RADAR",
-      "city": "Lokeren",
-      "lat": 51.1483816,
-      "lon": 3.944247,
-      "start": "2027-05-01T19:00:00",
-      "end": "2027-05-02T03:00:00",
-      "image": null,
-      "page_url": "https://radareventhall.be/event/club-hardcore-reunited-celebrating-30-years/",
-      "url": "https://radareventhall.be/event/club-hardcore-reunited-celebrating-30-years/",
-      "summary": "",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Night life events"
-      ],
-      "source": "Radar Event Hall (Lokeren)",
-      "time_known": true,
-      "end_known": true,
-      "address": "Gentse Steenweg 144, 9160 Lokeren"
     },
     {
       "id": "tm-Z698xZG2Z1kqfP4-t",
@@ -80981,30 +79993,6 @@
       "tags": [],
       "source": "Le Forum (Liège)",
       "time_known": true
-    },
-    {
-      "id": "wp-filmhuis-klappei-anvers-mom8-downside-up-koffie-in-lourd-2027-05-03-c41be299",
-      "title": "MOM8*: Downside Up + Koffie in Lourdes + Let Me Be + nagesprek over de kracht van verbeelding",
-      "category": "cinema",
-      "venue": "Filmhuis Klappei",
-      "city": "Antwerpen",
-      "lat": 51.2211541,
-      "lon": 4.4290692,
-      "start": "2027-05-03T19:30:00",
-      "end": "2027-05-03T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-bfd80b894c272b06fefe.jpg",
-      "page_url": "https://klappei.be/event/mom8-downside-up-koffie-in-lourdes-let-me-be-nagesprek-over-de-kracht-van-verbeelding/",
-      "url": "https://Klappei.stager.co/shop/default/events/111701011",
-      "summary": "Tutti Fratelli stelt graag een drieluikje van bijzondere, Belgische kortfilms voor! Verhalen die menselijkheid en schoonheid brengen in een wereld die dat hoe langer hoe meer lijkt te vergeten. Downside Up De wereld is alleen bevolkt met mensen met het syndroom van Down. Tot op een dag een jongen ge",
-      "price_from": 2.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Film",
-        "Filmvertoning"
-      ],
-      "source": "Filmhuis Klappei (Anvers)",
-      "tickets": "https://Klappei.stager.co/shop/default/events/111701011"
     },
     {
       "id": "fbx-1804175624238833",
@@ -81423,28 +80411,6 @@
       "tags": [],
       "source": "Reflektor (Liège)",
       "tickets": "https://my.weezevent.com/pleymo"
-    },
-    {
-      "id": "web-trix-anvers-steve-2027-05-08",
-      "title": "STEVE",
-      "category": "concert",
-      "venue": "Trix",
-      "city": "Anvers",
-      "lat": 51.2195776,
-      "lon": 4.4483726,
-      "start": "2027-05-08T10:00:00",
-      "end": "2027-05-08T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1bcca2760c47975318ce.webp",
-      "page_url": "https://www.trixonline.be/nl/event/steve-2",
-      "url": "https://www.trixonline.be/nl/event/steve-2",
-      "summary": "Kersverse winnaar van Humo’s Rock Rally STEVE komt naar Trix! De punkrockband is in sneltempo menig hart aan het veroveren in ons land en binnenkort volgens onze voorspelling ook ver daarbuiten.",
-      "price_from": null,
-      "free": null,
-      "audience": [
-        "young"
-      ],
-      "tags": [],
-      "source": "Trix (Anvers)"
     },
     {
       "id": "fbx-2397732931054039",
@@ -82747,34 +81713,8 @@
       "audience": [],
       "tags": [],
       "source": "manuel",
-      "end_known": true
-    },
-    {
-      "id": "wp-4ad-dixmude-padma-shri-lakha-khan-2027-05-21-e75c399c",
-      "title": "Padma Shri Lakha Khan",
-      "category": "concert",
-      "venue": "Muziekclub 4AD",
-      "city": "Diksmuide",
-      "lat": 51.034275,
-      "lon": 2.8599799,
-      "start": "2027-05-21T20:30:00",
-      "end": "2027-05-21T23:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b53e2ac8f0cc44e2b86c.jpg",
-      "page_url": "https://www.4ad.be/event/padma-shri-lakha-khan/",
-      "url": "https://muziekclub4ad.stager.co/shop/default/events/111731663",
-      "summary": "Padma Shri Lakha Khan (ind) Meesterlijke demonstratie van de complexe sindhi sarangi. Lakha Khan komt uit het dorp Raneri in het Jodhpur-district in Rajasthan, India. Hij werd geboren in een familie van traditionele muzikanten uit de Manganiyar-gemeenschap en werd al op jonge leeftijd ondergedompeld",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Concert",
-        "Zittend concert"
-      ],
-      "source": "4AD (Dixmude)",
-      "time_known": true,
       "end_known": true,
-      "address": "Kleine Dijk 57, 8600 Diksmuide",
-      "tickets": "https://muziekclub4ad.stager.co/shop/default/events/111731663"
+      "time_known": true
     },
     {
       "id": "tm-Z698xZG2Z16v_pfe3d",
@@ -82902,33 +81842,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "wp-4ad-dixmude-naima-bock-fenne-kuppens-2027-05-22-a39d1a7e",
-      "title": "Naima Bock + Fenne Kuppens",
-      "category": "concert",
-      "venue": "Muziekclub 4AD",
-      "city": "Diksmuide",
-      "lat": 51.034275,
-      "lon": 2.8599799,
-      "start": "2027-05-22T20:30:00",
-      "end": "2027-05-22T23:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b71e892c1106c216e6a3.jpg",
-      "page_url": "https://www.4ad.be/event/naima-bock-fenne-kuppens/",
-      "url": "https://muziekclub4ad.stager.co/shop/default/events/111719773",
-      "summary": "Fenne Kuppens Whispering Sons-frontvrouw komt soloproject voorstellen. Fenne Kuppens hoeft al lang geen introductie meer. De frontvrouw van Whispering Sons staat intussen ver over de landsgrenzen heen bekend om haar innemende performance, rauwe zang en poëtische teksten. Haar passage met de band in",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Concert",
-        "Staand concert"
-      ],
-      "source": "4AD (Dixmude)",
-      "time_known": true,
-      "end_known": true,
-      "address": "Kleine Dijk 57, 8600 Diksmuide",
-      "tickets": "https://muziekclub4ad.stager.co/shop/default/events/111719773"
     },
     {
       "id": "tm-Z698xZG2Z1kFE0tjp",
@@ -83840,29 +82753,6 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "web-trix-anvers-oakwood-2027-06-02",
-      "title": "Oakwood",
-      "category": "concert",
-      "venue": "Trix",
-      "city": "Anvers",
-      "lat": 51.2195776,
-      "lon": 4.4483726,
-      "start": "2027-06-02T10:00:00",
-      "end": "2027-06-02T10:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-46fd33160f1b247acc52.webp",
-      "page_url": "https://www.trixonline.be/nl/event/oakwood",
-      "url": "https://www.trixonline.be/nl/event/oakwood",
-      "summary": "Le groupe texan Oakwood (emo et hardcore DIY) présente son album Blurred Away, produit avec Phil Odom et Will Yip. En première partie, Kerosene Heights, groupe emo/punk d'Asheville (Caroline du Nord), joue des riffs vifs dans la tradition de l'emo des débuts.",
-      "price_from": 17.5,
-      "free": false,
-      "audience": [
-        "young"
-      ],
-      "tags": [],
-      "source": "Trix (Anvers)",
-      "price_max": 21.0
-    },
-    {
       "id": "fbx-1348647790731953",
       "title": "Piet De Praitere, Wiltord Kayumba & Tibeau Depypere ★ Snuffel Comedy Club",
       "category": "theatre",
@@ -84251,30 +83141,6 @@
       "end_known": true,
       "address": "Route de Rochefort 42, 5570 Beauraing",
       "price_max": 5.0
-    },
-    {
-      "id": "wp-filmhuis-klappei-anvers-mom9-wild-port-of-europe-nabespr-2027-06-07-3c41f2b5",
-      "title": "MOM9*: Wild Port of Europe + nabespreking natuur in de Antwerpse haven: het project 'De Antwerpse haven natuurlijker'",
-      "category": "cinema",
-      "venue": "Filmhuis Klappei",
-      "city": "Antwerpen",
-      "lat": 51.2211541,
-      "lon": 4.4290692,
-      "start": "2027-06-07T19:30:00",
-      "end": "2027-06-07T22:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-09ad8b8138ea6e4979fb.jpg",
-      "page_url": "https://klappei.be/event/mom9-wild-port-of-europe-nabespreking-natuur-in-de-antwerpse-haven-het-project-de-antwerpse-haven-natuurlijker/",
-      "url": "https://Klappei.stager.co/shop/default/events/111694499",
-      "summary": "‘Wild Port of Europe’ is een gedramatiseerde natuurfilm over de onverwachte rijkdom, veerkracht en dynamiek van de natuur in de haven van Rotterdam en de aansluitende industriegebieden. Egels, bunzingen, kleine mantelmeeuwen, een torenvalk, konijnen en zelfs zeehonden en exotische wolhandkrabben … D",
-      "price_from": 2.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Film",
-        "Filmvertoning"
-      ],
-      "source": "Filmhuis Klappei (Anvers)",
-      "tickets": "https://Klappei.stager.co/shop/default/events/111694499"
     },
     {
       "id": "tm-Z698xZG2Z16vx3vJJf",
@@ -85451,29 +84317,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "wp-flordi-concert-arti-en-de-sjoks-dj-2027-07-24-7550f7f0",
-      "title": "Concert: Arti en de Sjoks + DJ",
-      "category": "concert",
-      "venue": "Flordi",
-      "city": "Gent",
-      "lat": 51.0642696,
-      "lon": 3.7289401,
-      "start": "2027-07-24T20:00:00",
-      "end": "2027-07-24T23:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8275281f97727303220c.jpg",
-      "page_url": "https://flordi.be/event/concert-arti-en-de-sjoks-dj/",
-      "url": "https://flordi.be/event/concert-arti-en-de-sjoks-dj/",
-      "summary": "Maak jullie klaar voor Arti en de Sjoks!",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Flordi",
-      "time_known": true,
-      "end_known": true,
-      "address": "Sint-Salvatorstraat 5, 9000 Gent"
     },
     {
       "id": "fbx-2244945466052749",
