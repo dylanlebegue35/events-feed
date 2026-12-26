@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-26T11:27:21",
+  "genere": "2026-12-26T20:29:31",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -40,7 +40,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 55790,
+      "page_caracteres": 51596,
       "ia_a_trouve": 27,
       "gardes": 27,
       "ecartes": 0,
@@ -51,18 +51,18 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 43275,
-      "ia_a_trouve": 127,
-      "gardes": 127,
+      "page_caracteres": 42953,
+      "ia_a_trouve": 126,
+      "gardes": 126,
       "ecartes": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7328,
-      "ia_a_trouve": 3,
-      "gardes": 3,
+      "page_caracteres": 7139,
+      "ia_a_trouve": 2,
+      "gardes": 2,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -85,7 +85,7 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 12588,
+      "page_caracteres": 13192,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
@@ -105,7 +105,7 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10917,
+      "page_caracteres": 10717,
       "ia_a_trouve": 9,
       "gardes": 6,
       "ecartes": 3,
@@ -124,10 +124,14 @@
     },
     {
       "source": "Théâtre de Liège",
-      "ok": false,
-      "erreur": "lecture indisponible, dernière lecture réutilisée : page presque vide (74 caractères)",
+      "ok": true,
+      "page_caracteres": 6168,
+      "ia_a_trouve": 3,
       "gardes": 3,
-      "ecartes": 0
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Opéra Royal de Wallonie",
@@ -185,17 +189,21 @@
     },
     {
       "source": "Botanique (Bruxelles)",
-      "ok": false,
-      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://botanique.be/fr/agenda",
+      "ok": true,
+      "page_caracteres": 4108,
+      "ia_a_trouve": 3,
       "gardes": 3,
-      "ecartes": 0
+      "ecartes": 0,
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Trix (Anvers)",
-      "ok": false,
-      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://www.trixonline.be",
-      "gardes": 21,
-      "ecartes": 0
+      "ok": true,
+      "page_caracteres": 10609,
+      "ia_a_trouve": 26,
+      "gardes": 26,
+      "ecartes": 0,
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Het Depot (Louvain)",
@@ -219,11 +227,7 @@
       "source": "Café Cabron (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 35924,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-26",
       "ia_a_trouve": 63,
       "gardes": 31,
       "ecartes": 32
@@ -250,10 +254,14 @@
       "source": "Kavka (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-23",
-      "ia_a_trouve": 32,
-      "gardes": 18,
-      "ecartes": 14
+      "lu_aujourd_hui": true,
+      "page_caracteres": 21442,
+      "morceaux": 1,
+      "reponses_coupees": 1,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 54,
+      "gardes": 33,
+      "ecartes": 21
     },
     {
       "source": "Kinky Star (Gand)",
@@ -266,9 +274,8 @@
     },
     {
       "source": "Amai Comedy Club (Gand)",
-      "ok": false,
+      "ok": true,
       "agenda_ia": true,
-      "erreur": "page presque vide (115 caractères)",
       "reprise_de_la_lecture_du": "2026-12-24",
       "ia_a_trouve": 5,
       "gardes": 5,
@@ -303,9 +310,8 @@
     },
     {
       "source": "Chez Guillaume (Namur)",
-      "ok": false,
+      "ok": true,
       "agenda_ia": true,
-      "erreur": "curl 28 pour https://chezguillaume.be/events/",
       "reprise_de_la_lecture_du": "2026-12-24",
       "ia_a_trouve": 12,
       "gardes": 12,
@@ -315,7 +321,7 @@
       "source": "VK Vaartkapoen (Molenbeek)",
       "ok": false,
       "agenda_ia": true,
-      "erreur": "dernière lecture trop ancienne (2026-12-20), rien de repris",
+      "erreur": "curl 28 pour https://www.vaartkapoen.be/en/VKconcerts",
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0
@@ -325,27 +331,29 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 3,
-      "secondes": 57,
+      "appels_ia_du_jour": 4,
+      "secondes": 61,
       "sans_cle": false
     },
     {
       "source": "Le Hangar (Liège)",
-      "ok": false,
-      "erreur": "curl 28 pour https://lehangar.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-26",
-      "gardes_du_passage_precedent": 0
+      "ok": true,
+      "recus": 0,
+      "gardes": 0,
+      "mal_formes": 0
     },
     {
       "source": "Le Comedy Ket (Bruxelles)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)",
-      "gardes_du_passage_precedent": 21
+      "ok": true,
+      "recus": 50,
+      "gardes": 26,
+      "mal_formes": 0
     },
     {
       "source": "Le King's Comedy Club (Bruxelles)",
       "ok": true,
       "recus": 50,
-      "gardes": 31,
+      "gardes": 30,
       "mal_formes": 0
     },
     {
@@ -357,21 +365,24 @@
     },
     {
       "source": "4AD (Dixmude)",
-      "ok": false,
-      "erreur": "curl 92 pour https://www.4ad.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-26",
-      "gardes_du_passage_precedent": 9
+      "ok": true,
+      "recus": 16,
+      "gardes": 16,
+      "mal_formes": 0
     },
     {
       "source": "'t Uilekot (Herzele)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)",
-      "gardes_du_passage_precedent": 3
+      "ok": true,
+      "recus": 5,
+      "gardes": 5,
+      "mal_formes": 0
     },
     {
       "source": "Centre culturel de Nivelles",
-      "ok": false,
-      "erreur": "curl 28 pour https://ccnivelles.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-26",
-      "gardes_du_passage_precedent": 24
+      "ok": true,
+      "recus": 50,
+      "gardes": 49,
+      "mal_formes": 0
     },
     {
       "source": "Centre culturel de Rochefort",
@@ -396,9 +407,10 @@
     },
     {
       "source": "Plaza Arthouse Cinema (Mons)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)",
-      "gardes_du_passage_precedent": 30
+      "ok": true,
+      "recus": 50,
+      "gardes": 34,
+      "mal_formes": 0
     },
     {
       "source": "Les Chiroux (Liège)",
@@ -430,9 +442,10 @@
     },
     {
       "source": "Bar Fino (La Panne)",
-      "ok": false,
-      "erreur": "curl 92 pour https://barfino.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-26",
-      "gardes_du_passage_precedent": 2
+      "ok": true,
+      "recus": 2,
+      "gardes": 2,
+      "mal_formes": 0
     },
     {
       "source": "Levels Comedy Club (Gand)",
@@ -450,9 +463,10 @@
     },
     {
       "source": "Radar Event Hall (Lokeren)",
-      "ok": false,
-      "erreur": "curl 92 pour https://radareventhall.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-26",
-      "gardes_du_passage_precedent": 3
+      "ok": true,
+      "recus": 4,
+      "gardes": 4,
+      "mal_formes": 0
     },
     {
       "source": "Centre culturel d'Ans",
@@ -478,8 +492,8 @@
     {
       "source": "Habay Tourisme",
       "ok": true,
-      "recus": 17,
-      "gardes": 13,
+      "recus": 18,
+      "gardes": 14,
       "mal_formes": 0
     },
     {
@@ -589,9 +603,10 @@
     },
     {
       "source": "Filmhuis Klappei (Anvers)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)",
-      "gardes_du_passage_precedent": 23
+      "ok": true,
+      "recus": 38,
+      "gardes": 28,
+      "mal_formes": 0
     },
     {
       "source": "Ville de Seraing",
@@ -602,15 +617,17 @@
     },
     {
       "source": "Heemmuseum De Botermolen",
-      "ok": false,
-      "erreur": "curl 28 pour https://debotermolen.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-26",
-      "gardes_du_passage_precedent": 1
+      "ok": true,
+      "recus": 1,
+      "gardes": 1,
+      "mal_formes": 0
     },
     {
       "source": "Commune de Zandhoven",
-      "ok": false,
-      "erreur": "curl 92 pour https://zandhoven.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-26",
-      "gardes_du_passage_precedent": 23
+      "ok": true,
+      "recus": 50,
+      "gardes": 28,
+      "mal_formes": 0
     },
     {
       "source": "Commune de Brunehaut",
@@ -642,9 +659,10 @@
     },
     {
       "source": "Flordi",
-      "ok": false,
-      "erreur": "curl 28 pour https://flordi.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-26",
-      "gardes_du_passage_precedent": 24
+      "ok": true,
+      "recus": 32,
+      "gardes": 26,
+      "mal_formes": 0
     },
     {
       "source": "L'Emporium",
@@ -668,7 +686,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 52
+      "fusionnes": 55
     },
     {
       "source": "Fiches Facebook",
@@ -685,7 +703,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 0,
+      "pages_lues": 9,
       "pages_lues_par_ia": 25
     },
     {
@@ -701,19 +719,19 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Liège, Charleroi, Arlon, Louvain, Bruxelles, Mons"
+      "erreur": "villes gardées du passage précédent : Louvain"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": false,
       "erreur": "HTTP 403",
       "a_relire": 116,
-      "jamais_cherches": 9,
+      "jamais_cherches": 10,
       "a_rechercher": 0,
       "cherches": 0,
       "trouvees": 0,
       "appels_gratuits": 6,
-      "restent": 125
+      "restent": 126
     },
     {
       "source": "Google : notes des restos et bars",
@@ -722,44 +740,44 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 4300,
-      "notes_publiees": 9773,
-      "retires": 556,
+      "notes_publiees": 9775,
+      "retires": 664,
       "exemples_retires": [
-        "Pizza Hut (Verviers) : 3.8",
-        "You Fu (Huy) : 3.5",
-        "Yummy (Huy) : 3.5",
-        "PizzaChef (Huy) : 3.8",
-        "Lunch Garden (Tournai) : 3.8",
-        "Pizzeria Adriatic (Tournai) : 3.1",
-        "Le Boudoir (Tournai) : 3.8",
-        "Chez Cheng (Tournai) : 3.8",
-        "L'Original Pizza (Tournai) : 3.9",
-        "Tiffany's (Tournai) : 3.8",
-        "Lombardia (Anvers) : 3.9",
-        "Brasserie 1920 (Anvers) : 3.8",
-        "Mandarin (Anvers) : 3.9",
-        "Berlin (Anvers) : 3.8",
-        "Muradim (Anvers) : 3.9"
+        "Tom Pouce (Bruges) : 3.5",
+        "Duc De Bourgogne (Bruges) : 3.9",
+        "Pizza Hut (Bruges) : 3.4",
+        "'t Fonteintje (Bruges) : 3.9",
+        "Quick Pizza (Bruges) : 3.7",
+        "Kasteel 't Minnewater (Bruges) : 3.7",
+        "Studio Hall (Bruges) : 3.9",
+        "Molenpoort (Bruges) : 2.9",
+        "Maria van Bourgondië (Bruges) : 3.1",
+        "Marieke van Brugghe (Bruges) : 2.9",
+        "Verdi (Bruges) : 3.9",
+        "De Vlaamsche Pot (Bruges) : 3.8",
+        "Mozarthuys (Bruges) : 3.6",
+        "Huidevettershuis (Bruges) : 3.7",
+        "Molenpoort (Bruges) : 2.9"
       ],
-      "a_lire": 1411
+      "a_lire": 1415
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 905,
+      "publies": 1004,
       "en_attente_de_note": 2840
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 0,
-      "cartes": 2700,
-      "reservations": 265
+      "cartes": 2701,
+      "reservations": 267
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 45
+      "fusionnes": 49
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
@@ -767,7 +785,7 @@
       "erreur": null,
       "fixees_a_la_main": 2,
       "gardees": 14619,
-      "nouvelles": 0,
+      "nouvelles": 28,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
@@ -785,21 +803,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 11179,
-      "fichiers_ecrits": 0,
+      "references": 11196,
+      "fichiers_ecrits": 1,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2876,
-      "total": 3832,
-      "copiees_dans_posters": 0,
-      "grandes_versions": 87,
-      "photos_du_lieu": 137,
+      "avec_photo": 2936,
+      "total": 3895,
+      "copiees_dans_posters": 13,
+      "grandes_versions": 88,
+      "photos_du_lieu": 136,
       "copies_effacees": 0,
-      "pages_relues": 0,
-      "secondes": 3
+      "pages_relues": 1,
+      "secondes": 4
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -817,28 +835,30 @@
       "octets": 2042691
     }
   ],
-  "avec_image": 2876,
-  "total": 3832,
+  "avec_image": 2936,
+  "total": 3895,
   "photos": {
-    "sans_photo": 956,
+    "sans_photo": 959,
     "raisons": {
-      "aucune image": 858,
+      "aucune image": 857,
       "adresse Facebook qui expire": 7,
       "image trop lourde": 5,
       "adresse cassée (202)": 50,
       "trop petite (300×147)": 7,
       "trop petite (358×200)": 5,
+      "trop petite (447×447)": 1,
       "trop petite (334×334)": 1,
       "trop petite (320×213)": 2,
       "trop petite (200×250)": 1,
-      "trop petite (275×147)": 4,
+      "trop petite (275×147)": 5,
       "trop petite (318×269)": 2,
       "trop petite (480×480)": 1,
       "trop petite (172×80)": 2,
       "trop petite (335×471)": 1,
       "trop petite (378×378)": 1,
+      "trop petite (156×122)": 1,
       "trop petite (428×428)": 1,
-      "pas une image JPEG, PNG ou WebP": 2,
+      "pas une image JPEG, PNG ou WebP": 3,
       "trop petite (421×421)": 1,
       "trop petite (455×230)": 1,
       "trop petite (494×494)": 1,
@@ -2450,28 +2470,28 @@
     ]
   },
   "fiches": {
-    "total": 3832,
-    "photo": 2876,
-    "debut": 3360,
-    "fin": 1423,
-    "prix": 1290,
-    "reservation": 2379,
-    "adresse": 3692
+    "total": 3895,
+    "photo": 2936,
+    "debut": 3411,
+    "fin": 1453,
+    "prix": 1341,
+    "reservation": 2445,
+    "adresse": 3755
   },
-  "minutes": 12.2,
+  "minutes": 9.4,
   "durees": {
-    "Spa-Francorchamps": 7,
+    "Spa-Francorchamps": 8,
     "Manuel": 0,
-    "Pages web (IA)": 178,
-    "Agendas WordPress": 132,
+    "Pages web (IA)": 182,
+    "Agendas WordPress": 126,
     "Dépôt": 0,
-    "Propositions de l'app": 3,
+    "Propositions de l'app": 4,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
-    "Doublons": 1,
-    "Pages des billetteries": 144,
-    "Lieux": 237,
-    "Photos des événements": 3,
+    "Ticketmaster": 27,
+    "Doublons": 0,
+    "Pages des billetteries": 127,
+    "Lieux": 86,
+    "Photos des événements": 4,
     "Photos des hôtels": 0
   }
 }
