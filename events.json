@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T02:01:14",
+  "generated": "2026-12-27T11:33:10",
   "events": [
     {
       "id": "web-visithuy-l-invention-cach-e-2026-05-25",
@@ -8471,14 +8471,15 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3745f8fae76ec4ca9512.jpg",
       "page_url": "https://www.kinkystar.com/nl/events/2026-12-31-kinky-star-nye-rewilding-be-kinky-all-stars-all-night-long",
       "url": "https://www.kinkystar.com/nl/events/2026-12-31-kinky-star-nye-rewilding-be-kinky-all-stars-all-night-long",
-      "summary": "Festival du Nouvel An à Kinky Star avec Rewilding (BE) et Kinky All Stars All Night Long, à partir de 21:00.",
+      "summary": "Soirée du Nouvel An au Kinky Star avec Rewilding (BE) et Kinky All Stars All Night Long, rave, rock, hip hop et metal.",
       "price_from": null,
       "free": true,
       "audience": [
         "young"
       ],
       "tags": [
-        "soirée"
+        "soirée",
+        "gratuit"
       ],
       "source": "Kinky Star (Gand)"
     },
@@ -9190,10 +9191,10 @@
       "id": "web-fuse-bruxelles-fuse-presents-nye-w-len-faki-steffi-2026-12-31",
       "title": "Fuse presents: NYE w/ Len Faki & Steffi",
       "category": "party",
-      "venue": "Fuse Brussels",
+      "venue": "Fuse (Room 01)",
       "city": "Bruxelles",
-      "lat": 50.8353591,
-      "lon": 4.3447628,
+      "lat": 50.8467372,
+      "lon": 4.352493,
       "start": "2026-12-31T23:00:00",
       "end": "2027-01-01T07:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-19aa7fc5b0fed3145f12.jpg",
@@ -9371,9 +9372,9 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-947d19b70989858a063e.jpg",
       "page_url": "https://kavka.be/event/roots-of-dnb-nye/",
       "url": "https://kavka.be/event/roots-of-dnb-nye/",
-      "summary": "Réveillon avec la musique de vos soirées préférées, en World / Roots.",
-      "price_from": null,
-      "free": null,
+      "summary": "Soirée drum & bass et roots du Nouvel An au Kavka Oudaan d'Anvers, avec DJ sets de Tito & Echo Virus, Panther & Observe, Synoxis, Exception et KNGHT, animée par le MC D-Bro. Les portes ouvrent à 23:00 et l'événement se termine à 06:00.",
+      "price_from": 21.89,
+      "free": false,
       "audience": [
         "young"
       ],
@@ -9381,7 +9382,8 @@
         "soirée"
       ],
       "source": "Kavka (Anvers)",
-      "end_known": true
+      "end_known": true,
+      "price_max": 37.89
     },
     {
       "id": "web-trefpunt-gand-kom-aftellen-bij-trefpunt-2026-12-31-e0c55aca",
@@ -11804,9 +11806,7 @@
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [
-        "découverte"
-      ],
+      "tags": [],
       "source": "Pays de Herve"
     },
     {
@@ -11943,7 +11943,7 @@
     },
     {
       "id": "web-grand-curtius-li-ge-cr-amus-e-fabrique-ton-violon-fantastique-2027-01-03",
-      "title": "CréaMusée : Fabrique ton violon fantastique",
+      "title": "Créamusée : fabrique ton violon fantastique",
       "category": "workshop",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -11954,7 +11954,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a1353719b0b3b42aacf5.jpg",
       "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
       "url": "https://www.grandcurtius.be/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
-      "summary": "Les enfants de 6 à 12 ans, accompagnés, créent à partir de carton, papier et matériaux de récupération un violon imaginaire inspiré de l'exposition « Quand Paganini rencontre Ysaÿe ». L'atelier a lieu au Grand Curtius à Liège.",
+      "summary": "Les enfants de 6 à 12 ans, accompagnés, fabriquent un violon imaginaire avec carton, papier et matériaux de récupération, inspiré de l'exposition « Quand Paganini rencontre Ysaÿe ». Atelier gratuit le premier dimanche du mois, jour de gratuité des musées.",
       "price_from": null,
       "free": true,
       "audience": [
@@ -12887,8 +12887,8 @@
       "page_url": "https://klappei.be/event/mom4-bier-en-boterham-here-i-go-collectieve-nabespreking/",
       "url": "https://klappei.be/event/mom4-bier-en-boterham-here-i-go-collectieve-nabespreking/",
       "summary": "Bier & Boterham Twee arbeiders volgen elke dag dezelfde route langs een eindeloze muur die verdacht veel lijkt op de geluidsmuur van Meise. De ene omarmt het leven aan deze kant van de muur, terwijl de andere droomt van wat er achter ligt. Bier & Boterham is een surrealistische tragikomedie waar dro",
-      "price_from": null,
-      "free": null,
+      "price_from": 2.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Film",
@@ -12896,7 +12896,8 @@
       ],
       "source": "Filmhuis Klappei (Anvers)",
       "time_known": true,
-      "end_known": true
+      "end_known": true,
+      "price_max": 14.0
     },
     {
       "title": "Scène ouverte et jam du lundi",
@@ -13640,9 +13641,9 @@
       "title": "Exploration du monde : Mexique",
       "category": "culture",
       "venue": "Caméo",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
+      "city": "Namur",
+      "lat": 50.4667124,
+      "lon": 4.8637516,
       "start": "2027-01-06T14:00:00",
       "end": "2027-01-06T14:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2bd67e66f99258538ee8.jpg",
@@ -14071,9 +14072,9 @@
       "title": "Sneak Preview",
       "category": "cinema",
       "venue": "Caméo",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
+      "city": "Namur",
+      "lat": 50.4667124,
+      "lon": 4.8637516,
       "start": "2027-01-06T20:00:00",
       "end": "2027-01-06T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c0290dbf6d6c798ed975.jpg",
@@ -15089,7 +15090,7 @@
       "lon": 4.4149141,
       "start": "2027-01-07T19:30:00",
       "end": "2027-01-07T21:00:00",
-      "free": null,
+      "free": true,
       "price_from": null,
       "price_note": null,
       "url": "https://www.meetup.com/antwerp-language-exchange-meetup-group/",
@@ -15163,9 +15164,9 @@
       "title": "Gabin",
       "category": "cinema",
       "venue": "Caméo",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
+      "city": "Namur",
+      "lat": 50.4667124,
+      "lon": 4.8637516,
       "start": "2027-01-07T20:00:00",
       "end": "2027-01-07T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-070bad57d04cf6869870.jpg",
@@ -15624,11 +15625,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-4f9df97d768f7e18d00e.jpg",
       "page_url": "https://www.kinkystar.com/nl/events/2027-01-07-knus-zacht-some-flies-rest-be-meraji-be-",
       "url": "https://www.kinkystar.com/nl/events/2027-01-07-knus-zacht-some-flies-rest-be-meraji-be-",
-      "summary": "Concert gratuit à Kinky Star avec Some Flies Rest (BE) et Meraji (BE), à 21:00.",
+      "summary": "Concert gratuit au Kinky Star avec Some Flies Rest (BE) et Meraji (BE), folk, pop et psychedelic.",
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "gratuit"
+      ],
       "source": "Kinky Star (Gand)"
     },
     {
@@ -17294,14 +17297,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6801eb963f0010e230cb.jpg",
       "page_url": "https://www.kinkystar.com/nl/events/2027-01-08-ijzersterk-beyond-our-sight-be-aspidis-be",
       "url": "https://www.kinkystar.com/nl/events/2027-01-08-ijzersterk-beyond-our-sight-be-aspidis-be",
-      "summary": "Concert metal gratuit à Kinky Star avec Beyond Our Sight (BE) et Aspidis (BE), à 21:00.",
+      "summary": "Concert gratuit au Kinky Star avec Beyond Our Sight (BE) et Aspidis (BE), dans le style metal.",
       "price_from": null,
       "free": true,
       "audience": [
         "young"
       ],
       "tags": [
-        "soirée"
+        "gratuit"
       ],
       "source": "Kinky Star (Gand)"
     },
@@ -18574,8 +18577,8 @@
       "source": "Chez Guillaume (Namur)"
     },
     {
-      "id": "web-amai-comedy-club-gand-rising-stars-ghent-2027-01-09-0385b4a8",
-      "title": "Rising Stars Ghent",
+      "id": "web-amai-comedy-club-gand-rising-stars-ghent-6-2027-01-09-029f48fa",
+      "title": "Rising Stars Ghent (6)",
       "category": "theatre",
       "venue": "Amai Comedy Club",
       "city": "Gand",
@@ -19230,6 +19233,29 @@
       "source": "Facebook (extension)"
     },
     {
+      "id": "web-amai-comedy-club-gand-rising-stars-ghent-7-2027-01-09-56a31b27",
+      "title": "Rising Stars Ghent (7)",
+      "category": "theatre",
+      "venue": "Amai Comedy Club",
+      "city": "Gand",
+      "lat": 51.0562,
+      "lon": 3.717,
+      "start": "2027-01-09T20:30:00",
+      "end": "2027-01-09T22:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ba15604ab471f1687b0b.webp",
+      "page_url": "https://www.amaicomedyclub.com/event-details/rising-stars-ghent-7",
+      "url": "https://www.amaicomedyclub.com/event-details/rising-stars-ghent-7",
+      "summary": "This is the Rising Stars of Belgium night: newer English-speaking comics from the Belgian scene, in a real comedy room at Amai Comedy Club on Burgstraat. 60 seats upstairs, close to the stage. Prepared sets — not an open mic. For Ghent locals, expats, and visitors who want English stand-up.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Amai Comedy Club (Gand)",
+      "end_known": true,
+      "time_known": true,
+      "address": "Burgstraat 59, 9000 Gent"
+    },
+    {
       "id": "nuit2-ld-6a273d3880e5a2",
       "title": "Een knotsgekke komische wintershow - 9 januari 2027",
       "category": "culture",
@@ -19421,8 +19447,8 @@
       "address": "21, rue Moris, Saint-Gilles"
     },
     {
-      "id": "web-kinky-star-gand-buitendienst-bezette-stad-be-traangas-be-2027-01-09-29bec271",
-      "title": "Buitendienst: Bezette Stad (BE) + Traangas (BE)",
+      "id": "web-kinky-star-gand-buitendienst-bezette-stad-be-traangas-be-2027-01-09-161c1d5e",
+      "title": "Buitendienst: Bezette Stad (BE) + Traangas (BE) + Buikpruik (BE)",
       "category": "concert",
       "venue": "Kinky Star",
       "city": "Gand",
@@ -19431,16 +19457,16 @@
       "start": "2027-01-09T21:00:00",
       "end": "2027-01-09T21:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-5b62d8b99cf24a950a12.jpg",
-      "page_url": "https://www.kinkystar.com/nl/events/2027-01-09-buitendienst-bezette-stad-be-traangas-be",
-      "url": "https://www.kinkystar.com/nl/events/2027-01-09-buitendienst-bezette-stad-be-traangas-be",
-      "summary": "Concert punk gratuit à Kinky Star avec Buitendienst (BE) et Traangas (BE), à 21:00.",
+      "page_url": "https://www.kinkystar.com/nl/events/2027-01-09-buitendienst-bezette-stad-be-traangas-be-buikpruik-be",
+      "url": "https://www.kinkystar.com/nl/events/2027-01-09-buitendienst-bezette-stad-be-traangas-be-buikpruik-be",
+      "summary": "Concert gratuit au Kinky Star avec Bezette Stad, Traangas et Buikpruik (BE), dans le style punk.",
       "price_from": null,
       "free": true,
       "audience": [
         "young"
       ],
       "tags": [
-        "soirée"
+        "gratuit"
       ],
       "source": "Kinky Star (Gand)"
     },
@@ -20479,16 +20505,17 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-58727a26f30331ca950c.jpg",
       "page_url": "https://tourisme-couvin.be/event/theatre-de-marionnettes/",
       "url": "https://tourisme-couvin.be/event/theatre-de-marionnettes/",
-      "summary": "5€",
-      "price_from": null,
-      "free": null,
+      "summary": "Spectacle de théâtre de marionnettes organisé par Les Goélands, rue Chant des Oiseaux à Pesche (Namur), le 10 janvier 2027. La page ne précise ni l'histoire ni la distribution du spectacle.",
+      "price_from": 5.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Art"
       ],
       "source": "Tourisme Couvin",
       "time_known": true,
-      "end_known": true
+      "end_known": true,
+      "price_max": 5.0
     },
     {
       "id": "fbx-2360974854721819",
@@ -21257,7 +21284,7 @@
       "url": "https://klappei.be/event/zingen-voor-iedereen-avonden-2/",
       "summary": "Workshop Circle singing -> voor iedereen die graag zingt, van professionele douchezanger tot amateur opera zangeres, van 8 tot 108 jaar -> samen muziek maken met onze stemmen en lichamen als instrumenten -> instant creëren in het hier en nu, geen partituur, geen voorafgaande kennis nodig We starten",
       "price_from": null,
-      "free": null,
+      "free": true,
       "audience": [],
       "tags": [
         "Workshop"
@@ -22327,16 +22354,17 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-58727a26f30331ca950c.jpg",
       "page_url": "https://tourisme-couvin.be/event/theatre-des-marionnettes-6/",
       "url": "https://tourisme-couvin.be/event/theatre-des-marionnettes-6/",
-      "summary": "5€",
-      "price_from": null,
-      "free": null,
+      "summary": "Spectacle de théâtre de marionnettes proposé par Les Goélands, à Pesche (Namur), le 13 janvier 2027. La page le classe dans la catégorie art et théâtre, sans détailler le contenu.",
+      "price_from": 5.0,
+      "free": false,
       "audience": [],
       "tags": [
         "Art"
       ],
       "source": "Tourisme Couvin",
       "time_known": true,
-      "end_known": true
+      "end_known": true,
+      "price_max": 5.0
     },
     {
       "id": "wp-centre-culturel-du-roeulx-atelier-touchatou-5-9-ans-2027-01-13-23273597",
@@ -22751,9 +22779,9 @@
       "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
       "category": "cinema",
       "venue": "Caméo",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
+      "city": "Namur",
+      "lat": 50.4667124,
+      "lon": 4.8637516,
       "start": "2027-01-13T20:00:00",
       "end": "2027-01-13T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c64321bf3170364c0af1.jpg",
@@ -23269,11 +23297,13 @@
       "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/p/0ea4e9922373dd08",
       "page_url": "https://www.kinkystar.com/nl/events/2027-01-13-underscore-presents-tba",
       "url": "https://www.kinkystar.com/nl/events/2027-01-13-underscore-presents-tba",
-      "summary": "Concert jazz gratuit à Kinky Star, programmation Underscore_ à confirmer (TBA), à 21:00.",
+      "summary": "Concert gratuit au Kinky Star dans le style jazz, programmation à confirmer (TBA).",
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "gratuit"
+      ],
       "source": "Kinky Star (Gand)",
       "image_credit": "Kinky Star · Kinky Star · Google Maps",
       "image_lieu": true
@@ -24032,15 +24062,17 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ff4b5aae504c58d4039e.jpg",
       "page_url": "https://kavka.be/event/dave-hause-sincere-engineer/",
       "url": "https://kavka.be/event/dave-hause-sincere-engineer/",
-      "summary": "Dave Hause, punk de Philadelphie, en concert avec Sincere Engineer.",
-      "price_from": null,
-      "free": null,
+      "summary": "Concert rock et pop-punk au Kavka Oudaan à Anvers, avec Dave Hause et son groupe, qui présente l'album ...And The Mermaid (2025). En première partie, le groupe punk de Chicago Sincere Engineer joue son album Probable Claws.",
+      "price_from": 26.5,
+      "free": false,
       "audience": [
         "young"
       ],
       "tags": [],
       "source": "Kavka (Anvers)",
-      "end_known": true
+      "end_known": true,
+      "price_max": 26.5,
+      "time_known": true
     },
     {
       "id": "web-les-grignoux-cin-ma-li-ge-werwulf-la-b-te-maudite-2027-01-14",
@@ -24073,7 +24105,7 @@
       "lon": 4.4149141,
       "start": "2027-01-14T19:30:00",
       "end": "2027-01-14T21:00:00",
-      "free": null,
+      "free": true,
       "price_from": null,
       "price_note": null,
       "url": "https://www.meetup.com/antwerp-language-exchange-meetup-group/",
@@ -24454,7 +24486,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-109131970659cd05ef1c.jpg",
       "page_url": "https://www.surmars.be/agenda/2027-01/musique/le-cor-dans-toutes-ses-emotions",
       "url": "https://www.surmars.be/agenda/2027-01/musique/le-cor-dans-toutes-ses-emotions",
-      "summary": "Grâce à Felix Klieser, découvrez le cor dans sa richesse, dialoguant avec l'orchestre dans des œuvres du classicisme viennois.",
+      "summary": "Avec Felix Klieser, découverte du cor dans sa richesse, dialoguant avec l'orchestre dans des œuvres du classicisme viennois.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -24795,14 +24827,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-da171c4730258d03b5a3.png",
       "page_url": "https://www.kinkystar.com/nl/events/2027-01-14-rap-star-kobie-wolf-be-cas-be",
       "url": "https://www.kinkystar.com/nl/events/2027-01-14-rap-star-kobie-wolf-be-cas-be",
-      "summary": "Concert hip hop gratuit à Kinky Star avec Kobie Wolf (BE) et Cas (BE), à 21:00.",
+      "summary": "Concert gratuit au Kinky Star avec Kobie Wolf (BE) et Cas (BE), dans le style hip hop.",
       "price_from": null,
       "free": true,
       "audience": [
         "young"
       ],
       "tags": [
-        "soirée"
+        "gratuit"
       ],
       "source": "Kinky Star (Gand)"
     },
@@ -25152,16 +25184,17 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-69a5d532cce16a395e7f.jpg",
       "page_url": "https://kavka.be/event/smeirig/",
       "url": "https://kavka.be/event/smeirig/",
-      "summary": "Soirée Smeirig avec jumpstyle belge, hard techno, hardstyle et hardcore.",
-      "price_from": null,
-      "free": null,
+      "summary": "SMEIRIG présente du jumpstyle, du hard dance et de la hardcore belges au Kavka Oudaan, avec du retrojump, des kicks puissants et des remixes de memes flamands. Au programme : Lethal MG, DJ Weust, Sodom & Gomorrah, Meiremax, JVD et De Smeirlappen.",
+      "price_from": 15.0,
+      "free": false,
       "audience": [
         "young"
       ],
       "tags": [
         "soirée"
       ],
-      "source": "Kavka (Anvers)"
+      "source": "Kavka (Anvers)",
+      "price_max": 20.0
     },
     {
       "id": "fbx-1153813210882269",
@@ -26023,10 +26056,11 @@
       "price_from": null,
       "url": "https://www.lotto-arena.be/evenement/het-zwanenmeer-2b506b08",
       "page_url": "https://www.lotto-arena.be/evenement/het-zwanenmeer-2b506b08",
-      "summary": "‘Het Zwanenmeer’ strijkt neer in de Lotto Arena in Antwerpen. Het International Festival Ballet brengt Tchaikovsky’s klassieker met live orkest, elegante choreografie en sprookjesachtige decors.",
+      "summary": "Le International Festival Ballet présente Le Lac des cygnes de Tchaïkovski, avec orchestre en direct, chorégraphie élégante et décors féeriques. On y suit le conte romantique du prince Siegfried et d'Odette, avec la célèbre Danse des quatre petits cygnes.",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-9c93ba66683d3a529aa2.jpg",
       "source": "manuel",
-      "end_known": true
+      "end_known": true,
+      "time_known": true
     },
     {
       "id": "nuit2-ld-722ca3d250b4ee",
@@ -26685,10 +26719,10 @@
       "id": "web-fuse-bruxelles-fuse-presents-main-phase-cormac-2027-01-15",
       "title": "Fuse presents: Main Phase & Cormac",
       "category": "party",
-      "venue": "Fuse Brussels",
+      "venue": "Fuse (Room 01)",
       "city": "Bruxelles",
-      "lat": 50.8353591,
-      "lon": 4.3447628,
+      "lat": 50.8467372,
+      "lon": 4.352493,
       "start": "2027-01-15T23:00:00",
       "end": "2027-01-16T08:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c614dd01a5552f36515e.jpg",
@@ -27130,8 +27164,8 @@
       "address": "Route Charlemagne 20, Couvin"
     },
     {
-      "id": "web-grand-curtius-li-ge-la-crim-en-2027-maigret-toujours-d-actualit-2027-01-16",
-      "title": "La Crim' en 2027 : Maigret, toujours d'actualité ?",
+      "id": "web-grand-curtius-li-ge-conf-rence-la-crim-en-2027-maigret-toujours-d-actualit-2027-",
+      "title": "Conférence : La Crim' en 2027, Maigret toujours d'actualité ?",
       "category": "talks",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -27142,7 +27176,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-72c35cf01b8c987b9fed.jpg",
       "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/conference-la-crim-en-2027-maigret-toujours-dactualite",
       "url": "https://www.grandcurtius.be/fr/actualites/agenda/conference-la-crim-en-2027-maigret-toujours-dactualite",
-      "summary": "Conférence de François Périlleux, ancien patron de la Crim' de Liège, sur les méthodes d'enquête sur les homicides, les apports de la science (ADN, balistique, toxicologie) et la pertinence de Maigret. Présentée à l'auditorium du Grand Curtius, avec anecdotes.",
+      "summary": "Conférence de François Périlleux, ancien patron de la Crim' de Liège, sur les méthodes d'investigation des homicides : médecine légale, ADN, balistique. Elle interroge aussi l'actualité de la méthode de Maigret, héros de Simenon.",
       "price_from": 5.0,
       "free": false,
       "audience": [
@@ -27299,7 +27333,7 @@
       "url": "https://klappei.be/event/slamlabfilmhuis-klappei-van-papier-tot-podium/",
       "summary": "Welkom bij de Slam workshops van De Klappei! Kriebelt het om te schrijven, te experimenteren met taal of je woorden met anderen te delen? Dan ben je hier op de juiste plek. Tijdens onze tweewekelijkse workshops ontdek je de wereld van poëzie, creatief schrijven en spoken word. Je ontwikkelt je eigen",
       "price_from": null,
-      "free": null,
+      "free": true,
       "audience": [],
       "tags": [
         "Event"
@@ -28922,14 +28956,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e349b61c6946e796897b.webp",
       "page_url": "https://www.kinkystar.com/nl/events/2027-01-16-kinky-kapot-monodriver-be-the-weary-be",
       "url": "https://www.kinkystar.com/nl/events/2027-01-16-kinky-kapot-monodriver-be-the-weary-be",
-      "summary": "Concert rock gratuit à Kinky Star avec Monodriver (BE) et The Weary (BE), à 21:00.",
+      "summary": "Concert gratuit au Kinky Star avec Monodriver (BE) et The Weary (BE), dans le style rock.",
       "price_from": null,
       "free": true,
       "audience": [
         "young"
       ],
       "tags": [
-        "soirée"
+        "gratuit"
       ],
       "source": "Kinky Star (Gand)"
     },
@@ -28985,10 +29019,10 @@
       "id": "web-fuse-bruxelles-fuse-presents-ron-albrecht-xdb-tobias-live-2027-01-16",
       "title": "Fuse presents: Ron Albrecht & XDB, Tobias (live)",
       "category": "party",
-      "venue": "Fuse Brussels",
+      "venue": "Fuse (Room 01)",
       "city": "Bruxelles",
-      "lat": 50.8353591,
-      "lon": 4.3447628,
+      "lat": 50.8467372,
+      "lon": 4.352493,
       "start": "2027-01-16T23:00:00",
       "end": "2027-01-17T08:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-813834f6750d2cd67b1a.jpg",
@@ -29622,9 +29656,7 @@
       "summary": "Rendez-vous familial au Caféo : petit déjeuner buffet dès 9h, suivi à 11h d'une séance de cinéma au choix parmi cinq films pour tous les âges. Films proposés : Fatherland, En haut de la pile, Carmen l'oiseau rebelle, L'Âge de glace : Le Réveil du volcan, Angry Birds 3.",
       "price_from": 10.0,
       "free": false,
-      "audience": [
-        "family"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "price_max": 25.0,
@@ -31277,7 +31309,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-cb89fea2f27d43d73a4d.jpg",
       "page_url": "https://www.surmars.be/agenda/2027-01/danse/bocson",
       "url": "https://www.surmars.be/agenda/2027-01/danse/bocson",
-      "summary": "Pour cette deuxième création chorégraphique, la compagnie francobelge La Drache explore les liens entre corps féminins, territoires et bouleversements climatiques.",
+      "summary": "Deuxième création chorégraphique de la compagnie La Drache, qui explore les liens entre corps féminins, territoires et bouleversements climatiques.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -31732,11 +31764,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-8c0303d681189e3bdd33.jpg",
       "page_url": "https://www.kinkystar.com/nl/events/2027-01-20-w-fesdt-2-didt-komdt-niedt-op-dteevee",
       "url": "https://www.kinkystar.com/nl/events/2027-01-20-w-fesdt-2-didt-komdt-niedt-op-dteevee",
-      "summary": "Festival gratuit à Kinky Star à partir de 19:45, avec une programmation variée (comédie, jazz, rock, électro, hip hop, folk, etc.).",
+      "summary": "Festival gratuit au Kinky Star à partir de 19h45, avec une programmation éclectique (blues, comedy, rave, hip hop, metal…).",
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "gratuit"
+      ],
       "source": "Kinky Star (Gand)"
     },
     {
@@ -32218,7 +32252,7 @@
       "id": "web-les-grignoux-cin-ma-li-ge-mercredi-swing-au-caf-o-2027-01-20",
       "title": "Mercredi Swing au Caféo",
       "category": "concert",
-      "venue": "Liège",
+      "venue": "Caféo",
       "city": "Liège",
       "lat": 50.6450944,
       "lon": 5.5736112,
@@ -34944,11 +34978,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-da171c4730258d03b5a3.png",
       "page_url": "https://www.kinkystar.com/nl/events/2027-01-22-luminous-fest-blackblined-be-nolovelost-be",
       "url": "https://www.kinkystar.com/nl/events/2027-01-22-luminous-fest-blackblined-be-nolovelost-be",
-      "summary": "Concert gratuit à Kinky Star dans le cadre du Luminous Fest, avec BLACKBLINED (BE) et NOLOVELOST (BE), à 21:00.",
+      "summary": "Concert gratuit au Kinky Star avec BLACKBLINED (BE) et NOLOVELOST (BE), dans le cadre du Luminous Fest.",
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "gratuit"
+      ],
       "source": "Kinky Star (Gand)"
     },
     {
@@ -35005,10 +35041,10 @@
       "id": "web-fuse-bruxelles-fuse-presents-spekki-webu-marius-b-timnah-2027-01-22",
       "title": "Fuse presents: Spekki Webu, Marius Bø & Timnah",
       "category": "party",
-      "venue": "Fuse Brussels",
+      "venue": "Fuse (Room 01)",
       "city": "Bruxelles",
-      "lat": 50.8353591,
-      "lon": 4.3447628,
+      "lat": 50.8467372,
+      "lon": 4.352493,
       "start": "2027-01-22T23:00:00",
       "end": "2027-01-23T08:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a231d3ec096ddd37ece9.jpg",
@@ -36379,13 +36415,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1c8a1f010ae915ce6b79.jpg",
       "page_url": "https://kavka.be/event/kastart-back-to-now-vinyl-release-naomi-celis/",
       "url": "https://kavka.be/event/kastart-back-to-now-vinyl-release-naomi-celis/",
-      "summary": "Kastart présente son album Back to Now sur vinyle, avec Naomi Celis en première partie.",
-      "price_from": null,
-      "free": null,
+      "summary": "Kastart, projet de Lukas Palmers, présente en concert son album Back to Now à l'occasion de sa sortie en vinyle, avec un groupe de six musiciens, dans un style americana, indie et alt-country. En première partie, Naomi Celis joue son EP Antidote dans une version acoustique.",
+      "price_from": 5.0,
+      "free": false,
       "audience": [],
       "tags": [],
       "source": "Kavka (Anvers)",
-      "end_known": true
+      "end_known": true,
+      "price_max": 15.0
     },
     {
       "id": "web-het-depot-louvain-xander-de-rycke-back-to-the-beginning-sold-out-2027-01-23",
@@ -36837,7 +36874,7 @@
     {
       "id": "web-mars-mons-arts-de-la-sc-ne-giedr-2027-01-23",
       "title": "GiedRé",
-      "category": "concert",
+      "category": "theatre",
       "venue": "Théâtre le Manège",
       "city": "Mons",
       "lat": 50.4578919,
@@ -36847,7 +36884,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e086b8f681c76497e9ed.jpg",
       "page_url": "https://www.surmars.be/agenda/2027-01/musique/giedre",
       "url": "https://www.surmars.be/agenda/2027-01/musique/giedre",
-      "summary": "Tenues kitsch, humour audacieux et candeur feinte pour révéler les absurdités de la vie, à mi-chemin entre concert, stand-up et théâtre.",
+      "summary": "Entre concert, stand-up et théâtre, GiedRé révèle les absurdités de la vie avec finesse, dérision et humour audacieux.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -37275,6 +37312,30 @@
       "interested_at": "2026-12-20"
     },
     {
+      "id": "web-kinky-star-gand-kinky-kompost-plastik-plastik-be-catskil-2027-01-23-2a816674",
+      "title": "KINKY KOMPOST: plastik/plastik (BE) + Catskills (BE)",
+      "category": "concert",
+      "venue": "Kinky Star",
+      "city": "Gand",
+      "lat": 51.0558,
+      "lon": 3.7285,
+      "start": "2027-01-23T21:00:00",
+      "end": "2027-01-23T21:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-56680388958e6f46f2cb.jpg",
+      "page_url": "https://www.kinkystar.com/nl/events/2027-01-23-kinky-kompost-plastikplastik-be-catskills-be",
+      "url": "https://www.kinkystar.com/nl/events/2027-01-23-kinky-kompost-plastikplastik-be-catskills-be",
+      "summary": "Concert gratuit au Kinky Star avec plastik/plastik (BE) et Catskills (BE), dans les styles punk, wave et experimental.",
+      "price_from": null,
+      "free": true,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "gratuit"
+      ],
+      "source": "Kinky Star (Gand)"
+    },
+    {
       "id": "fbx-1700050191716910",
       "title": "La Belle Époque au Gecko : 80's, 90's, 2000's (entrée gratuite)",
       "category": "party",
@@ -37328,10 +37389,10 @@
       "id": "web-fuse-bruxelles-fuse-presents-colin-benders-live-all-night-long-2027-01-23",
       "title": "Fuse presents: Colin Benders (live all night long)",
       "category": "party",
-      "venue": "Fuse Brussels",
+      "venue": "Fuse (Room 01)",
       "city": "Bruxelles",
-      "lat": 50.8353591,
-      "lon": 4.3447628,
+      "lat": 50.8467372,
+      "lon": 4.352493,
       "start": "2027-01-23T23:00:00",
       "end": "2027-01-24T08:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-355a84be928a577b7ccf.jpg",
@@ -37908,6 +37969,30 @@
       "source": "Facebook (extension)",
       "time_known": true,
       "tickets": "https://shop.utick.net/?module=ACTIVITYSERIEDETAILS&pos=COMMUNEDEFLERON&s=FB9DA72E-3E86-7CDC-C687-8CEF985F3F6D"
+    },
+    {
+      "id": "web-standard-de-li-ge-standard-de-li-ge-kvc-westerlo-2027-01-24",
+      "title": "Standard de Liège - KVC Westerlo",
+      "category": "sport",
+      "venue": "Stade Maurice Dufrasne",
+      "city": "Seraing",
+      "lat": 50.6152381,
+      "lon": 5.5089437,
+      "start": "2027-01-24T13:30:00",
+      "end": "2027-01-24T13:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-533eef18000077f7518c.webp",
+      "page_url": "https://www.standard.be/fr/news/tickets-en-vente-pour-standard-kvc-westerlo",
+      "url": "https://www.standard.be/fr/news/tickets-en-vente-pour-standard-kvc-westerlo",
+      "summary": "Rencontre de football entre le Standard de Liège et le KVC Westerlo, le dimanche 24 janvier à 13h30 au stade de Sclessin. Les billets sont en vente en ligne ou à la billetterie du stade, et les tarifs figurent dans un document PDF séparé.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "sportif"
+      ],
+      "source": "Standard de Liège",
+      "time_known": true,
+      "tickets": "https://www.standard.be/fr/news/tickets-en-vente-pour-standard-kvc-westerlo"
     },
     {
       "id": "nuit2-ld-479210899bc404",
@@ -39167,7 +39252,7 @@
     {
       "id": "web-mars-mons-arts-de-la-sc-ne-la-br-che-2027-01-26",
       "title": "La Brèche",
-      "category": "theatre",
+      "category": "family",
       "venue": "Théâtre le Manège",
       "city": "Mons",
       "lat": 50.4578919,
@@ -39177,7 +39262,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-1b56bc0e9f596c8fb63d.jpg",
       "page_url": "https://www.surmars.be/agenda/2027-01/jeune-public/la-breche",
       "url": "https://www.surmars.be/agenda/2027-01/jeune-public/la-breche",
-      "summary": "Une petite fille marionnette refuse d'être rangée dans la boîte à la fin du spectacle, et refuse que l'histoire de sa grand-mère s'achève ainsi.",
+      "summary": "Spectacle de marionnettes jeune public : une petite fille refuse d'être rangée dans la boîte à la fin du spectacle.",
       "price_from": null,
       "free": null,
       "audience": [
@@ -39517,7 +39602,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3a45fdfba53c4cb86cef.webp",
       "page_url": "https://www.surmars.be/agenda/2027-01/musique/schnittke-en-echos",
       "url": "https://www.surmars.be/agenda/2027-01/musique/schnittke-en-echos",
-      "summary": "Une soirée où les cordes murmurent, interrogent et osent, avec le Message de Yanov-Yanovski et deux créations contemporaines.",
+      "summary": "Soirée de musique d'aujourd'hui pour cordes, mêlant le Message de Yanov-Yanovski et deux créations de Popov et Garbecka.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -42572,6 +42657,35 @@
       "interested_at": "2026-12-20"
     },
     {
+      "id": "web-fuse-bruxelles-fuse-presents-nicolaz-lutz-sugar-free-carl-h-2027-01-29",
+      "title": "Fuse presents: Nicolaz Lutz, Sugar Free & Carl H",
+      "category": "party",
+      "venue": "Fuse (Room 01)",
+      "city": "Bruxelles",
+      "lat": 50.8467372,
+      "lon": 4.352493,
+      "start": "2027-01-29T23:00:00",
+      "end": "2027-01-30T08:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-433d5a9abdf46fb92aa9.jpg",
+      "page_url": "https://www.fuse.be/events/fuse-presents-nicolaz-lutz-sugar-free-carl-h",
+      "url": "https://www.fuse.be/jan-29",
+      "summary": "Soirée au Fuse Brussels avec Nicolas Lutz, Sugar Free, Carl H, Dana Kuehr, Motion, DC Salas et Maito, dont une mention « live » figure sur le line-up. Le programme se déroule dans la Room 01 de 23h00 à 08h00.",
+      "price_from": 20.0,
+      "free": false,
+      "audience": [
+        "young"
+      ],
+      "tags": [
+        "soirée"
+      ],
+      "source": "Fuse (Bruxelles)",
+      "end_known": true,
+      "price_max": 25.0,
+      "price_presale": 20.0,
+      "price_door": 25.0,
+      "time_known": true
+    },
+    {
       "id": "nuit2-ld-c9935e92b42687",
       "title": "Ruth Lasters & Sesa",
       "category": "culture",
@@ -43931,7 +44045,7 @@
     },
     {
       "id": "web-grand-curtius-li-ge-concert-paganini-inspiration-2027-01-30",
-      "title": "Concert : Paganini inspiration",
+      "title": "Concert Paganini inspiration",
       "category": "concert",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -43942,7 +44056,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ff624ac16097b4430570.jpg",
       "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/concert-paganini-inspiration",
       "url": "https://www.grandcurtius.be/fr/actualites/agenda/concert-paganini-inspiration",
-      "summary": "Concert de flûte et guitare par Amélie Debecq et Magali Rischette, avec le compositeur italien Andrea Talmelli. Au programme : des œuvres inédites dédiées à Paganini ou inspirées par son univers, dans le cadre de l'exposition « Quand Paganini rencontre Ysaÿe ».",
+      "summary": "Amélie Debecq (flûte) et Magali Rischette (guitare) interprètent des œuvres inédites dédiées à Paganini ou inspirées par son univers, en présence du compositeur Andrea Talmelli. Le concert accompagne l'exposition « Quand Paganini rencontre Ysaÿe » du Grand Curtius.",
       "price_from": 15.0,
       "free": false,
       "audience": [],
@@ -43950,7 +44064,6 @@
         "découverte"
       ],
       "source": "Grand Curtius (Liège)",
-      "price_max": 15.0,
       "time_known": true
     },
     {
@@ -45344,14 +45457,16 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-79e34c663c6683d4f6b4.jpg",
       "page_url": "https://kavka.be/event/dirty-honey-2/",
       "url": "https://kavka.be/event/dirty-honey-2/",
-      "summary": "Concert du trio rock de Los Angeles Dirty Honey.",
-      "price_from": null,
-      "free": null,
+      "summary": "Le trio rock américain Dirty Honey donne un concert au Kavka à Anvers, dans le cadre de la sortie de son troisième album Catch My Butterfly. Le groupe joue des titres comme « When I'm Gone » et « Lights Out ».",
+      "price_from": 28.0,
+      "free": false,
       "audience": [
         "young"
       ],
       "tags": [],
-      "source": "Kavka (Anvers)"
+      "source": "Kavka (Anvers)",
+      "price_max": 28.0,
+      "time_known": true
     },
     {
       "id": "fbx-709603168755784",
@@ -46022,15 +46137,17 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-45bf6fc153454beac725.jpg",
       "page_url": "https://kavka.be/event/yonaka/",
       "url": "https://kavka.be/event/yonaka/",
-      "summary": "Concert du trio rock de Brighton Yonaka, entre rock lourd et indie.",
-      "price_from": null,
-      "free": null,
+      "summary": "Le trio britannique Yonaka, originaire de Brighton, mêle rock plus lourd et indie aux refrains accrocheurs. Le concert présente notamment leur second album « Until You're Satisfied », un disque sur l'amour et la perte.",
+      "price_from": 29.5,
+      "free": false,
       "audience": [
         "young"
       ],
       "tags": [],
       "source": "Kavka (Anvers)",
-      "end_known": true
+      "end_known": true,
+      "price_max": 29.5,
+      "time_known": true
     },
     {
       "id": "nuit2-ld-0fca6ef656a6d6",
@@ -46293,15 +46410,16 @@
       "lon": 4.414205,
       "start": "2027-02-03T00:00:00",
       "end": "2027-02-03T23:59:00",
-      "free": null,
-      "price_from": null,
+      "free": false,
+      "price_from": 26.0,
       "url": "https://www.trixonline.be/nl/event/ijsland-2",
       "page_url": "https://www.trixonline.be/nl/event/ijsland-2",
-      "summary": "Na hun hopeloos uitverkochte clubshow staat IJSLAND komend voorjaar opnieuw in Trix en dit keer in de grote zaal!",
+      "summary": "Le groupe néerlandais IJSLAND, supergroupe formé par Sef et Abel Van Gijlswijk (Hang Youth), présente un concert hip-hop mêlant les genres dans la grande salle du Trix à Anvers. Le set promet une énergie brute et des surprises, autour de leur album IJSLAND 2.",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ab1d7b95cfd794f90b90.jpg",
       "audience": [],
       "tags": [],
-      "source": "manuel"
+      "source": "manuel",
+      "price_max": 29.0
     },
     {
       "id": "wp-centre-culturel-de-nivelles-clap4-les-jeunes-ambassadeur-2027-02-03-b0dde1a8",
@@ -46984,26 +47102,6 @@
       "source": "manuel"
     },
     {
-      "id": "nuit2-ld-b15a962f378761",
-      "title": "Milolaathetlukken",
-      "category": "culture",
-      "venue": "Zaal",
-      "city": "Anvers",
-      "lat": 51.218639,
-      "lon": 4.414205,
-      "start": "2027-02-04T00:00:00",
-      "end": "2027-02-04T23:59:00",
-      "free": null,
-      "price_from": null,
-      "url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
-      "page_url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
-      "summary": "Na een platgespeelde wei op Pukkelpop en twee uitverkochte clubtours groeit Milolaathetlukken razendsnel uit tot een vaste waarde in de scene.",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b83bd1b988c4c482b3c5.jpg",
-      "audience": [],
-      "tags": [],
-      "source": "manuel"
-    },
-    {
       "id": "wp-syndicat-d-initiative-de-theux-exposition-les-visages-du-2027-02-04-b2fbce91",
       "title": "Exposition les visages du temps – Marc Bailly",
       "category": "expo",
@@ -47378,6 +47476,28 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
+    },
+    {
+      "id": "nuit2-ld-b15a962f378761",
+      "title": "Milolaathetlukken",
+      "category": "culture",
+      "venue": "Zaal",
+      "city": "Anvers",
+      "lat": 51.218639,
+      "lon": 4.414205,
+      "start": "2027-02-04T19:30:00",
+      "end": "2027-02-04T23:59:00",
+      "free": false,
+      "price_from": 23.5,
+      "url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
+      "page_url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
+      "summary": "Concert de hip-hop du rappeur amstellodamois Milolaathetlukken, connu pour son « fashion rap » et ses beats drill, avec Carel, figure montante de la scène R&B néerlandaise. Le spectacle a lieu le 4 février 2027 à Trix, à Anvers.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b83bd1b988c4c482b3c5.jpg",
+      "audience": [],
+      "tags": [],
+      "source": "manuel",
+      "price_max": 27.0,
+      "time_known": true
     },
     {
       "id": "nuit2-ld-2669ed0fa38760",
@@ -48057,26 +48177,6 @@
       "source": "manuel"
     },
     {
-      "id": "nuit2-ld-c8f38cebc3f1f6",
-      "title": "Milolaathetlukken",
-      "category": "culture",
-      "venue": "Zaal",
-      "city": "Anvers",
-      "lat": 51.218639,
-      "lon": 4.414205,
-      "start": "2027-02-05T00:00:00",
-      "end": "2027-02-05T23:59:00",
-      "free": null,
-      "price_from": null,
-      "url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
-      "page_url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
-      "summary": "Na een platgespeelde wei op Pukkelpop en twee uitverkochte clubtours groeit Milolaathetlukken razendsnel uit tot een vaste waarde in de scene.",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b83bd1b988c4c482b3c5.jpg",
-      "audience": [],
-      "tags": [],
-      "source": "manuel"
-    },
-    {
       "id": "nuit2-ld-43b47d5bde640c",
       "title": "Dagny",
       "category": "culture",
@@ -48462,12 +48562,14 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c5611b4294cc8544dfbd.jpg",
       "page_url": "https://kavka.be/event/keywest/",
       "url": "https://kavka.be/event/keywest/",
-      "summary": "Concert du groupe irlandais Keywest, rock et indie.",
-      "price_from": null,
-      "free": null,
+      "summary": "Concert du groupe irlandais Keywest, quintette né dans la rue qui a enchaîné albums et singles numéro 1 et tournées complètes. Le groupe propose une musique world/roots au Kavka Oudaan à Anvers.",
+      "price_from": 36.8,
+      "free": false,
       "audience": [],
       "tags": [],
-      "source": "Kavka (Anvers)"
+      "source": "Kavka (Anvers)",
+      "price_max": 36.8,
+      "time_known": true
     },
     {
       "id": "fbx-1463147885887208",
@@ -48490,6 +48592,28 @@
       "source": "Facebook (extension)",
       "interested": 155,
       "interested_at": "2026-12-17"
+    },
+    {
+      "id": "nuit2-ld-c8f38cebc3f1f6",
+      "title": "Milolaathetlukken",
+      "category": "culture",
+      "venue": "Zaal",
+      "city": "Anvers",
+      "lat": 51.218639,
+      "lon": 4.414205,
+      "start": "2027-02-05T19:30:00",
+      "end": "2027-02-05T23:59:00",
+      "free": false,
+      "price_from": 23.5,
+      "url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
+      "page_url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
+      "summary": "Le rappeur amstellodamois Milolaathetlukken, connu pour son « fashion rap » et ses beats drill, présente ses titres et son futur EP Mattarealist. En première partie, le chanteur R&B Carel mêle R&B, afro, hip-hop et pop.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b83bd1b988c4c482b3c5.jpg",
+      "audience": [],
+      "tags": [],
+      "source": "manuel",
+      "price_max": 27.0,
+      "time_known": true
     },
     {
       "id": "web-trix-anvers-kamillas-2027-02-05",
@@ -49673,10 +49797,10 @@
       "id": "web-les-grignoux-cin-ma-li-ge-exploration-du-monde-albanie-2027-02-06",
       "title": "Exploration du monde : Albanie",
       "category": "culture",
-      "venue": "le Parc",
+      "venue": "Liège",
       "city": "Liège",
-      "lat": 50.6461677,
-      "lon": 5.6027714,
+      "lat": 50.6450944,
+      "lon": 5.5736112,
       "start": "2027-02-06T14:00:00",
       "end": "2027-02-06T14:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a1f8fe4a7f166cf724d9.jpg",
@@ -51576,14 +51700,16 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0f18110d7ba7fe2da7c8.png",
       "page_url": "https://kavka.be/event/thorninmysiderecordings/",
       "url": "https://kavka.be/event/thorninmysiderecordings/",
-      "summary": "Premier showcase du label Thorn in my Side Recordings, avec ses quatre artistes.",
-      "price_from": null,
-      "free": null,
+      "summary": "Le label Thorn in my Side Recordings présente ses quatre groupes lors de son premier showcase : RAMAN., bonfire lakes, Wouter Thijssen et Saving Nico. Il s'agit d'un concert pop/rock au Kavka Oudaan à Anvers.",
+      "price_from": 15.0,
+      "free": false,
       "audience": [
         "young"
       ],
       "tags": [],
-      "source": "Kavka (Anvers)"
+      "source": "Kavka (Anvers)",
+      "price_max": 15.0,
+      "time_known": true
     },
     {
       "id": "nuit2-ld-35461d0cae5a66",
@@ -81627,10 +81753,10 @@
         "Figurines"
       ],
       "source": "L'Emporium",
+      "price_max": 3.0,
       "time_known": true,
       "end_known": true,
-      "address": "rue de l'Entreville 11A, 6540 Lobbes",
-      "price_max": 3.0
+      "address": "rue de l'Entreville 11A, 6540 Lobbes"
     },
     {
       "id": "web-le-forum-li-ge-la-belle-et-la-b-te-2027-05-22",
