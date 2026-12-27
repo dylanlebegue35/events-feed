@@ -1,23 +1,27 @@
 {
-  "genere": "2026-11-15T20:43:22",
+  "genere": "2026-12-27T16:51:17",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
-      "page_caracteres": 15876,
-      "ia_a_trouve": 1,
+      "page_caracteres": 13401,
+      "ia_a_trouve": 0,
       "gardes": 0,
-      "ecartes": 1,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 1,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Les Ardentes (Liège)",
       "ok": true,
-      "page_caracteres": 13010,
+      "page_caracteres": 8525,
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "Tourisme Spa",
@@ -26,23 +30,27 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "VisitHuy",
       "ok": true,
-      "page_caracteres": 5867,
-      "ia_a_trouve": 9,
-      "gardes": 9,
+      "page_caracteres": 6011,
+      "ia_a_trouve": 8,
+      "gardes": 8,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 51031,
-      "ia_a_trouve": 38,
-      "gardes": 38,
+      "page_caracteres": 50815,
+      "ia_a_trouve": 28,
+      "gardes": 28,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -51,16 +59,146 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41246,
-      "ia_a_trouve": 122,
-      "gardes": 122,
+      "page_caracteres": 42658,
+      "ia_a_trouve": 125,
+      "gardes": 125,
       "ecartes": 0,
+      "morceaux": 4,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7576,
+      "page_caracteres": 7173,
+      "ia_a_trouve": 1,
+      "gardes": 1,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Province de Liège",
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://www.provincedeliege.be",
+      "gardes": 1,
+      "ecartes": 2
+    },
+    {
+      "source": "Stavelot",
+      "ok": true,
+      "page_caracteres": 39281,
+      "ia_a_trouve": 0,
+      "gardes": 0,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "[]"
+    },
+    {
+      "source": "Pays de Herve",
+      "ok": true,
+      "page_caracteres": 13544,
+      "ia_a_trouve": 3,
+      "gardes": 1,
+      "ecartes": 2,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Ville de Huy",
+      "ok": true,
+      "page_caracteres": 6021,
+      "ia_a_trouve": 5,
+      "gardes": 5,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Grand Curtius (Liège)",
+      "ok": true,
+      "page_caracteres": 10203,
+      "ia_a_trouve": 8,
+      "gardes": 7,
+      "ecartes": 1,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Village de Noël (Liège)",
+      "ok": true,
+      "page_caracteres": 13403,
+      "ia_a_trouve": 11,
+      "gardes": 11,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Théâtre de Liège",
+      "ok": true,
+      "page_caracteres": 6263,
+      "ia_a_trouve": 3,
+      "gardes": 3,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Opéra Royal de Wallonie",
+      "ok": true,
+      "page_caracteres": 14455,
+      "ia_a_trouve": 7,
+      "gardes": 7,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Rockerill (Charleroi)",
+      "ok": true,
+      "page_caracteres": 12023,
+      "ia_a_trouve": 12,
+      "gardes": 12,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Fuse (Bruxelles)",
+      "ok": true,
+      "page_caracteres": 8025,
+      "ia_a_trouve": 6,
+      "gardes": 6,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Madame Moustache (Bruxelles)",
+      "ok": true,
+      "page_caracteres": 39288,
+      "ia_a_trouve": 1,
+      "gardes": 1,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Recyclart (Bruxelles)",
+      "ok": true,
+      "page_caracteres": 1445,
       "ia_a_trouve": 2,
       "gardes": 2,
       "ecartes": 0,
@@ -69,161 +207,67 @@
       "extrait_reponse_ia": ""
     },
     {
-      "source": "Province de Liège",
-      "ok": true,
-      "page_caracteres": 17772,
-      "ia_a_trouve": 3,
-      "gardes": 3,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Stavelot",
-      "ok": true,
-      "page_caracteres": 34850,
-      "ia_a_trouve": 0,
-      "gardes": 0,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Pays de Herve",
-      "ok": true,
-      "page_caracteres": 12708,
-      "ia_a_trouve": 5,
-      "gardes": 0,
-      "ecartes": 5,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Ville de Huy",
-      "ok": true,
-      "page_caracteres": 5390,
-      "ia_a_trouve": 6,
-      "gardes": 6,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Grand Curtius (Liège)",
-      "ok": true,
-      "page_caracteres": 10435,
-      "ia_a_trouve": 9,
-      "gardes": 9,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Village de Noël (Liège)",
-      "ok": true,
-      "page_caracteres": 11615,
-      "ia_a_trouve": 3,
-      "gardes": 3,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Théâtre de Liège",
-      "ok": true,
-      "page_caracteres": 6251,
-      "ia_a_trouve": 3,
-      "gardes": 3,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Opéra Royal de Wallonie",
-      "ok": true,
-      "page_caracteres": 35260,
-      "ia_a_trouve": 7,
-      "gardes": 7,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Rockerill (Charleroi)",
-      "ok": true,
-      "page_caracteres": 11008,
-      "ia_a_trouve": 9,
-      "gardes": 9,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Fuse (Bruxelles)",
-      "ok": true,
-      "page_caracteres": 5226,
-      "ia_a_trouve": 6,
-      "gardes": 6,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Madame Moustache (Bruxelles)",
-      "ok": true,
-      "page_caracteres": 39020,
-      "ia_a_trouve": 14,
-      "gardes": 13,
-      "ecartes": 1,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Recyclart (Bruxelles)",
-      "ok": true,
-      "page_caracteres": 4164,
-      "ia_a_trouve": 12,
-      "gardes": 10,
-      "ecartes": 2,
-      "extrait_reponse_ia": ""
-    },
-    {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6358,
-      "ia_a_trouve": 10,
-      "gardes": 10,
+      "page_caracteres": 0,
+      "ia_a_trouve": 0,
+      "gardes": 216,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
+      "lecture": "page, sans IA",
+      "fiches_sur_la_page": 216,
+      "annulees_ou_reportees": 5,
+      "gardees_en_memoire": 0,
+      "pages_evenement_lues": 50,
+      "sans_heure_pour_l_instant": 166,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Botanique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 4070,
-      "ia_a_trouve": 3,
-      "gardes": 3,
+      "page_caracteres": 0,
+      "ia_a_trouve": 0,
+      "gardes": 56,
+      "ecartes": 0,
+      "lecture": "page, sans IA",
+      "fiches_sur_la_page": 56,
+      "annulees_ou_reportees": 1,
+      "gardees_en_memoire": 0,
+      "pages_evenement_lues": 10,
+      "sans_heure_pour_l_instant": 47,
+      "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Trix (Anvers)",
+      "ok": true,
+      "page_caracteres": 0,
+      "ia_a_trouve": 0,
+      "gardes": 109,
+      "ecartes": 0,
+      "lecture": "page, sans IA",
+      "fiches_sur_la_page": 109,
+      "annulees_ou_reportees": 1,
+      "gardees_en_memoire": 0,
+      "pages_evenement_lues": 30,
+      "sans_heure_pour_l_instant": 79,
+      "extrait_reponse_ia": ""
+    },
+    {
+      "source": "Het Depot (Louvain)",
+      "ok": true,
+      "page_caracteres": 7306,
+      "ia_a_trouve": 15,
+      "gardes": 15,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
-      "source": "Trix (Anvers)",
-      "ok": true,
-      "page_caracteres": 10337,
-      "ia_a_trouve": 29,
-      "gardes": 29,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
-      "source": "Het Depot (Louvain)",
-      "ok": true,
-      "page_caracteres": 10142,
-      "ia_a_trouve": 21,
-      "gardes": 21,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
-    },
-    {
       "source": "Mars – Mons arts de la scène",
       "ok": true,
-      "page_caracteres": 12332,
-      "ia_a_trouve": 14,
-      "gardes": 14,
+      "page_caracteres": 10256,
+      "ia_a_trouve": 7,
+      "gardes": 7,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -241,23 +285,214 @@
       "nouvelles": 0
     },
     {
-      "source": "Facebook (service tiers)",
+      "source": "Facebook : soirée Liège",
       "ok": true,
-      "etat": "pas encore l'heure",
-      "gardes": 160
+      "recus": 20,
+      "nouveaux": 7
+    },
+    {
+      "source": "Facebook : étudiants TD Liège",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Verviers",
+      "ok": true,
+      "recus": 13,
+      "nouveaux": 2
+    },
+    {
+      "source": "Facebook : étudiants TD Verviers",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Namur",
+      "ok": true,
+      "recus": 20,
+      "nouveaux": 6
+    },
+    {
+      "source": "Facebook : étudiants TD Namur",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Mons",
+      "ok": true,
+      "recus": 20,
+      "nouveaux": 13
+    },
+    {
+      "source": "Facebook : étudiants TD Mons",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Charleroi",
+      "ok": true,
+      "recus": 20,
+      "nouveaux": 6
+    },
+    {
+      "source": "Facebook : étudiants TD Charleroi",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Bruxelles",
+      "ok": true,
+      "recus": 12,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : étudiants TD Bruxelles",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Louvain-la-Neuve",
+      "ok": true,
+      "recus": 20,
+      "nouveaux": 19
+    },
+    {
+      "source": "Facebook : étudiants TD Louvain-la-Neuve",
+      "ok": true,
+      "recus": 1,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Vielsalm",
+      "ok": true,
+      "recus": 3,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : étudiants TD Vielsalm",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Anvers",
+      "ok": true,
+      "recus": 7,
+      "nouveaux": 1
+    },
+    {
+      "source": "Facebook : étudiants TD Anvers",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Gand",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : étudiants TD Gand",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Louvain",
+      "ok": true,
+      "recus": 14,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : étudiants TD Louvain",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Bruges",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : étudiants TD Bruges",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Hasselt",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : étudiants TD Hasselt",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Tournai",
+      "ok": true,
+      "recus": 20,
+      "nouveaux": 5
+    },
+    {
+      "source": "Facebook : étudiants TD Tournai",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : soirée Arlon",
+      "ok": true,
+      "recus": 6,
+      "nouveaux": 1
+    },
+    {
+      "source": "Facebook : étudiants TD Arlon",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
+    },
+    {
+      "source": "Facebook : Le Hangar Liège",
+      "ok": true,
+      "recus": 6,
+      "nouveaux": 2
+    },
+    {
+      "source": "Facebook : techno Liège",
+      "ok": true,
+      "recus": 0,
+      "nouveaux": 0
     },
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 38
+      "fusionnes": 35
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 5,
-      "pages_lues_par_ia": 7
+      "pages_lues": 237,
+      "pages_lues_par_ia": 25
+    },
+    {
+      "source": "Google Maps",
+      "ok": false,
+      "erreur": "The caller does not have permission"
     }
   ],
-  "avec_image": 1040,
-  "total": 1490
+  "avec_image": 1144,
+  "total": 1212
 }
