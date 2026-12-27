@@ -54,6 +54,25 @@ jobs:
         # « | » obligatoire : « :all: » sur une seule ligne rend tout le fichier illisible pour GitHub (robot arrêté du 22 au 23/12/2026)
         run: |
           pip install --quiet --only-binary=:all: --require-hashes -r .github/pillow.txt
+      # 25/12/2026 : l'essai gratuit de Google est fini. Ce que ce passage peut dépenser (toujours dans le gratuit du mois) est
+      # pris AVANT le premier appel et enregistré sur GitHub (google_budget.json) ; le robot rend le reste à la fin. Si l'envoi
+      # échoue, GOOGLE_BUDGET n'existe pas et le robot ne fait aucun appel payant. Aucun secret dans cette étape.
+      - name: Réserver le budget Google du passage
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        run: |
+          git config user.name "events-bot"
+          git config user.email "events-bot@users.noreply.github.com"
+          pris="$(python3 build_events.py --reserver)"
+          git add google_budget.json
+          if ! git diff --staged --quiet; then
+            git commit -q -m "Budget Google réservé pour un passage"
+            if ! git push -q; then
+              git pull -q --rebase origin main || { git rebase --abort; exit 1; }
+              git push -q
+            fi
+          fi
+          echo "GOOGLE_BUDGET=$pris" >> "$GITHUB_ENV"
       - name: Lire les sources et construire events.json
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

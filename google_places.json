@@ -1,10 +1,16 @@
 {
  "_aide": "Bars les mieux notés sur Google Maps, ville par ville, et photos Google pour les lieux qui n'en ont pas. Il faut le secret GitHub GOOGLE_PLACES_KEY (et le même dans le Worker Cloudflare vivyo-inbox pour les photos). top = nombre de bars gardés par ville ; min_reviews / min_rating = seuils de qualité. Une lecture par semaine : au plus 180 lieux sans photo (bars de Liège d'abord, puis on relit les plus anciens) et les bars les mieux notés des villes, soit environ 1 000 recherches par mois, dans le gratuit de Google. Les photos vues dans l'app passent par le Worker, plafonnées par GOOGLE_PHOTOS_PER_DAY (Cloudflare). 3/12/2026 : bars gardés à partir de 4,2 et 60 avis ; Gand, Anvers, Louvain, Bruges et Charleroi ajoutés (le bloc des communes les sautait, car ils sont dans le bloc des restaurants).",
  "enabled": true,
- "min_days_between_runs": 7,
+ "min_days_between_runs": 1,
  "photo_proxy": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo",
  "_aide_photo_liens_courts": "7/12/2026 : liens photo courts dans places.json (<Worker>/p/<16 caractères>, ~65 caractères au lieu de ~520 ; ~3 Mo de moins). Le robot écrit toujours la table photo_refs/ (gardée 30 jours après le dernier usage). false = places.json garde les liens longs (phase 1 : vérifier la route /p/ du Worker avec de vraies entrées) ; true = places.json publie les liens courts. Le Worker doit avoir la route /p/ AVANT de passer à true.",
  "photo_liens_courts": true,
+ "_aide_listes": "25/12/2026 : l'essai gratuit de Google est fini, le robot reste dans le gratuit (GRATUIT_GOOGLE dans build_events.py ; compteur du mois : google_budget.json, réservé avant chaque passage par update.yml). listes.max_recherches_par_mois : recherches de bars, restos, brunchs et communes (Text Search Enterprise, 1 000 gratuites par mois, puis 35 $ les 1 000) ; on peut le baisser, pas dépasser 980. Les grandes villes sont relues tous les jours_villes jours, pages = pages de 20 résultats par type de bar. min_days_between_runs = 1 : quelques communes chaque jour.",
+ "listes": {
+  "max_recherches_par_mois": 980
+ },
+ "jours_villes": 29,
+ "pages": 2,
  "types": [
   "bar",
   "pub",
@@ -187,7 +193,7 @@
   "_aide": "Toutes les communes belges (communes.json, 565) : les meilleurs restos (top 15) et bars (top 12) de chacune sur Google, seulement s'ils sont bien notés. par_passage communes lues à chaque passage Google (une fois par semaine) : 145 → tout est relu en 4 semaines, soit environ 290 recherches par semaine. Les grandes villes des blocs bars et restaurants sont sautées. publier : false tant que l'app v1.1 (qui ne montre que les villes proches) n'est pas en ligne. 3/12/2026 (Dylan : « du choix dans n'importe quelle ville, mais seulement des notes correctes ») : top 15 restos (4,3 et 40 avis) et 12 bars (4,2 et 30 avis), tirés de la même page de 20 résultats (aucune recherche en plus).",
   "enabled": true,
   "publier": true,
-  "par_passage": 145,
+  "par_passage": 40,
   "rayon_m": 3000,
   "restaurants": {
    "top": 15,
@@ -199,7 +205,13 @@
    "min_reviews": 30,
    "min_rating": 4.2
   },
-  "max_minutes": 8
+  "max_minutes": 8,
+  "_aide_budget": "25/12/2026 : chaque commune est relue après « jours » jours, au plus par_passage par jour. sans_recherche = communes (numéros de communes.json) dont la recherche de bars ou de restos est coupée pour rester dans le gratuit, avec environ 60 recherches de marge par mois pour les passages ratés : celles qui apportaient le moins de lieux (415 lieux en moins sur 5513). Enlever un numéro la remet.",
+  "jours": 28,
+  "sans_recherche": {
+   "restaurant": "Q681854 Q682163 Q329642 Q208713 Q497565 Q241918 Q692243 Q288872 Q713864 Q715422 Q690926 Q276266 Q650216 Q713319 Q545889 Q531456 Q713170 Q670455 Q713433 Q713845 Q713786 Q713458 Q695390 Q511239 Q669134 Q695349 Q666503 Q720275 Q713708 Q713812 Q713282 Q713189 Q669088 Q95318 Q666983 Q667936 Q95136 Q668903 Q668187 Q669136 Q667158 Q668139 Q666853 Q823623 Q692168 Q696578 Q614274 Q912113 Q822763 Q819162 Q499584 Q742876 Q690611 Q13126 Q648509 Q929459 Q12437 Q227070 Q815054 Q448840 Q984874 Q822790 Q737077",
+   "bar": "Q696099 Q682811 Q711443 Q681109 Q793396 Q152734 Q152743 Q914102 Q683634 Q159961 Q468920 Q710718 Q711373 Q681153 Q682223 Q710690 Q711115 Q159958 Q710190 Q681909 Q683321 Q682570 Q680845 Q678920 Q572472 Q710237 Q710358 Q159981 Q682441 Q710409 Q683083 Q710022 Q682982 Q929415 Q509457 Q379113 Q681368 Q711046 Q680978 Q711502 Q222233 Q711152 Q711183 Q333466 Q269908 Q713088 Q720791 Q497697 Q95144 Q497565 Q497549 Q456495 Q95121 Q612267 Q665860 Q274522 Q713135 Q326771 Q678158 Q713334 Q462985 Q670500 Q692243 Q668950 Q118769 Q670310 Q650135 Q95129 Q670141 Q650172 Q242393 Q696940 Q374861 Q288872 Q314922 Q720429 Q678612 Q713864 Q720478 Q670210 Q713300 Q665573 Q272272 Q650239 Q497558 Q713740 Q95126 Q272262 Q715422 Q678458 Q690926 Q668493 Q366552 Q650163 Q678218 Q160709 Q538735 Q329621 Q618054 Q429794 Q650226 Q650152 Q696127 Q696104 Q670407 Q713404 Q666696 Q578583 Q276266 Q217216 Q607182 Q696133 Q650216 Q650274 Q668630 Q388879 Q281080 Q713319 Q665938 Q545889 Q531456 Q713170 Q715246 Q670455 Q713433 Q95140 Q670355 Q713538 Q95105 Q650261 Q713845 Q721342 Q159974 Q666952 Q720709 Q713786 Q721090 Q713458 Q95005 Q715474 Q287813 Q666902 Q695390 Q713911 Q95112 Q241069 Q511239 Q666813 Q715371 Q669134 Q669051 Q695349 Q713615 Q666503 Q720275 Q713708 Q273316 Q650206 Q713812 Q666393 Q713282 Q95004 Q713677 Q377152 Q713498 Q668437 Q713353 Q666335 Q713189 Q95380 Q95123 Q668861 Q669088 Q668702 Q95132 Q666446 Q95011 Q95100 Q95318 Q666983 Q668815 Q665992 Q668540 Q667936 Q95136 Q668903 Q668187 Q667091 Q669136 Q667158 Q668139 Q666853 Q668295 Q95130 Q666559 Q271783 Q13127 Q515710 Q499532 Q392337 Q383723 Q478797 Q599127 Q724942 Q823623 Q244513 Q692168 Q41795471 Q742892 Q133769 Q179249 Q932020 Q475931 Q46865167 Q270633 Q456544 Q912084 Q226941 Q651811 Q930269 Q723651 Q929474 Q724238 Q499588 Q922260 Q736120 Q218253 Q492369 Q329628 Q318532 Q841597 Q499599 Q724025 Q742920 Q889044 Q725074 Q696825 Q215244 Q926139 Q696585 Q696578 Q817458 Q930249 Q912045 Q430510 Q912106 Q819133 Q723972 Q504653 Q735797 Q943502 Q499604 Q281181 Q950129 Q461436 Q911974 Q465973 Q752115 Q651837 Q735851 Q731501 Q696591 Q725029 Q3177595 Q492351 Q929447 Q119331 Q724777 Q930292 Q819162 Q46865464 Q912091 Q231090 Q723728 Q228863 Q839023 Q615109 Q793584 Q815948 Q460479 Q822771 Q499584 Q725235 Q984894 Q12901 Q742876 Q917591 Q842477 Q746078 Q690611 Q323408 Q936660 Q839119 Q641278 Q280182 Q746641 Q696942 Q984892 Q696907 Q432610 Q737538 Q835128 Q146656 Q13126 Q676893 Q839037 Q639974 Q943472 Q839044 Q696871 Q840935 Q724448 Q12437 Q742906 Q227070 Q723774 Q735865 Q895293 Q912076 Q822755 Q984877 Q724389 Q125550409 Q822777 Q984881 Q651724 Q818787 Q518758 Q696887 Q815054 Q912054 Q448840 Q984874 Q735813 Q688377 Q822790 Q984868 Q228685 Q631639 Q846212 Q646037 Q911968 Q737077 Q839017 Q725268 Q123848537 Q649982 Q909914 Q244959"
+  }
  },
  "notes": {
   "_aide": "Notes Google de tous les restos, bars et brunchs (24/11/2026, go de Dylan : 20 $ par mois au plus). Chaque lieu est relu tous les « jours » jours : la recherche par nom (Text Search Pro, 5 000 gratuites par mois, plafond max_recherches_par_mois) donne l'identifiant Google, gardé ; la lecture de la note (Place Details Enterprise : 1 000 gratuites par mois, puis 20 $ les 1 000) est plafonnée à max_details_par_mois, soit (2 000 - 1 000) x 0,02 $ = 20 $ au plus. Si le robot n'enregistre plus depuis 30 h, plus aucune lecture n'est payée. Un lieu noté sous note_min avec au moins avis_min_pour_retirer avis, ou fermé définitivement, n'est plus publié (jamais un partenaire ni un coup de cœur) ; si plus de max_part_retiree des lieux devaient partir d'un coup, rien n'est retiré. La note s'affiche à partir de avis_min_affiche avis. enabled : false arrête tout (plus aucun appel, plus aucune note).",
@@ -212,14 +224,18 @@
   "jours": 28,
   "par_passage": 150,
   "max_minutes": 5,
-  "max_details_par_mois": 2000,
+  "max_details_par_mois": 950,
   "note_min": 4.0,
   "avis_min_pour_retirer": 15,
   "avis_min_affiche": 5,
   "max_recherches_par_mois": 4000,
   "max_part_retiree": 0.25,
   "_aide_rallonge": "13/12/2026, accord de Dylan : 2 300 lectures en plus en décembre seulement (≈ 46 $, payés par le crédit d'essai Google), pour les friteries puis les autres fast-foods en attente de note.",
-  "rallonge": {"mois": "2026-12", "lectures": 2300}
+  "rallonge": {
+   "mois": "2026-12",
+   "lectures": 2300
+  },
+  "_aide_budget": "25/12/2026 : max_details_par_mois 950 (au lieu de 2 000) = dans les 1 000 lectures gratuites de Google. Les lieux des listes ont leur note sans lecture ; les autres sont relus à tour de rôle, et un lieu écarté (fermé, mal noté) le reste jusqu'à sa prochaine lecture."
  },
  "brunchs": {
   "_aide": "3/12/2026, go de Dylan (« du choix partout, mais seulement des notes correctes ») : les brunchs et petits-déjeuners les mieux notés de chaque ville sur Google, en plus des coups de cœur choisis à la main. Une page de 20 résultats par type et par ville (pages : 1 à 3), une fois par semaine avec le reste : environ 44 recherches par semaine (≈ 7 $ par mois après l'essai gratuit de Google, rien avant). Un brunch déjà publié comme restaurant (même nom, même endroit) garde sa fiche. Les notes (bloc notes) retirent ensuite tout ce qui tombe sous 4,0. publier : false les cache sans rien effacer.",
