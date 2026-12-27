@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-26T20:29:31",
+  "genere": "2026-12-27T02:01:14",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -40,7 +40,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 51596,
+      "page_caracteres": 53225,
       "ia_a_trouve": 27,
       "gardes": 27,
       "ecartes": 0,
@@ -51,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 42953,
+      "page_caracteres": 42939,
       "ia_a_trouve": 126,
       "gardes": 126,
       "ecartes": 0,
@@ -60,13 +60,13 @@
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7139,
-      "ia_a_trouve": 2,
-      "gardes": 2,
+      "page_caracteres": 7123,
+      "ia_a_trouve": 0,
+      "gardes": 0,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
-      "extrait_reponse_ia": ""
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "Province de Liège",
@@ -85,10 +85,10 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13192,
-      "ia_a_trouve": 1,
+      "page_caracteres": 13219,
+      "ia_a_trouve": 4,
       "gardes": 1,
-      "ecartes": 0,
+      "ecartes": 3,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -98,8 +98,8 @@
       "ok": true,
       "page_caracteres": 6021,
       "ia_a_trouve": 7,
-      "gardes": 7,
-      "ecartes": 0,
+      "gardes": 5,
+      "ecartes": 2,
       "extrait_reponse_ia": ""
     },
     {
@@ -109,23 +109,23 @@
       "ia_a_trouve": 9,
       "gardes": 6,
       "ecartes": 3,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Village de Noël (Liège)",
       "ok": true,
-      "page_caracteres": 13634,
-      "ia_a_trouve": 15,
-      "gardes": 13,
-      "ecartes": 2,
+      "page_caracteres": 13403,
+      "ia_a_trouve": 12,
+      "gardes": 12,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 6168,
+      "page_caracteres": 6263,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
@@ -156,8 +156,8 @@
       "ok": true,
       "page_caracteres": 8128,
       "ia_a_trouve": 6,
-      "gardes": 6,
-      "ecartes": 0,
+      "gardes": 5,
+      "ecartes": 1,
       "extrait_reponse_ia": ""
     },
     {
@@ -165,8 +165,8 @@
       "ok": true,
       "page_caracteres": 41353,
       "ia_a_trouve": 5,
-      "gardes": 3,
-      "ecartes": 2,
+      "gardes": 2,
+      "ecartes": 3,
       "extrait_reponse_ia": ""
     },
     {
@@ -227,9 +227,13 @@
       "source": "Café Cabron (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-26",
-      "ia_a_trouve": 63,
-      "gardes": 31,
+      "lu_aujourd_hui": true,
+      "page_caracteres": 35403,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 62,
+      "gardes": 30,
       "ecartes": 32
     },
     {
@@ -247,18 +251,14 @@
       "agenda_ia": true,
       "reprise_de_la_lecture_du": "2026-12-25",
       "ia_a_trouve": 38,
-      "gardes": 37,
-      "ecartes": 1
+      "gardes": 36,
+      "ecartes": 2
     },
     {
       "source": "Kavka (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 21442,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-26",
       "ia_a_trouve": 54,
       "gardes": 33,
       "ecartes": 21
@@ -269,8 +269,8 @@
       "agenda_ia": true,
       "reprise_de_la_lecture_du": "2026-12-26",
       "ia_a_trouve": 11,
-      "gardes": 11,
-      "ecartes": 0
+      "gardes": 10,
+      "ecartes": 1
     },
     {
       "source": "Amai Comedy Club (Gand)",
@@ -296,8 +296,8 @@
       "agenda_ia": true,
       "reprise_de_la_lecture_du": "2026-12-24",
       "ia_a_trouve": 44,
-      "gardes": 14,
-      "ecartes": 30
+      "gardes": 15,
+      "ecartes": 29
     },
     {
       "source": "Magasin 4 (Bruxelles)",
@@ -321,7 +321,7 @@
       "source": "VK Vaartkapoen (Molenbeek)",
       "ok": false,
       "agenda_ia": true,
-      "erreur": "curl 28 pour https://www.vaartkapoen.be/en/VKconcerts",
+      "erreur": "dernière lecture trop ancienne (2026-12-20), rien de repris",
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0
@@ -331,8 +331,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 4,
-      "secondes": 61,
+      "appels_ia_du_jour": 1,
+      "secondes": 50,
       "sans_cle": false
     },
     {
@@ -353,7 +353,7 @@
       "source": "Le King's Comedy Club (Bruxelles)",
       "ok": true,
       "recus": 50,
-      "gardes": 30,
+      "gardes": 32,
       "mal_formes": 0
     },
     {
@@ -401,15 +401,15 @@
     {
       "source": "Théâtre Le Poche (Charleroi)",
       "ok": true,
-      "recus": 17,
-      "gardes": 17,
+      "recus": 16,
+      "gardes": 16,
       "mal_formes": 0
     },
     {
       "source": "Plaza Arthouse Cinema (Mons)",
       "ok": true,
       "recus": 50,
-      "gardes": 34,
+      "gardes": 36,
       "mal_formes": 0
     },
     {
@@ -492,7 +492,7 @@
     {
       "source": "Habay Tourisme",
       "ok": true,
-      "recus": 18,
+      "recus": 17,
       "gardes": 14,
       "mal_formes": 0
     },
@@ -513,7 +513,7 @@
     {
       "source": "Tourisme Couvin",
       "ok": true,
-      "recus": 20,
+      "recus": 19,
       "gardes": 11,
       "mal_formes": 0
     },
@@ -576,7 +576,7 @@
     {
       "source": "Heemhuis Amalia van Solms",
       "ok": false,
-      "erreur": "curl 92 pour https://amaliavansolms.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-26",
+      "erreur": "curl 92 pour https://amaliavansolms.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-27",
       "gardes_du_passage_precedent": 0,
       "derniere_lecture_reussie": "inconnue"
     },
@@ -618,8 +618,8 @@
     {
       "source": "Heemmuseum De Botermolen",
       "ok": true,
-      "recus": 1,
-      "gardes": 1,
+      "recus": 0,
+      "gardes": 0,
       "mal_formes": 0
     },
     {
@@ -660,8 +660,8 @@
     {
       "source": "Flordi",
       "ok": true,
-      "recus": 32,
-      "gardes": 26,
+      "recus": 31,
+      "gardes": 25,
       "mal_formes": 0
     },
     {
@@ -681,29 +681,29 @@
       "source": "Facebook (service tiers)",
       "ok": true,
       "etat": "pas encore l'heure",
-      "gardes": 96
+      "gardes": 95
     },
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 55
+      "fusionnes": 56
     },
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 300,
+      "fiches": 292,
       "annules": 1,
-      "heures": 296,
-      "fins": 145,
-      "billets": 154,
-      "adresses": 106,
-      "positions": 157,
-      "prix": 42
+      "heures": 288,
+      "fins": 140,
+      "billets": 150,
+      "adresses": 100,
+      "positions": 153,
+      "prix": 41
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 9,
+      "pages_lues": 41,
       "pages_lues_par_ia": 25
     },
     {
@@ -715,11 +715,6 @@
       "source": "Images choisies à la main",
       "ok": true,
       "appliquees": 29
-    },
-    {
-      "source": "Restaurants OpenStreetMap",
-      "ok": false,
-      "erreur": "villes gardées du passage précédent : Louvain"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
@@ -740,52 +735,52 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 4300,
-      "notes_publiees": 9775,
-      "retires": 664,
+      "notes_publiees": 9748,
+      "retires": 672,
       "exemples_retires": [
-        "Tom Pouce (Bruges) : 3.5",
-        "Duc De Bourgogne (Bruges) : 3.9",
-        "Pizza Hut (Bruges) : 3.4",
-        "'t Fonteintje (Bruges) : 3.9",
-        "Quick Pizza (Bruges) : 3.7",
-        "Kasteel 't Minnewater (Bruges) : 3.7",
-        "Studio Hall (Bruges) : 3.9",
-        "Molenpoort (Bruges) : 2.9",
-        "Maria van Bourgondië (Bruges) : 3.1",
-        "Marieke van Brugghe (Bruges) : 2.9",
-        "Verdi (Bruges) : 3.9",
-        "De Vlaamsche Pot (Bruges) : 3.8",
-        "Mozarthuys (Bruges) : 3.6",
-        "Huidevettershuis (Bruges) : 3.7",
-        "Molenpoort (Bruges) : 2.9"
+        "Pizza Hut (Verviers) : 3.8",
+        "You Fu (Huy) : 3.5",
+        "Yummy (Huy) : 3.5",
+        "PizzaChef (Huy) : 3.8",
+        "Hang Chow (Arlon) : 3.9",
+        "Lunch Garden (Tournai) : 3.8",
+        "Pizzeria Adriatic (Tournai) : 3.1",
+        "Le Boudoir (Tournai) : 3.8",
+        "Chez Cheng (Tournai) : 3.8",
+        "L'Original Pizza (Tournai) : 3.9",
+        "Tiffany's (Tournai) : 3.8",
+        "Lombardia (Anvers) : 3.9",
+        "Brasserie 1920 (Anvers) : 3.8",
+        "Mandarin (Anvers) : 3.9",
+        "Berlin (Anvers) : 3.8"
       ],
-      "a_lire": 1415
+      "a_lire": 1419
     },
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 1004,
-      "en_attente_de_note": 2840
+      "publies": 1011,
+      "en_attente_de_note": 2839
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 0,
-      "cartes": 2701,
+      "cartes": 2705,
       "reservations": 267
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 49
+      "fusionnes": 53
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14619,
-      "nouvelles": 28,
+      "gardees": 14647,
+      "nouvelles": 0,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
@@ -804,20 +799,20 @@
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
       "references": 11196,
-      "fichiers_ecrits": 1,
+      "fichiers_ecrits": 98,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2936,
-      "total": 3895,
-      "copiees_dans_posters": 13,
-      "grandes_versions": 88,
-      "photos_du_lieu": 136,
-      "copies_effacees": 0,
-      "pages_relues": 1,
-      "secondes": 4
+      "avec_photo": 2898,
+      "total": 3827,
+      "copiees_dans_posters": 4,
+      "grandes_versions": 87,
+      "photos_du_lieu": 129,
+      "copies_effacees": 30,
+      "pages_relues": 12,
+      "secondes": 28
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -828,23 +823,23 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1345,
-      "proposables_avec_photo": 980,
+      "proposables": 1330,
+      "proposables_avec_photo": 973,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 2042691
     }
   ],
-  "avec_image": 2936,
-  "total": 3895,
+  "avec_image": 2898,
+  "total": 3827,
   "photos": {
-    "sans_photo": 959,
+    "sans_photo": 929,
     "raisons": {
-      "aucune image": 857,
-      "adresse Facebook qui expire": 7,
+      "aucune image": 828,
       "image trop lourde": 5,
       "adresse cassée (202)": 50,
       "trop petite (300×147)": 7,
+      "adresse Facebook qui expire": 7,
       "trop petite (358×200)": 5,
       "trop petite (447×447)": 1,
       "trop petite (334×334)": 1,
@@ -853,7 +848,7 @@
       "trop petite (275×147)": 5,
       "trop petite (318×269)": 2,
       "trop petite (480×480)": 1,
-      "trop petite (172×80)": 2,
+      "trop petite (172×80)": 1,
       "trop petite (335×471)": 1,
       "trop petite (378×378)": 1,
       "trop petite (156×122)": 1,
@@ -924,54 +919,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-2254039795520155",
-        "titre": "Radio Botanique X-Mas Party",
-        "lieu": "Mirage Mechelen (winterbar sous tente, binnenkoer du Stadhui",
-        "ville": "Malines",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1685892273236263",
-        "titre": "Soirée et Karaoké",
-        "lieu": "place de l'hôtel de ville 9, Walcourt, Belgique",
-        "ville": "Walcourt",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1200958186233106",
-        "titre": "Traditionnelle soirée de Noël de la FJA de Ciney ! 🎄🎅",
-        "lieu": "Marché Couvert de Ciney",
-        "ville": "Ciney",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-3853100888175506",
-        "titre": "🎄 FREELICIOUS · CHRISTMAS EDITION · BOHEMIAN · THE CLUB |",
-        "lieu": "Gastronomia - Seraing",
-        "ville": "Seraing",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1073007825782573",
-        "titre": "Tournoi de la mère Noël 🤶 Bertrix",
-        "lieu": "Centre Sportif Bertrigeois",
-        "ville": "Bertrix",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-3448828408604114",
-        "titre": "Wall Art Tuften : atelier pour faire son propre tapis",
-        "lieu": "Studio Loop (studio de tufting)",
-        "ville": "Ostende",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-1158187700032651",
         "titre": "Foire aux Amoureux",
         "lieu": "Rue d'arlon 12, 6760 Virton, Belgium",
@@ -1004,14 +951,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-1647482190359086",
-        "titre": "Foire du livre ancien et du papier de collection a namur le 26 et 27 décembre",
-        "lieu": "Avenue Sergent Vrithoff, 5000 Namur, Belgique",
-        "ville": "Namur",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-910735525089976",
         "titre": "L'Esprit des Fêtes au Château",
         "lieu": "Rue du Château 8, 5580 Rochefort, Belgium",
@@ -1036,170 +975,10 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-3314380572056143",
-        "titre": "Expo Forgotten Dreams",
-        "lieu": "Abbaye de Villers (Villers-la-Ville)",
-        "ville": "Villers-la-Ville",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2036765450332817",
-        "titre": "Noël des tout-petits - Le Noël d'Ernest et Célestine",
-        "lieu": "Rue de Montigny 58, 6000 Charleroi, Belgique",
-        "ville": "Charleroi",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "wp-habay-tourisme-course-peter-nowell-2026-12-26-8e40f95b",
-        "titre": "Course Peter Nowell",
-        "lieu": "Château du Pont d’Oye",
-        "ville": "Habay-la-Neuve",
-        "source": "Habay Tourisme",
-        "raison": "adresse Facebook qui expire"
-      },
-      {
-        "id": "fbx-2796646077442246",
-        "titre": "🎊 TIRAGE AU SORT DE WARQUIGNIES GRILL – 26 DÉCEMBRE 🎁 🔥 5 GAGNANTS – 5 MENUS OFF",
-        "lieu": "Rue du tour 51, Colfontaine, Belgique",
-        "ville": "Colfontaine",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-c1fa2a3122eae0",
-        "titre": "Kerstwandeling",
-        "lieu": "Zaal Kempengalm",
-        "ville": "Genk",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1164901026409159",
-        "titre": "Ciné manette (Noël Côté Parc) - L'Étrange Noël de Monsieur Jack",
-        "lieu": "Rue de Montigny 58, 6000 Charleroi, Belgique",
-        "ville": "Charleroi",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1307086574939102",
-        "titre": "Spectacle pour enfants 🎅🎄🍬",
-        "lieu": "Passage de la Bourse 6, Charleroi, Belgique",
-        "ville": "Charleroi",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1861932398455536",
-        "titre": "Bar de Noël",
-        "lieu": "Rue des Combattants, 5377 Somme-Leuze, Belgique",
-        "ville": "Somme-Leuze",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1742574413906794",
-        "titre": "DECOUVREZ LE Wùo Taï à Enghien/Edingen- Donner-recevoir-apprendre",
-        "lieu": "Drève du Corps de Garde 156, 7850 Enghien",
-        "ville": "Enghien",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1138538481865110",
-        "titre": "Corrida 2026 La Roche-en-Ardenne",
-        "lieu": "Rue des Evêts 4, 6980 La Roche-en-Ardenne, Belgique",
-        "ville": "La Roche-en-Ardenne",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1483488656443331",
-        "titre": "Repas cacao-cougnole",
-        "lieu": "44, rue du tour 7340 colfontaine",
-        "ville": "Colfontaine",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-4286431314980369",
-        "titre": "🧀 Raclette XXL au REFUGE | After Noël Party",
-        "lieu": "Parc Artisanal de Blegny, 4671 Barchon, Belgium",
-        "ville": "Blegny",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1638401554049923",
-        "titre": "Noël Côté Parc - Blind test de Noël",
-        "lieu": "Rue de Montigny 58, 6000 Charleroi, Belgique",
-        "ville": "Charleroi",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1454338896029734",
-        "titre": "Animations au Bar des Djamas",
-        "lieu": "Rue Willy Brogneaux 8, 6120 Ham-sur-Heure-Nalinnes, Belgique",
-        "ville": "Ham-sur-Heure-Nalinnes",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1378176670926748",
-        "titre": "Monkey Business en concert + DJ set de Mr Q au marché de Noël de Spa",
-        "lieu": "Place Royale (marché de Noël de Spa)",
-        "ville": "Spa",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1052165874554245",
-        "titre": "Silly Tchilly Quiz",
-        "lieu": "Brusselsestraat 146, 9660 Nederbrakel, Belgium",
-        "ville": "Brakel",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1718432559725171",
-        "titre": "Teddy's Jukebox au Café Cirque (soirée du 2e jour de Noël)",
-        "lieu": "Café Cirque",
-        "ville": "Roulers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-2256945441869316",
         "titre": "La Plaza Winter : Quiz'n'Vibes de Noël (blind test musical)",
         "lieu": "La Plaza",
         "ville": "Hannut",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1119847084421107",
-        "titre": "Séance spéciale : Die Hard (Piège de cristal)",
-        "lieu": "Quai10 (cinéma)",
-        "ville": "Charleroi",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1829205688195381",
-        "titre": "AFTER CHRISTMAS!!!",
-        "lieu": "76, Grand Rue, 6637 Fauvillers, Belgium",
-        "ville": "Fauvillers",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1100126559696952",
-        "titre": "Karaoké Xmas Special ! @ Club Rock's Cool",
-        "lieu": "Chaussée de Charleroi 85B, 5000 Namur, Belgium",
-        "ville": "Namur",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1268,27 +1047,11 @@
         "raison": "aucune image"
       },
       {
-        "id": "web-caf-cabron-anvers-gigi-d-antonio-2026-12-26-3db0dcaa",
-        "titre": "Gigi d'Antonio",
-        "lieu": "Café Cabron",
-        "ville": "Anvers",
-        "source": "Café Cabron (Anvers)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-29803858785873224",
         "titre": "Doktor Jack Nightshift : Jackito (entrée gratuite avant minuit)",
         "lieu": "Doktor Jack (« le Cabinet »)",
         "ville": "Braine-l'Alleud",
         "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-club-cc-le-samedi-au-cafe-cafe-2026-12-26",
-        "titre": "Club CC, le samedi au Café Café",
-        "lieu": "Café Café",
-        "ville": "Hasselt",
-        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -2466,32 +2229,264 @@
         "ville": "Hannut",
         "source": "Facebook (extension)",
         "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1774576463851408",
+        "titre": "Atmoz New Year x The Kinky Dome",
+        "lieu": "FRAME Hasselt",
+        "ville": "Hasselt",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1798840104684928",
+        "titre": "After New Year avec DJ Maestro",
+        "lieu": "Le Stock",
+        "ville": "La Louvière",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1439352474831856",
+        "titre": "PUUR NY Vibes 2027 (+26 ans, ambiance millénials)",
+        "lieu": "C-mine",
+        "ville": "Genk",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1876385637048136",
+        "titre": "🎉Nouvel An Décalé avec DJ Lilo au Cowor-Cœur🎉",
+        "lieu": "104D rue Ferrer, 7080 Frameries, Belgium",
+        "ville": "Frameries",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1927388411557052",
+        "titre": "LA NUIT BLANCHE XXL | AFTER NYE 2027 | FURAX • DJ FØU (ZILLION) | LOUVEXPO | 02/",
+        "lieu": "Louv expo",
+        "ville": "La Louvière",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-890709814105257",
+        "titre": "The Night Party au Barbie's House",
+        "lieu": "Barbie's House",
+        "ville": "Liège",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-club-cc-le-samedi-au-cafe-cafe-2027-01-02",
+        "titre": "Club CC, le samedi au Café Café",
+        "lieu": "Café Café",
+        "ville": "Hasselt",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1141072698327124",
+        "titre": "Choucroute 2 janvier",
+        "lieu": "Rue neuve 12, Pepinster, Belgique",
+        "ville": "Pepinster",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1629517858683838",
+        "titre": "Les Vylaines Boucles 2027",
+        "lieu": "Rue du Parc, 4570 Marchin, Belgique",
+        "ville": "Marchin",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2594993550942343",
+        "titre": "6ème Trail des Serres",
+        "lieu": "Place de Buissenal, 7911 Frasnes-lez-Anvaing, Belgique",
+        "ville": "Frasnes-lez-Anvaing",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1794840888269898",
+        "titre": "Tournoi Futsal Neufchâteau",
+        "lieu": "Rue des Tanneries 1, 6840 Neufchâteau, Belgique",
+        "ville": "Neufchâteau",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1708527501277160",
+        "titre": "CinéMômes - Une matinée cinéma en famille",
+        "lieu": "Rue Grétry, 10, 4840 Welkenraedt, Belgium",
+        "ville": "Welkenraedt",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2368542083890982",
+        "titre": "Dimanche gratuit au Musée Mode et Dentelle",
+        "lieu": "Fashion & Lace Museum",
+        "ville": "Bruxelles",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1882002339500943",
+        "titre": "🐾 UNE MARCHE POUR LES ANIMAUX SANS FAMILLE ! 🐾",
+        "lieu": "Rue Constant Deville 8B, 4280 Hannut, Belgique",
+        "ville": "Hannut",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1438419111171981",
+        "titre": "Le Trail de la Belle Dame",
+        "lieu": "Rue des Douze Hommes, 4141 Sprimont, Belgique",
+        "ville": "Sprimont",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1066396326471486",
+        "titre": "Inauguration ATELIER DE ZOE - Horrues",
+        "lieu": "rue du tram 40, horrues, 7060 Soignies, Belgium",
+        "ville": "Soignies",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2195428188026885",
+        "titre": "Nieuwjaarsborrel de la ville de Bruges sur la Burg",
+        "lieu": "Burg",
+        "ville": "Bruges",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-3473308966189244",
+        "titre": "Disney Lorcana - Weekly Play",
+        "lieu": "Avenue Maréchal Foch 934, 7012 Mons, Belgique",
+        "ville": "Mons",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1133632069290753",
+        "titre": "Vin chaud de l'Office du Tourisme de Trooz 2027",
+        "lieu": "Place du 11 novembre, 03/001, 4870 Trooz, Belgium",
+        "ville": "Trooz",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1928711768572939",
+        "titre": "Il était un verre hivernal ❄️",
+        "lieu": "Maison de la Laïcité François Bovesse Namur",
+        "ville": "Namur",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1076903178536194",
+        "titre": "Atelier tandem : Mission Lune, embarquement immédiat (dès 8 ans)",
+        "lieu": "rue de Villers 227, 6010 Charleroi, Belgium",
+        "ville": "Charleroi",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1695328532611875",
+        "titre": "Zigoto",
+        "lieu": "Rue Grande, 37, 5500 Dinant, Belgium",
+        "ville": "Dinant",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-28465605903111013",
+        "titre": "Neujahrskonzert EURO SYMPHONIC ORCHESTRA",
+        "lieu": "Neustraße 86, 4700 Eupen, Belgium",
+        "ville": "Eupen",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1681463660005378",
+        "titre": "Veillée d'hiver féerique au Moulin de Ferrières",
+        "lieu": "Rue Close 12, 4217 Héron, Belgium",
+        "ville": "Héron",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-milonga-du-dimanche-a-la-mi-lune-2027-01-03",
+        "titre": "Milonga du dimanche à La Mi'Lune",
+        "lieu": "La Mi'Lune",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-stand-up-du-dimanche-au-joker-2027-01-03",
+        "titre": "Stand-up du dimanche au Joker",
+        "lieu": "Café The Joker",
+        "ville": "Anvers",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2179590226187131",
+        "titre": "Exposition \"Couleurs\"",
+        "lieu": "Cour de l'Abbaye 1, 4970 Stavelot, Belgium",
+        "ville": "Stavelot",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-ld-810d7c830fa20f",
+        "titre": "Hobbyclub",
+        "lieu": "LSA Lokaal",
+        "ville": "Reet (Rumst)",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-quiz-du-lundi-au-wild-rover-2027-01-04",
+        "titre": "Quiz du lundi au Wild Rover",
+        "lieu": "The Wild Rover",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 3895,
-    "photo": 2936,
-    "debut": 3411,
-    "fin": 1453,
-    "prix": 1341,
-    "reservation": 2445,
-    "adresse": 3755
+    "total": 3827,
+    "photo": 2898,
+    "debut": 3357,
+    "fin": 1439,
+    "prix": 1316,
+    "reservation": 2427,
+    "adresse": 3689
   },
-  "minutes": 9.4,
+  "minutes": 10.3,
   "durees": {
     "Spa-Francorchamps": 8,
     "Manuel": 0,
-    "Pages web (IA)": 182,
-    "Agendas WordPress": 126,
+    "Pages web (IA)": 165,
+    "Agendas WordPress": 146,
     "Dépôt": 0,
-    "Propositions de l'app": 4,
+    "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
     "Ticketmaster": 27,
     "Doublons": 0,
-    "Pages des billetteries": 127,
+    "Pages des billetteries": 154,
     "Lieux": 86,
-    "Photos des événements": 4,
+    "Photos des événements": 28,
     "Photos des hôtels": 0
   }
 }
