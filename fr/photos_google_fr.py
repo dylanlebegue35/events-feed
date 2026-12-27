@@ -128,6 +128,8 @@ def photo_salle(e, cache, refus):
     ref = v.get("ref")
     if not (isinstance(ref, str) and re.fullmatch(r"places/[\w-]+/photos/[\w-]+", ref)):
         return None
+    if not be.photos_google_publiees():
+        return None
     return f"{proxy()}?ref={ref}", v.get("credit") or "Google Maps"
 
 
@@ -310,6 +312,8 @@ def appliquer(lieux, cache=None, refus=None, taille_max=TAILLE_MAX):
     for p in lieux:
         if est_google(p.get("image")):
             p["image"] = p["image_credit"] = None
+    if not be.photos_google_publiees():
+        return 0
     taille = len(be.places_texte([q for q in (be._safe_place(x) for x in lieux) if q]).encode("utf-8"))
     n = 0
     for p in sorted(lieux, key=lambda q: RANG.get(q.get("kind"), 0)):         # tri stable : l'ordre du fichier ensuite

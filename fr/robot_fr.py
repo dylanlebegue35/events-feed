@@ -2178,7 +2178,7 @@ def photos_des_lieux(evenements, lieux):
         for d, _, p in exacts + [x for x in proches if x not in exacts]:      # le même nom d'abord, puis le plus proche
             # au-delà du même nom à moins de 300 m (la règle d'avant), seulement une photo relue : jamais une photo Google
             elargi = not (re.sub(r"\W+", "", plat(p["name"])) == re.sub(r"\W+", "", plat(e["venue"])) and d < 0.3)
-            if elargi and "workers.dev/photo" in str(p["image"]):
+            if "workers.dev/photo" in str(p["image"]) and (elargi or not be.photos_google_publiees()):
                 continue
             if meme_salle(e["venue"], e.get("city") or "", p, d):
                 e["image"], e["image_lieu"] = p["image"], True

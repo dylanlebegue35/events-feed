@@ -1364,6 +1364,23 @@ def _google_ok(url):
     return url.startswith(proxy + "?ref=places/") or bool(base and re.fullmatch(re.escape(base) + r"/p/[0-9a-f]{16}", url))
 
 
+def photos_google_publiees():
+    """false (« photos_google_publiees » de google_places.json) : les photos Google ne sont plus publiées. 28/12/2026 :
+    essai Google terminé, le Worker répond 502 et l'app montrait des cases vides. Sans le lien, elle montre la carte
+    Vivyo. Les références restent gardées (google_store.json, mémoires ; photo_refs/ encore 30 jours) : repasser à true
+    suffit."""
+    try:
+        return json.loads(GOOGLE_CONFIG.read_text()).get("photos_google_publiees") is not False
+    except Exception:
+        return True
+
+
+def sans_photos_google(elements):
+    """Copie de la liste (lieux ou événements) sans les photos Google de notre Worker, ni leur crédit."""
+    return [{k: v for k, v in dict(p, image=None).items() if k not in ("image_credit", "image_lieu")}
+            if _google_ok(p.get("image")) else p for p in elements]
+
+
 # ------------------------------------------------------------ Liens photo courts (7/12/2026)
 # Un lien de photo Google fait ~520 caractères (<proxy>?ref=places/<placeId>/photos/<référence très longue>) : ~6 800 photos
 # pesaient 3,5 Mo dans places.json, que les apps refusent à partir de 8 Mo. À l'écriture de places.json SEULEMENT, chaque
@@ -2269,6 +2286,8 @@ def appliquer_photos_hebergements(data, memoire, refus, proxy, prioritaires=(), 
         if isinstance(p.get("image"), str) and p["image"].startswith(proxy + "?ref="):
             p.pop("image", None)
             p.pop("image_credit", None)
+    if not photos_google_publiees():
+        return 0
     taille = len(_texte_hebergements(data).encode("utf-8"))
     n = 0
     for p in sorted(lieux, key=lambda q: q.get("id") not in prioritaires):       # tri stable : l'ordre du fichier ensuite
@@ -3224,6 +3243,8 @@ def build_places():
     # liens photo tels qu'ils seront publiés (courts si « photo_liens_courts » vaut true) : l'allègement mesure le vrai fichier
     table_photos = _lire_table_photos()           # la table telle qu'elle est en ligne (passages précédents)
     lieux, refs_photos = liens_photos_publies(lieux, table_photos, court=liens_courts_actifs())
+    if not photos_google_publiees():
+        lieux = sans_photos_google(lieux)
     lieux, alleges = alleger_places(lieux, dabord={r["id"] for r in ajouts_rapides})
     if alleges:
         REPORT.append({"source": "Lieux allégés", "ok": True, "retires": alleges,
@@ -5778,6 +5799,8 @@ def main():
     except Exception as ex:                         # sans photo, l'app montre la carte Vivyo
         REPORT.append({"source": "Photos des lieux (propositions)", "ok": False, "erreur": str(ex)[:200]})
     uniq = sorted(uniq + valides, key=lambda e: e["start"])      # ils reviennent : plus rien ne touche au contenu ensuite
+    if not photos_google_publiees():
+        uniq = sans_photos_google(uniq)
     for e in uniq:
         fiches.finir(e)                             # lien des billets, prix cohérents, pas de champ vide
     try:                                            # combien de fiches complètes, champ par champ (fiches_completes.py)
