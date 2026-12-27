@@ -16,7 +16,7 @@ try:
     b._fr_date("1", "brumaire", "26"); verif("mois inconnu refusé", False)
 except KeyError:
     pass
-carte = ('<a href="/fr/agenda/x" class="content-card big"><div class="content-card__media__label">ven. 8 jan \'27 → AB Club</div>'
+carte = ('<a href="/fr/agenda/x" class="content-card big"><div class="content-card__media__label">ven. 8 jan \'27 <svg></svg> AB Club</div>'
          '<strong class="content-card__title">Essai</strong><span class="content-card__info__ticketlink">Reporté</span></a>')
 b.fetch_all = lambda url: [carte]
 r = b.ab_blocks({"url": "https://www.abconcerts.be/fr/agenda", "category_hint": "concert"}, [])[0]
