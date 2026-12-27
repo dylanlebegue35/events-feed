@@ -157,7 +157,11 @@
     {
       "name": "Ancienne Belgique (Bruxelles)",
       "venue_halls": "^AB\\b",
-      "url": "https://www.abconcerts.be/fr/agenda",
+      "url": "https://www.abconcerts.be/fr/agenda?just_announced=on",
+      "regular": "ab",
+      "detail_pages_per_run": 50,
+      "_note": "Vue « Vient d'arriver » : en ordre chronologique, le site mélange les concerts du même jour d'une page à l'autre et des fiches sautent.",
+      "venue_addresses": {"GC Ten Noey": "Gemeentestraat 25, Sint-Joost-ten-Node", "FRONTALstudio": "Anspachlaan 77"},
       "city": "Bruxelles",
       "venue": "Ancienne Belgique",
       "category_hint": "concert",
@@ -166,7 +170,11 @@
     {
       "name": "Botanique (Bruxelles)",
       "venue_halls": "^(Museum|Rotonde|Witloof|Orangerie|Grand Salon|Chapiteau|Botanique)",
-      "url": "https://botanique.be/fr/agenda",
+      "url": "https://botanique.be/fr/calendar",
+      "also": ["https://botanique.be/fr/just-confirmed", "https://botanique.be/fr/home", "https://botanique.be/fr/expositions"],
+      "regular": "botanique",
+      "detail_pages_per_run": 10,
+      "_note": "Son robots.txt interdit les pages ?page= (bouton Load More) et demande 10 s entre deux visites : ne lire que ces pages d'aperçu.",
       "city": "Bruxelles",
       "venue": "Botanique",
       "category_hint": "concert",
@@ -174,7 +182,10 @@
     },
     {
       "name": "Trix (Anvers)",
-      "url": "https://www.trixonline.be",
+      "url": "https://www.trixonline.be/nl/programma",
+      "regular": "trix",
+      "detail_pages_per_run": 30,
+      "venue_halls": "^(Zaal|Club|Café|Cafe|Bar|Venster|Kelder|Trix)\\b",
       "city": "Anvers",
       "venue": "Trix",
       "category_hint": "concert",
@@ -225,5 +236,6 @@
       "enabled": true
     }
   ],
+  "_aide_regular": "\"regular\" : page bien rangée, lue directement par build_events.py (blocs et détails), sans IA et sans frais. \"detail_pages_per_run\" : pages d'événement lues au plus par passage (heure, prix, résumé, photo, gardés 14 jours).",
   "_aide_agendas_wordpress": "Sites WordPress avec l'extension « The Events Calendar » (une adresse /wp-json/tribe/events/v1/events répond) : lus directement, sans IA et gratuitement."
 }
