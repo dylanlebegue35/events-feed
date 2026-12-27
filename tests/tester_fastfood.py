@@ -187,9 +187,11 @@ def lectures(rallonge):
     lieux = [{"id": "osm-node-%d" % i, "kind": "restaurant", "kind_label": "Friterie", "name": n, "city": "Liège", "lat": 50.6, "lon": 5.5}
              for i, n in enumerate(noms)]
     be.EN_ATTENTE.clear(); be.EN_ATTENTE.update({"osm-node-1", "osm-node-2"})
+    be.ouvrir_budget(f"{be._mois_google()} 50 50 50")     # 25/12/2026 : sans budget réservé, aucune lecture payante
     try:
         be.google_notes(lieux)
     finally:
+        be.ouvrir_budget(None)
         be.GOOGLE_CONFIG, be.GOOGLE_NOTES, be._google_appel, be._sauvegardes_en_panne = avant
         os.environ.pop("GOOGLE_PLACES_KEY", None); be.EN_ATTENTE.clear()
     return len(lus)

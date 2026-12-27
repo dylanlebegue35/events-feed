@@ -1225,13 +1225,115 @@ GOOGLE_API = "https://places.googleapis.com/v1/places:searchText"
 
 
 def _google_search(key, body, fields):
-    r = subprocess.run(["curl", "-s", "--max-time", "30", "-X", "POST", GOOGLE_API, "-H", "Content-Type: application/json",
-                        "-H", f"X-Goog-Api-Key: {key}", "-H", f"X-Goog-FieldMask: {fields}", "-d", json.dumps(body)],
-                       capture_output=True)
-    data = json.loads(r.stdout.decode("utf-8", errors="ignore") or "{}")
-    if "error" in data:
-        raise RuntimeError(data["error"].get("message", "erreur Google")[:200])
-    return data
+    """Une recherche par texte. Réseau coupé, réponse illisible, quota : erreur (jamais prise pour « aucun lieu »)."""
+    return _google_appel(key, GOOGLE_API, fields, body)
+
+
+# ---- budget Google (25/12/2026, Dylan : « Oui, prépare » un budget plafonné ; l'essai gratuit est fini) ----
+# Le robot ne doit jamais coûter un centime : il reste sous ce que Google offre chaque mois (Text Search Enterprise 1 000,
+# puis 35 $ les 1 000 ; Place Details Enterprise 1 000, puis 20 $ ; Text Search Pro 5 000, puis 32 $).
+# 1) AVANT le passage, update.yml lance « build_events.py --reserver » : ce que le passage peut dépenser au plus est ajouté à
+#    google_budget.json et enregistré sur GitHub. Seulement si cet enregistrement a réussi, le robot reçoit GOOGLE_BUDGET.
+# 2) Chaque appel payant passe d'abord par _depenser(). Sans GOOGLE_BUDGET (Mac, autre branche, envoi raté) : aucun.
+# 3) À la fin, ce qui n'a pas servi est rendu. Passage planté, coupé ou en conflit : rien n'est rendu, donc jamais de surprise.
+# Dépasser ces maximums (donc payer) demande de changer GRATUIT_GOOGLE ici, avec l'accord de Dylan : un réglage ne suffit pas.
+GRATUIT_GOOGLE = {"listes": 980, "details": 950, "recherches": 4800}
+BUDGET_FICHIER = HERE / "google_budget.json"
+BUDGET = {"mois": None, "listes": 0, "details": 0, "recherches": 0}      # ce que CE passage peut encore dépenser
+BUDGET_RECU = {"listes": 0}                                              # les recherches de listes reçues au départ
+NOTES_VUES = {}         # identifiant Google → « note|avis|état|date|nom » : tout ce que les listes ont montré (28 jours)
+
+
+class BudgetGoogle(RuntimeError):
+    """Plus rien à dépenser pour ce passage ou ce mois-ci."""
+
+
+def _mois_google():
+    """Le mois de la facture Google (heure de Californie)."""
+    return datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m")
+
+
+def _depenser(quoi):
+    """À appeler juste avant chaque appel payant. Le mois est relu à chaque fois : un passage à cheval sur deux mois s'arrête."""
+    if BUDGET["mois"] != _mois_google() or BUDGET[quoi] <= 0:
+        raise BudgetGoogle(f"budget Google ({quoi}) épuisé : reprise plus tard, ce qui est déjà lu reste")
+    BUDGET[quoi] -= 1
+
+
+def _entier(v, maximum):
+    """Un réglage : entier entre 0 et le maximum. Tout le reste (texte, vrai/faux, absent) : 0, donc rien n'est dépensé."""
+    return max(0, min(v, maximum)) if isinstance(v, int) and not isinstance(v, bool) else 0
+
+
+def _bloc(d, nom):
+    return d.get(nom) if isinstance(d, dict) and isinstance(d.get(nom), dict) else {}
+
+
+def _lire_budget(mois):
+    """Ce qui est déjà pris ce mois-ci. Fichier absent, abîmé ou d'un mois futur : tout est compté comme pris."""
+    plein = dict(GRATUIT_GOOGLE, mois=mois)
+    try:
+        b = json.loads(BUDGET_FICHIER.read_text(encoding="utf-8"))
+        if not re.fullmatch(r"20\d\d-(0[1-9]|1[0-2])", b["mois"]) or b["mois"] > mois:
+            return plein
+        if b["mois"] < mois:
+            return {"mois": mois, "listes": 0, "details": 0, "recherches": 0, "jour_listes": b.get("jour_listes")}
+        if any(not isinstance(b[k], int) or isinstance(b[k], bool) or b[k] < 0 for k in GRATUIT_GOOGLE):
+            return plein
+        return b
+    except Exception:
+        return plein
+
+
+def reserver_budget():
+    """« --reserver » : prend dans google_budget.json le plus que ce passage peut dépenser. Rend « mois listes details recherches »."""
+    cfg = json.loads(GOOGLE_CONFIG.read_text(encoding="utf-8"))
+    store = json.loads(GOOGLE_STORE.read_text(encoding="utf-8"))
+    notes, mois = _bloc(cfg, "notes"), _mois_google()
+    b = _lire_budget(mois)
+    maxi = {"listes": _entier(_bloc(cfg, "listes").get("max_recherches_par_mois"), GRATUIT_GOOGLE["listes"]),
+            "details": _entier(notes.get("max_details_par_mois"), GRATUIT_GOOGLE["details"]) if notes.get("enabled") is True else 0,
+            "recherches": _entier(notes.get("max_recherches_par_mois"), GRATUIT_GOOGLE["recherches"]) if notes.get("enabled") is True else 0}
+    reste = {k: 0 if _sauvegardes_en_panne() else max(0, maxi[k] - b[k]) for k in GRATUIT_GOOGLE}
+    jour = datetime.now().date().isoformat()
+    par_passage = _entier(notes.get("par_passage", 150), 200)
+    voulu = {"listes": 0, "details": par_passage, "recherches": par_passage}
+    # les listes : un seul essai par jour, même si le passage plante ensuite
+    if cfg.get("enabled") is True and _lecture_due(cfg, store) and b.get("jour_listes") != jour:
+        voulu["listes"] = _besoin_listes(cfg, store, reste["listes"])
+    pris = {k: min(voulu[k], reste[k]) for k in GRATUIT_GOOGLE}
+    if pris["listes"]:
+        b["jour_listes"] = jour
+    for k, v in pris.items():
+        b[k] += v
+    BUDGET_FICHIER.write_text(json.dumps(b, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    return f"{mois} {pris['listes']} {pris['details']} {pris['recherches']}"
+
+
+def ouvrir_budget(texte):
+    """Lit GOOGLE_BUDGET (donné par update.yml quand la réservation est enregistrée). Le moindre doute : rien à dépenser."""
+    m = re.fullmatch(r"(20\d\d-\d\d) (\d{1,4}) (\d{1,4}) (\d{1,4})", texte or "")
+    BUDGET.update(mois=None, listes=0, details=0, recherches=0)
+    if m:
+        BUDGET.update(mois=m[1], **{k: min(int(v), GRATUIT_GOOGLE[k]) for k, v in zip(("listes", "details", "recherches"), m.groups()[1:])})
+    BUDGET_RECU["listes"] = BUDGET["listes"]
+
+
+def rendre_budget():
+    """Après le dernier appel payant : ce qui n'a pas servi retourne dans google_budget.json."""
+    try:
+        b = json.loads(BUDGET_FICHIER.read_text(encoding="utf-8"))
+        if BUDGET["mois"] and b.get("mois") == BUDGET["mois"]:
+            for k in GRATUIT_GOOGLE:
+                b[k] = max(0, b[k] - BUDGET[k])
+            if 0 < BUDGET_RECU["listes"] == BUDGET["listes"]:       # rien demandé (robot trop lent) : le passage suivant essaiera
+                b.pop("jour_listes", None)
+            BUDGET_FICHIER.write_text(json.dumps(b, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+            REPORT.append({"source": "Google : budget du mois", "ok": True, "mois": b["mois"], "listes": b["listes"],
+                           "lectures": b["details"], "recherches": b["recherches"], "gratuit": GRATUIT_GOOGLE})
+    except Exception as ex:
+        print(f"Budget Google pas rendu ({type(ex).__name__}) : la réserve reste prise", file=sys.stderr)
+    ouvrir_budget(None)
 
 
 def _google_photo(place, proxy):
@@ -1426,6 +1528,15 @@ def _meme_nom(a, b):
     return _plain(a).strip() == pb.strip()
 
 
+def _noter_vue(g):
+    """Garde la note d'un lieu montré par une liste : google_notes s'en sert au lieu de payer une lecture."""
+    v = _note_valide(g.get("rating"), g.get("userRatingCount"))
+    nom = re.sub(r"[|\x00-\x1f]", " ", str((g.get("displayName") or {}).get("text") or ""))[:80]
+    if isinstance(g.get("id"), str) and nom and (v or g.get("businessStatus") == "CLOSED_PERMANENTLY"):
+        NOTES_VUES[g["id"]] = "|".join([str(v[0]) if v else "", str(v[1]) if v else "", str(g.get("businessStatus") or "")[:30],
+                                        datetime.now().date().isoformat(), nom])
+
+
 def _google_top(key, proxy, cfg, kind, label, word, pages=3, quiet=False):
     """Les lieux les mieux notés de chaque ville de cfg["cities"] (bars, restaurants), avec leur première photo Google."""
     out = []
@@ -1442,6 +1553,7 @@ def _google_top(key, proxy, cfg, kind, label, word, pages=3, quiet=False):
                     "locationRestriction": {"rectangle": {"low": {"latitude": c["lat"] - dlat, "longitude": c["lon"] - dlon},
                                                           "high": {"latitude": c["lat"] + dlat, "longitude": c["lon"] + dlon}}}}
             for page in range(pages):               # 3 pages de 20 au plus (1 pour une petite commune)
+                _depenser("listes")
                 data = _google_search(key, body, fields)
                 for g in data.get("places", []):
                     if g["id"] not in seen:
@@ -1451,6 +1563,8 @@ def _google_top(key, proxy, cfg, kind, label, word, pages=3, quiet=False):
                     break                           # 3/12/2026 : plus d'attente de 2 s pour une page qu'on ne lira pas
                 body["pageToken"] = data["nextPageToken"]
                 time.sleep(2)
+        for g in found:                             # la note de chaque lieu montré, gardé ou pas (aucun appel en plus)
+            _noter_vue(g)
         m, prior = cfg.get("min_reviews", 100), 4.2
         good = [g for g in found if g.get("businessStatus") == "OPERATIONAL" and g.get("photos")
                 and g.get("userRatingCount", 0) >= m and g.get("rating", 0) >= cfg.get("min_rating", 4.3)]
@@ -1487,41 +1601,80 @@ def _google_top(key, proxy, cfg, kind, label, word, pages=3, quiet=False):
 COMMUNES_FILE = HERE / "communes.json"
 
 
-def _google_communes(key, proxy, cfg, store):
-    """Les meilleurs restos et bars de chaque commune belge (communes.json), quelques communes par passage : celles vues
-    il y a le plus longtemps d'abord. Seulement les bien notés (seuils du bloc « communes »). Les grandes villes déjà
-    réglées dans les blocs bars / restaurants sont sautées."""
+def _communes_a_lire(cfg, store):
+    """[(commune, [types à chercher])] pour ce passage : celles lues il y a plus de « jours » jours (Google : rien de plus vieux
+    que 30 jours), les plus anciennes d'abord, au plus « par_passage ». « sans_recherche » : recherches coupées pour rester
+    dans le gratuit. Les grandes villes déjà réglées dans les blocs bars / restaurants sont sautées."""
+    ccfg = _bloc(cfg, "communes")
+    if ccfg.get("enabled") is not True:
+        return []
     communes = json.loads(COMMUNES_FILE.read_text(encoding="utf-8")).get("communes", [])
-    deja = {_plain(c["name"]) for c in cfg.get("cities", []) + (cfg.get("restaurants") or {}).get("cities", [])}
+    deja = {_plain(c["name"]) for c in cfg.get("cities", []) + _bloc(cfg, "restaurants").get("cities", [])}
+    memo = _bloc(store, "communes")
+    limite = (datetime.now().date() - timedelta(days=int(ccfg.get("jours", 7)))).isoformat()
+    vue = lambda c: str((memo.get(c["qid"]) or {}).get("seen", ""))
+    # essayée sans résultat sûr (réponse vide, demande refusée) : 2 jours d'attente, puis après les autres, sinon elle les bloquerait
+    essai = lambda c: str((memo.get(c["qid"]) or {}).get("essai", ""))
+    hier = (datetime.now().date() - timedelta(days=2)).isoformat()
+    a_faire = sorted((c for c in communes if isinstance(c, dict) and c.get("qid") and c.get("nom") and _plain(c["nom"]) not in deja
+                      and vue(c) <= limite and essai(c) <= hier), key=lambda c: max(vue(c), essai(c)))
+    coupe = {k: set(v.split()) for k, v in _bloc(ccfg, "sans_recherche").items() if isinstance(v, str)}
+    types = [k for k, b in (("restaurant", "restaurants"), ("bar", "bars")) if _bloc(ccfg, b).get("top")]
+    return [(c, [k for k in types if c["qid"] not in coupe.get(k, ())]) for c in a_faire[:_entier(ccfg.get("par_passage"), 200)]]
+
+
+def _google_communes(key, proxy, cfg, store):
+    """Les meilleurs restos et bars de chaque commune belge (communes.json), quelques communes par jour. Seulement les bien
+    notés (seuils du bloc « communes »)."""
     ccfg = cfg["communes"]
-    memo = store.get("communes") if isinstance(store.get("communes"), dict) else {}
-    a_faire = sorted((c for c in communes if isinstance(c, dict) and c.get("qid") and c.get("nom")
-                      and _plain(c["nom"]) not in deja), key=lambda c: str((memo.get(c["qid"]) or {}).get("seen", "")))
-    a_faire = a_faire[:int(ccfg.get("par_passage", 0))]
+    memo = _bloc(store, "communes")
     today = datetime.now().date().isoformat()
-    debut, lues, erreur = time.time(), 0, None
-    for c in a_faire:
-        # temps limité (le robot entier a 40 min) : si Google rame, on s'arrête et on reprend la semaine suivante
+    debut, lues, pleines, refus, suspectes, erreur = time.time(), 0, 0, 0, [], None
+    for c, types in _communes_a_lire(cfg, store):
+        # temps limité (le robot entier a 40 min) : si Google rame, on s'arrête et on reprend le lendemain
         if time.time() - debut > float(ccfg.get("max_minutes", 8)) * 60:
             erreur = "temps écoulé, reprise au prochain passage"
             break
+        if BUDGET["listes"] < len(types):                   # jamais une commune lue à moitié
+            erreur = "budget des listes épuisé, reprise plus tard"
+            break
         city = [{"name": c["nom"], "lat": float(c["lat"]), "lon": float(c["lon"]), "radius_m": int(ccfg.get("rayon_m", 3000))}]
-        lieux = []
+        lieux, avant = [], memo.get(c["qid"]) if isinstance(memo.get(c["qid"]), dict) else {}
         try:
-            for kind, label, gtypes in (("restaurant", "Restaurant", ["restaurant"]), ("bar", "Bar", ["bar"])):
-                seuils = ccfg.get("restaurants" if kind == "restaurant" else "bars") or {}
-                if not seuils.get("top"):
-                    continue
-                sub = {"cities": [dict(city[0], top=int(seuils["top"]))], "types": gtypes,
+            for kind in types:
+                seuils = _bloc(ccfg, "restaurants" if kind == "restaurant" else "bars")
+                sub = {"cities": [dict(city[0], top=int(seuils["top"]))], "types": [kind],
                        "min_reviews": seuils.get("min_reviews", 50), "min_rating": seuils.get("min_rating", 4.4)}
-                lieux += _google_top(key, proxy, sub, kind, label, kind, pages=1, quiet=True)
+                lieux += _google_top(key, proxy, sub, kind, "Restaurant" if kind == "restaurant" else "Bar", kind, pages=1, quiet=True)
+        except _Refus:                                      # Google refuse cette commune-là (400) : les autres passent
+            memo[c["qid"]] = {"seen": "", "lieux": [], **avant, "essai": today}
+            refus += 1
+            if refus >= 5 and not pleines:
+                erreur = "Google refuse toutes les demandes (HTTP 400) : à vérifier, rien n'est effacé"
+                break
+            continue
         except Exception as ex:                             # quota, clé, réseau : on s'arrête là, ce qui est payé est gardé
             erreur = str(ex).replace(key, "***")[:200]
             break
+        # plus rien là où il y avait au moins 3 lieux : sans doute une réponse vide de Google, jugée à la fin du passage
+        if types and not lieux and len([b for b in avant.get("lieux") or [] if b.get("kind") in types]) >= 3:
+            suspectes.append(c["qid"])
+            memo[c["qid"]] = dict(avant, essai=today)
+            if len(suspectes) >= 5 and not pleines:
+                erreur = "Google répond vide pour toutes les communes : à vérifier, rien n'est effacé"
+                break
+            continue
+        pleines += bool(lieux)
         memo[c["qid"]] = {"seen": today, "lieux": lieux}
         lues += 1
         store["communes"] = memo                            # sauvegarde à chaque commune : rien n'est payé deux fois
         GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+    # crue à la 3e réponse vide seulement, et si Google a bien répondu pour d'autres communes ces 7 derniers jours
+    recent = (datetime.now().date() - timedelta(days=7)).isoformat()
+    if pleines or any(isinstance(v, dict) and v.get("lieux") and str(v.get("seen", "")) >= recent for v in memo.values()):
+        for q in suspectes:
+            n = int(memo[q].get("vides") or 0) + 1
+            memo[q] = {"seen": today, "lieux": []} if n >= 3 else dict(memo[q], vides=n)
     store["communes"] = memo
     REPORT.append({"source": "Google : restos et bars des communes", "ok": erreur is None, "erreur": erreur, "communes_lues": lues,
                    "communes_connues": len(memo), "lieux": sum(len(v.get("lieux", [])) for v in memo.values() if isinstance(v, dict))})
@@ -1553,6 +1706,7 @@ def _google_chercher_photos(key, proxy, lot, photos, store):
         if n and n % 20 == 0:                               # sauvegarde en route : rien n'est payé deux fois
             store["photos"] = photos
             GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+        _depenser("recherches")
         data = _google_search(key, {"textQuery": f"{p['name']}, {p.get('address') or p.get('city') or ''}", "languageCode": "fr",
                                     "regionCode": "BE", "pageSize": 1,
                                     "locationBias": {"circle": {"center": {"latitude": p["lat"], "longitude": p["lon"]}, "radius": 300}}},
@@ -1576,53 +1730,111 @@ def _google_chercher_photos(key, proxy, lot, photos, store):
     return n
 
 
+def _lecture_due(cfg, store):
+    """Les listes sont-elles à relire aujourd'hui ? (min_days_between_runs jours après la dernière lecture)"""
+    try:
+        return (datetime.now().date() - datetime.fromisoformat(store["last_run"]).date()).days >= int(cfg.get("min_days_between_runs", 7))
+    except (KeyError, TypeError, ValueError):
+        return True
+
+
+def _pages(v, defaut):
+    return min(max(v, 1), 3) if isinstance(v, int) and not isinstance(v, bool) else defaut
+
+
+def _recherches_villes(cfg):
+    """Le plus de recherches que peut demander une lecture des villes (bars, restos, brunchs)."""
+    r, b = _bloc(cfg, "restaurants"), _bloc(cfg, "brunchs")
+    n = lambda d: len(d.get("cities") or []) * len(d.get("types") or [1])
+    return (n(cfg) * _pages(cfg.get("pages"), 3) + (n(r) * 3 if r.get("enabled") else 0)
+            + (n(b) * _pages(b.get("pages"), 1) if b.get("enabled") else 0))
+
+
+def _villes_dues(cfg, store):
+    """Les grandes villes : une fois tous les « jours_villes » jours. Première fois : d'après la date des listes déjà gardées."""
+    limite = (datetime.now().date() - timedelta(days=_entier(cfg.get("jours_villes"), 60))).isoformat()
+    listes = [store.get(k) if isinstance(store.get(k), list) else [] for k in ("bars", "restaurants", "brunchs")]
+    vues = store.get("villes_vues") or min(max([str(b.get("note_vue") or "") for b in x if isinstance(b, dict)] or [""]) for x in listes)
+    return str(vues) <= limite
+
+
+def _besoin_listes(cfg, store, reste):
+    """Le nombre de recherches que ce passage demandera au plus. Les villes : toutes, ou un autre jour (jamais à moitié)."""
+    villes = _recherches_villes(cfg) if _villes_dues(cfg, store) else 0
+    return min(reste, (villes if villes <= reste else 0) + sum(len(types) for _, types in _communes_a_lire(cfg, store)))
+
+
+def _liste_ou_ancienne(anciens, mot, nouveaux):
+    """(liste à garder, vrai si la nouvelle est bonne), ville par ville. Une ville qui perd d'un coup tous ses lieux, ou
+    plus de la moitié, garde les anciens (réponse vide de Google ?), s'ils ont moins de 30 jours (règle de Google)."""
+    frais = (datetime.now().date() - timedelta(days=30)).isoformat()
+    anciens = [b for b in anciens if isinstance(b, dict)] if isinstance(anciens, list) else []
+    par_ville = lambda liste: {v: [b for b in liste if b.get("city") == v] for v in dict.fromkeys(b.get("city") for b in liste)}
+    avant, apres, gardes = par_ville(anciens), par_ville(nouveaux), []
+    for v, vieux in avant.items():
+        n = len(apres.get(v, []))
+        if (n == 0 or (len(vieux) >= 4 and n < len(vieux) / 2)) and all(str(b.get("note_vue", "")) >= frais for b in vieux):
+            apres[v] = vieux
+            gardes.append(str(v))
+    if gardes:
+        REPORT.append({"source": f"Google : {mot}", "ok": False, "erreur": f"presque plus rien pour {', '.join(gardes)[:200]} : liste précédente gardée"})
+    return [b for liste in apres.values() for b in liste], not gardes
+
+
+def _google_villes(key, proxy, cfg, store):
+    """Bars, restos et brunchs des grandes villes, chacun à part : un souci dans l'un ne prive pas les autres."""
+    bien, avant = True, BUDGET["listes"]
+    for nom, bloc, kind, label, mot, pages in (("bars", cfg, "bar", "Bar", "bars", _pages(cfg.get("pages"), 3)),
+                                               ("restaurants", _bloc(cfg, "restaurants"), "restaurant", "Restaurant", "restaurants", 3),
+                                               ("brunchs", _bloc(cfg, "brunchs"), "brunch", "Brunch", "brunchs",
+                                                _pages(_bloc(cfg, "brunchs").get("pages"), 1))):
+        if not bloc.get("enabled") or not bloc.get("cities"):
+            continue
+        try:
+            store[nom], ok = _liste_ou_ancienne(store.get(nom), mot, _google_top(key, proxy, bloc, kind, label, mot, pages=pages))
+            bien = bien and ok
+        except Exception as ex:
+            bien = False
+            REPORT.append({"source": f"Google : {mot}", "ok": False, "erreur": str(ex).replace(key, "***")[:300]})
+    # un bloc en panne : nouvel essai 3 jours plus tard, deux fois au plus (sinon le budget du mois y passerait). Compte Google
+    # fermé (3 appels refusés, rien de lu) : on réessaie aussi longtemps qu'il faut
+    essais = 0 if bien else int(store.get("villes_essais") or 0) + (avant - BUDGET["listes"] > 10)
+    if essais > 2:
+        bien, essais = True, 0
+    attente = 0 if bien else max(0, _entier(cfg.get("jours_villes"), 60) - 3)
+    store["villes_essais"] = essais
+    store["villes_vues"] = (datetime.now().date() - timedelta(days=attente)).isoformat()
+
+
 def google_places(lieux):
     key = os.environ.get("GOOGLE_PLACES_KEY")
     cfg = json.loads(GOOGLE_CONFIG.read_text()) if GOOGLE_CONFIG.exists() else {}
     store = json.loads(GOOGLE_STORE.read_text()) if GOOGLE_STORE.exists() else {"last_run": None, "bars": [], "photos": {}}
-    last = store.get("last_run")
     gratuit = cfg.get("photos_gratuites") is True       # 8/12/2026 : photos des lieux par les appels gratuits
-    due = not last or (datetime.now() - datetime.fromisoformat(last)) >= timedelta(days=cfg.get("min_days_between_runs", 7))
-    # il faut ~10 min (communes : 8) : robot en retard, la lecture de la semaine attend le passage suivant (last_run
-    # n'est pas touché). Si le temps manque quand même en route, les bars de la semaine précédente restent (_google_top).
-    if cfg.get("enabled") and key and due and not temps_ecoule(FIN_ROBOT - 10 * 60):
+    due = _lecture_due(cfg, store)
+    perime = (datetime.now().date() - timedelta(days=28)).isoformat()       # notes montrées par les listes : 28 jours au plus
+    NOTES_VUES.clear()
+    NOTES_VUES.update({k: v for k, v in _bloc(store, "notes_vues").items() if isinstance(v, str) and (v.split("|") + [""] * 4)[3] >= perime})
+    # il faut ~10 min (communes : 8) : robot en retard, la lecture du jour attend le passage suivant (last_run n'est pas
+    # touché). Si le temps manque quand même en route, les listes précédentes restent (_google_top).
+    # 25/12/2026 : sans budget réservé pour ce passage (google_budget.json), rien n'est lu et rien ne change.
+    if cfg.get("enabled") and key and due and BUDGET["listes"] > 0 and not temps_ecoule(FIN_ROBOT - 10 * 60):
         proxy = cfg["photo_proxy"]
         # noté tout de suite : si Google tombe en panne au milieu, on ne recommence pas 4 fois par jour (la facture)
         store["last_run"] = datetime.now().isoformat(timespec="seconds")
         GOOGLE_STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
         try:
-            # 1) les bars les mieux notés, ville par ville ; puis les restaurants (bloc « restaurants » de google_places.json)
-            store["bars"] = _google_top(key, proxy, cfg, "bar", "Bar", "bars")
-            rcfg = cfg.get("restaurants") if isinstance(cfg.get("restaurants"), dict) else {}
-            if rcfg.get("enabled") and rcfg.get("cities"):
-                try:                                # un souci côté restos ne doit pas priver les bars de leurs photos
-                    store["restaurants"] = _google_top(key, proxy, rcfg, "restaurant", "Restaurant", "restaurants")
-                except Exception as ex:
-                    REPORT.append({"source": "Google : restaurants", "ok": False, "erreur": str(ex).replace(key, "***")[:300]})
-            # 3/12/2026 (go de Dylan) : les brunchs bien notés, ville par ville (bloc « brunchs »). Une page de 20 résultats par
-            # type et par ville au plus (3 pages au maximum, même si le réglage en demande plus) : le coût reste fixe.
-            bcfg = cfg.get("brunchs") if isinstance(cfg.get("brunchs"), dict) else {}
-            if bcfg.get("enabled") and bcfg.get("cities"):
-                try:                                # un souci côté brunchs ne doit priver ni les bars ni les restos
-                    pages_b = min(max(int(bcfg.get("pages", 1)), 1), 3)
-                    nouveaux = _google_top(key, proxy, bcfg, "brunch", "Brunch", "brunchs", pages=pages_b)
-                    anciens = store.get("brunchs") if isinstance(store.get("brunchs"), list) else []
-                    # Google en panne (429, 503, réponse vide) renvoie « 0 lieu » sans erreur : on garde la liste de la semaine
-                    # précédente plutôt que de tout effacer (elle disparaît d'elle-même après 30 jours, règle de Google)
-                    if anciens and len(nouveaux) < len(anciens) / 2:
-                        REPORT.append({"source": "Google : brunchs", "ok": False,
-                                       "erreur": f"{len(nouveaux)} brunchs au lieu de {len(anciens)} : liste précédente gardée"})
-                    else:
-                        store["brunchs"] = nouveaux
-                except Exception as ex:
-                    REPORT.append({"source": "Google : brunchs", "ok": False, "erreur": str(ex).replace(key, "***")[:300]})
-            else:
+            # 1) les mieux notés des grandes villes : bars, restaurants (bloc « restaurants »), brunchs (bloc « brunchs », 3/12)
+            if not _bloc(cfg, "brunchs").get("enabled"):
                 store.pop("brunchs", None)          # bloc coupé : rien de Google n'est gardé (règle des 30 jours)
-            if isinstance(cfg.get("communes"), dict) and cfg["communes"].get("enabled"):
+            if _villes_dues(cfg, store) and BUDGET["listes"] >= _recherches_villes(cfg):
+                _google_villes(key, proxy, cfg, store)
+            if _bloc(cfg, "communes").get("enabled"):
                 try:                                # toutes les communes, quelques-unes par passage
                     _google_communes(key, proxy, cfg, store)
                 except Exception as ex:
                     REPORT.append({"source": "Google : communes", "ok": False, "erreur": str(ex).replace(key, "***")[:300]})
+            store["notes_vues"] = dict(NOTES_VUES)
             # 2) une photo pour les lieux qui n'en ont pas (et les lieux fermés pour de bon). D'abord ceux jamais cherchés,
             #    les bars de Liège en tête ; puis on relit les plus anciens (une référence de photo Google peut expirer).
             #    Les photos déjà trouvées sont gardées d'une semaine à l'autre.
@@ -2217,15 +2429,15 @@ def _google_appel(key, url, fields, body=None):
 
 
 def _sauvegardes_en_panne(heures=30):
-    """Sur GitHub : le dernier enregistrement date de plus de 30 h, donc les passages du robot n'arrivent plus à
-    enregistrer (plantage, conflit). Chaque passage relirait et repaierait alors les mêmes lieux : on ne paie plus rien
-    tant que ça dure (revue du 24/11). En cas de doute (date illisible), prudence : on ne paie pas."""
+    """Sur GitHub : le dernier rapport enregistré par CE robot (rapport.json) a plus de 30 h, donc ses passages n'arrivent plus
+    à enregistrer (plantage, conflit). On ne dépense plus rien tant que ça dure. 25/12/2026 : la date du dernier commit ne
+    suffit pas, les robots de la France enregistrent sur la même branche. En cas de doute (date illisible) : prudence."""
     if not os.environ.get("GITHUB_ACTIONS"):
         return False
-    r = subprocess.run(["git", "-C", str(HERE), "log", "-1", "--format=%ct"], capture_output=True, text=True)
     try:
-        return time.time() - int(r.stdout.strip()) > heures * 3600
-    except ValueError:
+        genere = datetime.fromisoformat(json.loads((HERE / "rapport.json").read_text(encoding="utf-8"))["genere"])
+        return datetime.now() - genere > timedelta(hours=heures)
+    except Exception:
         return True
 
 
@@ -2272,15 +2484,26 @@ def google_notes(lieux):
     vise = [p for p in lieux if p.get("kind") in kinds]
 
     publies = {p.get("id") for p in lieux}
-    oubli = (today - timedelta(days=90)).isoformat()
+    oubli, oubli_x = (today - timedelta(days=90)).isoformat(), (today - timedelta(days=400)).isoformat()
+    # « x » (25/12/2026) : un lieu fermé ou mal noté reste écarté quand sa note a plus de 30 jours, jusqu'à une vraie nouvelle
+    # lecture. x = son nom ce jour-là : un nouveau commerce au même endroit, sous un autre nom, n'est pas concerné.
+    for p in vise:
+        m = memo.get(p["id"])
+        if isinstance(m, dict) and "x" in m and not (isinstance(m["x"], str) and _meme_nom(m["x"], str(p.get("name") or ""))):
+            m.pop("x")
+
+    def rate(p):
+        """Lecture sans résultat sûr : aucune note, mais un lieu écarté le reste."""
+        x = (memo.get(p["id"]) or {}).get("x")
+        memo[p["id"]] = dict({"g": None, "t": today.isoformat()}, **({"x": x} if x else {}))
 
     def sauver():
-        for k in [k for k, v in memo.items() if k not in publies and str(v.get("t", "")) < oubli]:
-            del memo[k]                                              # lieu disparu depuis 3 mois : oublié
+        for k in [k for k, v in memo.items() if k not in publies and str(v.get("t", "")) < (oubli_x if v.get("x") else oubli)]:
+            del memo[k]                                              # lieu disparu depuis 3 mois : oublié (écarté : un an)
         for v in memo.values():                                      # au-delà de 30 jours, on ne garde que l'identifiant
             if str(v.get("t", "")) < frais:
                 for f in list(v):
-                    if f not in ("g", "t"):
+                    if f not in ("g", "t", "x"):                     # x : écarté par Vivyo (notre décision, pas la note)
                         v.pop(f)
         store["lieux"] = memo
         GOOGLE_NOTES.write_text(json.dumps(store, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
@@ -2293,6 +2516,19 @@ def google_notes(lieux):
         # seulement si c'est plus récent que ce qu'on sait (une fermeture lue après ne s'efface pas)
         if v and isinstance(gid, str) and vue >= relire and vue > str((memo.get(p["id"]) or {}).get("t", "")):
             memo[p["id"]] = {"g": gid, "t": vue, "r": v[0], "n": v[1], "s": "OPERATIONAL"}
+
+    # 1 bis) et celles des autres lieux montrés par ces recherches, quand on connaît déjà leur identifiant (aucun appel non plus)
+    for p in vise:
+        m = memo.get(p["id"])
+        vue = NOTES_VUES.get(m.get("g")) if isinstance(m, dict) and isinstance(m.get("g"), str) else None
+        if vue:
+            note, avis, etat, jour_vu, nom = (vue.split("|", 4) + [""] * 5)[:5]
+            if jour_vu > str(m.get("t", "")) and (fastfood.meme_nom if p["id"] in AJOUTS_RAPIDES else _meme_nom)(p["name"], nom):
+                try:
+                    v = _note_valide(float(note), int(avis))
+                except ValueError:
+                    v = None
+                memo[p["id"]] = dict({"g": m["g"], "t": jour_vu, "s": etat}, **({"r": v[0], "n": v[1]} if v else {}))
 
     # 2) les autres : jamais lus d'abord (Liège en tête), puis les plus anciens
     lot = sorted((p for p in vise if str((memo.get(p["id"]) or {}).get("t", "")) < relire),
@@ -2323,6 +2559,9 @@ def google_notes(lieux):
             if time.time() - debut > float(cfg.get("max_minutes", 5)) * 60 or temps_ecoule():
                 erreur = "temps écoulé, reprise au prochain passage"
                 break
+            if BUDGET["details"] <= 0:
+                erreur = "budget des lectures épuisé (gratuit de Google) : reprise plus tard"
+                break
             if store["details_mois"] >= plafond:
                 erreur = f"plafond du mois atteint ({plafond} lectures) : reprise le mois prochain"
                 break
@@ -2335,11 +2574,12 @@ def google_notes(lieux):
             old = memo.get(p["id"]) or {}
             gid = old.get("g") if "g" in old else p.get("google_id")    # identifiant déjà donné par la recherche des « tops »
             gid = gid if isinstance(gid, str) else None
-            if not gid and int(store.get("recherches_mois") or 0) >= plafond_r:
+            if not gid and (int(store.get("recherches_mois") or 0) >= plafond_r or BUDGET["recherches"] <= 0):
                 erreur = f"plafond des recherches du mois atteint ({plafond_r}) : les lieux déjà connus sont quand même relus"
                 continue
             try:
                 if not gid:
+                    _depenser("recherches")
                     store["recherches_mois"] = int(store.get("recherches_mois") or 0) + 1
                     data = _google_appel(key, GOOGLE_API, "places.id,places.displayName,places.location,places.businessStatus",
                                          {"textQuery": f"{texte(p['name'])}, {texte(p.get('address') or p.get('city'))}", "languageCode": "fr",
@@ -2354,22 +2594,23 @@ def google_notes(lieux):
                     if (not g or not isinstance(g.get("id"), str) or loc.get("latitude") is None or pris
                             or _km([p["lat"], p["lon"]], [loc["latitude"], loc["longitude"]]) > 0.15
                             or not meme(p["name"], ((g.get("displayName") or {}).get("text")) or "")):
-                        memo[p["id"]] = {"g": None, "t": today.isoformat()}     # pas sûr que ce soit lui : aucune note
+                        rate(p)                                      # pas sûr que ce soit lui : aucune note
                         continue
                     if g.get("businessStatus") == "CLOSED_PERMANENTLY":
                         memo[p["id"]] = {"g": g["id"], "t": today.isoformat(), "s": "CLOSED_PERMANENTLY"}
                         continue
                     gid = g["id"]
                 if not re.fullmatch(r"[A-Za-z0-9_-]{10,300}", gid):
-                    memo[p["id"]] = {"g": None, "t": today.isoformat()}
+                    rate(p)
                     continue
+                _depenser("details")
                 store["details_mois"] += 1
                 d = _google_appel(key, GOOGLE_PLACE_URL + gid + "?languageCode=fr", "id,displayName,rating,userRatingCount,businessStatus")
             except RuntimeError as ex:
                 erreur = str(ex).replace(key, "***")[:200]
                 break
             except (_Refus, KeyError, TypeError, ValueError):
-                memo[p["id"]] = {"g": None, "t": today.isoformat()}     # ce lieu-là seulement ; les suivants passent
+                rate(p)                                              # ce lieu-là seulement ; les suivants passent
                 refus += 1
                 if refus >= 5:                                      # 5 refus d'affilée : ce n'est plus un nom bizarre
                     erreur = "Google refuse les demandes (5 refus d'affilée) : à vérifier"
@@ -2378,7 +2619,7 @@ def google_notes(lieux):
             refus = 0
             nom = ((d or {}).get("displayName") or {}).get("text") or ""
             if d is None or not (fastfood.meme_nom if p["id"] in EN_ATTENTE else _meme_nom)(p["name"], nom):
-                memo[p["id"]] = {"g": None, "t": today.isoformat()}     # le lieu a changé (autre nom) : on recherchera
+                rate(p)                                              # le lieu a changé (autre nom) : on recherchera
                 continue
             v = _note_valide(d.get("rating"), d.get("userRatingCount"))
             memo[p["id"]] = dict({"g": gid, "t": today.isoformat(), "s": str(d.get("businessStatus") or "")[:30]},
@@ -2390,12 +2631,14 @@ def google_notes(lieux):
 
     def a_retirer(p):
         m = memo.get(p["id"]) if p.get("kind") in kinds else None
-        if not isinstance(m, dict) or str(m.get("t", "")) < frais or p.get("partner") is True or str(p.get("id", "")).startswith("vivyo-"):
+        if not isinstance(m, dict) or p.get("partner") is True or str(p.get("id", "")).startswith("vivyo-"):
             return None
-        v = _note_valide(m.get("r"), m.get("n"))
-        if m.get("s") == "CLOSED_PERMANENTLY":
-            return "fermé"
-        return str(v[0]) if v and v[1] >= avis_min and v[0] < note_min else None
+        if str(m.get("t", "")) >= frais and "s" in m:                # vraie lecture de moins de 30 jours
+            v = _note_valide(m.get("r"), m.get("n"))
+            if m.get("s") == "CLOSED_PERMANENTLY":
+                return "fermé"
+            return str(v[0]) if v and v[1] >= avis_min and v[0] < note_min else None
+        return "écarté, à relire" if m.get("x") else None
 
     # garde-fou : une réponse Google anormale (ou des faux avis en masse) ne doit pas vider l'app d'un coup
     candidats = sum(1 for p in vise if a_retirer(p))
@@ -2408,12 +2651,15 @@ def google_notes(lieux):
         for f in ("rating", "reviews", "gmaps"):
             p.pop(f, None)
         m = memo.get(p["id"]) if p.get("kind") in kinds else None
-        if isinstance(m, dict) and str(m.get("t", "")) >= frais:
-            v = _note_valide(m.get("r"), m.get("n"))
-            pourquoi = None if bloque else a_retirer(p)
+        pourquoi = None if bloque or not isinstance(m, dict) else a_retirer(p)
+        if isinstance(m, dict) and not bloque:
+            m.pop("x", None)
             if pourquoi:
+                m["x"] = str(p.get("name") or "")[:80] or True
                 retires.append(f"{p.get('name')} ({p.get('city')}) : {pourquoi}")
                 continue
+        if isinstance(m, dict) and str(m.get("t", "")) >= frais:
+            v = _note_valide(m.get("r"), m.get("n"))
             if v and v[1] >= int(cfg.get("avis_min_affiche", 5)) and isinstance(m.get("g"), str) and re.fullmatch(r"[A-Za-z0-9_-]{10,300}", m["g"]):
                 p["rating"], p["reviews"] = v
                 p["gmaps"] = (f"https://www.google.com/maps/search/?api=1&query={quote(str(p.get('name'))[:120], safe='')}"
@@ -2863,6 +3109,7 @@ def build_places():
         for p in lieux:                 # pas de note à moitié vérifiée
             p.pop("rating", None)
         REPORT.append({"source": "Google : notes des restos et bars", "ok": False, "erreur": str(ex).replace(os.environ.get("GOOGLE_PLACES_KEY") or "\0", "***")[:200]})
+    rendre_budget()                     # plus aucun appel payant après ce point : le non-dépensé est rendu
     lieux = [p for p in lieux if p.get("id") not in en_attente or fastfood.bien_note(p.get("rating"), p.get("reviews"))]
     if ajouts_rapides:
         gardes = sum(1 for p in lieux if p.get("id") in AJOUTS_RAPIDES)
@@ -5552,5 +5799,8 @@ def main():
 if __name__ == "__main__":
     if "--ack" in sys.argv:
         acknowledge()
+    elif "--reserver" in sys.argv:      # avant le passage (update.yml) : prend le budget Google et l'écrit dans google_budget.json
+        print(reserver_budget())
     else:
+        ouvrir_budget(os.environ.get("GOOGLE_BUDGET"))
         main()

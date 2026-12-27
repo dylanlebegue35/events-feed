@@ -166,8 +166,10 @@ try:
     s = json.loads(B.GOOGLE_STORE.read_text())
     s["last_run"] = "2020-01-01T00:00:00"
     B.GOOGLE_STORE.write_text(json.dumps(s))
-    config(photos_gratuites=True, cities=[{"name": "Liège", "lat": 50.64, "lon": 5.57, "radius_m": 2000, "top": 5}])
+    config(photos_gratuites=True, cities=[{"name": "Liège", "lat": 50.64, "lon": 5.57, "radius_m": 2000, "top": 5}],
+           jours_villes=29)
     payants.clear()
+    B.ouvrir_budget(f"{B._mois_google()} 50 50 50")      # 25/12/2026 : sans budget réservé, aucune recherche payante
     with contextlib.redirect_stdout(io.StringIO()):
         B.google_places([dict(p) for p in lieux] + [lieu(20, "Planétarium Neuf")])
     verif("semaine : les listes « top » gardent leur recherche (payante), mais aucune recherche payante de photo",
