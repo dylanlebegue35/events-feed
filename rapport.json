@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-27T11:33:10",
+  "genere": "2026-12-27T21:05:36",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -40,7 +40,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 53211,
+      "page_caracteres": 49093,
       "ia_a_trouve": 27,
       "gardes": 27,
       "ecartes": 0,
@@ -51,9 +51,9 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 42959,
-      "ia_a_trouve": 126,
-      "gardes": 126,
+      "page_caracteres": 42375,
+      "ia_a_trouve": 124,
+      "gardes": 124,
       "ecartes": 0,
       "extrait_reponse_ia": ""
     },
@@ -64,8 +64,6 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -85,10 +83,10 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13219,
-      "ia_a_trouve": 4,
+      "page_caracteres": 13544,
+      "ia_a_trouve": 3,
       "gardes": 1,
-      "ecartes": 3,
+      "ecartes": 2,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -109,8 +107,6 @@
       "ia_a_trouve": 9,
       "gardes": 6,
       "ecartes": 3,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -156,17 +152,17 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Madame Moustache (Bruxelles)",
       "ok": true,
-      "page_caracteres": 41353,
-      "ia_a_trouve": 5,
-      "gardes": 2,
-      "ecartes": 3,
+      "page_caracteres": 39288,
+      "ia_a_trouve": 1,
+      "gardes": 1,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -190,10 +186,12 @@
     {
       "source": "Botanique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 4108,
+      "page_caracteres": 3985,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -221,8 +219,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -238,8 +234,7 @@
       "source": "Trefpunt (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_inchangee": true,
+      "reprise_de_la_lecture_du": "2026-12-27",
       "ia_a_trouve": 36,
       "gardes": 14,
       "ecartes": 22
@@ -266,11 +261,7 @@
       "source": "Kinky Star (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 5137,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-27",
       "ia_a_trouve": 11,
       "gardes": 11,
       "ecartes": 0
@@ -279,11 +270,7 @@
       "source": "Amai Comedy Club (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 7068,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-27",
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0
@@ -319,28 +306,31 @@
       "source": "Chez Guillaume (Namur)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_inchangee": true,
+      "reprise_de_la_lecture_du": "2026-12-27",
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0
     },
     {
       "source": "VK Vaartkapoen (Molenbeek)",
-      "ok": false,
+      "ok": true,
       "agenda_ia": true,
-      "erreur": "dernière lecture trop ancienne (2026-12-20), rien de repris",
-      "ia_a_trouve": 0,
-      "gardes": 0,
-      "ecartes": 0
+      "lu_aujourd_hui": true,
+      "page_caracteres": 11746,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 20,
+      "gardes": 14,
+      "ecartes": 6
     },
     {
       "source": "Agendas lus par l'IA (bilan)",
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 3,
-      "secondes": 33,
+      "appels_ia_du_jour": 4,
+      "secondes": 32,
       "sans_cle": false
     },
     {
@@ -711,7 +701,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 6,
+      "pages_lues": 3,
       "pages_lues_par_ia": 25
     },
     {
@@ -725,16 +715,21 @@
       "appliquees": 29
     },
     {
+      "source": "Restaurants OpenStreetMap",
+      "ok": false,
+      "erreur": "villes gardées du passage précédent : Louvain-la-Neuve"
+    },
+    {
       "source": "Google : photos des lieux (gratuit)",
       "ok": false,
       "erreur": "HTTP 403",
       "a_relire": 116,
-      "jamais_cherches": 10,
+      "jamais_cherches": 20,
       "a_rechercher": 0,
       "cherches": 0,
       "trouvees": 0,
       "appels_gratuits": 6,
-      "restent": 126
+      "restent": 136
     },
     {
       "source": "Google : notes des restos et bars",
@@ -743,26 +738,26 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 4300,
-      "notes_publiees": 9748,
-      "retires": 672,
+      "notes_publiees": 9743,
+      "retires": 671,
       "exemples_retires": [
-        "Pizza Hut (Hasselt) : 3.8",
-        "Oishii Sushi (Hasselt) : 3.6",
-        "Wok Dynasty (Hasselt) : 3.9",
-        "Tikka 'n Talk (Hasselt) : 3.9",
-        "Pita Aladin (Hasselt) : 3.8",
-        "Skievelat (Bruxelles) : 3.9",
-        "La Terrasse (Bruxelles) : 3.9",
-        "Balmoral (Bruxelles) : 3.9",
-        "Le Taj (Bruxelles) : 3.9",
-        "Kabuki (Bruxelles) : 3.9",
-        "Drug Opera (Bruxelles) : 3.8",
-        "Anata (Bruxelles) : 3.7",
-        "Paradis du Liban (Bruxelles) : 3.9",
-        "Le Cercle des Voyageurs (Bruxelles) : 3.8",
-        "La Molisana (Bruxelles) : 3.6"
+        "Lombardia (Anvers) : 3.9",
+        "Brasserie 1920 (Anvers) : 3.8",
+        "Mandarin (Anvers) : 3.9",
+        "Berlin (Anvers) : 3.8",
+        "Muradim (Anvers) : 3.9",
+        "Ninja (Anvers) : 3.7",
+        "'t Hof van Eden (Anvers) : 3.5",
+        "Sushi Palace (Takeaway) (Anvers) : 3.8",
+        "Kaiseki (Anvers) : 3.9",
+        "Pizza Service (Anvers) : 3.9",
+        "LA plazza (Anvers) : 3.7",
+        "La Torre (Anvers) : 3.2",
+        "De Chinese Muur (Anvers) : 3.8",
+        "Grand Café Flamingo (Anvers) : 3.0",
+        "Mama's Garden (Anvers) : 3.7"
       ],
-      "a_lire": 1419
+      "a_lire": 1424
     },
     {
       "source": "Friteries et fast-food",
@@ -773,8 +768,8 @@
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 0,
-      "cartes": 2705,
+      "sites_lus": 11,
+      "cartes": 2709,
       "reservations": 267
     },
     {
@@ -787,10 +782,19 @@
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14647,
-      "nouvelles": 0,
-      "changent_de_lieu": 0,
-      "exemples_changent_de_lieu": [],
+      "gardees": 14637,
+      "nouvelles": 10,
+      "changent_de_lieu": 8,
+      "exemples_changent_de_lieu": [
+        "chez-rouge-namur",
+        "l-huile-sur-le-feu-namur",
+        "le-myconos-namur",
+        "manolo-madrid-namur",
+        "o-nuages-namur",
+        "o-poke-namur",
+        "philfa-namur",
+        "tapasoif-namur"
+      ],
       "reservees_aux_hebergements": 3108
     },
     {
@@ -806,21 +810,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 11196,
-      "fichiers_ecrits": 0,
+      "references": 11191,
+      "fichiers_ecrits": 4,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2902,
-      "total": 3831,
-      "copiees_dans_posters": 3,
+      "avec_photo": 2913,
+      "total": 3842,
+      "copiees_dans_posters": 5,
       "grandes_versions": 87,
       "photos_du_lieu": 129,
       "copies_effacees": 0,
       "pages_relues": 0,
-      "secondes": 2
+      "secondes": 3
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -838,8 +842,8 @@
       "octets": 2042691
     }
   ],
-  "avec_image": 2902,
-  "total": 3831,
+  "avec_image": 2913,
+  "total": 3842,
   "photos": {
     "sans_photo": 929,
     "raisons": {
@@ -2473,28 +2477,28 @@
     ]
   },
   "fiches": {
-    "total": 3831,
-    "photo": 2902,
-    "debut": 3363,
-    "fin": 1441,
-    "prix": 1336,
-    "reservation": 2431,
-    "adresse": 3689
+    "total": 3842,
+    "photo": 2913,
+    "debut": 3374,
+    "fin": 1451,
+    "prix": 1363,
+    "reservation": 2442,
+    "adresse": 3696
   },
-  "minutes": 8.5,
+  "minutes": 9.1,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 9,
     "Manuel": 0,
-    "Pages web (IA)": 160,
-    "Agendas WordPress": 113,
+    "Pages web (IA)": 134,
+    "Agendas WordPress": 122,
     "Dépôt": 0,
-    "Propositions de l'app": 2,
+    "Propositions de l'app": 4,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 23,
+    "Ticketmaster": 27,
     "Doublons": 1,
-    "Pages des billetteries": 107,
-    "Lieux": 98,
-    "Photos des événements": 2,
+    "Pages des billetteries": 111,
+    "Lieux": 131,
+    "Photos des événements": 3,
     "Photos des hôtels": 0
   }
 }
