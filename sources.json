@@ -159,7 +159,11 @@
     {
       "name": "Ancienne Belgique (Bruxelles)",
       "venue_halls": "^AB\\b",
-      "url": "https://www.abconcerts.be/fr/agenda",
+      "url": "https://www.abconcerts.be/fr/agenda?just_announced=on",
+      "regular": "ab",
+      "detail_pages_per_run": 50,
+      "_note": "Vue « Vient d'arriver » : en ordre chronologique, le site mélange les concerts du même jour d'une page à l'autre et des fiches sautent.",
+      "venue_addresses": {"GC Ten Noey": "Gemeentestraat 25, Sint-Joost-ten-Node", "FRONTALstudio": "Anspachlaan 77"},
       "city": "Bruxelles",
       "venue": "Ancienne Belgique",
       "category_hint": "concert",
@@ -168,7 +172,12 @@
     {
       "name": "Botanique (Bruxelles)",
       "venue_halls": "^(Museum|Rotonde|Witloof|Orangerie|Grand Salon|Chapiteau|Botanique)",
-      "url": "https://botanique.be/fr/agenda",
+      "url": "https://botanique.be/fr/calendar",
+      "also": ["https://botanique.be/fr/just-confirmed", "https://botanique.be/fr/home", "https://botanique.be/fr/expositions"],
+      "regular": "botanique",
+      "detail_pages_per_run": 10,
+      "lieux_ecartes": ["MACS"],
+      "_note": "Son robots.txt interdit les pages ?page= (bouton Load More) et demande 10 s entre deux visites : ne lire que ces pages d'aperçu.",
       "city": "Bruxelles",
       "venue": "Botanique",
       "category_hint": "concert",
@@ -176,7 +185,10 @@
     },
     {
       "name": "Trix (Anvers)",
-      "url": "https://www.trixonline.be",
+      "url": "https://www.trixonline.be/nl/programma",
+      "regular": "trix",
+      "detail_pages_per_run": 30,
+      "venue_halls": "^(Zaal|Club|Café|Cafe|Bar|Venster|Kelder|Trix)\\b",
       "city": "Anvers",
       "venue": "Trix",
       "category_hint": "concert",
@@ -463,6 +475,7 @@
   {"name": "Flordi", "url": "https://flordi.be", "city": "Gand", "venue": "Flordi", "category_hint": "culture", "enabled": true, "max_dates_par_titre": 2, "ignore_titles": "(?i)(taalcaf|buurtrestaurant|table de conversation|cercle de lecture|infosessie|info-?avond|s[\u00e9e]ance d.information|fit-uurtje|crossgym|zwerfvuil|food ?truck|collecte|conseil|r[ée]union|m[ée]ditation|zumba|bloemschikken|zitting|raad\\b|enqu[êe]te|^(scolaire|s[ée]ance scolaire|stage|fermeture|ouverture|inscriptions?|option\\b|geen )|\\bstage\\b|don de sang|collecte de sang|permanence|heure du livre|yoga|atelier .*(hebdo|adultes))"},
   {"name": "L'Emporium", "url": "https://lemporium.be", "city": "Lobbes", "venue": "L'Emporium", "category_hint": "geek", "enabled": true, "max_dates_par_titre": 2, "ignore_titles": "(?i)(taalcaf|buurtrestaurant|table de conversation|cercle de lecture|infosessie|info-?avond|s[\u00e9e]ance d.information|fit-uurtje|crossgym|zwerfvuil|food ?truck|collecte|conseil|r[ée]union|m[ée]ditation|zumba|bloemschikken|zitting|raad\\b|enqu[êe]te|^(scolaire|s[ée]ance scolaire|stage|fermeture|ouverture|inscriptions?|option\\b|geen )|\\bstage\\b|don de sang|collecte de sang|permanence|heure du livre|yoga|atelier .*(hebdo|adultes))"}
  ],
+  "_aide_regular": "\"regular\" : page bien rangée, lue directement par build_events.py (blocs et détails), sans IA et sans frais. \"detail_pages_per_run\" : pages d'événement lues au plus par passage (heure, prix, résumé, photo, gardés 14 jours).",
   "_aide_agendas_wordpress": "Sites WordPress avec l'extension « The Events Calendar » (une adresse /wp-json/tribe/events/v1/events répond) : lus directement, sans IA et gratuitement.",
   "_aide_agendas_ia": "« agenda_ia » (14/12/2026) : agenda d'UNE salle lu par l'IA au plus une fois par jour (agenda n° i au passage i % 4), après les autres pages ; les autres passages reprennent la dernière lecture (4 jours au plus). Confiné : salle, ville et position de la config (« alias » = autres noms de la même salle ; une date dans une autre salle est jetée), liens du domaine du site ou d'une billetterie connue, 90 jours, 60 dates au plus, jamais de mise en avant. Plafond : AGENDAS_IA_PLAFOND_BE appels par jour (build_events.py). robots.txt et page relus le 14/12 (soirees-14-12/agendas-ia.md)."
 }
