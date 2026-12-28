@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-28T16:37:21",
+  "genere": "2026-12-28T16:52:28",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -51,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 42376,
+      "page_caracteres": 42368,
       "ia_a_trouve": 124,
       "gardes": 124,
       "ecartes": 0,
@@ -64,8 +64,6 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -94,7 +92,7 @@
     {
       "source": "Ville de Huy",
       "ok": true,
-      "page_caracteres": 5315,
+      "page_caracteres": 6021,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
@@ -186,7 +184,7 @@
       "annulees_ou_reportees": 5,
       "gardees_en_memoire": 0,
       "pages_evenement_lues": 50,
-      "sans_heure_pour_l_instant": 166,
+      "sans_heure_pour_l_instant": 116,
       "extrait_reponse_ia": ""
     },
     {
@@ -201,7 +199,7 @@
       "annulees_ou_reportees": 1,
       "gardees_en_memoire": 0,
       "pages_evenement_lues": 10,
-      "sans_heure_pour_l_instant": 47,
+      "sans_heure_pour_l_instant": 37,
       "extrait_reponse_ia": ""
     },
     {
@@ -216,7 +214,7 @@
       "annulees_ou_reportees": 1,
       "gardees_en_memoire": 0,
       "pages_evenement_lues": 30,
-      "sans_heure_pour_l_instant": 79,
+      "sans_heure_pour_l_instant": 52,
       "extrait_reponse_ia": ""
     },
     {
@@ -250,11 +248,7 @@
       "source": "Trefpunt (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 39785,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-28",
       "ia_a_trouve": 33,
       "gardes": 14,
       "ecartes": 19
@@ -290,9 +284,13 @@
       "source": "Amai Comedy Club (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-27",
-      "ia_a_trouve": 6,
-      "gardes": 6,
+      "lu_aujourd_hui": true,
+      "page_caracteres": 7067,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 5,
+      "gardes": 5,
       "ecartes": 0
     },
     {
@@ -326,15 +324,17 @@
       "source": "Chez Guillaume (Namur)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-27",
+      "lu_aujourd_hui": true,
+      "page_inchangee": true,
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0
     },
     {
       "source": "VK Vaartkapoen (Molenbeek)",
-      "ok": true,
+      "ok": false,
       "agenda_ia": true,
+      "erreur": "curl 28 pour https://www.vaartkapoen.be/en/VKconcerts",
       "reprise_de_la_lecture_du": "2026-12-27",
       "ia_a_trouve": 20,
       "gardes": 14,
@@ -345,8 +345,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 4,
-      "secondes": 56,
+      "appels_ia_du_jour": 5,
+      "secondes": 24,
       "sans_cle": false
     },
     {
@@ -576,8 +576,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 15,
-      "gardes": 14,
+      "recus": 0,
+      "gardes": 0,
       "mal_formes": 0
     },
     {
@@ -836,20 +836,20 @@
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
       "references": 11127,
-      "fichiers_ecrits": 4,
+      "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 3226,
-      "total": 4213,
-      "copiees_dans_posters": 278,
-      "grandes_versions": 149,
+      "avec_photo": 3251,
+      "total": 4216,
+      "copiees_dans_posters": 35,
+      "grandes_versions": 135,
       "photos_du_lieu": 76,
       "copies_effacees": 0,
-      "pages_relues": 150,
-      "secondes": 137
+      "pages_relues": 32,
+      "secondes": 44
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -860,19 +860,19 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1317,
+      "proposables": 1325,
       "proposables_avec_photo": 0,
       "photos_mises": 0,
-      "fichier_reecrit": true,
+      "fichier_reecrit": false,
       "octets": 727336
     }
   ],
-  "avec_image": 3226,
-  "total": 4213,
+  "avec_image": 3251,
+  "total": 4216,
   "photos": {
-    "sans_photo": 987,
+    "sans_photo": 965,
     "raisons": {
-      "aucune image": 856,
+      "aucune image": 847,
       "image trop lourde": 5,
       "adresse cassée (202)": 50,
       "trop petite (100×100)": 4,
@@ -899,7 +899,6 @@
       "trop petite (421×421)": 1,
       "trop petite (455×230)": 1,
       "trop petite (494×494)": 1,
-      "trop petite (414×310)": 13,
       "adresse cassée (400)": 1,
       "trop petite (400×399)": 1,
       "trop petite (448×448)": 1
@@ -2508,28 +2507,28 @@
     ]
   },
   "fiches": {
-    "total": 4213,
-    "photo": 3226,
-    "debut": 3508,
-    "fin": 1454,
-    "prix": 1480,
-    "reservation": 2755,
-    "adresse": 4079
+    "total": 4216,
+    "photo": 3251,
+    "debut": 3601,
+    "fin": 1445,
+    "prix": 1563,
+    "reservation": 2740,
+    "adresse": 4080
   },
-  "minutes": 15.0,
+  "minutes": 14.1,
   "durees": {
-    "Spa-Francorchamps": 7,
+    "Spa-Francorchamps": 9,
     "Manuel": 0,
-    "Pages web (IA)": 390,
-    "Agendas WordPress": 105,
+    "Pages web (IA)": 352,
+    "Agendas WordPress": 128,
     "Dépôt": 0,
-    "Propositions de l'app": 2,
+    "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
+    "Ticketmaster": 26,
     "Doublons": 1,
-    "Pages des billetteries": 112,
-    "Lieux": 118,
-    "Photos des événements": 137,
+    "Pages des billetteries": 137,
+    "Lieux": 145,
+    "Photos des événements": 44,
     "Photos des hôtels": 0
   }
 }
