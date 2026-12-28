@@ -2333,6 +2333,19 @@ def propre(e):
 
 
 # ============================================================ assemblage
+def alleger(url):
+    """28/12/2026 : images françaises trop lourdes (jusqu'à plusieurs Mo). L'hébergeur d'origine sait envoyer plus petit :
+    on lui demande cette taille (rien n'est copié chez nous). Il n'agrandit jamais une petite image."""
+    if not isinstance(url, str):
+        return url
+    hote = urlsplit(url).netloc.lower()
+    if hote.endswith(".media.tourinsoft.eu") and "?" not in url:
+        return url + "?width=1200"
+    if hote == "img.openagenda.com" and ".full.image." in url:
+        return url.replace(".full.image.", ".base.image.")
+    return url
+
+
 def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=None, lieux_voisins=()):
     """Doublons, photos du lieu, contrôle et écriture du fichier d'une ville ou d'un département ; la liste écrite, ou None.
     encore_ici(e) : pour un département, faux pour un événement du fichier d'avant qui est maintenant près d'une ville ouverte."""
@@ -2366,6 +2379,9 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
     rang = lambda x: 7 if de_ia(x) else next((k for k, src in enumerate(("Ticketmaster", "Que faire à Paris", "DATAtourisme",
                                                                           "Pays de la Loire", "OpenAgenda", "Facebook"))
                                               if str(x.get("source", "")).startswith(src)), 6)
+    for e in evs:
+        if e.get("image"):
+            e["image"] = alleger(e["image"])
     for e in sorted(evs, key=lambda x: (x["start"][:10], rang(x), x["start"], x["id"])):
         k = (re.sub(r"\W+", "", plat(e["title"])), e["start"][:10])
         if de_ia(e):

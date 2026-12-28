@@ -134,5 +134,13 @@ verif("sonde : plafond du jour (429) → on ne change rien", sonde(["429", "429"
       and sonde(["429", "429", "429"], False)[0] is False)
 verif("sonde : réseau coupé → on ne change rien", sonde(["000", "000", "000"], False)[0] is False)
 
+# images françaises allégées chez leur hébergeur (28/12)
+import robot_fr as R              # noqa: E402
+u = "https://cdt31.media.tourinsoft.eu/upload/a.jpg"
+verif("tourinsoft : taille demandée, une seule fois", R.alleger(u) == u + "?width=1200" and R.alleger(R.alleger(u)) == u + "?width=1200")
+verif("openagenda : version moyenne", R.alleger("https://img.openagenda.com/main/x.full.image.jpg").endswith("/x.base.image.jpg"))
+verif("autres adresses inchangées", R.alleger("https://ex.fr/media.tourinsoft.eu/a.jpg") == "https://ex.fr/media.tourinsoft.eu/a.jpg"
+      and R.alleger(None) is None)
+
 print(f"\n{ok}/{ok + ko} OK")
 sys.exit(1 if ko else 0)
