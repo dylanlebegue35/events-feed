@@ -13,6 +13,7 @@ RACINE = pathlib.Path(__file__).resolve().parents[1]
 BESOINS = {"cocktail", "biere", "vin", "danser", "potes", "date", "jouer", "manger", "calme", "petit-budget",
            "local", "brunch", "italien", "asiatique", "burger", "vegetarien", "pluie", "sport", "culture", "famille", "groupe"}
 CATEGORIES = {"bar", "restaurant", "activite"}
+RAYON_BE = {"Bruxelles": 7, "Anvers": 7, "Charleroi": 7, "Louvain": 5}   # km, 6 sinon
 SEUIL = 15                       # une catégorie avec 15 lieux ou plus dans la ville reçoit un top 5
 
 ok = ko = 0
@@ -36,10 +37,16 @@ noms = [v["nom"] for v in d["villes"]]
 verif("aucune ville en double", len(noms) == len(set(noms)))
 for v in d["villes"]:
     ville, conseils = v["nom"], v["conseils"]
-    places = json.loads((RACINE / "fr" / "villes" / slug(ville) / "places.json").read_text(encoding="utf-8"))
-    liste = places["places"] if isinstance(places, dict) else places
+    if v.get("pays") == "BE":
+        # la Belgique n'a qu'un fichier de lieux : la ville, ce sont les lieux autour de son centre
+        liste = [x for x in json.loads((RACINE / "places.json").read_text(encoding="utf-8"))["places"]
+                 if (((x["lat"] - v["lat"]) * 111) ** 2 + ((x["lon"] - v["lon"]) * 70) ** 2) ** 0.5 <= RAYON_BE.get(ville, 6)]
+        verif(f"{ville} : position en Belgique", 49.4 <= v["lat"] <= 51.6 and 2.5 <= v["lon"] <= 6.5)
+    else:
+        places = json.loads((RACINE / "fr" / "villes" / slug(ville) / "places.json").read_text(encoding="utf-8"))
+        liste = places["places"] if isinstance(places, dict) else places
+        verif(f"{ville} : position et pays", v.get("pays") == "FR" and 41 <= v["lat"] <= 51.2 and -5.5 <= v["lon"] <= 9.7)
     lieux = {x["id"]: x for x in liste}
-    verif(f"{ville} : position et pays", v.get("pays") == "FR" and 41 <= v["lat"] <= 51.2 and -5.5 <= v["lon"] <= 9.7)
     ids = [c["lieu"] for c in conseils]
     verif(f"{ville} : aucun lieu en double", len(ids) == len(set(ids)))
     categorie = lambda x: x["kind"] if x.get("kind") in ("bar", "restaurant") else "activite"
@@ -73,6 +80,7 @@ for v in d["villes"]:
         verif(f"{n} : besoins connus, sans doublon", bool(b) and set(b) <= BESOINS and len(b) == len(set(b)))
         phrase = (c.get("phrase") or {}).get("fr") or ""
         verif(f"{n} : phrase de 90 signes au plus ({len(phrase)})", 10 <= len(phrase) <= 90)
+        verif(f"{n} : autres langues, 90 signes au plus", all(10 <= len(t) <= 90 for t in c["phrase"].values()))
         verif(f"{n} : pas de « meilleur »", "meilleur" not in phrase.lower())
         s = c.get("sources") or []
         verif(f"{n} : source https, ni Facebook ni Instagram", bool(s) and all(

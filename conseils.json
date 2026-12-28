@@ -3,6 +3,647 @@
  "maj": "2026-12-28",
  "villes": [
   {
+   "nom": "Bruxelles",
+   "pays": "BE",
+   "lat": 50.8467,
+   "lon": 4.3525,
+   "conseils": [
+    {
+     "lieu": "vivyo-life-is-beautiful-bruxelles",
+     "nom": "Life Is Beautiful",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "potes"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour un cocktail qui sort des classiques : carte qui change souvent et terrasse."
+     },
+     "sources": [
+      "https://www.brusselstimes.com/2045493/a-tipple-for-every-taste-our-pick-of-brussels-best-bars",
+      "https://www.visit.brussels/en/visitors/where-to-eat/cocktail-bars/bars-a-cocktails"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJoWq78VzEw0cRe9EokngoB_w",
+     "nom": "Moeder Lambic Original",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "potes"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour goûter des bières de petites brasseries, au fût, en terrasse sous les arbres."
+     },
+     "sources": [
+      "https://lefooding.com/caves/moeder-lambic-original",
+      "https://www.visit.brussels/fr/visitors/where-to-eat/bieres-a-bruxelles-bars-et-restaurants-incontournables"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-l-archiduc-bruxelles",
+     "nom": "L'Archiduc",
+     "categorie": "bar",
+     "besoins": [
+      "culture",
+      "cocktail",
+      "date"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour du jazz live le week-end à 17 h, dans un bar Art déco ouvert depuis 1937."
+     },
+     "sources": [
+      "https://archiduc.com/",
+      "https://www.visit.brussels/fr/visiteurs/boire-et-manger/les-lieux-cosy-pour-une-pause-reconfortante/bars-et-estaminets"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJ61RgMmbEw0cRP52imn8eqrw",
+     "nom": "Brasserie Verschueren",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "local"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour un verre en terrasse sur le Parvis, dans un café qui existe depuis 1880."
+     },
+     "sources": [
+      "https://www.visit.brussels/fr/visiteurs/que-faire/saint-gilles-ses-belles-places-et-ses-terrasses",
+      "https://www.brusselstimes.com/2034453/fears-of-gentrification-in-saint-gilles-as-iconic-bars-ordered-to-close-early"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-a-la-mort-subite-bruxelles",
+     "nom": "À la Mort Subite",
+     "categorie": "bar",
+     "besoins": [
+      "local",
+      "biere"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour une gueuze et une tartine au fromage blanc dans un vieux café bruxellois."
+     },
+     "sources": [
+      "https://alamortsubite.com/fr",
+      "https://www.visit.brussels/fr/visitors/where-to-eat/bieres-a-bruxelles-bars-et-restaurants-incontournables"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJux3kfLnEw0cRkhNv6Stv0ww",
+     "nom": "Titulus Caviste et Bar à vin",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "manger"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour du vin nature avec de petits plats : la carte change toutes les deux semaines."
+     },
+     "sources": [
+      "https://www.visit.brussels/en/visitors/where-to-eat/brussels-wine-bars",
+      "https://www.titulus.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJ0_-KHZPEw0cRdtifISFDI8o",
+     "nom": "Le Pantin",
+     "categorie": "bar",
+     "besoins": [
+      "jouer",
+      "petit-budget",
+      "potes"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour une partie d'échecs à Flagey : jeux, livres et bières artisanales, côté étudiant."
+     },
+     "sources": [
+      "https://www.brusselstimes.com/2350713/five-bars-cafes-brussels-with-unique-concepts-behind-them"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-vertigo-bruxelles",
+     "nom": "Vertigo",
+     "categorie": "bar",
+     "besoins": [
+      "date",
+      "cocktail"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour un premier date : cocktails dans une auberge du 16e siècle et photomaton caché."
+     },
+     "sources": [
+      "https://www.brusselstimes.com/2045493/a-tipple-for-every-taste-our-pick-of-brussels-best-bars",
+      "https://vertigobrussels.com/en"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJcXobpo_Ew0cR-MC1pWUc434",
+     "nom": "L'Athénée",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "biere",
+      "petit-budget"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour une bière belge sans chichis, sur une petite place derrière Saint-Boniface."
+     },
+     "sources": [
+      "https://www.brusselstimes.com/2045493/a-tipple-for-every-taste-our-pick-of-brussels-best-bars"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-la-porte-noire-bruxelles",
+     "nom": "La Porte Noire",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "potes"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour une bière dans une cave voûtée : 120 belges artisanales, jusqu'à 3 h le week-end."
+     },
+     "sources": [
+      "https://www.visit.brussels/fr/visitors/where-to-eat/bieres-a-bruxelles-bars-et-restaurants-incontournables",
+      "https://www.laportenoire.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-plumette-bruxelles",
+     "nom": "Plumette",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 11,
+     "phrase": {
+      "fr": "Pour un cocktail intime dans les Marolles : bar caché, ambiance années folles."
+     },
+     "sources": [
+      "https://www.plumette-bar.com/",
+      "https://www.visit.brussels/en/visitors/where-to-eat/cocktail-bars/bars-a-cocktails"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJXUQkR27Fw0cRF1uSVUDsf-k",
+     "nom": "Planchette - Wine Bar Etterbeek",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "potes"
+     ],
+     "rang": 12,
+     "phrase": {
+      "fr": "Pour un apéro à Etterbeek : vins, tapas à partager et grande terrasse aux beaux jours."
+     },
+     "sources": [
+      "https://www.visit.brussels/en/visitors/where-to-eat/brussels-wine-bars",
+      "https://www.planchette.be/en"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJxRaQgM3bw0cRkayn-P7iilY",
+     "nom": "Chez Cubitus Woluwe 🎲 - bar à jeux et magasin",
+     "categorie": "bar",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 13,
+     "phrase": {
+      "fr": "Pour jouer sans limite de temps : plus de 500 jeux, 5 € par personne, règles expliquées."
+     },
+     "sources": [
+      "https://chezcubitus.be/woluwe"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJhcWVK0PDw0cRo7xs_YiTZcw",
+     "nom": "Copain",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "vin",
+      "biere"
+     ],
+     "rang": 14,
+     "phrase": {
+      "fr": "Pour un verre de quartier à Schaerbeek : bières, vins nature et jeux de société."
+     },
+     "sources": [
+      "https://www.brusselstimes.com/2045493/a-tipple-for-every-taste-our-pick-of-brussels-best-bars",
+      "https://copain.brussels/fr"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-the-modern-alchemist-bruxelles",
+     "nom": "The Modern Alchemist",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail"
+     ],
+     "rang": 15,
+     "phrase": {
+      "fr": "Pour les fans de rhum : plus de 200 bouteilles et des cocktails de saison."
+     },
+     "sources": [
+      "https://www.themodernalchemist.bar",
+      "https://www.visit.brussels/en/visitors/where-to-eat/cocktail-bars/bars-a-cocktails"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2824297378",
+     "nom": "Nüetnigenough",
+     "categorie": "restaurant",
+     "besoins": [
+      "local",
+      "biere"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour des carbonnades ou un stoemp avec une bonne bière. Sans réservation : viens tôt."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/nuetnigenough",
+      "https://www.visit.brussels/fr/visitors/where-to-eat/bieres-a-bruxelles-bars-et-restaurants-incontournables"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-6228231687",
+     "nom": "La Piola",
+     "categorie": "restaurant",
+     "besoins": [
+      "italien",
+      "potes"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour une pizza napolitaine à Saint-Josse, avec la croûte fourrée à la ricotta."
+     },
+     "sources": [
+      "https://www.dhnet.be/regions/bruxelles/2026/07/26/7-pizzerias-bruxelloises-illustrees-par-le-prestigieux-classement-europeen-50-top-pizza-europa-2026-voici-ce-que-les-critiques-en-ont-pense-6QZRS5Y7HNCMFIAIGYREFZKH2U/",
+      "https://lefooding.com/nos-meilleures-adresses/les-meilleures-pizzas-de-bruxelles",
+      "https://www.lapiolapizza.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5951134953",
+     "nom": "Old Boy",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "potes"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour des grillades d'Asie du Sud-Est bien relevées, dans une ambiance street food."
+     },
+     "sources": [
+      "https://guide.michelin.com/be/fr/bruxelles-capitale/ixelles/restaurant/old-boy",
+      "https://paperjam.lu/article/on-a-teste-old-boy-elu-meilleu"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4418285721",
+     "nom": "Bouillon Bruxelles",
+     "categorie": "restaurant",
+     "besoins": [
+      "petit-budget",
+      "local"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour manger belge à prix doux : croquettes, boulettes et moules, près de la Grand-Place."
+     },
+     "sources": [
+      "https://www.visit.brussels/fr/visiteurs/boire-et-manger/Les-meilleurs-restaurants-belges-Bruxelles",
+      "https://www.elle.be/fr/427910-bruxelles-nos-meilleures-adresses-de-cuisine-belge.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4413284007",
+     "nom": "Kitsune Burgers",
+     "categorie": "restaurant",
+     "besoins": [
+      "vegetarien",
+      "burger"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour un burger 100 % vegan aux accents asiatiques, en plein centre-ville."
+     },
+     "sources": [
+      "https://lefooding.com/nos-meilleures-adresses/les-meilleurs-burgers-de-bruxelles",
+      "https://www.visit.brussels/en/visitors/where-to-eat/where-to-eat-vegetarian-or-vegan-food-in-brussels",
+      "https://www.kitsuneburgers.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-8450305006",
+     "nom": "Les Brigittines",
+     "categorie": "restaurant",
+     "besoins": [
+      "date",
+      "local"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour un dîner à deux dans un décor Art nouveau : vol-au-vent et vraie cuisine bruxelloise."
+     },
+     "sources": [
+      "https://www.visit.brussels/fr/visiteurs/boire-et-manger/Les-meilleurs-restaurants-belges-Bruxelles",
+      "https://guide.michelin.com/be/fr/bruxelles-capitale/bruxelles/restaurant/les-brigittines-aux-marches-de-la-chapelle"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4069920584",
+     "nom": "Habesha",
+     "categorie": "restaurant",
+     "besoins": [
+      "groupe",
+      "manger"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour partager un plateau éthiopien à plusieurs : viande, poisson ou végétarien."
+     },
+     "sources": [
+      "https://www.brusselstimes.com/1925712/the-brussels-times-favourite-restaurants",
+      "https://habesha-restaurant.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-13773698502",
+     "nom": "Bikette",
+     "categorie": "restaurant",
+     "besoins": [
+      "burger",
+      "potes"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour un cheeseburger au pain maison, dès 11 € : bœuf, poulet frit ou veggie."
+     },
+     "sources": [
+      "https://www.bikette.be/",
+      "https://www.parismatch.be/lifestyle/food/2026/01/21/apres-une-longue-fermeture-a-cause-dun-incendie-cette-celebre-enseigne-bruxelloise-a-rouvert-ses-portes-XDFKZJYLBNE75EQT3CCVJI6FQE/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-12751773646",
+     "nom": "TerTer",
+     "categorie": "restaurant",
+     "besoins": [
+      "brunch",
+      "vegetarien"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour un brunch du week-end vegan et sans gluten, avec du tofu fait maison."
+     },
+     "sources": [
+      "https://terter.be/fr",
+      "https://www.visit.brussels/en/visitors/where-to-eat/where-to-eat-vegetarian-or-vegan-food-in-brussels"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5301940180",
+     "nom": "Alley Mian",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "petit-budget"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour un grand bol de nouilles fraîches, tirées sur place, dès 9,90 €."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/alley-mian",
+      "https://guide.michelin.com/be/fr/article/dining-out/7-nouveaux-restaurants-bib-gourmand-dans-le-guide-michelin-belgique-et-luxembourg-2026"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q943581",
+     "nom": "Musée Magritte",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "pluie",
+      "date"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour plonger dans le surréalisme : peintures, dessins et affiches sur trois étages."
+     },
+     "sources": [
+      "https://musee-magritte-museum.be/fr",
+      "https://all.accor.com/a/fr/limitless/thematics/art-culture/musees-bruxelles.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-8936044474",
+     "nom": "Arkose Canal",
+     "categorie": "activite",
+     "besoins": [
+      "sport",
+      "potes",
+      "pluie"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour grimper sans corde le long du canal : 200 blocs, débutants bienvenus, bar et resto."
+     },
+     "sources": [
+      "https://arkose.com/canal",
+      "https://www.visit.brussels/en/visitors/what-to-do/rock-climbing-gyms-brussels"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-12140099647",
+     "nom": "Fuse",
+     "categorie": "activite",
+     "besoins": [
+      "danser",
+      "potes"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour danser jusque tard rue Blaes : un club culte depuis 1994, piste sans téléphone."
+     },
+     "sources": [
+      "https://www.brusselstimes.com/1992742/brussels-night-club-fuse-bans-phones-on-the-dancefloor",
+      "https://www.fuse.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-11289343437",
+     "nom": "Brussels Pinball Museum",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "potes",
+      "pluie"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour jouer aux flippers des années 80 et 90, sur trois étages, avec un bar."
+     },
+     "sources": [
+      "https://www.brusselspinballmuseum.com/",
+      "https://www.visit.brussels/en/visitors/what-to-do/pop-and-geek-culture-in-brussels"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q2345368",
+     "nom": "Brasserie Cantillon",
+     "categorie": "activite",
+     "besoins": [
+      "biere",
+      "culture"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour voir où naît le lambic : visite libre en semaine, avec trois bières à goûter."
+     },
+     "sources": [
+      "https://www.cantillon.be/visites",
+      "https://lefooding.com/caves/cantillon"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q46012",
+     "nom": "maison de l'Histoire européenne",
+     "categorie": "activite",
+     "besoins": [
+      "petit-budget",
+      "pluie",
+      "culture"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour une visite gratuite un jour de pluie : toute l'histoire de l'Europe, 7 jours sur 7."
+     },
+     "sources": [
+      "https://historia.europa.eu/fr/visite"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-10092351847",
+     "nom": "KaraFun",
+     "categorie": "activite",
+     "besoins": [
+      "groupe",
+      "potes"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour chanter en bande : 12 salles de karaoké privées, de 3 à 30 personnes."
+     },
+     "sources": [
+      "https://www.karafunbar.com/bruxelles/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-comic-sans-brussels-bruxelles",
+     "nom": "Comic Sans Brussels",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour un verre qui tourne au défi : flippers, fléchettes, kicker et billard."
+     },
+     "sources": [
+      "https://www.comicsansbrussels.be/",
+      "https://www.visit.brussels/en/visitors/what-to-do/pop-and-geek-culture-in-brussels"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-botanique",
+     "nom": "Botanique",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "potes"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour découvrir un groupe en concert, à la Rotonde ou au Witloof Bar."
+     },
+     "sources": [
+      "https://botanique.be/fr",
+      "https://www.info-lux.com/botanique-nouveaux-concerts-2027-sampa-the-great-pigeon-emei/pays/belgique/bruxelles/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q14931504",
+     "nom": "Train World",
+     "categorie": "activite",
+     "besoins": [
+      "famille",
+      "pluie"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour voir de vieilles locomotives de près, dans la gare Art nouveau de Schaerbeek."
+     },
+     "sources": [
+      "https://trainworld.be/fr/"
+     ],
+     "verifie_le": "2026-12-28"
+    }
+   ]
+  },
+  {
    "nom": "Nancy",
    "pays": "FR",
    "lat": 48.69,
