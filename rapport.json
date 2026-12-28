@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-28T13:48:35",
+  "genere": "2026-12-28T16:37:21",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -40,7 +40,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 55636,
+      "page_caracteres": 53877,
       "ia_a_trouve": 29,
       "gardes": 29,
       "ecartes": 0,
@@ -60,10 +60,12 @@
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7172,
+      "page_caracteres": 7293,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -87,17 +89,17 @@
       "ia_a_trouve": 3,
       "gardes": 1,
       "ecartes": 2,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Ville de Huy",
       "ok": true,
-      "page_caracteres": 6021,
-      "ia_a_trouve": 7,
+      "page_caracteres": 5315,
+      "ia_a_trouve": 3,
       "gardes": 3,
-      "ecartes": 4,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -107,8 +109,6 @@
       "ia_a_trouve": 9,
       "gardes": 5,
       "ecartes": 4,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -127,8 +127,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -147,8 +145,6 @@
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -158,8 +154,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -183,28 +177,46 @@
     {
       "source": "Ancienne Belgique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6701,
-      "ia_a_trouve": 8,
-      "gardes": 8,
+      "page_caracteres": 0,
+      "ia_a_trouve": 0,
+      "gardes": 216,
       "ecartes": 0,
+      "lecture": "page, sans IA",
+      "fiches_sur_la_page": 216,
+      "annulees_ou_reportees": 5,
+      "gardees_en_memoire": 0,
+      "pages_evenement_lues": 50,
+      "sans_heure_pour_l_instant": 166,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Botanique (Bruxelles)",
       "ok": true,
-      "page_caracteres": 3985,
-      "ia_a_trouve": 3,
-      "gardes": 3,
-      "ecartes": 0,
+      "page_caracteres": 0,
+      "ia_a_trouve": 0,
+      "gardes": 55,
+      "ecartes": 1,
+      "lecture": "page, sans IA",
+      "fiches_sur_la_page": 56,
+      "annulees_ou_reportees": 1,
+      "gardees_en_memoire": 0,
+      "pages_evenement_lues": 10,
+      "sans_heure_pour_l_instant": 47,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Trix (Anvers)",
       "ok": true,
-      "page_caracteres": 10609,
-      "ia_a_trouve": 26,
-      "gardes": 26,
+      "page_caracteres": 0,
+      "ia_a_trouve": 0,
+      "gardes": 109,
       "ecartes": 0,
+      "lecture": "page, sans IA",
+      "fiches_sur_la_page": 109,
+      "annulees_ou_reportees": 1,
+      "gardees_en_memoire": 0,
+      "pages_evenement_lues": 30,
+      "sans_heure_pour_l_instant": 79,
       "extrait_reponse_ia": ""
     },
     {
@@ -238,20 +250,20 @@
       "source": "Trefpunt (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-27",
-      "ia_a_trouve": 36,
+      "lu_aujourd_hui": true,
+      "page_caracteres": 39785,
+      "morceaux": 1,
+      "reponses_coupees": 1,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 33,
       "gardes": 14,
-      "ecartes": 22
+      "ecartes": 19
     },
     {
       "source": "The Music Village (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 22829,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-28",
       "ia_a_trouve": 40,
       "gardes": 40,
       "ecartes": 0
@@ -287,8 +299,7 @@
       "source": "STUK (Louvain)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_inchangee": true,
+      "reprise_de_la_lecture_du": "2026-12-28",
       "ia_a_trouve": 12,
       "gardes": 11,
       "ecartes": 1
@@ -334,8 +345,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 3,
-      "secondes": 54,
+      "appels_ia_du_jour": 4,
+      "secondes": 56,
       "sans_cle": false
     },
     {
@@ -565,8 +576,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 0,
-      "gardes": 0,
+      "recus": 15,
+      "gardes": 14,
       "mal_formes": 0
     },
     {
@@ -689,24 +700,24 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 55
+      "fusionnes": 61
     },
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 273,
+      "fiches": 272,
       "annules": 1,
-      "heures": 269,
-      "fins": 128,
-      "billets": 145,
+      "heures": 268,
+      "fins": 127,
+      "billets": 144,
       "adresses": 96,
-      "positions": 140,
+      "positions": 139,
       "prix": 35
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 4,
+      "pages_lues": 3,
       "pages_lues_par_ia": 25
     },
     {
@@ -718,6 +729,16 @@
       "source": "Images choisies à la main",
       "ok": true,
       "appliquees": 27
+    },
+    {
+      "source": "Google : photos servies dans l'app ?",
+      "ok": true,
+      "servies": false,
+      "codes": [
+        "502",
+        "502",
+        "502"
+      ]
     },
     {
       "source": "Google : photos des lieux (gratuit)",
@@ -741,21 +762,21 @@
       "notes_publiees": 9743,
       "retires": 671,
       "exemples_retires": [
-        "Wok Dynasty (Louvain) : 3.9",
-        "Bavet (Louvain) : 3.8",
-        "Casa Mia (Louvain) : 3.8",
-        "Sushi Hungry Eye (Louvain) : 3.8",
-        "La Lumaca (Louvain) : 3.2",
-        "Las Lanzas (Louvain) : 3.9",
-        "Tian Tan (Louvain) : 3.7",
-        "Grand Café Industrie (Louvain) : 3.9",
-        "Tom Pouce (Bruges) : 3.5",
-        "Duc De Bourgogne (Bruges) : 3.9",
-        "Pizza Hut (Bruges) : 3.4",
-        "'t Fonteintje (Bruges) : 3.9",
-        "Quick Pizza (Bruges) : 3.7",
-        "Kasteel 't Minnewater (Bruges) : 3.7",
-        "Studio Hall (Bruges) : 3.9"
+        "Skievelat (Bruxelles) : 3.9",
+        "La Terrasse (Bruxelles) : 3.9",
+        "Balmoral (Bruxelles) : 3.9",
+        "Le Taj (Bruxelles) : 3.9",
+        "Kabuki (Bruxelles) : 3.9",
+        "Drug Opera (Bruxelles) : 3.8",
+        "Anata (Bruxelles) : 3.7",
+        "Paradis du Liban (Bruxelles) : 3.9",
+        "Le Cercle des Voyageurs (Bruxelles) : 3.8",
+        "La Molisana (Bruxelles) : 3.6",
+        "Les 7 Saveurs (Bruxelles) : 3.7",
+        "Chez Malou (Bruxelles) : 3.3",
+        "Afro Luna (Bruxelles) : 3.8",
+        "Mamma Roma (Bruxelles) : 3.9",
+        "Carpe Diem (Bruxelles) : 3.9"
       ],
       "a_lire": 1425
     },
@@ -781,7 +802,7 @@
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 1,
+      "sites_lus": 0,
       "cartes": 2709,
       "reservations": 267
     },
@@ -795,8 +816,8 @@
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14646,
-      "nouvelles": 1,
+      "gardees": 14647,
+      "nouvelles": 0,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
@@ -814,21 +835,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 11191,
-      "fichiers_ecrits": 0,
+      "references": 11127,
+      "fichiers_ecrits": 4,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2855,
-      "total": 3734,
-      "copiees_dans_posters": 5,
-      "grandes_versions": 93,
-      "photos_du_lieu": 126,
+      "avec_photo": 3226,
+      "total": 4213,
+      "copiees_dans_posters": 278,
+      "grandes_versions": 149,
+      "photos_du_lieu": 76,
       "copies_effacees": 0,
-      "pages_relues": 5,
-      "secondes": 13
+      "pages_relues": 150,
+      "secondes": 137
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -839,27 +860,32 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1304,
-      "proposables_avec_photo": 955,
-      "photos_mises": 2257,
-      "fichier_reecrit": false,
-      "octets": 2042691
+      "proposables": 1317,
+      "proposables_avec_photo": 0,
+      "photos_mises": 0,
+      "fichier_reecrit": true,
+      "octets": 727336
     }
   ],
-  "avec_image": 2855,
-  "total": 3734,
+  "avec_image": 3226,
+  "total": 4213,
   "photos": {
-    "sans_photo": 879,
+    "sans_photo": 987,
     "raisons": {
-      "aucune image": 778,
+      "aucune image": 856,
       "image trop lourde": 5,
       "adresse cassée (202)": 50,
+      "trop petite (100×100)": 4,
       "trop petite (300×147)": 7,
+      "trop petite (226×320)": 1,
       "adresse Facebook qui expire": 7,
       "trop petite (358×200)": 5,
+      "trop petite (200×200)": 1,
       "trop petite (447×447)": 1,
       "trop petite (334×334)": 1,
+      "jamais vérifiable": 1,
       "trop petite (320×213)": 2,
+      "trop petite (256×256)": 10,
       "trop petite (200×250)": 1,
       "trop petite (275×147)": 5,
       "trop petite (318×269)": 2,
@@ -873,6 +899,7 @@
       "trop petite (421×421)": 1,
       "trop petite (455×230)": 1,
       "trop petite (494×494)": 1,
+      "trop petite (414×310)": 13,
       "adresse cassée (400)": 1,
       "trop petite (400×399)": 1,
       "trop petite (448×448)": 1
@@ -1039,6 +1066,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-1861794205070362",
+        "titre": "Blood Bowl - Initiation",
+        "lieu": "38,rue de l'industrie, 4540 Amay, Belgium",
+        "ville": "Amay",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "rdv-jam-blues-du-lundi-au-bizon-2026-12-28",
         "titre": "Jam blues du lundi au Bizon",
         "lieu": "Café Bizon",
@@ -1191,14 +1226,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "rdv-concerts-gratuits-du-mercredi-2026-12-30",
-        "titre": "Concerts gratuits du mercredi",
-        "lieu": "Café Cabron",
-        "ville": "Anvers",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-2267876847117328",
         "titre": "Nouvel An",
         "lieu": "Rue Riverre 17b, Floreffe, Belgique",
@@ -1252,6 +1279,14 @@
         "lieu": "PC Feria",
         "ville": "Juprelle",
         "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1377325910978696",
+        "titre": "Réveillon chez Laurette : souper puis soirée dansante DJ",
+        "lieu": "Chez Laurette",
+        "ville": "Namur",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -1309,6 +1344,14 @@
         "ville": "Ittre",
         "source": "manuel",
         "raison": "adresse cassée (202)"
+      },
+      {
+        "id": "fbx-4695492190720633",
+        "titre": "Soirée du Nouvel An au Pixels",
+        "lieu": "Pixels Café",
+        "ville": "Liège",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
       },
       {
         "id": "fbx-1511105487745618",
@@ -1427,6 +1470,14 @@
         "titre": "La Framboise Frivole",
         "lieu": "Place Raymond Lemaire, 1, 1348 Louvain-la-Neuve, Belgium",
         "ville": "Louvain-la-Neuve",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1893093281836698",
+        "titre": "Ouwejaarsfuif avec Mooshy au Café de Kazerne",
+        "lieu": "Café de Kazerne",
+        "ville": "Turnhout",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1575,6 +1626,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-2322822754926018",
+        "titre": "Nouvel An, Black & Gold Edition",
+        "lieu": "4 chaussée de Tirlemont , 1370 Jodoigne, Belgium",
+        "ville": "Jodoigne",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-1348969547201899",
         "titre": "Soirée du Nouvel An à Ma Campagne (entrée libre, DJ Rike)",
         "lieu": "À Ma Campagne",
@@ -1682,6 +1741,14 @@
         "id": "fbx-2700630773735727",
         "titre": "Nieuwjaarsduik au Galgenweel : plongeon du 1er janvier",
         "lieu": "Galgenweel (départ Minigolf Beatrijs)",
+        "ville": "Anvers",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1172043925182544",
+        "titre": "Nieuwjaarsfeestje avec DJ Fredje et Voetvolk Soundsystem",
+        "lieu": "Minigolf Beatrijs",
         "ville": "Anvers",
         "source": "Facebook (extension)",
         "raison": "aucune image"
@@ -1887,10 +1954,26 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-1694900158982531",
+        "titre": "Résolution n°1 : Faire la fête ensemble",
+        "lieu": "Voie de l'Air Pur 261, 4052 Chaudfontaine, Belgique",
+        "ville": "Chaudfontaine",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-2387712375297442",
         "titre": "Ultra Tagada",
         "lieu": "2 rue de Corroy, 1325 Chaumont-Gistoux, Belgium",
         "ville": "Chaumont-Gistoux",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2370751150414984",
+        "titre": "Tournoi en duo 501 DO x Défi François Schweyen",
+        "lieu": "Rue Spintay 4, Verviers, Belgique",
+        "ville": "Verviers",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1908,6 +1991,14 @@
         "lieu": "Marché couvert d'Hannut",
         "ville": "Hannut",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-karaoke-du-samedi-au-pixels-2027-01-02",
+        "titre": "Karaoké du samedi au Pixels",
+        "lieu": "Pixels Café",
+        "ville": "Liège",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -1956,6 +2047,14 @@
         "lieu": "Barbie's House",
         "ville": "Liège",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-samedi-dansant-au-billie-jean-2027-01-02",
+        "titre": "Samedi dansant au Billie Jean",
+        "lieu": "Billie Jean",
+        "ville": "Liège",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -2091,6 +2190,14 @@
         "titre": "Neujahrskonzert EURO SYMPHONIC ORCHESTRA",
         "lieu": "Neustraße 86, 4700 Eupen, Belgium",
         "ville": "Eupen",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1792535785187322",
+        "titre": "Initiation à la littérature russe, causerie de Gaëtan Plein",
+        "lieu": "La Villa Sauvage",
+        "ville": "Verviers",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -2239,14 +2346,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-29402121529416497",
-        "titre": "\"Compostelle\" de Yann Samuell",
-        "lieu": "Centre Culturel de Seraing",
-        "ville": "Seraing",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-1669384101022431",
         "titre": "STING TRIBUTE 2.5 · DELTA NAMUR",
         "lieu": "Le Delta",
@@ -2259,14 +2358,6 @@
         "titre": "Concert blues du mercredi au Bizon",
         "lieu": "Café Bizon",
         "ville": "Bruxelles",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-concerts-gratuits-du-mercredi-2027-01-06",
-        "titre": "Concerts gratuits du mercredi",
-        "lieu": "Café Cabron",
-        "ville": "Anvers",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -2309,6 +2400,14 @@
         "ville": "Liège",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "rdv-open-mic-du-jeudi-au-fridge-2027-01-07",
+        "titre": "Open mic du jeudi au Fridge",
+        "lieu": "Fridge Comedy Club",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "trop petite (100×100)"
       },
       {
         "id": "fbx-1072756649149525",
@@ -2367,18 +2466,18 @@
         "raison": "aucune image"
       },
       {
+        "id": "rdv-comedy-love-du-jeudi-au-fridge-2027-01-07",
+        "titre": "Comedy Love du jeudi au Fridge",
+        "lieu": "Fridge Comedy Club",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "trop petite (100×100)"
+      },
+      {
         "id": "rdv-jeudredis-de-la-danse-salsa-bachata-kizomba-2027-01-07",
         "titre": "Jeudredis de la danse : salsa, bachata, kizomba",
         "lieu": "Dance4You School",
         "ville": "Liège",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-concerts-gratuits-du-jeudi-2027-01-07",
-        "titre": "Concerts gratuits du jeudi",
-        "lieu": "Café Cabron",
-        "ville": "Anvers",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -2388,14 +2487,6 @@
         "lieu": "OM",
         "ville": "Liège",
         "source": "Reflektor (Liège)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2365646007555697",
-        "titre": "Cabron Nieuwjaarsdrink avec DJ Cis et DJ Better Dreams",
-        "lieu": "Café Cabron",
-        "ville": "Anvers",
-        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -2413,96 +2504,32 @@
         "ville": "Bruxelles",
         "source": "manuel",
         "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1210321514401760",
-        "titre": "Trail nocturne de l’🆎 : la deuxième 08-01-2027",
-        "lieu": "École Libre Hotton-Melreux",
-        "ville": "Hotton",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-971176009197535",
-        "titre": "VERNISSAGE : Femmes résistantes 1936-1945",
-        "lieu": "Rue Lambert Fortune 33, 1300 Wavre, Belgium",
-        "ville": "Wavre",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1808553340228604",
-        "titre": "La nuit des bibliothèques",
-        "lieu": "Place Pierre Nothomb 7a, 6720 Habay-la-Neuve, Belgium",
-        "ville": "Habay",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1482004323344803",
-        "titre": "Barbuclette",
-        "lieu": "Avenue Demolder 2, 1342 Ottignies-Louvain-la-Neuve, Belgium",
-        "ville": "Ottignies-Louvain-la-Neuve",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-diner-karaoke-du-vendredi-a-la-porte-saint-denis-2027-01-08",
-        "titre": "Dîner karaoké du vendredi à la Porte Saint Denis",
-        "lieu": "Brasserie Porte Saint Denis",
-        "ville": "Liège",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1474107494854525",
-        "titre": "Candlelight : tribute à Hans Zimmer",
-        "lieu": "Thermae Palace (Albert Hall)",
-        "ville": "Ostende",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1154506427084604",
-        "titre": "Monsieur Fraize | Le Palais du Rire à Arlon",
-        "lieu": "Le Palais à Arlon",
-        "ville": "Arlon",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2953731785027130",
-        "titre": "100 jours Carnaval de Hotton 🐸",
-        "lieu": "École libre de Melreux",
-        "ville": "Hotton",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 3734,
-    "photo": 2855,
-    "debut": 3325,
-    "fin": 1414,
-    "prix": 1404,
-    "reservation": 2400,
-    "adresse": 3605
+    "total": 4213,
+    "photo": 3226,
+    "debut": 3508,
+    "fin": 1454,
+    "prix": 1480,
+    "reservation": 2755,
+    "adresse": 4079
   },
-  "minutes": 10.5,
+  "minutes": 15.0,
   "durees": {
-    "Spa-Francorchamps": 8,
+    "Spa-Francorchamps": 7,
     "Manuel": 0,
-    "Pages web (IA)": 196,
-    "Agendas WordPress": 140,
+    "Pages web (IA)": 390,
+    "Agendas WordPress": 105,
     "Dépôt": 0,
-    "Propositions de l'app": 4,
+    "Propositions de l'app": 2,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 29,
+    "Ticketmaster": 24,
     "Doublons": 1,
-    "Pages des billetteries": 124,
-    "Lieux": 111,
-    "Photos des événements": 13,
+    "Pages des billetteries": 112,
+    "Lieux": 118,
+    "Photos des événements": 137,
     "Photos des hôtels": 0
   }
 }
