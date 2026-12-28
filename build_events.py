@@ -376,13 +376,51 @@ AB_KINDS = {"Concert": "concert", "Party": "party", "Festival": "festival", "Pro
             "Talk": "talks", "Interview": "talks", "Présentation": "talks", "Présentation de livre": "talks"}
 BOTANIQUE_KINDS = {"Concert": "concert", "Exposition": "expo"}
 BOTANIQUE_GONE = re.compile(r"\|\s*(annul|report)", re.I)      # « Girl Group | reporté »
-TRIX_CARD = r'<a class="date-list-item[^"]*" href="([^"]+)">(.*?)</a>'
+TRIX_CARD = r'<a class="date-list-item[^"<>]*" href="([^"<>]+)">'
 
 
 def _fr_date(day, month, year):
     """« 6 », « déc », « 2026 » ou « 26 » → 2026-12-06. Un mois inconnu lève une erreur : mieux vaut la dernière lecture qu'une fausse date."""
     m = unicodedata.normalize("NFKD", month).encode("ascii", "ignore").decode().lower().rstrip(".")
     return date(2000 + int(year) % 100, FR_MONTHS.get(m) or FR_MONTHS[m[:3]], int(day)).isoformat()
+
+
+# Revue du 28/12 : un site piraté ne doit pas faire durer le passage au-delà des 40 min de GitHub (rien ne serait enregistré).
+# Les fiches sont découpées en morceaux courts (recherches bornées), et leur nombre est plafonné.
+CARTE_MAX = 12_000          # une vraie fiche fait quelques milliers de caractères
+FICHES_MAX = 600            # l'AB en annonce quelques centaines
+SALLES_MAX = 120            # salles différentes annoncées par une même source
+PAGE_EVENEMENT_MAX = 1_500_000
+
+
+def _fiches_de(ouvrante, fermante, page):
+    """(groupes de la balise ouvrante, contenu jusqu'à `fermante`), en temps proportionnel à la taille de la page."""
+    debuts = []
+    for m in re.finditer(ouvrante, page):
+        debuts.append(m)
+        if len(debuts) > FICHES_MAX:
+            raise RuntimeError("beaucoup trop de fiches sur la page")
+    out = []
+    for i, m in enumerate(debuts):
+        stop = min(m.end() + CARTE_MAX, debuts[i + 1].start() if i + 1 < len(debuts) else len(page))
+        bloc = page[m.end():stop]
+        fin = bloc.find(fermante)
+        if fin >= 0:
+            out.append((m.groups(), bloc[:fin]))
+    return out
+
+
+def _toutes_les_pages(url):
+    pages = fetch_all(url, fini=lambda: temps_ecoule(FIN_SOURCES))
+    if temps_ecoule(FIN_SOURCES):       # liste peut-être incomplète : la dernière lecture reste
+        raise RuntimeError("temps du robot écoulé")
+    return pages
+
+
+def _zone(page, repere, taille=4000):
+    """Le morceau de page qui commence au repère (vide s'il n'y est pas)."""
+    i = page.find(repere)
+    return page[i:i + taille] if i >= 0 else ""
 
 
 def _grab(pattern, text):
@@ -394,8 +432,8 @@ def ab_blocks(s, old):
     """AB : l'agenda tient sur plusieurs pages, chaque fiche dit « ven 6 nov '26 → AB Club », titre, phrase, genre et statut.
     On le lit dans l'ordre « Vient d'arriver » : en ordre chronologique, les concerts du même jour changent de page à chaque ouverture."""
     out = []
-    for page in fetch_all(s["url"]):
-        cards = re.findall(r'<a href="(/fr/agenda/[^"]+)" class="content-card[^"]*"[^>]*>(.*?)</a>', page, re.S)
+    for page in _toutes_les_pages(s["url"]):
+        cards = [(g[0], body) for g, body in _fiches_de(r'<a href="(/fr/agenda/[^"<>]+)" class="content-card[^"<>]*"[^<>]*>', "</a>", page)]
         if not cards:
             raise RuntimeError("une page de l'agenda n'a aucune fiche")
         for href, body in cards:
@@ -405,7 +443,7 @@ def ab_blocks(s, old):
             title = re.sub(r"\+\s*\+", "+", _grab(r'content-card__title">(.*?)</strong>', body))
             at = re.search(r" @ (.+)$", title)        # « Gelukkig Zijn Sessie @ Nekkersdal » : la salle n'est que dans le titre
             status = _grab(r"content-card__info__ticketlink[^>]*>(.*?)</span>", body)
-            img = re.search(r'<img[^>]+src="([^"]+)"', body)
+            img = re.search(r'<img[^<>]+src="([^"<>]+)"', body)
             out.append({"title": title, "start": _fr_date(*when.groups()[:3]), "end": None,
                         "venue": clean(when.group(4)) or (at.group(1) if at else None),
                         "page_url": urljoin(s["url"], href), "image": img.group(1) if img else None,
@@ -419,17 +457,17 @@ def trix_blocks(s, old):
     """Trix : le programme tient sur plusieurs pages, chaque fiche porte sa date (<time datetime=…>) ; le filtre du site dit festival ou atelier."""
     kinds = {}
     for kind in ("festival", "workshop"):
-        for page in fetch_all(f"{s['url']}?type%5B%5D={kind}"):
-            kinds.update((href, kind) for href, _ in re.findall(TRIX_CARD, page, re.S))
+        for page in _toutes_les_pages(f"{s['url']}?type%5B%5D={kind}"):
+            kinds.update((g[0], kind) for g, _ in _fiches_de(TRIX_CARD, "</a>", page))
     out = []
-    for page in fetch_all(s["url"]):
-        cards = re.findall(TRIX_CARD, page, re.S)
+    for page in _toutes_les_pages(s["url"]):
+        cards = [(g[0], body) for g, body in _fiches_de(TRIX_CARD, "</a>", page)]
         if not cards:
             raise RuntimeError("une page du programme n'a aucune fiche")
         for href, body in cards:
             times = re.findall(r'<time\b[^>]*\bdatetime="([^"]+)"', body)
             status = _grab(r"event-card__status[^>]*>(.*?)</span>", body)
-            img = re.search(r'<img[^>]+src="([^"]+)"', body)
+            img = re.search(r'<img[^<>]+src="([^"<>]+)"', body)
             out.append({"title": _grab(r'date-list-item__title">(.*?)</h3>', body), "start": times[0][:10],
                         "end": times[1][:19] if len(times) > 1 else None, "venue": None,
                         "page_url": urljoin(s["url"], href), "image": img.group(1) if img else None,
@@ -445,7 +483,12 @@ def botanique_blocks(s, old):
     entrant dans le calendrier, une dizaine de jours avant."""
     found, horizon = {}, ""
     for url in [s["url"]] + s.get("also", []):
-        for card in re.split(r"(?=<div data-history-node-id=)", fetch(url))[1:]:
+        if temps_ecoule(FIN_SOURCES):
+            raise RuntimeError("temps du robot écoulé")
+        cards = re.split(r"(?=<div data-history-node-id=)", fetch(url))[1:]
+        if len(cards) > FICHES_MAX:
+            raise RuntimeError("beaucoup trop de fiches sur la page")
+        for card in (c[:CARTE_MAX] for c in cards):
             about = re.search(r'about="(/fr/(?:concert|exposition)/[^"]+)"', card)
             days = re.findall(r'node-date__day">(\d+)<.*?node-date__month">([^<]+)<.*?node-date__year">(\d+)<', card, re.S)
             if not about or not days:
@@ -455,7 +498,7 @@ def botanique_blocks(s, old):
             if url == s["url"]:
                 horizon = max(horizon, start)
             title = _grab(r"<h[23][^>]*>(.*?)</h[23]>", card)
-            img = re.search(r'<img[^>]+src="([^"]+)"', card)
+            img = re.search(r'<img[^<>]+src="([^"<>]+)"', card)
             found.setdefault(link, {
                 "title": title, "start": start, "end": _fr_date(*days[1]) if len(days) > 1 else None,
                 "venue": _grab(r'location-list">\s*<li>(.*?)</li>', card) or None, "page_url": link,
@@ -470,12 +513,13 @@ def botanique_blocks(s, old):
 
 def _ld_details(page, price_pattern):
     """Page d'un événement de l'AB ou de Trix : données structurées (heure, résumé, photo), et le prix normal, écrit dans un tableau."""
+    page = page[:PAGE_EVENEMENT_MAX]
     ld = next(iter(_jsonld_events(page)), {})
     hour = re.search(r'"startDate":\s*"[^"]*?T(\d\d:\d\d)', page)   # « 2026-11-06CET19:00:00+0100 », lu même si le reste du bloc est mal formé
     price = re.search(price_pattern, page, re.S)
-    place = re.search(r'"location":\s*\{[^}]*"name":\s*"([^"]+)"', page)
+    place = re.search(r'"location":\s*\{[^{}]*"name":\s*"([^"]+)"', page)
     return {"time": hour.group(1) if hour else None, "summary": ld.get("description"), "image": ld.get("image"),
-            "price": float(price.group(1).replace(",", ".")) if price else None, "place": html.unescape(place.group(1)) if place else None}
+            "price": fiches._nombre(price.group(1)) if price else None, "place": html.unescape(place.group(1)) if place else None}
 
 
 def ab_details(page):
@@ -484,25 +528,28 @@ def ab_details(page):
 
 def trix_details(page):
     """Le prix normal est la première ligne du tableau (« Ticket », « Inschrijving », « Combiticket »…), ou « Gratis »."""
-    facts = _ld_details(page, r'event-properties__prices">(?:(?!</table>).)*?€\s*([\d.,]+)')
-    if re.search(r'event-properties__prices">\s*<tr>\s*<th>[^<]*</th>\s*<td>\s*Gratis', page):
+    facts = _ld_details(page, r"(?!x)x")
+    tableau = _zone(page, 'event-properties__prices">').split("</table>")[0]
+    price = re.search(r"€\s*([\d.,]+)", tableau)
+    facts["price"] = fiches._nombre(price.group(1)) if price else None
+    if re.search(r'^event-properties__prices">\s*<tr>\s*<th>[^<]*</th>\s*<td>\s*Gratis', tableau):
         facts["price"] = 0
     return facts
 
 
 def botanique_details(page):
     """Page d'un événement du Botanique : pas de données structurées, mais toujours les mêmes blocs."""
-    hour = re.search(r'node-type-event__doors">.*?<span>(\d\d:\d\d)</span>', page, re.S)
-    price = re.search(r'pricing-details__costs">\s*Ticket\s*<span.*?pricing-details__amount">([\d.,]+)', page, re.S)
-    day = re.search(r'node-type-event__when">\s*<h4>[^<]*</h4>\s*<span>\S+ (\d{1,2}) (\S+), (\d{4})</span>', page)
-    photos = re.search(r'node-type-event__main_image">\s*<img[^>]*srcset="([^"]+)"', page)
+    hour = re.search(r'node-type-event__doors">.*?<span>(\d\d:\d\d)</span>', _zone(page, 'node-type-event__doors">'), re.S)
+    price = re.search(r'pricing-details__costs">\s*Ticket\s*<span.*?pricing-details__amount">([\d.,]+)', _zone(page, 'pricing-details__costs">'), re.S)
+    day = re.search(r'node-type-event__when">\s*<h4>[^<]*</h4>\s*<span>\S+ (\d{1,2}) (\S+), (\d{4})</span>', _zone(page, 'node-type-event__when">'))
+    photos = re.search(r'node-type-event__main_image">\s*<img[^<>]*srcset="([^"<>]+)"', _zone(page, 'node-type-event__main_image">', 8000))
     sizes = [p.split() for p in photos.group(1).split(", ")] if photos else []
     image = next((p[0] for p in sizes if p[-1] == "1300w"), sizes[-1][0] if sizes else None)
-    return {"time": hour.group(1) if hour else None, "price": float(price.group(1).replace(",", ".")) if price else None,
-            "summary": _grab(r'node-type-event__intro">(.*?)</div>', page) or None,
+    return {"time": hour.group(1) if hour else None, "price": fiches._nombre(price.group(1)) if price else None,
+            "summary": _grab(r'node-type-event__intro">(.*?)</div>', _zone(page, 'node-type-event__intro">')) or None,
             "image": urljoin("https://botanique.be/", html.unescape(image)) if image else None,
             "day": _fr_date(*day.groups()) if day else None,
-            "gone": bool(BOTANIQUE_GONE.search(_grab(r"<h1[^>]*>(.*?)</h1>", page)))}
+            "gone": bool(BOTANIQUE_GONE.search(_grab(r"<h1[^<>]*>(.*?)</h1>", _zone(page, "<h1", 1000))))}
 
 
 REGULAR = {"ab": (ab_blocks, ab_details), "trix": (trix_blocks, trix_details), "botanique": (botanique_blocks, botanique_details)}
@@ -517,14 +564,19 @@ def read_regular(s, cache):
     uniq = {(b["page_url"], b["start"][:10]): b for b in reversed(blocks_of(s, old))}      # même lien, deux dates : deux soirées
     blocks = sorted(uniq.values(), key=lambda b: b["start"])
     alive = [b for b in blocks if not b["gone"] and (b.get("end") or b["start"])[:10] >= today]
-    if len(alive) < len(old) / 2:
+    # chaque salle inconnue coûte une recherche d'adresse (1 s) : une page inventée ne doit pas en imposer des centaines
+    if len(blocks) > FICHES_MAX or len({b.get("venue") for b in blocks}) > SALLES_MAX:
+        raise RuntimeError("beaucoup trop de fiches ou de salles sur la page")
+    # seulement si la dernière lecture est récente : une liste gonflée une fois ne bloque pas les vraies pour toujours
+    if len(alive) < len(old) / 2 and lecture_recente((cache.get(s["url"]) or {}).get("lu")):
         raise RuntimeError(f"seulement {len(alive)} fiches sur la page, contre {len(old)} au passage précédent")
     raw, read, no_time = [], 0, 0
     for b in alive:
         link = b["page_url"]
         info = _pages_info.get(link) or {}
         facts = info.get("facts")
-        if (facts is None or (TODAY - date.fromisoformat(info["t"])).days > 14) and read < s.get("detail_pages_per_run", 20):
+        if (facts is None or (TODAY - date.fromisoformat(info["t"])).days > 14) and read < s.get("detail_pages_per_run", 20) \
+                and not temps_ecoule(FIN_SOURCES):
             read += 1
             try:
                 facts = details_of(fetch(link, timeout=15))
@@ -536,10 +588,10 @@ def read_regular(s, cache):
             continue
         day = (facts.get("day") if b.get("remembered") else None) or b["start"][:10]
         no_time += not facts.get("time")
-        price = facts.get("price")
+        price = fiches._nombre(facts.get("price"))           # aussi pour ce qui est déjà en mémoire : jamais « Infinity »
         free = True if b.get("free") or price == 0 else None
-        raw.append({"title": b["title"], "start": f"{day}T{facts.get('time') or ('10:00' if b.get('category') == 'expo' else '20:00')}",
-                    "end": b.get("end"), "venue": b.get("venue") or facts.get("place"), "page_url": link, "ticket_url": None,
+        raw.append({"title": b["title"][:200], "start": f"{day}T{facts.get('time') or '10:00'}",
+                    "end": b.get("end"), "venue": str(b.get("venue") or facts.get("place") or "")[:120] or None, "page_url": link, "ticket_url": None,
                     "image": facts.get("image") or b.get("image"), "summary": facts.get("summary") or b.get("summary") or "",
                     "category": b.get("category"), "price_from": price or None, "free": free, "tags": ["gratuit"] if free else []})
     cache[s["url"]] = {"day": today[:7], "raw": raw}

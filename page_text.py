@@ -10,11 +10,6 @@ _last_visit = {}
 FETCH_MAX_OCTETS = 10_000_000     # une page d'agenda fait moins de 3 Mo ; au-delà, c'est une erreur ou une attaque
 
 
-# Secondes à attendre entre deux visites d'un même site. Botanique : c'est son robots.txt qui le demande (Crawl-delay: 10).
-WAIT_BETWEEN_VISITS = {"botanique.be": 10, "abconcerts.be": 1, "trixonline.be": 1}
-_last_visit = {}
-
-
 def hote_public(url):
     """Le nom de domaine pointe-t-il vers Internet (jamais la machine du robot ni son réseau interne) ?"""
     import ipaddress, socket
@@ -144,12 +139,12 @@ def _image_en_texte(m, base):
 TO_TEXT_MAX_HTML = 4_000_000            # au-delà, la page est coupée (la plus grosse page lue, Marché Gare, fait 1,8 Mo)
 
 
-def fetch_all(url, max_pages=60):
+def fetch_all(url, max_pages=60, fini=None):
     """Toutes les pages d'un agenda, en suivant le lien « page suivante » (rel="next"). Seulement si le site l'autorise."""
     pages = []
-    while url and len(pages) < max_pages:
-        pages.append(fetch(url))
-        tag = re.search(r'<a\b[^>]*\brel="next"[^>]*>', pages[-1])
+    while url and len(pages) < max_pages and not (fini and fini()):
+        pages.append(fetch(url)[:TO_TEXT_MAX_HTML])
+        tag = re.search(r'<a\b[^<>]*\brel="next"[^<>]*>', pages[-1])
         href = re.search(r'href="([^"]+)"', tag.group(0)) if tag else None
         suite = urljoin(url, html.unescape(href.group(1))) if href else None
         url = suite if suite and urlsplit(suite).hostname == urlsplit(url).hostname else None   # jamais hors du site
