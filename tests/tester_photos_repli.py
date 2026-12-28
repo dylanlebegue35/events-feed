@@ -68,7 +68,7 @@ lieux = [{"id": "a", "name": "Chez A", "kind": "restaurant", "lat": 48.0, "lon":
          {"id": "b", "name": "Chez B", "kind": "bar", "lat": 48.0, "lon": 2.0, "image": autre, "image_credit": "B"}]
 cache = {"a": {"statut": "ok", "nom": "Chez A", "ref": "places/ChIJabc/photos/xyz"}}
 n = G.appliquer(lieux, cache, set())
-verif("France : photo Google retirée du lieu", n == 0 and not lieux[0]["image"] and not lieux[0]["image_credit"])
+verif("France : carte Vivyo à la place de la photo Google", n == 1 and B.cartes.est_carte(lieux[0]["image"]) and not lieux[0]["image_credit"])
 verif("France : photo relue gardée", lieux[1]["image"] == autre)
 salle = {"venue": "Salle des Lilas", "lat": 48.0, "lon": 2.0, "city": "Paris"}
 cle = G.cle_salle(salle["venue"], salle["lat"], salle["lon"])
@@ -95,6 +95,44 @@ R.FR = d.resolve().parent          # le robot n'écrit que sous fr/ : ici, le do
 R.ecrire_zone(d, "essai", [], {"Ticketmaster"}, [], datetime.datetime.now())
 relu = json.loads((d / "events.json").read_text(encoding="utf-8"))["events"]
 verif("France : événement repris sans son lien Google", len(relu) == 1 and not relu[0].get("image"))
+
+# cartes Vivyo (28/12) : à la place des liens morts, jamais comptées comme photos ; sonde Google (réglage « auto »)
+import types                      # noqa: E402
+config(False)
+a = B.avec_cartes([{"id": "1", "kind": "bar", "image": court, "image_credit": "Google Maps"}, {"id": "2", "kind": "inconnu", "image": long_},
+                   {"id": "3", "kind": "bar", "image": autre, "image_credit": "B"}, {"id": "4", "kind": "bar"}])
+verif("carte du type, sans crédit", a[0]["image"] == B.cartes.carte("bar") and "image_credit" not in a[0])
+verif("type inconnu : carte « autre »", a[1]["image"].endswith("/cartes/autre.jpg"))
+verif("vraie photo et lieu sans photo inchangés", a[2]["image"] == autre and not a[3].get("image"))
+verif("relue : la carte n'est pas une photo", B.sans_cartes(a)[0]["image"] is None and B.sans_cartes(a)[2]["image"] == autre)
+verif("fausse carte d'un autre serveur : pas reconnue", not B.cartes.est_carte("https://pirate.example/cartes/bar.jpg"))
+verif("chaque carte annoncée existe et pèse moins de 40 Ko",
+      all((FEED / "cartes" / f"{k}.jpg").stat().st_size < 40_000 for k in B.cartes.ICONES))
+
+
+def sonde(codes, avant):
+    config("auto")
+    (B.GOOGLE_CONFIG.parent / B.GOOGLE_ETAT).write_text(json.dumps({"servies": avant}))
+    B._lire_table_photos = lambda *a: {str(i): [f"places/ChIJabc{i}/photos/x", "2026-12-28"] for i in range(5)}
+    suite = list(codes)
+    appels = []
+
+    def faux(cmd, **kw):
+        appels.append(cmd)
+        return types.SimpleNamespace(stdout=suite.pop(0))
+    vrai, B.subprocess.run = B.subprocess.run, faux
+    try:
+        B.sonder_photos_google()
+    finally:
+        B.subprocess.run = vrai
+    return B.photos_google_publiees(), len(appels)
+
+
+verif("sonde : trois 502 → cartes", sonde(["502", "502", "502"], True) == (False, 3))
+verif("sonde : une photo servie → photos Google de retour, un seul appel", sonde(["200"], False) == (True, 1))
+verif("sonde : plafond du jour (429) → on ne change rien", sonde(["429", "429", "429"], True)[0] is True
+      and sonde(["429", "429", "429"], False)[0] is False)
+verif("sonde : réseau coupé → on ne change rien", sonde(["000", "000", "000"], False)[0] is False)
 
 print(f"\n{ok}/{ok + ko} OK")
 sys.exit(1 if ko else 0)

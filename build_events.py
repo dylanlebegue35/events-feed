@@ -21,6 +21,7 @@ from page_text import fetch, to_text
 import fiches                     # 2/12/2026 : fiches complètes (prix détaillés, horaires, billets, adresse)
 from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons, remplace_par_choisi, corriger_doublons_relus   # 30/11/2026 : libellés des restos, doublons
 import salles_sport                 # salles de sport : salles_sport.json, jamais de recherche de photo
+import cartes_vivyo as cartes   # 28/12/2026 : carte Vivyo par type de lieu quand Google ne sert plus les photos
 import adresses_hebergements as adresses_h   # 15/12/2026 : adresses vivyo.app/lieu/<adresse> des hôtels (hebergements.json)
 import fastfood                     # friteries et burgers : fastfood.json (12/12/2026)
 import alleger_images               # 20/12/2026 : affiches en JPEG léger + miniature (Pillow facultatif : sans lui, comme avant)
@@ -1220,6 +1221,7 @@ def in_belgium(lat, lon):
 # Les photos passent par le Worker vivyo-inbox (la clé n'est jamais dans l'app), avec un plafond par jour.
 # Google interdit de garder ses données : on ne garde que l'identifiant Google, le reste est relu chaque semaine.
 GOOGLE_CONFIG = HERE / "google_places.json"
+GOOGLE_ETAT = "google_photos_etat.json"      # à côté de google_places.json : {"servies": true/false}, écrit par la sonde
 GOOGLE_STORE = HERE / "google_store.json"
 GOOGLE_API = "https://places.googleapis.com/v1/places:searchText"
 
@@ -1365,14 +1367,56 @@ def _google_ok(url):
 
 
 def photos_google_publiees():
-    """false (« photos_google_publiees » de google_places.json) : les photos Google ne sont plus publiées. 28/12/2026 :
-    essai Google terminé, le Worker répond 502 et l'app montrait des cases vides. Sans le lien, elle montre la carte
-    Vivyo. Les références restent gardées (google_store.json, mémoires, photo_refs/) : repasser à true
-    suffit."""
+    """Réglage « photos_google_publiees » de google_places.json. « auto » (28/12/2026) : ce que dit la dernière sonde
+    (google_photos_etat.json). true ou false forcent. Références gardées (google_store.json, mémoires, photo_refs/)."""
     try:
-        return json.loads(GOOGLE_CONFIG.read_text()).get("photos_google_publiees") is not False
+        v = json.loads(GOOGLE_CONFIG.read_text()).get("photos_google_publiees")
     except Exception:
         return True
+    if v != "auto":
+        return v is not False
+    try:
+        return json.loads((GOOGLE_CONFIG.parent / GOOGLE_ETAT).read_text()).get("servies") is not False
+    except Exception:
+        return True
+
+
+def sonder_photos_google():
+    """Réglage « auto » : demande au Worker au plus 3 photos connues (les plus récemment vues). Une seule servie (200) :
+    Google marche. Aucune servie et au moins un 502 : il ne les sert plus. Tout autre cas (429 = plafond du jour, réseau) :
+    on garde l'état d'avant. Un échec ne coûte rien ; une réussite coûte une photo (moins de 200 par mois)."""
+    try:
+        cfg = json.loads(GOOGLE_CONFIG.read_text())
+        proxy = cfg.get("photo_proxy")
+        if cfg.get("photos_google_publiees") != "auto" or not proxy:
+            return
+        table = sorted(_lire_table_photos().values(), key=lambda v: str(v[1]), reverse=True)
+        refs = [v[0] for v in table if isinstance(v[0], str) and REF_PHOTO.fullmatch(v[0])][:3]
+        codes = []
+        for ref in refs:
+            r = subprocess.run(["curl", "-s", "--max-time", "20", "-o", os.devnull, "-w", "%{http_code}",
+                                f"{proxy}?ref={ref}"], capture_output=True, text=True, timeout=30)
+            codes.append(r.stdout.strip())
+            if codes[-1] == "200":
+                break
+        avant = photos_google_publiees()
+        servies = True if "200" in codes else False if "502" in codes else avant
+        (GOOGLE_CONFIG.parent / GOOGLE_ETAT).write_text(json.dumps({"servies": servies}), encoding="utf-8")
+        REPORT.append({"source": "Google : photos servies dans l'app ?", "ok": True, "servies": servies, "codes": codes})
+    except Exception as ex:                                  # la sonde ne bloque jamais le robot
+        REPORT.append({"source": "Google : photos servies dans l'app ?", "ok": False, "erreur": type(ex).__name__})
+
+
+def avec_cartes(lieux):
+    """Les lieux tels que publiés quand Google ne sert plus : la carte Vivyo de leur type à la place du lien mort (le menu
+    des villes de l'app compte les lieux avec image). Pas de crédit : ce n'est pas une photo."""
+    return [{k: v for k, v in dict(p, image=cartes.carte(p.get("kind"))).items() if k != "image_credit"}
+            if _google_ok(p.get("image")) else p for p in lieux]
+
+
+def sans_cartes(lieux):
+    """Une liste relue : les cartes Vivyo ne sont pas des photos."""
+    return [dict(p, image=None) if cartes.est_carte(p.get("image")) else p for p in lieux]
 
 
 def sans_photos_google(elements):
@@ -3038,7 +3082,7 @@ def build_places():
     """Lieux sans date (« Quand tu veux » dans l'app) : ceux choisis à la main d'abord (bars, partenaires),
     puis ceux trouvés sur OpenStreetMap. Écrit places.json."""
     out_file = HERE / "places.json"
-    prev = json.loads(out_file.read_text())["places"] if out_file.exists() else []
+    prev = sans_cartes(json.loads(out_file.read_text())["places"]) if out_file.exists() else []
     chosen = [c for c in (json.loads(CHOSEN_PLACES.read_text())["lieux"] if CHOSEN_PLACES.exists() else [])
               if c.get("name") and c.get("lat") is not None and c.get("lon") is not None]
     try:
@@ -3249,7 +3293,7 @@ def build_places():
                        "raison": f"places.json gardé sous {PLACES_MAX_OCTETS // 1000} Ko : restos et bars les moins sûrs retirés"})
     # réglage à false : les liens ne partent pas dans places.json, mais leurs références restent notées dans photo_refs/
     # (sinon, un mois plus tard, le retour à true publierait des liens longs et l'allègement retirerait des milliers de lieux)
-    texte = places_texte(lieux if photos_google_publiees() else sans_photos_google(lieux))
+    texte = places_texte(lieux if photos_google_publiees() else avec_cartes(lieux))
     # l'app ne lit pas un fichier de plus de 8 Mo (BundledEvents.swift) : la liste serait vide pour tout le monde.
     # Encore trop gros après l'allègement (des milliers de faux lieux sur OSM ?) : on garde la liste précédente (revue du 23/11)
     if len(texte.encode("utf-8")) > PLACES_MAX_OCTETS:
@@ -5497,7 +5541,7 @@ def _index_lieux():
         return {}
     index = {}
     for p in lieux:
-        if not isinstance(p, dict) or not _adresse_https(p.get("image")) or p.get("lat") is None or p.get("lon") is None:
+        if not isinstance(p, dict) or not _adresse_https(p.get("image")) or cartes.est_carte(p.get("image")) or p.get("lat") is None or p.get("lon") is None:
             continue
         mots = _mots_du_lieu(p.get("name") or "", p.get("city") or "")
         if any(len(m) >= 4 and m not in GENERIC_WORDS for m in mots):
@@ -5772,6 +5816,7 @@ def main():
     # (photo_pour_chaque_evenement, plus bas). venue_photo reste utilisé pour les lieux (fiches vérifiées).
     drop_refused_images(uniq)
     apply_chosen_images(uniq)                       # après le tri : une image choisie à la main passe avant tout
+    sonder_photos_google()                          # avant les lieux : photos Google ou cartes Vivyo ce passage
     t = time.time()
     try:
         build_places()

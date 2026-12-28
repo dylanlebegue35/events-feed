@@ -18,7 +18,7 @@ for v in json.loads((FR / "villes.json").read_text())["villes"]:
     pl = json.loads((d / "places.json").read_text())["places"] if (d / "places.json").exists() else []
     n = [len(ev), sum(1 for e in ev if e.get("image")), len(pl), sum(1 for p in pl if p["kind"] in ACT),
          sum(1 for p in pl if p["kind"] == "bar"), sum(1 for p in pl if p["kind"] == "restaurant"),
-         sum(1 for p in pl if p["kind"] in ("museum", "sight")), sum(1 for p in pl if p.get("image"))]
+         sum(1 for p in pl if p["kind"] in ("museum", "sight")), sum(1 for p in pl if p.get("image") and "/cartes/" not in p["image"])]
     tot = [a + b for a, b in zip(tot, n)]
     lignes.append(f"| {v['nom']} | " + " | ".join(f"{x:,}".replace(",", " ") for x in n) + f" | {date.today().strftime('%d/%m/%Y')} |")
 lignes.append("| **Total** | " + " | ".join(f"**{x:,}**".replace(",", " ") for x in tot) + " | |")
