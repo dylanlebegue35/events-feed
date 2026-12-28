@@ -79,5 +79,22 @@ verif("France : réglage remis à true, la photo de salle revient (test utile)",
       G.photo_salle(salle, cs, set()) is not None)
 verif("France : réglage remis à true, la photo du lieu revient", G.appliquer(lieux, cache, set()) == 1)
 
+# revue du 28/12 : les références restent notées (la liste passée à photo_refs/ garde ses liens), et un événement France
+# repris d'un passage précédent (source en panne) ne garde pas son lien Google
+config(False)
+src = (FEED / "build_events.py").read_text(encoding="utf-8")
+verif("photo_refs/ reçoit la liste avec ses liens (rien n'est retiré de « lieux » avant)",
+      "lieux = sans_photos_google(lieux)" not in src and "places_texte(lieux if photos_google_publiees() else" in src)
+import datetime, robot_fr as R      # noqa: E402
+d = pathlib.Path(tempfile.mkdtemp())
+demain = (datetime.datetime.now() + datetime.timedelta(1)).replace(microsecond=0).isoformat()
+(d / "events.json").write_text(json.dumps({"events": [{"id": "tm-1", "title": "Concert des Lilas", "category": "concert",
+    "venue": "Salle des Lilas", "city": "Paris", "lat": 48.0, "lon": 2.0, "start": demain, "end": demain,
+    "source": "Ticketmaster", "image": long_, "image_credit": "Google Maps", "url": "https://exemple.fr/a"}]}), encoding="utf-8")
+R.FR = d.resolve().parent          # le robot n'écrit que sous fr/ : ici, le dossier temporaire
+R.ecrire_zone(d, "essai", [], {"Ticketmaster"}, [], datetime.datetime.now())
+relu = json.loads((d / "events.json").read_text(encoding="utf-8"))["events"]
+verif("France : événement repris sans son lien Google", len(relu) == 1 and not relu[0].get("image"))
+
 print(f"\n{ok}/{ok + ko} OK")
 sys.exit(1 if ko else 0)

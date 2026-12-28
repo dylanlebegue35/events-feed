@@ -1367,7 +1367,7 @@ def _google_ok(url):
 def photos_google_publiees():
     """false (« photos_google_publiees » de google_places.json) : les photos Google ne sont plus publiées. 28/12/2026 :
     essai Google terminé, le Worker répond 502 et l'app montrait des cases vides. Sans le lien, elle montre la carte
-    Vivyo. Les références restent gardées (google_store.json, mémoires ; photo_refs/ encore 30 jours) : repasser à true
+    Vivyo. Les références restent gardées (google_store.json, mémoires, photo_refs/) : repasser à true
     suffit."""
     try:
         return json.loads(GOOGLE_CONFIG.read_text()).get("photos_google_publiees") is not False
@@ -3243,13 +3243,13 @@ def build_places():
     # liens photo tels qu'ils seront publiés (courts si « photo_liens_courts » vaut true) : l'allègement mesure le vrai fichier
     table_photos = _lire_table_photos()           # la table telle qu'elle est en ligne (passages précédents)
     lieux, refs_photos = liens_photos_publies(lieux, table_photos, court=liens_courts_actifs())
-    if not photos_google_publiees():
-        lieux = sans_photos_google(lieux)
     lieux, alleges = alleger_places(lieux, dabord={r["id"] for r in ajouts_rapides})
     if alleges:
         REPORT.append({"source": "Lieux allégés", "ok": True, "retires": alleges,
                        "raison": f"places.json gardé sous {PLACES_MAX_OCTETS // 1000} Ko : restos et bars les moins sûrs retirés"})
-    texte = places_texte(lieux)
+    # réglage à false : les liens ne partent pas dans places.json, mais leurs références restent notées dans photo_refs/
+    # (sinon, un mois plus tard, le retour à true publierait des liens longs et l'allègement retirerait des milliers de lieux)
+    texte = places_texte(lieux if photos_google_publiees() else sans_photos_google(lieux))
     # l'app ne lit pas un fichier de plus de 8 Mo (BundledEvents.swift) : la liste serait vide pour tout le monde.
     # Encore trop gros après l'allègement (des milliers de faux lieux sur OSM ?) : on garde la liste précédente (revue du 23/11)
     if len(texte.encode("utf-8")) > PLACES_MAX_OCTETS:

@@ -2339,6 +2339,8 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
     # le contrôle de chute brutale (sinon les zones où il faisait l'essentiel de la liste resteraient figées)
     precedent = [e for e in lire_json(dossier / "events.json", {}).get("events", [])
                  if not (str(e.get("source", "")).startswith("OpenAgenda (") and AGENDAS_EXCLUS.search(e["source"]))]
+    if not be.photos_google_publiees():      # événements repris du passage précédent : sans leur lien Google mort
+        precedent, evs = be.sans_photos_google(precedent), be.sans_photos_google(evs)
     # une source en panne : ses événements du passage précédent restent (s'ils ne sont pas passés)
     echecs_ici = set()             # les sources en panne qui avaient vraiment des dates ici
     for src in echecs_zone:
