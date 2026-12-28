@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-28T01:11:37",
+  "genere": "2026-12-28T02:28:00",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -49,7 +49,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 42351,
+      "page_caracteres": 42354,
       "ia_a_trouve": 124,
       "gardes": 124,
       "ecartes": 0,
@@ -82,9 +82,11 @@
       "source": "Pays de Herve",
       "ok": true,
       "page_caracteres": 13546,
-      "ia_a_trouve": 3,
+      "ia_a_trouve": 1,
       "gardes": 1,
-      "ecartes": 2,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -116,10 +118,12 @@
     },
     {
       "source": "Théâtre de Liège",
-      "ok": false,
-      "erreur": "lecture indisponible, dernière lecture réutilisée : page presque vide (74 caractères)",
+      "ok": true,
+      "page_caracteres": 6263,
+      "ia_a_trouve": 3,
       "gardes": 2,
-      "ecartes": 1
+      "ecartes": 1,
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Opéra Royal de Wallonie",
@@ -209,6 +213,8 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -328,9 +334,10 @@
     },
     {
       "source": "Le Comedy Ket (Bruxelles)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)",
-      "gardes_du_passage_precedent": 21
+      "ok": true,
+      "recus": 50,
+      "gardes": 26,
+      "mal_formes": 0
     },
     {
       "source": "Le King's Comedy Club (Bruxelles)",
@@ -355,9 +362,10 @@
     },
     {
       "source": "'t Uilekot (Herzele)",
-      "ok": false,
-      "erreur": "curl 28 pour https://www.uilekot.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-28",
-      "gardes_du_passage_precedent": 3
+      "ok": true,
+      "recus": 5,
+      "gardes": 5,
+      "mal_formes": 0
     },
     {
       "source": "Centre culturel de Nivelles",
@@ -389,9 +397,10 @@
     },
     {
       "source": "Plaza Arthouse Cinema (Mons)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)",
-      "gardes_du_passage_precedent": 32
+      "ok": true,
+      "recus": 50,
+      "gardes": 35,
+      "mal_formes": 0
     },
     {
       "source": "Les Chiroux (Liège)",
@@ -543,8 +552,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 15,
-      "gardes": 14,
+      "recus": 0,
+      "gardes": 0,
       "mal_formes": 0
     },
     {
@@ -584,9 +593,10 @@
     },
     {
       "source": "Filmhuis Klappei (Anvers)",
-      "ok": false,
-      "erreur": "Expecting value: line 1 column 1 (char 0)",
-      "gardes_du_passage_precedent": 23
+      "ok": true,
+      "recus": 38,
+      "gardes": 28,
+      "mal_formes": 0
     },
     {
       "source": "Ville de Seraing",
@@ -597,9 +607,10 @@
     },
     {
       "source": "Heemmuseum De Botermolen",
-      "ok": false,
-      "erreur": "curl 28 pour https://debotermolen.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-28",
-      "gardes_du_passage_precedent": 0
+      "ok": true,
+      "recus": 0,
+      "gardes": 0,
+      "mal_formes": 0
     },
     {
       "source": "Commune de Zandhoven",
@@ -665,7 +676,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 56
+      "fusionnes": 55
     },
     {
       "source": "Fiches Facebook",
@@ -682,7 +693,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 3,
+      "pages_lues": 0,
       "pages_lues_par_ia": 25
     },
     {
@@ -698,7 +709,7 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Hasselt, Namur, Charleroi, Huy, Gand, Bruges"
+      "erreur": "villes gardées du passage précédent : Hasselt"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
@@ -719,8 +730,8 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 3250,
-      "notes_publiees": 12086,
-      "retires": 614,
+      "notes_publiees": 9743,
+      "retires": 666,
       "exemples_retires": [
         "Skievelat (Bruxelles) : 3.9",
         "La Terrasse (Bruxelles) : 3.9",
@@ -738,7 +749,7 @@
         "Mamma Roma (Bruxelles) : 3.9",
         "Carpe Diem (Bruxelles) : 3.9"
       ],
-      "a_lire": 2553
+      "a_lire": 1424
     },
     {
       "source": "Google : budget du mois",
@@ -756,20 +767,20 @@
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 2,
-      "en_attente_de_note": 2839
+      "publies": 1001,
+      "en_attente_de_note": 2840
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 0,
-      "cartes": 3674,
-      "reservations": 384
+      "cartes": 2709,
+      "reservations": 267
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 48
+      "fusionnes": 53
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
@@ -777,7 +788,7 @@
       "erreur": null,
       "fixees_a_la_main": 2,
       "gardees": 14643,
-      "nouvelles": 1,
+      "nouvelles": 3,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
@@ -795,21 +806,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 11187,
+      "references": 11191,
       "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2853,
-      "total": 3731,
-      "copiees_dans_posters": 3,
-      "grandes_versions": 85,
+      "avec_photo": 2846,
+      "total": 3725,
+      "copiees_dans_posters": 0,
+      "grandes_versions": 88,
       "photos_du_lieu": 124,
       "copies_effacees": 0,
       "pages_relues": 0,
-      "secondes": 2
+      "secondes": 1
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -827,12 +838,12 @@
       "octets": 2042691
     }
   ],
-  "avec_image": 2853,
-  "total": 3731,
+  "avec_image": 2846,
+  "total": 3725,
   "photos": {
-    "sans_photo": 878,
+    "sans_photo": 879,
     "raisons": {
-      "aucune image": 777,
+      "aucune image": 778,
       "image trop lourde": 5,
       "adresse cassée (202)": 50,
       "trop petite (300×147)": 7,
@@ -2462,28 +2473,28 @@
     ]
   },
   "fiches": {
-    "total": 3731,
-    "photo": 2853,
-    "debut": 3310,
-    "fin": 1423,
-    "prix": 1389,
-    "reservation": 2398,
-    "adresse": 3594
+    "total": 3725,
+    "photo": 2846,
+    "debut": 3316,
+    "fin": 1414,
+    "prix": 1401,
+    "reservation": 2391,
+    "adresse": 3588
   },
-  "minutes": 7.0,
+  "minutes": 7.2,
   "durees": {
-    "Spa-Francorchamps": 5,
+    "Spa-Francorchamps": 6,
     "Manuel": 0,
-    "Pages web (IA)": 36,
-    "Agendas WordPress": 101,
+    "Pages web (IA)": 57,
+    "Agendas WordPress": 109,
     "Dépôt": 0,
-    "Propositions de l'app": 1,
+    "Propositions de l'app": 2,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
-    "Doublons": 0,
-    "Pages des billetteries": 111,
-    "Lieux": 140,
-    "Photos des événements": 2,
+    "Ticketmaster": 25,
+    "Doublons": 1,
+    "Pages des billetteries": 114,
+    "Lieux": 117,
+    "Photos des événements": 1,
     "Photos des hôtels": 0
   }
 }
