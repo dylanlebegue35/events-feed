@@ -6451,6 +6451,1167 @@
    ]
   },
   {
+   "nom": "Toulouse",
+   "pays": "FR",
+   "lat": 43.6045,
+   "lon": 1.444,
+   "conseils": [
+    {
+     "lieu": "osm-node-7011434885",
+     "nom": "L'Heure du Singe",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour un cocktail créatif à deux, avec de petites assiettes à partager le soir."
+     },
+     "sources": [
+      "https://frenchbarawards.fr/meilleurs-bars-france-2026-top-100/",
+      "https://www.toulouse-tourisme.com/restaurant/lheure-du-singe/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5615079694",
+     "nom": "Rooster & Beer",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "potes"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour des bières artisanales entre potes : 20 pressions, carte renouvelée chaque semaine."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/rooster-beer/",
+      "https://www.roosterandbeer.fr",
+      "https://generationvoyage.fr/meilleurs-bars-sortir-toulouse/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-843097459",
+     "nom": "Au Père Louis",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "local"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un verre de vin dans un vieux bar de 1889, avec son décor classé d'époque."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/restaurant/au-pere-louis/",
+      "https://volare.volotea.com/en/?p=6734"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4285279180",
+     "nom": "Blastodice",
+     "categorie": "bar",
+     "besoins": [
+      "jouer",
+      "petit-budget"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour une soirée jeux de société : plus de 1 000 jeux en illimité, 2 € par personne."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/blastodice/",
+      "https://www.blastodice.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-313983529",
+     "nom": "Chez Tonton, Pastis Ô Maître",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "petit-budget"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour la soirée étudiante place Saint-Pierre, autour du fameux mètre de pastis."
+     },
+     "sources": [
+      "https://generationvoyage.fr/meilleurs-bars-sortir-toulouse/",
+      "https://www.inseec.com/guides/guide-etudiant/ou-sortir-a-toulouse-les-meilleures-idees-festives-culturelles-et-touristiques-pour-les-etudiants-inseec/",
+      "https://www.toulouse-tourisme.com/activite/chez-tonton-pastis-o-maitre/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5002027653",
+     "nom": "Le Taquin",
+     "categorie": "bar",
+     "besoins": [
+      "culture",
+      "potes"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour un concert de jazz en petit comité, dans un club qui soutient la scène locale."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/le-taquin-jazz-club/",
+      "https://www.songkick.com/venues/3442639-le-taquin"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4729336373",
+     "nom": "Fat Cat",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour un cocktail à deux sur fond de jazz, dans une ambiance années 20."
+     },
+     "sources": [
+      "https://frenchbarawards.fr/meilleurs-bars-france-2026-top-100/",
+      "https://toulousesecret.com/en/best-cocktail-bars-toulouse/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2782897727",
+     "nom": "Puerto Habana",
+     "categorie": "bar",
+     "besoins": [
+      "danser",
+      "groupe"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour danser salsa et bachata le week-end, avec des cours en semaine pour débuter."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/le-puerto-habana/",
+      "https://www.puertohabana.fr/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5592180378",
+     "nom": "The Hopscotch",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "potes"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour un pub écossais : bières brassées maison et plus de 350 whiskies."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/the-hopscotch-pub-and-brewery/",
+      "https://hopscotchpub.com"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-3861692630",
+     "nom": "Le Nasdrovia",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour goûter des cocktails aux eaux-de-vie françaises, dans un tout petit bar."
+     },
+     "sources": [
+      "https://frenchbarawards.fr/meilleurs-bars-france-2026-top-100/",
+      "https://toulousesecret.com/en/best-cocktail-bars-toulouse/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2655593858",
+     "nom": "Le 147",
+     "categorie": "bar",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 11,
+     "phrase": {
+      "fr": "Pour un billard en bande : 30 tables, des baby-foot et des fléchettes, 7 jours sur 7."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/le-147/",
+      "https://www.le147.fr/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2460954125",
+     "nom": "La Cale Sèche",
+     "categorie": "bar",
+     "besoins": [
+      "potes"
+     ],
+     "rang": 12,
+     "phrase": {
+      "fr": "Pour un rhum entre potes, dans un décor de cale de bateau tout en bois."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/la-cale-seche/",
+      "https://generationvoyage.fr/meilleurs-bars-sortir-toulouse/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-772671407",
+     "nom": "L'Impro",
+     "categorie": "bar",
+     "besoins": [
+      "culture",
+      "biere"
+     ],
+     "rang": 13,
+     "phrase": {
+      "fr": "Pour écouter du jazz gratuitement chaque semaine, une bière à la main."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/limpro/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2450406605",
+     "nom": "Le Colombier",
+     "categorie": "restaurant",
+     "besoins": [
+      "local"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour goûter le cassoulet : c'est la spécialité de cette maison ouverte en 1874."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/restaurant/le-colombier/",
+      "https://fr.gaultmillau.com/fr/restaurants/le-colombier-restaurant"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-3669185803",
+     "nom": "Shin-Ya Ramen",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "petit-budget"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour un bol de ramen maison à moins de 15 € : petite salle, viens tôt."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/shin-ya-ramen",
+      "https://toulousesecret.com/en/ramen-toulouse-en/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1585734411",
+     "nom": "La Faim des Haricots",
+     "categorie": "restaurant",
+     "besoins": [
+      "vegetarien",
+      "petit-budget"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour manger végé à volonté près du Capitole : buffets de salades, tartes et desserts."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/restaurant/la-faim-des-haricots/",
+      "http://www.lafaimdesharicots.fr/",
+      "https://www.capitainestudy.fr/articles/ville-etudiante/les-meilleures-adresses-pas-cheres-pour-manger-a-toulouse-quand-on-est-etudiant/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5075018122",
+     "nom": "Une Table à Deux",
+     "categorie": "restaurant",
+     "besoins": [
+      "date",
+      "manger"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour un dîner à deux entre brique et bois : cuisine maison et menus en plusieurs temps."
+     },
+     "sources": [
+      "https://fr.gaultmillau.com/fr/restaurants/une-table-a-deux",
+      "https://www.toulouse-tourisme.com/restaurant/une-table-a-deux/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-768591777",
+     "nom": "Le Temps des Vendanges",
+     "categorie": "restaurant",
+     "besoins": [
+      "vin",
+      "manger"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour un déjeuner dans une cave de vins nature, avec une cuisine de saison."
+     },
+     "sources": [
+      "https://lefooding.com/caves/le-temps-des-vendanges",
+      "https://www.toulouse-tourisme.com/restaurant/le-temps-des-vendanges/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4904893502",
+     "nom": "Camille's",
+     "categorie": "restaurant",
+     "besoins": [
+      "brunch"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour un petit déj' ou un brunch à toute heure, même le dimanche : œufs et pâtisseries."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/camilles",
+      "https://www.toulouse-tourisme.com/restaurant/camilles/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2459884617",
+     "nom": "Le Bouillon Capitole",
+     "categorie": "restaurant",
+     "besoins": [
+      "petit-budget",
+      "local"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour des plats français à petits prix, place du Capitole : rien au-dessus de 13 €."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/restaurant/le-bouillon-capitole/",
+      "https://www.bouilloncapitole.fr/fr/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-12309699789",
+     "nom": "Toulouse Pasta Club",
+     "categorie": "restaurant",
+     "besoins": [
+      "italien"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour des pâtes fraîches étirées à la main, face au comptoir, à Saint-Cyprien."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/toulouse-pasta-club"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-630662467",
+     "nom": "Bistrot August",
+     "categorie": "restaurant",
+     "besoins": [
+      "manger",
+      "vin"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour un bistrot vivant à Saint-Aubin : petites assiettes le soir et bons vins."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/bistrot-august",
+      "https://fr.gaultmillau.com/fr/restaurants/bistrot-august"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1976765817",
+     "nom": "Midi Minuit",
+     "categorie": "restaurant",
+     "besoins": [
+      "potes",
+      "manger"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour partager de petites assiettes et une bouteille entre potes, le soir."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/midi-minuit-plein-soleil"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q1094325",
+     "nom": "Cité de l'espace",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "famille"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour jouer les astronautes : simulateur de mission lunaire, station Mir et planétarium."
+     },
+     "sources": [
+      "https://www.cite-espace.com/",
+      "https://www.toulouse-tourisme.com/activite/cite-de-lespace/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q78338188",
+     "nom": "Halle de La Machine",
+     "categorie": "activite",
+     "besoins": [
+      "groupe",
+      "famille"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour monter sur le dos d'un Minotaure géant, au milieu de machines de spectacle."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/la-halle-de-la-machine/",
+      "https://www.halledelamachine.fr/",
+      "https://metropole.toulouse.fr/mon-quotidien/enfance-jeunesse/jeunes-et-etudiants/sortir-toulouse-quand-est-jeune-ou-etudiant"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-380889428",
+     "nom": "Le Bikini",
+     "categorie": "activite",
+     "besoins": [
+      "danser",
+      "potes"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un concert ou une nuit électro entre potes ; navette club certains soirs."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/le-bikini/",
+      "https://lebikini.com/",
+      "https://www.inseec.com/guides/guide-etudiant/ou-sortir-a-toulouse-les-meilleures-idees-festives-culturelles-et-touristiques-pour-les-etudiants-inseec/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q2759640",
+     "nom": "Couvent des Jacobins de Toulouse",
+     "categorie": "activite",
+     "besoins": [
+      "date",
+      "culture"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour une visite à deux : palmier de pierre, cloître gothique et jardin au calme."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/couvent-des-jacobins/",
+      "https://ryo.co/fr/articles/france/toulouse/que-faire-toulouse-quand-il-pleut/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-6387389876",
+     "nom": "Block'Out Toulouse",
+     "categorie": "activite",
+     "besoins": [
+      "sport",
+      "potes"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour grimper sans corde : 200 blocs, 5 € le premier lundi du mois, bar et resto."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/blockout-toulouse/",
+      "https://www.blockout.fr/toulouse/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7727105281",
+     "nom": "Le Karioka",
+     "categorie": "activite",
+     "besoins": [
+      "groupe",
+      "potes"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour chanter en bande : neuf salles privées, avec karaoké, blind test et quiz."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/le-karioka-karaoke-blindtest-et-quiz/",
+      "https://www.karioka-karaoke.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-14003918094",
+     "nom": "Projet Dédale",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour un escape game aux décors soignés : trois aventures, à jouer en équipe."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/projet-dedale/",
+      "https://www.projetdedale.fr/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-312898921",
+     "nom": "American Cosmograph",
+     "categorie": "activite",
+     "besoins": [
+      "pluie",
+      "culture"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour un film en version originale au centre-ville, un jour de pluie."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/cinema-american-cosmograph/",
+      "https://www.american-cosmograph.fr/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q3162611",
+     "nom": "Jardin japonais de Toulouse",
+     "categorie": "activite",
+     "besoins": [
+      "calme",
+      "petit-budget"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour souffler au vert : un jardin japonais dans le parc de Compans-Caffarelli."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/jardin-japonais/",
+      "https://metropole.toulouse.fr/annuaire/jardin-japonais"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-904996201",
+     "nom": "Café Théâtre les 3T",
+     "categorie": "activite",
+     "besoins": [
+      "potes",
+      "date"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour rire entre potes : comédies et humoristes du mardi au samedi, tapas avant."
+     },
+     "sources": [
+      "https://www.toulouse-tourisme.com/activite/cafe-theatre-les-3t/",
+      "https://www.3tcafetheatre.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "nom": "Nantes",
+   "pays": "FR",
+   "lat": 47.2184,
+   "lon": -1.5536,
+   "conseils": [
+    {
+     "lieu": "osm-node-2242868405",
+     "nom": "Soeurs Carnage",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour des cocktails inspirés de chansons françaises, avant une carte plus sauvage la nuit."
+     },
+     "sources": [
+      "https://frenchbarawards.fr/meilleurs-bars-france-2026-top-100/",
+      "https://soeurscarnage.com"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7106620281",
+     "nom": "Little Atlantique Brewery",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "groupe"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour des bières brassées sur place, dans une ancienne huilerie en bord de Loire."
+     },
+     "sources": [
+      "https://www.lestablesdenantes.fr/restaurants/little-atlantique-brewery/",
+      "https://little-atlantique-brewery.fr/",
+      "https://www.levoyageanantes.fr/lieux/little-atlantique-brewery/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1997943483",
+     "nom": "Bar du Lieu Unique",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "culture"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un verre entre potes dans un lieu d'art, avec DJ sets et concerts en fin de semaine."
+     },
+     "sources": [
+      "https://www.levoyageanantes.fr/lieux/le-lieu-unique/",
+      "https://www.restaurantlieuunique.fr/le-bar"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-336122353",
+     "nom": "Game Over",
+     "categorie": "bar",
+     "besoins": [
+      "jouer",
+      "potes"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour jouer à la console ou à un jeu de société : il suffit de prendre un verre."
+     },
+     "sources": [
+      "https://metropole.nantes.fr/actualites/que-faire-a-nantes-si-vous-aimez-le-gaming",
+      "https://www.schlouk-map.com/fr/places/game-over"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-6243819189",
+     "nom": "Vin te faire boire",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "culture"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour ouvrir une bouteille dans un ancien PMU, avec parfois un concert ou un karaoké."
+     },
+     "sources": [
+      "https://www.lestablesdenantes.fr/guide/bars-a-vin/",
+      "https://lefooding.com/caves/vin-te-faire-boire"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-6062119953",
+     "nom": "Santeuil Café",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour un cocktail dans un bar cosy du centre, parfois avec des alcools de la région."
+     },
+     "sources": [
+      "https://frenchbarawards.fr/meilleurs-bars-france-2026-top-100/",
+      "https://www.lebonbon.fr/nantes/les-tops-food-et-drink/top-meilleurs-bars-cocktails-nantes/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-373218467",
+     "nom": "Le Ferrailleur",
+     "categorie": "bar",
+     "besoins": [
+      "culture",
+      "danser"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour un concert de rock ou une nuit techno, au bord de la Loire."
+     },
+     "sources": [
+      "https://www.leferrailleur.fr",
+      "https://metropole.nantes.fr/actualites/les-concerts-sauvages-du-ferrailleur-de-a-a-z"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5895864103",
+     "nom": "Amère",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "potes"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour goûter des bières artisanales entre potes : une dizaine de pressions qui tournent."
+     },
+     "sources": [
+      "https://lefooding.com/bars/amere",
+      "https://www.amere-cbs.com"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-364666047",
+     "nom": "Prohibition",
+     "categorie": "bar",
+     "besoins": [
+      "danser",
+      "groupe"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour danser au Bouffay jusque tard : DJ, concerts et décor new-yorkais."
+     },
+     "sources": [
+      "https://www.barprohibition.com",
+      "https://www.capitainestudy.fr/articles/10-meilleurs-bars-pour-les-etudiants-a-nantes"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5887323814",
+     "nom": "Les Berthom Nantes",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "biere"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour l'afterwork près de la place du Commerce : large choix de bières et DJ le samedi."
+     },
+     "sources": [
+      "https://www.lesberthom.com/les-bars/nantes"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4007732189",
+     "nom": "Aux Petits Joueurs",
+     "categorie": "bar",
+     "besoins": [
+      "local",
+      "culture"
+     ],
+     "rang": 11,
+     "phrase": {
+      "fr": "Pour un verre dans un bistrot de quartier, avec concerts, expos et soirées DJ."
+     },
+     "sources": [
+      "https://metropole.nantes.fr/actualites/aux-petits-joueurs-nouveau-lieu-culturel"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-3063082637",
+     "nom": "Divine Comédie",
+     "categorie": "bar",
+     "besoins": [
+      "vin"
+     ],
+     "rang": 12,
+     "phrase": {
+      "fr": "Pour goûter une quinzaine de vins au verre, avec charcuteries et fromages."
+     },
+     "sources": [
+      "https://fr.gaultmillau.com/fr/restaurants/la-comedie-des-vins",
+      "https://www.lestablesdenantes.fr/guide/bars-a-vin/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1087294278",
+     "nom": "La Cigale",
+     "categorie": "restaurant",
+     "besoins": [
+      "date",
+      "local"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour un repas à deux dans une brasserie Art nouveau de 1895, place Graslin."
+     },
+     "sources": [
+      "https://www.lestablesdenantes.fr/restaurants/brasserie-la-cigale/",
+      "https://fr.gaultmillau.com/fr/restaurants/brasserie-la-cigale",
+      "https://www.levoyageanantes.fr/lieux/la-cigale/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5374896673",
+     "nom": "Ramen Ya",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "petit-budget"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour un bol de ramen à moins de 15 €, nouilles maison, servi en continu 7 jours sur 7."
+     },
+     "sources": [
+      "https://www.lestablesdenantes.fr/restaurants/ramen-ya/",
+      "https://www.ramenya.fr/",
+      "https://lebonbon.fr/nantes/cuisine-asiatique/ramen-ya-le-temple-du-ramen/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-3181865950",
+     "nom": "Les Bouteilles",
+     "categorie": "restaurant",
+     "besoins": [
+      "vin",
+      "manger"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un bistrot animé près de Talensac : ardoise du marché et 1 500 vins au choix."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/restaurant-les-bouteilles-nantes-12",
+      "https://fr.gaultmillau.com/fr/restaurants/les-bouteilles",
+      "https://www.lestablesdenantes.fr/restaurants/les-bouteilles/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2393205127",
+     "nom": "Dînette",
+     "categorie": "restaurant",
+     "besoins": [
+      "brunch"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour le brunch du week-end : œufs Bénédicte et gâteaux maison. Pense à réserver."
+     },
+     "sources": [
+      "https://www.lestablesdenantes.fr/restaurants/dinette/",
+      "https://www.dinettenantes.fr"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-3124140230",
+     "nom": "Crêperie Heb Ken",
+     "categorie": "restaurant",
+     "besoins": [
+      "local",
+      "petit-budget"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour des galettes de blé noir dans une crêperie ouverte depuis plus de 40 ans."
+     },
+     "sources": [
+      "https://www.lestablesdenantes.fr/restaurants/creperie-heb-ken/",
+      "https://www.creperie-hebken.fr/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2207039479",
+     "nom": "Graziella",
+     "categorie": "restaurant",
+     "besoins": [
+      "italien"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour une pizza napolitaine au feu de bois, sous un plafond de citrons."
+     },
+     "sources": [
+      "https://www.lestablesdenantes.fr/restaurants/graziella/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5064086224",
+     "nom": "Le Mirza",
+     "categorie": "restaurant",
+     "besoins": [
+      "potes",
+      "vin"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour partager des assiettes et du vin nature entre potes, jusque tard dans la nuit."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/le-mirza",
+      "https://www.lestablesdenantes.fr/restaurants/le-mirza/",
+      "https://fr.gaultmillau.com/fr/restaurants/le-mirza"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-3600524608",
+     "nom": "Le Brocéliande",
+     "categorie": "restaurant",
+     "besoins": [
+      "manger",
+      "vin"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour un bistrot ouvert tous les jours : plats créatifs et vins nature en terrasse."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/le-broceliande",
+      "https://www.lestablesdenantes.fr/restaurants/le-broceliande/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2207039483",
+     "nom": "Chop Chop",
+     "categorie": "restaurant",
+     "besoins": [
+      "petit-budget",
+      "vegetarien"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour un déjeuner rapide, avec ou sans viande : salades, tartes, soupes et gâteaux."
+     },
+     "sources": [
+      "https://www.lestablesdenantes.fr/restaurants/chop-chop/",
+      "https://chopchopnantes.fr"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4350884508",
+     "nom": "Morfal",
+     "categorie": "restaurant",
+     "besoins": [
+      "manger"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour une pita bien garnie derrière la place Royale : falafels et légumes rôtis aux épices."
+     },
+     "sources": [
+      "https://www.lestablesdenantes.fr/restaurants/morfal/",
+      "https://www.morfal-nantes.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q1289258",
+     "nom": "Château des ducs de Bretagne",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "petit-budget"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour marcher sur les remparts gratuitement, puis visiter le musée d'histoire de la ville."
+     },
+     "sources": [
+      "https://www.levoyageanantes.fr/lieux/chateau-des-ducs-de-bretagne-musee-dhistoire-de-nantes/",
+      "https://www.chateaunantes.fr/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-373218441",
+     "nom": "Warehouse",
+     "categorie": "activite",
+     "besoins": [
+      "danser",
+      "groupe"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour une grosse nuit en club : 2 600 places, de l'électro mais aussi du rap et de la pop."
+     },
+     "sources": [
+      "https://www.warehouse-nantes.fr",
+      "https://metropole.nantes.fr/actualites/que-faire-a-nantes-si-vous-aimez-la-culture-electro"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q139580369",
+     "nom": "Jardin japonais « Île de Versailles »",
+     "categorie": "activite",
+     "besoins": [
+      "calme",
+      "date"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour une balade au calme sur une île de l'Erdre changée en jardin japonais."
+     },
+     "sources": [
+      "https://www.levoyageanantes.fr/lieux/ile-de-versailles/",
+      "https://metropole.nantes.fr/lieu/ile-de-versailles"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5806405355",
+     "nom": "Block'Out",
+     "categorie": "activite",
+     "besoins": [
+      "sport",
+      "potes"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour grimper sans corde entre potes : 200 blocs, tous niveaux, et un resto."
+     },
+     "sources": [
+      "https://www.blockout.fr/nantes/",
+      "https://www.lebonbon.fr/nantes/loisirs/block-out-salle-escalade-nantes/",
+      "https://metropole.nantes.fr/que-faire-a-nantes/agenda/journees-portes-ouvertes-blockout-nantes"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-373218474",
+     "nom": "Théâtre 100 Noms",
+     "categorie": "activite",
+     "besoins": [
+      "pluie",
+      "date"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour une comédie ou du stand-up dans une salle à l'italienne, un soir de pluie."
+     },
+     "sources": [
+      "https://www.theatre100noms.com",
+      "https://metropole.nantes.fr/actualites/que-faire-le-soir-du-31-decembre-a-nantes"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q1783956",
+     "nom": "Musée d'Arts de Nantes",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "petit-budget"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour voir de l'art ancien et contemporain, gratuit le jeudi de 19 h à 21 h."
+     },
+     "sources": [
+      "https://www.levoyageanantes.fr/lieux/musee-darts-de-nantes/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-13428661129",
+     "nom": "Krakage",
+     "categorie": "activite",
+     "besoins": [
+      "groupe",
+      "potes"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour chanter entre potes dans une box privée, de 3 à 13 personnes, pendant deux heures."
+     },
+     "sources": [
+      "https://www.krakage-karaoke.fr"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7544600434",
+     "nom": "Leave in Time",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour un escape game en équipe de 2 à 7 : paquebot, temple ou studio de musique."
+     },
+     "sources": [
+      "https://leave-in-time.com"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-291018214",
+     "nom": "Patinoire du Petit Port",
+     "categorie": "activite",
+     "besoins": [
+      "sport",
+      "groupe"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour patiner en bande : mini-jeux le jeudi soir et soirées avec DJ certains vendredis."
+     },
+     "sources": [
+      "https://www.petitport-nantes.fr/patinoire/",
+      "https://metropole.nantes.fr/lieu/patinoire-du-petit-port"
+     ],
+     "verifie_le": "2026-12-28"
+    }
+   ]
+  },
+  {
    "nom": "Nancy",
    "pays": "FR",
    "lat": 48.69,
