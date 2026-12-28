@@ -1,15 +1,15 @@
 {
-  "genere": "2026-12-28T00:54:26",
+  "genere": "2026-12-28T01:03:37",
   "sources": [
     {
       "source": "Reflektor (Liège)",
       "ok": true,
       "page_caracteres": 13407,
-      "ia_a_trouve": 35,
-      "gardes": 35,
+      "ia_a_trouve": 18,
+      "gardes": 18,
       "ecartes": 0,
       "morceaux": 3,
-      "reponses_coupees": 0,
+      "reponses_coupees": 1,
       "extrait_reponse_ia": ""
     },
     {
@@ -37,8 +37,6 @@
       "ia_a_trouve": 7,
       "gardes": 6,
       "ecartes": 1,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -48,14 +46,12 @@
       "ia_a_trouve": 27,
       "gardes": 27,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 42354,
+      "page_caracteres": 42368,
       "ia_a_trouve": 124,
       "gardes": 124,
       "ecartes": 0,
@@ -68,8 +64,6 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -93,8 +87,6 @@
       "ia_a_trouve": 3,
       "gardes": 1,
       "ecartes": 2,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -113,8 +105,6 @@
       "ia_a_trouve": 9,
       "gardes": 6,
       "ecartes": 3,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -124,8 +114,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -144,8 +132,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -233,11 +219,7 @@
       "source": "Café Cabron (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 35404,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-28",
       "ia_a_trouve": 37,
       "gardes": 17,
       "ecartes": 20
@@ -273,7 +255,8 @@
       "source": "Kinky Star (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-27",
+      "lu_aujourd_hui": true,
+      "page_inchangee": true,
       "ia_a_trouve": 11,
       "gardes": 11,
       "ecartes": 0
@@ -309,11 +292,7 @@
       "source": "Magasin 4 (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 9418,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-28",
       "ia_a_trouve": 19,
       "gardes": 12,
       "ecartes": 7
@@ -342,7 +321,7 @@
       "agendas": 11,
       "plafond_du_jour": 12,
       "appels_ia_du_jour": 2,
-      "secondes": 72,
+      "secondes": 1,
       "sans_cle": false
     },
     {
@@ -572,8 +551,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 15,
-      "gardes": 14,
+      "recus": 0,
+      "gardes": 0,
       "mal_formes": 0
     },
     {
@@ -696,7 +675,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 56
+      "fusionnes": 55
     },
     {
       "source": "Fiches Facebook",
@@ -713,7 +692,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 33,
+      "pages_lues": 1,
       "pages_lues_par_ia": 25
     },
     {
@@ -725,11 +704,6 @@
       "source": "Images choisies à la main",
       "ok": true,
       "appliquees": 28
-    },
-    {
-      "source": "Restaurants OpenStreetMap",
-      "ok": false,
-      "erreur": "villes gardées du passage précédent : Huy, Louvain"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
@@ -750,26 +724,26 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 3250,
-      "notes_publiees": 9742,
-      "retires": 660,
+      "notes_publiees": 9743,
+      "retires": 671,
       "exemples_retires": [
-        "Tom Pouce (Bruges) : 3.5",
-        "Duc De Bourgogne (Bruges) : 3.9",
-        "Pizza Hut (Bruges) : 3.4",
-        "'t Fonteintje (Bruges) : 3.9",
-        "Quick Pizza (Bruges) : 3.7",
-        "Kasteel 't Minnewater (Bruges) : 3.7",
-        "Studio Hall (Bruges) : 3.9",
-        "Molenpoort (Bruges) : 2.9",
-        "Maria van Bourgondië (Bruges) : 3.1",
-        "Marieke van Brugghe (Bruges) : 2.9",
-        "Verdi (Bruges) : 3.9",
-        "De Vlaamsche Pot (Bruges) : 3.8",
-        "Mozarthuys (Bruges) : 3.6",
-        "Huidevettershuis (Bruges) : 3.7",
-        "Molenpoort (Bruges) : 2.9"
+        "Pizza Hut (Hasselt) : 3.8",
+        "Oishii Sushi (Hasselt) : 3.6",
+        "Wok Dynasty (Hasselt) : 3.9",
+        "Tikka 'n Talk (Hasselt) : 3.9",
+        "Pita Aladin (Hasselt) : 3.8",
+        "Skievelat (Bruxelles) : 3.9",
+        "La Terrasse (Bruxelles) : 3.9",
+        "Balmoral (Bruxelles) : 3.9",
+        "Le Taj (Bruxelles) : 3.9",
+        "Kabuki (Bruxelles) : 3.9",
+        "Drug Opera (Bruxelles) : 3.8",
+        "Anata (Bruxelles) : 3.7",
+        "Paradis du Liban (Bruxelles) : 3.9",
+        "Le Cercle des Voyageurs (Bruxelles) : 3.8",
+        "La Molisana (Bruxelles) : 3.6"
       ],
-      "a_lire": 1421
+      "a_lire": 1424
     },
     {
       "source": "Google : budget du mois",
@@ -787,27 +761,27 @@
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 1003,
-      "en_attente_de_note": 2840
+      "publies": 1011,
+      "en_attente_de_note": 2839
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 0,
-      "cartes": 2705,
+      "cartes": 2709,
       "reservations": 267
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 49
+      "fusionnes": 53
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14647,
+      "gardees": 14646,
       "nouvelles": 0,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": [],
@@ -827,20 +801,20 @@
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
       "references": 11191,
-      "fichiers_ecrits": 28,
+      "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2874,
-      "total": 3752,
-      "copiees_dans_posters": 4,
+      "avec_photo": 2843,
+      "total": 3722,
+      "copiees_dans_posters": 0,
       "grandes_versions": 88,
       "photos_du_lieu": 124,
-      "copies_effacees": 32,
-      "pages_relues": 36,
-      "secondes": 50
+      "copies_effacees": 0,
+      "pages_relues": 1,
+      "secondes": 1
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -858,12 +832,12 @@
       "octets": 2042691
     }
   ],
-  "avec_image": 2874,
-  "total": 3752,
+  "avec_image": 2843,
+  "total": 3722,
   "photos": {
-    "sans_photo": 878,
+    "sans_photo": 879,
     "raisons": {
-      "aucune image": 777,
+      "aucune image": 778,
       "image trop lourde": 5,
       "adresse cassée (202)": 50,
       "trop petite (300×147)": 7,
@@ -2395,8 +2369,8 @@
         "raison": "aucune image"
       },
       {
-        "id": "web-reflektor-li-ge-le-nouvel-an-du-reflektor-curated-by-mopao-2027-01-08",
-        "titre": "LE NOUVEL AN DU REFLEKTOR CURATED BY @MOPAO",
+        "id": "web-reflektor-li-ge-nouvel-an-2027-la-boum-des-boomers-g-n-ration-90-s-2027-01-08",
+        "titre": "NOUVEL AN 2027: LA BOUM DES BOOMERS – GÉNÉRATION 90's",
         "lieu": "OM",
         "ville": "Liège",
         "source": "Reflektor (Liège)",
@@ -2493,28 +2467,28 @@
     ]
   },
   "fiches": {
-    "total": 3752,
-    "photo": 2874,
-    "debut": 3301,
-    "fin": 1427,
-    "prix": 1360,
-    "reservation": 2419,
-    "adresse": 3613
+    "total": 3722,
+    "photo": 2843,
+    "debut": 3292,
+    "fin": 1412,
+    "prix": 1368,
+    "reservation": 2388,
+    "adresse": 3585
   },
-  "minutes": 12.4,
+  "minutes": 8.3,
   "durees": {
-    "Spa-Francorchamps": 9,
+    "Spa-Francorchamps": 8,
     "Manuel": 0,
-    "Pages web (IA)": 286,
-    "Agendas WordPress": 123,
+    "Pages web (IA)": 122,
+    "Agendas WordPress": 102,
     "Dépôt": 0,
-    "Propositions de l'app": 3,
+    "Propositions de l'app": 2,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 31,
+    "Ticketmaster": 23,
     "Doublons": 1,
-    "Pages des billetteries": 147,
-    "Lieux": 93,
-    "Photos des événements": 50,
+    "Pages des billetteries": 125,
+    "Lieux": 110,
+    "Photos des événements": 1,
     "Photos des hôtels": 0
   }
 }
