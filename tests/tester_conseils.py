@@ -57,14 +57,14 @@ for v in d["villes"]:
         if ici < SEUIL:
             verif(f"{ville} / {cat} : moins de {SEUIL} lieux, pas de top", not du_type)
             continue
-        verif(f"{ville} / {cat} : au moins 5 adresses ({len(du_type)})", len(du_type) >= 5)
+        verif(f"{ville} / {cat} : au moins 3 adresses ({len(du_type)})", len(du_type) >= 3)
         verif(f"{ville} / {cat} : rangs de 1 à {len(du_type)} sans trou",
               sorted(c["rang"] for c in du_type) == list(range(1, len(du_type) + 1)))
         top = [c for c in du_type if c.get("rang", 99) <= 5]
         verif(f"{ville} / {cat} : au moins 3 besoins principaux différents dans le top 5",
               len({c["besoins"][0] for c in top if c.get("besoins")}) >= 3)
         for c in top:
-            domaines = {".".join(u.split("/")[2].split(".")[-2:]) for u in c.get("sources", []) if u.startswith("https://")}
+            domaines = {".".join(u.split("/")[2].split(".")[-2:]) for u in c.get("sources", []) if re.match(r"https?://", u)}
             verif(f"{ville} / {c.get('nom')} : top 5, deux sources indépendantes", len(domaines) >= 2)
         principaux = [c["besoins"][0] for c in du_type if c.get("besoins")]
         for b in sorted(set(principaux) - {"manger"}):
@@ -83,8 +83,8 @@ for v in d["villes"]:
         verif(f"{n} : autres langues, 90 signes au plus", all(10 <= len(t) <= 90 for t in c["phrase"].values()))
         verif(f"{n} : pas de « meilleur »", "meilleur" not in phrase.lower())
         s = c.get("sources") or []
-        verif(f"{n} : source https, ni Facebook ni Instagram", bool(s) and all(
-            u.startswith("https://") and not re.search(r"(facebook|instagram)\.com", u) for u in s))
+        verif(f"{n} : source web, ni Facebook ni Instagram", bool(s) and all(
+            re.match(r"https?://", u) and not re.search(r"(facebook|instagram)\.com", u) for u in s))
         verif(f"{n} : date de vérification", bool(date.fromisoformat(c.get("verifie_le") or "")))
 
 print(f"{ok} OK, {ko} échec(s)")

@@ -3,6 +3,642 @@
  "maj": "2026-12-28",
  "villes": [
   {
+   "nom": "Liège",
+   "pays": "BE",
+   "lat": 50.6412,
+   "lon": 5.5718,
+   "conseils": [
+    {
+     "lieu": "vivyo-pot-au-lait-liege",
+     "nom": "Le Pot au Lait",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "petit-budget"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour se retrouver entre étudiants dans un décor psychédélique où chaque coin surprend."
+     },
+     "sources": [
+      "https://www.visitezliege.be/fr/offre/le-pot-au-lait-0",
+      "https://boakandbailey.com/2025/10/liege-has-a-great-beer-scene-actually/",
+      "https://www.lalibre.be/regions/liege/2025/01/26/ce-mythique-bar-situe-a-liege-fait-partie-des-10-meilleurs-deurope-HNQRBADU7RDS7HQ7CJK5P4DFWI/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-le-cabinet-liege",
+     "nom": "Le Cabinet",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour un cocktail dans une ambiance Prohibition, avec un grand choix de whiskies."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/fr/bars-a-cocktails/le-cabinet-liege",
+      "https://www.visitezliege.be/fr/offre/le-cabinet",
+      "https://www.lecabinetliege.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-jeroboam-liege",
+     "nom": "Jéroboam",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "potes"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour goûter des vins au verre qui changent souvent, avec une planche à partager."
+     },
+     "sources": [
+      "https://jeroboam.be/",
+      "https://www.visitezliege.be/fr/offre/jeroboam"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-blaes-by-bartho-liege",
+     "nom": "Blaes by Bartho",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "date"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour des bières de petites brasseries et du vin nature, en lumière tamisée."
+     },
+     "sources": [
+      "https://lefooding.com/bars/blaes-by-bartho-2",
+      "https://boakandbailey.com/2025/10/liege-has-a-great-beer-scene-actually/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-taverne-saint-paul-liege",
+     "nom": "Taverne Saint-Paul",
+     "categorie": "bar",
+     "besoins": [
+      "local",
+      "calme",
+      "biere"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour boire une bière dans une vraie taverne liégeoise, ouverte depuis 1881."
+     },
+     "sources": [
+      "https://tavernesaintpaul.be",
+      "https://place2shop.liege.be/uploads/common/file/26BISWEBBrochure%20commerce%20avant%201940.pdf",
+      "https://theeuropeanbarguide.com/taverne-saint-paul-liege/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-fondamental-liege",
+     "nom": "Fondamental",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "potes"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour choisir parmi des bières belges anciennes et nouvelles, avec des tapas à grignoter."
+     },
+     "sources": [
+      "https://boakandbailey.com/2025/10/liege-has-a-great-beer-scene-actually/",
+      "https://beereurope.blogspot.com/2026/02/liege-st-paul.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-13860567067",
+     "nom": "Viveur",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "date"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour ouvrir une bouteille française parmi près de 400, avec de petites assiettes."
+     },
+     "sources": [
+      "https://lefooding.com/bars/viveur",
+      "https://www.visitezliege.be/fr/offre/viveur"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-tam-tam-bambou-liege",
+     "nom": "Tam-Tam Bambou",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "groupe"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour des cocktails en bande dans un décor de jungle, avec ou sans alcool."
+     },
+     "sources": [
+      "https://tamtambambou.com/",
+      "https://www.visitezliege.be/en/offre/tam-tam"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-la-maison-du-peket-liege",
+     "nom": "La Maison du Péket",
+     "categorie": "bar",
+     "besoins": [
+      "local",
+      "groupe"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour goûter le péket, le genièvre liégeois, froid ou flambé, entre amis."
+     },
+     "sources": [
+      "https://www.visitezliege.be/fr/offre/amon-nanesse-la-maison-du-peket"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2122732988",
+     "nom": "La Cour Saint-Jean",
+     "categorie": "bar",
+     "besoins": [
+      "danser",
+      "groupe"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour danser sur des sons français dans le Carré, un mètre de bières sur la table."
+     },
+     "sources": [
+      "https://www.visitezliege.be/fr/offre/la-cour-st-jean",
+      "https://www.visitezliege.be/fr/page/liege-by-night"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-wild-lab-liege-liege",
+     "nom": "Wild Lab Liège",
+     "categorie": "bar",
+     "besoins": [
+      "biere"
+     ],
+     "rang": 11,
+     "phrase": {
+      "fr": "Pour goûter des bières artisanales à la pression, belges et étrangères."
+     },
+     "sources": [
+      "https://beereurope.blogspot.com/2026/02/liege-st-lambert.html",
+      "https://boakandbailey.com/2025/10/liege-has-a-great-beer-scene-actually/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-170318695",
+     "nom": "La Casa Ponton",
+     "categorie": "bar",
+     "besoins": [
+      "jouer",
+      "calme",
+      "biere"
+     ],
+     "rang": 12,
+     "phrase": {
+      "fr": "Pour une partie d'échecs ou de backgammon : les plateaux sont intégrés aux tables."
+     },
+     "sources": [
+      "https://boakandbailey.com/2025/10/liege-has-a-great-beer-scene-actually/",
+      "https://beereurope.blogspot.com/2026/02/liege-st-lambert.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-au-delft-liege",
+     "nom": "Au Delft",
+     "categorie": "bar",
+     "besoins": [
+      "petit-budget",
+      "calme"
+     ],
+     "rang": 13,
+     "phrase": {
+      "fr": "Pour une bière à prix doux dans un café brun, juste en face de l'université."
+     },
+     "sources": [
+      "https://beereurope.blogspot.com/2026/02/liege-st-paul.html",
+      "https://theeuropeanbarguide.com/au-delft-liege/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1103963998",
+     "nom": "Brasserie Sauvenière",
+     "categorie": "bar",
+     "besoins": [
+      "calme",
+      "vegetarien"
+     ],
+     "rang": 14,
+     "phrase": {
+      "fr": "Pour manger bio ou végé en terrasse, juste avant une séance au cinéma."
+     },
+     "sources": [
+      "https://www.grignoux.be/fr/brasserie-sauveniere"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-8560916443",
+     "nom": "Jacques Pelzer Jazz Club",
+     "categorie": "bar",
+     "besoins": [
+      "culture",
+      "date"
+     ],
+     "rang": 15,
+     "phrase": {
+      "fr": "Pour un concert de jazz le mercredi soir, avec un tarif réduit pour les étudiants."
+     },
+     "sources": [
+      "https://jacquespelzerjazzclub.com/",
+      "https://jazzinbelgium.be/en/events/72303/miles-davis-john-coltrane-centennial"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1783418498",
+     "nom": "Le Bistrot d'en Face",
+     "categorie": "restaurant",
+     "besoins": [
+      "local",
+      "manger"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour des boulets à la liégeoise ou un confit de canard dans un bouchon chaleureux."
+     },
+     "sources": [
+      "https://guide.michelin.com/fr/fr/liege/liege/restaurant/le-bistrot-d-en-face",
+      "https://www.gaultmillau.be/fr/restaurants/le-bistrot-den-face-liege"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1794747120",
+     "nom": "Enoteca",
+     "categorie": "restaurant",
+     "besoins": [
+      "italien",
+      "date"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour un menu italien unique, préparé devant toi dans la cuisine ouverte."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/fr/restaurants/enoteca-liege",
+      "https://www.visitezliege.be/fr/offre/enoteca-0"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-9093622617",
+     "nom": "Cabale",
+     "categorie": "restaurant",
+     "besoins": [
+      "potes",
+      "manger"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour partager des raviolis géorgiens gorgés de bouillon et des vins du pays."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/fr/restaurants/cabale-liege",
+      "https://lefooding.com/restaurants/cabale"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-10285874704",
+     "nom": "Baci",
+     "categorie": "restaurant",
+     "besoins": [
+      "date",
+      "italien"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour une grande soirée à deux, sous les moulures dorées du Théâtre de Liège."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/fr/restaurants/baci-liege",
+      "https://lefooding.com/restaurants/baci"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-9081694920",
+     "nom": "Ventre content",
+     "categorie": "restaurant",
+     "besoins": [
+      "vegetarien",
+      "local"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour manger végétal, bio et local, avec une carte qui suit les produits du moment."
+     },
+     "sources": [
+      "https://ventrecontent.be",
+      "https://www.visitezliege.be/fr/offre/ventre-content-0"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-170724944",
+     "nom": "Les Sabots d'Hélène",
+     "categorie": "restaurant",
+     "besoins": [
+      "groupe",
+      "potes"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour une charbonnade en bande dans le Carré, avec gratin dauphinois à volonté."
+     },
+     "sources": [
+      "https://lessabotsdhelene.be/",
+      "https://www.visitezliege.be/fr/offre/les-sabots-d-helene"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-14011055755",
+     "nom": "Cositas",
+     "categorie": "restaurant",
+     "besoins": [
+      "potes",
+      "manger"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour des tapas espagnoles au comptoir, dans une ambiance de soirée madrilène."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/cositas"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-9892393119",
+     "nom": "Maccione",
+     "categorie": "restaurant",
+     "besoins": [
+      "italien",
+      "potes"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour une pizza napolitaine et un spritz, sous une lumière tamisée."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/maccione",
+      "https://maccione-pizzeria.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-9529013089",
+     "nom": "Super Faim",
+     "categorie": "restaurant",
+     "besoins": [
+      "petit-budget",
+      "manger"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour un sandwich bien garni le midi, à deux pas de l'université."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/super-faim",
+      "https://www.superfaim.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1954715996",
+     "nom": "Le Shanghai",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "date"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour un repas chinois raffiné avec vue sur la cathédrale Saint-Paul."
+     },
+     "sources": [
+      "https://www.visitezliege.be/fr/offre/le-shanghai-0",
+      "https://www.leshanghai.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q21511875",
+     "nom": "La Boverie",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "date"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour voir Ingres, Monet et Picasso, collections gratuites avant 26 ans."
+     },
+     "sources": [
+      "https://www.visitezliege.be/fr/offre/musee-de-la-boverie",
+      "https://www.laboverie.com/fr"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-reflektor",
+     "nom": "Reflektor",
+     "categorie": "activite",
+     "besoins": [
+      "danser",
+      "culture"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour un concert ou une soirée électrique dans une salle de 600 personnes."
+     },
+     "sources": [
+      "https://reflektor.be/infos/",
+      "https://www.visitezliege.be/fr/page/liege-by-night"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-cinema-sauveniere-grignoux",
+     "nom": "Cinéma Sauvenière (Grignoux)",
+     "categorie": "activite",
+     "besoins": [
+      "pluie",
+      "date"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un film d'auteur en version originale quand il pleut, brasserie sur place."
+     },
+     "sources": [
+      "https://www.grignoux.be/fr/",
+      "https://www.info-lux.com/cinema-sauveniere-liege/rubriques/cinemas/",
+      "https://www.visitezliege.be/fr/page/liege-by-night"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-brasserie-c-liege",
+     "nom": "Brasserie {C}",
+     "categorie": "activite",
+     "besoins": [
+      "biere",
+      "potes"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour visiter une microbrasserie et boire sa bière sur place, jardins compris."
+     },
+     "sources": [
+      "https://www.visitezliege.be/fr/offre/brasserie-c-0",
+      "https://www.brasseriec.com/restaurant"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-patinoire-de-la-mediacite",
+     "nom": "Patinoire de la Médiacité",
+     "categorie": "activite",
+     "besoins": [
+      "sport",
+      "potes"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour patiner sur 1 800 m² de glace, au cœur du centre commercial Médiacité."
+     },
+     "sources": [
+      "https://www.visitezliege.be/fr/offre/patinoire-de-liege",
+      "https://mediacite.be/en/page/mediacite-ice-rink-liege/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-6482282583",
+     "nom": "GET OUT !",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour résoudre des énigmes en 60 minutes, du saloon aux Mille et Une Nuits."
+     },
+     "sources": [
+      "https://liege.getout.be/",
+      "https://www.visitezliege.be/fr/offre/get-out"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-studio-carre",
+     "nom": "Studio Carré",
+     "categorie": "activite",
+     "besoins": [
+      "groupe",
+      "potes"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour chanter en salle privée, à 20 au plus : 17 € par personne pour deux heures."
+     },
+     "sources": [
+      "https://www.studiocarre.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-726166781",
+     "nom": "Salle de bloc l'Éléphant",
+     "categorie": "activite",
+     "besoins": [
+      "sport"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour grimper sans corde sur 900 m², avec des blocs renouvelés chaque semaine."
+     },
+     "sources": [
+      "https://sallesescaladeliege.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q40680",
+     "nom": "Aquarium-Muséum",
+     "categorie": "activite",
+     "besoins": [
+      "famille",
+      "pluie"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour observer 250 espèces dans une cinquantaine d'aquariums."
+     },
+     "sources": [
+      "https://www.aquarium-museum.uliege.be/cms/c_12768843/fr/aquarium-museum",
+      "https://www.visitezliege.be/fr/offre/aquarium-museum-universitaire-de-liege"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-chez-yara-liege",
+     "nom": "Chez Yara",
+     "categorie": "activite",
+     "besoins": [
+      "brunch",
+      "vegetarien"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour partager des mezzés syriens, et le brunch du samedi."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/chez-yara"
+     ],
+     "verifie_le": "2026-12-28"
+    }
+   ]
+  },
+  {
    "nom": "Bruxelles",
    "pays": "BE",
    "lat": 50.8467,
@@ -1974,6 +2610,1969 @@
      },
      "sources": [
       "https://www.gum.gent/nl/plantentuin-gent"
+     ],
+     "verifie_le": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "nom": "Namur",
+   "pays": "BE",
+   "lat": 50.465,
+   "lon": 4.865,
+   "conseils": [
+    {
+     "lieu": "vivyo-bar-barnabeer-namur",
+     "nom": "Barnabeer",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "potes"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour choisir parmi environ 200 bières spéciales, près de l'université et de la gare."
+     },
+     "sources": [
+      "https://www.namurtourisme.be/en/ou-manger-sortir/bars-cafes/barnabeer/",
+      "https://beereurope.blogspot.com/2026/06/namur-2026.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-botanical-by-alfonse-namur",
+     "nom": "Botanical by Alfonse",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour des cocktails de saison faits maison, avec une carte refaite tous les deux mois."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/fr/bars-a-cocktails/botanical-by-alfonse-namur",
+      "https://lefooding.com/bars/botanical-by-alfonse"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-le-bouffon-du-roi-namur",
+     "nom": "Le Bouffon du Roi",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "biere",
+      "jouer"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour une soirée entre étudiants : bières locales, billard et kicker."
+     },
+     "sources": [
+      "https://www.namurtourisme.be/en/ou-manger-sortir/bars-cafes/le-bouffon-du-roi/",
+      "https://beereurope.blogspot.com/2026/06/namur-2026.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-vino-vino-namur",
+     "nom": "Vino Vino",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "potes"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour l'apéro autour d'un bon verre, dans un bar à vins qui est aussi caviste."
+     },
+     "sources": [
+      "http://vinovino.be",
+      "https://www.namurtourisme.be/en/ou-manger-sortir/bars-cafes/vino-vino/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-le-chapitre-namur",
+     "nom": "Le Chapître",
+     "categorie": "bar",
+     "besoins": [
+      "local",
+      "biere",
+      "calme"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour une trappiste dans un petit bar resté dans son jus, derrière la cathédrale."
+     },
+     "sources": [
+      "https://www.namurtourisme.be/en/ou-manger-sortir/bars-cafes/le-chapitre/",
+      "https://beereurope.blogspot.com/2026/06/namur-2026.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJ6ZwVpGiZwUcRu0efBVkL0-4",
+     "nom": "Aux 3D - Board Game Café",
+     "categorie": "bar",
+     "besoins": [
+      "jouer",
+      "potes"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour jouer autour d'un verre : plus de 200 jeux de société en libre accès."
+     },
+     "sources": [
+      "https://aux3d.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-ravage-beer-bar-namur",
+     "nom": "Ravage Beer Bar",
+     "categorie": "bar",
+     "besoins": [
+      "biere"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour découvrir une bière artisanale avec les conseils de gens passionnés."
+     },
+     "sources": [
+      "https://ravagebeer.be",
+      "https://beereurope.blogspot.com/2026/06/namur-2026.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-le-piano-bar-namur",
+     "nom": "Le Piano Bar",
+     "categorie": "bar",
+     "besoins": [
+      "groupe",
+      "danser"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour un concert, un karaoké ou un blind test au cœur du vieux Namur."
+     },
+     "sources": [
+      "https://www.namurtourisme.be/en/ou-manger-sortir/bars-cafes/le-piano-bar/",
+      "https://lefooding.com/restaurants/chez-rouge"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-587209072",
+     "nom": "Le temps des cerises",
+     "categorie": "restaurant",
+     "besoins": [
+      "local",
+      "manger"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour des plats du terroir namurois dans un bistrot à nappes à carreaux."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/fr/restaurants/le-temps-des-cerises-namur",
+      "https://lefooding.com/restaurants/le-temps-des-cerises",
+      "https://www.namurtourisme.be/en/ou-manger-sortir/restaurants/le-temps-des-cerises/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-12139642317",
+     "nom": "Barbetta's",
+     "categorie": "restaurant",
+     "besoins": [
+      "italien",
+      "biere",
+      "potes"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour une pizza à la pâte longuement levée et une bière brassée sur place."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/barbettas",
+      "https://barbettas.be/",
+      "https://beereurope.blogspot.com/2026/06/namur-2026.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-587176044",
+     "nom": "Partage",
+     "categorie": "restaurant",
+     "besoins": [
+      "potes",
+      "manger"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour partager des assiettes de bistrot généreuses, signées par un chef étoilé."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/fr/restaurants/partage-namur",
+      "https://lefooding.com/restaurants/partage"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1962382277",
+     "nom": "Les Potes au Feu",
+     "categorie": "restaurant",
+     "besoins": [
+      "date",
+      "manger"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour un dîner créatif et de saison au pied de la Citadelle, cuisine ouverte."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/les-potes-au-feu",
+      "https://www.lespotesaufeu.be",
+      "https://www.namurtourisme.be/en/ou-manger-sortir/restaurants/les-potes-au-feu/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJv1ddBZOZwUcR-6vkkIjW7rE",
+     "nom": "Bocata et Cætera",
+     "categorie": "restaurant",
+     "besoins": [
+      "petit-budget",
+      "manger"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour un sandwich espagnol bien garni sur le pouce, ou des tapas à partager."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/bocata-et-caetera",
+      "https://www.bocataetc.be/",
+      "https://www.namurtourisme.be/en/ou-manger-sortir/restaurants/bocata-et-caetera/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1210562067",
+     "nom": "Huggys Namur",
+     "categorie": "restaurant",
+     "besoins": [
+      "burger",
+      "vegetarien"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour un burger au bœuf belge, avec de vraies versions végé, frites fraîches à côté."
+     },
+     "sources": [
+      "https://www.huggys.be/en/restaurants/namur",
+      "https://www.huggys.be/en/concept/vegetarien-namur"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-587227244",
+     "nom": "Cagette",
+     "categorie": "restaurant",
+     "besoins": [
+      "potes",
+      "date"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour des assiettes inventives en bord de Sambre, dans une ambiance détendue."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/cagette"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7956151185",
+     "nom": "Chez Guillaume",
+     "categorie": "restaurant",
+     "besoins": [
+      "culture",
+      "potes"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour manger un bout puis rire devant un spectacle de stand-up, au même endroit."
+     },
+     "sources": [
+      "https://www.namurtourisme.be/en/ou-manger-sortir/se-divertir/chez-guillaume-restaurant-comedy-club/",
+      "https://www.chezguillaume.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-345760605",
+     "nom": "Le Panorama",
+     "categorie": "restaurant",
+     "besoins": [
+      "date",
+      "famille"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour manger tout en haut de la Citadelle, avec vue sur la vallée de la Meuse."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/fr/restaurants/le-panorama-namur",
+      "https://www.namurtourisme.be/en/ou-manger-sortir/restaurants/le-panorama/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-585938764",
+     "nom": "Yummy Ramen",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "petit-budget"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour un bol de ramen au bouillon soja, miso ou porc, en plein centre-ville."
+     },
+     "sources": [
+      "https://www.yummyramen.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q2600730",
+     "nom": "Citadelle de Namur",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "date"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour la vue sur la ville et la visite des souterrains, le long de 2 000 ans d'histoire."
+     },
+     "sources": [
+      "https://citadelle.namur.be/fr",
+      "https://www.namurtourisme.be/en/a-voir-a-faire/attractions/citadelle-de-namur/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-454915120",
+     "nom": "Le Belvédère",
+     "categorie": "activite",
+     "besoins": [
+      "danser",
+      "culture"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour un concert ou une nuit DJ dans une petite salle de 200 places, à la Citadelle."
+     },
+     "sources": [
+      "https://www.belvedere-namur.be/",
+      "https://www.namurtourisme.be/en/ou-manger-sortir/se-divertir/le-belvedere/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-798786090",
+     "nom": "BeBloc",
+     "categorie": "activite",
+     "besoins": [
+      "sport",
+      "potes"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour grimper sans corde, même débutant, sur 1 400 m² dedans et dehors."
+     },
+     "sources": [
+      "https://www.bebloc.be",
+      "https://www.dhnet.be/regions/namur/2026/01/11/namur-bebloc-ajuste-le-tir-pour-devenir-la-plus-grande-salle-descalade-du-pays-UTR5FFJQQVHI7JBTJIQE4HIOVU/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1828370054",
+     "nom": "Caméo",
+     "categorie": "activite",
+     "besoins": [
+      "pluie",
+      "date"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour un film d'auteur en version originale quand il pleut, brasserie sur place."
+     },
+     "sources": [
+      "https://www.info-lux.com/cinema-le-cameo-namur/rubriques/cinemas/",
+      "https://www.namurtourisme.be/en/ou-manger-sortir/se-divertir/cinema-cameo/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-476897686",
+     "nom": "Enigma Lock",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour résoudre des énigmes en équipe, enfermés 60 minutes dans une herboristerie."
+     },
+     "sources": [
+      "https://www.enigmalock.be/",
+      "https://www.namurtourisme.be/en/a-voir-a-faire/attractions/enigmalock/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-arcade-nation",
+     "nom": "Arcade Nation",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "potes"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour enchaîner flippers et bornes d'arcade entre amis, juste en face de la gare."
+     },
+     "sources": [
+      "https://arcadenation.be/",
+      "https://www.dhnet.be/regions/namur/2026/04/23/flippers-air-hockey-beer-pong-arcade-nation-relance-la-partie-a-namur-TGVF6XS3UBGWVKJCD7Z7MEZKKE/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-le-drakkar-rouge",
+     "nom": "Le Drakkar Rouge",
+     "categorie": "activite",
+     "besoins": [
+      "groupe",
+      "jouer"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour lancer des haches en bande et trinquer à l'hydromel."
+     },
+     "sources": [
+      "https://www.ledrakkarrouge.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q19697920",
+     "nom": "musée provincial Félicien Rops",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "pluie"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour les dessins satiriques et érotiques de Félicien Rops, artiste namurois."
+     },
+     "sources": [
+      "https://www.museerops.be/infos-pratiques",
+      "https://www.namurtourisme.be/en/musees-culture-patrimoine/musees/musee-felicien-rops/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-the-brunchist-namur",
+     "nom": "The Brunchist",
+     "categorie": "activite",
+     "besoins": [
+      "brunch"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour un brunch maison et un café de spécialité, sans réserver."
+     },
+     "sources": [
+      "https://lebrunchist.com",
+      "https://www.namurtourisme.be/en/ou-manger-sortir/restaurants/the-brunchist/"
+     ],
+     "verifie_le": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "nom": "Louvain",
+   "pays": "BE",
+   "lat": 50.8793,
+   "lon": 4.7009,
+   "conseils": [
+    {
+     "lieu": "vivyo-domus-louvain",
+     "nom": "Domus",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "manger"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour boire la bière brassée sur place : une brasserie maison depuis 1985, près du centre.",
+      "nl": "Voor bier dat ter plekke gebrouwen wordt: huisbrouwerij sinds 1985, met groot terras."
+     },
+     "sources": [
+      "https://www.domusleuven.be/",
+      "https://visitleuven.be/en/world-your-plate-leuven",
+      "https://visitleuven.be/en/blog/terraces"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-cocktailbar-professor-louvain",
+     "nom": "Cocktailbar Professor",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour un cocktail à deux près de l'Oude Markt : 150 recettes à la carte, jus pressés.",
+      "nl": "Voor een cocktail met z'n twee vlak bij de Oude Markt: keuze uit 150 recepten."
+     },
+     "sources": [
+      "https://www.hotelprofessor.be/",
+      "https://www.privateaser.com/lieu/57040-cocktailbar-professor"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-de-blauwe-kater-louvain",
+     "nom": "De Blauwe Kater",
+     "categorie": "bar",
+     "besoins": [
+      "culture",
+      "biere"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour du jazz et du blues en direct, souvent le lundi, avec une centaine de bières.",
+      "nl": "Voor live jazz en blues, vaak op maandag, met een honderdtal bieren op de kaart."
+     },
+     "sources": [
+      "https://www.visitleuven.be/en/blog/out-of-the-box",
+      "http://www.blauwekater.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-stan-louvain",
+     "nom": "Bar Stan",
+     "categorie": "bar",
+     "besoins": [
+      "manger",
+      "calme"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour un café de quartier hors du centre : petit-déj, lunch et souper, fermé le samedi.",
+      "nl": "Voor een buurtcafé buiten het centrum: ontbijt, lunch en diner, zaterdag gesloten."
+     },
+     "sources": [
+      "https://www.barstan.be",
+      "https://visitleuven.be/en/blog/terraces"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJR5a1v9lgwUcRlK_3OtOhlro",
+     "nom": "Leuven Central",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "local"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour une bière de Louvain en terrasse, face à l'hôtel de ville et à Saint-Pierre.",
+      "nl": "Voor een Leuvens biertje op het terras, met zicht op het stadhuis en de Sint-Pieterskerk."
+     },
+     "sources": [
+      "https://visitleuven.be/en/blog/beer-bars-shops",
+      "https://qr.leuvencentral.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJg1Ck3rhhwUcRRfXpFbjxmHE",
+     "nom": "Malz",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "potes"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour goûter des bières artisanales belges et d'ailleurs, avec fromage ou charcuterie.",
+      "nl": "Om craftbieren te proeven, Belgische en andere, met kaas of charcuterie erbij."
+     },
+     "sources": [
+      "https://visitleuven.be/en/blog/beer-bars-shops",
+      "https://www.malz.be/contact"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJ0a_ClXRhwUcRyle2Ysj4Ho8",
+     "nom": "Restaurant Raffat",
+     "categorie": "bar",
+     "besoins": [
+      "date",
+      "manger"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour un souper pakistanais en amoureux : recettes de famille et cocktails.",
+      "nl": "Voor een romantisch Pakistaans etentje: familierecepten en cocktails."
+     },
+     "sources": [
+      "https://visitleuven.be/en/blog/tempting-leuven",
+      "https://www.raffat.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJ8x8dKyRhwUcRAdwT_UfB7EU",
+     "nom": "Bar Del Sol",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "manger"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour partager des tapas qui changent chaque semaine, avec un vin ou un cocktail.",
+      "nl": "Om tapas te delen die elke week veranderen, met een glas wijn of een cocktail."
+     },
+     "sources": [
+      "https://www.bardelsolleuven.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJ8fvYjuBgwUcRPUE6nfapqF0",
+     "nom": "Belgaleiro",
+     "categorie": "bar",
+     "besoins": [
+      "culture",
+      "potes"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour une caïpirinha dans un café belgo-brésilien, avec des soirées de musique folk.",
+      "nl": "Voor een caipirinha in een Belgisch-Braziliaans café, met folkavonden."
+     },
+     "sources": [
+      "https://belgaleiro.com/",
+      "https://visitleuven.be/en/world-your-plate-leuven"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJm31hBiphwUcRmZbahYsnPBY",
+     "nom": "Le mustache",
+     "categorie": "bar",
+     "besoins": [
+      "calme",
+      "manger"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour bosser au calme avec un bagel et un latte orné d'une moustache en cacao.",
+      "nl": "Om rustig te werken met een bagel en een latte met een snor van cacao."
+     },
+     "sources": [
+      "http://www.lemustache.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-florida-louvain",
+     "nom": "Bar Florida",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "manger"
+     ],
+     "rang": 11,
+     "phrase": {
+      "fr": "Pour un verre et des trucs à grignoter en terrasse, au bord de l'eau, au Vaartkom.",
+      "nl": "Voor een drankje en fingerfood op het terras, aan het water van de Vaartkom."
+     },
+     "sources": [
+      "https://visitleuven.be/en/blog/water-leuven",
+      "https://www.barflorida.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4514411470",
+     "nom": "Baracca",
+     "categorie": "restaurant",
+     "besoins": [
+      "italien",
+      "potes"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour partager des plats italiens et des pizzas au levain, cuites au feu de bois.",
+      "nl": "Om Italiaanse gerechten te delen, met zuurdesempizza's uit de houtoven."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/en/restaurants/baracca-leuven",
+      "https://visitleuven.be/en/13-gastronomic-dining-spots-leuven"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1824113166",
+     "nom": "De Werf",
+     "categorie": "restaurant",
+     "besoins": [
+      "petit-budget",
+      "potes"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour manger à petit prix entre étudiants : boîtes à tartines et grande terrasse.",
+      "nl": "Voor een goedkope hap onder studenten: eten uit de brooddoos en een groot terras."
+     },
+     "sources": [
+      "https://visitleuven.be/en/blog/cheap-eats",
+      "https://www.dewerf-leuven.be/menu"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-11795048535",
+     "nom": "HOP Gastrobar",
+     "categorie": "restaurant",
+     "besoins": [
+      "manger",
+      "biere"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un menu de saison en cinq services, accordé aux bières craft et vins nature.",
+      "nl": "Voor een vijfgangenmenu met seizoensproducten, craftbier en natuurwijn."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/en/restaurants/hop-gastrobar-leuven",
+      "https://www.hopgastrobar.com/",
+      "https://visitleuven.be/en/beer-restaurants"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-565498125",
+     "nom": "Lukemieke",
+     "categorie": "restaurant",
+     "besoins": [
+      "vegetarien",
+      "petit-budget"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour un plat du jour végétarien en semaine, dans une maison ouverte depuis 50 ans.",
+      "nl": "Voor een vegetarische dagschotel op weekdagen, in een zaak die al 50 jaar bestaat."
+     },
+     "sources": [
+      "https://visitleuven.be/en/blog/where-to-eat",
+      "https://www.lukemieke.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-722951026",
+     "nom": "Restaurant Cum Laude",
+     "categorie": "restaurant",
+     "besoins": [
+      "date",
+      "manger"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour un grand souper à deux au cœur du Grand Béguinage ; menu lunch plus doux.",
+      "nl": "Voor een chic diner met z'n twee in het Groot Begijnhof; de lunch is voordeliger."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/en/restaurants/cum-laude-leuven",
+      "https://restaurantcumlaude.be/",
+      "https://visitleuven.be/en/13-gastronomic-dining-spots-leuven"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2003471334",
+     "nom": "De Valck",
+     "categorie": "restaurant",
+     "besoins": [
+      "local",
+      "famille"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour les classiques flamands : carbonade-frites, vol-au-vent et moules en saison.",
+      "nl": "Voor Vlaamse klassiekers: stoofvlees met friet, vol-au-vent en mosselen in het seizoen."
+     },
+     "sources": [
+      "https://devalck.be/",
+      "https://visitleuven.be/en/beer-restaurants"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJt7oIw9tgwUcRKO-s-OqxyIk",
+     "nom": "Convento",
+     "categorie": "restaurant",
+     "besoins": [
+      "vin",
+      "date"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour les amateurs de vin : plus de 400 références et une cuisine de saison.",
+      "nl": "Voor wijnliefhebbers: meer dan 400 wijnen en een keuken die de seizoenen volgt."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/en/restaurants/convento-leuven",
+      "https://www.convento.be/restaurant"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-3670476530",
+     "nom": "Umamido Leuven",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "manger"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour un bol de ramen japonais dans la Tiensestraat, avec des bouillons maison.",
+      "nl": "Voor een kom Japanse ramen in de Tiensestraat, met huisgemaakte bouillon."
+     },
+     "sources": [
+      "https://visitleuven.be/en/world-your-plate-leuven",
+      "https://www.umamido.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5768702053",
+     "nom": "Het Strand",
+     "categorie": "restaurant",
+     "besoins": [
+      "vegetarien",
+      "jouer"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour un plat végé dans la verdure, un jeu de société, puis un film au Cinema ZED.",
+      "nl": "Voor een veggie gerecht tussen het groen, een gezelschapsspel en dan een film in ZED."
+     },
+     "sources": [
+      "https://hetstrand.xyz/",
+      "https://visitleuven.be/en/blog/cheap-eats"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q2362660",
+     "nom": "M Leuven",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "pluie"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour passer de l'art ancien au contemporain, puis monter voir la ville du toit.",
+      "nl": "Om van oude naar hedendaagse kunst te gaan en de stad te zien vanaf het dakterras."
+     },
+     "sources": [
+      "https://www.mleuven.be/",
+      "https://visitleuven.be/en/m-leuven"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q1049301",
+     "nom": "Grand béguinage de Louvain",
+     "categorie": "activite",
+     "besoins": [
+      "date",
+      "calme"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour se perdre à deux dans les ruelles d'un béguinage classé à l'Unesco, gratuit.",
+      "nl": "Om met z'n twee te verdwalen in een begijnhof dat Unesco-werelderfgoed is, gratis."
+     },
+     "sources": [
+      "https://visitleuven.be/en/great-beguinage",
+      "https://whc.unesco.org/en/list/855"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q15876297",
+     "nom": "Het Depot",
+     "categorie": "activite",
+     "besoins": [
+      "potes",
+      "culture"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un concert entre potes près de la gare : 960 places, du rock à l'humour.",
+      "nl": "Voor een concert met vrienden vlak bij het station: zaal voor 960 man, ook comedy."
+     },
+     "sources": [
+      "https://www.hetdepot.be/",
+      "https://visitleuven.be/en/blog/music-lovers"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4491195212",
+     "nom": "Baraoke",
+     "categorie": "activite",
+     "besoins": [
+      "groupe",
+      "jouer"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour chanter en bande dans une salle de karaoké privée, sur l'Oude Markt.",
+      "nl": "Om met een groep te zingen in een privékaraokekamer op de Oude Markt."
+     },
+     "sources": [
+      "https://www.baraoke.be/",
+      "https://www.privateaser.com/lieu/57225-baraoke-leuven"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-535160619",
+     "nom": "Cinema ZED - Vesalius",
+     "categorie": "activite",
+     "besoins": [
+      "pluie",
+      "culture"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour un bon film un soir de pluie, sans pause ni bruit de pop-corn.",
+      "nl": "Voor een goede film als het regent, zonder pauze en zonder popcorngeluiden."
+     },
+     "sources": [
+      "https://visitleuven.be/en/blog/rainy-day",
+      "https://www.cinemazed.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-10097925217",
+     "nom": "Stelplaats",
+     "categorie": "activite",
+     "besoins": [
+      "danser",
+      "potes"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour une nuit club dans un lieu jeune où l'on fait aussi du skate et de la sérigraphie.",
+      "nl": "Voor een clubnacht op een jonge plek met ook een skatepark en zeefdrukatelier."
+     },
+     "sources": [
+      "https://stelplaats.be/",
+      "https://visitleuven.be/en/blog/youths"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4545326582",
+     "nom": "Exit Room",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour s'échapper en équipe en 60 minutes : cinq salles, de la prison à Jumanji.",
+      "nl": "Om als team te ontsnappen in 60 minuten: vijf kamers, van gevangenis tot Jumanji."
+     },
+     "sources": [
+      "https://escaperoom.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-leo-pancakes-louvain",
+     "nom": "LEO Pancakes",
+     "categorie": "activite",
+     "besoins": [
+      "brunch",
+      "vegetarien"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour bruncher de pancakes sans lait ni œuf ; pas de réservation, fermé le mardi.",
+      "nl": "Om te brunchen met pancakes zonder melk of ei; niet reserveren, dinsdag gesloten."
+     },
+     "sources": [
+      "https://www.leopancakes.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-sip-n-glaze-louvain",
+     "nom": "Sip 'n Glaze",
+     "categorie": "activite",
+     "besoins": [
+      "calme",
+      "date"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour peindre ta tasse ou ton assiette en céramique en buvant un verre.",
+      "nl": "Om je eigen stuk keramiek te schilderen met een drankje erbij."
+     },
+     "sources": [
+      "https://sipnglaze.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-de-coureur",
+     "nom": "de Coureur",
+     "categorie": "activite",
+     "besoins": [
+      "biere",
+      "potes"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour boire une bière artisanale chez le brasseur, du mercredi au dimanche.",
+      "nl": "Om een ambachtelijk biertje te drinken bij de brouwer, van woensdag tot zondag."
+     },
+     "sources": [
+      "https://brouwerijdecoureur.be/",
+      "https://visitleuven.be/en/taste-leuven-leaves-you-wanting-more"
+     ],
+     "verifie_le": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "nom": "Mons",
+   "pays": "BE",
+   "lat": 50.4542,
+   "lon": 3.9523,
+   "conseils": [
+    {
+     "lieu": "vivyo-bar-le-brasse-temps-mons",
+     "nom": "Le Brasse-Temps",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "groupe"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour une bière brassée sur place, ou une girafe de 3 litres à partager entre potes."
+     },
+     "sources": [
+      "https://www.visitmons.be/en/restaurants/micro-brewery-brasse-temps-487575",
+      "https://www.brassetemps.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-citizen-fox-mons",
+     "nom": "Citizen Fox",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "danser"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour lancer la soirée près de la Grand-Place : burgers, matchs en direct et concerts."
+     },
+     "sources": [
+      "https://www.visitmons.be/en/bars/citizen-fox-991456",
+      "https://www.citizenfoxmons.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-la-lorgnette-mons",
+     "nom": "La Lorgnette",
+     "categorie": "bar",
+     "besoins": [
+      "jouer",
+      "biere"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour une bière flambée sur fond de rock, avec kicker, jeux de société et karaoké."
+     },
+     "sources": [
+      "https://www.visitmons.be/en/bars/cafe-la-lorgnette-991959",
+      "https://www.dhnet.be/regions/mons/2022/06/09/doudou-des-concerts-a-tous-les-coins-de-rue-bien-au-dela-de-la-grand-place-CQNAMAYTI5D3PC2PBVRH65ZPUY/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-levures-tannins-mons",
+     "nom": "Levures & Tannins",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "biere"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour goûter des vins nature bio et des bières artisanales, dans un bar-caviste vegan."
+     },
+     "sources": [
+      "https://www.visitmons.be/en/bars/levures-tannins-680135",
+      "https://www.happycow.net/reviews/levures-tannins-mons-312384",
+      "https://www.levuresettannins.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJFZ8KIgBRwkcRvkCvlncR5eU",
+     "nom": "Le Teddy's",
+     "categorie": "bar",
+     "besoins": [
+      "manger",
+      "potes"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour partager des tapas inspirées du monde entier dans une ambiance chaleureuse."
+     },
+     "sources": [
+      "https://www.leteddys.be/",
+      "https://www.info-lux.com/ou-manger-a-mons-guide-restaurants/pays/belgique/wallonie/hainaut/mons/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-tam-tam-mons",
+     "nom": "Tam-Tam",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour un cocktail dans un décor tout en bambou, avec un grand choix sans alcool."
+     },
+     "sources": [
+      "https://www.visitmons.be/en/bars/le-tam-tam-201964"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-la-vie-est-belge-mons",
+     "nom": "La Vie est Belge",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "calme"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour une bière belge avec vue sur la Grand-Place, en terrasse ou à l'étage."
+     },
+     "sources": [
+      "https://www.visitmons.be/en/bars/la-vie-est-belge-860340"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-bar-the-play-mons",
+     "nom": "The Play",
+     "categorie": "bar",
+     "besoins": [
+      "danser",
+      "potes"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour danser sur du rap, du hip-hop et du latino : ouvert tous les soirs dès 22 h."
+     },
+     "sources": [
+      "https://theplay.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1796892516",
+     "nom": "La table du boucher",
+     "categorie": "restaurant",
+     "besoins": [
+      "manger",
+      "local"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour les amateurs de viande : belles coupes, et truffes cueillies par le chef lui-même."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/en/restaurants/la-table-du-boucher-mons",
+      "https://www.elle.be/fr/93190-5-bonnes-adresses-manger-a-mons.html",
+      "https://www.visitmons.be/fr/boire-et-manger/article/gault-millau-2027-les-tables-recompensees-a-decouvrir-dans-la-region-de-mons-470126"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1720360250",
+     "nom": "L'Envers",
+     "categorie": "restaurant",
+     "besoins": [
+      "local",
+      "potes"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour une brasserie que les Montois connaissent bien, avec terrasse dans une ruelle."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/en/restaurants/lenvers-mons",
+      "https://www.lenvers-mons.be/",
+      "https://www.visitmons.be/fr/boire-et-manger/article/gault-millau-2027-les-tables-recompensees-a-decouvrir-dans-la-region-de-mons-470126"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2137970129",
+     "nom": "Les Gribaumonts",
+     "categorie": "restaurant",
+     "besoins": [
+      "date",
+      "vin"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un grand souper à deux : cuisine de saison précise et cave remarquable."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/en/restaurants/les-gribaumonts-mons",
+      "https://www.visitmons.be/fr/boire-et-manger/article/gault-millau-2027-les-tables-recompensees-a-decouvrir-dans-la-region-de-mons-470126"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-9431738382",
+     "nom": "Bravo Osteria",
+     "categorie": "restaurant",
+     "besoins": [
+      "italien",
+      "groupe"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour des pâtes et des pizzas aux produits importés d'Italie, à partager en tablée."
+     },
+     "sources": [
+      "https://www.elle.be/fr/93190-5-bonnes-adresses-manger-a-mons.html",
+      "https://lebravo.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-3026850186",
+     "nom": "Cocoï",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "manger"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour un phở dont le bouillon mijote seize heures ; les bánh mì, c'est le midi."
+     },
+     "sources": [
+      "https://www.elle.be/fr/93190-5-bonnes-adresses-manger-a-mons.html",
+      "https://www.visitmons.be/en/que-faire/article/anthony-shares-his-favorite-street-food-spots-in-mons-575833"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1720568356",
+     "nom": "Twenty Buns",
+     "categorie": "restaurant",
+     "besoins": [
+      "burger",
+      "vegetarien"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour un burger maison, bœuf ou poulet, avec presque toujours une version végétarienne."
+     },
+     "sources": [
+      "https://www.visitmons.be/en/restaurants/twenty-buns-045962"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-3063368305",
+     "nom": "La Crêpe à Papa",
+     "categorie": "restaurant",
+     "besoins": [
+      "famille",
+      "petit-budget"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour des galettes salées servies comme de vrais plats, puis une crêpe sucrée."
+     },
+     "sources": [
+      "https://www.visitmons.be/en/restaurants/la-crepe-a-papa-109078",
+      "https://www.elle.be/fr/230836-6-bonnes-adresses-ou-bruncher-a-mons.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-9133339567",
+     "nom": "Baalbeck",
+     "categorie": "restaurant",
+     "besoins": [
+      "vegetarien",
+      "potes"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour partager des mezzés libanais faits maison, avec beaucoup de choix végétariens."
+     },
+     "sources": [
+      "https://www.visitmons.be/en/restaurants/baalbeck-143177",
+      "https://restaurantbaalbeck.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJ2wTrCm1RwkcROpnf4JRM_BE",
+     "nom": "Soho - Cocktails Bar & Mezzés grecs",
+     "categorie": "restaurant",
+     "besoins": [
+      "cocktail",
+      "danser"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour un cocktail et des mezzés grecs, puis faire la fête dès le jeudi soir."
+     },
+     "sources": [
+      "https://soho-mons.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-13970240701",
+     "nom": "Dao Guo",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "manger"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour des nouilles étirées à la main et des dim sum maison, préparés en famille."
+     },
+     "sources": [
+      "https://www.visitmons.be/en/restaurants/dao-guo-180250"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q1850707",
+     "nom": "Beffroi de Mons",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "date"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour voir Mons d'en haut depuis un beffroi baroque classé à l'Unesco."
+     },
+     "sources": [
+      "https://www.beffroi.mons.be/",
+      "https://www.visitmons.be/fr/que-faire/article/2-jours-a-mons-exposition-marc-chagall-matieres-730521"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-battlekart-mons",
+     "nom": "BattleKart Mons",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour une course de karts électriques façon jeu vidéo, avec bonus projetés au sol."
+     },
+     "sources": [
+      "https://www.battlekart.com/fr/mons",
+      "https://www.visitmons.be/en/sports-and-leisure/battlekart-mons-801449"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-plaza-arthouse-cinema",
+     "nom": "Plaza Arthouse Cinema",
+     "categorie": "activite",
+     "besoins": [
+      "pluie",
+      "culture"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un film d'auteur en version originale sous-titrée, en plein centre."
+     },
+     "sources": [
+      "https://plaza-mons.be/",
+      "https://www.visitmons.be/en/sports-et-loisirs/plaza-arthouse-cinema-587233",
+      "https://www.dhnet.be/regions/mons/2026/02/26/mons-le-cinema-plaza-adapte-sa-programmation-pour-coller-aux-habitudes-et-attentes-des-spectateurs-FWJIHTHVYBHM5KRYCKMW7NMIXA/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-9426822295",
+     "nom": "Escape Room Mons",
+     "categorie": "activite",
+     "besoins": [
+      "groupe",
+      "jouer"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour s'échapper à 2 jusqu'à 6 : une heure pour sortir, 100 % en intérieur."
+     },
+     "sources": [
+      "https://www.escaperoommons.be",
+      "https://www.visitmons.be/fr/sports-et-loisirs/escape-room-335970"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-ginger-rosemary-mons",
+     "nom": "Ginger & Rosemary",
+     "categorie": "activite",
+     "besoins": [
+      "brunch",
+      "potes"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour bruncher chez une mère et sa fille : tout suit la saison, jusqu'aux pancakes."
+     },
+     "sources": [
+      "https://www.elle.be/fr/230836-6-bonnes-adresses-ou-bruncher-a-mons.html",
+      "https://gingerandrosemary.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q2893370",
+     "nom": "Beaux-Arts Mons",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "pluie"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour une grande expo un jour gris : Chagall y est jusqu'au 14 février 2027."
+     },
+     "sources": [
+      "https://visitwallonia.be/fr-be/content/exposition-mons-marc-chagall-matieres",
+      "https://www.visitmons.be/fr/sites-et-musees/cap-le-musee-des-beaux-arts-672281"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-1360433741",
+     "nom": "Kara’Box",
+     "categorie": "activite",
+     "besoins": [
+      "groupe",
+      "potes"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour chanter entre potes en salle privée : cinq karaokés, de 2 à 16 personnes."
+     },
+     "sources": [
+      "https://www.karaboxmons.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-the-nexus",
+     "nom": "The Nexus",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "potes"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour une soirée jeux en ville : escape game en VR, lancer de hache et bornes d'arcade."
+     },
+     "sources": [
+      "https://thenexus.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-new-jump-mons",
+     "nom": "New Jump Mons",
+     "categorie": "activite",
+     "besoins": [
+      "sport",
+      "famille"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour se défouler sur 2 000 m² de trampolines, débutant ou pro du parkour."
+     },
+     "sources": [
+      "https://mons.newjump.be/",
+      "https://www.visitmons.be/fr/sports-et-loisirs/new-jump-mons-trampoline-park-666488"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-37248115",
+     "nom": "Théatre Royal",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "date"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour un spectacle sur la Grand-Place : humour, ballet, théâtre et concerts."
+     },
+     "sources": [
+      "https://theatreroyalmons.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "nom": "Charleroi",
+   "pays": "BE",
+   "lat": 50.4114,
+   "lon": 4.4446,
+   "conseils": [
+    {
+     "lieu": "vivyo-harper-cafe-bar-charleroi",
+     "nom": "Harper Café Bar",
+     "categorie": "bar",
+     "besoins": [
+      "jouer",
+      "cocktail"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour une partie de billard entre potes, avec un cocktail signature et des wings."
+     },
+     "sources": [
+      "https://www.elle.be/fr/84803-5-adresses-boire-verre-a-charleroi.html",
+      "https://harpersbar.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-le-carolopolitan-charleroi",
+     "nom": "Le Carolopolitan",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour un cocktail sur mesure : dis ce que tu aimes, Leeroy compose devant son bar."
+     },
+     "sources": [
+      "https://www.elle.be/fr/84803-5-adresses-boire-verre-a-charleroi.html",
+      "https://www.carolopolitan.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-manolo-bar-charleroi",
+     "nom": "Manolo Bar",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "cocktail"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour l'apéro du vendredi : jeu de dés, happy hour et tapas méditerranéennes."
+     },
+     "sources": [
+      "https://www.elle.be/fr/84803-5-adresses-boire-verre-a-charleroi.html",
+      "https://manolobar.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJLx0aCC8nwkcRZYCR8IFsAfQ",
+     "nom": "W Restaurant & Bar à Charleroi",
+     "categorie": "bar",
+     "besoins": [
+      "manger",
+      "cocktail"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour des cocktails et des tapas à partager, à côté des cuves d'une ancienne brasserie."
+     },
+     "sources": [
+      "https://www.dhnet.be/regions/charleroi/2025/02/07/cocktails-tapas-restaurant-le-w-ouvre-ce-vendredi-a-charleroi-a-la-place-de-la-manufacture-photos-BXKEHOHQCBA37KNTR6YLAQ52WU/",
+      "https://wcharleroi.be/",
+      "https://www.dhnet.be/regions/charleroi/2025/05/01/les-10-meilleurs-restos-de-charleroi-voici-la-selection-deric-boschman-TET664BQNBC35FUJHTQBBTNCAA/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJY19FlQ4mwkcR59o8HXSL8dw",
+     "nom": "Chez Duche",
+     "categorie": "restaurant",
+     "besoins": [
+      "local",
+      "manger"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour un repas de chez nous bien servi : frites maison et waterzooi, depuis 1993."
+     },
+     "sources": [
+      "https://guide.michelin.com/be/fr/hainaut/charleroi/restaurant/chez-duche",
+      "https://www.chez-duche.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-253709317",
+     "nom": "Restaurant Vilain",
+     "categorie": "restaurant",
+     "besoins": [
+      "date",
+      "vegetarien"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour partager à deux des petites assiettes surtout végétales, du jeudi au samedi."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/en/restaurants/vilain-charleroi-mont-sur-marchienne",
+      "https://www.vilainrestaurant.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJa5ScaeAlwkcRe48rOL5Q1gQ",
+     "nom": "L'APtit restaurant",
+     "categorie": "restaurant",
+     "besoins": [
+      "manger",
+      "calme"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un lunch de saison en semaine, tenu par un frère et une sœur, à la Ville Basse."
+     },
+     "sources": [
+      "https://www.gaultmillau.be/en/restaurants/laptit-charleroi",
+      "https://www.laptit.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJ6WQRBVAnwkcRtjQ4-1yh5Ho",
+     "nom": "Wan Thai Food",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "famille"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour les classiques thaïs préparés minute, dans un décor de cuisine de rue, à Châtelet."
+     },
+     "sources": [
+      "https://guide.michelin.com/be/fr/hainaut/chatelet_1063726/restaurant/wan-thai-food",
+      "https://www.wanthaifood.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJAfCSRXUmwkcROtwx0LQKCvo",
+     "nom": "Saveurs d'Asie",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "groupe"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour poser plusieurs plats vietnamiens au milieu de la table et goûter à tout."
+     },
+     "sources": [
+      "https://www.saveursdasie.be/",
+      "https://spinach.guide/venues/saveurs-d-asie-113407/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJj0UMJJMnwkcRkwe5hQhIw50",
+     "nom": "Ristorante Il Pastaio",
+     "categorie": "restaurant",
+     "besoins": [
+      "italien",
+      "date"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour des pâtes fraîches et de la truffe dans une famille sicilienne, à Châtelet."
+     },
+     "sources": [
+      "https://ilpastaio.eu/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "g-ChIJ3y-YVgsmwkcRmIym0NzIjGY",
+     "nom": "Pot-au-Pho",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "calme"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour un phở le midi dans un décor original, avec terrasse et jardin."
+     },
+     "sources": [
+      "https://www.cm-tourisme.be/en/a/pot-au-pho",
+      "https://www.potaupho.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-166058652",
+     "nom": "Le Rockerill",
+     "categorie": "activite",
+     "besoins": [
+      "danser",
+      "culture"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour un concert punk ou une nuit électro dans d'anciennes forges de Marchienne."
+     },
+     "sources": [
+      "https://www.rockerill.com/",
+      "https://www.cm-tourisme.be/fr/a/rockerill",
+      "https://www.dhnet.be/regions/charleroi/2025/08/05/la-culture-a-charleroi-de-a-a-z-aujourdhui-r-comme-rockerill-SDDXPSMIIFG35IC4XWFGPF36QA/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-474357353",
+     "nom": "Quai 10",
+     "categorie": "activite",
+     "besoins": [
+      "pluie",
+      "jouer"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour un film en version originale, puis des jeux vidéo et un verre au même endroit."
+     },
+     "sources": [
+      "https://www.quai10.be",
+      "https://www.cm-tourisme.be/fr/a/quai10"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q1955717",
+     "nom": "musée de la photographie à Charleroi",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "calme"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour des expos photo dans un ancien couvent, avec un parc derrière pour souffler."
+     },
+     "sources": [
+      "https://www.museephoto.be/",
+      "https://www.cm-tourisme.be/fr/a/musee-de-la-photographie"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-airspace-charleroi",
+     "nom": "Airspace Indoor Skydiving",
+     "categorie": "activite",
+     "besoins": [
+      "sport",
+      "groupe"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour voler sans avion : une soufflerie de 15 mètres et un instructeur avec toi."
+     },
+     "sources": [
+      "https://www.airspaceindoorskydive.be/fr/",
+      "https://www.cm-tourisme.be/fr/a/airspace-indoor-skydiving"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-charlerooms",
+     "nom": "Charlerooms",
+     "categorie": "activite",
+     "besoins": [
+      "groupe",
+      "jouer"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour résoudre une énigme en équipe en moins d'une heure, ou buzzer comme à la télé."
+     },
+     "sources": [
+      "https://charlerooms.be/v2/",
+      "https://www.cm-tourisme.be/fr/a/charlerooms"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "vivyo-brunchy-s-charleroi",
+     "nom": "Brunchy's",
+     "categorie": "activite",
+     "besoins": [
+      "brunch",
+      "manger"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour un brunch fait maison tous les jours jusqu'à 15 h, place du Manège."
+     },
+     "sources": [
+      "https://www.brunchys.be"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-505009326",
+     "nom": "Le Bois du Cazier",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "famille"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour comprendre la mine et la catastrophe de 1956, puis grimper sur les terrils."
+     },
+     "sources": [
+      "https://www.leboisducazier.be/",
+      "https://www.cm-tourisme.be/fr/a/bois-du-cazier"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-10181145050",
+     "nom": "Maniak Charleroi",
+     "categorie": "activite",
+     "besoins": [
+      "sport",
+      "potes"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour t'essayer au bloc entre potes, débutant ou pas, puis boire un verre au bar."
+     },
+     "sources": [
+      "https://charleroi.maniak.club/",
+      "https://www.cm-tourisme.be/en/a/maniak-charleroi-espace-de-grimpe"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-another-world",
+     "nom": "Another World",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour une aventure en réalité virtuelle, de 2 à 4 : énigmes ou jeux d'action."
+     },
+     "sources": [
+      "https://anotherworld.be/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "ajout-green-power-kart",
+     "nom": "Green Power Kart",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour une course de karts électriques sur 1 100 mètres de piste à deux étages."
+     },
+     "sources": [
+      "https://www.greenpowerkart.be/",
+      "https://www.cm-tourisme.be/fr/a/green-power-kart"
      ],
      "verifie_le": "2026-12-28"
     }
