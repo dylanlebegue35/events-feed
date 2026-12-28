@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T10:47:05",
+ "generated": "2026-12-28T17:34:31",
  "events": [
   {
    "id": "dt-6b33945c-897c-3ff9-b4da-6c0dac600359",
@@ -165,8 +165,8 @@
    "lon": 6.87347441196442,
    "start": "2026-12-26T14:00:00",
    "end": "2027-01-03T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJS9w8uGbGk0cRBaeyXKEjJWI/photos/AV-0GLfoqWuJU42-D7LZXhK73EJJ5_GbK2w0R0eA_dbbUUcB0bFG9E8Af6OxzqOl_G6eXvydyTqm4jB5Ypq8qb8tmln89FhZE2QRObTzd0ZgiJslJF1Pn-aGEN3_4Pj-Ft90dcNNpbJFeDVU0L0Nt4VsqcHAc_OcMgqCAWkul2q2aMnp4zH6R6FnQb7xHQyuvS-LzMxZvy2KoW0M2ioKy3czvBbhLj98W5IPxjeETv30_ywGHn_Yxc4SoUHlNidyYO7d3E5seZtbx4ecE3mJZm578wBLBEbjiTtX-ZqWDYtZwOsJ8xjvs54d0t_3WuWNqRctiVfyJk8pcZ0pVXp5fhSFmunP5chCSEMkAae_eAUsND4HamsvgYc360Z36dYko7Mi5KgEUsDhjghP4uoE2IJcNDtta3nO72s",
-   "image_credit": "Photo : Espace Tilleul · Emmanuel Emmanuel · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": null,
    "page_url": null,
    "summary": "Plus de 200 images de 23 photographes. Peintures d’Héloïse Cuny. Projection diaporama le 28 décembre à 20h30 à la MCL",
@@ -175,8 +175,7 @@
    "hours": "2 dates : sam. 26 déc. et sam. 2 janv.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-82be2dba-e449-3102-b242-837d273ba245",
@@ -236,31 +235,9 @@
    "image_credit": null,
    "url": "https://www.devoille.com/fr/visite-guidee-groupes/",
    "page_url": null,
-   "summary": "Visite guidée de la distillerie Dévoille à Fougerolles-Saint-Valbert",
+   "summary": "Découvrez les différentes étapes de la fabrication des eaux de vie : -la mise en œuvre des fruits (fermentation/macération) -la distillation avec nos superbes alambics en cuivre martelé -le vieillissement avec nos 3 magnifiques greniers où reposent 1200 bonbonnes d’eau de vie -la salle de mise en bouteilles, etc. -dégustation au choix. Du 1er juillet au 31 août : Du lundi au vendredi à 10h30 et à 15h30. Le reste de l’année : le mardi à 15h30. Sauf jours fériés. Visite guidée de 30 à 45 minutes",
    "price_from": null,
    "free": true,
-   "hours": "Heure non précisée (voir l'office de tourisme)",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-eaca35f0-1d27-3fa2-98c9-d6ed86d84459",
-   "title": "Spectacle pourquoi les chouettes font HOU ?",
-   "category": "theatre",
-   "venue": "Sapois",
-   "city": "Sapois",
-   "lat": 48.0238737601943,
-   "lon": 6.76769077777863,
-   "start": "2026-12-29T10:00:00",
-   "end": "2026-12-29T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Spectacle de 45 min pour petits et grands. Une parenthèse poétique et immersive dans l'imaginaire des histoires et les ambiances sonores des Vosges. Tarif libre mais raisonné",
-   "price_from": null,
-   "free": null,
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
@@ -276,7 +253,7 @@
    "lon": 6.41134,
    "start": "2026-12-29T15:30:00",
    "end": "2027-03-09T16:30:00",
-   "image": "https://img.openagenda.com/main/447360d1a3f04be1b1b65d7d39d77189.full.image.jpg",
+   "image": "https://img.openagenda.com/main/447360d1a3f04be1b1b65d7d39d77189.base.image.jpg",
    "image_credit": "© William Beekman",
    "url": "https://openagenda.com/pci-bourgogne-franche-comte/events/visite-guidee-de-la-distillerie-paul-devoille",
    "page_url": "https://openagenda.com/pci-bourgogne-franche-comte/events/visite-guidee-de-la-distillerie-paul-devoille",
@@ -287,6 +264,28 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Vivre le patrimoine culturel immatériel : Bourgogne-Franche-Comté)"
+  },
+  {
+   "id": "dt-eaca35f0-1d27-3fa2-98c9-d6ed86d84459",
+   "title": "Spectacle pourquoi les chouettes font HOU ?",
+   "category": "theatre",
+   "venue": "La Maison des Sons",
+   "city": "Sapois",
+   "lat": 48.0238737601943,
+   "lon": 6.76769077777863,
+   "start": "2026-12-29T17:30:00",
+   "end": "2026-12-29T23:00:00",
+   "image": "https://opendata.sitlor.fr/photos/776/hou-sapois-1_800x600.jpg",
+   "image_credit": "SYLVIE TRIBOULOT",
+   "url": null,
+   "page_url": null,
+   "summary": "Spectacle de 45 min pour petits et grands. Une parenthèse poétique et immersive dans l'imaginaire des histoires et les ambiances sonores des Vosges. Tarif libre mais raisonné",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-e17fd017-40a6-3d43-9925-b85d240b5ac7",
@@ -421,28 +420,6 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "dt-b94f4bca-7e41-318d-9ab4-1497d7b185d7",
-   "title": "Réveillon Saint-Sylvestre : dîner dansant",
-   "category": "party",
-   "venue": "Restaurant le Wagon",
-   "city": "Plombières-les-Bains",
-   "lat": 47.960109,
-   "lon": 6.451731,
-   "start": "2026-12-31T20:00:00",
-   "end": "2026-12-31T23:00:00",
-   "image": "https://opendata.sitlor.fr/photos/885/885007893_4_800x600.jpeg",
-   "image_credit": "Casino de Plombières-les-Bains",
-   "url": null,
-   "page_url": null,
-   "summary": "Dîner dansant au restaurant Le Wagon 109 €/pers (boissons comprises) dont 5 € de crédits de jeu* offerts Soirée dansante avec DJ Menu disponible sur notre site : Réservation et règlement par téléphone. Pour confirmer votre réservation, nous vous demanderons la totalité du règlement avant le vendredi 18 décembre au plus tard. LE REGISTRE DES ALLERGÈNES À DÉCLARATION OBLIGATOIRE CONTENUS DANS NOS PLATS EST DISPONIBLE SUR DEMANDE",
-   "price_from": 109.0,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
    "id": "dt-c73279da-aa25-3bcf-827c-9a5cd7c60fcf",
    "title": "Un après-midi à la ferme",
    "category": "family",
@@ -562,8 +539,8 @@
    "lon": 6.76242795344238,
    "start": "2026-12-31T19:30:00",
    "end": "2026-12-31T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5Y9XM63Kk0cRvmndZY9fLF0/photos/AV-0GLeYkmvLIx1I_IyewN43YjrmmWEkxZHJ0fRBAwwSiaRJHB7hmKUbvHRPT6RFApiQc_O2sY-zYv3fqp4zOHhNn-b9EzFz7DgHj21aLC3rxe7YgCGuVNlTg_K8Cif8m6lWbyS_Arqw8c9LJZ8TEq7pICZIZxHNemz9uTFJwl07O4oEVgldR2eNrkSRMWH1tmZVZjh3qx4cIJrJCERllvtLVYTRIphFehNYKKUwYrkKPMaLusGsW4QtpU29Uhw4RdGDc30BusnrHu8-u-MFMtvpNpoRj6Dk3_iBU33lUrBkHqt4s698VfyBTuP_RqwZEM_2TtX2SWJfK-yboiC8ZN_BCznhPhHhtz0zgFuZ4KBeTTFCu00-t1Ts6sIS-lrWO8qCpoJW9zRB5hyw9wUXSonFdPpyxfbVHmU",
-   "image_credit": "Photo : Salle de la médiathèque · Gerard Perry · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": null,
    "page_url": null,
    "summary": "Une soirée dansante et gourmande avec l'orchestre \"FOR DAD\" et un menu festif signé Gérard du Bistrot de Pierre, pour réveillonner dans la bonne humeur. Sur réservation",
@@ -572,8 +549,29 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "dt-b94f4bca-7e41-318d-9ab4-1497d7b185d7",
+   "title": "Réveillon Saint-Sylvestre : dîner dansant",
+   "category": "party",
+   "venue": "Restaurant le Wagon",
+   "city": "Plombières-les-Bains",
+   "lat": 47.960109,
+   "lon": 6.451731,
+   "start": "2026-12-31T20:00:00",
+   "end": "2026-12-31T23:00:00",
+   "image": "https://opendata.sitlor.fr/photos/885/885007893_4_800x600.jpeg",
+   "image_credit": "Casino de Plombières-les-Bains",
+   "url": null,
+   "page_url": null,
+   "summary": "Dîner dansant au restaurant Le Wagon 109 €/pers (boissons comprises) dont 5 € de crédits de jeu* offerts Soirée dansante avec DJ Menu disponible sur notre site : Réservation et règlement par téléphone. Pour confirmer votre réservation, nous vous demanderons la totalité du règlement avant le vendredi 18 décembre au plus tard. LE REGISTRE DES ALLERGÈNES À DÉCLARATION OBLIGATOIRE CONTENUS DANS NOS PLATS EST DISPONIBLE SUR DEMANDE",
+   "price_from": 109.0,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-f1f96fbd-f21b-3add-956f-a6d155a0f25b",
@@ -585,8 +583,8 @@
    "lon": 6.47008080052489,
    "start": "2026-12-31T20:00:00",
    "end": "2026-12-31T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJVRVqjtb2EUgRcIn9BpW6BPU/photos/Af18TIpidWTKd5OYDEoLmLGEdqQFNn_ogW5A7ptw6wa4NYuBS88P_WGVeiq3GTnPpPx9X0oIGVVDHGxhF7YPafMua_A56AHTk7DgXgj4mpJUYKNgulCg8qFQTR3u8kawt5qz23nsHlARZr_htDfM8Geb2ciD6vm9QLPLBqO-_cBGq23s8d_0BtRw6-DTz3_1gZxq55VgL0dwQ7qhC1pysPlx_aDRftoX5WaFo8gEn6rDs5sIbsu0oOjeNU6OSYtTJQQTaCuuYxPzoW1KCf6zAXnXn8ekmYEhVWVjyT8pK8VwKZHIydUn04-uM4YgGwXnP77G2Hur0y90VCQie28KqxIsl2Iw2G3fyHxlIIKQ1JEeJvQ_Dunc-B6cyrOzxY-Z9v84t0ZgM8nAQPcIC6MbJwY5fb_R48VOm6iJTtRhImHfSb4LGA",
-   "image_credit": "Photo : CENTRE DES CONGRES - Salle du Chat Botté · Centre Des Congrès · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": null,
    "page_url": null,
    "summary": "La Société des Fêtes d'Épinal organise deux bals. - Le bal de la Saint-Sylvestre qui se tiendra au centre des congrès d'ÉPINAL avec l'orchestre de variétés Goldfinger. Repas au tarif de 70 € par personne, avec l'apéritif offert, soupe à l'oignon et cotillons. Boissons non comprises. Renseignements et inscriptions au ou - Le bal du Gui aura lieu exceptionnellement cette année au Centre Culturel de GOLBEY avec l'orchestre de variétés et musette",
@@ -595,8 +593,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-fb6bef87-03fc-3fa0-847d-f0babb12b78b",
@@ -608,8 +605,8 @@
    "lon": 6.439328,
    "start": "2026-12-31T20:00:00",
    "end": "2026-12-31T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJjdTZBp8Kk0cRyf1aasSE0uU/photos/AV-0GLc5IMY8zdE44jiTT_0mAVdyUcoP7hWmU5mRYg03fU04alrEoQKdXNYI0eLaH4v51msRrVDgP350_XPASzUNLm5Kliw_gTE5wDpQOTqBBVK9uLWmfdchENRt2wypxouCMIz3Cl04yAYCYftpsUPZKjKGpPkTVGmklvP-8JBEBLcBWGUWXzlhHoFfc_26lEDipv5fwX-NfPGc0kJY8RNVoPo-uOnliPx9PXBrYM81lBzekR_9iz7WsbzW83xoO_ILkZhzBN96zpWh574DaqK9IcNCh6NJAfwxmn8yty4Nnr3bsTeqFtIlbVmkcPWhZJMic--CihAshWhOqGDPd9b8yVfIRfhVyshu63fZ6k2gcCCOZA60MKYCRWxZCrlV0gKyP5Wk8lFiH02yAzFFcLg3-Lg9e-3f664",
-   "image_credit": "Photo : Centre Culturel · Gerard Mangin · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": null,
    "page_url": null,
    "summary": "Permanence pour les réservations pour les Deux Bals les samedis 12 -19-et 26 décembre au local de la Société des Fêtes à Epinal",
@@ -618,8 +615,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-d4c1b25b-e6dd-3840-88c8-0f500028dd3c",
@@ -675,7 +671,7 @@
    "lon": 6.465311,
    "start": "2027-01-04T08:30:00",
    "end": "2027-03-05T17:00:00",
-   "image": "https://img.openagenda.com/main/61c773bf2eff4310afa91620dc6e98e2.full.image.jpg",
+   "image": "https://img.openagenda.com/main/61c773bf2eff4310afa91620dc6e98e2.base.image.jpg",
    "image_credit": "CD88",
    "url": "https://openagenda.com/culture/events/dapres-nature-carnet-de-voyage",
    "page_url": "https://openagenda.com/culture/events/dapres-nature-carnet-de-voyage",
@@ -697,8 +693,8 @@
    "lon": 6.46970272064209,
    "start": "2027-01-09T11:30:00",
    "end": "2027-01-09T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJVRVqjtb2EUgRcIn9BpW6BPU/photos/Af18TIrjnxP5NvXLso27CfCT8eomw9hftc0aeXRMdqzXbGtBHQRnb7gvNXoGUbQd71Kl48SKuWoCWnK6ow61mMjbAuGZQz6CmJ8RADdWejIOrZbXL7KT_A_kXbLZpzR7BoXBPzakPV86DKW4xZL1ohXL2n1wwkMIbbnTE8jG39H-PzY_qF4OCtw6t14tkRUb9Za4FA1gQHQPGrLxH0QTAYXqvq80BdvghS_YOGD74ESaf9ajKJomKAD9H8v_Zjb1rXSnd8_Lwd_FourMGkrqNedYQz1Ky_qcuG6wGG8D962ibSTaHdKNeKP4yXwZpAk0EUj7bt_z4hw0A2D1DeXjyQzDMcAmitNNTnNbjSErpsV3HIpqmSCsWe5vOfx1N0_2NtUO4XmCWVQz__DRJo4_QYPgFTVO56x6yGaKhpVI75nKyCkFVg",
-   "image_credit": "Photo : Centre des Congrès · Centre Des Congrès · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": null,
    "page_url": null,
    "summary": "Les Even'Toqués ORGANISENT UNE RACLETTE GÉANTE ! Ensemble, festoyons autour du terroir vosgien ! Rendez-vous pour une journée festive dans une ambiance chaleureuse de chalet après-ski. Ensemble, festoyons autour du terroir vosgien ! Événement organisé avec Les Even'Toqués et l 'association Les Toqués Solidaires au profit de la lutte contre la maladie de Charcot. Places limitées !!!",
@@ -707,8 +703,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-12bcdcab-350d-369c-965c-81ade8ece66e",
@@ -742,7 +737,7 @@
    "lon": 6.451548,
    "start": "2027-01-10T14:00:00",
    "end": "2027-01-10T16:20:00",
-   "image": "https://img.openagenda.com/main/5ebb9476c5ac48cd834481cf41cc8a07.full.image.jpg",
+   "image": "https://img.openagenda.com/main/5ebb9476c5ac48cd834481cf41cc8a07.base.image.jpg",
    "image_credit": null,
    "url": "https://openagenda.com/scare/events/casse-noisette-the-royal-ballet-7055934",
    "page_url": "https://openagenda.com/scare/events/casse-noisette-the-royal-ballet-7055934",
@@ -808,8 +803,8 @@
    "lon": 6.444018,
    "start": "2027-01-14T18:30:00",
    "end": "2027-01-14T22:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJfftHpoigk0cRKUz0p0Avx04/photos/Af18TIoWZTuPHKs5DlW_lyIX6rkQDz6v8qw22wkDtbEUoTcg1-iv46byt4n85-OhiwGLS1CR5fKyROpwu38bMPUKlF-hDlCrZ_1aq7d92Cx_j8SuHvh3rNbqYeh7Q8SviNeFpAMQX6HPzvPaokk6LnwuteS5n0DnmJqkEvtBeqP3oG3VVOErtKhwUiYtfF-pMcPdJA4ckKwWPYcKEwSjvRXmTQgy-N3whTJQtTKXPGX5cHK8eO594FWNR__1TK15RrJsBWyX8RIxuFhxrJMZL2fw_zdNPOoVOcl46-4xD8xKE7zLzLd-lX-bNDYqLGjVlcmV5tw-LFQz0621ge9yYBfzQFiEB9-5vGojO5EdD_QGDOULrqWnt78Ql1zlZf7dWJ4R51ymYM-kSjQiX21nFJPSDbWcWhQcqexFLJYxUpKqnYh81w",
-   "image_credit": "Photo : La Souris Verte · La Souris Verte · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": "https://lasourisverte-epinal.fr/agenda/soiree-de-lancement/",
    "page_url": "https://lasourisverte-epinal.fr/agenda/soiree-de-lancement/",
    "summary": "Soirée gratuite avec quatre groupes locaux sur la petite scène",
@@ -825,8 +820,7 @@
     "concert",
     "entre potes"
    ],
-   "source": "Site officiel du lieu",
-   "image_lieu": true
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-82786205-ba77-3876-8792-8fd18c813507",
@@ -882,8 +876,8 @@
    "lon": 6.86100214004516,
    "start": "2027-01-16T12:00:00",
    "end": "2027-01-16T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJqcFuY1vGk0cR8FvDpXLm8EY/photos/AV-0GLdJW1AH_aW27JRcFrIw_FNyrdvMPqe_aFGdENPq0N4bW-KZ9eT0wKF_s5_7EEF29nhwUg3s5sEhj_mLJFQkor9oJCA4q72-qHet1xANK7Cyx5LcH7LIDoKhfun-LeZWSXM50COZbZVjXx5HwgewMovUxH5JtA08zMsIBZmeqoJ087OBw2xoSMM3dSKkblGl0Qc96Iwmr0F_KOJdP2XjXWvOjYgwuENqlsar2lwHGiZ5Lt94Ctep1lhBF5ALwAbiHghpcTSAujJdWQcCvGZrnmRZ7EsMFMiAakbLWL1GXXfx-4ZUbTbB9-ROIvoPFrzRwTGTyHgQ_ySdvrlCLbGR09GNBh-N2n-kM5bzVSht6asfjWXzMVURbv-LOG9cVjW4bhvPOCti8UndoRycu7t-hYSoyCL5nCpmlzcSlVZFYpjr",
-   "image_credit": "Photo : Espace L.A.C · Florent Mercier · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": null,
    "page_url": null,
    "summary": "Une journée aux saveurs du terroir vosgien autour d’un grand banquet avec munstiflette, animations, fanfare, orchestre et DJ. Dress code « Les Bronzés font du ski ». Tombola solidaire pour la lutte contre la maladie de Charcot",
@@ -892,8 +886,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-18e39359-20ca-3a66-9e6c-3a241bd2d807",
@@ -993,8 +986,8 @@
    "lon": 6.452529,
    "start": "2027-01-22T20:30:00",
    "end": "2027-01-22T22:30:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5-6q0I6gk0cRZubU815flbc/photos/Af18TIpXZEFGSBbL57ovWr1eod9h4dHvCSEgqGDGgyHnUV0amwxc8TjwN-cQr5BW60xCNFKwaeGmpGygnks18fu0o5uMXiAgFv6aNTxdCxOWRpkyW7vHwp8WQSN_5IbAlQljJbOy2Y_32cz37MmldwHJo25oiSQJLbcC6qGgMGxAT94DVBAEFxy9Czt3ofM40OJqV2PkADuknGfv-pAAI6wdzTW4PmyILIyChFkE1o4bnNmgLIJbhg3neXE9c_r7CXlhSNDyODf0H4uqNqIrSSy62s3DnHFzOpF_XzJIR3xmFgPZEglOvP7CROJEdxMAZ7Q78C-ezm5JxeYe4e-zh3tlld1skBQhz3uHCFSmbHYiOYXIObOq4U0dqutEFA9N2L13yR34uB1fKglbrd0JEz-WNljdze673J0",
-   "image_credit": "Photo : Auditorium de la Louvière · Ranjith Kumar Batrody · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": "https://openagenda.com/fnac-spectacles/events/laffaire-est-dans-le-sac-tournee-9619821",
    "page_url": "https://openagenda.com/fnac-spectacles/events/laffaire-est-dans-le-sac-tournee-9619821",
    "summary": "Une comédie délicieusement cruelle ! Vous vous tordrez de rire, vous vous plierez en quatre, vous rentrerez mieux dans notre sac !",
@@ -1003,8 +996,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)",
-   "image_lieu": true
+   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "tm-ZkyMmBwZ1A7uEFE",
@@ -1016,8 +1008,8 @@
    "lon": 6.45238,
    "start": "2027-01-23T20:00:00",
    "end": "2027-01-23T20:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5-6q0I6gk0cRZubU815flbc/photos/Af18TIpqNF3sVxDwtUYNW_0s9He13xv7s_q7t50nQQRqKrS0Tkvv3P1u-V55ylYLKAsQv94v2P0NMVVgx1UAYfc2NwtS5FysSEc0xVs4QfiAP1vZLDGOg7IzLxFHE6Fxxh3ApfgXekE1A6pb109oQDJaxmTKFVqBAQ2mzgPEr9MPywHDEaQW8v2_oecW_Ago69U9J_7-dIqdXE4iXDoROd7Sx_WIPvxfeCkOBC_BazDpCKzuB4aLNfs54_vAyQrMOzF915ooC4ze4J3ISy37YW_XMWIJaAx-W02eHsoePML7w3cDd1BHPyVmcpzEMDogsB7WPiRAM-E6GrwsmXNaA-fyWgkI3iY2T28N0FRl0eZgzmVbuyUDNJujR_cXuDz_eOEkFeVlgXFyFZGZA1_y1aU5waJNfI_Zb2E",
-   "image_credit": "Photo : AUDITORIUM DE LA LOUVIERE · Ranjith Kumar Batrody · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": "https://www.ticketmaster.fr/fr/manifestation/faites-l-amour-pas-des-gosses-billet/idmanif/665063/idtier/18864121",
    "page_url": null,
    "summary": "Faites l'amour, pas des gosses à Épinal, AUDITORIUM DE LA LOUVIERE",
@@ -1026,8 +1018,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster",
-   "image_lieu": true
+   "source": "Ticketmaster"
   },
   {
    "id": "tm-ZkyMmBwZ1A71KZ7",
@@ -1039,8 +1030,8 @@
    "lon": 6.45238,
    "start": "2027-01-23T20:30:00",
    "end": "2027-01-23T20:30:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5-6q0I6gk0cRZubU815flbc/photos/Af18TIpqNF3sVxDwtUYNW_0s9He13xv7s_q7t50nQQRqKrS0Tkvv3P1u-V55ylYLKAsQv94v2P0NMVVgx1UAYfc2NwtS5FysSEc0xVs4QfiAP1vZLDGOg7IzLxFHE6Fxxh3ApfgXekE1A6pb109oQDJaxmTKFVqBAQ2mzgPEr9MPywHDEaQW8v2_oecW_Ago69U9J_7-dIqdXE4iXDoROd7Sx_WIPvxfeCkOBC_BazDpCKzuB4aLNfs54_vAyQrMOzF915ooC4ze4J3ISy37YW_XMWIJaAx-W02eHsoePML7w3cDd1BHPyVmcpzEMDogsB7WPiRAM-E6GrwsmXNaA-fyWgkI3iY2T28N0FRl0eZgzmVbuyUDNJujR_cXuDz_eOEkFeVlgXFyFZGZA1_y1aU5waJNfI_Zb2E",
-   "image_credit": "Photo : AUDITORIUM DE LA LOUVIERE · Ranjith Kumar Batrody · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": "https://www.ticketmaster.fr/fr/manifestation/magali-ripoll-billet/idmanif/652250/idtier/18864121",
    "page_url": "https://openagenda.com/fnac-spectacles/events/magali-ripoll-concert-5083488",
    "summary": "MAGALI RIPOLL à Épinal, AUDITORIUM DE LA LOUVIERE",
@@ -1049,8 +1040,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster",
-   "image_lieu": true
+   "source": "Ticketmaster"
   },
   {
    "id": "dt-961c3c07-c6a1-3deb-b66c-6c0580dfb480",
@@ -1088,7 +1078,7 @@
    "image_credit": null,
    "url": null,
    "page_url": null,
-   "summary": "Bal'Rock de Saint-Bresson à Saint-Bresson",
+   "summary": "Le Bal'Rock s'invite à Saint-Bresson le vendredi 29 janvier ! Envie de passer une soirée conviviale et de profiter d'une ambiance chaleureuse en plein hiver ? Rendez-vous à la Salle des Fêtes dès 19h ! Au programme : une ambiance musicale pop-rock variée (rock'n'roll, années 80', pop...), une piste pour danser, un bar pour partager un verre entre amis, une petite restauration pour régaler vos papilles et un espace jeux de société animé par La Comté Ludique. Que vous soyez plutôt danse, musique",
    "price_from": null,
    "free": true,
    "hours": "Heure non précisée (voir l'office de tourisme)",
@@ -1194,8 +1184,8 @@
    "lon": 6.452529,
    "start": "2027-01-30T20:30:00",
    "end": "2027-01-30T22:30:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5-6q0I6gk0cRZubU815flbc/photos/Af18TIpXZEFGSBbL57ovWr1eod9h4dHvCSEgqGDGgyHnUV0amwxc8TjwN-cQr5BW60xCNFKwaeGmpGygnks18fu0o5uMXiAgFv6aNTxdCxOWRpkyW7vHwp8WQSN_5IbAlQljJbOy2Y_32cz37MmldwHJo25oiSQJLbcC6qGgMGxAT94DVBAEFxy9Czt3ofM40OJqV2PkADuknGfv-pAAI6wdzTW4PmyILIyChFkE1o4bnNmgLIJbhg3neXE9c_r7CXlhSNDyODf0H4uqNqIrSSy62s3DnHFzOpF_XzJIR3xmFgPZEglOvP7CROJEdxMAZ7Q78C-ezm5JxeYe4e-zh3tlld1skBQhz3uHCFSmbHYiOYXIObOq4U0dqutEFA9N2L13yR34uB1fKglbrd0JEz-WNljdze673J0",
-   "image_credit": "Photo : Auditorium de la Louvière · Ranjith Kumar Batrody · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": "https://openagenda.com/fnac-spectacles/events/arnaud-demanche-beaux-tout-nus-tournee-9586163",
    "page_url": "https://openagenda.com/fnac-spectacles/events/arnaud-demanche-beaux-tout-nus-tournee-9586163",
    "summary": "Présenté par Tamam Prod.Alors qu’il est anorexique, une femme lui lance lors son premier rendez-vous amoureux : « Les mecs qui ont l’air de sortir d’Auschwitz, je peux pas",
@@ -1204,8 +1194,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)",
-   "image_lieu": true
+   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "dt-58555134-5a3e-3415-9f43-535440efbab4",
@@ -1239,8 +1228,8 @@
    "lon": 6.471435,
    "start": "2027-02-03T10:00:00",
    "end": "2027-02-04T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJVRVqjtb2EUgRcIn9BpW6BPU/photos/AV-0GLebZn0IKA4iFFIr0vbcd5EyS2E2hXtT71uSUNjWTqqGrqzKnkSdxCOv_u-fKWFK48rq3O6K-oP6m9k7TDNRJ7te3TBmlbIRFPybd0CN_NLca-Nrj6omdagnYfaFTS8_UFzkAcWVERQXqKWMIMrDnBfxScRwv16f5Tww8zTsV-u2yMhYmGeEGMFNLLi9HzPyqB87TGIc6AI-4qVUehG02l3sTjDeI3y55HUy4HXY-WYni-xDnpJwF5D9ig5pgxsO2Hr2UtFc9Gu09Gs_JjY1AHBszNl2kJSj6SeF6EPAUbLqSD3A3m0zHb0IutSfjE72nooC9bXY4IhPoPdG7l6A66dWFi_RnvCOJdoL3drxOzHYetJOSQgVlB4MfpySKBJYs-387EoDN_2yDOkbyt31EFmVtLngsi7B2V4m47EHDHXmCw",
-   "image_credit": "Photo : Centre des Congrès · Centre Des Congrès · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": "https://www.events-epinal.com/elit-days-e43.html",
    "page_url": null,
    "summary": "Le Centre des Congrès d'Épinal accueille les Elit'days, un rendez-vous incontournable des acteurs de la filière élevage ! Pour cette édition exceptionnelle, l'événement accueille également l'Expo Umotest, habituellement organisée à Besançon. Au programme : concours interrégional de génisses Holstein, présentations génétiques, vente aux enchères, découvertes des métiers et temps d'échanges entre éleveurs, professionnels et étudiants. Deux journées pour partager les savoir-faire, découvrir les",
@@ -1249,8 +1238,7 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-5c338f83-0bf8-385a-bc06-62bb5eb9acc9",
@@ -1284,8 +1272,8 @@
    "lon": 6.452529,
    "start": "2027-02-04T20:00:00",
    "end": "2027-02-04T22:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5-6q0I6gk0cRZubU815flbc/photos/Af18TIpXZEFGSBbL57ovWr1eod9h4dHvCSEgqGDGgyHnUV0amwxc8TjwN-cQr5BW60xCNFKwaeGmpGygnks18fu0o5uMXiAgFv6aNTxdCxOWRpkyW7vHwp8WQSN_5IbAlQljJbOy2Y_32cz37MmldwHJo25oiSQJLbcC6qGgMGxAT94DVBAEFxy9Czt3ofM40OJqV2PkADuknGfv-pAAI6wdzTW4PmyILIyChFkE1o4bnNmgLIJbhg3neXE9c_r7CXlhSNDyODf0H4uqNqIrSSy62s3DnHFzOpF_XzJIR3xmFgPZEglOvP7CROJEdxMAZ7Q78C-ezm5JxeYe4e-zh3tlld1skBQhz3uHCFSmbHYiOYXIObOq4U0dqutEFA9N2L13yR34uB1fKglbrd0JEz-WNljdze673J0",
-   "image_credit": "Photo : Auditorium de la Louvière · Ranjith Kumar Batrody · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": "https://openagenda.com/fnac-spectacles/events/david-voinson-avant-nous-tournee-2635050",
    "page_url": "https://openagenda.com/fnac-spectacles/events/david-voinson-avant-nous-tournee-2635050",
    "summary": "Présenté par Mic Drop Production LR-24-006196.DAVID VOINSONAvant NousNouveau spectacleC'est ce moment avant la rencontre, avant le couple, avant le « NOUS »",
@@ -1294,31 +1282,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)",
-   "image_lieu": true
-  },
-  {
-   "id": "dt-f438fd5d-9d32-3ebe-a758-bccd9312b5be",
-   "title": "Cafe Chanson avec Emanuel Bemer - L’Impossible Anthologie de la Chanson française",
-   "category": "theatre",
-   "venue": "Lavoir-Théâtre Georges Brassens",
-   "city": "Épinal",
-   "lat": 48.175593,
-   "lon": 6.446352,
-   "start": "2027-02-05T10:00:00",
-   "end": "2027-02-05T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJHQrA5Iagk0cRxSB3xAiVGDg/photos/Af18TIodGIEhd1GyAzxb3fEIqK4NNBxVd9gCC2QyF60_b0jgCwfShX2PODiSY8GWwW2MXE9uzIRb3LJbFS7PLnEaAlofsZjGjetkNvZlGnIGToRNbMaoD0BWl68IcCgYoqTz_rayrMNh9uqqie7DSnVarZBn5j0YKnTS35UYp7fqMXEeR4QP32L7Gxi3WXdZZxSbdc9FF4KSceKKJsDP1LV0StOxYhLRjl2zMwTFhdlRSRy4P5ldY0Bccq8bREPP8oYTQ16n8A4LWfvDwQ1PaiLLFvwgg5mUH4XkZlMknFcLVmZDY7684zXf7I5JwNkPqH51uzJHRZJlfIn5o2rFTxyTm3j-DKvAQmNu46TkThXDdky6ESTpLqUtQq4j6x1n9ooGq2ouepSrqgjfE-e5LO7nRd2hrpg",
-   "image_credit": "Photo : Lavoir-Théâtre Georges Brassens · Dorian HAYOTTE · Google Maps",
-   "url": null,
-   "page_url": null,
-   "summary": "Plus qu’une invitation, ce spectacle est une urgence au voyage. Avec 14 langues étrangères qui nous transportent de l’Amérique du Sud aux Antilles, du Japon à la Hollande, de l’Algérie à l’Allemagne, Emanuel Bémer annonce le premier tour du monde en forme de tour de chant ET le premier tour du monde au bilan carbone irréprochable. Sans jamais tomber dans l’imitation ni la caricature, le chanteur et son guitariste Christophe Blondé (\"Poet\"), rendent un hommage iconoclaste et inédit à ces",
-   "price_from": null,
-   "free": null,
-   "hours": "Heure non précisée (voir l'office de tourisme)",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "oa-72040609",
@@ -1330,8 +1294,8 @@
    "lon": 6.452529,
    "start": "2027-02-05T20:30:00",
    "end": "2027-02-05T22:30:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5-6q0I6gk0cRZubU815flbc/photos/Af18TIpXZEFGSBbL57ovWr1eod9h4dHvCSEgqGDGgyHnUV0amwxc8TjwN-cQr5BW60xCNFKwaeGmpGygnks18fu0o5uMXiAgFv6aNTxdCxOWRpkyW7vHwp8WQSN_5IbAlQljJbOy2Y_32cz37MmldwHJo25oiSQJLbcC6qGgMGxAT94DVBAEFxy9Czt3ofM40OJqV2PkADuknGfv-pAAI6wdzTW4PmyILIyChFkE1o4bnNmgLIJbhg3neXE9c_r7CXlhSNDyODf0H4uqNqIrSSy62s3DnHFzOpF_XzJIR3xmFgPZEglOvP7CROJEdxMAZ7Q78C-ezm5JxeYe4e-zh3tlld1skBQhz3uHCFSmbHYiOYXIObOq4U0dqutEFA9N2L13yR34uB1fKglbrd0JEz-WNljdze673J0",
-   "image_credit": "Photo : Auditorium de la Louvière · Ranjith Kumar Batrody · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": "https://openagenda.com/fnac-spectacles/events/pv-presque-vrai-tournee-6157814",
    "page_url": "https://openagenda.com/fnac-spectacles/events/pv-presque-vrai-tournee-6157814",
    "summary": "Dans « PRESQUE VRAI », PV nous embarque dans une ode à l’imagination où l’enfant solitaire qu’il était devient un adulte qui affronte ses failles et ses difficultés avec sincérité et beaucoup de",
@@ -1340,8 +1304,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)",
-   "image_lieu": true
+   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "dt-4273848e-5ba4-3cb6-aed8-ff09bd91df19",
@@ -1375,8 +1338,8 @@
    "lon": 6.79235074047547,
    "start": "2027-02-07T12:00:00",
    "end": "2027-02-07T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJs5p3blW_k0cRpK5QIgxcwmk/photos/Af18TIokr_VRehCPSRW_eur2QT0oHqeRC_GOLhObCjNm4Hdcdr-W4MbRZE6XQOEuWRD3sJdpxL8y4ZQYyHG0FVQY-nbMgPwwOEG09MP3SGY4fSW4WFL5IrE6SwJ7hYPGZ5lDnJWjTarjm4VvhdQ10dVXOvBcOQQmN6lF7JIvO0G-sAAGe9qBUWotbdeA2qGX1XPXxvls3WYGz-3FPu2yFrmrQgfWdrroxHMQt29jeSmtfqBjhgXlec9dsUb--UTs-14h88z9ZUgKXPKxpU_gwvQa1UW2essIAWGrNhXT1c9031g9UK88bn3LlH1ZsfYiu6CAMRKdR8goU4yYOShzrChINTZZAjxaR5lTpQ55prziPWxBC0XaGzx-U5L5YDRVPdYLzABptJo5YU6BySr89gDAfQKK5DQ",
-   "image_credit": "Photo : Salle des fêtes · Lionel M · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": null,
    "page_url": null,
    "summary": "Repas dansant. Sur inscription par téléphone",
@@ -1385,8 +1348,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "oa-48030452",
@@ -1398,8 +1360,8 @@
    "lon": 6.452529,
    "start": "2027-02-13T20:30:00",
    "end": "2027-02-13T22:30:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5-6q0I6gk0cRZubU815flbc/photos/Af18TIpXZEFGSBbL57ovWr1eod9h4dHvCSEgqGDGgyHnUV0amwxc8TjwN-cQr5BW60xCNFKwaeGmpGygnks18fu0o5uMXiAgFv6aNTxdCxOWRpkyW7vHwp8WQSN_5IbAlQljJbOy2Y_32cz37MmldwHJo25oiSQJLbcC6qGgMGxAT94DVBAEFxy9Czt3ofM40OJqV2PkADuknGfv-pAAI6wdzTW4PmyILIyChFkE1o4bnNmgLIJbhg3neXE9c_r7CXlhSNDyODf0H4uqNqIrSSy62s3DnHFzOpF_XzJIR3xmFgPZEglOvP7CROJEdxMAZ7Q78C-ezm5JxeYe4e-zh3tlld1skBQhz3uHCFSmbHYiOYXIObOq4U0dqutEFA9N2L13yR34uB1fKglbrd0JEz-WNljdze673J0",
-   "image_credit": "Photo : Auditorium de la Louvière · Ranjith Kumar Batrody · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": "https://openagenda.com/fnac-spectacles/events/les-normales-se-font-des-films-tournee-4299143",
    "page_url": "https://openagenda.com/fnac-spectacles/events/les-normales-se-font-des-films-tournee-4299143",
    "summary": "Présenté par 20H40 Production (2-1117634).Avec des millions de vues sur les réseaux et à force de se faire des films, ils ont décidé d’en faire un spectacle",
@@ -1408,8 +1370,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)",
-   "image_lieu": true
+   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "dt-3a3c6c31-7561-39f4-a155-ebec3090aeff",
@@ -1443,7 +1404,7 @@
    "lon": 6.445167,
    "start": "2027-02-15T08:15:00",
    "end": "2027-02-16T16:30:00",
-   "image": "https://img.openagenda.com/main/a890181c69e244919b624dcf1c260983.full.image.jpg",
+   "image": "https://img.openagenda.com/main/a890181c69e244919b624dcf1c260983.base.image.jpg",
    "image_credit": null,
    "url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-epinal",
    "page_url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-epinal",
@@ -1531,8 +1492,8 @@
    "lon": 6.45399497915534,
    "start": "2027-02-20T20:30:00",
    "end": "2027-02-20T23:00:00",
-   "image": "https://vivyo-inbox.dylanlebegue35.workers.dev/photo?ref=places/ChIJ5-6q0I6gk0cRZubU815flbc/photos/Af18TIoTKcheGMqdW0BKi1DbmWRzHcGCaFlH7TnVZFOuaSzHmsFYsMf6BMLFilW1qPABDPv5ejH5iXoPkFOTBpSMA62VyA6fuP_gB3zvUDmt30W5LmbIJxMAK46m1DjE_Z532v7snRrtCt_63KvpXLCTrupHhX_iOmBp1Cs-yPBlgGbL8OEfuGEoq--EAmLK0qxcnBSulT3yjxS3QWnHysIkCSQ8OEke5LUiFDaf3Uaq8zN5LqwcxpV5XhDd4DcF3gTXhqviq_aD4zMKE9a1OEtIUSmNd_UMGk1k3IzKjvT_xL8QGiuvYNLmb3XxHkggBw-uP16QMvFzio5RTbe-wExOQMqLWQm2lPsJXZek5vSufmITbkDV_A9b8NfjhSu8WhbcxvZD9hpITjIzfTt0HQLLM-kcs85aj9g",
-   "image_credit": "Photo : Auditorium de la Louvière · Ranjith Kumar Batrody · Google Maps",
+   "image": null,
+   "image_credit": null,
    "url": null,
    "page_url": null,
    "summary": "BOUL'MICH SWING Plongez dans l'univers singulier de Boris Vian, artiste incontournable du XXe siècle, écrivain, poète, trompettiste et auteur de chansons devenues intemporelles. À travers ce récital empreint d'élégance et de fantaisie, Boul'Mich Swing vous invite à redécouvrir les textes et les mélodies d'un créateur libre, sensible et profondément moderne. Dans une ambiance résolument jazz, portée par une mise en espace signée Marc Guépratte, les musiciens font revivre avec passion l'esprit et",
@@ -1541,8 +1502,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
+   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "dt-326a3c10-5795-3f8f-8573-91a88ab32167",
