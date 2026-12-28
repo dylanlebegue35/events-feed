@@ -19,7 +19,7 @@ from urllib.parse import quote, urlsplit
 
 from page_text import fetch, to_text
 import fiches                     # 2/12/2026 : fiches complètes (prix détaillés, horaires, billets, adresse)
-from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons, remplace_par_choisi   # 30/11/2026 : libellés des restos, doublons
+from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons, remplace_par_choisi, corriger_doublons_relus   # 30/11/2026 : libellés des restos, doublons
 import salles_sport                 # salles de sport : salles_sport.json, jamais de recherche de photo
 import adresses_hebergements as adresses_h   # 15/12/2026 : adresses vivyo.app/lieu/<adresse> des hôtels (hebergements.json)
 import fastfood                     # friteries et burgers : fastfood.json (12/12/2026)
@@ -3189,6 +3189,7 @@ def build_places():
     # comme le fait de toute façon le tri par identifiant plus bas.
     vus_id = set()
     lieux = [p for p in lieux if not (p.get("id") in vus_id or vus_id.add(p.get("id")))]
+    lieux = corriger_doublons_relus(lieux, _review().get("doublons") or {})   # 28/12 : doublons relus à la main
     # même site web, à moins de 150 m, même famille de lieux = un seul lieu (Contes de Salme / Goûts et Merveilles, Vielsalm)
     lieux, fusions = fusionner_doublons(lieux, own_site)
     if fusions and fusions[0][2].startswith("garde-fou"):

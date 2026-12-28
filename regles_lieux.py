@@ -334,6 +334,20 @@ def fusionner_doublons(lieux, own_site=lambda name, url: False):
     return [p for k, p in enumerate(lieux) if k not in retires], fusions
 
 
+def corriger_doublons_relus(lieux, relus):
+    """Doublons vus à l'œil que la règle ci-dessus ne peut pas voir (un bar Google et la même adresse rangée « arcade » par
+    OpenStreetMap : deux familles). `relus` = lieux_villes_revue.json → « doublons » : {id retiré: {"garde": id, "kind",
+    "kind_label"}}. Rien n'est retiré si la fiche à garder n'est pas là : le lieu ne disparaît jamais."""
+    par_id = {p.get("id"): p for p in lieux}
+    retires = set()
+    for retire, regle in relus.items():
+        garde = par_id.get(regle.get("garde"))
+        if garde is not None:           # fiche à garder absente : rien n'est retiré
+            garde.update({f: regle[f] for f in ("kind", "kind_label") if regle.get(f)})
+            retires.add(retire)
+    return [p for p in lieux if p.get("id") not in retires]
+
+
 # ------------------------------------------------------------------ 3. lieux ajoutés à la main (lieux_choisis.json)
 
 def remplace_par_choisi(p, chosen, bar_km=0.3):
