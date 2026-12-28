@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-28T02:28:00",
+  "genere": "2026-12-28T13:48:35",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -40,16 +40,18 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 57134,
-      "ia_a_trouve": 27,
-      "gardes": 27,
+      "page_caracteres": 55636,
+      "ia_a_trouve": 29,
+      "gardes": 29,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 42354,
+      "page_caracteres": 42376,
       "ia_a_trouve": 124,
       "gardes": 124,
       "ecartes": 0,
@@ -81,10 +83,10 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13546,
-      "ia_a_trouve": 1,
+      "page_caracteres": 13543,
+      "ia_a_trouve": 3,
       "gardes": 1,
-      "ecartes": 0,
+      "ecartes": 2,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -101,10 +103,12 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10717,
+      "page_caracteres": 10917,
       "ia_a_trouve": 9,
-      "gardes": 6,
-      "ecartes": 3,
+      "gardes": 5,
+      "ecartes": 4,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -119,10 +123,12 @@
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 6263,
+      "page_caracteres": 6430,
       "ia_a_trouve": 3,
-      "gardes": 2,
-      "ecartes": 1,
+      "gardes": 3,
+      "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -137,19 +143,23 @@
     {
       "source": "Rockerill (Charleroi)",
       "ok": true,
-      "page_caracteres": 12023,
+      "page_caracteres": 12458,
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Fuse (Bruxelles)",
       "ok": true,
-      "page_caracteres": 8025,
+      "page_caracteres": 6063,
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -213,8 +223,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -239,10 +247,14 @@
       "source": "The Music Village (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-25",
-      "ia_a_trouve": 38,
-      "gardes": 35,
-      "ecartes": 3
+      "lu_aujourd_hui": true,
+      "page_caracteres": 22829,
+      "morceaux": 1,
+      "reponses_coupees": 1,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 40,
+      "gardes": 40,
+      "ecartes": 0
     },
     {
       "source": "Kavka (Anvers)",
@@ -275,7 +287,8 @@
       "source": "STUK (Louvain)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-24",
+      "lu_aujourd_hui": true,
+      "page_inchangee": true,
       "ia_a_trouve": 12,
       "gardes": 11,
       "ecartes": 1
@@ -321,8 +334,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 2,
-      "secondes": 0,
+      "appels_ia_du_jour": 3,
+      "secondes": 54,
       "sans_cle": false
     },
     {
@@ -693,35 +706,30 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 0,
+      "pages_lues": 4,
       "pages_lues_par_ia": 25
     },
     {
       "source": "Images refusées à la relecture",
       "ok": true,
-      "retirees": 19
+      "retirees": 21
     },
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 28
-    },
-    {
-      "source": "Restaurants OpenStreetMap",
-      "ok": false,
-      "erreur": "villes gardées du passage précédent : Hasselt"
+      "appliquees": 27
     },
     {
       "source": "Google : photos des lieux (gratuit)",
       "ok": false,
       "erreur": "HTTP 403",
       "a_relire": 116,
-      "jamais_cherches": 20,
+      "jamais_cherches": 21,
       "a_rechercher": 0,
       "cherches": 0,
       "trouvees": 0,
       "appels_gratuits": 6,
-      "restent": 136
+      "restent": 137
     },
     {
       "source": "Google : notes des restos et bars",
@@ -731,25 +739,25 @@
       "lectures_du_mois": 3706,
       "plafond": 3250,
       "notes_publiees": 9743,
-      "retires": 666,
+      "retires": 671,
       "exemples_retires": [
-        "Skievelat (Bruxelles) : 3.9",
-        "La Terrasse (Bruxelles) : 3.9",
-        "Balmoral (Bruxelles) : 3.9",
-        "Le Taj (Bruxelles) : 3.9",
-        "Kabuki (Bruxelles) : 3.9",
-        "Drug Opera (Bruxelles) : 3.8",
-        "Anata (Bruxelles) : 3.7",
-        "Paradis du Liban (Bruxelles) : 3.9",
-        "Le Cercle des Voyageurs (Bruxelles) : 3.8",
-        "La Molisana (Bruxelles) : 3.6",
-        "Les 7 Saveurs (Bruxelles) : 3.7",
-        "Chez Malou (Bruxelles) : 3.3",
-        "Afro Luna (Bruxelles) : 3.8",
-        "Mamma Roma (Bruxelles) : 3.9",
-        "Carpe Diem (Bruxelles) : 3.9"
+        "Wok Dynasty (Louvain) : 3.9",
+        "Bavet (Louvain) : 3.8",
+        "Casa Mia (Louvain) : 3.8",
+        "Sushi Hungry Eye (Louvain) : 3.8",
+        "La Lumaca (Louvain) : 3.2",
+        "Las Lanzas (Louvain) : 3.9",
+        "Tian Tan (Louvain) : 3.7",
+        "Grand Café Industrie (Louvain) : 3.9",
+        "Tom Pouce (Bruges) : 3.5",
+        "Duc De Bourgogne (Bruges) : 3.9",
+        "Pizza Hut (Bruges) : 3.4",
+        "'t Fonteintje (Bruges) : 3.9",
+        "Quick Pizza (Bruges) : 3.7",
+        "Kasteel 't Minnewater (Bruges) : 3.7",
+        "Studio Hall (Bruges) : 3.9"
       ],
-      "a_lire": 1424
+      "a_lire": 1425
     },
     {
       "source": "Google : budget du mois",
@@ -767,13 +775,13 @@
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 1001,
-      "en_attente_de_note": 2840
+      "publies": 1011,
+      "en_attente_de_note": 2839
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 0,
+      "sites_lus": 1,
       "cartes": 2709,
       "reservations": 267
     },
@@ -787,8 +795,8 @@
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14643,
-      "nouvelles": 3,
+      "gardees": 14646,
+      "nouvelles": 1,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
@@ -813,14 +821,14 @@
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2846,
-      "total": 3725,
-      "copiees_dans_posters": 0,
-      "grandes_versions": 88,
-      "photos_du_lieu": 124,
+      "avec_photo": 2855,
+      "total": 3734,
+      "copiees_dans_posters": 5,
+      "grandes_versions": 93,
+      "photos_du_lieu": 126,
       "copies_effacees": 0,
-      "pages_relues": 0,
-      "secondes": 1
+      "pages_relues": 5,
+      "secondes": 13
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -838,8 +846,8 @@
       "octets": 2042691
     }
   ],
-  "avec_image": 2846,
-  "total": 3725,
+  "avec_image": 2855,
+  "total": 3734,
   "photos": {
     "sans_photo": 879,
     "raisons": {
@@ -2473,28 +2481,28 @@
     ]
   },
   "fiches": {
-    "total": 3725,
-    "photo": 2846,
-    "debut": 3316,
+    "total": 3734,
+    "photo": 2855,
+    "debut": 3325,
     "fin": 1414,
-    "prix": 1401,
-    "reservation": 2391,
-    "adresse": 3588
+    "prix": 1404,
+    "reservation": 2400,
+    "adresse": 3605
   },
-  "minutes": 7.2,
+  "minutes": 10.5,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 8,
     "Manuel": 0,
-    "Pages web (IA)": 57,
-    "Agendas WordPress": 109,
+    "Pages web (IA)": 196,
+    "Agendas WordPress": 140,
     "Dépôt": 0,
-    "Propositions de l'app": 2,
+    "Propositions de l'app": 4,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 25,
+    "Ticketmaster": 29,
     "Doublons": 1,
-    "Pages des billetteries": 114,
-    "Lieux": 117,
-    "Photos des événements": 1,
+    "Pages des billetteries": 124,
+    "Lieux": 111,
+    "Photos des événements": 13,
     "Photos des hôtels": 0
   }
 }
