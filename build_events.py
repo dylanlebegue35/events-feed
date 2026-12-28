@@ -3198,7 +3198,7 @@ def build_places():
     picked = _review().get("photo_site")       # photo du site choisie à l'œil sur une planche (build_lieux_villes.py)
     picked = picked if isinstance(picked, dict) else {}
     for p in lieux:          # photo du site officiel, sinon photo libre du lieu précis, sinon rien (l'app montre une icône)
-        if _google_ok(p.get("image")):
+        if _google_ok(p.get("image")) and (p.get("id") not in picked or photos_google_publiees()):
             continue          # photo Google Maps (par notre serveur) : les refus ci-dessous visaient la photo du site ;
                               # une photo Google refusée à l'œil va dans « photo_google_refusee » (lieux_villes_revue.json)
         if p.get("id") in picked and not str(p.get("id")).startswith("vivyo-"):

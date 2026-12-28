@@ -1,6 +1,8 @@
 {
  "_aide": "Vraies photos de LIEUX pour les événements qui n'ont pas d'affiche (demande de Dylan du 30/11/2026 : chaque événement a une photo). build_events.py les utilise à chaque passage, après avoir cherché l'affiche de l'événement. Une règle vise les événements d'une source (« source ») et/ou d'un lieu (« lieu » : expression sur le nom du lieu ; « ville » en plus si besoin) ; avec source ET lieu, il faut les deux. Plusieurs photos : chaque événement en garde toujours une, la même. Seulement des photos du lieu exact, relues à l'œil sur une planche, copiées dans posters/ (Wikimedia Commons : auteur et licence dans « credit », affichés sur la fiche). Jamais une photo de catégorie ni d'un autre lieu.",
  "lieux": [
+  {"nom": "Café Cabron", "lieu": "^caf[ée] cabron", "ville": "Anvers", "photos": [{"image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-cafe-cabron.jpg", "credit": "site officiel cafecabron.be", "quoi": "la terrasse du café"}]},
+  {"nom": "Centre culturel de Seraing", "lieu": "^centre culturel de seraing", "ville": "Seraing", "photos": [{"image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/lieu-centre-culturel-seraing.jpg", "credit": "site officiel centrecultureldeseraing.be", "quoi": "la façade"}]},
   {
    "nom": "Village de Noël de Liège",
    "source": "Village de Noël (Liège)",
