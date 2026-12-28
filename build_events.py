@@ -4801,7 +4801,10 @@ def enrich_from_pages(events, limit=300, ai_limit=25):
         _pages_info[link] = info
         return info
 
-    regular = {s["name"] for s in json.loads((HERE / "sources.json").read_text())["pages"] if s.get("regular")}
+    try:        # réglages illisibles : on complète tout comme avant, sans faire tomber le passage
+        regular = {s["name"] for s in json.loads((HERE / "sources.json").read_text())["pages"] if s.get("regular")}
+    except (OSError, ValueError, KeyError, TypeError):
+        regular = set()
     for e in sorted(events, key=lambda x: _km([x["lat"], x["lon"]], CENTER)):
         if e.get("source") in regular:    # déjà complété sur sa page, sans IA ni visites en plus (read_regular)
             continue
