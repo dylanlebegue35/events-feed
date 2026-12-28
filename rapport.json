@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-28T01:03:37",
+  "genere": "2026-12-28T01:11:37",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -8,8 +8,6 @@
       "ia_a_trouve": 18,
       "gardes": 18,
       "ecartes": 0,
-      "morceaux": 3,
-      "reponses_coupees": 1,
       "extrait_reponse_ia": ""
     },
     {
@@ -51,7 +49,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 42368,
+      "page_caracteres": 42351,
       "ia_a_trouve": 124,
       "gardes": 124,
       "ecartes": 0,
@@ -118,12 +116,10 @@
     },
     {
       "source": "Théâtre de Liège",
-      "ok": true,
-      "page_caracteres": 6263,
-      "ia_a_trouve": 3,
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : page presque vide (74 caractères)",
       "gardes": 2,
-      "ecartes": 1,
-      "extrait_reponse_ia": ""
+      "ecartes": 1
     },
     {
       "source": "Opéra Royal de Wallonie",
@@ -255,8 +251,7 @@
       "source": "Kinky Star (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_inchangee": true,
+      "reprise_de_la_lecture_du": "2026-12-28",
       "ia_a_trouve": 11,
       "gardes": 11,
       "ecartes": 0
@@ -321,7 +316,7 @@
       "agendas": 11,
       "plafond_du_jour": 12,
       "appels_ia_du_jour": 2,
-      "secondes": 1,
+      "secondes": 0,
       "sans_cle": false
     },
     {
@@ -333,10 +328,9 @@
     },
     {
       "source": "Le Comedy Ket (Bruxelles)",
-      "ok": true,
-      "recus": 50,
-      "gardes": 26,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 21
     },
     {
       "source": "Le King's Comedy Club (Bruxelles)",
@@ -361,10 +355,9 @@
     },
     {
       "source": "'t Uilekot (Herzele)",
-      "ok": true,
-      "recus": 5,
-      "gardes": 5,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://www.uilekot.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-28",
+      "gardes_du_passage_precedent": 3
     },
     {
       "source": "Centre culturel de Nivelles",
@@ -396,10 +389,9 @@
     },
     {
       "source": "Plaza Arthouse Cinema (Mons)",
-      "ok": true,
-      "recus": 50,
-      "gardes": 35,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 32
     },
     {
       "source": "Les Chiroux (Liège)",
@@ -551,8 +543,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 0,
-      "gardes": 0,
+      "recus": 15,
+      "gardes": 14,
       "mal_formes": 0
     },
     {
@@ -592,10 +584,9 @@
     },
     {
       "source": "Filmhuis Klappei (Anvers)",
-      "ok": true,
-      "recus": 38,
-      "gardes": 28,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 23
     },
     {
       "source": "Ville de Seraing",
@@ -606,10 +597,9 @@
     },
     {
       "source": "Heemmuseum De Botermolen",
-      "ok": true,
-      "recus": 0,
-      "gardes": 0,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://debotermolen.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-28",
+      "gardes_du_passage_precedent": 0
     },
     {
       "source": "Commune de Zandhoven",
@@ -675,7 +665,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 55
+      "fusionnes": 56
     },
     {
       "source": "Fiches Facebook",
@@ -692,7 +682,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 1,
+      "pages_lues": 3,
       "pages_lues_par_ia": 25
     },
     {
@@ -704,6 +694,11 @@
       "source": "Images choisies à la main",
       "ok": true,
       "appliquees": 28
+    },
+    {
+      "source": "Restaurants OpenStreetMap",
+      "ok": false,
+      "erreur": "villes gardées du passage précédent : Hasselt, Namur, Charleroi, Huy, Gand, Bruges"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
@@ -724,14 +719,9 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 3250,
-      "notes_publiees": 9743,
-      "retires": 671,
+      "notes_publiees": 12086,
+      "retires": 614,
       "exemples_retires": [
-        "Pizza Hut (Hasselt) : 3.8",
-        "Oishii Sushi (Hasselt) : 3.6",
-        "Wok Dynasty (Hasselt) : 3.9",
-        "Tikka 'n Talk (Hasselt) : 3.9",
-        "Pita Aladin (Hasselt) : 3.8",
         "Skievelat (Bruxelles) : 3.9",
         "La Terrasse (Bruxelles) : 3.9",
         "Balmoral (Bruxelles) : 3.9",
@@ -741,9 +731,14 @@
         "Anata (Bruxelles) : 3.7",
         "Paradis du Liban (Bruxelles) : 3.9",
         "Le Cercle des Voyageurs (Bruxelles) : 3.8",
-        "La Molisana (Bruxelles) : 3.6"
+        "La Molisana (Bruxelles) : 3.6",
+        "Les 7 Saveurs (Bruxelles) : 3.7",
+        "Chez Malou (Bruxelles) : 3.3",
+        "Afro Luna (Bruxelles) : 3.8",
+        "Mamma Roma (Bruxelles) : 3.9",
+        "Carpe Diem (Bruxelles) : 3.9"
       ],
-      "a_lire": 1424
+      "a_lire": 2553
     },
     {
       "source": "Google : budget du mois",
@@ -761,28 +756,28 @@
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 1011,
+      "publies": 2,
       "en_attente_de_note": 2839
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 0,
-      "cartes": 2709,
-      "reservations": 267
+      "cartes": 3674,
+      "reservations": 384
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 53
+      "fusionnes": 48
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14646,
-      "nouvelles": 0,
+      "gardees": 14643,
+      "nouvelles": 1,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
@@ -800,21 +795,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 11191,
+      "references": 11187,
       "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 2843,
-      "total": 3722,
-      "copiees_dans_posters": 0,
-      "grandes_versions": 88,
+      "avec_photo": 2853,
+      "total": 3731,
+      "copiees_dans_posters": 3,
+      "grandes_versions": 85,
       "photos_du_lieu": 124,
       "copies_effacees": 0,
-      "pages_relues": 1,
-      "secondes": 1
+      "pages_relues": 0,
+      "secondes": 2
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -825,19 +820,19 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1302,
-      "proposables_avec_photo": 953,
+      "proposables": 1304,
+      "proposables_avec_photo": 955,
       "photos_mises": 2257,
       "fichier_reecrit": false,
       "octets": 2042691
     }
   ],
-  "avec_image": 2843,
-  "total": 3722,
+  "avec_image": 2853,
+  "total": 3731,
   "photos": {
-    "sans_photo": 879,
+    "sans_photo": 878,
     "raisons": {
-      "aucune image": 778,
+      "aucune image": 777,
       "image trop lourde": 5,
       "adresse cassée (202)": 50,
       "trop petite (300×147)": 7,
@@ -2467,28 +2462,28 @@
     ]
   },
   "fiches": {
-    "total": 3722,
-    "photo": 2843,
-    "debut": 3292,
-    "fin": 1412,
-    "prix": 1368,
-    "reservation": 2388,
-    "adresse": 3585
+    "total": 3731,
+    "photo": 2853,
+    "debut": 3310,
+    "fin": 1423,
+    "prix": 1389,
+    "reservation": 2398,
+    "adresse": 3594
   },
-  "minutes": 8.3,
+  "minutes": 7.0,
   "durees": {
-    "Spa-Francorchamps": 8,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 122,
-    "Agendas WordPress": 102,
+    "Pages web (IA)": 36,
+    "Agendas WordPress": 101,
     "Dépôt": 0,
-    "Propositions de l'app": 2,
+    "Propositions de l'app": 1,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 23,
-    "Doublons": 1,
-    "Pages des billetteries": 125,
-    "Lieux": 110,
-    "Photos des événements": 1,
+    "Ticketmaster": 24,
+    "Doublons": 0,
+    "Pages des billetteries": 111,
+    "Lieux": 140,
+    "Photos des événements": 2,
     "Photos des hôtels": 0
   }
 }
