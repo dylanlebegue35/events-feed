@@ -6451,6 +6451,1148 @@
    ]
   },
   {
+   "nom": "Marseille",
+   "pays": "FR",
+   "lat": 43.2965,
+   "lon": 5.3698,
+   "conseils": [
+    {
+     "lieu": "osm-node-8866961525",
+     "nom": "Carry Nation",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour un cocktail à deux dans un bar clandestin : l'adresse arrive avec la réservation."
+     },
+     "sources": [
+      "https://frenchbarawards.fr/meilleurs-bars-france-2026-top-100/",
+      "https://www.marseille-tourisme.com/offres/carry-nation-bar-clandestin-marseille-1er-fr-2796471/",
+      "https://marseillesecrete.com/en/best-cocktail-bars-marseille/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-6387251925",
+     "nom": "Zoumaï",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "potes"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour goûter des bières bio brassées sur place : 15 pressions, au pied des cuves."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/offres/brasserie-zoumai-marseille-6eme-fr-3382444/",
+      "https://marseillesecrete.com/en/drink-beer-marseille/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-9265178603",
+     "nom": "Café de l'Abbaye",
+     "categorie": "bar",
+     "besoins": [
+      "potes"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour l'apéro en terrasse à Saint-Victor, avec vue sur le Vieux-Port et des tapas maison."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/decouvrez-marseille/gastronomie/restaurants-marseille/cafe-de-labbaye-marseille-7eme-fr-2781503/",
+      "https://www.marseille-tourisme.com/offres/cafe-de-labbaye-marseille-7eme-fr-2796615/",
+      "https://www.timeout.fr/marseille/restaurants/cafe-de-labbaye"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2394376859",
+     "nom": "Vice-Versa",
+     "categorie": "bar",
+     "besoins": [
+      "danser",
+      "cocktail"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour danser tard : un cocktail en haut, puis la salle cachée au sous-sol dès 23 h."
+     },
+     "sources": [
+      "https://www.timeout.fr/marseille/bars/le-vice-versa",
+      "https://www.marseille-tourisme.com/offres/vice-versa-marseille-6eme-fr-4579951/",
+      "https://www.privateaser.com/lieu/52123-vice-versa"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-12122540508",
+     "nom": "Julis",
+     "categorie": "bar",
+     "besoins": [
+      "date",
+      "cocktail"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour un coucher de soleil à deux : cocktails et tapas dans un jardin perché sur la ville."
+     },
+     "sources": [
+      "https://provence-alpes-cotedazur.com/sejourner/restaurants/tous-les-restaurants/sepia-marseille-7eme-fr-2876470/",
+      "https://www.lonelyplanet.com/articles/best-rooftop-bars-marseille",
+      "https://www.lebonbon.fr/marseille/pepites/julis-bar-cocktails-vue-panoramique-marseille/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-9928832835",
+     "nom": "Voilà Vé",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "potes"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour un verre de vin nature ou bio dans les canapés, avec des tapas, boulevard Chave."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/offres/voila-ve-marseille-5eme-fr-5897217/",
+      "https://www.privateaser.com/lieu/38020-voila-ve"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-68949326",
+     "nom": "Le Chapiteau - La Belle-de-Mai",
+     "categorie": "bar",
+     "besoins": [
+      "danser",
+      "potes"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour une fête en plein air à la Belle de Mai : DJ, terrains de pétanque et bar bio."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/offres/le-chapiteau-marseille-marseille-3eme-fr-3384427/",
+      "https://www.timeout.fr/marseille/clubbing/les-clubs-et-bars-dansants-ou-faire-la-fete-en-grand-a-marseille"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5810436822",
+     "nom": "La Cane Bière",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "culture"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour les fans de bière : 12 pressions artisanales et des expos d'artistes aux murs."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/offres/la-cane-biere-marseille-4eme-fr-4338707/",
+      "https://marseillesecrete.com/en/drink-beer-marseille/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-6653382186",
+     "nom": "Rowing Club",
+     "categorie": "bar",
+     "besoins": [
+      "brunch",
+      "date"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour un brunch du dimanche ou un verre sur le toit, face à l'entrée du Vieux-Port."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/organisez-votre-sejour/ou-sortir-se-divertir/rooftop-marseille/",
+      "https://www.lonelyplanet.com/articles/best-rooftop-bars-marseille"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2010715837",
+     "nom": "L'Intermédiaire",
+     "categorie": "bar",
+     "besoins": [
+      "culture",
+      "potes"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour un concert rock ou punk entre potes, sur la place Jean-Jaurès, à La Plaine."
+     },
+     "sources": [
+      "https://songkick.com/venues/727686-lintermediaire",
+      "https://www.frequence-sud.fr/m/art-110954-fete_de_la_musique_a_la_plaine_marseille"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7058016111",
+     "nom": "The Red Lion",
+     "categorie": "bar",
+     "besoins": [
+      "sport",
+      "potes"
+     ],
+     "rang": 11,
+     "phrase": {
+      "fr": "Pour regarder le match entre potes au cours Julien, puis rester faire la fête."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/offres/red-lion-cours-julien-marseille-6eme-fr-2796726/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4463345812",
+     "nom": "Le Mounguy",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "biere"
+     ],
+     "rang": 12,
+     "phrase": {
+      "fr": "Pour une soirée simple entre potes : bières locales, rhums, babyfoot et DJ le vendredi."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/offres/le-mounguy-marseille-1er-fr-2796520/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1682298866",
+     "nom": "Chez Etienne",
+     "categorie": "restaurant",
+     "besoins": [
+      "local",
+      "potes"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour la moitié-moitié anchois-fromage d'une pizzeria du Panier ouverte depuis 1943."
+     },
+     "sources": [
+      "https://fr.gaultmillau.com/fr/restaurants/chez-etienne",
+      "https://www.marseille-tourisme.com/decouvrez-marseille/gastronomie/restaurants-marseille/chez-etienne-marseille-2eme-fr-2781330/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-601530328",
+     "nom": "La Cantinetta",
+     "categorie": "restaurant",
+     "besoins": [
+      "italien",
+      "date"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour des linguine aux palourdes au cours Julien, dans le patio aux beaux jours. Réserve."
+     },
+     "sources": [
+      "https://fr.gaultmillau.com/fr/restaurant/la-cantinetta-restaurant-marseille-ac8f3n2",
+      "https://www.marseille-tourisme.com/decouvrez-marseille/gastronomie/restaurants-marseille/la-cantinetta-marseille-6eme-fr-2781682/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-12288360128",
+     "nom": "Limmat",
+     "categorie": "restaurant",
+     "besoins": [
+      "vegetarien",
+      "potes"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour des plats végétariens et du poisson local, sur les escaliers peints du cours Julien."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/restaurant-limmat-marseille",
+      "https://www.marseille-tourisme.com/decouvrez-marseille/gastronomie/restaurants-marseille/limmat-marseille-6eme-fr-3521178/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5119639619",
+     "nom": "Chez Yassine",
+     "categorie": "restaurant",
+     "besoins": [
+      "petit-budget",
+      "local"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour manger tunisien à petit prix à Noailles : lablabi, bricks et portions généreuses."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/decouvrez-marseille/gastronomie/restaurants-marseille/chez-yassine-marseille-1er-fr-3521208/",
+      "https://www.frommers.com/destinations/marseille/restaurants/chez-yassine"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1600583578",
+     "nom": "Le Fémina",
+     "categorie": "restaurant",
+     "besoins": [
+      "manger",
+      "famille"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour un couscous kabyle à la semoule d'orge, dans la même famille depuis 5 générations."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/offres/le-femina-chez-kachetel-marseille-1er-fr-2782111/",
+      "https://madeinmarseille.net/actualite/209976-video-la-recette-du-restaurant-le-femina-qui-prepare-une-rue-du-couscous-a-noailles/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2376480395",
+     "nom": "Beans Marseille Brunch",
+     "categorie": "restaurant",
+     "besoins": [
+      "brunch",
+      "vegetarien"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour un petit-déj à l'anglaise même l'après-midi, et un brunch en terrasse le week-end."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/decouvrez-marseille/gastronomie/restaurants-marseille/beans-marseille-marseille-6eme-fr-4963274/",
+      "https://beansmarseille.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1345284476",
+     "nom": "La Caravelle",
+     "categorie": "restaurant",
+     "besoins": [
+      "date",
+      "culture"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour un verre à deux au balcon, sur le Vieux-Port, avec du jazz live certains soirs."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/offres/bar-cafe-la-caravelle-marseille-2eme-fr-2796515/",
+      "https://www.lonelyplanet.com/articles/best-rooftop-bars-marseille"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-10013441860",
+     "nom": "Figure",
+     "categorie": "restaurant",
+     "besoins": [
+      "vin",
+      "potes"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour partager des petites assiettes entre potes avec du vin nature, boulevard Vauban."
+     },
+     "sources": [
+      "https://fr.gaultmillau.com/fr/restaurants/figure",
+      "https://lefooding.com/restaurants/figure"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-13123657901",
+     "nom": "Gros Bao",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "groupe"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour partager des baos et des plats au wok dans une grande cantine façon Shanghai."
+     },
+     "sources": [
+      "https://numero.com/lifestyle/bonnes-adresses-marseille/",
+      "https://www.marseille-tourisme.com/decouvrez-marseille/gastronomie/restaurants-marseille/gros-bao-marseille-1er-fr-5085291/",
+      "https://www.timeout.fr/marseille/restaurants/gros-bao"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q2808698",
+     "nom": "Musée des civilisations de l'Europe et de la Méditerranée",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "pluie"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour une expo sur la Méditerranée, dans le grand musée posé au bord de l'eau."
+     },
+     "sources": [
+      "https://www.mucem.org/",
+      "https://www.marseille-tourisme.com/offres/mucem-marseille-2eme-fr-2791926/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-153534427",
+     "nom": "Arkose Prado",
+     "categorie": "activite",
+     "besoins": [
+      "sport",
+      "potes"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour grimper sans corde entre potes, puis boire un verre en terrasse sur place."
+     },
+     "sources": [
+      "https://arkose.com/prado",
+      "https://www.marseille-tourisme.com/offres/arkose-marseille-9eme-fr-3382142/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q975925",
+     "nom": "Basilique Notre-Dame-de-la-Garde",
+     "categorie": "activite",
+     "besoins": [
+      "date",
+      "culture"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour voir tout Marseille d'en haut, du Frioul au Panier, au pied de la Bonne Mère."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/basilique-notre-dame-de-la-garde-marseille-7eme-fr-2799547/",
+      "https://fr.aleteia.org/2026/10/08/notre-dame-de-la-garde-franchit-une-nouvelle-etape-de-son-histoire/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q112242217",
+     "nom": "Cosquer Méditerranée",
+     "categorie": "activite",
+     "besoins": [
+      "pluie",
+      "famille"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour un jour de pluie : une grotte préhistorique recréée, visitée à bord d'un wagonnet."
+     },
+     "sources": [
+      "https://www.grotte-cosquer.com/",
+      "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/cosquer-mediterranee-marseille-2eme-fr-3520089/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q622500",
+     "nom": "Château d'If",
+     "categorie": "activite",
+     "besoins": [
+      "famille",
+      "culture"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour une sortie en bateau jusqu'à la prison de Monte-Cristo. Pas de navette par mistral."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/chateau-dif-marseille-7eme-fr-2799638/",
+      "https://www.frequence-sud.fr/art-624-se_rendre_au_frioul_et_au_chateau_d_if_horaires__tarifs_et_fonctionnement_des_navettes_maritimes_marseille"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q1905802",
+     "nom": "Fort Saint-Jean",
+     "categorie": "activite",
+     "besoins": [
+      "petit-budget",
+      "date"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour une balade gratuite entre jardins et remparts, face à la mer. Fermé le mardi."
+     },
+     "sources": [
+      "https://www.mucem.org/en/mucem-can-be-visited-on-three-unique-sites/fort-saint-jean",
+      "https://www.marseille-tourisme.com/offres/mucem-marseille-2eme-fr-2791926/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-9176765756",
+     "nom": "La Palmeraie - Le Bazar",
+     "categorie": "activite",
+     "besoins": [
+      "danser",
+      "groupe"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour une grosse nuit house en club : du jeudi au samedi, à partir de minuit."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/offres/le-bazar-la-palmeraie-marseille-8eme-fr-2796354/",
+      "https://www.bazarmarseille.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4390319090",
+     "nom": "Vidéodrome 2",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "petit-budget"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour un film rare à prix libre au cours Julien, avec un bar et un vidéoclub sur place."
+     },
+     "sources": [
+      "https://www.videodrome2.fr/",
+      "https://www.marseille-tourisme.com/offres/videodrome-2-marseille-6eme-fr-2797199/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-11751682942",
+     "nom": "PanIQ Escape Games",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour s'échapper en équipe en plein centre : cinq salles aux univers différents."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/offres/paniq-room-marseille-1er-fr-3381847/",
+      "https://paniqescaperoom.com/marseille/fr/contact"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q597747",
+     "nom": "Parc Borély",
+     "categorie": "activite",
+     "besoins": [
+      "calme",
+      "petit-budget"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour souffler au vert : 18 hectares, un jardin botanique et de la place pour pique-niquer."
+     },
+     "sources": [
+      "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/parc-borely-marseille-8eme-fr-2791894/"
+     ],
+     "verifie_le": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "nom": "Bordeaux",
+   "pays": "FR",
+   "lat": 44.8378,
+   "lon": -0.5792,
+   "conseils": [
+    {
+     "lieu": "osm-node-4745451725",
+     "nom": "Symbiose",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour un cocktail à deux dans un bar secret, caché derrière une vieille horloge."
+     },
+     "sources": [
+      "https://frenchbarawards.fr/meilleurs-bars-france-2026-top-100/",
+      "https://lefooding.com/bars/bar-symbiose-bordeaux",
+      "https://www.bordeaux-tourisme.com/sortir/bars/cocktails"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2567785354",
+     "nom": "The Frog And Rosbif",
+     "categorie": "bar",
+     "besoins": [
+      "sport",
+      "biere"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour voir le match dans une ancienne prison, avec une bière brassée sur place."
+     },
+     "sources": [
+      "https://frogpubs.com/our-pubs/the-frog-and-rosbif-pub-bordeaux",
+      "https://www.bordeaux-tourisme.com/sortir/bars/lieux-matchs"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-6966709369",
+     "nom": "Calle Ocho - Café Cubano",
+     "categorie": "bar",
+     "besoins": [
+      "danser",
+      "cocktail"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour danser la salsa, la bachata ou le reggaeton dans un petit bar cubain, mojito en main."
+     },
+     "sources": [
+      "https://www.bordeaux-tourisme.com/sortir/bars/dansants",
+      "https://quoifaireabordeaux.com/?p=21470"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-9320424017",
+     "nom": "L'engrenage",
+     "categorie": "bar",
+     "besoins": [
+      "culture",
+      "potes"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour une soirée stand-up le mardi ou le mercredi : six humoristes dans un bar du centre."
+     },
+     "sources": [
+      "https://www.billetreduc.com/spectacle/l-engrenage-comedy-club-280224",
+      "https://quoifaireabordeaux.com/top-10-des-meilleurs-comedy-clubs-bordeaux/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-13808722963",
+     "nom": "Blouge",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "date"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour choisir une bouteille de vin nature au mur et l'ouvrir sur place, au comptoir."
+     },
+     "sources": [
+      "https://lefooding.com/bars/blouge",
+      "https://www.raisin.digital/fr/decouvrir/france/nouvelle-aquitaine/bordeaux/etablissements/bars/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-11586652069",
+     "nom": "Delirium Café Bordeaux",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "groupe"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour les fans de bière : une cinquantaine de pressions et une terrasse sur les bassins."
+     },
+     "sources": [
+      "https://www.bordeaux-tourisme.com/sortir/bars/dansants",
+      "https://www.lebonbon.fr/bordeaux/les-tops-spots/bars-bieres-bordeaux/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7154896685",
+     "nom": "Balthazar",
+     "categorie": "bar",
+     "besoins": [
+      "jouer",
+      "potes"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour un beer-pong ou un blind test entre potes à la Victoire, puis danser le week-end."
+     },
+     "sources": [
+      "https://www.bordeaux-tourisme.com/sortir/bars/dansants"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7194289185",
+     "nom": "Point rouge",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "groupe"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour goûter un cocktail à base de vin, dans l'ancien chai d'un château au bord des quais."
+     },
+     "sources": [
+      "https://frenchbarawards.fr/meilleurs-bars-france-2026-top-100/",
+      "https://www.bordeaux-tourisme.com/sortir/bars/cocktails"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-11179143937",
+     "nom": "Motto",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "vin"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour un verre sur fond de vinyles : vins nature et cocktails, dans une rue calme."
+     },
+     "sources": [
+      "https://frenchbarawards.fr/meilleurs-bars-france-2026-top-100/",
+      "https://lefooding.com/bars/motto"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-10741904908",
+     "nom": "Levain Le Vin (Bar à vin,Boulangerie)",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "manger"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour une planche entre amis avec du vin nature et du pain au levain cuit sur place."
+     },
+     "sources": [
+      "https://www.bordeaux-tourisme.com/gastronomie/bars-vins",
+      "https://lefooding.com/restaurants/levain-le-vin"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-6172681786",
+     "nom": "Café Brun",
+     "categorie": "bar",
+     "besoins": [
+      "culture",
+      "potes"
+     ],
+     "rang": 11,
+     "phrase": {
+      "fr": "Pour un concert de jazz, blues ou soul le dimanche soir, dans un bistrot qui ferme tard."
+     },
+     "sources": [
+      "https://www.bordeaux-tourisme.com/sortir/bars/dansants"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-14361422031",
+     "nom": "Toucan fringant",
+     "categorie": "bar",
+     "besoins": [
+      "danser",
+      "cocktail"
+     ],
+     "rang": 12,
+     "phrase": {
+      "fr": "Pour une soirée latino sur les quais : tequila, mezcal, DJ, bachata et reggaeton."
+     },
+     "sources": [
+      "https://www.bordeaux-tourisme.com/sortir/bars/dansants"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-8928410321",
+     "nom": "Au Bistrot",
+     "categorie": "restaurant",
+     "besoins": [
+      "local",
+      "vin"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour la cuisine de bistrot des Capucins : plats mijotés et produits du marché d'à côté."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/restaurant-au-bistrot-bordeaux",
+      "https://fr.gaultmillau.com/fr/restaurants/au-bistrot"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1879621336",
+     "nom": "Testa Dura Pizza Club",
+     "categorie": "restaurant",
+     "besoins": [
+      "italien",
+      "potes"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour une pizza au levain cuite au feu de bois, puis une glace maison sur la terrasse."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/la-testa-dura",
+      "https://www.tdpizzaclub.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7176198486",
+     "nom": "La Cour de Nana",
+     "categorie": "restaurant",
+     "besoins": [
+      "brunch"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un brunch syrien fait maison, avec mezzés et pita, près de la porte de Bourgogne."
+     },
+     "sources": [
+      "https://lebonbon.fr/bordeaux/actu/ce-restaurant-propose-seul-brunch-syrien-bordeaux-note-4-9-5-apres-850-avis/",
+      "https://www.bordeaux-tourisme.com/gastronomie/art-vivre/top-brunchs"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-9570948217",
+     "nom": "Soif",
+     "categorie": "restaurant",
+     "besoins": [
+      "vin",
+      "date"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour un dîner à deux autour du vin nature, avec des centaines de bouteilles au choix."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/restaurant-soif-bordeaux",
+      "https://fr.gaultmillau.com/fr/restaurants/soif"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-6027840887",
+     "nom": "Umami",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour un bol de ramen, d'udon ou de soba, assis au ras du sol dans la salle du fond."
+     },
+     "sources": [
+      "https://bordeauxsecret.com/en/top-spots-to-enjoy-ramen-in-bordeaux/",
+      "https://rankeat.fr/restaurants/umami-ramen-bordeaux"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7245983686",
+     "nom": "Bao Burger Ramen",
+     "categorie": "restaurant",
+     "besoins": [
+      "petit-budget",
+      "burger"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour un burger à petit prix, servi dans un pain bao, en plein centre."
+     },
+     "sources": [
+      "https://quoifaireabordeaux.com/resto-a-bordeaux-a-moins-de-10-euros/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7197239147",
+     "nom": "Flou",
+     "categorie": "restaurant",
+     "besoins": [
+      "danser",
+      "potes"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour un poulet rôti et du vin nature en terrasse, puis danser quand les platines tournent."
+     },
+     "sources": [
+      "https://lefooding.com/bars/flou"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7123001785",
+     "nom": "Demeter",
+     "categorie": "restaurant",
+     "besoins": [
+      "manger",
+      "potes"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour des assiettes de saison qui voyagent, sous les pierres d'une maison ancienne."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/demeter",
+      "https://fr.gaultmillau.com/fr/restaurants/demeter"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-1076119451",
+     "nom": "Sans Pression",
+     "categorie": "restaurant",
+     "besoins": [
+      "groupe",
+      "jouer"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour un anniversaire : on mange, puis on s'affronte au quiz et au blind test sur place."
+     },
+     "sources": [
+      "https://www.bordeaux-tourisme.com/restaurant/sans-pression.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-10951487505",
+     "nom": "Kedem",
+     "categorie": "restaurant",
+     "besoins": [
+      "manger",
+      "date"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour des mezzés du Levant à tremper dans du pain chaud, au comptoir. Fermé le week-end."
+     },
+     "sources": [
+      "https://lefooding.com/restaurants/kedem"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q3631797",
+     "nom": "Base sous-marine de Bordeaux",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "pluie"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour une expo géante projetée sur les murs et l'eau d'une ancienne base sous-marine."
+     },
+     "sources": [
+      "https://www.bassins-lumieres.com/",
+      "https://www.bordeaux-tourisme.com/patrimoine-culturel/bassins-lumieres.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-13052184834",
+     "nom": "Le Passage",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour s'échapper en équipe dans des décors soignés, chez une enseigne primée en 2026."
+     },
+     "sources": [
+      "https://www.bordeaux-tourisme.com/loisirs/escape-games",
+      "https://lepassage-escape.fr/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5564714840",
+     "nom": "Arkose",
+     "categorie": "activite",
+     "besoins": [
+      "sport",
+      "potes"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour grimper sans corde entre potes, puis manger ou boire un verre sans changer de lieu."
+     },
+     "sources": [
+      "https://arkose.com/bordeaux",
+      "https://urbansportsclub.com/fr/venues/arkose-bordeaux"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q16964634",
+     "nom": "Cité du Vin",
+     "categorie": "activite",
+     "besoins": [
+      "vin",
+      "date"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour tout voir du vin à deux, puis trinquer à 35 m de haut face à Bordeaux."
+     },
+     "sources": [
+      "https://www.bordeaux-tourisme.com/patrimoine-culturel/cite-du-vin.html",
+      "https://www.jds.fr/bordeaux/expos/la-cite-du-vin-exposition-permanente-belvedere-1390896_A"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-79758097",
+     "nom": "Utopia Bordeaux",
+     "categorie": "activite",
+     "besoins": [
+      "petit-budget",
+      "culture"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour un film en VO à petit prix, dans une ancienne église du vieux Bordeaux."
+     },
+     "sources": [
+      "https://www.cinemas-utopia.org/bordeaux/",
+      "https://www.bordeaux-tourisme.com/activite-equipement-loisirs/utopia-bordeaux.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q954262",
+     "nom": "Tour Pey-Berland",
+     "categorie": "activite",
+     "besoins": [
+      "date",
+      "culture"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour voir Bordeaux d'en haut : 229 marches à grimper dans une tour du XVe siècle."
+     },
+     "sources": [
+      "https://www.pey-berland.fr/",
+      "https://www.bordeaux-tourisme.com/patrimoine-culturel/tour-pey-berland.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q3162623",
+     "nom": "Jardin public de Bordeaux",
+     "categorie": "activite",
+     "besoins": [
+      "calme",
+      "famille"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour souffler en plein centre : 11 hectares de pelouses, d'allées et de plan d'eau."
+     },
+     "sources": [
+      "https://www.bordeaux-tourisme.com/patrimoine-culturel/jardin-public-bordeaux.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-11828576058",
+     "nom": "Quizz Room",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour jouer au quiz avec buzzers et décor de plateau télé, entre potes ou pour un anniv'."
+     },
+     "sources": [
+      "https://www.quiz-room.com/villes/bordeaux",
+      "https://www.lebonbon.fr/bordeaux/loisirs/quiz-room-bordeaux/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-way-24726702",
+     "nom": "Patinoire de Bordeaux",
+     "categorie": "activite",
+     "besoins": [
+      "famille",
+      "sport"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour chausser les patins en plein centre, sur une piste aux dimensions olympiques."
+     },
+     "sources": [
+      "https://www.bordeaux-tourisme.com/activite-equipement-loisirs/patinoire-meriadeck-bordeaux.html",
+      "https://www.bordeaux.fr/patinoire-meriadeck"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7280524085",
+     "nom": "La Grande Poste",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "groupe"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour un dîner puis un spectacle sous une coupole Art déco : humour, cabaret ou concert."
+     },
+     "sources": [
+      "https://lagrandeposte.com/",
+      "https://www.bordeaux-tourisme.com/sortir/bars/lieux-matchs"
+     ],
+     "verifie_le": "2026-12-28"
+    }
+   ]
+  },
+  {
    "nom": "Toulouse",
    "pays": "FR",
    "lat": 43.6045,
