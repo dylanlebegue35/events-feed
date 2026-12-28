@@ -22,6 +22,7 @@ import os
 import re
 import sys
 from datetime import datetime
+import cartes_vivyo
 from pathlib import Path
 
 import salles_sport as ss
@@ -340,7 +341,8 @@ def pour_ville(ville, lieux, restos, own_site):
 def deja_publiees(fichier):
     """Ceux déjà dans un places.json (repli quand fastfood.json est absent ou abîmé)."""
     try:
-        return [p for p in json.loads(Path(fichier).read_text(encoding="utf-8"))["places"]
+        return [dict(p, image=None) if cartes_vivyo.est_carte(p.get("image")) else p
+                for p in json.loads(Path(fichier).read_text(encoding="utf-8"))["places"]
                 if p.get("kind") == "restaurant" and p.get("kind_label") in LIBELLES and str(p.get("id", "")).startswith("osm-")]
     except Exception:
         return []

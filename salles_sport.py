@@ -17,6 +17,7 @@ vendre, et qu'il ne renvoie pas ailleurs ; chaque fiche repasse par build_events
 import json, math, os, re, subprocess, sys, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
+import cartes_vivyo
 from pathlib import Path
 from urllib.parse import quote
 from urllib.parse import urlencode
@@ -501,7 +502,8 @@ def charger(pays):
 def deja_publiees(fichier):
     """Les salles déjà présentes dans un places.json (repli quand salles_sport.json est absent ou abîmé)."""
     try:
-        return [p for p in json.loads(Path(fichier).read_text(encoding="utf-8"))["places"] if p.get("kind") == "fitness"]
+        return [dict(p, image=None) if cartes_vivyo.est_carte(p.get("image")) else p    # une carte n'est pas une photo
+                for p in json.loads(Path(fichier).read_text(encoding="utf-8"))["places"] if p.get("kind") == "fitness"]
     except Exception:
         return []
 

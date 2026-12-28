@@ -1,4 +1,6 @@
 {
+ "_aide_photos_google_publiees": "28/12/2026 : « auto » = le robot essaie une photo à chaque passage ; si Google ne la sert pas, les lieux montrent la carte Vivyo (cartes/) et reprennent leurs photos Google tout seuls dès qu'elles remarchent. true ou false forcent.",
+ "photos_google_publiees": "auto",
  "_aide": "Bars les mieux notés sur Google Maps, ville par ville, et photos Google pour les lieux qui n'en ont pas. Il faut le secret GitHub GOOGLE_PLACES_KEY (et le même dans le Worker Cloudflare vivyo-inbox pour les photos). top = nombre de bars gardés par ville ; min_reviews / min_rating = seuils de qualité. Une lecture par semaine : au plus 180 lieux sans photo (bars de Liège d'abord, puis on relit les plus anciens) et les bars les mieux notés des villes, soit environ 1 000 recherches par mois, dans le gratuit de Google. Les photos vues dans l'app passent par le Worker, plafonnées par GOOGLE_PHOTOS_PER_DAY (Cloudflare). 3/12/2026 : bars gardés à partir de 4,2 et 60 avis ; Gand, Anvers, Louvain, Bruges et Charleroi ajoutés (le bloc des communes les sautait, car ils sont dans le bloc des restaurants).",
  "enabled": true,
  "min_days_between_runs": 1,

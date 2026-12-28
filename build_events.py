@@ -21,6 +21,8 @@ from page_text import fetch, to_text
 import fiches                     # 2/12/2026 : fiches complètes (prix détaillés, horaires, billets, adresse)
 from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons, remplace_par_choisi, corriger_doublons_relus   # 30/11/2026 : libellés des restos, doublons
 import salles_sport                 # salles de sport : salles_sport.json, jamais de recherche de photo
+import random
+import cartes_vivyo as cartes   # 28/12/2026 : carte Vivyo par type de lieu quand Google ne sert plus les photos
 import adresses_hebergements as adresses_h   # 15/12/2026 : adresses vivyo.app/lieu/<adresse> des hôtels (hebergements.json)
 import fastfood                     # friteries et burgers : fastfood.json (12/12/2026)
 import alleger_images               # 20/12/2026 : affiches en JPEG léger + miniature (Pillow facultatif : sans lui, comme avant)
@@ -1220,6 +1222,7 @@ def in_belgium(lat, lon):
 # Les photos passent par le Worker vivyo-inbox (la clé n'est jamais dans l'app), avec un plafond par jour.
 # Google interdit de garder ses données : on ne garde que l'identifiant Google, le reste est relu chaque semaine.
 GOOGLE_CONFIG = HERE / "google_places.json"
+GOOGLE_ETAT = "google_photos_etat.json"      # à côté de google_places.json : {"servies": true/false}, écrit par la sonde
 GOOGLE_STORE = HERE / "google_store.json"
 GOOGLE_API = "https://places.googleapis.com/v1/places:searchText"
 
@@ -1362,6 +1365,77 @@ def _google_ok(url):
         return False
     base = _base_liens_courts(proxy)
     return url.startswith(proxy + "?ref=places/") or bool(base and re.fullmatch(re.escape(base) + r"/p/[0-9a-f]{16}", url))
+
+
+def photos_google_publiees():
+    """Réglage « photos_google_publiees » de google_places.json. « auto » (28/12/2026) : ce que dit la dernière sonde
+    (google_photos_etat.json). true ou false forcent. Références gardées (google_store.json, mémoires, photo_refs/)."""
+    try:
+        v = json.loads(GOOGLE_CONFIG.read_text()).get("photos_google_publiees")
+    except Exception:
+        return True
+    if v != "auto":
+        return v is not False
+    try:
+        return json.loads((GOOGLE_CONFIG.parent / GOOGLE_ETAT).read_text()).get("servies") is not False
+    except Exception:
+        return True
+
+
+def sonder_photos_google():
+    """Réglage « auto » : demande au Worker au plus 3 photos connues (au hasard parmi les récentes). Une seule servie (200) :
+    Google marche, tout de suite. Aucune servie et au moins un 502 : au 3e passage de suite, il ne les sert plus (le 502
+    arrive aussi quand le quota du jour de Google est atteint). Tout autre cas (429, réseau) : on garde l'état d'avant. Un échec ne coûte rien ; une réussite coûte une photo (moins de 200 par mois)."""
+    try:
+        cfg = json.loads(GOOGLE_CONFIG.read_text())
+        proxy = cfg.get("photo_proxy")
+        if cfg.get("photos_google_publiees") != "auto" or not proxy:
+            return
+        table = sorted(_lire_table_photos().values(), key=lambda v: str(v[1]), reverse=True)
+        refs = [v[0] for v in table if isinstance(v[0], str) and REF_PHOTO.fullmatch(v[0])][:50]
+        refs = random.sample(refs, min(3, len(refs)))
+        codes = []
+        for ref in refs:
+            r = subprocess.run(["curl", "-s", "--max-time", "20", "-o", os.devnull, "-w", "%{http_code}",
+                                f"{proxy}?ref={ref}"], capture_output=True, text=True, timeout=30)
+            codes.append(r.stdout.strip())
+            if codes[-1] == "200":
+                break
+        avant = photos_google_publiees()
+        try:
+            echecs = int(json.loads((GOOGLE_CONFIG.parent / GOOGLE_ETAT).read_text()).get("echecs") or 0)
+        except Exception:
+            echecs = 0
+        if "200" in codes:
+            servies, echecs = True, 0
+        elif "502" in codes:
+            echecs = min(echecs + 1, 3)
+            servies = avant and echecs < 3
+        else:
+            servies = avant
+        (GOOGLE_CONFIG.parent / GOOGLE_ETAT).write_text(json.dumps({"servies": servies, "echecs": echecs}), encoding="utf-8")
+        REPORT.append({"source": "Google : photos servies dans l'app ?", "ok": True, "servies": servies, "codes": codes})
+    except Exception as ex:                                  # la sonde ne bloque jamais le robot
+        REPORT.append({"source": "Google : photos servies dans l'app ?", "ok": False, "erreur": type(ex).__name__})
+
+
+def avec_cartes(lieux):
+    """Les lieux tels que publiés quand Google ne sert plus : la carte Vivyo de leur type à la place du lien mort (le menu
+    des villes de l'app compte les lieux avec image). Pas de crédit : ce n'est pas une photo. Aussi pour un lieu qui n'a
+    plus d'image du tout (référence Google trop ancienne), sauf les salles de sport."""
+    return [{k: v for k, v in dict(p, image=cartes.carte(p.get("kind"))).items() if k != "image_credit"}
+            if _google_ok(p.get("image")) or (not p.get("image") and p.get("kind") != "fitness") else p for p in lieux]
+
+
+def sans_cartes(lieux):
+    """Une liste relue : les cartes Vivyo ne sont pas des photos."""
+    return [dict(p, image=None) if cartes.est_carte(p.get("image")) else p for p in lieux]
+
+
+def sans_photos_google(elements):
+    """Copie de la liste (lieux ou événements) sans les photos Google de notre Worker, ni leur crédit."""
+    return [{k: v for k, v in dict(p, image=None).items() if k not in ("image_credit", "image_lieu")}
+            if _google_ok(p.get("image")) else p for p in elements]
 
 
 # ------------------------------------------------------------ Liens photo courts (7/12/2026)
@@ -2269,6 +2343,8 @@ def appliquer_photos_hebergements(data, memoire, refus, proxy, prioritaires=(), 
         if isinstance(p.get("image"), str) and p["image"].startswith(proxy + "?ref="):
             p.pop("image", None)
             p.pop("image_credit", None)
+    if not photos_google_publiees():
+        return 0
     taille = len(_texte_hebergements(data).encode("utf-8"))
     n = 0
     for p in sorted(lieux, key=lambda q: q.get("id") not in prioritaires):       # tri stable : l'ordre du fichier ensuite
@@ -2953,31 +3029,54 @@ def _safe_place(p):
     return q
 
 
-def places_texte(lieux, generated=None):
-    """Le texte de places.json : sans espaces de mise en page ni champs vides (null), une ligne par lieu.
-    40 % plus léger (5,8 → 3,5 Mo le 30/11/2026) : les apps ne lisent pas un fichier de plus de 8 Mo.
-    Les apps (iPhone, toutes versions, et Android) lisent un champ absent exactement comme un champ « null ».
-    « partner » (vrai ou faux) reste toujours écrit. Une ligne par lieu : les changements restent lisibles sur GitHub."""
-    generated = generated or datetime.now().isoformat(timespec="seconds")
-    lignes = [json.dumps({k: v for k, v in q.items() if v is not None}, ensure_ascii=False, separators=(",", ":")) for q in lieux]
-    return '{"generated":' + json.dumps(generated) + ',"places":[\n' + ",\n".join(lignes) + "\n]}\n"
-
-
 # 7/12/2026 : au-delà de cette taille, on allège places.json au lieu de garder la liste de la veille. Le 4/12, le fichier
 # a dépassé 7 Mo (des milliers de photos Google, ~520 octets par lien) : l'app est restée figée trois jours sur l'ancienne
 # liste. L'app refuse un fichier de 8 000 000 octets ou plus (BundledEvents.swift) : on garde une marge.
 PLACES_MAX_OCTETS = 7_500_000
 
 
+def _fiche_publiee(q, legere=False):
+    """Une fiche telle qu'elle s'écrit dans places.json, sans les champs vides. Légère (28/12/2026, fichier trop gros) : sans
+    « partner: false » (absent = false dans toutes les versions de l'app iPhone et sur Android) et avec des coordonnées au
+    mètre près (5 décimales). Environ 320 Ko de gagnés sur 14 600 lieux, sans rien perdre à l'écran."""
+    q = {k: v for k, v in q.items() if v is not None}
+    if legere:
+        if q.get("partner") is False:
+            del q["partner"]
+        for c in ("lat", "lon"):
+            if isinstance(q.get(c), float):
+                q[c] = round(q[c], 5)
+    return q
+
+
+def places_texte(lieux, generated=None):
+    """Le texte de places.json : sans espaces de mise en page ni champs vides (null), une ligne par lieu.
+    40 % plus léger (5,8 → 3,5 Mo le 30/11/2026) : les apps ne lisent pas un fichier de plus de 8 Mo.
+    Les apps (iPhone, toutes versions, et Android) lisent un champ absent exactement comme un champ « null ».
+    Une ligne par lieu : les changements restent lisibles sur GitHub.
+    Au-delà de PLACES_MAX_OCTETS, les fiches s'écrivent en version légère (_fiche_publiee) : aucun lieu n'est retiré ici."""
+    generated = generated or datetime.now().isoformat(timespec="seconds")
+
+    def ecrire(legere):
+        lignes = [json.dumps(_fiche_publiee(q, legere), ensure_ascii=False, separators=(",", ":")) for q in lieux]
+        return '{"generated":' + json.dumps(generated) + ',"places":[\n' + ",\n".join(lignes) + "\n]}\n"
+    texte = ecrire(False)
+    return texte if len(texte.encode("utf-8")) <= PLACES_MAX_OCTETS else ecrire(True)
+
+
 def alleger_places(lieux, limite=PLACES_MAX_OCTETS, dabord=frozenset()):
-    """Retire les restos, bars, brunchs et salles de sport les moins sûrs jusqu'à ce que places.json tienne sous la limite : d'abord ceux
+    """Fichier trop gros : les fiches s'écrivent d'abord en version légère (places_texte), sans retirer personne. Si ça ne suffit
+    pas, retire les restos, bars, brunchs et salles de sport les moins sûrs jusqu'à ce que places.json tienne sous la limite : d'abord ceux
     sans photo ni note, puis sans photo, puis sans note, puis les moins bien notés (à note égale : les restos d'abord).
     « dabord » (identifiants des friteries et burgers, 12/12) : ceux-là partent avant tout autre lieu.
     Jamais un lieu choisi à la main (vivyo-, ajout-), un partenaire, ni un autre type de lieu. Renvoie (lieux, nombre retiré)."""
-    def taille(q):
-        return len(json.dumps({k: v for k, v in q.items() if v is not None}, ensure_ascii=False,
-                              separators=(",", ":")).encode("utf-8")) + 2
-    total = sum(taille(q) for q in lieux) + 200
+    def taille(q, legere=True):
+        return len(json.dumps(_fiche_publiee(q, legere), ensure_ascii=False, separators=(",", ":")).encode("utf-8")) + 2
+    total = sum(taille(q, False) for q in lieux) + 200
+    if total <= limite:
+        return lieux, 0
+    entier, total = total, sum(taille(q) for q in lieux) + 200
+    print(f"places.json : {entier // 1000} Ko, au-dessus de {limite // 1000} Ko ; fiches légères : {total // 1000} Ko")
     if total <= limite:
         return lieux, 0
     ordre = {"restaurant": 0, "bar": 1, "brunch": 2, "fitness": 3}      # salles de sport : ni photo ni note, elles partent aussi
@@ -2997,6 +3096,7 @@ def alleger_places(lieux, limite=PLACES_MAX_OCTETS, dabord=frozenset()):
             break
         total -= taille(lieux[k])
         retires.add(k)
+    print(f"places.json : {len(retires)} lieux retirés pour tenir sous {limite // 1000} Ko (les moins sûrs : sans photo ni note d'abord)")
     return [q for k, q in enumerate(lieux) if k not in retires], len(retires)
 
 
@@ -3019,7 +3119,7 @@ def build_places():
     """Lieux sans date (« Quand tu veux » dans l'app) : ceux choisis à la main d'abord (bars, partenaires),
     puis ceux trouvés sur OpenStreetMap. Écrit places.json."""
     out_file = HERE / "places.json"
-    prev = json.loads(out_file.read_text())["places"] if out_file.exists() else []
+    prev = sans_cartes(json.loads(out_file.read_text())["places"]) if out_file.exists() else []
     chosen = [c for c in (json.loads(CHOSEN_PLACES.read_text())["lieux"] if CHOSEN_PLACES.exists() else [])
               if c.get("name") and c.get("lat") is not None and c.get("lon") is not None]
     try:
@@ -3135,7 +3235,7 @@ def build_places():
     picked = _review().get("photo_site")       # photo du site choisie à l'œil sur une planche (build_lieux_villes.py)
     picked = picked if isinstance(picked, dict) else {}
     for p in lieux:          # photo du site officiel, sinon photo libre du lieu précis, sinon rien (l'app montre une icône)
-        if _google_ok(p.get("image")):
+        if _google_ok(p.get("image")) and (p.get("id") not in picked or photos_google_publiees()):
             continue          # photo Google Maps (par notre serveur) : les refus ci-dessous visaient la photo du site ;
                               # une photo Google refusée à l'œil va dans « photo_google_refusee » (lieux_villes_revue.json)
         if p.get("id") in picked and not str(p.get("id")).startswith("vivyo-"):
@@ -3224,11 +3324,17 @@ def build_places():
     # liens photo tels qu'ils seront publiés (courts si « photo_liens_courts » vaut true) : l'allègement mesure le vrai fichier
     table_photos = _lire_table_photos()           # la table telle qu'elle est en ligne (passages précédents)
     lieux, refs_photos = liens_photos_publies(lieux, table_photos, court=liens_courts_actifs())
-    lieux, alleges = alleger_places(lieux, dabord={r["id"] for r in ajouts_rapides})
+    # la taille se mesure sur ce qui sera publié (cartes Vivyo quand Google ne sert plus, plus courtes que ses liens)
+    gardes, alleges = alleger_places(lieux if photos_google_publiees() else avec_cartes(lieux),
+                                     dabord={r["id"] for r in ajouts_rapides})
     if alleges:
+        ids = {q["id"] for q in gardes}
+        lieux = [q for q in lieux if q["id"] in ids]
         REPORT.append({"source": "Lieux allégés", "ok": True, "retires": alleges,
                        "raison": f"places.json gardé sous {PLACES_MAX_OCTETS // 1000} Ko : restos et bars les moins sûrs retirés"})
-    texte = places_texte(lieux)
+    # réglage à false : les liens ne partent pas dans places.json, mais leurs références restent notées dans photo_refs/
+    # (sinon, un mois plus tard, le retour à true publierait des liens longs et l'allègement retirerait des milliers de lieux)
+    texte = places_texte(lieux if photos_google_publiees() else avec_cartes(lieux))
     # l'app ne lit pas un fichier de plus de 8 Mo (BundledEvents.swift) : la liste serait vide pour tout le monde.
     # Encore trop gros après l'allègement (des milliers de faux lieux sur OSM ?) : on garde la liste précédente (revue du 23/11)
     if len(texte.encode("utf-8")) > PLACES_MAX_OCTETS:
@@ -5476,7 +5582,7 @@ def _index_lieux():
         return {}
     index = {}
     for p in lieux:
-        if not isinstance(p, dict) or not _adresse_https(p.get("image")) or p.get("lat") is None or p.get("lon") is None:
+        if not isinstance(p, dict) or not _adresse_https(p.get("image")) or cartes.est_carte(p.get("image")) or p.get("lat") is None or p.get("lon") is None:
             continue
         mots = _mots_du_lieu(p.get("name") or "", p.get("city") or "")
         if any(len(m) >= 4 and m not in GENERIC_WORDS for m in mots):
@@ -5751,6 +5857,7 @@ def main():
     # (photo_pour_chaque_evenement, plus bas). venue_photo reste utilisé pour les lieux (fiches vérifiées).
     drop_refused_images(uniq)
     apply_chosen_images(uniq)                       # après le tri : une image choisie à la main passe avant tout
+    sonder_photos_google()                          # avant les lieux : photos Google ou cartes Vivyo ce passage
     t = time.time()
     try:
         build_places()
@@ -5778,6 +5885,8 @@ def main():
     except Exception as ex:                         # sans photo, l'app montre la carte Vivyo
         REPORT.append({"source": "Photos des lieux (propositions)", "ok": False, "erreur": str(ex)[:200]})
     uniq = sorted(uniq + valides, key=lambda e: e["start"])      # ils reviennent : plus rien ne touche au contenu ensuite
+    if not photos_google_publiees():
+        uniq = sans_photos_google(uniq)
     for e in uniq:
         fiches.finir(e)                             # lien des billets, prix cohérents, pas de champ vide
     try:                                            # combien de fiches complètes, champ par champ (fiches_completes.py)
