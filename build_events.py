@@ -3029,31 +3029,54 @@ def _safe_place(p):
     return q
 
 
-def places_texte(lieux, generated=None):
-    """Le texte de places.json : sans espaces de mise en page ni champs vides (null), une ligne par lieu.
-    40 % plus léger (5,8 → 3,5 Mo le 30/11/2026) : les apps ne lisent pas un fichier de plus de 8 Mo.
-    Les apps (iPhone, toutes versions, et Android) lisent un champ absent exactement comme un champ « null ».
-    « partner » (vrai ou faux) reste toujours écrit. Une ligne par lieu : les changements restent lisibles sur GitHub."""
-    generated = generated or datetime.now().isoformat(timespec="seconds")
-    lignes = [json.dumps({k: v for k, v in q.items() if v is not None}, ensure_ascii=False, separators=(",", ":")) for q in lieux]
-    return '{"generated":' + json.dumps(generated) + ',"places":[\n' + ",\n".join(lignes) + "\n]}\n"
-
-
 # 7/12/2026 : au-delà de cette taille, on allège places.json au lieu de garder la liste de la veille. Le 4/12, le fichier
 # a dépassé 7 Mo (des milliers de photos Google, ~520 octets par lien) : l'app est restée figée trois jours sur l'ancienne
 # liste. L'app refuse un fichier de 8 000 000 octets ou plus (BundledEvents.swift) : on garde une marge.
 PLACES_MAX_OCTETS = 7_500_000
 
 
+def _fiche_publiee(q, legere=False):
+    """Une fiche telle qu'elle s'écrit dans places.json, sans les champs vides. Légère (28/12/2026, fichier trop gros) : sans
+    « partner: false » (absent = false dans toutes les versions de l'app iPhone et sur Android) et avec des coordonnées au
+    mètre près (5 décimales). Environ 320 Ko de gagnés sur 14 600 lieux, sans rien perdre à l'écran."""
+    q = {k: v for k, v in q.items() if v is not None}
+    if legere:
+        if q.get("partner") is False:
+            del q["partner"]
+        for c in ("lat", "lon"):
+            if isinstance(q.get(c), float):
+                q[c] = round(q[c], 5)
+    return q
+
+
+def places_texte(lieux, generated=None):
+    """Le texte de places.json : sans espaces de mise en page ni champs vides (null), une ligne par lieu.
+    40 % plus léger (5,8 → 3,5 Mo le 30/11/2026) : les apps ne lisent pas un fichier de plus de 8 Mo.
+    Les apps (iPhone, toutes versions, et Android) lisent un champ absent exactement comme un champ « null ».
+    Une ligne par lieu : les changements restent lisibles sur GitHub.
+    Au-delà de PLACES_MAX_OCTETS, les fiches s'écrivent en version légère (_fiche_publiee) : aucun lieu n'est retiré ici."""
+    generated = generated or datetime.now().isoformat(timespec="seconds")
+
+    def ecrire(legere):
+        lignes = [json.dumps(_fiche_publiee(q, legere), ensure_ascii=False, separators=(",", ":")) for q in lieux]
+        return '{"generated":' + json.dumps(generated) + ',"places":[\n' + ",\n".join(lignes) + "\n]}\n"
+    texte = ecrire(False)
+    return texte if len(texte.encode("utf-8")) <= PLACES_MAX_OCTETS else ecrire(True)
+
+
 def alleger_places(lieux, limite=PLACES_MAX_OCTETS, dabord=frozenset()):
-    """Retire les restos, bars, brunchs et salles de sport les moins sûrs jusqu'à ce que places.json tienne sous la limite : d'abord ceux
+    """Fichier trop gros : les fiches s'écrivent d'abord en version légère (places_texte), sans retirer personne. Si ça ne suffit
+    pas, retire les restos, bars, brunchs et salles de sport les moins sûrs jusqu'à ce que places.json tienne sous la limite : d'abord ceux
     sans photo ni note, puis sans photo, puis sans note, puis les moins bien notés (à note égale : les restos d'abord).
     « dabord » (identifiants des friteries et burgers, 12/12) : ceux-là partent avant tout autre lieu.
     Jamais un lieu choisi à la main (vivyo-, ajout-), un partenaire, ni un autre type de lieu. Renvoie (lieux, nombre retiré)."""
-    def taille(q):
-        return len(json.dumps({k: v for k, v in q.items() if v is not None}, ensure_ascii=False,
-                              separators=(",", ":")).encode("utf-8")) + 2
-    total = sum(taille(q) for q in lieux) + 200
+    def taille(q, legere=True):
+        return len(json.dumps(_fiche_publiee(q, legere), ensure_ascii=False, separators=(",", ":")).encode("utf-8")) + 2
+    total = sum(taille(q, False) for q in lieux) + 200
+    if total <= limite:
+        return lieux, 0
+    entier, total = total, sum(taille(q) for q in lieux) + 200
+    print(f"places.json : {entier // 1000} Ko, au-dessus de {limite // 1000} Ko ; fiches légères : {total // 1000} Ko")
     if total <= limite:
         return lieux, 0
     ordre = {"restaurant": 0, "bar": 1, "brunch": 2, "fitness": 3}      # salles de sport : ni photo ni note, elles partent aussi
@@ -3073,6 +3096,7 @@ def alleger_places(lieux, limite=PLACES_MAX_OCTETS, dabord=frozenset()):
             break
         total -= taille(lieux[k])
         retires.add(k)
+    print(f"places.json : {len(retires)} lieux retirés pour tenir sous {limite // 1000} Ko (les moins sûrs : sans photo ni note d'abord)")
     return [q for k, q in enumerate(lieux) if k not in retires], len(retires)
 
 
