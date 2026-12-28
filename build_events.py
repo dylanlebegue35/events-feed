@@ -4,6 +4,7 @@
 Sources :
   1. Spa-Francorchamps : lecture du calendrier officiel (connecteur sur mesure)
   2. Pages web de sources.json : une IA lit chaque page et en extrait les événements
+     (sauf les salles « regular » dont la page est bien rangée : AB, Trix, Botanique, lues directement, sans IA)
      (et les agendas WordPress « The Events Calendar » de sources.json, lus directement, sans IA)
   3. manual_events.json : événements vérifiés à la main
   4. Événements des organisateurs, envoyés depuis l'app et acceptés par Dylan (boîte Cloudflare, variable INBOX_TOKEN)
@@ -15,12 +16,14 @@ import base64, hashlib, html, json, os, re, subprocess, sys, tempfile, time, uni
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, urljoin, urlsplit
 
-from page_text import fetch, to_text
+from page_text import fetch, fetch_all, to_text
 import fiches                     # 2/12/2026 : fiches complètes (prix détaillés, horaires, billets, adresse)
 from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons, remplace_par_choisi, corriger_doublons_relus   # 30/11/2026 : libellés des restos, doublons
 import salles_sport                 # salles de sport : salles_sport.json, jamais de recherche de photo
+import random
+import cartes_vivyo as cartes   # 28/12/2026 : carte Vivyo par type de lieu quand Google ne sert plus les photos
 import adresses_hebergements as adresses_h   # 15/12/2026 : adresses vivyo.app/lieu/<adresse> des hôtels (hebergements.json)
 import fastfood                     # friteries et burgers : fastfood.json (12/12/2026)
 import alleger_images               # 20/12/2026 : affiches en JPEG léger + miniature (Pillow facultatif : sans lui, comme avant)
@@ -364,6 +367,238 @@ def align_forum(raw, text):
     return out
 
 
+# ------------------------------------------------------------ salles à page régulière : lues sans IA
+# AB, Trix, Botanique ("regular" dans sources.json) : titre, date, salle, lien et genre sont écrits proprement sur la page ;
+# heure, prix, résumé et photo sur la page de chaque événement. L'IA n'a rien à ajouter : elle coûterait et pourrait décaler des titres.
+FR_MONTHS = {"jan": 1, "fev": 2, "mar": 3, "avr": 4, "mai": 5, "juin": 6, "juil": 7, "jul": 7, "aou": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12}
+CANCELLED = re.compile(r"\b(annulée?|reportée?|geannuleerd|afgelast|uitgesteld|cancelled|canceled|postponed)\b", re.I)
+AB_KINDS = {"Concert": "concert", "Party": "party", "Festival": "festival", "Projection": "cinema", "Atelier": "workshop",
+            "Talk": "talks", "Interview": "talks", "Présentation": "talks", "Présentation de livre": "talks"}
+BOTANIQUE_KINDS = {"Concert": "concert", "Exposition": "expo"}
+BOTANIQUE_GONE = re.compile(r"\|\s*(annul|report)", re.I)      # « Girl Group | reporté »
+TRIX_CARD = r'<a class="date-list-item[^"<>]*" href="([^"<>]+)">'
+
+
+def _fr_date(day, month, year):
+    """« 6 », « déc », « 2026 » ou « 26 » → 2026-12-06. Un mois inconnu lève une erreur : mieux vaut la dernière lecture qu'une fausse date."""
+    m = unicodedata.normalize("NFKD", month).encode("ascii", "ignore").decode().lower().rstrip(".")
+    return date(2000 + int(year) % 100, FR_MONTHS.get(m) or FR_MONTHS[m[:3]], int(day)).isoformat()
+
+
+# Revue du 28/12 : un site piraté ne doit pas faire durer le passage au-delà des 40 min de GitHub (rien ne serait enregistré).
+# Les fiches sont découpées en morceaux courts (recherches bornées), et leur nombre est plafonné.
+CARTE_MAX = 12_000          # une vraie fiche fait quelques milliers de caractères
+FICHES_MAX = 600            # l'AB en annonce quelques centaines
+SALLES_MAX = 120            # salles différentes annoncées par une même source
+PAGE_EVENEMENT_MAX = 1_500_000
+
+
+def _fiches_de(ouvrante, fermante, page):
+    """(groupes de la balise ouvrante, contenu jusqu'à `fermante`), en temps proportionnel à la taille de la page."""
+    debuts = []
+    for m in re.finditer(ouvrante, page):
+        debuts.append(m)
+        if len(debuts) > FICHES_MAX:
+            raise RuntimeError("beaucoup trop de fiches sur la page")
+    out = []
+    for i, m in enumerate(debuts):
+        stop = min(m.end() + CARTE_MAX, debuts[i + 1].start() if i + 1 < len(debuts) else len(page))
+        bloc = page[m.end():stop]
+        fin = bloc.find(fermante)
+        if fin >= 0:
+            out.append((m.groups(), bloc[:fin]))
+    return out
+
+
+def _toutes_les_pages(url):
+    pages = fetch_all(url, fini=lambda: temps_ecoule(FIN_SOURCES))
+    if temps_ecoule(FIN_SOURCES):       # liste peut-être incomplète : la dernière lecture reste
+        raise RuntimeError("temps du robot écoulé")
+    return pages
+
+
+def _zone(page, repere, taille=4000):
+    """Le morceau de page qui commence au repère (vide s'il n'y est pas)."""
+    i = page.find(repere)
+    return page[i:i + taille] if i >= 0 else ""
+
+
+def _grab(pattern, text):
+    m = re.search(pattern, text, re.S)
+    return clean(m.group(1)) if m else ""
+
+
+def ab_blocks(s, old):
+    """AB : l'agenda tient sur plusieurs pages, chaque fiche dit « ven 6 nov '26 → AB Club », titre, phrase, genre et statut.
+    On le lit dans l'ordre « Vient d'arriver » : en ordre chronologique, les concerts du même jour changent de page à chaque ouverture."""
+    out = []
+    for page in _toutes_les_pages(s["url"]):
+        cards = [(g[0], body) for g, body in _fiches_de(r'<a href="(/fr/agenda/[^"<>]+)" class="content-card[^"<>]*"[^<>]*>', "</a>", page)]
+        if not cards:
+            raise RuntimeError("une page de l'agenda n'a aucune fiche")
+        for href, body in cards:
+            when = re.search(r"content-card__media__label[^>]*>\s*\w+\.? (\d{1,2}) (\S+) '(\d\d)\s*(.*?)</div>", body, re.S)
+            if not when:
+                raise RuntimeError(f"date illisible : {href}")
+            title = re.sub(r"\+\s*\+", "+", _grab(r'content-card__title">(.*?)</strong>', body))
+            at = re.search(r" @ (.+)$", title)        # « Gelukkig Zijn Sessie @ Nekkersdal » : la salle n'est que dans le titre
+            status = _grab(r"content-card__info__ticketlink[^>]*>(.*?)</span>", body)
+            img = re.search(r'<img[^<>]+src="([^"<>]+)"', body)
+            out.append({"title": title, "start": _fr_date(*when.groups()[:3]), "end": None,
+                        "venue": clean(when.group(4)) or (at.group(1) if at else None),
+                        "page_url": urljoin(s["url"], href), "image": img.group(1) if img else None,
+                        "summary": _grab(r"content-card__info__summary[^>]*>(.*?)</p>", body),
+                        "category": AB_KINDS.get(_grab(r"content-card__info_event-category[^>]*>(.*?)</span>", body), s.get("category_hint")),
+                        "free": status.startswith("Gratuit") or None, "gone": bool(CANCELLED.search(status))})
+    return out
+
+
+def trix_blocks(s, old):
+    """Trix : le programme tient sur plusieurs pages, chaque fiche porte sa date (<time datetime=…>) ; le filtre du site dit festival ou atelier."""
+    kinds = {}
+    for kind in ("festival", "workshop"):
+        for page in _toutes_les_pages(f"{s['url']}?type%5B%5D={kind}"):
+            kinds.update((g[0], kind) for g, _ in _fiches_de(TRIX_CARD, "</a>", page))
+    out = []
+    for page in _toutes_les_pages(s["url"]):
+        cards = [(g[0], body) for g, body in _fiches_de(TRIX_CARD, "</a>", page)]
+        if not cards:
+            raise RuntimeError("une page du programme n'a aucune fiche")
+        for href, body in cards:
+            times = re.findall(r'<time\b[^>]*\bdatetime="([^"]+)"', body)
+            status = _grab(r"event-card__status[^>]*>(.*?)</span>", body)
+            img = re.search(r'<img[^<>]+src="([^"<>]+)"', body)
+            out.append({"title": _grab(r'date-list-item__title">(.*?)</h3>', body), "start": times[0][:10],
+                        "end": times[1][:19] if len(times) > 1 else None, "venue": None,
+                        "page_url": urljoin(s["url"], href), "image": img.group(1) if img else None,
+                        "category": kinds.get(href, s.get("category_hint")),
+                        "free": status == "Gratis" or None, "gone": bool(CANCELLED.search(status))})
+    return out
+
+
+def botanique_blocks(s, old):
+    """Botanique : son robots.txt interdit aux robots les pages du bouton « Load More » (?page=). On ne lit que ses pages d'aperçu, autorisées :
+    les prochains concerts (calendrier) et les dernières annonces. Ce qui n'y figure plus reste en mémoire jusqu'à sa date, sauf s'il devait
+    figurer au calendrier et n'y est pas : il a été retiré. Sans ces pages interdites, un concert annoncé depuis longtemps n'apparaît qu'en
+    entrant dans le calendrier, une dizaine de jours avant."""
+    found, horizon = {}, ""
+    for url in [s["url"]] + s.get("also", []):
+        if temps_ecoule(FIN_SOURCES):
+            raise RuntimeError("temps du robot écoulé")
+        cards = re.split(r"(?=<div data-history-node-id=)", fetch(url))[1:]
+        if len(cards) > FICHES_MAX:
+            raise RuntimeError("beaucoup trop de fiches sur la page")
+        for card in (c[:CARTE_MAX] for c in cards):
+            about = re.search(r'about="(/fr/(?:concert|exposition)/[^"]+)"', card)
+            days = re.findall(r'node-date__day">(\d+)<.*?node-date__month">([^<]+)<.*?node-date__year">(\d+)<', card, re.S)
+            if not about or not days:
+                continue
+            link = urljoin(s["url"], about.group(1))
+            start = _fr_date(*days[0])
+            if url == s["url"]:
+                horizon = max(horizon, start)
+            title = _grab(r"<h[23][^>]*>(.*?)</h[23]>", card)
+            img = re.search(r'<img[^<>]+src="([^"<>]+)"', card)
+            found.setdefault(link, {
+                "title": title, "start": start, "end": _fr_date(*days[1]) if len(days) > 1 else None,
+                "venue": _grab(r'location-list">\s*<li>(.*?)</li>', card) or None, "page_url": link,
+                "image": urljoin(s["url"], img.group(1)) if img else None,
+                "category": BOTANIQUE_KINDS.get(_grab(r'node-type-event__type">\s*<span>(.*?)</span>', card), s.get("category_hint")),
+                "gone": bool(BOTANIQUE_GONE.search(title) or CANCELLED.search(_grab(r'node-type-event__status[^>]*>(.*?)</div>', card)))})
+    if not horizon:
+        raise RuntimeError("le calendrier n'a aucune fiche")
+    kept = [{**r, "remembered": True, "gone": False} for r in old if r.get("page_url") not in found and r["start"][:10] >= horizon]
+    return list(found.values()) + kept
+
+
+def _ld_details(page, price_pattern):
+    """Page d'un événement de l'AB ou de Trix : données structurées (heure, résumé, photo), et le prix normal, écrit dans un tableau."""
+    page = page[:PAGE_EVENEMENT_MAX]
+    ld = next(iter(_jsonld_events(page)), {})
+    hour = re.search(r'"startDate":\s*"[^"]*?T(\d\d:\d\d)', page)   # « 2026-11-06CET19:00:00+0100 », lu même si le reste du bloc est mal formé
+    price = re.search(price_pattern, page, re.S)
+    place = re.search(r'"location":\s*\{[^{}]*"name":\s*"([^"]+)"', page)
+    return {"time": hour.group(1) if hour else None, "summary": ld.get("description"), "image": ld.get("image"),
+            "price": fiches._nombre(price.group(1)) if price else None, "place": html.unescape(place.group(1)) if place else None}
+
+
+def ab_details(page):
+    return _ld_details(page, r"<dt>Tickets</dtd?>\s*<dd>€\s*([\d.,]+)")
+
+
+def trix_details(page):
+    """Le prix normal est la première ligne du tableau (« Ticket », « Inschrijving », « Combiticket »…), ou « Gratis »."""
+    facts = _ld_details(page, r"(?!x)x")
+    tableau = _zone(page, 'event-properties__prices">').split("</table>")[0]
+    price = re.search(r"€\s*([\d.,]+)", tableau)
+    facts["price"] = fiches._nombre(price.group(1)) if price else None
+    if re.search(r'^event-properties__prices">\s*<tr>\s*<th>[^<]*</th>\s*<td>\s*Gratis', tableau):
+        facts["price"] = 0
+    return facts
+
+
+def botanique_details(page):
+    """Page d'un événement du Botanique : pas de données structurées, mais toujours les mêmes blocs."""
+    hour = re.search(r'node-type-event__doors">.*?<span>(\d\d:\d\d)</span>', _zone(page, 'node-type-event__doors">'), re.S)
+    price = re.search(r'pricing-details__costs">\s*Ticket\s*<span.*?pricing-details__amount">([\d.,]+)', _zone(page, 'pricing-details__costs">'), re.S)
+    day = re.search(r'node-type-event__when">\s*<h4>[^<]*</h4>\s*<span>\S+ (\d{1,2}) (\S+), (\d{4})</span>', _zone(page, 'node-type-event__when">'))
+    photos = re.search(r'node-type-event__main_image">\s*<img[^<>]*srcset="([^"<>]+)"', _zone(page, 'node-type-event__main_image">', 8000))
+    sizes = [p.split() for p in photos.group(1).split(", ")] if photos else []
+    image = next((p[0] for p in sizes if p[-1] == "1300w"), sizes[-1][0] if sizes else None)
+    return {"time": hour.group(1) if hour else None, "price": fiches._nombre(price.group(1)) if price else None,
+            "summary": _grab(r'node-type-event__intro">(.*?)</div>', _zone(page, 'node-type-event__intro">')) or None,
+            "image": urljoin("https://botanique.be/", html.unescape(image)) if image else None,
+            "day": _fr_date(*day.groups()) if day else None,
+            "gone": bool(BOTANIQUE_GONE.search(_grab(r"<h1[^<>]*>(.*?)</h1>", _zone(page, "<h1", 1000))))}
+
+
+REGULAR = {"ab": (ab_blocks, ab_details), "trix": (trix_blocks, trix_details), "botanique": (botanique_blocks, botanique_details)}
+
+
+def read_regular(s, cache):
+    """Lit une salle à page régulière. Page illisible ou liste soudain deux fois plus courte : une erreur remonte et la dernière lecture reste valable.
+    La page de chaque événement est gardée 14 jours et lue au plus "detail_pages_per_run" par passage, les plus proches d'abord."""
+    blocks_of, details_of = REGULAR[s["regular"]]
+    today = TODAY.isoformat()
+    old = [r for r in (cache.get(s["url"]) or {}).get("raw") or [] if (r.get("end") or r.get("start") or "")[:10] >= today]
+    uniq = {(b["page_url"], b["start"][:10]): b for b in reversed(blocks_of(s, old))}      # même lien, deux dates : deux soirées
+    blocks = sorted(uniq.values(), key=lambda b: b["start"])
+    alive = [b for b in blocks if not b["gone"] and (b.get("end") or b["start"])[:10] >= today]
+    # chaque salle inconnue coûte une recherche d'adresse (1 s) : une page inventée ne doit pas en imposer des centaines
+    if len(blocks) > FICHES_MAX or len({b.get("venue") for b in blocks}) > SALLES_MAX:
+        raise RuntimeError("beaucoup trop de fiches ou de salles sur la page")
+    # seulement si la dernière lecture est récente : une liste gonflée une fois ne bloque pas les vraies pour toujours
+    if len(alive) < len(old) / 2 and lecture_recente((cache.get(s["url"]) or {}).get("lu")):
+        raise RuntimeError(f"seulement {len(alive)} fiches sur la page, contre {len(old)} au passage précédent")
+    raw, read, no_time = [], 0, 0
+    for b in alive:
+        link = b["page_url"]
+        info = _pages_info.get(link) or {}
+        facts = info.get("facts")
+        if (facts is None or (TODAY - date.fromisoformat(info["t"])).days > 14) and read < s.get("detail_pages_per_run", 20) \
+                and not temps_ecoule(FIN_SOURCES):
+            read += 1
+            try:
+                facts = details_of(fetch(link, timeout=15))
+                _pages_info[link] = {"t": today, "ld": [], "og": None, "ai": {}, "facts": facts}
+            except Exception as ex:
+                print(f"  ! page de {b['title']} : {ex}", file=sys.stderr)
+        facts = facts or {}
+        if b.get("remembered") and facts.get("gone"):
+            continue
+        day = (facts.get("day") if b.get("remembered") else None) or b["start"][:10]
+        no_time += not facts.get("time")
+        price = fiches._nombre(facts.get("price"))           # aussi pour ce qui est déjà en mémoire : jamais « Infinity »
+        free = True if b.get("free") or price == 0 else None
+        raw.append({"title": b["title"][:200], "start": f"{day}T{facts.get('time') or '10:00'}",
+                    "end": b.get("end"), "venue": str(b.get("venue") or facts.get("place") or "")[:120] or None, "page_url": link, "ticket_url": None,
+                    "image": facts.get("image") or b.get("image"), "summary": facts.get("summary") or b.get("summary") or "",
+                    "category": b.get("category"), "price_from": price or None, "free": free, "tags": ["gratuit"] if free else []})
+    cache[s["url"]] = {"day": today[:7], "raw": raw}
+    return raw, {"lecture": "page, sans IA", "fiches_sur_la_page": len(raw), "annulees_ou_reportees": sum(b["gone"] for b in blocks),
+                 "gardees_en_memoire": sum(1 for b in alive if b.get("remembered")), "pages_evenement_lues": read, "sans_heure_pour_l_instant": no_time}
+
+
 GARDE_MAX_JOURS = 4             # une source en panne garde sa dernière lecture réussie au plus 4 jours (revue adverse du 14/12,
                                 # point 2 : une date fausse ou annulée restait publiée sans limite tant que le site restait cassé)
 GARDE_HORIZON_JOURS = 60        # et seulement ses dates des 60 prochains jours
@@ -390,40 +625,45 @@ def pages():
         try:
             if temps_ecoule(FIN_SOURCES):     # la dernière lecture de la page est reprise (ci-dessous) ; relue au passage suivant
                 raise RuntimeError("temps du robot écoulé")
-            text = to_text(fetch(s["url"]), s["url"])
-            if len(text.strip()) < PAGE_MIN_CARACTERES:
-                # 13/12 19 h 41 et 14/12 17 h 02 : le Théâtre de Liège a renvoyé 74 caractères (page de blocage ou
-                # vide) ; l'IA y trouvait 0 spectacle et cette lecture vide remplaçait la bonne jusqu'au passage suivant
-                raise RuntimeError(f"page presque vide ({len(text.strip())} caractères)")
-            basis, lines, read_info = text, None, {}
-            if s.get("ignore_lines"):             # bandeau tiré au hasard à chaque ouverture : ce n'est pas un changement de la page
-                kept = [l for l in text.splitlines() if not re.match(s["ignore_lines"], l.strip())]
-                text = "\n".join(kept)
-                lines = sorted({l.strip() for l in kept if l.strip()})
-                basis = "\n".join(lines)
-            digest = hashlib.sha256((PROMPT + basis + MODEL + s.get("category_hint", "")).encode()).hexdigest()
-            hit = cache.get(s["url"])
-            month = TODAY.isoformat()[:7]
-            unchanged = hit and hit.get("day") == month and (
-                hit.get("hash") == digest
-                or (lines and hit.get("lines") and set(lines) <= set(hit["lines"])))   # seules des lignes ont disparu (spectacle passé) : rien à relire
-            if unchanged:
-                raw, answer = hit["raw"], ""      # page inchangée ce mois-ci : pas d'appel à l'IA
-                hit["lu"] = TODAY.isoformat()     # lue avec succès aujourd'hui
-                if s.get("align") == "forum":
-                    raw = hit["raw"] = align_forum(raw, text)
+            if s.get("regular"):                  # page régulière : tout vient de la page, sans IA
+                raw, read_info = read_regular(s, cache)
+                cache[s["url"]]["lu"] = TODAY.isoformat()
+                answer, text = "", ""
             else:
-                raw, answer, read_info = read_page(s, text)
-                avant = len((hit or {}).get("raw") or [])
-                if read_info.get("reponses_coupees") and len(raw) < avant / 2:
-                    # 3/12/2026 : réponse de l'IA coupée → 0 concert au Reflektor au lieu de 39, gardé tel quel jusqu'à ce
-                    # que la page change. Une réponse coupée qui perd plus de la moitié de la liste ne remplace plus rien.
-                    raise RuntimeError(f"réponse de l'IA coupée : {len(raw)} événements au lieu de {avant}")
-                if s.get("align") == "forum":
-                    raw = align_forum(raw, text)
-                cache[s["url"]] = {"hash": digest, "day": month, "raw": raw, "lu": TODAY.isoformat()}
-                if lines:
-                    cache[s["url"]]["lines"] = lines
+                text = to_text(fetch(s["url"]), s["url"])
+                if len(text.strip()) < PAGE_MIN_CARACTERES:
+                    # 13/12 19 h 41 et 14/12 17 h 02 : le Théâtre de Liège a renvoyé 74 caractères (page de blocage ou
+                    # vide) ; l'IA y trouvait 0 spectacle et cette lecture vide remplaçait la bonne jusqu'au passage suivant
+                    raise RuntimeError(f"page presque vide ({len(text.strip())} caractères)")
+                basis, lines, read_info = text, None, {}
+                if s.get("ignore_lines"):             # bandeau tiré au hasard à chaque ouverture : ce n'est pas un changement de la page
+                    kept = [l for l in text.splitlines() if not re.match(s["ignore_lines"], l.strip())]
+                    text = "\n".join(kept)
+                    lines = sorted({l.strip() for l in kept if l.strip()})
+                    basis = "\n".join(lines)
+                digest = hashlib.sha256((PROMPT + basis + MODEL + s.get("category_hint", "")).encode()).hexdigest()
+                hit = cache.get(s["url"])
+                month = TODAY.isoformat()[:7]
+                unchanged = hit and hit.get("day") == month and (
+                    hit.get("hash") == digest
+                    or (lines and hit.get("lines") and set(lines) <= set(hit["lines"])))   # seules des lignes ont disparu (spectacle passé) : rien à relire
+                if unchanged:
+                    raw, answer = hit["raw"], ""      # page inchangée ce mois-ci : pas d'appel à l'IA
+                    hit["lu"] = TODAY.isoformat()     # lue avec succès aujourd'hui
+                    if s.get("align") == "forum":
+                        raw = hit["raw"] = align_forum(raw, text)
+                else:
+                    raw, answer, read_info = read_page(s, text)
+                    avant = len((hit or {}).get("raw") or [])
+                    if read_info.get("reponses_coupees") and len(raw) < avant / 2:
+                        # 3/12/2026 : réponse de l'IA coupée → 0 concert au Reflektor au lieu de 39, gardé tel quel jusqu'à ce
+                        # que la page change. Une réponse coupée qui perd plus de la moitié de la liste ne remplace plus rien.
+                        raise RuntimeError(f"réponse de l'IA coupée : {len(raw)} événements au lieu de {avant}")
+                    if s.get("align") == "forum":
+                        raw = align_forum(raw, text)
+                    cache[s["url"]] = {"hash": digest, "day": month, "raw": raw, "lu": TODAY.isoformat()}
+                    if lines:
+                        cache[s["url"]]["lines"] = lines
         except Exception as ex:
             print(f"  ! {s['name']} : {ex}", file=sys.stderr)
             old = cache.get(s["url"])
@@ -462,18 +702,24 @@ def pages():
                 if texte_piege((r.get("summary") or "")[:1000], strict=False):
                     resume = ""               # résumé piégé : vidé
                 venue = r.get("venue") or s.get("venue")
+                if venue in s.get("lieux_ecartes", []):
+                    skipped += 1              # expo annoncée par la salle mais tenue dans une autre ville (MACS à Hornu)
+                    continue
                 if s.get("venue_halls") and re.match(s["venue_halls"], venue or ""):
                     venue = s["venue"]        # une salle du lieu (« Rotonde », « AB Club ») n'est pas une adresse
                 city = r.get("city") or s.get("city") or ""
-                pos = geocode(venue, city)
+                pos = geocode(s.get("venue_addresses", {}).get(venue, venue), city)      # salle inconnue d'OpenStreetMap : son adresse
                 center = geocode(None, city) if city else None
                 if pos and center and _km(pos, center) > 15:
                     pos = center              # homonyme ailleurs : mieux vaut le centre de la ville qu'un lieu à 35 km
                 if not pos:
                     skipped += 1
                     continue
+                slug = re.sub(r"[^a-z0-9]+", "-", f"{s['name']}-{title}-{sd.date()}".lower())
+                if s.get("regular") and len(slug) > 80:   # titre très long : deux dates du même spectacle doivent rester deux fiches
+                    slug = f"{slug[:69]}-{sd.date()}"
                 out.append({
-                    "id": "web-" + re.sub(r"[^a-z0-9]+", "-", f"{s['name']}-{title}-{sd.date()}".lower())[:80],
+                    "id": "web-" + slug[:80],
                     "title": title,
                     "category": r.get("category") if r.get("category") in CATEGORIES else s.get("category_hint", "culture"),
                     "venue": venue or city, "city": city, "lat": pos[0], "lon": pos[1],
@@ -495,7 +741,7 @@ def pages():
         if REPORT and REPORT[-1].get("source") == s["name"] and not REPORT[-1].get("ok"):
             REPORT[-1].update({"gardes": n, "ecartes": skipped})       # repli : on complète la ligne déjà écrite
         else:
-            REPORT.append({"source": s["name"], "ok": True, "page_caracteres": len(text), "ia_a_trouve": len(raw),
+            REPORT.append({"source": s["name"], "ok": True, "page_caracteres": len(text), "ia_a_trouve": 0 if s.get("regular") else len(raw),
                            "gardes": n, "ecartes": skipped, **read_info,
                            "extrait_reponse_ia": answer[:200] if not raw else ""})
     # 14/12/2026 : agendas de salles ajoutés après les pages ci-dessus (toujours lues d'abord), une lecture par jour au plus
@@ -1220,6 +1466,7 @@ def in_belgium(lat, lon):
 # Les photos passent par le Worker vivyo-inbox (la clé n'est jamais dans l'app), avec un plafond par jour.
 # Google interdit de garder ses données : on ne garde que l'identifiant Google, le reste est relu chaque semaine.
 GOOGLE_CONFIG = HERE / "google_places.json"
+GOOGLE_ETAT = "google_photos_etat.json"      # à côté de google_places.json : {"servies": true/false}, écrit par la sonde
 GOOGLE_STORE = HERE / "google_store.json"
 GOOGLE_API = "https://places.googleapis.com/v1/places:searchText"
 
@@ -1362,6 +1609,77 @@ def _google_ok(url):
         return False
     base = _base_liens_courts(proxy)
     return url.startswith(proxy + "?ref=places/") or bool(base and re.fullmatch(re.escape(base) + r"/p/[0-9a-f]{16}", url))
+
+
+def photos_google_publiees():
+    """Réglage « photos_google_publiees » de google_places.json. « auto » (28/12/2026) : ce que dit la dernière sonde
+    (google_photos_etat.json). true ou false forcent. Références gardées (google_store.json, mémoires, photo_refs/)."""
+    try:
+        v = json.loads(GOOGLE_CONFIG.read_text()).get("photos_google_publiees")
+    except Exception:
+        return True
+    if v != "auto":
+        return v is not False
+    try:
+        return json.loads((GOOGLE_CONFIG.parent / GOOGLE_ETAT).read_text()).get("servies") is not False
+    except Exception:
+        return True
+
+
+def sonder_photos_google():
+    """Réglage « auto » : demande au Worker au plus 3 photos connues (au hasard parmi les récentes). Une seule servie (200) :
+    Google marche, tout de suite. Aucune servie et au moins un 502 : au 3e passage de suite, il ne les sert plus (le 502
+    arrive aussi quand le quota du jour de Google est atteint). Tout autre cas (429, réseau) : on garde l'état d'avant. Un échec ne coûte rien ; une réussite coûte une photo (moins de 200 par mois)."""
+    try:
+        cfg = json.loads(GOOGLE_CONFIG.read_text())
+        proxy = cfg.get("photo_proxy")
+        if cfg.get("photos_google_publiees") != "auto" or not proxy:
+            return
+        table = sorted(_lire_table_photos().values(), key=lambda v: str(v[1]), reverse=True)
+        refs = [v[0] for v in table if isinstance(v[0], str) and REF_PHOTO.fullmatch(v[0])][:50]
+        refs = random.sample(refs, min(3, len(refs)))
+        codes = []
+        for ref in refs:
+            r = subprocess.run(["curl", "-s", "--max-time", "20", "-o", os.devnull, "-w", "%{http_code}",
+                                f"{proxy}?ref={ref}"], capture_output=True, text=True, timeout=30)
+            codes.append(r.stdout.strip())
+            if codes[-1] == "200":
+                break
+        avant = photos_google_publiees()
+        try:
+            echecs = int(json.loads((GOOGLE_CONFIG.parent / GOOGLE_ETAT).read_text()).get("echecs") or 0)
+        except Exception:
+            echecs = 0
+        if "200" in codes:
+            servies, echecs = True, 0
+        elif "502" in codes:
+            echecs = min(echecs + 1, 3)
+            servies = avant and echecs < 3
+        else:
+            servies = avant
+        (GOOGLE_CONFIG.parent / GOOGLE_ETAT).write_text(json.dumps({"servies": servies, "echecs": echecs}), encoding="utf-8")
+        REPORT.append({"source": "Google : photos servies dans l'app ?", "ok": True, "servies": servies, "codes": codes})
+    except Exception as ex:                                  # la sonde ne bloque jamais le robot
+        REPORT.append({"source": "Google : photos servies dans l'app ?", "ok": False, "erreur": type(ex).__name__})
+
+
+def avec_cartes(lieux):
+    """Les lieux tels que publiés quand Google ne sert plus : la carte Vivyo de leur type à la place du lien mort (le menu
+    des villes de l'app compte les lieux avec image). Pas de crédit : ce n'est pas une photo. Aussi pour un lieu qui n'a
+    plus d'image du tout (référence Google trop ancienne), sauf les salles de sport."""
+    return [{k: v for k, v in dict(p, image=cartes.carte(p.get("kind"))).items() if k != "image_credit"}
+            if _google_ok(p.get("image")) or (not p.get("image") and p.get("kind") != "fitness") else p for p in lieux]
+
+
+def sans_cartes(lieux):
+    """Une liste relue : les cartes Vivyo ne sont pas des photos."""
+    return [dict(p, image=None) if cartes.est_carte(p.get("image")) else p for p in lieux]
+
+
+def sans_photos_google(elements):
+    """Copie de la liste (lieux ou événements) sans les photos Google de notre Worker, ni leur crédit."""
+    return [{k: v for k, v in dict(p, image=None).items() if k not in ("image_credit", "image_lieu")}
+            if _google_ok(p.get("image")) else p for p in elements]
 
 
 # ------------------------------------------------------------ Liens photo courts (7/12/2026)
@@ -2269,6 +2587,8 @@ def appliquer_photos_hebergements(data, memoire, refus, proxy, prioritaires=(), 
         if isinstance(p.get("image"), str) and p["image"].startswith(proxy + "?ref="):
             p.pop("image", None)
             p.pop("image_credit", None)
+    if not photos_google_publiees():
+        return 0
     taille = len(_texte_hebergements(data).encode("utf-8"))
     n = 0
     for p in sorted(lieux, key=lambda q: q.get("id") not in prioritaires):       # tri stable : l'ordre du fichier ensuite
@@ -2953,31 +3273,54 @@ def _safe_place(p):
     return q
 
 
-def places_texte(lieux, generated=None):
-    """Le texte de places.json : sans espaces de mise en page ni champs vides (null), une ligne par lieu.
-    40 % plus léger (5,8 → 3,5 Mo le 30/11/2026) : les apps ne lisent pas un fichier de plus de 8 Mo.
-    Les apps (iPhone, toutes versions, et Android) lisent un champ absent exactement comme un champ « null ».
-    « partner » (vrai ou faux) reste toujours écrit. Une ligne par lieu : les changements restent lisibles sur GitHub."""
-    generated = generated or datetime.now().isoformat(timespec="seconds")
-    lignes = [json.dumps({k: v for k, v in q.items() if v is not None}, ensure_ascii=False, separators=(",", ":")) for q in lieux]
-    return '{"generated":' + json.dumps(generated) + ',"places":[\n' + ",\n".join(lignes) + "\n]}\n"
-
-
 # 7/12/2026 : au-delà de cette taille, on allège places.json au lieu de garder la liste de la veille. Le 4/12, le fichier
 # a dépassé 7 Mo (des milliers de photos Google, ~520 octets par lien) : l'app est restée figée trois jours sur l'ancienne
 # liste. L'app refuse un fichier de 8 000 000 octets ou plus (BundledEvents.swift) : on garde une marge.
 PLACES_MAX_OCTETS = 7_500_000
 
 
+def _fiche_publiee(q, legere=False):
+    """Une fiche telle qu'elle s'écrit dans places.json, sans les champs vides. Légère (28/12/2026, fichier trop gros) : sans
+    « partner: false » (absent = false dans toutes les versions de l'app iPhone et sur Android) et avec des coordonnées au
+    mètre près (5 décimales). Environ 320 Ko de gagnés sur 14 600 lieux, sans rien perdre à l'écran."""
+    q = {k: v for k, v in q.items() if v is not None}
+    if legere:
+        if q.get("partner") is False:
+            del q["partner"]
+        for c in ("lat", "lon"):
+            if isinstance(q.get(c), float):
+                q[c] = round(q[c], 5)
+    return q
+
+
+def places_texte(lieux, generated=None):
+    """Le texte de places.json : sans espaces de mise en page ni champs vides (null), une ligne par lieu.
+    40 % plus léger (5,8 → 3,5 Mo le 30/11/2026) : les apps ne lisent pas un fichier de plus de 8 Mo.
+    Les apps (iPhone, toutes versions, et Android) lisent un champ absent exactement comme un champ « null ».
+    Une ligne par lieu : les changements restent lisibles sur GitHub.
+    Au-delà de PLACES_MAX_OCTETS, les fiches s'écrivent en version légère (_fiche_publiee) : aucun lieu n'est retiré ici."""
+    generated = generated or datetime.now().isoformat(timespec="seconds")
+
+    def ecrire(legere):
+        lignes = [json.dumps(_fiche_publiee(q, legere), ensure_ascii=False, separators=(",", ":")) for q in lieux]
+        return '{"generated":' + json.dumps(generated) + ',"places":[\n' + ",\n".join(lignes) + "\n]}\n"
+    texte = ecrire(False)
+    return texte if len(texte.encode("utf-8")) <= PLACES_MAX_OCTETS else ecrire(True)
+
+
 def alleger_places(lieux, limite=PLACES_MAX_OCTETS, dabord=frozenset()):
-    """Retire les restos, bars, brunchs et salles de sport les moins sûrs jusqu'à ce que places.json tienne sous la limite : d'abord ceux
+    """Fichier trop gros : les fiches s'écrivent d'abord en version légère (places_texte), sans retirer personne. Si ça ne suffit
+    pas, retire les restos, bars, brunchs et salles de sport les moins sûrs jusqu'à ce que places.json tienne sous la limite : d'abord ceux
     sans photo ni note, puis sans photo, puis sans note, puis les moins bien notés (à note égale : les restos d'abord).
     « dabord » (identifiants des friteries et burgers, 12/12) : ceux-là partent avant tout autre lieu.
     Jamais un lieu choisi à la main (vivyo-, ajout-), un partenaire, ni un autre type de lieu. Renvoie (lieux, nombre retiré)."""
-    def taille(q):
-        return len(json.dumps({k: v for k, v in q.items() if v is not None}, ensure_ascii=False,
-                              separators=(",", ":")).encode("utf-8")) + 2
-    total = sum(taille(q) for q in lieux) + 200
+    def taille(q, legere=True):
+        return len(json.dumps(_fiche_publiee(q, legere), ensure_ascii=False, separators=(",", ":")).encode("utf-8")) + 2
+    total = sum(taille(q, False) for q in lieux) + 200
+    if total <= limite:
+        return lieux, 0
+    entier, total = total, sum(taille(q) for q in lieux) + 200
+    print(f"places.json : {entier // 1000} Ko, au-dessus de {limite // 1000} Ko ; fiches légères : {total // 1000} Ko")
     if total <= limite:
         return lieux, 0
     ordre = {"restaurant": 0, "bar": 1, "brunch": 2, "fitness": 3}      # salles de sport : ni photo ni note, elles partent aussi
@@ -2997,6 +3340,7 @@ def alleger_places(lieux, limite=PLACES_MAX_OCTETS, dabord=frozenset()):
             break
         total -= taille(lieux[k])
         retires.add(k)
+    print(f"places.json : {len(retires)} lieux retirés pour tenir sous {limite // 1000} Ko (les moins sûrs : sans photo ni note d'abord)")
     return [q for k, q in enumerate(lieux) if k not in retires], len(retires)
 
 
@@ -3019,7 +3363,7 @@ def build_places():
     """Lieux sans date (« Quand tu veux » dans l'app) : ceux choisis à la main d'abord (bars, partenaires),
     puis ceux trouvés sur OpenStreetMap. Écrit places.json."""
     out_file = HERE / "places.json"
-    prev = json.loads(out_file.read_text())["places"] if out_file.exists() else []
+    prev = sans_cartes(json.loads(out_file.read_text())["places"]) if out_file.exists() else []
     chosen = [c for c in (json.loads(CHOSEN_PLACES.read_text())["lieux"] if CHOSEN_PLACES.exists() else [])
               if c.get("name") and c.get("lat") is not None and c.get("lon") is not None]
     try:
@@ -3135,7 +3479,7 @@ def build_places():
     picked = _review().get("photo_site")       # photo du site choisie à l'œil sur une planche (build_lieux_villes.py)
     picked = picked if isinstance(picked, dict) else {}
     for p in lieux:          # photo du site officiel, sinon photo libre du lieu précis, sinon rien (l'app montre une icône)
-        if _google_ok(p.get("image")):
+        if _google_ok(p.get("image")) and (p.get("id") not in picked or photos_google_publiees()):
             continue          # photo Google Maps (par notre serveur) : les refus ci-dessous visaient la photo du site ;
                               # une photo Google refusée à l'œil va dans « photo_google_refusee » (lieux_villes_revue.json)
         if p.get("id") in picked and not str(p.get("id")).startswith("vivyo-"):
@@ -3224,11 +3568,17 @@ def build_places():
     # liens photo tels qu'ils seront publiés (courts si « photo_liens_courts » vaut true) : l'allègement mesure le vrai fichier
     table_photos = _lire_table_photos()           # la table telle qu'elle est en ligne (passages précédents)
     lieux, refs_photos = liens_photos_publies(lieux, table_photos, court=liens_courts_actifs())
-    lieux, alleges = alleger_places(lieux, dabord={r["id"] for r in ajouts_rapides})
+    # la taille se mesure sur ce qui sera publié (cartes Vivyo quand Google ne sert plus, plus courtes que ses liens)
+    gardes, alleges = alleger_places(lieux if photos_google_publiees() else avec_cartes(lieux),
+                                     dabord={r["id"] for r in ajouts_rapides})
     if alleges:
+        ids = {q["id"] for q in gardes}
+        lieux = [q for q in lieux if q["id"] in ids]
         REPORT.append({"source": "Lieux allégés", "ok": True, "retires": alleges,
                        "raison": f"places.json gardé sous {PLACES_MAX_OCTETS // 1000} Ko : restos et bars les moins sûrs retirés"})
-    texte = places_texte(lieux)
+    # réglage à false : les liens ne partent pas dans places.json, mais leurs références restent notées dans photo_refs/
+    # (sinon, un mois plus tard, le retour à true publierait des liens longs et l'allègement retirerait des milliers de lieux)
+    texte = places_texte(lieux if photos_google_publiees() else avec_cartes(lieux))
     # l'app ne lit pas un fichier de plus de 8 Mo (BundledEvents.swift) : la liste serait vide pour tout le monde.
     # Encore trop gros après l'allègement (des milliers de faux lieux sur OSM ?) : on garde la liste précédente (revue du 23/11)
     if len(texte.encode("utf-8")) > PLACES_MAX_OCTETS:
@@ -4503,7 +4853,13 @@ def enrich_from_pages(events, limit=300, ai_limit=25):
         _pages_info[link] = info
         return info
 
+    try:        # réglages illisibles : on complète tout comme avant, sans faire tomber le passage
+        regular = {s["name"] for s in json.loads((HERE / "sources.json").read_text())["pages"] if s.get("regular")}
+    except (OSError, ValueError, KeyError, TypeError):
+        regular = set()
     for e in sorted(events, key=lambda x: _km([x["lat"], x["lon"]], CENTER)):
+        if e.get("source") in regular:    # déjà complété sur sa page, sans IA ni visites en plus (read_regular)
+            continue
         links = []
         for l in (e.get("url"), e.get("page_url")):
             if l and l not in links and not SKIP_PAGES.match(l):
@@ -5476,7 +5832,7 @@ def _index_lieux():
         return {}
     index = {}
     for p in lieux:
-        if not isinstance(p, dict) or not _adresse_https(p.get("image")) or p.get("lat") is None or p.get("lon") is None:
+        if not isinstance(p, dict) or not _adresse_https(p.get("image")) or cartes.est_carte(p.get("image")) or p.get("lat") is None or p.get("lon") is None:
             continue
         mots = _mots_du_lieu(p.get("name") or "", p.get("city") or "")
         if any(len(m) >= 4 and m not in GENERIC_WORDS for m in mots):
@@ -5751,6 +6107,7 @@ def main():
     # (photo_pour_chaque_evenement, plus bas). venue_photo reste utilisé pour les lieux (fiches vérifiées).
     drop_refused_images(uniq)
     apply_chosen_images(uniq)                       # après le tri : une image choisie à la main passe avant tout
+    sonder_photos_google()                          # avant les lieux : photos Google ou cartes Vivyo ce passage
     t = time.time()
     try:
         build_places()
@@ -5778,6 +6135,8 @@ def main():
     except Exception as ex:                         # sans photo, l'app montre la carte Vivyo
         REPORT.append({"source": "Photos des lieux (propositions)", "ok": False, "erreur": str(ex)[:200]})
     uniq = sorted(uniq + valides, key=lambda e: e["start"])      # ils reviennent : plus rien ne touche au contenu ensuite
+    if not photos_google_publiees():
+        uniq = sans_photos_google(uniq)
     for e in uniq:
         fiches.finir(e)                             # lien des billets, prix cohérents, pas de champ vide
     try:                                            # combien de fiches complètes, champ par champ (fiches_completes.py)

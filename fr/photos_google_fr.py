@@ -128,6 +128,8 @@ def photo_salle(e, cache, refus):
     ref = v.get("ref")
     if not (isinstance(ref, str) and re.fullmatch(r"places/[\w-]+/photos/[\w-]+", ref)):
         return None
+    if not be.photos_google_publiees():
+        return None
     return f"{proxy()}?ref={ref}", v.get("credit") or "Google Maps"
 
 
@@ -151,7 +153,7 @@ def minutes_avant_belgique(maintenant=None):
 
 def est_google(url):
     """Photo Google mise par CE module (adresse de notre Worker), et pas une photo relue à l'œil."""
-    return isinstance(url, str) and url.startswith(proxy() + "?ref=places/")
+    return (isinstance(url, str) and url.startswith(proxy() + "?ref=places/")) or be.cartes.est_carte(url)
 
 
 # ------------------------------------------------------------------ appels à Google (seulement des identifiants)
@@ -319,7 +321,9 @@ def appliquer(lieux, cache=None, refus=None, taille_max=TAILLE_MAX):
             continue
         img = f"{px}?ref={v['ref']}"
         credit = v.get("credit") or "Google Maps"
-        ajout = len(img) + len(credit.encode("utf-8")) + 30
+        if not be.photos_google_publiees():       # 28/12 : Google ne les sert plus, la carte Vivyo à la place
+            img, credit = be.cartes.carte(p.get("kind")), None
+        ajout = len(img) + len((credit or "").encode("utf-8")) + 30
         if taille + ajout > taille_max:
             continue
         p["image"], p["image_credit"] = img, credit

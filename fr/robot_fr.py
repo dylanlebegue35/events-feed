@@ -1939,6 +1939,7 @@ def _titres_sans_affiche():
 def cle_image(u):
     """La même image sous ses différentes tailles (OpenAgenda : « .full.image. », « .base.image. ») : un refus vaut pour toutes."""
     u = re.sub(r"\.(full|base|thumb)\.image\.", ".image.", str(u or ""))
+    u = re.sub(r"^(https?://[^/?]+\.media\.tourinsoft\.eu/[^?]+)\?width=1200$", r"\1", u)
     return re.sub(r"^(https?://medias\.hit\.enaveyron\.fr/fiches/\d+/images/[\w-]+/)\d{3,4}\.webp$", r"\g<1>taille.webp", u)
 
 
@@ -2178,7 +2179,8 @@ def photos_des_lieux(evenements, lieux):
         for d, _, p in exacts + [x for x in proches if x not in exacts]:      # le même nom d'abord, puis le plus proche
             # au-delà du même nom à moins de 300 m (la règle d'avant), seulement une photo relue : jamais une photo Google
             elargi = not (re.sub(r"\W+", "", plat(p["name"])) == re.sub(r"\W+", "", plat(e["venue"])) and d < 0.3)
-            if elargi and "workers.dev/photo" in str(p["image"]):
+            if be.cartes.est_carte(p["image"]) or ("workers.dev/photo" in str(p["image"])
+                                                   and (elargi or not be.photos_google_publiees())):
                 continue
             if meme_salle(e["venue"], e.get("city") or "", p, d):
                 e["image"], e["image_lieu"] = p["image"], True
@@ -2332,6 +2334,19 @@ def propre(e):
 
 
 # ============================================================ assemblage
+def alleger(url):
+    """28/12/2026 : images françaises trop lourdes (jusqu'à plusieurs Mo). L'hébergeur d'origine sait envoyer plus petit :
+    on lui demande cette taille (rien n'est copié chez nous). Il n'agrandit jamais une petite image."""
+    if not isinstance(url, str):
+        return url
+    hote = urlsplit(url).netloc.lower()
+    if hote.endswith(".media.tourinsoft.eu") and "?" not in url:
+        return url + "?width=1200"
+    if hote == "img.openagenda.com" and ".full.image." in url:
+        return url.replace(".full.image.", ".base.image.")
+    return url
+
+
 def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=None, lieux_voisins=()):
     """Doublons, photos du lieu, contrôle et écriture du fichier d'une ville ou d'un département ; la liste écrite, ou None.
     encore_ici(e) : pour un département, faux pour un événement du fichier d'avant qui est maintenant près d'une ville ouverte."""
@@ -2339,6 +2354,8 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
     # le contrôle de chute brutale (sinon les zones où il faisait l'essentiel de la liste resteraient figées)
     precedent = [e for e in lire_json(dossier / "events.json", {}).get("events", [])
                  if not (str(e.get("source", "")).startswith("OpenAgenda (") and AGENDAS_EXCLUS.search(e["source"]))]
+    if not be.photos_google_publiees():      # événements repris du passage précédent : sans leur lien Google mort
+        precedent, evs = be.sans_photos_google(precedent), be.sans_photos_google(evs)
     # une source en panne : ses événements du passage précédent restent (s'ils ne sont pas passés)
     echecs_ici = set()             # les sources en panne qui avaient vraiment des dates ici
     for src in echecs_zone:
@@ -2363,6 +2380,9 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
     rang = lambda x: 7 if de_ia(x) else next((k for k, src in enumerate(("Ticketmaster", "Que faire à Paris", "DATAtourisme",
                                                                           "Pays de la Loire", "OpenAgenda", "Facebook"))
                                               if str(x.get("source", "")).startswith(src)), 6)
+    for e in evs:
+        if e.get("image"):
+            e["image"] = alleger(e["image"])
     for e in sorted(evs, key=lambda x: (x["start"][:10], rang(x), x["start"], x["id"])):
         k = (re.sub(r"\W+", "", plat(e["title"])), e["start"][:10])
         if de_ia(e):

@@ -422,6 +422,10 @@ evs = json.loads((FEED / "events.json").read_text(encoding="utf-8"))["events"]
 prio = B.hebergements_prioritaires(vrai["places"], evs)
 print(f"     (hôtels proposables aujourd'hui : {len(prio)} sur {len(vrai['places'])})")
 verif("vrais fichiers : des hôtels proposables trouvés autour des événements", 0 < len(prio) <= len(vrai["places"]))
+# le réglage « photos_google_publiees » du vrai fichier ne concerne pas ce contrôle de taille (tester_photos_repli.py le teste)
+_cfg = TMP / "google_places_reel.json"
+_cfg.write_text(json.dumps(dict(json.loads(B.GOOGLE_CONFIG.read_text()), photos_google_publiees=True)), encoding="utf-8")
+B.GOOGLE_CONFIG = _cfg
 plein = {p["id"]: {"statut": "ok", "nom": p["name"], "seen": JOUR.isoformat(), "credit": "Jean-Baptiste Dupont · Google Maps",
                    "ref": f"places/ChIJ{'x' * 23}/photos/{'A' * 420}"} for p in vrai["places"]}
 copie = json.loads(json.dumps(vrai))

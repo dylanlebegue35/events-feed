@@ -1,6 +1,10 @@
 """Transforme une page web en texte lisible par une IA : texte + liens + images utiles."""
-import html, re, subprocess
-from urllib.parse import urljoin
+import html, re, subprocess, time
+from urllib.parse import urljoin, urlsplit
+
+# Secondes à attendre entre deux visites d'un même site. Botanique : c'est son robots.txt qui le demande (Crawl-delay: 10).
+WAIT_BETWEEN_VISITS = {"botanique.be": 10, "abconcerts.be": 1, "trixonline.be": 1}
+_last_visit = {}
 
 
 FETCH_MAX_OCTETS = 10_000_000     # une page d'agenda fait moins de 3 Mo ; au-delà, c'est une erreur ou une attaque
@@ -26,6 +30,11 @@ def fetch(url, timeout=30, max_octets=None):
     limite = int(max_octets or FETCH_MAX_OCTETS)
     if not str(url).startswith(("http://", "https://")) or not hote_public(url):
         raise RuntimeError(f"adresse refusée : {url}")
+    host = (urlsplit(url).hostname or "").removeprefix("www.")
+    if host in WAIT_BETWEEN_VISITS:
+        if host in _last_visit:
+            time.sleep(max(0, _last_visit[host] + WAIT_BETWEEN_VISITS[host] - time.monotonic()))
+        _last_visit[host] = time.monotonic()
     p = subprocess.Popen(["curl", "-sLg", "--proto", "=http,https", "--proto-redir", "=http,https", "--max-redirs", "5",
                           "--connect-timeout", "10", "--max-time", str(timeout), "--max-filesize", str(limite), "-A",
                           "Mozilla/5.0 (compatible; StudioAppsBot/1.0; +events-feed)", "--", url],
@@ -128,6 +137,18 @@ def _image_en_texte(m, base):
 
 
 TO_TEXT_MAX_HTML = 4_000_000            # au-delà, la page est coupée (la plus grosse page lue, Marché Gare, fait 1,8 Mo)
+
+
+def fetch_all(url, max_pages=60, fini=None):
+    """Toutes les pages d'un agenda, en suivant le lien « page suivante » (rel="next"). Seulement si le site l'autorise."""
+    pages = []
+    while url and len(pages) < max_pages and not (fini and fini()):
+        pages.append(fetch(url)[:TO_TEXT_MAX_HTML])
+        tag = re.search(r'<a\b[^<>]*\brel="next"[^<>]*>', pages[-1])
+        href = re.search(r'href="([^"]+)"', tag.group(0)) if tag else None
+        suite = urljoin(url, html.unescape(href.group(1))) if href else None
+        url = suite if suite and urlsplit(suite).hostname == urlsplit(url).hostname else None   # jamais hors du site
+    return pages
 
 
 def to_text(page, base, limit=60000):

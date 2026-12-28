@@ -41,7 +41,11 @@ vrai = json.loads((FEED / "sources.json").read_text())["pages"]
 avant = json.loads(subprocess.run(["git", "-C", str(FEED), "show", "c39af082:sources.json"], capture_output=True, text=True).stdout
                    or "{}").get("pages")
 nouvelles = [s for s in vrai if s.get("agenda_ia")]
-verif("Belgique : les 27 pages d'avant sont inchangées et restent en tête", avant is None or vrai[:len(avant)] == avant)
+# 28/12 : AB, Botanique et Trix sont désormais lus directement sur leurs pages, sans IA (« regular ») : eux seuls ont changé
+identiques = lambda a, b: a == b or (a["name"] == b["name"] and bool(a.get("regular")))
+verif("Belgique : les 27 pages d'avant sont inchangées (sauf AB, Botanique, Trix) et restent en tête",
+      avant is None or (len(vrai) >= len(avant) and all(identiques(a, b) for a, b in zip(vrai, avant))
+                        and sum(a != b for a, b in zip(vrai, avant)) <= 3))
 verif("Belgique : les agendas confinés viennent après toutes les autres pages",
       all(s.get("agenda_ia") for s in vrai[len(vrai) - len(nouvelles):]))
 verif("Belgique : chaque agenda est valable, en https et en Belgique",
