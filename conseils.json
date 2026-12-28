@@ -644,6 +644,658 @@
    ]
   },
   {
+   "nom": "Paris",
+   "pays": "FR",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "conseils": [
+    {
+     "lieu": "osm-node-3105229883",
+     "nom": "Candelaria",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour un cocktail à la tequila ou au mezcal, dans un bar caché derrière une taqueria."
+     },
+     "sources": [
+      "https://www.timeout.fr/paris/bar/candelaria",
+      "https://www.visitparisregion.com/fr/candelaria",
+      "https://guide.michelin.com/fr/fr/article/travel/les-meilleurs-bars-a-cocktails-de-paris"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-3089653307",
+     "nom": "Le Comptoir général",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "cocktail"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour un verre au rhum entre potes, dans un décor tropical avec un bar en forme de bateau."
+     },
+     "sources": [
+      "https://www.visitparisregion.com/fr/le-comptoir-general",
+      "https://www.lecomptoirgeneral.com/",
+      "https://www.pariszigzag.fr/bar-restaurant/bar/meilleurs-bars-cocktails-paris/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-428040634",
+     "nom": "Le Baron Rouge",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "potes"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un verre de vin pas cher près du marché d'Aligre. Huîtres le week-end, en saison."
+     },
+     "sources": [
+      "https://www.timeout.fr/paris/bar/bar-vin",
+      "https://www.pariszigzag.fr/bar-restaurant/meilleur-bar-a-vin-paris/",
+      "https://www.lebaronrouge.net/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5099088244",
+     "nom": "La Gare le Gore",
+     "categorie": "bar",
+     "besoins": [
+      "danser",
+      "petit-budget"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour du jazz à prix libre dans une ancienne gare, puis un club électro au sous-sol."
+     },
+     "sources": [
+      "https://www.timeout.fr/paris/bars/la-gare",
+      "https://www.visitparisregion.com/fr/la-gare-le-gore",
+      "https://75.agendaculturel.fr/la-gare-le-gore"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-7099808545",
+     "nom": "Liquiderie Bar",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "vin"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour goûter des bières artisanales à la pression, ouvert tous les jours à Belleville."
+     },
+     "sources": [
+      "https://www.timeout.fr/paris/bar/biere",
+      "https://liquiderie.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1824374964",
+     "nom": "Le Dernier Bar avant la Fin du Monde",
+     "categorie": "bar",
+     "besoins": [
+      "jouer",
+      "potes"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour jouer à des jeux de société dans un décor de science-fiction et de fantasy."
+     },
+     "sources": [
+      "https://www.paris.fr/pages/jeux-de-societe-les-spots-ou-jouer-a-paris-24647",
+      "https://www.sortiraparis.com/hotel-restaurant/bar-cafes/guides/208574-les-bars-a-jeux-de-paris-nos-bonnes-adresses-ludiques",
+      "https://dernierbar.com"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-676116667",
+     "nom": "Le Piano Vache",
+     "categorie": "bar",
+     "besoins": [
+      "potes",
+      "petit-budget"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour un concert gratuit au Quartier latin : jazz manouche le lundi, dès 21 h."
+     },
+     "sources": [
+      "https://www.paris.fr/evenements/les-lundis-jazz-manouche-du-piano-vache-125554",
+      "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/165659-the-cow-piano-gypsy-jazz-on-monday-and-blues-on-tuesday"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-539397543",
+     "nom": "Supersonic",
+     "categorie": "bar",
+     "besoins": [
+      "petit-budget",
+      "danser"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour découvrir des groupes de rock sans payer l'entrée, puis danser le week-end."
+     },
+     "sources": [
+      "http://supersonic-club.fr/",
+      "https://www.timeout.fr/paris/musique/supersonic"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-3265513124",
+     "nom": "Little Red Door",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "date"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour des cocktails pointus à deux, dans un bar feutré du Marais."
+     },
+     "sources": [
+      "https://www.timeout.fr/paris/bar/little-red-door",
+      "https://www.sortiraparis.com/hotel-restaurant/bar-cafes/guides/58392-bars-a-cocktails-paris"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5893389189",
+     "nom": "Combat",
+     "categorie": "bar",
+     "besoins": [
+      "cocktail",
+      "potes"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour des cocktails créatifs dans un petit bar détendu de Belleville."
+     },
+     "sources": [
+      "https://www.timeout.fr/paris/bar/cocktails",
+      "https://guide.michelin.com/fr/fr/article/travel/les-meilleurs-bars-a-cocktails-de-paris"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-707317186",
+     "nom": "Kilomètre zéro",
+     "categorie": "bar",
+     "besoins": [
+      "biere",
+      "manger"
+     ],
+     "rang": 11,
+     "phrase": {
+      "fr": "Pour une bière brassée sur place et des petits plats à partager, près de République."
+     },
+     "sources": [
+      "https://km-0.bar",
+      "https://www.timeout.fr/paris/bar/biere",
+      "https://www.sortiraparis.com/hotel-restaurant/bar-cafes/guides/302969-les-brasseries-et-microbrasseries-artisanales-de-paris-nos-bonnes-adresses-pour-les-bierophiles"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-635864714",
+     "nom": "Rosa Bonheur",
+     "categorie": "bar",
+     "besoins": [
+      "danser",
+      "potes"
+     ],
+     "rang": 12,
+     "phrase": {
+      "fr": "Pour l'ambiance guinguette au milieu des Buttes-Chaumont, jusqu'à minuit."
+     },
+     "sources": [
+      "https://www.timeout.fr/paris/bar/bars-pour-danser-paris",
+      "https://rosabonheur.fr/rosa-buttes",
+      "https://www.visitparisregion.com/fr/rosa-bonheur-des-buttes-chaumont"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4418799192",
+     "nom": "La Cave de Septime",
+     "categorie": "bar",
+     "besoins": [
+      "vin",
+      "date"
+     ],
+     "rang": 13,
+     "phrase": {
+      "fr": "Pour un bon verre de vin et une assiette à grignoter, tous les jours de 16 h à 23 h."
+     },
+     "sources": [
+      "https://www.septime-lacave.fr/",
+      "https://www.timeout.fr/paris/bars/septime-la-cave"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1789946258",
+     "nom": "L'Alimentation générale",
+     "categorie": "bar",
+     "besoins": [
+      "danser",
+      "potes"
+     ],
+     "rang": 14,
+     "phrase": {
+      "fr": "Pour un concert puis danser : cumbia, balkan ou disco, selon les soirs."
+     },
+     "sources": [
+      "https://www.alimentation-generale.net/",
+      "https://www.timeout.fr/paris/bar/bars-pour-danser-paris"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-921881553",
+     "nom": "Le Point Ephémère",
+     "categorie": "bar",
+     "besoins": [
+      "culture",
+      "danser"
+     ],
+     "rang": 15,
+     "phrase": {
+      "fr": "Pour un verre au bord du canal, avec concerts, clubs et drag shows à l'affiche."
+     },
+     "sources": [
+      "https://www.pointephemere.org/agenda",
+      "https://www.visitparisregion.com/fr/point-ephemere"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5239464697",
+     "nom": "Bouillon Pigalle",
+     "categorie": "restaurant",
+     "besoins": [
+      "petit-budget",
+      "groupe"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour un vrai repas français à petit prix, midi et soir, dans une très grande salle."
+     },
+     "sources": [
+      "https://fr.gaultmillau.com/fr/restaurants/bouillon-pigalle",
+      "https://www.timeout.fr/paris/restaurants/bouillon-pigalle",
+      "https://bouillonlesite.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-589485658",
+     "nom": "Bistrot Paul Bert",
+     "categorie": "restaurant",
+     "besoins": [
+      "local",
+      "date"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour un repas de bistrot parisien : œufs mayo, steak au poivre et bonnes frites."
+     },
+     "sources": [
+      "https://fr.gaultmillau.com/fr/restaurants/bistrot-paul-bert",
+      "https://theinfatuation.com/paris/reviews/bistrot-paul-bert",
+      "https://bistrotpaulbert.fr/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4109405290",
+     "nom": "Kodawari Ramen (Yokochō)",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "date"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour un bol de ramen maison dans un décor de ruelle de Tokyo. Souvent la queue."
+     },
+     "sources": [
+      "https://guide.michelin.com/fr/fr/ile-de-france/paris/restaurant/kodawari-ramen",
+      "https://www.timeout.fr/paris/restaurants/kodawari-ramen"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4003965820",
+     "nom": "East Mamma",
+     "categorie": "restaurant",
+     "besoins": [
+      "italien",
+      "potes"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour des pâtes à la truffe et des pizzas entre potes, dans une trattoria animée."
+     },
+     "sources": [
+      "https://fr.gaultmillau.com/fr/restaurants/east-mamma",
+      "https://www.timeout.fr/paris/restaurants/east-mamma",
+      "https://www.bigmammagroup.com/fr/trattorias/east-mamma"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-11074177159",
+     "nom": "Faubourg Daimant",
+     "categorie": "restaurant",
+     "besoins": [
+      "vegetarien",
+      "date"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour un dîner 100 % végétal façon bistrot : croquettes, chou farci et sauces."
+     },
+     "sources": [
+      "https://guide.michelin.com/fr/fr/ile-de-france/paris/restaurant/faubourg-daimant",
+      "https://www.theinfatuation.com/paris/reviews/faubourg-daimant",
+      "https://www.timeout.com/paris/en/restaurants/vegetarian-restaurants-in-paris"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1229535476",
+     "nom": "Le Ruisseau",
+     "categorie": "restaurant",
+     "besoins": [
+      "burger",
+      "petit-budget"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour un burger au pain fait sur place, avec des frites. Il y a aussi un veggie."
+     },
+     "sources": [
+      "https://www.timeout.fr/paris/restaurant/burger-paris",
+      "https://www.leruisseauburger.com/"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1466724635",
+     "nom": "Lao Siam",
+     "categorie": "restaurant",
+     "besoins": [
+      "asiatique",
+      "potes"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour partager des plats thaïs et laotiens faits maison, à Belleville depuis 1985."
+     },
+     "sources": [
+      "https://guide.michelin.com/fr/fr/ile-de-france/paris/restaurant/lao-siam",
+      "https://www.timeout.fr/paris/restaurants/lao-siam",
+      "https://www.visitparisregion.com/fr/lao-siam"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4413941090",
+     "nom": "L'As du Fallafel",
+     "categorie": "restaurant",
+     "besoins": [
+      "petit-budget",
+      "manger"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour un pita falafel bien garni à manger dans la rue, au Marais. Fermé le samedi."
+     },
+     "sources": [
+      "https://www.timeout.fr/paris/restaurants/las-du-fallafel",
+      "https://mesprestiges.com/en/paris/places/las-du-fallafel"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-4970697338",
+     "nom": "Le Hasard Ludique",
+     "categorie": "restaurant",
+     "besoins": [
+      "brunch",
+      "potes"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour un brunch le dimanche dans une ancienne gare qui sert aussi de salle de concert."
+     },
+     "sources": [
+      "https://www.lehasardludique.paris/",
+      "https://www.timeout.com/paris/en/restaurants/best-brunches-in-paris"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-2383363288",
+     "nom": "Breizh Café",
+     "categorie": "restaurant",
+     "besoins": [
+      "manger",
+      "famille"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour des galettes bretonnes soignées : andouille de Guémené et beurre Bordier."
+     },
+     "sources": [
+      "https://www.timeout.fr/paris/restaurants/breizh-cafe",
+      "https://www.breizhcafe.com/le-marais"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q23402",
+     "nom": "Musée d'Orsay",
+     "categorie": "activite",
+     "besoins": [
+      "culture",
+      "date"
+     ],
+     "rang": 1,
+     "phrase": {
+      "fr": "Pour voir Monet et Renoir dans une ancienne gare : gratuit pour les 18-25 ans de l'UE."
+     },
+     "sources": [
+      "https://www.visitparisregion.com/fr/musee-d-orsay",
+      "https://www.letudiant.fr/lifestyle/le-musee-dorsay-un-incontournable-gratuit-pour-les-moins-de-26-ans.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5552694364",
+     "nom": "Rex Club",
+     "categorie": "activite",
+     "besoins": [
+      "danser",
+      "potes"
+     ],
+     "rang": 2,
+     "phrase": {
+      "fr": "Pour une nuit techno ou house dans un club culte, avec un son très réputé."
+     },
+     "sources": [
+      "https://rexclub.com/",
+      "https://www.timeout.fr/paris/musique/rex-club",
+      "https://www.sortiraparis.com/en/where-to-party-in-paris/articles/288845-helena-hauff-etienne-de-crecy-and-laurent-garnier-upcoming-nights-at-rex-club-in-paris"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5104890766",
+     "nom": "Arkose Nation",
+     "categorie": "activite",
+     "besoins": [
+      "sport",
+      "potes"
+     ],
+     "rang": 3,
+     "phrase": {
+      "fr": "Pour grimper sans corde entre potes, puis manger sur place : plus de 200 blocs."
+     },
+     "sources": [
+      "https://arkose.com/nation",
+      "https://www.paris.fr/pages/douze-salles-pour-decouvrir-l-escalade-de-bloc-24984"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-5782045420",
+     "nom": "Lock Academy",
+     "categorie": "activite",
+     "besoins": [
+      "jouer",
+      "groupe"
+     ],
+     "rang": 4,
+     "phrase": {
+      "fr": "Pour jouer aux détectives en équipe : des enquêtes à résoudre, de 2 à 6 joueurs."
+     },
+     "sources": [
+      "https://lockacademy.com/",
+      "https://www.sortiraparis.com/loisirs/jeux-videos/guides/76479-les-meilleurs-escape-games-et-experiences-immersives-a-faire-a-paris-et-en-ile-de-france"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q309458",
+     "nom": "Jardin du Luxembourg",
+     "categorie": "activite",
+     "besoins": [
+      "calme",
+      "date"
+     ],
+     "rang": 5,
+     "phrase": {
+      "fr": "Pour une pause au vert : un fauteuil près du grand bassin et une centaine de statues."
+     },
+     "sources": [
+      "https://www.visitparisregion.com/fr/jardin-du-luxembourg",
+      "https://www.offi.fr/a-travers-paris/jardin-du-luxembourg-2536.html"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q820892",
+     "nom": "Petit Palais",
+     "categorie": "activite",
+     "besoins": [
+      "petit-budget",
+      "culture"
+     ],
+     "rang": 6,
+     "phrase": {
+      "fr": "Pour une visite sans payer : les collections permanentes sont gratuites."
+     },
+     "sources": [
+      "https://www.paris.fr/lieux/petit-palais-musee-des-beaux-arts-de-la-ville-de-paris-1526",
+      "https://www.timeout.fr/paris/musees/petit-palais"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-690982176",
+     "nom": "Le Grand Rex",
+     "categorie": "activite",
+     "besoins": [
+      "pluie",
+      "date"
+     ],
+     "rang": 7,
+     "phrase": {
+      "fr": "Pour un film sous une voûte étoilée, dans une salle de 2 700 places."
+     },
+     "sources": [
+      "https://www.legrandrex.com",
+      "https://www.visitparisregion.com/fr/le-grand-rex",
+      "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/210018-salle-le-grand-rex-paris-2"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "wd-Q2372049",
+     "nom": "Grande galerie de l'Évolution",
+     "categorie": "activite",
+     "besoins": [
+      "famille",
+      "pluie"
+     ],
+     "rang": 8,
+     "phrase": {
+      "fr": "Pour un jour de pluie en famille : des milliers d'animaux sous une immense verrière."
+     },
+     "sources": [
+      "https://www.visitparisregion.com/fr/museum-national-d-histoire-naturelle",
+      "https://www.familinparis.fr/la-grande-galerie-de-l-evolution-tarif"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1108414671",
+     "nom": "Caveau de la Huchette",
+     "categorie": "activite",
+     "besoins": [
+      "danser",
+      "date"
+     ],
+     "rang": 9,
+     "phrase": {
+      "fr": "Pour danser le swing dans une cave voûtée, avec un groupe de jazz chaque soir."
+     },
+     "sources": [
+      "https://www.caveaudelahuchette.fr/",
+      "https://www.timeout.fr/paris/bars/caveau-de-la-huchette"
+     ],
+     "verifie_le": "2026-12-28"
+    },
+    {
+     "lieu": "osm-node-1020227152",
+     "nom": "La Java",
+     "categorie": "activite",
+     "besoins": [
+      "danser",
+      "potes"
+     ],
+     "rang": 10,
+     "phrase": {
+      "fr": "Pour un concert puis une nuit électro à Belleville : le club est ouvert dès minuit."
+     },
+     "sources": [
+      "https://www.la-java.fr/",
+      "https://www.timeout.fr/paris/musique/la-java"
+     ],
+     "verifie_le": "2026-12-28"
+    }
+   ]
+  },
+  {
    "nom": "Nancy",
    "pays": "FR",
    "lat": 48.69,
