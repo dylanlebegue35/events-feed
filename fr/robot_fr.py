@@ -1939,6 +1939,7 @@ def _titres_sans_affiche():
 def cle_image(u):
     """La même image sous ses différentes tailles (OpenAgenda : « .full.image. », « .base.image. ») : un refus vaut pour toutes."""
     u = re.sub(r"\.(full|base|thumb)\.image\.", ".image.", str(u or ""))
+    u = re.sub(r"^(https?://[^/?]+\.media\.tourinsoft\.eu/[^?]+)\?width=1200$", r"\1", u)
     return re.sub(r"^(https?://medias\.hit\.enaveyron\.fr/fiches/\d+/images/[\w-]+/)\d{3,4}\.webp$", r"\g<1>taille.webp", u)
 
 

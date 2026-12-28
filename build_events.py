@@ -21,6 +21,7 @@ from page_text import fetch, to_text
 import fiches                     # 2/12/2026 : fiches complètes (prix détaillés, horaires, billets, adresse)
 from regles_lieux import CUISINES, libelle_resto, cuisine_du_site, fusionner_doublons, remplace_par_choisi, corriger_doublons_relus   # 30/11/2026 : libellés des restos, doublons
 import salles_sport                 # salles de sport : salles_sport.json, jamais de recherche de photo
+import random
 import cartes_vivyo as cartes   # 28/12/2026 : carte Vivyo par type de lieu quand Google ne sert plus les photos
 import adresses_hebergements as adresses_h   # 15/12/2026 : adresses vivyo.app/lieu/<adresse> des hôtels (hebergements.json)
 import fastfood                     # friteries et burgers : fastfood.json (12/12/2026)
@@ -1382,16 +1383,17 @@ def photos_google_publiees():
 
 
 def sonder_photos_google():
-    """Réglage « auto » : demande au Worker au plus 3 photos connues (les plus récemment vues). Une seule servie (200) :
-    Google marche. Aucune servie et au moins un 502 : il ne les sert plus. Tout autre cas (429 = plafond du jour, réseau) :
-    on garde l'état d'avant. Un échec ne coûte rien ; une réussite coûte une photo (moins de 200 par mois)."""
+    """Réglage « auto » : demande au Worker au plus 3 photos connues (au hasard parmi les récentes). Une seule servie (200) :
+    Google marche, tout de suite. Aucune servie et au moins un 502 : au 3e passage de suite, il ne les sert plus (le 502
+    arrive aussi quand le quota du jour de Google est atteint). Tout autre cas (429, réseau) : on garde l'état d'avant. Un échec ne coûte rien ; une réussite coûte une photo (moins de 200 par mois)."""
     try:
         cfg = json.loads(GOOGLE_CONFIG.read_text())
         proxy = cfg.get("photo_proxy")
         if cfg.get("photos_google_publiees") != "auto" or not proxy:
             return
         table = sorted(_lire_table_photos().values(), key=lambda v: str(v[1]), reverse=True)
-        refs = [v[0] for v in table if isinstance(v[0], str) and REF_PHOTO.fullmatch(v[0])][:3]
+        refs = [v[0] for v in table if isinstance(v[0], str) and REF_PHOTO.fullmatch(v[0])][:50]
+        refs = random.sample(refs, min(3, len(refs)))
         codes = []
         for ref in refs:
             r = subprocess.run(["curl", "-s", "--max-time", "20", "-o", os.devnull, "-w", "%{http_code}",
@@ -1400,8 +1402,18 @@ def sonder_photos_google():
             if codes[-1] == "200":
                 break
         avant = photos_google_publiees()
-        servies = True if "200" in codes else False if "502" in codes else avant
-        (GOOGLE_CONFIG.parent / GOOGLE_ETAT).write_text(json.dumps({"servies": servies}), encoding="utf-8")
+        try:
+            echecs = int(json.loads((GOOGLE_CONFIG.parent / GOOGLE_ETAT).read_text()).get("echecs") or 0)
+        except Exception:
+            echecs = 0
+        if "200" in codes:
+            servies, echecs = True, 0
+        elif "502" in codes:
+            echecs = min(echecs + 1, 3)
+            servies = avant and echecs < 3
+        else:
+            servies = avant
+        (GOOGLE_CONFIG.parent / GOOGLE_ETAT).write_text(json.dumps({"servies": servies, "echecs": echecs}), encoding="utf-8")
         REPORT.append({"source": "Google : photos servies dans l'app ?", "ok": True, "servies": servies, "codes": codes})
     except Exception as ex:                                  # la sonde ne bloque jamais le robot
         REPORT.append({"source": "Google : photos servies dans l'app ?", "ok": False, "erreur": type(ex).__name__})
@@ -1409,9 +1421,10 @@ def sonder_photos_google():
 
 def avec_cartes(lieux):
     """Les lieux tels que publiés quand Google ne sert plus : la carte Vivyo de leur type à la place du lien mort (le menu
-    des villes de l'app compte les lieux avec image). Pas de crédit : ce n'est pas une photo."""
+    des villes de l'app compte les lieux avec image). Pas de crédit : ce n'est pas une photo. Aussi pour un lieu qui n'a
+    plus d'image du tout (référence Google trop ancienne), sauf les salles de sport."""
     return [{k: v for k, v in dict(p, image=cartes.carte(p.get("kind"))).items() if k != "image_credit"}
-            if _google_ok(p.get("image")) else p for p in lieux]
+            if _google_ok(p.get("image")) or (not p.get("image") and p.get("kind") != "fitness") else p for p in lieux]
 
 
 def sans_cartes(lieux):
@@ -3287,8 +3300,12 @@ def build_places():
     # liens photo tels qu'ils seront publiés (courts si « photo_liens_courts » vaut true) : l'allègement mesure le vrai fichier
     table_photos = _lire_table_photos()           # la table telle qu'elle est en ligne (passages précédents)
     lieux, refs_photos = liens_photos_publies(lieux, table_photos, court=liens_courts_actifs())
-    lieux, alleges = alleger_places(lieux, dabord={r["id"] for r in ajouts_rapides})
+    # la taille se mesure sur ce qui sera publié (cartes Vivyo quand Google ne sert plus, plus courtes que ses liens)
+    gardes, alleges = alleger_places(lieux if photos_google_publiees() else avec_cartes(lieux),
+                                     dabord={r["id"] for r in ajouts_rapides})
     if alleges:
+        ids = {q["id"] for q in gardes}
+        lieux = [q for q in lieux if q["id"] in ids]
         REPORT.append({"source": "Lieux allégés", "ok": True, "retires": alleges,
                        "raison": f"places.json gardé sous {PLACES_MAX_OCTETS // 1000} Ko : restos et bars les moins sûrs retirés"})
     # réglage à false : les liens ne partent pas dans places.json, mais leurs références restent notées dans photo_refs/

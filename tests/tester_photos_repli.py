@@ -103,16 +103,17 @@ a = B.avec_cartes([{"id": "1", "kind": "bar", "image": court, "image_credit": "G
                    {"id": "3", "kind": "bar", "image": autre, "image_credit": "B"}, {"id": "4", "kind": "bar"}])
 verif("carte du type, sans crédit", a[0]["image"] == B.cartes.carte("bar") and "image_credit" not in a[0])
 verif("type inconnu : carte « autre »", a[1]["image"].endswith("/cartes/autre.jpg"))
-verif("vraie photo et lieu sans photo inchangés", a[2]["image"] == autre and not a[3].get("image"))
+verif("vraie photo inchangée ; lieu sans image : carte aussi", a[2]["image"] == autre and a[3]["image"] == B.cartes.carte("bar"))
+verif("salle de sport sans image : pas de carte", not B.avec_cartes([{"id": "5", "kind": "fitness"}])[0].get("image"))
 verif("relue : la carte n'est pas une photo", B.sans_cartes(a)[0]["image"] is None and B.sans_cartes(a)[2]["image"] == autre)
 verif("fausse carte d'un autre serveur : pas reconnue", not B.cartes.est_carte("https://pirate.example/cartes/bar.jpg"))
 verif("chaque carte annoncée existe et pèse moins de 40 Ko",
       all((FEED / "cartes" / f"{k}.jpg").stat().st_size < 40_000 for k in B.cartes.ICONES))
 
 
-def sonde(codes, avant):
+def sonde(codes, avant, echecs=2):
     config("auto")
-    (B.GOOGLE_CONFIG.parent / B.GOOGLE_ETAT).write_text(json.dumps({"servies": avant}))
+    (B.GOOGLE_CONFIG.parent / B.GOOGLE_ETAT).write_text(json.dumps({"servies": avant, "echecs": echecs}))
     B._lire_table_photos = lambda *a: {str(i): [f"places/ChIJabc{i}/photos/x", "2026-12-28"] for i in range(5)}
     suite = list(codes)
     appels = []
@@ -128,7 +129,8 @@ def sonde(codes, avant):
     return B.photos_google_publiees(), len(appels)
 
 
-verif("sonde : trois 502 → cartes", sonde(["502", "502", "502"], True) == (False, 3))
+verif("sonde : 3e passage en 502 → cartes", sonde(["502", "502", "502"], True) == (False, 3))
+verif("sonde : un premier passage en 502 ne change rien", sonde(["502", "502", "502"], True, 0)[0] is True)
 verif("sonde : une photo servie → photos Google de retour, un seul appel", sonde(["200"], False) == (True, 1))
 verif("sonde : plafond du jour (429) → on ne change rien", sonde(["429", "429", "429"], True)[0] is True
       and sonde(["429", "429", "429"], False)[0] is False)
@@ -141,6 +143,8 @@ verif("tourinsoft : taille demandée, une seule fois", R.alleger(u) == u + "?wid
 verif("openagenda : version moyenne", R.alleger("https://img.openagenda.com/main/x.full.image.jpg").endswith("/x.base.image.jpg"))
 verif("autres adresses inchangées", R.alleger("https://ex.fr/media.tourinsoft.eu/a.jpg") == "https://ex.fr/media.tourinsoft.eu/a.jpg"
       and R.alleger(None) is None)
+
+verif("tourinsoft : un refus vaut pour l'adresse réduite", R.cle_image(u + "?width=1200") == R.cle_image(u))
 
 print(f"\n{ok}/{ok + ko} OK")
 sys.exit(1 if ko else 0)
