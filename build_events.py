@@ -1188,16 +1188,20 @@ def sans_doublons(events, noms_ia, noms_agendas=frozenset()):
     n'efface et n'absorbe donc jamais rien : elle n'est ajoutée qu'à la fin, si aucune fiche d'une autre source n'a le
     même titre le même jour à moins de 2 km, ni n'est la même soirée au même endroit ; deux agendas ne se dédoublonnent
     qu'au même endroit.
-    Revue du 29/12 : à titre égal, un agenda WordPress (noms_agendas, site tiers) ne passe jamais devant une fiche
-    d'une autre source, et Facebook (créé par n'importe qui) passe en dernier : un faux à 00 h 00 n'efface rien."""
-    rang = lambda e: 2 if str(e.get("source") or "").startswith("Facebook") else 1 if e.get("source") in noms_agendas else 0
+    Revue du 29/12 : à titre égal, un agenda WordPress (noms_agendas, site tiers) ou Facebook ne passe jamais devant
+    une fiche officielle (un faux à 00 h 00 n'efface rien), et un agenda ne donne rien à une fiche plus sûre."""
+    rang = lambda e: 1 if e.get("source") in noms_agendas or str(e.get("source") or "").startswith("Facebook") else 0
     est_ia = lambda e: e.get("source") in noms_ia
     cle = lambda e: (re.sub(r"\W+", "", e["title"].lower()), e["start"][:10])
     seen, uniq = {}, []
     for e in sorted((e for e in events if not est_ia(e)), key=lambda x: (rang(x), x["start"])):
-        if not any(meme_endroit(e, o) for o in seen.get(cle(e), [])):
+        garde = next((o for o in seen.get(cle(e), []) if meme_endroit(e, o)), None)
+        if garde is None:
             seen.setdefault(cle(e), []).append(e)
             uniq.append(e)
+        elif str(e.get("source") or "").startswith("Facebook") and isinstance(e.get("interested"), int) \
+                and e["interested"] > (garde.get("interested") or 0):     # le chiffre Facebook reste sur la fiche gardée
+            garde["interested"], garde["interested_at"] = e["interested"], e.get("interested_at")
     ias, vus = [], set()
     for e in sorted((e for e in events if est_ia(e)), key=lambda x: (x["start"], x["id"])):
         try:
@@ -1209,7 +1213,7 @@ def sans_doublons(events, noms_ia, noms_agendas=frozenset()):
         if k not in vus:
             vus.add(k)
             ias.append(e)
-    uniq = merge_duplicates(sorted(uniq, key=lambda x: x["start"]), rang)
+    uniq = merge_duplicates(sorted(uniq, key=lambda x: x["start"]), rang, noms_agendas)
     if ias:
         par_jour = {}
         for e in uniq:
@@ -4212,8 +4216,8 @@ _WP_PORTABLE = re.compile(r"(?<![\d+])(?:\+32\s?|0032\s?|0)4\d{2}(?:[\s./-]?\d){
 
 
 # Revue du 29/12 : un site piraté glissait une adresse à taper ou un numéro surtaxé dans le titre ou le résumé.
-_WP_ADRESSE = re.compile(r"(?:https?://|www\.)\S+", re.I)
-_WP_SURTAXE = re.compile(r"(?<![\d+])(?:\+32\s?|0032\s?|0)90\d(?:[\s./-]?\d){5,6}(?!\d)")
+_WP_ADRESSE = re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+(?:\.[\w-]+)*\.(?:be|com|net|org|fr|eu|io|ly|me|xyz|top)/\S*", re.I)
+_WP_SURTAXE = re.compile(r"(?<!\d)(?:(?:\+|00)32[\s./()-]*(?:0\)?[\s./-]*)?|\(?0\)?[\s./]?)(?:90\d|70)(?:[\s./-]*\d){5,6}(?!\d)")
 
 
 def _wp_sans_contact(v):
@@ -4961,7 +4965,7 @@ def _same_event(a, b):
     return len(ta & tb) / len(ta | tb) >= 0.7 and km < 0.5
 
 
-def merge_duplicates(events, rang=lambda e: 0):
+def merge_duplicates(events, rang=lambda e: 0, agendas=frozenset()):
     """Même jour, même endroit, titre presque identique : une seule fiche, la plus sûre (rang le plus bas), à rang égal
     la plus complète, enrichie de l'autre."""
     out, by_day, merged = [], {}, 0
@@ -4977,6 +4981,8 @@ def merge_duplicates(events, rang=lambda e: 0):
             best, other = (e, twin) if rang(e) < rang(twin) else (twin, e)
         else:
             best, other = (e, twin) if _richness(e) > _richness(twin) else (twin, e)
+        if other.get("source") in agendas and rang(other) > rang(best):
+            other = {"id": "", "start": other["start"]}      # un agenda (site tiers) ne donne rien à une fiche plus sûre
         interesses_valides(best)
         interesses_valides(other)
         if (other.get("interested") or 0) > (best.get("interested") or 0):      # le chiffre Facebook reste sur la fiche retenue
@@ -6070,14 +6076,28 @@ def apply_sponsors(events):
     print(f"Sponsorisés: {n} (sur {len(ids)} en cours dans sponsors.json)")
 
 
-def sans_images_tierces(events, noms_agendas):
-    """Revue du 29/12 : d'un agenda WordPress, on ne publie que notre copie de l'affiche. Une image pas encore copiée
-    (site lent, ou qui répond une erreur au robot) pouvait servir autre chose aux iPhone ; elle revient au passage suivant."""
+def nettoyer_agendas(events, sites):
+    """Revue du 29/12, pour les agendas WordPress (sites = nom → adresse du site). Passé en tout dernier, parce que la
+    relecture des pages (enrich_from_pages) rajoute résumé, adresse et billets après le premier nettoyage :
+    - ni lien, ni numéro surtaxé, ni contact de particulier dans les textes ;
+    - liens seulement sur le site du lieu ou une billetterie connue, sans renvoi ;
+    - image : seulement notre copie (une image pas encore copiée pouvait servir autre chose aux iPhone)."""
     for e in events:
-        if e.get("source") in noms_agendas and e.get("image") and not str(e["image"]).startswith(RAW_ROOT):
+        site = sites.get(e.get("source"))
+        if not site:
+            continue
+        for k in ("title", "venue", "city", "address", "summary", "price_note"):
+            if isinstance(e.get(k), str) and (propre := _wp_sans_contact(e[k])) != e[k]:
+                e[k] = propre
+        for k in ("url", "page_url", "tickets"):
+            if e.get(k) and not (_wp_lien_du_site(e[k], site) and not _wp_renvoi(e[k])):
+                if k == "tickets":
+                    del e[k]
+                else:
+                    e[k] = site
+        if e.get("image") and not e.get("image_lieu") and not str(e["image"]).startswith(RAW_ROOT):
             e["image"] = None
             e.pop("image_credit", None)
-            e.pop("image_lieu", None)
 
 
 def main():
@@ -6102,12 +6122,12 @@ def main():
     valides = [e for e in events if est_valide_par_dylan(e)]
     events = remplacees_par_un_valide([e for e in events if not est_valide_par_dylan(e)], valides)
     t = time.time()
-    noms_agendas = set()
+    sites_agendas = {}
     try:
-        noms_agendas = {s.get("name") for s in json.loads((HERE / "sources.json").read_text())["agendas_wordpress"]}
+        sites_agendas = {s["name"]: s["url"] for s in json.loads((HERE / "sources.json").read_text())["agendas_wordpress"]}
     except Exception as ex:
         print(f"Liste des agendas WordPress : ÉCHEC ({ex})", file=sys.stderr)
-    uniq = sans_doublons(events, noms_ia, noms_agendas)
+    uniq = sans_doublons(events, noms_ia, set(sites_agendas))
     note_duree("Doublons", t)
     try:
         old = {e["id"]: e for e in json.loads(OUT.read_text())["events"]
@@ -6170,12 +6190,12 @@ def main():
         photo_du_lieu_des_valides(valides)
     except Exception as ex:                         # sans photo, l'app montre la carte Vivyo
         REPORT.append({"source": "Photos des lieux (propositions)", "ok": False, "erreur": str(ex)[:200]})
-    sans_images_tierces(uniq, noms_agendas)         # après la copie des affiches
     uniq = sorted(uniq + valides, key=lambda e: e["start"])      # ils reviennent : plus rien ne touche au contenu ensuite
     if not photos_google_publiees():
         uniq = sans_photos_google(uniq)
     for e in uniq:
         fiches.finir(e)                             # lien des billets, prix cohérents, pas de champ vide
+    nettoyer_agendas(uniq, sites_agendas)           # en tout dernier : les pages relues ont pu rajouter des choses
     try:                                            # combien de fiches complètes, champ par champ (fiches_completes.py)
         import fiches_completes
         tout_fiches = fiches_completes.compter(uniq, json.loads(GEOCACHE.read_text()) if GEOCACHE.exists() else {})[0]
