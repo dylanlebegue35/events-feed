@@ -1251,7 +1251,9 @@ FB_INTERDIT = re.compile(
 
 
 def fb_refus():
-    d = lire_json(FB_REFUS_FILE, {})
+    # fichier absent : rien à retirer ; fichier abîmé : erreur (sinon toutes les fiches retirées reviendraient en silence)
+    f = Path(FB_REFUS_FILE)
+    d = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     return {str(i) for i in ((d.get("ids") if isinstance(d, dict) else None) or [])}
 
 
@@ -2355,8 +2357,10 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
     encore_ici(e) : pour un département, faux pour un événement du fichier d'avant qui est maintenant près d'une ville ouverte."""
     # un agenda écarté depuis le dernier passage ne compte plus : ni repris quand OpenAgenda est en panne, ni attendu par
     # le contrôle de chute brutale (sinon les zones où il faisait l'essentiel de la liste resteraient figées)
+    retires = fb_refus()          # une fiche retirée à la main ne revient pas par le passage précédent
     precedent = [e for e in lire_json(dossier / "events.json", {}).get("events", [])
-                 if not (str(e.get("source", "")).startswith("OpenAgenda (") and AGENDAS_EXCLUS.search(e["source"]))]
+                 if not (str(e.get("source", "")).startswith("OpenAgenda (") and AGENDAS_EXCLUS.search(e["source"]))
+                 and e.get("id") not in retires]
     if not be.photos_google_publiees():      # événements repris du passage précédent : sans leur lien Google mort
         precedent, evs = be.sans_photos_google(precedent), be.sans_photos_google(evs)
     # une source en panne : ses événements du passage précédent restent (s'ils ne sont pas passés)
