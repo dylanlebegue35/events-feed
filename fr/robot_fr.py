@@ -474,6 +474,7 @@ def openagenda(ville, maintenant, horizon):
     if not isinstance(rows, list):
         raise RuntimeError(f"réponse inattendue ({str(rows)[:120]})")
     out, ecartes = [], 0
+    retires = fb_refus()
     for x in rows:
         uid = _oa_id(x.get("uid"))
         titre = texte(x.get("title_fr"), 200)
@@ -521,6 +522,8 @@ def openagenda(ville, maintenant, horizon):
         lien = None
         age_max = x.get("age_max") if isinstance(x.get("age_max"), int) else None
         desc = texte(x.get("description_fr"), 500)
+        if "oa-" + uid in retires:    # retirée à la main (fr/facebook_refus.json) : annulée, reportée, fausse
+            continue
         out.append({
             "id": "oa-" + uid, "title": titre,
             "category": categorie(titre, mots, desc, age_max),
