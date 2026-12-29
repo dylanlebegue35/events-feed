@@ -4216,7 +4216,8 @@ def _wp_sans_contact(v):
 
 
 def _wp_lien(v, schema=r"https?"):
-    return v if isinstance(v, str) and len(v) <= 500 and re.fullmatch(schema + r"://[^\s\"'<>\\]+", v) else None
+    # v.isprintable() : ni caractère de contrôle ni demi-caractère (\ud800), qui empêchait d'écrire events.json (revue du 29/12)
+    return v if isinstance(v, str) and len(v) <= 500 and v.isprintable() and re.fullmatch(schema + r"://[^\s\"'<>\\]+", v) else None
 
 
 WP_BILLETTERIES = re.compile(r"(^|\.)(stager\.co|billetweb\.fr|eventbrite\.(be|fr|com|nl)|facebook\.com|ticketmaster\.(be|fr)|"
