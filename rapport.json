@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-29T13:31:36",
+  "genere": "2026-12-29T15:30:42",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -40,7 +40,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 55641,
+      "page_caracteres": 53855,
       "ia_a_trouve": 29,
       "gardes": 29,
       "ecartes": 0,
@@ -51,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 42045,
+      "page_caracteres": 42047,
       "ia_a_trouve": 124,
       "gardes": 124,
       "ecartes": 0,
@@ -60,10 +60,12 @@
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7293,
+      "page_caracteres": 7300,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -87,15 +89,19 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Ville de Huy",
       "ok": true,
-      "page_caracteres": 6021,
+      "page_caracteres": 5262,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -128,10 +134,12 @@
     {
       "source": "Opéra Royal de Wallonie",
       "ok": true,
-      "page_caracteres": 14382,
+      "page_caracteres": 14455,
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -181,7 +189,7 @@
       "fiches_sur_la_page": 216,
       "annulees_ou_reportees": 5,
       "gardees_en_memoire": 0,
-      "pages_evenement_lues": 16,
+      "pages_evenement_lues": 0,
       "sans_heure_pour_l_instant": 0,
       "extrait_reponse_ia": ""
     },
@@ -196,8 +204,8 @@
       "fiches_sur_la_page": 57,
       "annulees_ou_reportees": 1,
       "gardees_en_memoire": 1,
-      "pages_evenement_lues": 10,
-      "sans_heure_pour_l_instant": 10,
+      "pages_evenement_lues": 7,
+      "sans_heure_pour_l_instant": 3,
       "extrait_reponse_ia": ""
     },
     {
@@ -255,11 +263,7 @@
       "source": "The Music Village (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 22491,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-29",
       "ia_a_trouve": 51,
       "gardes": 51,
       "ecartes": 0
@@ -277,7 +281,11 @@
       "source": "Kinky Star (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-28",
+      "lu_aujourd_hui": true,
+      "page_caracteres": 5137,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
       "ia_a_trouve": 11,
       "gardes": 11,
       "ecartes": 0
@@ -286,7 +294,11 @@
       "source": "Amai Comedy Club (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-28",
+      "lu_aujourd_hui": true,
+      "page_caracteres": 7066,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
       "ia_a_trouve": 5,
       "gardes": 5,
       "ecartes": 0
@@ -295,7 +307,8 @@
       "source": "STUK (Louvain)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-28",
+      "lu_aujourd_hui": true,
+      "page_inchangee": true,
       "ia_a_trouve": 12,
       "gardes": 11,
       "ecartes": 1
@@ -331,8 +344,7 @@
       "source": "VK Vaartkapoen (Molenbeek)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_inchangee": true,
+      "reprise_de_la_lecture_du": "2026-12-29",
       "ia_a_trouve": 20,
       "gardes": 14,
       "ecartes": 6
@@ -342,8 +354,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 3,
-      "secondes": 55,
+      "appels_ia_du_jour": 5,
+      "secondes": 27,
       "sans_cle": false
     },
     {
@@ -356,8 +368,8 @@
     {
       "source": "Art Base (Bruxelles)",
       "ok": true,
-      "recus": 25,
-      "gardes": 24,
+      "recus": 29,
+      "gardes": 28,
       "mal_formes": 0
     },
     {
@@ -399,7 +411,7 @@
       "source": "Le King's Comedy Club (Bruxelles)",
       "ok": true,
       "recus": 50,
-      "gardes": 32,
+      "gardes": 31,
       "mal_formes": 0
     },
     {
@@ -530,10 +542,9 @@
     },
     {
       "source": "Syndicat d'initiative de Theux",
-      "ok": true,
-      "recus": 50,
-      "gardes": 26,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://www.sitheux.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
+      "gardes_du_passage_precedent": 9
     },
     {
       "source": "Habay Tourisme",
@@ -732,30 +743,30 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 63
+      "fusionnes": 64
     },
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 268,
+      "fiches": 262,
       "annules": 1,
-      "heures": 264,
-      "fins": 125,
-      "billets": 141,
-      "adresses": 94,
-      "positions": 136,
+      "heures": 258,
+      "fins": 123,
+      "billets": 137,
+      "adresses": 92,
+      "positions": 132,
       "prix": 34
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 129,
+      "pages_lues": 11,
       "pages_lues_par_ia": 25
     },
     {
       "source": "Images refusées à la relecture",
       "ok": true,
-      "retirees": 23
+      "retirees": 22
     },
     {
       "source": "Images choisies à la main",
@@ -777,12 +788,12 @@
       "ok": false,
       "erreur": "HTTP 403",
       "a_relire": 116,
-      "jamais_cherches": 22,
+      "jamais_cherches": 26,
       "a_rechercher": 0,
       "cherches": 0,
       "trouvees": 0,
       "appels_gratuits": 6,
-      "restent": 138
+      "restent": 142
     },
     {
       "source": "Google : notes des restos et bars",
@@ -791,16 +802,9 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 3250,
-      "notes_publiees": 9741,
+      "notes_publiees": 9739,
       "retires": 671,
       "exemples_retires": [
-        "Hang Chow (Arlon) : 3.9",
-        "Lunch Garden (Tournai) : 3.8",
-        "Pizzeria Adriatic (Tournai) : 3.1",
-        "Le Boudoir (Tournai) : 3.8",
-        "Chez Cheng (Tournai) : 3.8",
-        "L'Original Pizza (Tournai) : 3.9",
-        "Tiffany's (Tournai) : 3.8",
         "Lombardia (Anvers) : 3.9",
         "Brasserie 1920 (Anvers) : 3.8",
         "Mandarin (Anvers) : 3.9",
@@ -808,9 +812,16 @@
         "Muradim (Anvers) : 3.9",
         "Ninja (Anvers) : 3.7",
         "'t Hof van Eden (Anvers) : 3.5",
-        "Sushi Palace (Takeaway) (Anvers) : 3.8"
+        "Sushi Palace (Takeaway) (Anvers) : 3.8",
+        "Kaiseki (Anvers) : 3.9",
+        "Pizza Service (Anvers) : 3.9",
+        "LA plazza (Anvers) : 3.7",
+        "La Torre (Anvers) : 3.2",
+        "De Chinese Muur (Anvers) : 3.8",
+        "Grand Café Flamingo (Anvers) : 3.0",
+        "Mama's Garden (Anvers) : 3.7"
       ],
-      "a_lire": 1706
+      "a_lire": 1710
     },
     {
       "source": "Google : budget du mois",
@@ -841,15 +852,15 @@
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 53
+      "fusionnes": 52
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14645,
-      "nouvelles": 0,
+      "gardees": 14644,
+      "nouvelles": 4,
       "changent_de_lieu": 0,
       "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
@@ -867,21 +878,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 11083,
-      "fichiers_ecrits": 0,
+      "references": 10839,
+      "fichiers_ecrits": 3,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 4075,
-      "total": 4344,
-      "copiees_dans_posters": 123,
-      "grandes_versions": 94,
-      "photos_du_lieu": 97,
+      "avec_photo": 4063,
+      "total": 4331,
+      "copiees_dans_posters": 14,
+      "grandes_versions": 95,
+      "photos_du_lieu": 96,
       "copies_effacees": 0,
-      "pages_relues": 12,
-      "secondes": 40
+      "pages_relues": 0,
+      "secondes": 9
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -892,17 +903,17 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1337,
+      "proposables": 1336,
       "proposables_avec_photo": 0,
       "photos_mises": 0,
       "fichier_reecrit": false,
       "octets": 727336
     }
   ],
-  "avec_image": 4075,
-  "total": 4344,
+  "avec_image": 4063,
+  "total": 4331,
   "photos": {
-    "sans_photo": 269,
+    "sans_photo": 268,
     "raisons": {
       "aucune image": 174,
       "jamais vérifiable": 50,
@@ -921,7 +932,6 @@
       "trop petite (480×480)": 1,
       "trop petite (156×122)": 1,
       "trop petite (421×421)": 1,
-      "trop petite (455×230)": 1,
       "trop petite (494×494)": 1,
       "adresse cassée (400)": 1,
       "trop petite (448×448)": 1
@@ -1416,19 +1426,19 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-1497390199021998",
-        "titre": "4de Desselgem Open @Café 't Gemeentehuis",
-        "lieu": "Liebaardstraat 1, 8792 Desselgem, Belgium",
-        "ville": "Waregem",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "web-reflektor-li-ge-blind-test-de-l-om-sp-cial-90s-2027-01-09",
         "titre": "Blind-test de l'OM: spécial 90s",
         "lieu": "Reflektor",
         "ville": "Liège",
         "source": "Reflektor (Liège)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1497390199021998",
+        "titre": "4de Desselgem Open @Café 't Gemeentehuis",
+        "lieu": "Liebaardstraat 1, 8792 Desselgem, Belgium",
+        "ville": "Waregem",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -1472,20 +1482,20 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-2731266120545348",
-        "titre": "NATO run & bike de l'OTAN",
-        "lieu": "Havendoklaan 1",
-        "ville": "Vilvorde",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "nuit2-ld-c32bc77a49431e",
         "titre": "DYS SUR DYS",
         "lieu": "Ecole Communale de Silly",
         "ville": "Silly",
         "source": "manuel",
         "raison": "image trop lourde"
+      },
+      {
+        "id": "fbx-2731266120545348",
+        "titre": "NATO run & bike de l'OTAN",
+        "lieu": "Havendoklaan 1",
+        "ville": "Vilvorde",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
       },
       {
         "id": "wp-habay-tourisme-atelier-d-couverte-en-horlogerie-2027-01-10-b1b2746a",
@@ -1696,19 +1706,19 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-1866768581024519",
-        "titre": "Moose Bar Live met De Romeo's!",
-        "lieu": "Mosten 7a, 9160 Lokeren, Belgium",
-        "ville": "Lokeren",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "rdv-diner-karaoke-du-vendredi-a-la-porte-saint-denis-2027-01-15",
         "titre": "Dîner karaoké du vendredi à la Porte Saint Denis",
         "lieu": "Brasserie Porte Saint Denis",
         "ville": "Liège",
         "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1866768581024519",
+        "titre": "Moose Bar Live met De Romeo's!",
+        "lieu": "Mosten 7a, 9160 Lokeren, Belgium",
+        "ville": "Lokeren",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -2530,28 +2540,28 @@
     ]
   },
   "fiches": {
-    "total": 4344,
-    "photo": 4075,
-    "debut": 3934,
-    "fin": 1514,
-    "prix": 1802,
-    "reservation": 2876,
-    "adresse": 4205
+    "total": 4331,
+    "photo": 4063,
+    "debut": 3927,
+    "fin": 1491,
+    "prix": 1793,
+    "reservation": 2863,
+    "adresse": 4192
   },
-  "minutes": 15.0,
+  "minutes": 12.2,
   "durees": {
-    "Spa-Francorchamps": 5,
+    "Spa-Francorchamps": 9,
     "Manuel": 0,
-    "Pages web (IA)": 306,
-    "Agendas WordPress": 127,
+    "Pages web (IA)": 275,
+    "Agendas WordPress": 160,
     "Dépôt": 0,
-    "Propositions de l'app": 2,
+    "Propositions de l'app": 4,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 22,
+    "Ticketmaster": 25,
     "Doublons": 1,
-    "Pages des billetteries": 254,
-    "Lieux": 142,
-    "Photos des événements": 40,
+    "Pages des billetteries": 134,
+    "Lieux": 115,
+    "Photos des événements": 9,
     "Photos des hôtels": 0
   }
 }
