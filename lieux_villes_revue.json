@@ -8,7 +8,6 @@
  },
  "_aide": "Revue à l'œil (13/11/2026). photo_refusee : l'image du site est un logo, du texte, une affiche ou un portrait ; on ne la reprend pas (une photo Commons reste possible). exclus : lieux qu'on ne montre pas (saunas réservés aux adultes ou aux hommes). build_lieux_villes.py lit ce fichier. saunas_ok : saunas vus et validés ; un nouveau sauna n'apparaît qu'une fois ajouté ici. « photo_choisie » : pour un lieu Wikidata, la photo Commons choisie à l'œil (remplace celle de Wikidata). « sites_ok » : domaines relus à la main, sites officiels dont le nom ne ressemble pas au lieu (sinon le lien d'OpenStreetMap ou de Wikidata est retiré). « photo_site » : pour un lieu OpenStreetMap ou Wikidata, la photo de son site officiel choisie à l'œil sur une planche ; elle remplace tout le reste, et si elle disparaît du site le lieu n'a plus de photo (jamais un retour au choix automatique). « clubs_ok » : clubs et karaokés relus à la main ; un nouveau n'apparaît qu'une fois ajouté ici. « photo_google_refusee » : lieux dont la photo Google Maps a été vue et refusée (mauvais lieu, menu, visage…) ; le robot ne la montre plus. 25/11 : activités de toute la Belgique relues sur planches (logos, pubs, photos floues refusés ; clubs, fermes pour enfants, salles de jeux d'argent et doublons exclus). « sites_trouves » (30/11/2026) : pour un lieu d'OpenStreetMap sans site, son site officiel ou sa page de réservation (Playtomic) trouvés et vérifiés à la main ; une page Playtomic prouve qu'on peut réserver un terrain sans être membre.",
  "photo_refusee": [
-  "osm-node-10181145050",
   "osm-node-10858935647",
   "osm-node-11034300491",
   "osm-node-11056763178",
@@ -895,7 +894,24 @@
   "osm-way-659133949": "https://v2cdn1.centralappstatic.com/image/resize/1160x725_cover_9c63cea30d744fdbaa9d012a8b7b5267.webp?w=1200",
   "g-ChIJwdYLI3_Ew0cRnfhWEGUJ8KA": "https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=crop%2Cformat=auto%2Cwidth=1200%2Cheight=630/image/499821116/7fda2b47-e507-471c-a4f1-858473dce78e.jpg",
   "osm-node-3984753218": "https://v2cdn1.centralappstatic.com/image/clip/1320x992_cover_54039425be75432fbf4752b2d0660b27.webp?edge=800&format=webp",
-  "g-ChIJL9k4vjvFw0cRGnHH-gu64xY": "https://www.downtown-brussels.com/images/about.jpg"
+  "g-ChIJL9k4vjvFw0cRGnHH-gu64xY": "https://www.downtown-brussels.com/images/about.jpg",
+  "g-ChIJXUQkR27Fw0cRF1uSVUDsf-k": "https://www.planchette.be/web/image/1440-e5bd54e7/IMG_2654.webp",
+  "g-ChIJxRaQgM3bw0cRkayn-P7iilY": "https://www.chezcubitus.be/__l5e/assets-v1/3d0e8d6c-2f0a-4801-80da-1fbbd83d9774/xl-salle.jpg",
+  "g-ChIJhcWVK0PDw0cRo7xs_YiTZcw": "https://v2cdn1.centralappstatic.com/image/clip/4431x2015_gallery_205b252aa6f642978be3a69cdae59215.jpeg",
+  "g-ChIJP6VNvjn3w0cRQdoxROnpc80": "https://glouglou-borgerhout.be/assets/images/contact.jpg",
+  "g-ChIJ4cp8me32w0cRSvywSByrPrU": "https://www.belroys.com/sites/default/files/styles/fullscreen_fallback/public/content-images/DP0A0975.jpg?h=34bbd072&itok=6WOY0fty",
+  "g-ChIJ-7Batw73w0cRB6jaHskrREA": "https://inhetarchief.be/images/photo-16-960.webp",
+  "g-ChIJ-c7aI9H3w0cRmyjLM7gsbkE": "https://d2gt4h1eeousrn.cloudfront.net/141350506/cover-CHTS3U/p965nIo-2000x2000.webp",
+  "g-ChIJcxoVvuD3w0cROSN3kOh5PJg": "https://paloma-antwerp.be/wp-content/uploads/2026/08/20231124_Paloma-49-1-683x1024.x49351.jpg",
+  "g-ChIJOwuXkEdxw0cRHRoU1qJi6zc": "https://www.dullegriet.be/images/_DSC6004.jpg",
+  "g-ChIJ98jNKaBxw0cRj20fe2fI3fQ": "https://static.wixstatic.com/media/d96067_879cf80374124cbd98f77f43fc6585c3~mv2.jpg/v1/crop/x_0,y_242,w_945,h_1175/fill/w_928,h_1154,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/One%20Bullit%20%26%20Disco%20ball_1-LR.jpg",
+  "g-ChIJHyyX4Ylxw0cRLOWfz6bcsgY": "https://primary.jwwb.nl/public/p/j/u/temp-tojorieqhhyhpqhsmjgm/img_5693-standard.jpg",
+  "g-ChIJ8fvYjuBgwUcRPUE6nfapqF0": "https://belgaleiro.com/wp-content/uploads/2022/08/belgaleiro.jpeg",
+  "g-ChIJ2wTrCm1RwkcROpnf4JRM_BE": "https://soho-mons.be/storage/images/gallery/thumbs/image-5.webp",
+  "g-ChIJa5ScaeAlwkcRe48rOL5Q1gQ": "https://www.laptit.be/img/A7C03313_small.jpeg",
+  "g-ChIJ6WQRBVAnwkcRtjQ4-1yh5Ho": "https://www.wanthaifood.be/media/yootheme/cache/04/506896692-04835842.jpg",
+  "osm-node-10181145050": "https://charleroi.maniak.club/web/image/798201-1be842a9/CRL%20INFRA%20LARGE-9.jpg",
+  "g-ChIJ3y-YVgsmwkcRmIym0NzIjGY": "https://potaupho.be/wp-content/uploads/2017/02/15972693_249502108815742_6029873554663101818_o-1.jpg"
  },
  "clubs_ok": [
   "osm-node-247432461",
