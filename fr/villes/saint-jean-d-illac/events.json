@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:33:18",
+ "generated": "2026-12-29T14:03:29",
  "events": [
   {
    "id": "oa-61719134",
@@ -9,7 +9,7 @@
    "city": "Pessac",
    "lat": 44.799355,
    "lon": -0.642521,
-   "start": "2026-12-29T10:00:00",
+   "start": "2026-12-29T14:00:00",
    "end": "2027-01-10T18:00:00",
    "image": "https://img.openagenda.com/main/93cd4314e5524cdaaa98e859833ef20f.base.image.jpg",
    "image_credit": "Christian Voltz",
@@ -31,7 +31,7 @@
    "city": "Bordeaux",
    "lat": 44.857443,
    "lon": -0.623403,
-   "start": "2026-12-29T10:00:00",
+   "start": "2026-12-29T14:00:00",
    "end": "2026-12-31T18:00:00",
    "image": "https://img.openagenda.com/main/7e1249bb79e642a2b7a5cf7f7bc3a618.base.image.jpg",
    "image_credit": "Tristan Paulais",
@@ -2177,6 +2177,37 @@
    "hours": null
   },
   {
+   "id": "rdv-chest-tessina-au-krakatoa-merignac-2027-02-20",
+   "title": "Chest. + Tessina au Krakatoa",
+   "category": "concert",
+   "venue": "Krakatoa",
+   "city": "Mérignac",
+   "lat": 44.82343,
+   "lon": -0.624632,
+   "start": "2027-02-20T20:30:00",
+   "end": "2027-02-20T23:30:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Krakatoa3.JPG/1280px-Krakatoa3.JPG",
+   "image_credit": "Photo : Krakatoa · 3Bjulesferry / Wikimedia Commons, CC BY-SA 4.0",
+   "url": "https://krakatoa.org/agenda/chest",
+   "page_url": "https://krakatoa.org/agenda/chest",
+   "summary": "Soirée punk rock au Club du Krakatoa avec Chest. et Tessina",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": "Horaire de fin à confirmer",
+   "address": "3 avenue Victor Hugo, 33700 Mérignac",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert",
+    "punk",
+    "rock"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
    "id": "oa-45484565",
    "title": "Stage de sensibilisation à la sécurité routière à Mérignac",
    "category": "workshop",
@@ -2241,6 +2272,59 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Le Pin Galant)"
+  },
+  {
+   "id": "rdv-pamela-au-krakatoa-merignac-2027-02-26",
+   "title": "Pamela au Krakatoa",
+   "category": "concert",
+   "venue": "Krakatoa",
+   "city": "Mérignac",
+   "lat": 44.82343,
+   "lon": -0.624632,
+   "start": "2027-02-26T20:30:00",
+   "end": "2027-02-26T23:30:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Krakatoa3.JPG/1280px-Krakatoa3.JPG",
+   "image_credit": "Photo : Krakatoa · 3Bjulesferry / Wikimedia Commons, CC BY-SA 4.0",
+   "url": "https://krakatoa.org/agenda/pamela",
+   "page_url": "https://krakatoa.org/agenda/pamela",
+   "summary": "Le duo nantais Pamela joue son électro indie pop au Club du Krakatoa",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": "Horaire de fin à confirmer",
+   "address": "3 avenue Victor Hugo, 33700 Mérignac",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert",
+    "électro",
+    "pop"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
+   "id": "oa-54748634",
+   "title": "Trésors patrimoniaux : les \"Fables\" de La Fontaine",
+   "category": "culture",
+   "venue": "Médiathèque Jacques Ellul",
+   "city": "Pessac",
+   "lat": 44.799355,
+   "lon": -0.642521,
+   "start": "2027-02-27T11:00:00",
+   "end": "2027-02-27T11:45:00",
+   "image": "https://img.openagenda.com/main/2f50c7865f6949aab1f14acf96f81736.base.image.jpg",
+   "image_credit": "Baquoy-Oudry",
+   "url": "https://openagenda.com/mediatheques-de-pessac/events/tresors-patrimoniaux-les-fables-de-la-fontaine",
+   "page_url": "https://openagenda.com/mediatheques-de-pessac/events/tresors-patrimoniaux-les-fables-de-la-fontaine",
+   "summary": "Par la bibliothèque de Bordeaux",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Médiathèques de Pessac)"
   }
  ]
 }
