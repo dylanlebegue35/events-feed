@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T17:32:06",
+ "generated": "2026-12-29T10:31:08",
  "events": [
   {
    "id": "dt-56719f84-4817-346a-b070-13dacd478be4",
@@ -32,7 +32,7 @@
    "lat": 45.736209,
    "lon": 4.815537,
    "start": "2026-12-30T10:00:00",
-   "end": "2027-02-05T16:30:00",
+   "end": "2027-02-06T12:00:00",
    "image": null,
    "image_credit": null,
    "url": "https://www.ticketmaster.fr/fr/manifestation/exposition-robert-doisneau-billet/idmanif/658717/idseance/4334688",
@@ -1034,6 +1034,34 @@
    "source": "Site officiel du lieu"
   },
   {
+   "id": "rdv-blind-test-du-lundi-au-ninkasi-grand-parilly-2027-01-18",
+   "title": "Blind test du lundi au Ninkasi Grand Parilly",
+   "category": "geek",
+   "venue": "Ninkasi Grand Parilly",
+   "city": "Vénissieux",
+   "lat": 45.71623,
+   "lon": 4.87928,
+   "start": "2027-01-18T20:00:00",
+   "end": "2027-01-18T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-158/",
+   "summary": "Blind test musical en équipes au Ninkasi Grand Parilly, les scores s'affichent en direct sur les écrans",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": "Chaque lundi dès 20 h",
+   "address": "6 rue Simone Veil, 69200 Vénissieux",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "entre potes"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-99577795",
    "title": "Clement Viktorovitch",
    "category": "culture",
@@ -1534,33 +1562,31 @@
    "source": "OpenAgenda (Agenda culturel La Belle Etoile / Les Semons sauvages)"
   },
   {
-   "id": "rdv-s-society-majes-dica-le-sucre-lyon-2027-01-31",
-   "title": "S.society : Majes + Dica",
+   "id": "web-le-sucre-lyon-s-society-2027-01-31-7a466035",
+   "title": "S.society",
    "category": "party",
    "venue": "Le Sucre",
    "city": "Lyon",
-   "lat": 45.737057,
-   "lon": 4.815269,
-   "start": "2027-01-31T18:00:00",
-   "end": "2027-02-01T00:00:00",
+   "lat": 45.7366,
+   "lon": 4.8151,
+   "start": "2027-01-31T10:00:00",
+   "end": "2027-01-31T10:00:00",
    "image": null,
-   "image_credit": null,
-   "url": "https://le-sucre.eu/events/s-society-175/",
    "page_url": "https://le-sucre.eu/events/s-society-175/",
-   "summary": "Techno et électro le dimanche",
+   "url": "https://le-sucre.eu/events/s-society-175/",
+   "summary": "Soirée techno et electro avec Majes, Dica (live) et ENIRAM",
    "price_from": null,
    "free": null,
-   "price_note": null,
-   "hours": "À 18 h",
-   "address": "50 Quai Rambaud, 69002 Lyon",
    "audience": [
     "young"
    ],
    "tags": [
-    "soirée",
-    "entre potes"
+    "soirée"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Le Sucre (Lyon)",
+   "end_known": null,
+   "image_credit": null,
+   "hours": null
   },
   {
    "id": "fb-1278131416729235",
@@ -1583,29 +1609,6 @@
    "audience": [],
    "tags": [],
    "source": "Facebook (relevé)",
-   "image_lieu": true
-  },
-  {
-   "id": "oa-72390965",
-   "title": "Forever - Tribute to Michael Jackson - Tournée",
-   "category": "concert",
-   "venue": "Halle Tony Garnier",
-   "city": "LYON",
-   "lat": 45.729801,
-   "lon": 4.825069,
-   "start": "2027-02-02T20:00:00",
-   "end": "2027-02-02T22:00:00",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Halle_Tony_Garnier_-_Lyon.JPG/1280px-Halle_Tony_Garnier_-_Lyon.JPG",
-   "image_credit": "Photo : Halle Tony-Garnier · Myrelingues / Wikimedia Commons, CC BY-SA 3.0",
-   "url": "https://openagenda.com/fnac-spectacles/events/forever-tribute-to-michael-jackson-tournee",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/forever-tribute-to-michael-jackson-tournee",
-   "summary": "FOREVER THE BEST SHOW ABOUT THE KING OF POP Le 25 juin 2009, le monde a perdu l'artiste POP le plus influent de tous les temps. Un départ inattendu qui a bouleversé la planète",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)",
    "image_lieu": true
   },
   {
@@ -1962,35 +1965,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "rdv-chloe-en-concert-au-sucre-le-sucre-lyon-2027-02-10",
-   "title": "Chloé en concert au Sucre",
-   "category": "concert",
-   "venue": "Le Sucre",
-   "city": "Lyon",
-   "lat": 45.737057,
-   "lon": 4.815269,
-   "start": "2027-02-10T18:30:00",
-   "end": "2027-02-10T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://le-sucre.eu/events/concert-8/",
-   "page_url": "https://le-sucre.eu/events/concert-8/",
-   "summary": "Concert de Chloé sur le rooftop",
-   "price_from": null,
-   "free": null,
-   "price_note": null,
-   "hours": "À 18 h 30",
-   "address": "50 Quai Rambaud, 69002 Lyon",
-   "audience": [
-    "young"
-   ],
-   "tags": [
-    "soirée",
-    "entre potes"
-   ],
-   "source": "Site officiel du lieu"
-  },
-  {
    "id": "oa-28165805",
    "title": "Nawell Madani",
    "category": "theatre",
@@ -2121,6 +2095,28 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "dt-8031fce4-b38b-3853-8ef6-7f164b9c6afb",
+   "title": "Olivier De benoist \"Le droit au bonheur\"",
+   "category": "culture",
+   "venue": "Le Médian",
+   "city": "Saint-Quentin-Fallavier",
+   "lat": 45.639221,
+   "lon": 5.107805,
+   "start": "2027-02-26T20:30:00",
+   "end": "2027-02-26T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://openagenda.com/fnac-spectacles/events/olivier-de-benoist-le-droit-au-bonheur-tournee-4103825",
+   "page_url": "https://openagenda.com/fnac-spectacles/events/olivier-de-benoist-le-droit-au-bonheur-tournee-4103825",
+   "summary": "Olivier de Benoist cherchait le bonheur et il a trouvé une famille.Bien décidé à ne pas laisser ce revers temporaire le détourner de son objectif, cet incorrigible optimiste se lance dans une quête",
+   "price_from": 15.0,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   }
  ]
 }
