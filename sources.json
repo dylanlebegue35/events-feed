@@ -381,6 +381,12 @@
     }
   ],
   "agendas_wordpress": [
+    {"name": "Centre culturel de Nivelles", "url": "https://www.centrecultureldenivelles.be", "city": "Nivelles", "venue": "Centre culturel de Nivelles", "category_hint": "culture", "enabled": true, "max_dates_par_titre": 2, "ignore_titles": "(?i)(bidouille|de \\d+ à \\d+ ans|informations pratiques|CLAP4|stage|atelier|scolaire)"},
+    {"name": "Novum (Etterbeek)", "url": "https://www.novum.brussels", "city": "Etterbeek", "venue": "Novum", "category_hint": "theatre", "enabled": true, "max_dates_par_titre": 2, "ignore_titles": "(?i)(yoga|atelier|stage|conf[ée]rence)"},
+    {"name": "Art Base (Bruxelles)", "url": "https://www.art-base.be", "city": "Bruxelles", "venue": "Art Base", "category_hint": "concert", "enabled": true, "max_dates_par_titre": 2},
+    {"name": "Maison Arc-en-Ciel de Liège", "url": "https://www.macliege.be", "city": "Liège", "venue": "Maison Arc-en-Ciel de Liège", "category_hint": "party", "enabled": true, "max_dates_par_titre": 2, "ignore_titles": "(?i)^(?!.*(soir[ée]e|karaok|queerale|quiz|concert|blind|drag|\\bbal\\b|\\bexpo))"},
+    {"name": "LaVallée (Molenbeek)", "url": "https://lavallee.brussels", "city": "Molenbeek-Saint-Jean", "venue": "LaVallée", "category_hint": "party", "enabled": true, "max_dates_par_titre": 2},
+    {"name": "ISELP (Ixelles)", "url": "https://iselp.be", "city": "Ixelles", "venue": "ISELP", "category_hint": "expo", "enabled": true, "max_dates_par_titre": 1},
     {
       "name": "Le Hangar (Liège)",
       "url": "https://lehangar.be",
