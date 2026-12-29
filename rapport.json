@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-29T01:03:16",
+  "genere": "2026-12-29T13:15:22",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -35,16 +35,14 @@
       "ia_a_trouve": 8,
       "gardes": 7,
       "ecartes": 1,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 57931,
-      "ia_a_trouve": 31,
-      "gardes": 31,
+      "page_caracteres": 55641,
+      "ia_a_trouve": 30,
+      "gardes": 30,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -53,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 42354,
+      "page_caracteres": 42064,
       "ia_a_trouve": 124,
       "gardes": 124,
       "ecartes": 0,
@@ -76,16 +74,18 @@
     {
       "source": "Stavelot",
       "ok": true,
-      "page_caracteres": 39286,
+      "page_caracteres": 38782,
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13544,
+      "page_caracteres": 14304,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
@@ -96,7 +96,7 @@
     {
       "source": "Ville de Huy",
       "ok": true,
-      "page_caracteres": 5315,
+      "page_caracteres": 6021,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
@@ -107,10 +107,12 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10917,
+      "page_caracteres": 10957,
       "ia_a_trouve": 9,
-      "gardes": 5,
-      "ecartes": 4,
+      "gardes": 7,
+      "ecartes": 2,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -120,14 +122,12 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 6403,
+      "page_caracteres": 6327,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
@@ -192,7 +192,7 @@
       "annulees_ou_reportees": 5,
       "gardees_en_memoire": 0,
       "pages_evenement_lues": 50,
-      "sans_heure_pour_l_instant": 66,
+      "sans_heure_pour_l_instant": 16,
       "extrait_reponse_ia": ""
     },
     {
@@ -200,14 +200,14 @@
       "ok": true,
       "page_caracteres": 0,
       "ia_a_trouve": 0,
-      "gardes": 55,
+      "gardes": 56,
       "ecartes": 1,
       "lecture": "page, sans IA",
-      "fiches_sur_la_page": 56,
+      "fiches_sur_la_page": 57,
       "annulees_ou_reportees": 1,
-      "gardees_en_memoire": 0,
+      "gardees_en_memoire": 1,
       "pages_evenement_lues": 10,
-      "sans_heure_pour_l_instant": 29,
+      "sans_heure_pour_l_instant": 20,
       "extrait_reponse_ia": ""
     },
     {
@@ -221,8 +221,8 @@
       "fiches_sur_la_page": 109,
       "annulees_ou_reportees": 1,
       "gardees_en_memoire": 0,
-      "pages_evenement_lues": 30,
-      "sans_heure_pour_l_instant": 24,
+      "pages_evenement_lues": 26,
+      "sans_heure_pour_l_instant": 1,
       "extrait_reponse_ia": ""
     },
     {
@@ -241,17 +241,15 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Café Cabron (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 35403,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-29",
       "ia_a_trouve": 62,
       "gardes": 30,
       "ecartes": 32
@@ -260,10 +258,14 @@
       "source": "Trefpunt (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-28",
-      "ia_a_trouve": 33,
+      "lu_aujourd_hui": true,
+      "page_caracteres": 39499,
+      "morceaux": 1,
+      "reponses_coupees": 1,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 40,
       "gardes": 14,
-      "ecartes": 19
+      "ecartes": 26
     },
     {
       "source": "The Music Village (Bruxelles)",
@@ -339,8 +341,9 @@
     },
     {
       "source": "VK Vaartkapoen (Molenbeek)",
-      "ok": true,
+      "ok": false,
       "agenda_ia": true,
+      "erreur": "curl 28 pour https://www.vaartkapoen.be/en/VKconcerts",
       "reprise_de_la_lecture_du": "2026-12-27",
       "ia_a_trouve": 20,
       "gardes": 14,
@@ -351,8 +354,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 1,
-      "secondes": 54,
+      "appels_ia_du_jour": 2,
+      "secondes": 66,
       "sans_cle": false
     },
     {
@@ -512,8 +515,8 @@
     {
       "source": "Habay Tourisme",
       "ok": true,
-      "recus": 17,
-      "gardes": 14,
+      "recus": 25,
+      "gardes": 15,
       "mal_formes": 0
     },
     {
@@ -723,18 +726,18 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 62,
+      "pages_lues": 30,
       "pages_lues_par_ia": 25
     },
     {
       "source": "Images refusées à la relecture",
       "ok": true,
-      "retirees": 22
+      "retirees": 23
     },
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 38
+      "appliquees": 72
     },
     {
       "source": "Google : photos servies dans l'app ?",
@@ -745,11 +748,6 @@
         "502",
         "502"
       ]
-    },
-    {
-      "source": "Restaurants OpenStreetMap",
-      "ok": false,
-      "erreur": "villes gardées du passage précédent : Arlon"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
@@ -770,9 +768,16 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 3250,
-      "notes_publiees": 9742,
-      "retires": 670,
+      "notes_publiees": 9741,
+      "retires": 671,
       "exemples_retires": [
+        "Hang Chow (Arlon) : 3.9",
+        "Lunch Garden (Tournai) : 3.8",
+        "Pizzeria Adriatic (Tournai) : 3.1",
+        "Le Boudoir (Tournai) : 3.8",
+        "Chez Cheng (Tournai) : 3.8",
+        "L'Original Pizza (Tournai) : 3.9",
+        "Tiffany's (Tournai) : 3.8",
         "Lombardia (Anvers) : 3.9",
         "Brasserie 1920 (Anvers) : 3.8",
         "Mandarin (Anvers) : 3.9",
@@ -780,14 +785,7 @@
         "Muradim (Anvers) : 3.9",
         "Ninja (Anvers) : 3.7",
         "'t Hof van Eden (Anvers) : 3.5",
-        "Sushi Palace (Takeaway) (Anvers) : 3.8",
-        "Kaiseki (Anvers) : 3.9",
-        "Pizza Service (Anvers) : 3.9",
-        "LA plazza (Anvers) : 3.7",
-        "La Torre (Anvers) : 3.2",
-        "De Chinese Muur (Anvers) : 3.8",
-        "Grand Café Flamingo (Anvers) : 3.0",
-        "Mama's Garden (Anvers) : 3.7"
+        "Sushi Palace (Takeaway) (Anvers) : 3.8"
       ],
       "a_lire": 1706
     },
@@ -807,7 +805,7 @@
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 1006,
+      "publies": 1011,
       "en_attente_de_note": 2839
     },
     {
@@ -827,12 +825,10 @@
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14646,
-      "nouvelles": 1,
-      "changent_de_lieu": 1,
-      "exemples_changent_de_lieu": [
-        "les-cuistots-bistrot-a-mezzes-liege"
-      ],
+      "gardees": 14645,
+      "nouvelles": 0,
+      "changent_de_lieu": 0,
+      "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
     },
     {
@@ -848,21 +844,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 11127,
-      "fichiers_ecrits": 41,
+      "references": 11083,
+      "fichiers_ecrits": 1,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 3877,
-      "total": 4195,
-      "copiees_dans_posters": 38,
-      "grandes_versions": 106,
-      "photos_du_lieu": 69,
-      "copies_effacees": 12,
-      "pages_relues": 1,
-      "secondes": 29
+      "avec_photo": 3935,
+      "total": 4202,
+      "copiees_dans_posters": 24,
+      "grandes_versions": 83,
+      "photos_du_lieu": 97,
+      "copies_effacees": 0,
+      "pages_relues": 4,
+      "secondes": 21
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -880,38 +876,31 @@
       "octets": 727336
     }
   ],
-  "avec_image": 3877,
-  "total": 4195,
+  "avec_image": 3935,
+  "total": 4202,
   "photos": {
-    "sans_photo": 318,
+    "sans_photo": 267,
     "raisons": {
-      "aucune image": 212,
+      "aucune image": 172,
       "jamais vérifiable": 50,
+      "trop petite (275×147)": 7,
       "trop petite (100×100)": 4,
       "trop petite (300×147)": 7,
-      "trop petite (226×320)": 1,
-      "image trop lourde": 4,
-      "adresse Facebook qui expire": 7,
+      "image trop lourde": 1,
+      "adresse Facebook qui expire": 6,
       "trop petite (358×200)": 5,
       "trop petite (200×200)": 1,
       "trop petite (447×447)": 1,
       "trop petite (334×334)": 1,
       "trop petite (320×213)": 2,
       "trop petite (200×250)": 1,
-      "trop petite (275×147)": 5,
       "trop petite (318×269)": 2,
       "trop petite (480×480)": 1,
-      "trop petite (172×80)": 1,
-      "trop petite (335×471)": 1,
-      "trop petite (378×378)": 1,
       "trop petite (156×122)": 1,
-      "trop petite (428×428)": 1,
-      "pas une image JPEG, PNG ou WebP": 3,
       "trop petite (421×421)": 1,
       "trop petite (455×230)": 1,
       "trop petite (494×494)": 1,
       "adresse cassée (400)": 1,
-      "trop petite (400×399)": 1,
       "trop petite (448×448)": 1
     },
     "liste": [
@@ -1017,14 +1006,6 @@
         "lieu": "Grand'Place, 49, Binche, Belgique",
         "ville": "Binche",
         "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "nuit2-ld-e9491f2a8dae57",
-        "titre": "OKRA",
-        "lieu": "PC Feria",
-        "ville": "Juprelle",
-        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -1164,6 +1145,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "wp-habay-tourisme-saut-de-l-ours-polaire-2027-01-01-050e3274",
+        "titre": "Saut de l’Ours Polaire",
+        "lieu": "Habay-la-Vieille",
+        "ville": "Habay",
+        "source": "Habay Tourisme",
+        "raison": "trop petite (275×147)"
+      },
+      {
         "id": "fbx-1127193476977611",
         "titre": "🥨 CHOUCROUTE PARTY • La Guinguette du Nouvel An avec Eddy Rocour au REFUGE |",
         "lieu": "Parc Artisanal de Blegny, 4671 Barchon, Belgium",
@@ -1196,27 +1185,11 @@
         "raison": "aucune image"
       },
       {
-        "id": "rdv-salon-de-tango-2027-01-02",
-        "titre": "Salon de tango",
-        "lieu": "Danshuis De Ingang",
-        "ville": "Gand",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
         "id": "rdv-karaoke-du-samedi-au-pixels-2027-01-02",
         "titre": "Karaoké du samedi au Pixels",
         "lieu": "Pixels Café",
         "ville": "Liège",
         "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1927388411557052",
-        "titre": "LA NUIT BLANCHE XXL | AFTER NYE 2027 | FURAX • DJ FØU (ZILLION) | LOUVEXPO | 02/",
-        "lieu": "Louv expo",
-        "ville": "La Louvière",
-        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -1240,14 +1213,6 @@
         "titre": "Choucroute 2 janvier",
         "lieu": "Rue neuve 12, Pepinster, Belgique",
         "ville": "Pepinster",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1792535785187322",
-        "titre": "Initiation à la littérature russe, causerie de Gaëtan Plein",
-        "lieu": "La Villa Sauvage",
-        "ville": "Verviers",
         "source": "Facebook (extension)",
         "raison": "aucune image"
       },
@@ -1292,6 +1257,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "wp-habay-tourisme-viens-marcher-avec-nous-2027-01-05-e0064059",
+        "titre": "»Viens marcher avec nous! »",
+        "lieu": "Pecherie à Rulles",
+        "ville": "Rulles",
+        "source": "Habay Tourisme",
+        "raison": "trop petite (275×147)"
+      },
+      {
         "id": "rdv-lindy-hop-du-mardi-a-la-mi-lune-2027-01-05",
         "titre": "Lindy Hop du mardi à La Mi'Lune",
         "lieu": "La Mi'Lune",
@@ -1328,22 +1301,6 @@
         "titre": "Concert blues du mercredi au Bizon",
         "lieu": "Café Bizon",
         "ville": "Bruxelles",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-concerts-et-jam-du-jeudi-au-poste-2027-01-07",
-        "titre": "Concerts et jam du jeudi au Poste",
-        "lieu": "Le Poste",
-        "ville": "Bruxelles",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-zeudis-gourmands-la-table-d-hotes-de-la-zone-2027-01-07",
-        "titre": "Zeudis Gourmands, la table d'hôtes de La Zone",
-        "lieu": "La Zone",
-        "ville": "Liège",
         "source": "manuel",
         "raison": "aucune image"
       },
@@ -1402,22 +1359,6 @@
         "ville": "Liège",
         "source": "Reflektor (Liège)",
         "raison": "aucune image"
-      },
-      {
-        "id": "rdv-concerts-et-jam-du-vendredi-au-poste-2027-01-08",
-        "titre": "Concerts et jam du vendredi au Poste",
-        "lieu": "Le Poste",
-        "ville": "Bruxelles",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "web-chez-guillaume-namur-romain-barreda-2027-01-08-110fe27a",
-        "titre": "Romain Barreda",
-        "lieu": "Chez Guillaume",
-        "ville": "Namur",
-        "source": "Chez Guillaume (Namur)",
-        "raison": "trop petite (226×320)"
       },
       {
         "id": "rdv-diner-karaoke-du-vendredi-a-la-porte-saint-denis-2027-01-08",
@@ -1532,10 +1473,10 @@
         "raison": "adresse Facebook qui expire"
       },
       {
-        "id": "wp-habay-tourisme-dimanche-au-coin-du-jeu-2027-01-10-87832aaa",
-        "titre": "»Dimanche au coin du jeu »",
-        "lieu": "Cap Marbehan",
-        "ville": "Marbehan",
+        "id": "wp-habay-tourisme-bain-sonore-2027-01-10-939a56b7",
+        "titre": "Bain sonore",
+        "lieu": "Houdemont",
+        "ville": "Habay",
         "source": "Habay Tourisme",
         "raison": "adresse Facebook qui expire"
       },
@@ -1652,14 +1593,6 @@
         "raison": "trop petite (200×200)"
       },
       {
-        "id": "rdv-concerts-et-jam-du-jeudi-au-poste-2027-01-14",
-        "titre": "Concerts et jam du jeudi au Poste",
-        "lieu": "Le Poste",
-        "ville": "Bruxelles",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
         "id": "nuit2-maison-culturelle-de-quaregnon-atelier-djing-2027-01-14-d8daf2d8",
         "titre": "Atelier djing",
         "lieu": "Maison culturelle de Quaregnon",
@@ -1673,14 +1606,6 @@
         "lieu": "Livre ou verre",
         "ville": "Charleroi",
         "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "rdv-zeudis-gourmands-la-table-d-hotes-de-la-zone-2027-01-14",
-        "titre": "Zeudis Gourmands, la table d'hôtes de La Zone",
-        "lieu": "La Zone",
-        "ville": "Liège",
-        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -1732,14 +1657,6 @@
         "raison": "trop petite (447×447)"
       },
       {
-        "id": "rdv-concerts-et-jam-du-vendredi-au-poste-2027-01-15",
-        "titre": "Concerts et jam du vendredi au Poste",
-        "lieu": "Le Poste",
-        "ville": "Bruxelles",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
         "id": "nuit2-ld-772c5973ad27f5",
         "titre": "Kaartavond Kwajongen",
         "lieu": "Zaal Kempengalm",
@@ -1788,14 +1705,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "rdv-soiree-salsa-gratuite-2027-01-15",
-        "titre": "Soirée salsa gratuite",
-        "lieu": "Danshuis De Ingang",
-        "ville": "Gand",
-        "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
         "id": "rdv-friday4you-chez-dance4you-2027-01-15",
         "titre": "Friday4You chez Dance4You",
         "lieu": "Dance4You School",
@@ -1809,14 +1718,6 @@
         "lieu": "Billie Jean",
         "ville": "Liège",
         "source": "manuel",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1823000218914412",
-        "titre": "L'ASBL POURQUOI PAS TOI A LA DECOUVERTE DE CHAGALL",
-        "lieu": "B.A.M. Mons",
-        "ville": "Mons",
-        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -1940,14 +1841,6 @@
         "raison": "trop petite (320×213)"
       },
       {
-        "id": "fbx-1174431048707730",
-        "titre": "Waterloo Lounge Blind Test",
-        "lieu": "Ferme de Mont-Saint-Jean",
-        "ville": "Waterloo",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "nuit2-centre-culturel-bruegel-make-it-look-real-2027-01-21-19--2027-01-21-0c5911e2",
         "titre": "Make it look real – (2027-01-21 19:30)",
         "lieu": "Centre culturel Bruegel",
@@ -2028,14 +1921,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-1648172480216519",
-        "titre": "Release party Partikul III + DJ set (musique électronique froide)",
-        "lieu": "La Source Beer Co",
-        "ville": "Bruxelles",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-1850282475979951",
         "titre": "Souper Motocross LMC Racing 2027 – Soutenez nos 3 pilotes !",
         "lieu": "Chemin du tram 8, 4690 Bassenge, Belgique",
@@ -2082,14 +1967,6 @@
         "ville": "Theux",
         "source": "Facebook (extension)",
         "raison": "aucune image"
-      },
-      {
-        "id": "wp-habay-tourisme-dimanche-au-coin-du-jeu-2027-01-24-18654130",
-        "titre": "»Dimanche au coin du jeu »",
-        "lieu": "Cap Marbehan",
-        "ville": "Marbehan",
-        "source": "Habay Tourisme",
-        "raison": "adresse Facebook qui expire"
       },
       {
         "id": "nuit2-centre-culturel-bruegel-coquineries-consenties-2027-01-2-2027-01-24-c575c1ab",
@@ -2356,14 +2233,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "wp-habay-tourisme-blindtest-eklektik-2027-02-06-e02c56b0",
-        "titre": "Blindtest Eklektik",
-        "lieu": "Salle Le Rosaire",
-        "ville": "Habay-la-Neuve",
-        "source": "Habay Tourisme",
-        "raison": "adresse Facebook qui expire"
-      },
-      {
         "id": "nuit2-zik-zak-ittre-parker-barrow-us-2027-02-06-663bf62c",
         "titre": "Parker Barrow (US)",
         "lieu": "Zik-Zak",
@@ -2378,14 +2247,6 @@
         "ville": "Quaregnon",
         "source": "manuel",
         "raison": "jamais vérifiable"
-      },
-      {
-        "id": "rdv-salon-de-tango-2027-02-06",
-        "titre": "Salon de tango",
-        "lieu": "Danshuis De Ingang",
-        "ville": "Gand",
-        "source": "manuel",
-        "raison": "aucune image"
       },
       {
         "id": "nuit-carnaval-d-eupen-cortege-des-enfants-2027-02-07",
@@ -2476,14 +2337,6 @@
         "raison": "jamais vérifiable"
       },
       {
-        "id": "nuit2-ld-2d4a3ce6435ece",
-        "titre": "WP The Dinnershow - 12 februari 2027",
-        "lieu": "Het Witte Paard Theater",
-        "ville": "Blankenberge",
-        "source": "manuel",
-        "raison": "image trop lourde"
-      },
-      {
         "id": "nuit2-centre-culturel-bruegel-ceci-n-est-pas-une-saint-valenti-2027-02-12-4ff7f6f5",
         "titre": "Ceci n’est pas une Saint-Valentin – (2027-02-12 20:00)",
         "lieu": "Centre culturel Bruegel",
@@ -2500,46 +2353,182 @@
         "raison": "aucune image"
       },
       {
-        "id": "nuit2-ld-6d3ec8f3d41828",
-        "titre": "WP The Dinnershow - 13 februari 2027",
-        "lieu": "Het Witte Paard Theater",
-        "ville": "Blankenberge",
-        "source": "manuel",
-        "raison": "image trop lourde"
-      },
-      {
         "id": "fbx-1640243560917374",
         "titre": "Lil Kleine en concert à la Jägerbar (chalet après-ski)",
         "lieu": "Jägerbar Oudenaarde",
         "ville": "Audenarde",
         "source": "Facebook (extension)",
         "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-zik-zak-ittre-complet-the-molotovs-uk-2027-02-13-2b9a4b4a",
+        "titre": "Complet – The Molotovs (UK)",
+        "lieu": "Zik-Zak",
+        "ville": "Ittre",
+        "source": "manuel",
+        "raison": "jamais vérifiable"
+      },
+      {
+        "id": "fbx-2312297932900950",
+        "titre": "JEROEN LEENDERS & Ariane Van Hasselt @ TC De Mol, Leuven",
+        "lieu": "Oude Baan 282, 3000 Leuven, Belgium",
+        "ville": "Louvain",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1828697101467694",
+        "titre": "Rétro House - Laurent Top (La Bush - H2O)",
+        "lieu": "rue de bouvy, 20, La Louvière, Belgique",
+        "ville": "La Louvière",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1509409297802109",
+        "titre": "Brunch au Naturel v2",
+        "lieu": "Rue de la Station, 11, 4130 Esneux, Belgium",
+        "ville": "Esneux",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "wp-habay-tourisme-bain-sonore-2027-02-14-162c6791",
+        "titre": "Bain sonore",
+        "lieu": "Houdemont",
+        "ville": "Habay",
+        "source": "Habay Tourisme",
+        "raison": "adresse Facebook qui expire"
+      },
+      {
+        "id": "fbx-2215002462413583",
+        "titre": "Gidsenbond Aarschot - De Croÿ-Arenbergwandeling",
+        "lieu": "Jan van Ophemstraat, 3200 Aarschot, België",
+        "ville": "Aarschot",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-centre-culturel-bruegel-l-amour-en-tendard-la-parole-en--2027-02-14-25b8d0fa",
+        "titre": "L’amour en étendard, la parole en combat – (2027-02-14 15:00)",
+        "lieu": "Centre culturel Bruegel",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-centre-culturel-bruegel-cabaret-et-banquet-des-c-urs-lib-2027-02-14-970977a9",
+        "titre": "Cabaret et banquet des cœurs libres – (2027-02-14 17:00)",
+        "lieu": "Centre culturel Bruegel",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-maison-culturelle-de-quaregnon-manon-bril-300-000-ans-2027-02-14-4f3909cb",
+        "titre": "Manon Bril 300 000 ans",
+        "lieu": "Maison culturelle de Quaregnon",
+        "ville": "Quaregnon",
+        "source": "manuel",
+        "raison": "jamais vérifiable"
+      },
+      {
+        "id": "rdv-open-mic-comedie-au-rock-cafe-2027-02-15",
+        "titre": "Open mic comédie au Rock Café",
+        "lieu": "Rock Café Leuven",
+        "ville": "Louvain",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "wp-commune-de-chaudfontaine-conf-rence-histoire-de-l-art-2027-02-18-0ab7751a",
+        "titre": "Conférence Histoire de l’art",
+        "lieu": "Espace Beaufays",
+        "ville": "Chaudfontaine",
+        "source": "Commune de Chaudfontaine",
+        "raison": "trop petite (320×213)"
+      },
+      {
+        "id": "nuit2-maison-culturelle-de-quaregnon-atelier-beatbox-2027-02-18-3c8b6ae6",
+        "titre": "Atelier beatbox",
+        "lieu": "Maison culturelle de Quaregnon",
+        "ville": "Quaregnon",
+        "source": "manuel",
+        "raison": "jamais vérifiable"
+      },
+      {
+        "id": "nuit2-maison-culturelle-de-quaregnon-f-minicides-une-histoire--2027-02-18-e6b32c99",
+        "titre": "Féminicides, une histoire mondiale",
+        "lieu": "Maison culturelle de Quaregnon",
+        "ville": "Quaregnon",
+        "source": "manuel",
+        "raison": "jamais vérifiable"
+      },
+      {
+        "id": "nuit2-centre-culturel-bruegel-la-petite-prison-dans-la-prairie-2027-02-18-9f998601",
+        "titre": "La petite prison dans la prairie – (2027-02-18 19:30)",
+        "lieu": "Centre culturel Bruegel",
+        "ville": "Bruxelles",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-stand-up-bottoms-up-a-la-brasserie-sauvage-2027-02-18",
+        "titre": "Stand-Up & Bottoms Up à la Brasserie Sauvage",
+        "lieu": "Brasserie Sauvage",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "tm-Z698xZG2Z1kbeONbf",
+        "titre": "Connolly Haves (uk)",
+        "lieu": "Spirit of 66",
+        "ville": "Verviers",
+        "source": "Ticketmaster",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1497661801564827",
+        "titre": "Kurt Defrancq & Innerwoud - Het leven en de dood in den Ast",
+        "lieu": "Lagaeplein 24, 8501 Heule, 8501 Heule, Belgium",
+        "ville": "Courtrai",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fb-1856752628653821",
+        "titre": "Soirée fax x old rams",
+        "lieu": "Chez Fax Verviers",
+        "ville": "Verviers",
+        "source": "Facebook (événement public)",
+        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 4195,
-    "photo": 3877,
-    "debut": 3687,
-    "fin": 1435,
-    "prix": 1647,
-    "reservation": 2731,
-    "adresse": 4056
+    "total": 4202,
+    "photo": 3935,
+    "debut": 3770,
+    "fin": 1438,
+    "prix": 1729,
+    "reservation": 2735,
+    "adresse": 4064
   },
-  "minutes": 16.6,
+  "minutes": 15.5,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 8,
     "Manuel": 0,
-    "Pages web (IA)": 410,
-    "Agendas WordPress": 114,
+    "Pages web (IA)": 455,
+    "Agendas WordPress": 129,
     "Dépôt": 0,
-    "Propositions de l'app": 3,
+    "Propositions de l'app": 4,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
+    "Ticketmaster": 27,
     "Doublons": 1,
-    "Pages des billetteries": 252,
-    "Lieux": 152,
-    "Photos des événements": 29,
+    "Pages des billetteries": 162,
+    "Lieux": 121,
+    "Photos des événements": 21,
     "Photos des hôtels": 0
   }
 }
