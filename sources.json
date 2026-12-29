@@ -381,7 +381,6 @@
     }
   ],
   "agendas_wordpress": [
-    {"name": "Centre culturel de Nivelles", "url": "https://www.centrecultureldenivelles.be", "city": "Nivelles", "venue": "Centre culturel de Nivelles", "category_hint": "culture", "enabled": true, "max_dates_par_titre": 2, "ignore_titles": "(?i)(bidouille|de \\d+ à \\d+ ans|informations pratiques|CLAP4|stage|atelier|scolaire)"},
     {"name": "Novum (Etterbeek)", "url": "https://www.novum.brussels", "city": "Etterbeek", "venue": "Novum", "category_hint": "theatre", "enabled": true, "max_dates_par_titre": 2, "ignore_titles": "(?i)(yoga|atelier|stage|conf[ée]rence)"},
     {"name": "Art Base (Bruxelles)", "url": "https://www.art-base.be", "city": "Bruxelles", "venue": "Art Base", "category_hint": "concert", "enabled": true, "max_dates_par_titre": 2},
     {"name": "Maison Arc-en-Ciel de Liège", "url": "https://www.macliege.be", "city": "Liège", "venue": "Maison Arc-en-Ciel de Liège", "category_hint": "party", "enabled": true, "max_dates_par_titre": 2, "ignore_titles": "(?i)^(?!.*(soir[ée]e|karaok|queerale|quiz|concert|blind|drag|\\bbal\\b|\\bexpo))"},
@@ -438,7 +437,7 @@
       "category_hint": "concert",
       "enabled": true
     },
-  {"name": "Centre culturel de Nivelles", "ignore_titles": "(?i)^(scolaire|séance scolaire|stage|fermeture)", "url": "https://ccnivelles.be", "city": "Nivelles", "venue": "Waux-Hall", "category_hint": "culture", "enabled": true, "max_dates_par_titre": 3},
+  {"name": "Centre culturel de Nivelles", "ignore_titles": "(?i)(^(scolaire|séance scolaire|stage|fermeture|atelier)|bidouille|de \\d+ à \\d+ ans|informations pratiques|CLAP4)", "url": "https://ccnivelles.be", "city": "Nivelles", "venue": "Waux-Hall", "category_hint": "culture", "enabled": true, "max_dates_par_titre": 3},
   {"name": "Centre culturel de Rochefort", "url": "https://ccrochefort.be", "city": "Rochefort", "venue": "Centre culturel de Rochefort", "category_hint": "culture", "enabled": true, "max_dates_par_titre": 3},
   {"name": "Centre culturel d'Engis", "ignore_titles": "(?i)^(scolaire|séance scolaire|stage|fermeture)", "url": "https://ccengis.be", "city": "Engis", "venue": "Centre culturel d'Engis", "category_hint": "culture", "enabled": true, "max_dates_par_titre": 3},
   {"name": "Théâtre Le Poche (Charleroi)", "url": "https://lepoche.be", "city": "Charleroi", "venue": "Théâtre Le Poche", "category_hint": "theatre", "enabled": true, "max_dates_par_titre": 4},
