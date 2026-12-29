@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-29T13:15:22",
+  "genere": "2026-12-29T13:31:36",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -41,8 +41,8 @@
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
       "page_caracteres": 55641,
-      "ia_a_trouve": 30,
-      "gardes": 30,
+      "ia_a_trouve": 29,
+      "gardes": 29,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -51,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 42064,
+      "page_caracteres": 42045,
       "ia_a_trouve": 124,
       "gardes": 124,
       "ecartes": 0,
@@ -78,9 +78,7 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Pays de Herve",
@@ -89,8 +87,6 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -100,8 +96,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -111,8 +105,6 @@
       "ia_a_trouve": 9,
       "gardes": 7,
       "ecartes": 2,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -131,8 +123,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -191,8 +181,8 @@
       "fiches_sur_la_page": 216,
       "annulees_ou_reportees": 5,
       "gardees_en_memoire": 0,
-      "pages_evenement_lues": 50,
-      "sans_heure_pour_l_instant": 16,
+      "pages_evenement_lues": 16,
+      "sans_heure_pour_l_instant": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -207,7 +197,7 @@
       "annulees_ou_reportees": 1,
       "gardees_en_memoire": 1,
       "pages_evenement_lues": 10,
-      "sans_heure_pour_l_instant": 20,
+      "sans_heure_pour_l_instant": 10,
       "extrait_reponse_ia": ""
     },
     {
@@ -221,7 +211,7 @@
       "fiches_sur_la_page": 109,
       "annulees_ou_reportees": 1,
       "gardees_en_memoire": 0,
-      "pages_evenement_lues": 26,
+      "pages_evenement_lues": 3,
       "sans_heure_pour_l_instant": 1,
       "extrait_reponse_ia": ""
     },
@@ -241,8 +231,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -258,11 +246,7 @@
       "source": "Trefpunt (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 39499,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-29",
       "ia_a_trouve": 40,
       "gardes": 14,
       "ecartes": 26
@@ -271,10 +255,14 @@
       "source": "The Music Village (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-28",
-      "ia_a_trouve": 40,
-      "gardes": 39,
-      "ecartes": 1
+      "lu_aujourd_hui": true,
+      "page_caracteres": 22491,
+      "morceaux": 1,
+      "reponses_coupees": 1,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 51,
+      "gardes": 51,
+      "ecartes": 0
     },
     {
       "source": "Kavka (Anvers)",
@@ -341,10 +329,10 @@
     },
     {
       "source": "VK Vaartkapoen (Molenbeek)",
-      "ok": false,
+      "ok": true,
       "agenda_ia": true,
-      "erreur": "curl 28 pour https://www.vaartkapoen.be/en/VKconcerts",
-      "reprise_de_la_lecture_du": "2026-12-27",
+      "lu_aujourd_hui": true,
+      "page_inchangee": true,
       "ia_a_trouve": 20,
       "gardes": 14,
       "ecartes": 6
@@ -354,9 +342,44 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 2,
-      "secondes": 66,
+      "appels_ia_du_jour": 3,
+      "secondes": 55,
       "sans_cle": false
+    },
+    {
+      "source": "Novum (Etterbeek)",
+      "ok": true,
+      "recus": 28,
+      "gardes": 25,
+      "mal_formes": 0
+    },
+    {
+      "source": "Art Base (Bruxelles)",
+      "ok": true,
+      "recus": 25,
+      "gardes": 24,
+      "mal_formes": 0
+    },
+    {
+      "source": "Maison Arc-en-Ciel de Liège",
+      "ok": true,
+      "recus": 7,
+      "gardes": 4,
+      "mal_formes": 0
+    },
+    {
+      "source": "LaVallée (Molenbeek)",
+      "ok": true,
+      "recus": 2,
+      "gardes": 2,
+      "mal_formes": 0
+    },
+    {
+      "source": "ISELP (Ixelles)",
+      "ok": true,
+      "recus": 20,
+      "gardes": 13,
+      "mal_formes": 0
     },
     {
       "source": "Le Hangar (Liège)",
@@ -404,7 +427,7 @@
       "source": "Centre culturel de Nivelles",
       "ok": true,
       "recus": 50,
-      "gardes": 49,
+      "gardes": 39,
       "mal_formes": 0
     },
     {
@@ -585,8 +608,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 0,
-      "gardes": 0,
+      "recus": 15,
+      "gardes": 14,
       "mal_formes": 0
     },
     {
@@ -709,7 +732,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 62
+      "fusionnes": 63
     },
     {
       "source": "Fiches Facebook",
@@ -726,7 +749,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 30,
+      "pages_lues": 129,
       "pages_lues_par_ia": 25
     },
     {
@@ -845,20 +868,20 @@
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
       "references": 11083,
-      "fichiers_ecrits": 1,
+      "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 3935,
-      "total": 4202,
-      "copiees_dans_posters": 24,
-      "grandes_versions": 83,
+      "avec_photo": 4075,
+      "total": 4344,
+      "copiees_dans_posters": 123,
+      "grandes_versions": 94,
       "photos_du_lieu": 97,
       "copies_effacees": 0,
-      "pages_relues": 4,
-      "secondes": 21
+      "pages_relues": 12,
+      "secondes": 40
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -869,19 +892,19 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1322,
+      "proposables": 1337,
       "proposables_avec_photo": 0,
       "photos_mises": 0,
       "fichier_reecrit": false,
       "octets": 727336
     }
   ],
-  "avec_image": 3935,
-  "total": 4202,
+  "avec_image": 4075,
+  "total": 4344,
   "photos": {
-    "sans_photo": 267,
+    "sans_photo": 269,
     "raisons": {
-      "aucune image": 172,
+      "aucune image": 174,
       "jamais vérifiable": 50,
       "trop petite (275×147)": 7,
       "trop petite (100×100)": 4,
@@ -1471,6 +1494,14 @@
         "ville": "Habay",
         "source": "Habay Tourisme",
         "raison": "adresse Facebook qui expire"
+      },
+      {
+        "id": "fbx-1489193476413110",
+        "titre": "LE TREFLE 2027",
+        "lieu": "Brasserie Les Montagnards",
+        "ville": "Olne",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
       },
       {
         "id": "wp-habay-tourisme-bain-sonore-2027-01-10-939a56b7",
@@ -2393,6 +2424,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-2127207737892017",
+        "titre": "Jogging en Duo 2027 - OLNE",
+        "lieu": "Brasserie Les Montagnards",
+        "ville": "Olne",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "wp-habay-tourisme-bain-sonore-2027-02-14-162c6791",
         "titre": "Bain sonore",
         "lieu": "Houdemont",
@@ -2487,48 +2526,32 @@
         "ville": "Verviers",
         "source": "Ticketmaster",
         "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1497661801564827",
-        "titre": "Kurt Defrancq & Innerwoud - Het leven en de dood in den Ast",
-        "lieu": "Lagaeplein 24, 8501 Heule, 8501 Heule, Belgium",
-        "ville": "Courtrai",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fb-1856752628653821",
-        "titre": "Soirée fax x old rams",
-        "lieu": "Chez Fax Verviers",
-        "ville": "Verviers",
-        "source": "Facebook (événement public)",
-        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 4202,
-    "photo": 3935,
-    "debut": 3770,
-    "fin": 1438,
-    "prix": 1729,
-    "reservation": 2735,
-    "adresse": 4064
+    "total": 4344,
+    "photo": 4075,
+    "debut": 3934,
+    "fin": 1514,
+    "prix": 1802,
+    "reservation": 2876,
+    "adresse": 4205
   },
-  "minutes": 15.5,
+  "minutes": 15.0,
   "durees": {
-    "Spa-Francorchamps": 8,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 455,
-    "Agendas WordPress": 129,
+    "Pages web (IA)": 306,
+    "Agendas WordPress": 127,
     "Dépôt": 0,
-    "Propositions de l'app": 4,
+    "Propositions de l'app": 2,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 27,
+    "Ticketmaster": 22,
     "Doublons": 1,
-    "Pages des billetteries": 162,
-    "Lieux": 121,
-    "Photos des événements": 21,
+    "Pages des billetteries": 254,
+    "Lieux": 142,
+    "Photos des événements": 40,
     "Photos des hôtels": 0
   }
 }
