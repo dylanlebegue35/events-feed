@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-29T15:30:42",
+  "genere": "2026-12-29T22:33:11",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -40,7 +40,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 53855,
+      "page_caracteres": 52378,
       "ia_a_trouve": 29,
       "gardes": 29,
       "ecartes": 0,
@@ -51,9 +51,9 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 42047,
-      "ia_a_trouve": 124,
-      "gardes": 124,
+      "page_caracteres": 41761,
+      "ia_a_trouve": 123,
+      "gardes": 123,
       "ecartes": 0,
       "extrait_reponse_ia": ""
     },
@@ -64,8 +64,6 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -85,7 +83,7 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 14304,
+      "page_caracteres": 14305,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
@@ -96,7 +94,7 @@
     {
       "source": "Ville de Huy",
       "ok": true,
-      "page_caracteres": 5262,
+      "page_caracteres": 6021,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
@@ -107,10 +105,12 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10957,
+      "page_caracteres": 10717,
       "ia_a_trouve": 9,
-      "gardes": 7,
-      "ecartes": 2,
+      "gardes": 6,
+      "ecartes": 3,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -138,8 +138,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -204,7 +202,7 @@
       "fiches_sur_la_page": 57,
       "annulees_ou_reportees": 1,
       "gardees_en_memoire": 1,
-      "pages_evenement_lues": 7,
+      "pages_evenement_lues": 0,
       "sans_heure_pour_l_instant": 3,
       "extrait_reponse_ia": ""
     },
@@ -281,11 +279,7 @@
       "source": "Kinky Star (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 5137,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-29",
       "ia_a_trouve": 11,
       "gardes": 11,
       "ecartes": 0
@@ -294,11 +288,7 @@
       "source": "Amai Comedy Club (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 7066,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-29",
       "ia_a_trouve": 5,
       "gardes": 5,
       "ecartes": 0
@@ -307,20 +297,23 @@
       "source": "STUK (Louvain)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_inchangee": true,
+      "reprise_de_la_lecture_du": "2026-12-29",
       "ia_a_trouve": 12,
       "gardes": 11,
       "ecartes": 1
     },
     {
       "source": "Cactus (Bruges)",
-      "ok": false,
+      "ok": true,
       "agenda_ia": true,
-      "erreur": "dernière lecture trop ancienne (2026-12-24), rien de repris",
-      "ia_a_trouve": 0,
-      "gardes": 0,
-      "ecartes": 0
+      "lu_aujourd_hui": true,
+      "page_caracteres": 22198,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 42,
+      "gardes": 15,
+      "ecartes": 27
     },
     {
       "source": "Magasin 4 (Bruxelles)",
@@ -354,8 +347,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 5,
-      "secondes": 27,
+      "appels_ia_du_jour": 6,
+      "secondes": 35,
       "sans_cle": false
     },
     {
@@ -368,8 +361,8 @@
     {
       "source": "Art Base (Bruxelles)",
       "ok": true,
-      "recus": 29,
-      "gardes": 28,
+      "recus": 31,
+      "gardes": 30,
       "mal_formes": 0
     },
     {
@@ -548,10 +541,9 @@
     },
     {
       "source": "Habay Tourisme",
-      "ok": true,
-      "recus": 25,
-      "gardes": 15,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://habay-tourisme.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
+      "gardes_du_passage_precedent": 11
     },
     {
       "source": "Centre culturel Stavelot Trois-Ponts",
@@ -633,7 +625,7 @@
     {
       "source": "Heemhuis Amalia van Solms",
       "ok": false,
-      "erreur": "curl 92 pour https://amaliavansolms.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
+      "erreur": "adresse refusée : https://amaliavansolms.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
       "gardes_du_passage_precedent": 0,
       "derniere_lecture_reussie": "inconnue"
     },
@@ -743,7 +735,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 64
+      "fusionnes": 65
     },
     {
       "source": "Fiches Facebook",
@@ -760,13 +752,13 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 11,
+      "pages_lues": 6,
       "pages_lues_par_ia": 25
     },
     {
       "source": "Images refusées à la relecture",
       "ok": true,
-      "retirees": 22
+      "retirees": 23
     },
     {
       "source": "Images choisies à la main",
@@ -788,12 +780,12 @@
       "ok": false,
       "erreur": "HTTP 403",
       "a_relire": 116,
-      "jamais_cherches": 26,
+      "jamais_cherches": 31,
       "a_rechercher": 0,
       "cherches": 0,
       "trouvees": 0,
       "appels_gratuits": 6,
-      "restent": 142
+      "restent": 147
     },
     {
       "source": "Google : notes des restos et bars",
@@ -802,26 +794,26 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 3250,
-      "notes_publiees": 9739,
+      "notes_publiees": 9735,
       "retires": 671,
       "exemples_retires": [
-        "Lombardia (Anvers) : 3.9",
-        "Brasserie 1920 (Anvers) : 3.8",
-        "Mandarin (Anvers) : 3.9",
-        "Berlin (Anvers) : 3.8",
-        "Muradim (Anvers) : 3.9",
-        "Ninja (Anvers) : 3.7",
-        "'t Hof van Eden (Anvers) : 3.5",
-        "Sushi Palace (Takeaway) (Anvers) : 3.8",
-        "Kaiseki (Anvers) : 3.9",
-        "Pizza Service (Anvers) : 3.9",
-        "LA plazza (Anvers) : 3.7",
-        "La Torre (Anvers) : 3.2",
-        "De Chinese Muur (Anvers) : 3.8",
-        "Grand Café Flamingo (Anvers) : 3.0",
-        "Mama's Garden (Anvers) : 3.7"
+        "Asia Express (Mons) : 3.6",
+        "Lunch Garden (Mons) : 3.9",
+        "Cocotte (Mons) : fermé",
+        "Pizza Hut (Mons) : 3.7",
+        "La Pizzarella (Mons) : 3.4",
+        "La Primavera (Mons) : 3.6",
+        "Pizza Hut (Verviers) : 3.8",
+        "You Fu (Huy) : 3.5",
+        "Yummy (Huy) : 3.5",
+        "PizzaChef (Huy) : 3.8",
+        "Hang Chow (Arlon) : 3.9",
+        "Lunch Garden (Tournai) : 3.8",
+        "Pizzeria Adriatic (Tournai) : 3.1",
+        "Le Boudoir (Tournai) : 3.8",
+        "Chez Cheng (Tournai) : 3.8"
       ],
-      "a_lire": 1710
+      "a_lire": 1714
     },
     {
       "source": "Google : budget du mois",
@@ -845,8 +837,8 @@
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 0,
-      "cartes": 2709,
+      "sites_lus": 2,
+      "cartes": 2711,
       "reservations": 267
     },
     {
@@ -859,10 +851,17 @@
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14644,
-      "nouvelles": 4,
-      "changent_de_lieu": 0,
-      "exemples_changent_de_lieu": [],
+      "gardees": 14641,
+      "nouvelles": 7,
+      "changent_de_lieu": 6,
+      "exemples_changent_de_lieu": [
+        "basta-cosi-namur",
+        "chez-laurette-namur",
+        "equilibrio-namur",
+        "kaiju-namur",
+        "la-charbonnade-d-angus-namur",
+        "li-micougni-namur"
+      ],
       "reservees_aux_hebergements": 3108
     },
     {
@@ -878,21 +877,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 10839,
-      "fichiers_ecrits": 3,
+      "references": 10835,
+      "fichiers_ecrits": 1,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 4063,
-      "total": 4331,
-      "copiees_dans_posters": 14,
-      "grandes_versions": 95,
-      "photos_du_lieu": 96,
+      "avec_photo": 4079,
+      "total": 4344,
+      "copiees_dans_posters": 6,
+      "grandes_versions": 94,
+      "photos_du_lieu": 112,
       "copies_effacees": 0,
       "pages_relues": 0,
-      "secondes": 9
+      "secondes": 7
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -910,14 +909,14 @@
       "octets": 727336
     }
   ],
-  "avec_image": 4063,
-  "total": 4331,
+  "avec_image": 4079,
+  "total": 4344,
   "photos": {
-    "sans_photo": 268,
+    "sans_photo": 265,
     "raisons": {
       "aucune image": 174,
       "jamais vérifiable": 50,
-      "trop petite (275×147)": 7,
+      "trop petite (275×147)": 4,
       "trop petite (100×100)": 4,
       "trop petite (300×147)": 7,
       "image trop lourde": 1,
@@ -2540,28 +2539,28 @@
     ]
   },
   "fiches": {
-    "total": 4331,
-    "photo": 4063,
+    "total": 4344,
+    "photo": 4079,
     "debut": 3927,
-    "fin": 1491,
-    "prix": 1793,
-    "reservation": 2863,
-    "adresse": 4192
+    "fin": 1485,
+    "prix": 1813,
+    "reservation": 2879,
+    "adresse": 4206
   },
-  "minutes": 12.2,
+  "minutes": 11.2,
   "durees": {
-    "Spa-Francorchamps": 9,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 275,
-    "Agendas WordPress": 160,
+    "Pages web (IA)": 200,
+    "Agendas WordPress": 182,
     "Dépôt": 0,
-    "Propositions de l'app": 4,
+    "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 25,
+    "Ticketmaster": 24,
     "Doublons": 1,
-    "Pages des billetteries": 134,
-    "Lieux": 115,
-    "Photos des événements": 9,
+    "Pages des billetteries": 136,
+    "Lieux": 113,
+    "Photos des événements": 7,
     "Photos des hôtels": 0
   }
 }
