@@ -26,6 +26,7 @@ import random
 import cartes_vivyo as cartes   # 28/12/2026 : carte Vivyo par type de lieu quand Google ne sert plus les photos
 import adresses_hebergements as adresses_h   # 15/12/2026 : adresses vivyo.app/lieu/<adresse> des hôtels (hebergements.json)
 import fastfood                     # friteries et burgers : fastfood.json (12/12/2026)
+import agendas_lcp                  # 30/12/2026 : agendas UiT des communes flamandes (sites Icordis), sources.json « agendas_lcp »
 import alleger_images               # 20/12/2026 : affiches en JPEG léger + miniature (Pillow facultatif : sans lui, comme avant)
 AJOUTS_RAPIDES = set()              # leurs identifiants au passage en cours
 EN_ATTENTE = set()                  # ceux qui ne seront publiés qu'avec une bonne note
@@ -4392,6 +4393,40 @@ def _wp_gardes(nom):
     return gardes[:WP_MAX_PAR_SOURCE]
 
 
+LCP_CACHE = "lcp_cache.json"  # fiches déjà lues des agendas communaux flamands (gardée dans le dépôt)
+LCP_SECONDES = 300            # lecture des communes : 5 min au plus par passage, les plus anciennes d'abord
+
+
+def _lcp_sources():
+    return [s for s in json.loads((HERE / "sources.json").read_text()).get("agendas_lcp", []) if isinstance(s, dict)]
+
+
+def lcp_agendas():
+    """Agendas UiT des communes flamandes (sites Icordis), lus sans IA : voir agendas_lcp.py et sources.json."""
+    sources = _lcp_sources()
+    if not sources:
+        return []
+    try:
+        cache = json.loads((HERE / LCP_CACHE).read_text(encoding="utf-8"))
+        if not isinstance(cache, dict):
+            cache = {}
+    except Exception:
+        cache = {}
+    noms = {agendas_lcp.normal(s["nl"]): s["city"] for s in sources if s.get("nl") and s.get("city")}
+    secondes = max(0, min(LCP_SECONDES, FIN_SOURCES - (time.time() - DEBUT_ROBOT)))
+    out, bilan = agendas_lcp.lire(sources, cache, fetch, TODAY, noms, secondes)
+    REPORT.append(bilan)
+    for e in out:
+        for k in ("title", "venue", "address", "summary"):
+            e[k] = _wp_sans_contact(e[k])
+    try:
+        (HERE / LCP_CACHE).write_text(json.dumps(cache, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n",
+                                      encoding="utf-8")
+    except (OSError, UnicodeError):
+        pass
+    return [e for e in out if e["title"] and e["venue"]]
+
+
 def event_from_ai(r, source_name, poster_url=None, default_city="", default_venue=None, hint="culture"):
     """Transforme la réponse de l'IA pour un événement en entrée du fichier events.json (ou None)."""
     title, start = (r.get("title") or "").strip(), r.get("start")
@@ -4880,6 +4915,8 @@ def enrich_from_pages(events, limit=300, ai_limit=25):
         regular = set()
     for e in sorted(events, key=lambda x: _km([x["lat"], x["lon"]], CENTER)):
         if e.get("source") in regular:    # déjà complété sur sa page, sans IA ni visites en plus (read_regular)
+            continue
+        if str(e.get("id", "")).startswith("lcp-"):     # agenda communal : déjà lu sur sa page (et « Crawl-delay » respecté)
             continue
         links = []
         for l in (e.get("url"), e.get("page_url")):
@@ -5784,6 +5821,8 @@ def _affiche_en_grand(e, ph, generiques, refusees, morceaux):
     cands = list(memes)
     links = [l for l in dict.fromkeys((e.get("url"), e.get("page_url")))
              if l and _site_host(l) and not SKIP_PAGES.match(l) and not _is_home(l)]
+    if str(e.get("id", "")).startswith("lcp-"):     # l'image de partage de ces pages est le logo de la commune
+        links = []
     for link in links:
         og = (_pages_info.get(link) or {}).get("og")
         if not og:
@@ -6102,7 +6141,7 @@ def nettoyer_agendas(events, sites):
 
 def main():
     events = []
-    for name, fn in [("Spa-Francorchamps", spa), ("Manuel", manual), ("Pages web (IA)", pages), ("Agendas WordPress", wordpress_agendas), ("Dépôt", inbox), ("Propositions de l'app", submissions), ("Facebook (service tiers)", facebook), ("Ticketmaster", ticketmaster)]:
+    for name, fn in [("Spa-Francorchamps", spa), ("Manuel", manual), ("Pages web (IA)", pages), ("Agendas WordPress", wordpress_agendas), ("Agendas communaux flamands", lcp_agendas), ("Dépôt", inbox), ("Propositions de l'app", submissions), ("Facebook (service tiers)", facebook), ("Ticketmaster", ticketmaster)]:
         t = time.time()
         try:
             got = fn()
@@ -6127,6 +6166,10 @@ def main():
         sites_agendas = {s["name"]: s["url"] for s in json.loads((HERE / "sources.json").read_text())["agendas_wordpress"]}
     except Exception as ex:
         print(f"Liste des agendas WordPress : ÉCHEC ({ex})", file=sys.stderr)
+    try:            # mêmes protections : un agenda communal passe après une fiche officielle et est renettoyé à la fin
+        sites_agendas.update({s["name"]: s["url"] for s in _lcp_sources()})
+    except Exception as ex:
+        print(f"Liste des agendas communaux : ÉCHEC ({ex})", file=sys.stderr)
     uniq = sans_doublons(events, noms_ia, set(sites_agendas))
     note_duree("Doublons", t)
     try:
