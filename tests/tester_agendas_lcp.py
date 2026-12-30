@@ -75,6 +75,9 @@ verifier("page d'erreur : rien", L.lire_fiche("<h1 class=page-heading><span>Pagi
 verifier("cours et stages écartés d'après l'adresse", L.candidats([BASE + "/activiteiten/detail/1/yoga-voor-senioren", BASE + "/activiteiten/detail/2/nieuwjaarskamp-5-11-jaar",
                                                                   BASE + "/activiteiten/detail/3/zwemles", BASE + "/activiteiten/detail/4/rommelmarkt"]) == [BASE + "/activiteiten/detail/4/rommelmarkt"])
 verifier("type « Lessenreeks » écarté", L.categorie({"titre": "Salsa", "types": ["Lessenreeks"]}) is None)
+verifier("clubs, deuil, voyages de membres : pas des sorties", all(L.categorie({"titre": t, "types": []}) is None for t in
+         ("OKRA Wandelen", "Inloopmoment voor ouders van een overleden kind", "Wandelen 50+", "Uitstap: Expo in Genk", "Reeks: Spelavond")))
+verifier("mais un marché et une marche d'un jour restent", L.categorie({"titre": "Kerstmarkt", "types": []}) == "fair" and L.categorie({"titre": "20e Winterwandeltocht", "types": []}) == "sport")
 verifier("complet : marqué annulé", L.lire_fiche(nouvelle("Quiz (volzet)", SOIR), BASE)["annule"])
 verifier("rendez-vous répété : pas publié", L.prochaine_date({"nb_dates": 7, "dates": f["dates"]}, JOUR) is None)
 verifier("trop loin : pas publié", L.prochaine_date({"dates": [["2027-06-01T10:00", "2027-06-01T12:00", True, True]]}, JOUR) is None)

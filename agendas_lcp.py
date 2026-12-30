@@ -59,7 +59,9 @@ EXCLUS = re.compile(
     r"koffie\w*|praat\w*|babbel\w*|repair|voorlees\w*|bibliotheek|bib|kaarting|kaarten|rummikub|bingo\s?senior|senioren\w*|"
     r"handwerk|brei\w*|haak\w*|mantelzorg\w*|lotgenoten\w*|hulp\w*|mediteren|meditatie|mindful\w*|lezing|nascholing|studiedag|"
     r"vacature|sluiting|gesloten|containerpark|recyclage\w*|inzameling\w*|ophaling|wekelijkse|abonnement\w*|"
-    r"geannuleerd|afgelast|uitgesteld|uitverkocht|volzet|volboekt)\b", re.I)
+    r"okra|neos|s-?plus|plussers|55-?p\w*|ldc|inloop\w*|overleden|rouw\w*|gezondheid\w*|bewegen|sportelclub|wandelclub|koken|"
+    r"samenzijn|verkoop|uitstap|reeks|spel(len)?(namiddag|avond)\w*|kaart- en spel\w*|\w*schaak\w*|\w*schaken|sneukel\w*|"
+    r"geannuleerd|afgelast|uitgesteld|uitverkocht|volzet|volboekt)\b|(?<!\d)\d{2} ?\+(?!\d)", re.I)
 # Titres qui sont sûrement une sortie
 BONS = re.compile(
     r"concert|optreden|live|festival|fuif|party|\bbal\b|\bdj\b|quiz|comedy|theater|toneel|musical|revue|show|cabaret|circus|"
@@ -68,7 +70,7 @@ BONS = re.compile(
 
 # Types UiT (liens « ?offer= » de la page) → catégorie Vivyo. None = pas une sortie.
 TYPES = (
-    (r"cursus|lessenreeks|kamp of vakantie|lezing of congres|doorlopend|route|monument", None),
+    (r"cursus|lessenreeks|kamp of vakantie|speelplein|lezing of congres|doorlopend|route|monument", None),
     (r"concert", "concert"), (r"festival", "festival"), (r"party of fuif", "party"),
     (r"theatervoorstelling|dans|voorstelling|comedy|circus", "theatre"), (r"film", "cinema"),
     (r"tentoonstelling", "expo"), (r"rommelmarkt|brocante", "flea"), (r"markt|braderie|beurs|kermis|feestelijkheid", "fair"),
@@ -309,9 +311,9 @@ def lire_fiche(page, lien):
 def categorie(f):
     """Catégorie Vivyo d'une fiche, ou None quand ce n'est pas une sortie."""
     titre = f.get("titre", "")
-    if EXCLUS.search(titre):
-        return None
     types = " | ".join(f.get("types") or []).lower()
+    if EXCLUS.search(titre) or re.search(r"cursus|lessenreeks|kamp of vakantie|speelplein", types):
+        return None
     if "route" in types and f.get("nb_dates", 1) == 1 and BONS.search(titre) and not re.search(r"cursus|lessenreeks|kamp|lezing", types):
         return "sport"                                   # « Nieuwjaarstocht » : un départ, un jour
     for motif, cat in TYPES:
@@ -492,7 +494,8 @@ def evenements(s, memo, geo, aujourd_hui, noms_fr):
                 "id": f"lcp-{base}-{debut.date()}-{empreinte}", "title": titre, "category": cat, "venue": lieu, "city": ville,
                 "lat": float(pos[0]), "lon": float(pos[1]),
                 "start": debut.isoformat(timespec="seconds"), "end": fin.isoformat(timespec="seconds"),
-                "image": f.get("image") if f.get("image") and _IMAGE.fullmatch(f["image"]) else None,
+                # « fit=max » : réduite si elle est très grande, jamais agrandie
+                "image": f["image"] + "?width=1400&height=1800&fit=max" if f.get("image") and _IMAGE.fullmatch(f["image"]) else None,
                 "page_url": lien, "url": lien, "summary": _texte(f.get("resume"), 400)[:300].rstrip(),
                 "price_from": None if f.get("gratuit") else f.get("prix"), "free": True if f.get("gratuit") else None,
                 "audience": [], "tags": [_texte(t, 40) for t in (f.get("types") or [])[:4] if t != "Type onbepaald"],
