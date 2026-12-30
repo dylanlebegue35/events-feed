@@ -1190,7 +1190,9 @@ def sans_doublons(events, noms_ia, noms_agendas=frozenset()):
     qu'au même endroit.
     Revue du 29/12 : à titre égal, un agenda WordPress (noms_agendas, site tiers) ou Facebook ne passe jamais devant
     une fiche officielle (un faux à 00 h 00 n'efface rien), et un agenda ne donne rien à une fiche plus sûre."""
-    rang = lambda e: 1 if e.get("source") in noms_agendas or str(e.get("source") or "").startswith("Facebook") else 0
+    # 30/12 : l'agenda d'une commune (imio-) passe après tout le reste, il ne remplace jamais une fiche déjà là
+    rang = lambda e: 2 if str(e.get("id") or "").startswith("imio-") else \
+        1 if e.get("source") in noms_agendas or str(e.get("source") or "").startswith("Facebook") else 0
     est_ia = lambda e: e.get("source") in noms_ia
     cle = lambda e: (re.sub(r"\W+", "", e["title"].lower()), e["start"][:10])
     seen, uniq = {}, []
@@ -6353,6 +6355,11 @@ def apply_sponsors(events):
     print(f"Sponsorisés: {n} (sur {len(ids)} en cours dans sponsors.json)")
 
 
+def _imio_page(lien, site):
+    """La page d'une sortie sur le site d'une commune iMio finit par « ?u=<identifiant> » : ce n'est pas un renvoi ailleurs."""
+    return bool(re.fullmatch(re.escape(site.rstrip("/")) + r"(/[\w.-]+){1,4}\?u=[0-9a-f]{32}", str(lien)))
+
+
 def nettoyer_agendas(events, sites):
     """Revue du 29/12, pour les agendas WordPress (sites = nom → adresse du site). Passé en tout dernier, parce que la
     relecture des pages (enrich_from_pages) rajoute résumé, adresse et billets après le premier nettoyage :
@@ -6367,7 +6374,7 @@ def nettoyer_agendas(events, sites):
             if isinstance(e.get(k), str) and (propre := _wp_sans_contact(e[k])) != e[k]:
                 e[k] = propre
         for k in ("url", "page_url", "tickets"):
-            if e.get(k) and not (_wp_lien_du_site(e[k], site) and not _wp_renvoi(e[k])):
+            if e.get(k) and not (_wp_lien_du_site(e[k], site) and (not _wp_renvoi(e[k]) or _imio_page(e[k], site))):
                 if k == "tickets":
                     del e[k]
                 else:

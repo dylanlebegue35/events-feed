@@ -101,4 +101,14 @@ assert sum(1 for e in out if e["image"]) == 1, out                              
 expo = next(e for e in out if e["title"].startswith("Expo"))
 assert expo["image"] is None and expo["page_url"].startswith(SITE), expo        # rien d'un autre site
 
+# le nettoyage final garde la page de la sortie (« ?u= »), et l'agenda d'une commune ne remplace pas une fiche déjà là
+page = f"{SITE}/agenda/bal?u={1:032x}"
+e = {"source": S["name"], "page_url": page, "url": f"{SITE}/x?u=https://ailleurs.example.net", "title": "Bal", "venue": "Salle"}
+b.nettoyer_agendas([e], {S["name"]: SITE})
+assert e["page_url"] == page and e["url"] == SITE, e
+commun = {"title": "Cirque en duo", "start": "2027-01-23T09:00:00", "end": "2027-01-23T10:00:00", "lat": 50.5, "lon": 5.5, "city": "Exemple"}
+reste = b.sans_doublons([dict(commun, id="imio-a", source=S["name"]), dict(commun, id="fbx-1", source="Facebook (extension)", start="2027-01-23T13:00:00")],
+                        set(), {S["name"]})
+assert [x["id"] for x in reste] == ["fbx-1"], reste
+
 print("agendas iMio : tout est bon")
