@@ -114,8 +114,8 @@ def normal(s):
 def liens_de_la_liste(page, base):
     """Adresses des fiches d'une page de liste, dans l'ordre, sur le site lui-même seulement."""
     hote = (urlsplit(base).hostname or "").removeprefix("www.")
-    out = []
-    for lien in _DETAIL.findall(page or ""):
+    out, vus = [], set()
+    for lien in _DETAIL.findall(page or "")[:2000]:      # liste géante d'un site piraté : bornée
         lien = html.unescape(lien)
         if lien.startswith("/"):
             lien = base.rstrip("/") + lien
@@ -124,7 +124,8 @@ def liens_de_la_liste(page, base):
             continue
         if not lien.isprintable() or len(lien) > 300 or re.search(r"""["'<>\\\s]""", lien):
             continue
-        if lien not in out:
+        if lien not in vus:
+            vus.add(lien)
             out.append(lien)
     return out
 
@@ -257,7 +258,8 @@ def _paddle(page):
 
 def lire_fiche(page, lien):
     """Ce que dit une page de détail, nettoyé et borné, ou None si ce n'est pas une fiche lisible."""
-    page = (page or "")[:600_000]
+    # revue du 30/12 : des milliers d'espaces après un « <h2> » bloquaient le robot entier (temps quadratique)
+    page = re.sub(r"\s+", " ", (page or "")[:600_000])
     if page and "/agenda/e/" in lien:
         return _paddle(page)
     if not page or not any(m in page for m in ("events-detail", "event-detail", "events-list-dates", 'id="eventdates"')):

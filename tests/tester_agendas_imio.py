@@ -118,7 +118,7 @@ reste = b.sans_doublons([dict(commun, id="imio-a", source=S["name"]), dict(commu
 assert [x["id"] for x in reste] == ["fbx-1"], reste
 
 # revue du 30/12/2026 : même titre à la même heure dans deux communes éloignées, les deux restent ; adresses en nombre borné
-A, B2 = dict(P, name="Commune A", city="Huy"), dict(P, name="Commune B", city="Arlon", url="https://www.autre.be")
+A, B2 = dict(P, name="Commune A", city="Huy"), dict(P, name="Commune B", city="Arlon", url="https://www.autre.be", lat=49.68, lon=5.81)
 f1 = lambda u: json.dumps({"items": [vieux(11, "Concert de Nouvel An", coordinates="POINT (5.24 50.52)") if u.startswith(SITE)
                                      else vieux(12, "Concert de Nouvel An", coordinates="POINT (5.81 49.68)")]})
 assert len(b.agendas_imio([A, B2], lire=f1, situer=lambda *a: None, aujourd_hui=JOUR)) == 2

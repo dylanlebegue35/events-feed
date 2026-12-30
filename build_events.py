@@ -1198,7 +1198,8 @@ def sans_doublons(events, noms_ia, noms_agendas=frozenset()):
     cle = lambda e: (re.sub(r"\W+", "", e["title"].lower()), e["start"][:10])
     seen, uniq = {}, []
     for e in sorted((e for e in events if not est_ia(e)), key=lambda x: (rang(x), x["start"])):
-        garde = next((o for o in seen.get(cle(e), []) if meme_endroit(e, o)), None)
+        garde = next((o for o in seen.get(cle(e), []) if meme_endroit(e, o)
+                      and (not (rang(e) == rang(o) == 2) or e.get("source") == o.get("source") or e["start"] == o["start"])), None)
         if garde is None:
             seen.setdefault(cle(e), []).append(e)
             uniq.append(e)
@@ -4219,8 +4220,8 @@ _WP_PORTABLE = re.compile(r"(?<![\d+])(?:\+32\s?|0032\s?|0)4\d{2}(?:[\s./-]?\d){
 
 
 # Revue du 29/12 : un site piraté glissait une adresse à taper ou un numéro surtaxé dans le titre ou le résumé.
-_WP_ADRESSE = re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+(?:\.[\w-]+)*\.(?:be|com|net|org|fr|eu|io|ly|me|xyz|top)/\S*", re.I)
-_WP_SURTAXE = re.compile(r"(?<!\d)(?:(?:\+|00)32[\s./()-]*(?:0\)?[\s./-]*)?|\(?0\)?[\s./]?)(?:90\d|70)(?:[\s./-]*\d){5,6}(?!\d)")
+_WP_ADRESSE = re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+(?:\.[\w-]+)*\.(?:(?:be|com|net|org|fr|eu|io|ly|me|xyz|top)/\S*|(?:shop|xyz|top|online|site|store|click|link|live|info)(?![\w.-])\S*)|\b\w+(?:-\w+)+\.(?:be|com|net|fr|eu)(?![\w-])", re.I)
+_WP_SURTAXE = re.compile(r"(?<!\d)(?:(?:\+|00)32[\s./()-]*(?:0\)?[\s./-]*)?|\(?0\)?[\s./]?)(?:90\d|70)(?:[\s./·•‧-]*\d){5,6}(?!\d)")
 
 
 def _wp_sans_contact(v):
@@ -4405,6 +4406,8 @@ IMIO_MAX_PAR_SOURCE = 40
 IMIO_HORIZON_JOURS = 120
 IMIO_PAGES = 4                       # 80 fiches au plus par commune (les plus proches d'abord)
 IMIO_DETAILS_PAR_PASSAGE = 300       # nouvelles fiches détaillées par passage (le reste au passage suivant)
+IMIO_RELIRE_JOURS = 7                # une fiche déjà lue est relue ensuite (correction d'un lien piégé ou d'une erreur)
+IMIO_KM_MAX = 40                     # au-delà, ce n'est plus une sortie de la commune (ou un site piraté)
 IMIO_ADRESSES = 10                   # nouvelles adresses cherchées par passage (OpenStreetMap)
 IMIO_SECONDES = 150                  # temps total : au-delà, les communes restantes gardent leur lecture précédente
 IMIO_PAS_UNE_SORTIE = re.compile(
@@ -4576,41 +4579,64 @@ def agendas_imio(sources=None, lire=None, situer=None, secondes=None, aujourd_hu
                 cle = titre.casefold()
                 # la même fiche dans deux communes ; deux fois dans la même commune ; rendez-vous répété. Le même titre à la même
                 # heure dans deux communes est comparé plus bas, une fois l'endroit connu (deux « Concert de Nouvel An »)
-                if (uid, sd) in vus or (cle, sd, s["name"]) in vus or titres.get(cle, 0) >= 3:
+                if (s["name"], uid, sd) in vus or (cle, sd, s["name"]) in vus or titres.get(cle, 0) >= 3:
                     continue
-                vus.update({(uid, sd), (cle, sd, s["name"])})
+                vus.update({(s["name"], uid, sd), (cle, sd, s["name"])})
                 titres[cle] = titres.get(cle, 0) + 1
                 choisis.append((s, it, uid, titre, sd, ed, cat))
                 b["gardes"] += 1
             except Exception:
                 b["mal_formes"] += 1
 
-    a_lire, deja = [], set()
+    # la mémoire est rangée par commune ET identifiant : l'identifiant est public, un site piraté pouvait reprendre celui
+    # d'une autre commune pour lui donner son adresse, son résumé et son lien (revue du 30/12)
+    cle_fiche = lambda s, uid: f"{s['url'].rstrip('/')}|{uid}"
+    perimee = (aujourd_hui - timedelta(days=IMIO_RELIRE_JOURS)).isoformat()
+    a_lire, a_relire, deja = [], [], set()
     for s, it, uid, titre, sd, ed, cat in sorted(choisis, key=lambda c: c[4]):
-        if "fiche" not in it and uid not in fiches_lues and uid not in deja:
-            deja.add(uid)
-            a_lire.append((s, uid))
+        k = cle_fiche(s, uid)
+        if "fiche" not in it and k not in deja:
+            deja.add(k)
+            if k not in fiches_lues:
+                a_lire.append((s, uid))
+            elif str(fiches_lues[k].get("lu") or "") < perimee:
+                a_relire.append((s, uid))
+    a_lire += a_relire                       # les fiches jamais lues d'abord
 
-    def detail(cu):
-        s, uid = cu
+    def detail(s, uid):
         if time.time() - t0 > secondes or (vrai and temps_ecoule(FIN_SOURCES)):
-            return uid, None
+            return None
         try:
             it = json.loads(lire(f"{resultats(s)}?UID={uid}&fullobjects=1"))["items"][0]
             if it.get("UID") != uid:
-                return uid, None
-            return uid, _imio_fiche(it, s["url"])
+                return None
+            f = _imio_fiche(it, s["url"])
+            f["lu"] = aujourd_hui.isoformat()
+            return f
         except Exception:
-            return uid, None
+            return None
 
+    def details_du_site(lot):                # un site à la fois par fil, avec une pause entre deux fiches
+        lues = []
+        for n, (s, uid) in enumerate(lot):
+            if n and vrai and time.time() - t0 <= secondes:
+                time.sleep(1)
+            f = detail(s, uid)
+            if f:
+                lues.append((cle_fiche(s, uid), f))
+        return lues
+
+    par_site = {}
+    for s, uid in a_lire[:IMIO_DETAILS_PAR_PASSAGE]:
+        par_site.setdefault(s["url"], []).append((s, uid))
     with ThreadPoolExecutor(4) as ex:
-        nouvelles = [(u, f) for u, f in ex.map(detail, a_lire[:IMIO_DETAILS_PAR_PASSAGE]) if f]
-    fiches_lues.update(nouvelles)
+        for lues in ex.map(details_du_site, par_site.values()):
+            fiches_lues.update(lues)
 
     out, situes, neuves = [], 0, set()
     for s, it, uid, titre, sd, ed, cat in choisis:
         try:
-            f = it.get("fiche") or fiches_lues.get(uid) or {}
+            f = it.get("fiche") or fiches_lues.get(cle_fiche(s, uid)) or {}
             f["vu"] = aujourd_hui.isoformat()
             rue = " ".join(x for x in (f.get("street"), f.get("number")) if x)
             ville = s["city"]
@@ -4627,6 +4653,8 @@ def agendas_imio(sources=None, lire=None, situer=None, secondes=None, aujourd_hu
             if not _wp_en_belgique(pos):
                 continue
             pos = [float(pos[0]), float(pos[1])]
+            if s.get("lat") and _km(pos, [s["lat"], s["lon"]]) > IMIO_KM_MAX:
+                continue
             # loin de la commune (sortie annoncée ailleurs) : la localité de la fiche, pas la commune
             if f.get("city") and s.get("lat") and _km(pos, [s["lat"], s["lon"]]) > 9:
                 ville = f["city"].title() if f["city"].isupper() else f["city"]
@@ -4660,9 +4688,11 @@ def agendas_imio(sources=None, lire=None, situer=None, secondes=None, aujourd_hu
                 e["tickets"] = f["ticket_url"]
             if sure:
                 e["end_known"], e["time_known"] = True, True
-            if any(o["id"] == e["id"] or o["start"] == e["start"] and o["title"].casefold() == titre.casefold()
+            if any(o["start"] == e["start"] and o["title"].casefold() == titre.casefold()
                    and _km([o["lat"], o["lon"]], pos) < 2 for o in out):
                 continue
+            if any(o["id"] == e["id"] for o in out):
+                e["id"] += "-" + hashlib.sha1(s["url"].encode("utf-8")).hexdigest()[:6]
             out.append(e)
         except Exception:
             bilan[s["name"]]["mal_formes"] += 1
@@ -4715,6 +4745,7 @@ def lcp_agendas():
     for e in out:
         for k in ("title", "venue", "address", "summary"):
             e[k] = _wp_sans_contact(e[k])
+        e["tags"] = [t for t in (_wp_sans_contact(x) for x in e.get("tags") or []) if t]
     try:
         (HERE / LCP_CACHE).write_text(json.dumps(cache, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n",
                                       encoding="utf-8")
@@ -5214,7 +5245,7 @@ def enrich_from_pages(events, limit=300, ai_limit=25):
     for e in sorted(events, key=lambda x: _km([x["lat"], x["lon"]], CENTER)):
         if e.get("source") in regular:    # déjà complété sur sa page, sans IA ni visites en plus (read_regular)
             continue
-        if str(e.get("id", "")).startswith("lcp-"):     # agenda communal : déjà lu sur sa page (et « Crawl-delay » respecté)
+        if str(e.get("id", "")).startswith(("lcp-", "imio-")):     # agenda communal : déjà lu (et délai demandé par le site respecté)
             continue
         links = []
         for l in (e.get("url"), e.get("page_url")):
@@ -5300,13 +5331,22 @@ def _same_event(a, b):
     return len(ta & tb) / len(ta | tb) >= 0.7 and km < 0.5
 
 
+def _commune_compatible(a, b):
+    """Revue du 30/12 : l'agenda d'une commune (imio-, lcp-) ne se fond dans la fiche d'une autre source que si le titre est le
+    même (un titre fourre-tout d'un site piraté effaçait trois fiches voisines) ; entre deux communes, même heure aussi."""
+    commune = [str(x.get("id") or "").startswith(("imio-", "lcp-")) for x in (a, b)]
+    if not any(commune) or a.get("source") == b.get("source"):
+        return True
+    return _plain_tokens(a["title"]) == _plain_tokens(b["title"]) and (not all(commune) or a["start"] == b["start"])
+
+
 def merge_duplicates(events, rang=lambda e: 0, agendas=frozenset()):
     """Même jour, même endroit, titre presque identique : une seule fiche, la plus sûre (rang le plus bas), à rang égal
     la plus complète, enrichie de l'autre."""
     out, by_day, merged = [], {}, 0
     for e in events:
         day = by_day.setdefault(e["start"][:10], [])
-        twin = next((o for o in day if _same_event(o, e)), None)
+        twin = next((o for o in day if _same_event(o, e) and _commune_compatible(o, e)), None)
         if twin is None:
             day.append(e)
             out.append(e)
@@ -6119,7 +6159,7 @@ def _affiche_en_grand(e, ph, generiques, refusees, morceaux):
     cands = list(memes)
     links = [l for l in dict.fromkeys((e.get("url"), e.get("page_url")))
              if l and _site_host(l) and not SKIP_PAGES.match(l) and not _is_home(l)]
-    if str(e.get("id", "")).startswith("lcp-"):     # l'image de partage de ces pages est le logo de la commune
+    if str(e.get("id", "")).startswith(("lcp-", "imio-")):     # agendas communaux : pas de page rouverte (logo, délai demandé)
         links = []
     for link in links:
         og = (_pages_info.get(link) or {}).get("og")
