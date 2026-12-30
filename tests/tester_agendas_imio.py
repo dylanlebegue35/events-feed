@@ -117,4 +117,17 @@ reste = b.sans_doublons([dict(commun, id="imio-a", source=S["name"]), dict(commu
                         set(), {S["name"]})
 assert [x["id"] for x in reste] == ["fbx-1"], reste
 
+# revue du 30/12/2026 : même titre à la même heure dans deux communes éloignées, les deux restent ; adresses en nombre borné
+A, B2 = dict(P, name="Commune A", city="Huy"), dict(P, name="Commune B", city="Arlon", url="https://www.autre.be")
+f1 = lambda u: json.dumps({"items": [vieux(11, "Concert de Nouvel An", coordinates="POINT (5.24 50.52)") if u.startswith(SITE)
+                                     else vieux(12, "Concert de Nouvel An", coordinates="POINT (5.81 49.68)")]})
+assert len(b.agendas_imio([A, B2], lire=f1, situer=lambda *a: None, aujourd_hui=JOUR)) == 2
+f2 = lambda u: json.dumps({"items": [vieux(11 if u.startswith(SITE) else 12, "Concert de Nouvel An", coordinates="POINT (5.24 50.52)")]})
+assert len(b.agendas_imio([A, B2], lire=f2, situer=lambda *a: None, aujourd_hui=JOUR)) == 1
+cherchees = []
+loin = [vieux(20 + n, f"Soirée {chr(97 + n)}", coordinates="", location={"title": "Salle", "street": f"Rue inventée {chr(97 + n)}", "number": "3", "zip_code": "4000", "city": "Exemple"}) for n in range(20)]
+b.agendas_imio([P], lire=lambda u: json.dumps({"items": loin}), situer=lambda *a: cherchees.append(a), aujourd_hui=JOUR)
+assert len(cherchees) == b.IMIO_ADRESSES, len(cherchees)
+assert b._imio_categorie("Marche guidée aux flambeaux", None) == "outdoor" and b._imio_categorie("Marché de Noël", None) == "fair"
+
 print("agendas iMio : tout est bon")

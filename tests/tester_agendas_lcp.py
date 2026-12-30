@@ -148,5 +148,22 @@ sources = json.loads((Path(__file__).resolve().parent.parent / "sources.json").r
 verifier("sources.json : https, noms uniques, chemins connus", len({s["name"] for s in sources}) == len(sources)
          and all(s["url"].startswith("https://") and s["path"] in L.CHEMINS and s["city"] and s["nl"] for s in sources))
 
+# revue du 30/12/2026
+import time
+for nom, piege in (("h1", "<h1>"), ("h1 ouvert", "<h1 "), ("class", '<div class="long">'), ("li", "<li "), ("h2", "<h2><span>")):
+    t0 = time.time()
+    L.lire_fiche("events-detail " + piege * (3_000_000 // len(piege)), "https://www.x.be/activiteiten/detail/1/x")
+    verifier(f"page piégée ({nom}) lue en moins de 15 s : {time.time() - t0:.1f} s", time.time() - t0 < 15)
+verifier("réceptions et maisons de repos écartées", not any(L.categorie({"titre": t, "lieu": l, "types": ["Eetfestijn"]}) for t, l in (
+    ("Nieuwjaarsreceptie", "Zaal"), ("Nieuwjaarsdrink voor alle inwoners", "Markt"), ("Receptie N-VA", "Zaal"), ("Quiz", "LDC De Vlinder"))))
+verifier("un concert de Nouvel An reste", L.categorie({"titre": "Nieuwjaarsconcert", "lieu": "Zaal", "types": ["Concert"]}) == "concert")
+f0 = {"titre": "Quiz Night", "lieu": "Zaal", "rue": "R 1", "cp": "9000", "ville": "Gent", "types": ["Quiz"], "nb_dates": 1, "pos": [51.0, 3.7, "Gent"],
+      "dates": [[f"{JOUR}T00:00", f"{JOUR}T23:59", True, True]]}
+e0 = L.evenements(S[0], {"lu": str(JOUR), "liens": ["a"], "fiches": {"a": {"f": f0}}}, {}, JOUR, {})
+verifier("0 h → 23 h 59 : heure inconnue", len(e0) == 1 and e0[0]["start"][11:16] == "10:00" and "time_known" not in e0[0])
+base_ev = {"title": "Amelie Lens", "end": "2027-01-23T23:00:00", "lat": 51.0, "lon": 3.7, "city": "Gand"}
+r0 = B.sans_doublons([dict(base_ev, id="lcp-x", source="Commune", start="2027-01-23T10:00:00"), dict(base_ev, id="wp-1", source="Salle", start="2027-01-23T20:00:00")], set(), {"Salle"})
+verifier("une commune flamande ne remplace pas la fiche d'une salle", [e["id"] for e in r0] == ["wp-1"])
+
 print(f"\n{len(echecs)} échec(s)")
 sys.exit(1 if echecs else 0)

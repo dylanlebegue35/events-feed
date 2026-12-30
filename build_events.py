@@ -1191,8 +1191,8 @@ def sans_doublons(events, noms_ia, noms_agendas=frozenset()):
     qu'au même endroit.
     Revue du 29/12 : à titre égal, un agenda WordPress (noms_agendas, site tiers) ou Facebook ne passe jamais devant
     une fiche officielle (un faux à 00 h 00 n'efface rien), et un agenda ne donne rien à une fiche plus sûre."""
-    # 30/12 : l'agenda d'une commune (imio-) passe après tout le reste, il ne remplace jamais une fiche déjà là
-    rang = lambda e: 2 if str(e.get("id") or "").startswith("imio-") else \
+    # 30/12 : l'agenda d'une commune (imio-, lcp-) passe après tout le reste, il ne remplace jamais une fiche déjà là
+    rang = lambda e: 2 if str(e.get("id") or "").startswith(("imio-", "lcp-")) else \
         1 if e.get("source") in noms_agendas or str(e.get("source") or "").startswith("Facebook") else 0
     est_ia = lambda e: e.get("source") in noms_ia
     cle = lambda e: (re.sub(r"\W+", "", e["title"].lower()), e["start"][:10])
@@ -4405,6 +4405,7 @@ IMIO_MAX_PAR_SOURCE = 40
 IMIO_HORIZON_JOURS = 120
 IMIO_PAGES = 4                       # 80 fiches au plus par commune (les plus proches d'abord)
 IMIO_DETAILS_PAR_PASSAGE = 300       # nouvelles fiches détaillées par passage (le reste au passage suivant)
+IMIO_ADRESSES = 10                   # nouvelles adresses cherchées par passage (OpenStreetMap)
 IMIO_SECONDES = 150                  # temps total : au-delà, les communes restantes gardent leur lecture précédente
 IMIO_PAS_UNE_SORTIE = re.compile(
     r"l.administration|assembl[ée]es? (villageoises?|g[ée]n[ée]rales?)|collecte|don de sang|blutspende|croix.rouge|conseil (communal|de l.action|consultatif|d.administration|des a[iî]n)|gemeinderat|"
@@ -4417,7 +4418,8 @@ IMIO_PAS_UNE_SORTIE = re.compile(
     r"rencontre citoyenne|participati[fv]|gottesdienst|\blotto\b|groupe (de )?(soutien|parole)|\bcolis\b|distribution d|informatique|cyber ?caf|"
     r"zumba|\byoga\b|\bpilates\b|atelier one\b|programme des activit|vous accompagne", re.I)
 IMIO_PLUS_PLACE = re.compile(r"\bcomplets?\b(?! de)|sold ?out|ausverkauft|uitverkocht", re.I)
-IMIO_PAR_TITRE = [(r"march[ée] de no[ëe]l|\bfoire\b|kermesse|f[êe]te foraine", "fair"), (r"brocante|vide.?(grenier|dressing)|donnerie|bourse (aux|d)", "flea"),
+IMIO_PAR_TITRE = [(r"\bmarche (guid|adeps|nordique|gourmande|aux flambeaux)", "outdoor"),      # « marche », pas « marché »
+                  (r"march[ée] de no[ëe]l|\bfoire\b|kermesse|f[êe]te foraine", "fair"), (r"brocante|vide.?(grenier|dressing)|donnerie|bourse (aux|d)", "flea"),
                   (r"\bmarch[ée]\b.*(matin|terroir|producteur|local|gourmand)|march[ée] (du|de) |\bsouper\b|d[îi]ner|d[ée]gustation|brunch|ap[ée]ro", "food"),
                   (r"conte\b|contes\b|enfant|b[ée]b[ée]|famille|saint.nicolas|chasse aux (oeufs|œufs|tr[ée]sors)", "family")]
 IMIO_SANS_CATEGORIE = [(r"jogging|corrida|\btrail\b|cyclo|\bpadel\b|pickleball|futsal|tournoi|course|escalade|p[ée]tanque", "sport"),
@@ -4572,9 +4574,11 @@ def agendas_imio(sources=None, lire=None, situer=None, secondes=None, aujourd_hu
                         or (cat == "internships_courses" and (ed - sd).days >= 2):
                     continue
                 cle = titre.casefold()
-                if (uid, sd) in vus or (cle, sd, "") in vus or titres.get(cle, 0) >= 3:      # la même fiche dans deux communes ; rendez-vous répété
+                # la même fiche dans deux communes ; deux fois dans la même commune ; rendez-vous répété. Le même titre à la même
+                # heure dans deux communes est comparé plus bas, une fois l'endroit connu (deux « Concert de Nouvel An »)
+                if (uid, sd) in vus or (cle, sd, s["name"]) in vus or titres.get(cle, 0) >= 3:
                     continue
-                vus.update({(uid, sd), (cle, sd, "")})
+                vus.update({(uid, sd), (cle, sd, s["name"])})
                 titres[cle] = titres.get(cle, 0) + 1
                 choisis.append((s, it, uid, titre, sd, ed, cat))
                 b["gardes"] += 1
@@ -4612,9 +4616,13 @@ def agendas_imio(sources=None, lire=None, situer=None, secondes=None, aujourd_hu
             ville = s["city"]
             pos = [it.get("latitude"), it.get("longitude")]
             if not _wp_en_belgique(pos):
-                if not f.get("street") or situes >= 40:      # sans position ni rue, on n'invente pas l'endroit
+                if not f.get("street"):      # sans position ni rue, on n'invente pas l'endroit
                     continue
-                situes += 1
+                if f"{rue}|{f.get('city') or ville}".lower() not in _geo:       # adresse déjà connue : gratuite
+                    # 42 s par adresse si OpenStreetMap ne répond plus : peu à la fois, et plus rien une fois le temps passé
+                    if situes >= IMIO_ADRESSES or time.time() - t0 > secondes + 30 or (vrai and temps_ecoule(FIN_SOURCES)):
+                        continue
+                    situes += 1
                 pos = situer(rue, f.get("city") or ville)
             if not _wp_en_belgique(pos):
                 continue
@@ -4652,7 +4660,8 @@ def agendas_imio(sources=None, lire=None, situer=None, secondes=None, aujourd_hu
                 e["tickets"] = f["ticket_url"]
             if sure:
                 e["end_known"], e["time_known"] = True, True
-            if any(o["id"] == e["id"] for o in out):
+            if any(o["id"] == e["id"] or o["start"] == e["start"] and o["title"].casefold() == titre.casefold()
+                   and _km([o["lat"], o["lon"]], pos) < 2 for o in out):
                 continue
             out.append(e)
         except Exception:
@@ -4681,7 +4690,7 @@ def agendas_imio(sources=None, lire=None, situer=None, secondes=None, aujourd_hu
 
 
 LCP_CACHE = "lcp_cache.json"  # fiches déjà lues des agendas communaux flamands (gardée dans le dépôt)
-LCP_SECONDES = 300            # lecture des communes : 5 min au plus par passage, les plus anciennes d'abord
+LCP_SECONDES = 120            # lecture des communes : 2 min au plus par passage, les plus anciennes d'abord
 
 
 def _lcp_sources():

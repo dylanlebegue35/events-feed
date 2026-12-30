@@ -43,5 +43,12 @@ deux("même titre dans une autre ville gardé", tm, {**oa, "lat": 48.58, "lon": 
 deux("titres différents à la même heure gardés", tm, {**oa, "title": "Holiday on Ice"})
 deux("partie 1 et partie 2 gardées", {**tm, "title": "Marathon Seigneur 1"}, {**oa, "title": "Marathon Seigneur 2"})
 deux("deux fiches d'une même source gardées", oa, {**oa, "id": "oa-3"})
+# revue du 30/12/2026 : une fausse fiche ouverte à tous n'efface pas les fiches officielles
+off = [f(f"rdv-{n}", t, s, 48.70 + n / 1000, 6.18, r.RDV_SOURCE) for n, (t, s) in enumerate((("Lac des cygnes", "Opéra"), ("Roméo et Juliette", "Poirel"), ("Carmina Burana", "Zénith")))]
+faux = {**f("oa-9", "Lac cygnes Roméo Juliette Carmina Burana", "Zénith", 48.72, 6.18, "OpenAgenda", image="https://x.fr/faux.jpg"), "start": "2027-01-08T00:00:00"}
+vrai_rang = lambda x: {"Ticketmaster": 0, "DATAtourisme": 2, r.RDV_SOURCE: 4, "OpenAgenda": 5}[x["source"]]
+out = r.sans_doublons_sources(off + [faux], vrai_rang)
+verifier("fiche fourre-tout : les trois vraies séances restent", {"rdv-0", "rdv-1", "rdv-2"} <= {e["id"] for e in out})
+verifier("elle ne leur donne pas son image", not any(e["image"] == "https://x.fr/faux.jpg" for e in out if e["id"].startswith("rdv")))
 print(f"{ok} OK, {ko} échec(s)")
 sys.exit(1 if ko else 0)

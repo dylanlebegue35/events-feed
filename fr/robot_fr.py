@@ -2410,6 +2410,8 @@ def meme_spectacle(a, b):
         communs = ta & tb
         if not (ta == tb or (communs == min(ta, tb, key=len) and len(communs) >= 2) or len(communs) >= 0.7 * len(ta | tb)):
             return False
+        if "00:00" in (ha, hb) and ha != hb and ta != tb:
+            return False                      # heure inconnue : seulement si le titre est le même, jamais un titre fourre-tout
         d = km(float(a["lat"]), float(a["lon"]), float(b["lat"]), float(b["lon"]))
         if d < 0.3:
             return True
@@ -2424,15 +2426,18 @@ def meme_spectacle(a, b):
 def sans_doublons_sources(liste, rang):
     """Une seule fiche par spectacle vu par deux sources différentes : la plus sûre (rang le plus bas), à rang égal celle
     qui a une image ; elle reprend l'image de l'autre si elle n'en a pas. Deux fiches d'une même source restent."""
-    garde, par_jour = [], {}
+    garde, par_jour, absorbes = [], {}, {}
     for e in sorted(liste, key=lambda x: (rang(x), not (x.get("image") or x.get("_images")), x["start"], x["id"])):
         jour = par_jour.setdefault(e["start"][:10], [])
-        double = next((o for o in jour if o.get("source") != e.get("source") and meme_spectacle(o, e)), None)
+        double = next((o for o in jour if o.get("source") != e.get("source") and meme_spectacle(o, e)
+                       and all(meme_spectacle(x, e) for x in absorbes.get(o["id"], []))), None)
         if double is None:
             jour.append(e)
             garde.append(e)
         else:
-            for champ in ("image", "_images", "image_credit"):
+            absorbes.setdefault(double["id"], []).append(e)
+            pres = km(float(double["lat"]), float(double["lon"]), float(e["lat"]), float(e["lon"])) < 0.3
+            for champ in ("image", "_images", "image_credit") if pres or rang(e) < 5 else ():
                 if not (double.get("image") or double.get("_images")) and e.get(champ):
                     double.update({c: e.get(c) for c in ("image", "_images", "image_credit") if c in e})
     return sorted(garde, key=lambda x: (x["start"], x["id"]))
@@ -2470,9 +2475,9 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
     # d'une fiche d'une autre source, sinon gardée à son propre endroit)
     noms_ia = noms_agendas_ia()
     de_ia = lambda x: x.get("source") in noms_ia
-    rang = lambda x: 7 if de_ia(x) else next((k for k, src in enumerate(("Ticketmaster", "Que faire à Paris", "DATAtourisme",
-                                                                          "Pays de la Loire", "OpenAgenda", "Facebook"))
-                                              if str(x.get("source", "")).startswith(src)), 6)
+    rang = lambda x: 8 if de_ia(x) else next((k for k, src in enumerate(("Ticketmaster", "Que faire à Paris", "DATAtourisme",
+                                                                          "Pays de la Loire", RDV_SOURCE, "OpenAgenda", "Facebook"))
+                                              if str(x.get("source", "")).startswith(src)), 7)
     for e in evs:
         if e.get("image"):
             e["image"] = alleger(e["image"])

@@ -68,6 +68,7 @@ EXCLUS = re.compile(
     r"vacature|sluiting|gesloten|containerpark|recyclage\w*|inzameling\w*|ophaling|wekelijkse|abonnement\w*|"
     r"okra|neos|s-?plus|plussers|55-?p\w*|ldc|inloop\w*|overleden|rouw\w*|gezondheid\w*|bewegen|sportelclub|wandelclub|koken|"
     r"samenzijn|verkoop|uitstap|reeks|leden\w*|\w*kaarting|kaart(avond|namiddag)|ontmoeting\w*|samana|repetitie\w*|proefles\w*|bespreken|clubavond|eucharistie\w*|spel(len)?(namiddag|avond)\w*|kaart- en spel\w*|\w*schaak\w*|\w*schaken|sneukel\w*|"
+    r"wzc|woonzorg\w*|nieuwjaars-?(receptie|drink|borrel)\w*|receptie|n-va|cd&v|vlaams belang|open vld|"      # réceptions de la commune ou d'un parti
     r"geannuleerd|afgelast|uitgesteld|uitverkocht|volzet|volboekt)\b|(?<!\d)\d{2} ?\+(?!\d)", re.I)
 # Titres qui sont sûrement une sortie
 BONS = re.compile(
@@ -152,7 +153,7 @@ def candidats(liens):
 
 def _apres_titre(page, mots, taille=3000):
     """Le bloc qui suit un intertitre (« Waar », « Prijs »…), jusqu'à l'intertitre suivant."""
-    m = re.search(r"<h[23][^>]*>\s*(?:<span[^>]*>)?\s*(?:%s)\s*(?:</span>)?\s*</h[23]>" % mots, page)
+    m = re.search(r"<h[23][^<>]{0,500}>\s*(?:<span[^<>]{0,500}>)?\s*(?:%s)\s*(?:</span>)?\s*</h[23]>" % mots, page)
     if not m:
         return ""
     bloc = page[m.end():m.end() + taille]
@@ -161,12 +162,12 @@ def _apres_titre(page, mots, taille=3000):
 
 
 def _bloc_dates(page):
-    m = re.search(r"""id=["']?(?:events-list-dates|eventdates)["']?[^>]*>""", page)
+    m = re.search(r"""id=["']?(?:events-list-dates|eventdates)["']?[^<>]{0,500}>""", page)
     if m:
         bloc = page[m.end():m.end() + 20000]
     else:
         bloc = _apres_titre(page, "Wanneer", 20000)
-        u = re.search(r"<ul\b[^>]*>", bloc)
+        u = re.search(r"<ul\b[^<>]{0,500}>", bloc)
         bloc = bloc[u.end():] if u else ""
     fin = re.search(r"</ul>", bloc)
     return bloc[:fin.start()] if fin else bloc
@@ -190,7 +191,7 @@ def _instants(texte):
 def dates(page):
     """[(début, fin, heure connue, fin connue), …] d'après le bloc « Wanneer »."""
     out = []
-    lignes = re.findall(r"<li\b[^>]*>(.*?)(?=<li\b|$)", _bloc_dates(page), re.S)
+    lignes = re.findall(r"<li\b[^<>]{0,500}>(.*?)(?=<li\b|$)", _bloc_dates(page), re.S)
     for ligne in lignes[:60]:
         out += dates_d_une_ligne(_texte(ligne, 400))
     return sorted(out)
@@ -221,10 +222,10 @@ def dates_d_une_ligne(texte):
 def _paddle(page):
     """Fiche d'un site « Paddle » : la position exacte est dans la page (bloc de la carte)."""
     def bloc(nom):
-        m = re.search(r'class="content-item %s">(.*?)</div>' % nom, page, re.S)
+        m = re.search(r'class="content-item %s">(.{0,8000}?)</div>' % nom, page, re.S)
         return m.group(1) if m else ""
 
-    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S)
+    h1 = re.search(r"<h1[^<>]{0,500}>(.{0,3000}?)</h1>", page, re.S)
     titre = _texte(h1.group(1), 160) if h1 else ""
     quand = []
     for morceau in re.split(r"<br\s*/?>|\bOp\b", re.split(r"<ul\b", bloc("when"))[0])[:60]:   # les heures d'ouverture ne sont pas des dates
@@ -256,11 +257,12 @@ def _paddle(page):
 
 def lire_fiche(page, lien):
     """Ce que dit une page de détail, nettoyé et borné, ou None si ce n'est pas une fiche lisible."""
+    page = (page or "")[:600_000]
     if page and "/agenda/e/" in lien:
         return _paddle(page)
     if not page or not any(m in page for m in ("events-detail", "event-detail", "events-list-dates", 'id="eventdates"')):
         return None
-    h1 = next((m for m in re.finditer(r"<h1\b([^>]*)>(.*?)</h1>", page, re.S) if "logo" not in m.group(1) + m.group(2)[:60]), None)
+    h1 = next((m for m in re.finditer(r"<h1\b([^<>]{0,500})>(.{0,3000}?)</h1>", page, re.S) if "logo" not in m.group(1) + m.group(2)[:60]), None)
     titre = _texte(re.split(r"""<span[^>]*class=["']?icon-fly""", h1.group(2))[0], 160) if h1 else ""
     quand = dates(page)
     if not titre or not quand:
@@ -272,13 +274,13 @@ def lire_fiche(page, lien):
     lieu = _apres_titre(page, "Waar|Locatie")
 
     def classe(nom):
-        m = re.search(r"""class=["']?(?:location(?:-|__)%s|txt-%s|%s)["']?[^>]*>(.*?)</""" % (nom, nom, nom), lieu, re.S)
+        m = re.search(r"""class=["']?(?:location(?:-|__)%s|txt-%s|%s)["']?[^<>]{0,500}>(.*?)</""" % (nom, nom, nom), lieu, re.S)
         return _texte(m.group(1), 90) if m else ""
 
     nom = classe("name")
-    rue = _texte((re.search(r"""class=["']?(?:txt-)?street["']?[^>]*>(.*?)</span>""", lieu, re.S) or [None, ""])[1], 90)
-    ville = _texte((re.search(r"""class=["']?(?:txt-)?city["']?[^>]*>(.*?)</span>""", lieu, re.S) or [None, ""])[1], 60)
-    cp = (re.search(r"""class=["']?(?:txt-)?postal["']?[^>]*>(?:\s*<span>[^<]*</span>)?\s*(\d{4})""", lieu) or [None, ""])[1]
+    rue = _texte((re.search(r"""class=["']?(?:txt-)?street["']?[^<>]{0,500}>(.*?)</span>""", lieu, re.S) or [None, ""])[1], 90)
+    ville = _texte((re.search(r"""class=["']?(?:txt-)?city["']?[^<>]{0,500}>(.*?)</span>""", lieu, re.S) or [None, ""])[1], 60)
+    cp = (re.search(r"""class=["']?(?:txt-)?postal["']?[^<>]{0,500}>(?:\s*<span>[^<]*</span>)?\s*(\d{4})""", lieu) or [None, ""])[1]
     if not rue:                                          # ancienne mise en page : l'adresse est dans le lien vers la carte
         m = re.search(r"""maps\.google\.com/maps\?q=([^"'<>]{3,200})""", lieu)
         adresse = _texte(html.unescape(m.group(1)), 200) if m else ""
@@ -287,15 +289,15 @@ def lire_fiche(page, lien):
             rue, cp, ville = m.group(1).strip(" ,"), m.group(2), (m.group(4) or m.group(3)).strip()
 
     types = []
-    for m in re.finditer(r"""href=["']?/(?:activiteiten|events|kalender)\?(?:offer|c|category)=[^>]*>(.*?)</a>""", corps, re.S):
+    for m in re.finditer(r"""href=["']?/(?:activiteiten|events|kalender)\?(?:offer|c|category)=[^<>]{0,500}>(.{0,400}?)</a>""", corps, re.S):
         t = _texte(m.group(1), 60)
         if t and t not in types:
             types.append(t)
 
     prix_txt = _texte(_apres_titre(page, "Prijs", 1500), 300)
     desc = ""
-    for motif in (r"""id=["']?eventdetail["']?[^>]*>(.*?)</div>""", r"""class=["'](?:long|short)["'][^>]*>(.*?)</div>""",
-                  r"""class=(?:long|short)\b[^>]*>(.*?)</div>""", r"""class=["']short box["'][^>]*>(.*?)</div>""", r"""<h2[^>]*>\s*<span>Wat</span>\s*</h2>(.*?)(?=<h2\b)"""):
+    for motif in (r"""id=["']?eventdetail["']?[^<>]{0,500}>(.{0,8000}?)</div>""", r"""class=["'](?:long|short)["'][^<>]{0,500}>(.{0,8000}?)</div>""",
+                  r"""class=(?:long|short)\b[^<>]{0,500}>(.{0,8000}?)</div>""", r"""class=["']short box["'][^<>]{0,500}>(.{0,8000}?)</div>""", r"""<h2[^<>]{0,500}>\s*<span>Wat</span>\s*</h2>(.{0,8000}?)(?=<h2\b)"""):
         m = re.search(motif, corps, re.S)
         if m:
             desc = _texte(m.group(1), 600)
@@ -319,7 +321,8 @@ def categorie(f):
     """Catégorie Vivyo d'une fiche, ou None quand ce n'est pas une sortie."""
     titre = f.get("titre", "")
     types = " | ".join(f.get("types") or []).lower()
-    if EXCLUS.search(titre) or re.search(r"cursus|lessenreeks|kamp of vakantie|speelplein", types):
+    if EXCLUS.search(titre) or re.search(r"cursus|lessenreeks|kamp of vakantie|speelplein", types) \
+            or re.search(r"\b(ldc|wzc|woonzorg\w*|dienstencentrum)\b", f.get("lieu") or "", re.I):
         return None
     if "route" in types and f.get("nb_dates", 1) == 1 and BONS.search(titre) and not re.search(r"cursus|lessenreeks|kamp|lezing", types):
         return "sport"                                   # « Nieuwjaarstocht » : un départ, un jour
@@ -421,6 +424,7 @@ def lire_source(s, memo, geo, verrou, fetch, aujourd_hui, fini, dormir=time.slee
         liens, coupee = [], False
         for n in range(1, (PAGES_PADDLE if paddle else PAGES_LISTE) + 1):
             if fini():
+                coupee = True
                 break
             try:
                 nouveaux = [l for l in liens_de_la_liste(page(base + chemin + (f"?page={n - 1 if paddle else n}" if n > 1 else "")), base) if l not in liens]
@@ -502,6 +506,8 @@ def evenements(s, memo, geo, aujourd_hui, noms_fr):
             if not cat or not quand or not pos:
                 continue
             debut, fin, heure, fin_connue = quand
+            if (debut.hour, debut.minute, fin.hour, fin.minute) == (0, 0, 23, 59):      # « 0 h → 23 h 59 » : heure inconnue
+                debut, fin, heure, fin_connue = debut.replace(hour=10), fin.replace(hour=18, minute=0), False, False
             titre = _texte(f["titre"], 160)
             lieu = _texte(f.get("lieu"), 90) or _texte(f.get("rue"), 90)
             ville = noms_fr.get(normal(pos[2])) or noms_fr.get(normal(f.get("ville"))) or s["city"]
