@@ -101,6 +101,12 @@ assert sum(1 for e in out if e["image"]) == 1, out                              
 expo = next(e for e in out if e["title"].startswith("Expo"))
 assert expo["image"] is None and expo["page_url"].startswith(SITE), expo        # rien d'un autre site
 
+# lieu écrit d'un bloc : la rue et le numéro suffisent à situer ; sans eux, la sortie est laissée (on n'invente pas)
+ecrit = [vieux(5, "Soirée contes", location="Espace Culture - Rue de Romsée 18 à Fléron", coordinates=""),
+         vieux(6, "Soirée jeux", location="Bibliothèque communale", coordinates="")]
+out = b.agendas_imio([P], lire=lambda u: json.dumps({"items": ecrit}), situer=lambda *a: [50.5, 5.5], aujourd_hui=JOUR)
+assert [(e["venue"], e["address"]) for e in out] == [("Espace Culture", "Rue de Romsée 18, Fléron")], out
+
 # le nettoyage final garde la page de la sortie (« ?u= »), et l'agenda d'une commune ne remplace pas une fiche déjà là
 page = f"{SITE}/agenda/bal?u={1:032x}"
 e = {"source": S["name"], "page_url": page, "url": f"{SITE}/x?u=https://ailleurs.example.net", "title": "Bal", "venue": "Salle"}

@@ -4406,7 +4406,7 @@ IMIO_PAGES = 4                       # 80 fiches au plus par commune (les plus p
 IMIO_DETAILS_PAR_PASSAGE = 300       # nouvelles fiches détaillées par passage (le reste au passage suivant)
 IMIO_SECONDES = 150                  # temps total : au-delà, les communes restantes gardent leur lecture précédente
 IMIO_PAS_UNE_SORTIE = re.compile(
-    r"collecte|don de sang|blutspende|croix.rouge|conseil (communal|de l.action|consultatif|d.administration|des a[iî]n)|gemeinderat|"
+    r"l.administration|assembl[ée]es? (villageoises?|g[ée]n[ée]rales?)|collecte|don de sang|blutspende|croix.rouge|conseil (communal|de l.action|consultatif|d.administration|des a[iî]n)|gemeinderat|"
     r"permanences?\b|sprechstunde|blocus|enqu[êe]te|consultation|s[ée]ance d.information|r[ée]union|commission\b|ferm[ée]e?s?\b|fermeture|"
     r"inscriptions?\b|portes? ouvertes|jobs? [ée]tudiant|job ?day|aidants|alzheimer|parentalit|vaccination|d[ée]pistage|travaux|militaire|"
     r"v(œ|oe)ux|comm[ée]mora|fun[ée]raire|recyparc|poubelle|d[ée]chets|sapins|[ée]lections?\b|formation|\bstages?\b|\bplaines?\b|\bcours\b|"
@@ -4460,6 +4460,12 @@ def _imio_fiche(it, site):
     return out
 
 
+# lieu écrit d'un bloc (« Espace Culture - Rue de Romsée 18 à Fléron ») : repris seulement s'il y a une rue ET un numéro
+IMIO_LIEU_ECRIT = re.compile(r"(?:(?P<nom>[^0-9]{3,70}?)\s*[,–-]\s+)?(?P<rue>(?:Rue|Avenue|Chaussée|Place|Boulevard|Route|Allée|Square|Voie|"
+                             r"Chemin|Quai|Grand[- ](?:Route|Rue|Place)|Drève|Clos|Thier|Ruelle|Faubourg)\b[^,0-9]{0,60}?)\s+(?P<num>\d{1,4}[a-z]?)"
+                             r"(?:\s*[,–-]?\s*(?:(?P<cp>\d{4})\s+|à\s+)(?P<ville>[^,0-9]{2,40}))?", re.I)
+
+
 def _imio_recherche(it, site):
     """Une fiche des anciens sites iMio (Plone, « /@search ») mise à la forme des autres : position « POINT (lon lat) »,
     adresse du lieu, texte, affiche (seulement sur le site de la commune). Un rendez-vous répété dont la première date est
@@ -4469,6 +4475,10 @@ def _imio_recherche(it, site):
     point = re.fullmatch(r"POINT \((-?\d{1,3}\.\d+) (-?\d{1,3}\.\d+)\)", str(it.get("coordinates") or ""))
     lieu = it.get("location") if isinstance(it.get("location"), dict) else {}
     nom = lieu.get("title") if lieu else it.get("location")
+    ecrit = not lieu and IMIO_LIEU_ECRIT.fullmatch(_wp_texte(nom, 160))
+    if ecrit:
+        nom = ecrit["nom"] or f"{ecrit['rue']} {ecrit['num']}"
+        lieu = {"street": ecrit["rue"], "number": ecrit["num"], "zip_code": ecrit["cp"], "city": ecrit["ville"]}
     fiche = _imio_fiche({"street": lieu.get("street"), "number": lieu.get("number"), "zipcode": lieu.get("zip_code"), "city": lieu.get("city"),
                          "description": it.get("description"), "text": it.get("text")}, site)
     fiche["venue"] = _wp_sans_contact(_wp_texte(nom, 90))
