@@ -1295,7 +1295,7 @@ def facebook_fr(maintenant, horizon):
 # date écrite par le lieu. Le fichier est écrit à la main : il est quand même contrôlé fiche par fiche.
 RDV_FILE = FR / "rendez_vous.json"
 RDV_SOURCE = "Site officiel du lieu"
-RDV_MAX = 2000                 # fiches lues au plus (145 le 14/12, 1 316 le 15/12 ; au-delà, signalé dans le rapport)
+RDV_MAX = 5000                 # fiches lues au plus (145 le 14/12, 1 316 le 15/12 ; au-delà, signalé dans le rapport)
 RDV_ID = re.compile(r"rdv-[a-z0-9-]{3,100}")
 # fr/rendez_vous.json est écrit à partir de recherches faites par des IA : un lien n'est publié que s'il mène au site du lieu
 # (son nom dans le domaine), à une grande plateforme, ou à un organisateur relu à la main (revue adverse du 14/12, point 7 :
@@ -1323,6 +1323,21 @@ RDV_ORGANISATEURS |= {"provins.net", "aubenas-vals.com", "sisteron-alpesprovenca
 RDV_ORGANISATEURS |= {"nimes-tourisme.com", "tourismegard.com", "agglo-compiegne.fr", "compiegne-pierrefonds.fr", "visitpoitiers.fr", "grandpoitiers.fr", "tourisme-mulhouse.com", "saint-etienne.fr", "ville-thiers.fr"}
 # 22/12 : Ariège Pyrénées Tourisme (Ax-les-Thermes) et Alpes de Haute Provence Tourisme (Digne, Manosque)
 RDV_ORGANISATEURS |= {"ariegepyrenees.com", "tourisme-alpes-haute-provence.com"}
+# 30/12 (nuit) : sites officiels (villes, offices de tourisme, théâtres publics, clubs) des recherches ville par ville
+RDV_ORGANISATEURS |= {"angers-sco.fr", "arpajon91.fr", "bernaynormandie.fr", "cavalairesurmer.fr", "chateauvallon-liberte.fr",
+                      "cinema-combourg.fr", "condom.org", "conservatoire-nice.org", "controis-en-sologne.fr", "dourdan.fr",
+                      "entrelacs-savoie.fr", "guichenpontrean.fr", "hac.football", "halluin.fr", "isere.fr",
+                      "isula.corsica", "joigny-tourisme.com", "lac-annecy.com", "lehavre.fr", "lemalesherbois.fr",
+                      "lequai-angers.eu", "lesherbiers.fr", "lorientbretagnesudtourisme.fr", "mairie-larbresle.fr", "mairie-villemur-sur-tarn.fr",
+                      "musee-matisse-nice.org", "nice.fr", "nicecarnaval.com", "olc54.fr", "opera-nice.org",
+                      "orleansloiretbasket.fr", "paysdefayence.com", "paysdegex-montsjura.com", "pontcharra.fr", "quercycaussadais.fr",
+                      "questembert-communaute.fr", "rctoulon.com", "sainte-maxime.fr", "saintjeandemaurienne.fr", "scenenationaledorleans.fr",
+                      "scenesetcines.fr", "sortiracombourg.fr", "stade-de-reims.com", "strasbourg.eu", "tdb-cdn.com",
+                      "theatre-francis-gag.org", "theatre-francois-ponsard.fr", "theatredespenitents.fr", "thonescoeurdesvallees.com", "tnn.fr",
+                      "tns.fr", "toulon.fr", "vallet.fr", "valognes.fr", "ville-ab2s.fr",
+                      "ville-albert.fr", "ville-bormes.fr", "ville-castelsarrasin.fr", "ville-chantonnay.fr", "ville-embrun.fr",
+                      "ville-gravelines.fr", "ville-laigle.fr", "ville-liffre.bzh", "ville-nangis.fr", "ville-pont-audemer.fr",
+                      "ville-romilly-sur-seine.fr", "ville-roussillon-isere.fr", "ville-tergnier.fr", "ville-terrasson.fr"}
 
 
 def hote_propre(url):
