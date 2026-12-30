@@ -11,6 +11,10 @@ de fiches par commune est plafonné et la lecture est limitée dans le temps.
 robots.txt de ces sites : les adresses avec « ? » sont interdites, sauf « ?page=n » ; les dossiers d'images aussi.
 On ne lit donc que la liste (« ?page=n ») et les pages de détail, avec une seconde d'attente entre deux pages.
 
+Même lecteur pour les sites communaux « Paddle » (Digitaal Vlaanderen : « /nl/agenda/zoeken » puis
+« /nl/agenda/e/<titre>/<n° UiT> »), qui donnent en plus la position exacte du lieu ; leur robots.txt demande 10 s entre
+deux pages (« delai » dans sources.json).
+
 La mémoire (lcp_cache.json) garde les fiches lues : une page n'est relue que tous les quelques jours, et une commune
 en panne garde ses dates de la dernière lecture."""
 import concurrent.futures
@@ -29,6 +33,7 @@ HORIZON_JOURS = 45          # seulement les sorties qui commencent dans les 45 j
 DUREE_MAX_JOURS = 62        # « toute l'année » : pas une sortie
 DATES_MAX = 6               # au-delà : rendez-vous répété (cours, permanence), pas une sortie
 PAGES_LISTE = 8             # pages de liste lues par commune
+PAGES_PADDLE = 5            # sites « Paddle » (10 s entre deux pages)
 DETAILS_PAR_PASSAGE = 30    # pages de détail lues par commune et par passage
 RELIRE_LISTE_JOURS = 2
 RELIRE_FICHE_JOURS = 5
@@ -36,8 +41,9 @@ OUBLIER_JOURS = 7           # liste illisible depuis une semaine : plus rien de 
 ATTENTE = 1.0               # robots.txt : « Crawl-delay: 1 »
 OCTETS_MAX = 3_000_000
 
-CHEMINS = ("/activiteiten", "/events", "/kalender", "/activiteitenoverzicht")
-_DETAIL = re.compile(r"""href=["']?((?:https?://[^/"'\s>]+)?/(?:(?:activiteiten|events|kalender)/detail|activiteitendetail)/\d{1,9}/[^"'\s>?#]{0,200})""")
+CHEMINS = ("/activiteiten", "/events", "/kalender", "/activiteitenoverzicht", "/nl/agenda/zoeken", "/agenda/zoeken")
+_DETAIL = re.compile(r"""href=["']?((?:https?://[^/"'\s>]+)?/(?:(?:(?:activiteiten|events|kalender)/detail|activiteitendetail)/\d{1,9}/[^"'\s>?#]{0,200}|"""
+                     r"""(?:nl/)?agenda/e/[^"'\s>?#/]{1,200}/[0-9a-f-]{36}))""")
 MOIS = {m: i + 1 for i, m in enumerate("januari februari maart april mei juni juli augustus september oktober november december".split())}
 MOIS.update({"jan": 1, "feb": 2, "mrt": 3, "apr": 4, "jun": 6, "jul": 7, "aug": 8, "sep": 9, "sept": 9, "okt": 10, "nov": 11, "dec": 12})
 _DATE = re.compile(r"(?<!\d)(\d{1,2})\s+(" + "|".join(sorted(MOIS, key=len, reverse=True)) + r")\.?\s+(20\d\d)(?!\d)", re.I)
@@ -114,7 +120,10 @@ def liens_de_la_liste(page, base):
 
 
 def titre_du_lien(lien):
-    return lien.rstrip("/").rsplit("/", 1)[-1].replace("-", " ")
+    morceaux = lien.rstrip("/").split("/")
+    if re.fullmatch(r"[0-9a-f-]{36}", morceaux[-1]):        # « Paddle » : le titre est avant le numéro UiT
+        morceaux = morceaux[:-1]
+    return morceaux[-1].replace("-", " ")
 
 
 def candidats(liens):
@@ -174,9 +183,15 @@ def dates(page):
     out = []
     lignes = re.findall(r"<li\b[^>]*>(.*?)(?=<li\b|$)", _bloc_dates(page), re.S)
     for ligne in lignes[:60]:
-        inst = _instants(_texte(ligne, 400))
+        out += dates_d_une_ligne(_texte(ligne, 400))
+    return sorted(out)
+
+
+def dates_d_une_ligne(texte):
+    """[(début, fin, heure connue, fin connue)] d'une ligne « … 2027 van 14:00 tot 15:00 », ou [] si aucune date."""
+    for inst in (_instants(texte),):
         if not inst:
-            continue
+            return []
         jour, h1, h2 = inst[0]
         debut = jour.replace(hour=h1[0], minute=h1[1]) if h1 else jour.replace(hour=10)
         fin_connue = False
@@ -191,14 +206,49 @@ def dates(page):
             fin_connue = True
         else:
             fin = debut + timedelta(hours=3)
-        if fin < debut:
-            continue
-        out.append((debut, fin, bool(h1), fin_connue))
-    return sorted(out)
+        return [(debut, fin, bool(h1), fin_connue)] if fin >= debut else []
+
+
+def _paddle(page):
+    """Fiche d'un site « Paddle » : la position exacte est dans la page (bloc de la carte)."""
+    def bloc(nom):
+        m = re.search(r'class="content-item %s">(.*?)</div>' % nom, page, re.S)
+        return m.group(1) if m else ""
+
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S)
+    titre = _texte(h1.group(1), 160) if h1 else ""
+    quand = []
+    for morceau in re.split(r"<br\s*/?>|\bOp\b", re.split(r"<ul\b", bloc("when"))[0])[:60]:   # les heures d'ouverture ne sont pas des dates
+        quand += dates_d_une_ligne(_texte(morceau, 300))
+    carte = re.search(r'class="google-map" data-location="([^"]{5,1500})"', page)
+    try:
+        d = json.loads(html.unescape(carte.group(1)))
+        adresse, geo = d.get("address") or {}, d.get("geo") or {}
+        lat, lon = float(geo["latitude"]), float(geo["longitude"])
+    except Exception:
+        return None
+    if not titre or not quand or not (50.6 <= lat <= 51.6 and 2.4 <= lon <= 6.0):
+        return None
+    prix_txt = _texte(bloc("prices"), 300)
+    gratis = bool(re.search(r"\bgratis\b", prix_txt, re.I)) and "€" not in prix_txt
+    prix = re.search(r"€\s*(\d{1,4}(?:[.,]\d{1,2})?)", prix_txt)
+    desc = _texte(bloc("description"), 600)
+    image = _IMAGE.search(page[h1.start():])
+    ville = _texte(adresse.get("city"), 60)
+    return {
+        "titre": titre, "lieu": _texte(d.get("name"), 90), "rue": _texte(adresse.get("street"), 90),
+        "cp": _texte(adresse.get("postalcode"), 4), "ville": ville, "pos": [round(lat, 6), round(lon, 6), ville], "types": [],
+        "resume": desc, "image": image.group(0) if image else None,
+        "annule": bool(re.search(r"\b(geannuleerd|afgelast|uitverkocht|volzet|volboekt|uitgesteld)\b", f"{titre} {desc[:200]}", re.I)),
+        "nb_dates": len(quand), "gratuit": gratis, "prix": float(prix.group(1).replace(",", ".")) if prix and not gratis else None,
+        "dates": [[a.isoformat(timespec="minutes"), b.isoformat(timespec="minutes"), h, k] for a, b, h, k in sorted(quand)][:DATES_MAX + 1],
+    }
 
 
 def lire_fiche(page, lien):
     """Ce que dit une page de détail, nettoyé et borné, ou None si ce n'est pas une fiche lisible."""
+    if page and "/agenda/e/" in lien:
+        return _paddle(page)
     if not page or not any(m in page for m in ("events-detail", "event-detail", "events-list-dates", 'id="eventdates"')):
         return None
     h1 = re.search(r"""<h1[^>]*class=["']?(?:page-)?heading\b[^>]*>\s*(?:<span[^>]*>)?(.*?)</(?:span|h1)>""", page, re.S)
@@ -325,19 +375,24 @@ def lire_source(s, memo, geo, verrou, fetch, aujourd_hui, fini, dormir=time.slee
     jour = aujourd_hui.isoformat()
     limite_liste = (aujourd_hui - timedelta(days=RELIRE_LISTE_JOURS)).isoformat()
     fiches = memo.setdefault("fiches", {})
+    paddle = chemin.endswith("agenda/zoeken")
+    try:
+        attente = min(10.0, max(ATTENTE, float(s.get("delai") or ATTENTE)))
+    except (TypeError, ValueError):
+        attente = ATTENTE
 
     def page(url):
         t = fetch(url, timeout=20, max_octets=OCTETS_MAX)
-        dormir(ATTENTE)
+        dormir(attente)
         return t
 
     if not memo.get("lu") or memo["lu"] <= limite_liste:
         liens = []
-        for n in range(1, PAGES_LISTE + 1):
+        for n in range(1, (PAGES_PADDLE if paddle else PAGES_LISTE) + 1):
             if fini():
                 break
             try:
-                nouveaux = [l for l in liens_de_la_liste(page(base + chemin + (f"?page={n}" if n > 1 else "")), base) if l not in liens]
+                nouveaux = [l for l in liens_de_la_liste(page(base + chemin + (f"?page={n - 1 if paddle else n}" if n > 1 else "")), base) if l not in liens]
             except Exception:
                 if n == 1:
                     raise
@@ -375,6 +430,9 @@ def lire_source(s, memo, geo, verrou, fetch, aujourd_hui, fini, dormir=time.slee
         f = vu.get("f")
         if not f or not prochaine_date(f, aujourd_hui):
             continue
+        if f.get("pos"):
+            bonnes += 1
+            continue
         cle = "|".join(normal(f.get(k)) for k in ("rue", "cp", "ville"))
         with verrou:
             connu = cle in geo
@@ -406,7 +464,7 @@ def evenements(s, memo, geo, aujourd_hui, noms_fr):
             if not f or f.get("annule"):
                 continue
             cat, quand = categorie(f), prochaine_date(f, aujourd_hui)
-            pos = geo.get("|".join(normal(f.get(k)) for k in ("rue", "cp", "ville")))
+            pos = f.get("pos") or geo.get("|".join(normal(f.get(k)) for k in ("rue", "cp", "ville")))
             if not cat or not quand or not pos:
                 continue
             debut, fin, heure, fin_connue = quand

@@ -380,7 +380,7 @@
       ]
     }
   ],
-  "_aide_agendas_lcp": "Sites communaux flamands « Icordis » (agenda UiT) lus par agendas_lcp.py, sans IA. name, url (https), path (/activiteiten ou /events), city (nom affiché), nl (nom néerlandais). enabled=false pour en couper un.",
+  "_aide_agendas_lcp": "Sites communaux flamands « Icordis » (agenda UiT) et « Paddle » (/nl/agenda/zoeken, delai 10) lus par agendas_lcp.py, sans IA. name, url (https), path (/activiteiten ou /events), city (nom affiché), nl (nom néerlandais). enabled=false pour en couper un.",
   "agendas_lcp": [
     {"name": "Commune de Ostende (UiT)", "url": "https://www.oostende.be", "path": "/activiteiten", "city": "Ostende", "nl": "Oostende"},
     {"name": "Commune de Genk (UiT)", "url": "https://www.genk.be", "path": "/activiteiten", "city": "Genk", "nl": "Genk"},
@@ -525,7 +525,24 @@
     {"name": "Commune de Damme (UiT)", "url": "https://www.damme.be", "path": "/activiteitenoverzicht", "city": "Damme", "nl": "Damme"},
     {"name": "Commune de Bertem (UiT)", "url": "https://www.bertem.be", "path": "/activiteiten", "city": "Bertem", "nl": "Bertem"},
     {"name": "Commune de Hamont-Achel (UiT)", "url": "https://www.hamont-achel.be", "path": "/activiteiten", "city": "Hamont-Achel", "nl": "Hamont-Achel"},
-    {"name": "Commune de Balen (UiT)", "url": "https://www.balen.be", "path": "/activiteitenoverzicht", "city": "Balen", "nl": "Balen"}
+    {"name": "Commune de Balen (UiT)", "url": "https://www.balen.be", "path": "/activiteitenoverzicht", "city": "Balen", "nl": "Balen"},
+    {"name": "Commune de Diest (UiT)", "url": "https://www.diest.be", "path": "/agenda/zoeken", "delai": 10, "city": "Diest", "nl": "Diest"},
+    {"name": "Commune de Westerlo (UiT)", "url": "https://www.westerlo.be", "path": "/nl/agenda/zoeken", "delai": 10, "city": "Westerlo", "nl": "Westerlo"},
+    {"name": "Commune de Denderleeuw (UiT)", "url": "https://www.denderleeuw.be", "path": "/nl/agenda/zoeken", "delai": 10, "city": "Denderleeuw", "nl": "Denderleeuw"},
+    {"name": "Commune de Lede (UiT)", "url": "https://www.lede.be", "path": "/agenda/zoeken", "delai": 10, "city": "Lede", "nl": "Lede"},
+    {"name": "Commune de As (UiT)", "url": "https://www.as.be", "path": "/nl/agenda/zoeken", "delai": 10, "city": "As", "nl": "As"},
+    {"name": "Commune de Destelbergen (UiT)", "url": "https://www.destelbergen.be", "path": "/agenda/zoeken", "delai": 10, "city": "Destelbergen", "nl": "Destelbergen"},
+    {"name": "Commune de Stabroek (UiT)", "url": "https://www.stabroek.be", "path": "/agenda/zoeken", "delai": 10, "city": "Stabroek", "nl": "Stabroek"},
+    {"name": "Commune de Kruisem (UiT)", "url": "https://www.kruisem.be", "path": "/agenda/zoeken", "delai": 10, "city": "Kruisem", "nl": null},
+    {"name": "Commune de Zulte (UiT)", "url": "https://www.zulte.be", "path": "/agenda/zoeken", "delai": 10, "city": "Zulte", "nl": "Zulte"},
+    {"name": "Commune de Afflighem (UiT)", "url": "https://www.affligem.be", "path": "/agenda/zoeken", "delai": 10, "city": "Afflighem", "nl": "Affligem"},
+    {"name": "Commune de Putte (UiT)", "url": "https://www.putte.be", "path": "/agenda/zoeken", "delai": 10, "city": "Putte", "nl": "Putte"},
+    {"name": "Commune de Liedekerke (UiT)", "url": "https://www.liedekerke.be", "path": "/agenda/zoeken", "delai": 10, "city": "Liedekerke", "nl": "Liedekerke"},
+    {"name": "Commune de Roosdaal (UiT)", "url": "https://www.roosdaal.be", "path": "/agenda/zoeken", "delai": 10, "city": "Roosdaal", "nl": "Roosdaal"},
+    {"name": "Commune de Boechout (UiT)", "url": "https://www.boechout.be", "path": "/agenda/zoeken", "delai": 10, "city": "Boechout", "nl": "Boechout"},
+    {"name": "Commune de Laethem-Saint-Martin (UiT)", "url": "https://www.sint-martens-latem.be", "path": "/agenda/zoeken", "delai": 10, "city": "Laethem-Saint-Martin", "nl": "Sint-Martens-Latem"},
+    {"name": "Commune de Lierde (UiT)", "url": "https://www.lierde.be", "path": "/agenda/zoeken", "delai": 10, "city": "Lierde", "nl": "Lierde"},
+    {"name": "Commune de Kortenaken (UiT)", "url": "https://www.kortenaken.be", "path": "/agenda/zoeken", "delai": 10, "city": "Kortenaken", "nl": "Kortenaken"}
   ],
   "agendas_wordpress": [
     {"name": "Novum (Etterbeek)", "url": "https://www.novum.brussels", "city": "Etterbeek", "venue": "Novum", "category_hint": "theatre", "enabled": true, "max_dates_par_titre": 2, "ignore_titles": "(?i)(yoga|atelier|stage|conf[ée]rence)"},

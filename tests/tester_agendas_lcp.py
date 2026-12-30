@@ -60,6 +60,15 @@ VIEILLE = """<h1 class="heading"><span>Lichtfestival</span></h1><div class="shor
 v = L.lire_fiche(VIEILLE, BASE + "/activiteitendetail/1/x")
 verifier("très ancienne mise en page (« activiteitendetail »)", v["titre"] == "Lichtfestival" and v["lieu"] == "Plantentuin" and v["rue"] == "Nieuwelaan 38" and v["cp"] == "1860" and v["ville"] == "Meise" and v["dates"][0][:2] == ["2027-01-02T17:30", "2027-01-02T23:15"])
 verifier("liens « activiteitendetail » reconnus", L.liens_de_la_liste('<a href="/activiteitendetail/9/wijnfestival">x</a>', BASE) == [BASE + "/activiteitendetail/9/wijnfestival"])
+PADDLE = """<h1>Expo Kunst</h1><div class="content-item description"><p>Werken.</p></div><div class="content-item prices"><span class="price">gratis</span></div>
+<div class="content-item where">Gemeentehuis</div><div class="content-item when">21 december 2026 tot 30 januari 2027<ul><li>Maandag van 09:00 tot 12:00</li></ul></div>
+<div class="google-map" data-location="{&quot;name&quot;:&quot;Gemeentehuis&quot;,&quot;address&quot;:{&quot;street&quot;:&quot;Laan 6&quot;,&quot;postalcode&quot;:&quot;2260&quot;,&quot;city&quot;:&quot;Westerlo&quot;},&quot;geo&quot;:{&quot;latitude&quot;:51.09,&quot;longitude&quot;:4.91}}"></div>"""
+lien_p = BASE + "/nl/agenda/e/expo-kunst/2b7e5c10-395c-4e83-9b8e-fa6414d2f2e9"
+p = L.lire_fiche(PADDLE, lien_p)
+verifier("site « Paddle » : dates (sans les heures d'ouverture), position de la page", p["dates"] == [["2026-12-21T10:00", "2027-01-30T18:00", False, False]] and p["pos"] == [51.09, 4.91, "Westerlo"] and p["gratuit"] and L.categorie(p) == "expo")
+q = L.lire_fiche(PADDLE.replace("21 december 2026 tot 30 januari 2027", "Op Vrijdag 29 januari 2027 van 20:00 tot 23:59"), lien_p)
+verifier("site « Paddle » : heure de début et de fin", q["dates"] == [["2027-01-29T20:00", "2027-01-29T23:59", True, True]])
+verifier("site « Paddle » : liens et titre", L.liens_de_la_liste('<a href="/nl/agenda/e/expo-kunst/2b7e5c10-395c-4e83-9b8e-fa6414d2f2e9">x</a>', BASE) == [lien_p] and L.titre_du_lien(lien_p) == "expo kunst")
 verifier("page d'erreur : rien", L.lire_fiche("<h1 class=page-heading><span>Pagina niet gevonden</span></h1>", BASE) is None)
 
 # ------------------------------------------------------------ ce qui n'est pas une sortie
