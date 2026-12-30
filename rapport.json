@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-30T20:01:56",
+  "genere": "2026-12-30T22:37:37",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -41,8 +41,8 @@
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
       "page_caracteres": 52306,
-      "ia_a_trouve": 29,
-      "gardes": 29,
+      "ia_a_trouve": 28,
+      "gardes": 28,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -51,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41722,
+      "page_caracteres": 41760,
       "ia_a_trouve": 123,
       "gardes": 123,
       "ecartes": 0,
@@ -83,7 +83,7 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13640,
+      "page_caracteres": 13641,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
@@ -98,8 +98,6 @@
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -109,8 +107,6 @@
       "ia_a_trouve": 9,
       "gardes": 6,
       "ecartes": 3,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -196,13 +192,13 @@
       "ok": true,
       "page_caracteres": 0,
       "ia_a_trouve": 0,
-      "gardes": 56,
+      "gardes": 57,
       "ecartes": 1,
       "lecture": "page, sans IA",
-      "fiches_sur_la_page": 57,
+      "fiches_sur_la_page": 58,
       "annulees_ou_reportees": 1,
-      "gardees_en_memoire": 1,
-      "pages_evenement_lues": 0,
+      "gardees_en_memoire": 2,
+      "pages_evenement_lues": 1,
       "sans_heure_pour_l_instant": 3,
       "extrait_reponse_ia": ""
     },
@@ -270,11 +266,7 @@
       "source": "Kavka (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 21723,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-30",
       "ia_a_trouve": 62,
       "gardes": 34,
       "ecartes": 28
@@ -301,7 +293,8 @@
       "source": "STUK (Louvain)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-29",
+      "lu_aujourd_hui": true,
+      "page_inchangee": true,
       "ia_a_trouve": 12,
       "gardes": 11,
       "ecartes": 1
@@ -310,10 +303,14 @@
       "source": "Cactus (Bruges)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-29",
-      "ia_a_trouve": 42,
-      "gardes": 15,
-      "ecartes": 27
+      "lu_aujourd_hui": true,
+      "page_caracteres": 22194,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 44,
+      "gardes": 14,
+      "ecartes": 30
     },
     {
       "source": "Magasin 4 (Bruxelles)",
@@ -347,8 +344,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 5,
-      "secondes": 51,
+      "appels_ia_du_jour": 6,
+      "secondes": 36,
       "sans_cle": false
     },
     {
@@ -613,8 +610,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 15,
-      "gardes": 14,
+      "recus": 0,
+      "gardes": 0,
       "mal_formes": 0
     },
     {
@@ -773,9 +770,10 @@
     },
     {
       "source": "Agenda communal d'Aubel",
-      "ok": false,
-      "erreur": "curl 28 pour https://www.aubel.be/@search?portal_type=Event&fullobjects=1&b_size=80&sort_on=start&end.query=2026-12-30&end.range=min",
-      "gardes_du_passage_precedent": 0
+      "ok": true,
+      "recus": 24,
+      "gardes": 12,
+      "mal_formes": 0
     },
     {
       "source": "Agenda communal de Faimes",
@@ -821,9 +819,10 @@
     },
     {
       "source": "Agenda communal de Braine-le-Comte",
-      "ok": false,
-      "erreur": "curl 28 pour https://www.braine-le-comte.be/@search?portal_type=Event&fullobjects=1&b_size=80&sort_on=start&end.query=2026-12-30&end.range=min",
-      "gardes_du_passage_precedent": 0
+      "ok": true,
+      "recus": 26,
+      "gardes": 11,
+      "mal_formes": 0
     },
     {
       "source": "Agenda communal de Chaumont-Gistoux",
@@ -890,9 +889,10 @@
     },
     {
       "source": "Agenda communal d'Hamois",
-      "ok": false,
-      "erreur": "curl 28 pour https://www.hamois.be/@search?portal_type=Event&fullobjects=1&b_size=80&sort_on=start&end.query=2026-12-30&end.range=min",
-      "gardes_du_passage_precedent": 0
+      "ok": true,
+      "recus": 45,
+      "gardes": 10,
+      "mal_formes": 0
     },
     {
       "source": "Agenda communal d'Assesse",
@@ -1031,7 +1031,7 @@
       "source": "Agenda communal de Liège",
       "ok": true,
       "recus": 12,
-      "gardes": 9,
+      "gardes": 8,
       "mal_formes": 0
     },
     {
@@ -1513,7 +1513,7 @@
     {
       "source": "Agenda communal de Saint-Hubert",
       "ok": true,
-      "recus": 1,
+      "recus": 0,
       "gardes": 0,
       "mal_formes": 0
     },
@@ -1836,12 +1836,12 @@
       "source": "Agendas communaux flamands (LCP)",
       "ok": true,
       "communes": 162,
-      "fiches_lues": 217,
-      "publies": 685,
-      "communes_avec_sorties": 129,
+      "fiches_lues": 197,
+      "publies": 694,
+      "communes_avec_sorties": 130,
       "en_panne": 0,
       "pannes": {},
-      "secondes": 129
+      "secondes": 123
     },
     {
       "source": "Propositions de l'app",
@@ -1858,7 +1858,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 79
+      "fusionnes": 78
     },
     {
       "source": "Fiches Facebook",
@@ -1875,7 +1875,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 88,
+      "pages_lues": 4,
       "pages_lues_par_ia": 25
     },
     {
@@ -1903,12 +1903,12 @@
       "ok": false,
       "erreur": "HTTP 403",
       "a_relire": 116,
-      "jamais_cherches": 41,
+      "jamais_cherches": 43,
       "a_rechercher": 0,
       "cherches": 0,
       "trouvees": 0,
       "appels_gratuits": 6,
-      "restent": 157
+      "restent": 159
     },
     {
       "source": "Google : notes des restos et bars",
@@ -1920,21 +1920,21 @@
       "notes_publiees": 9729,
       "retires": 671,
       "exemples_retires": [
-        "Lombardia (Anvers) : 3.9",
-        "Brasserie 1920 (Anvers) : 3.8",
-        "Mandarin (Anvers) : 3.9",
-        "Berlin (Anvers) : 3.8",
-        "Muradim (Anvers) : 3.9",
-        "Ninja (Anvers) : 3.7",
-        "'t Hof van Eden (Anvers) : 3.5",
-        "Sushi Palace (Takeaway) (Anvers) : 3.8",
-        "Kaiseki (Anvers) : 3.9",
-        "Pizza Service (Anvers) : 3.9",
-        "LA plazza (Anvers) : 3.7",
-        "La Torre (Anvers) : 3.2",
-        "De Chinese Muur (Anvers) : 3.8",
-        "Grand Café Flamingo (Anvers) : 3.0",
-        "Mama's Garden (Anvers) : 3.7"
+        "Tom Pouce (Bruges) : 3.5",
+        "Duc De Bourgogne (Bruges) : 3.9",
+        "Pizza Hut (Bruges) : 3.4",
+        "'t Fonteintje (Bruges) : 3.9",
+        "Quick Pizza (Bruges) : 3.7",
+        "Kasteel 't Minnewater (Bruges) : 3.7",
+        "Studio Hall (Bruges) : 3.9",
+        "Molenpoort (Bruges) : 2.9",
+        "Maria van Bourgondië (Bruges) : 3.1",
+        "Marieke van Brugghe (Bruges) : 2.9",
+        "Verdi (Bruges) : 3.9",
+        "De Vlaamsche Pot (Bruges) : 3.8",
+        "Mozarthuys (Bruges) : 3.6",
+        "Huidevettershuis (Bruges) : 3.7",
+        "Molenpoort (Bruges) : 2.9"
       ],
       "a_lire": 1837
     },
@@ -1960,7 +1960,7 @@
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 6,
+      "sites_lus": 2,
       "cartes": 2713,
       "reservations": 267
     },
@@ -1974,18 +1974,12 @@
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14639,
-      "nouvelles": 9,
-      "changent_de_lieu": 8,
+      "gardees": 14646,
+      "nouvelles": 2,
+      "changent_de_lieu": 2,
       "exemples_changent_de_lieu": [
-        "balthazar-namur",
-        "chez-guillaume-namur",
-        "chez-sothy-namur",
-        "huggys-namur",
-        "l-ancienne-maison-namur",
-        "le-peanuts-namur",
-        "madeleine-namur",
-        "sanga-namur"
+        "bistro-belgo-belge-namur",
+        "le-grill-des-amis-namur"
       ],
       "reservees_aux_hebergements": 3108
     },
@@ -2003,20 +1997,20 @@
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
       "references": 10830,
-      "fichiers_ecrits": 4,
+      "fichiers_ecrits": 2,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 4634,
-      "total": 6042,
-      "copiees_dans_posters": 445,
-      "grandes_versions": 88,
-      "photos_du_lieu": 130,
+      "avec_photo": 4636,
+      "total": 6063,
+      "copiees_dans_posters": 22,
+      "grandes_versions": 87,
+      "photos_du_lieu": 129,
       "copies_effacees": 0,
       "pages_relues": 0,
-      "secondes": 86
+      "secondes": 7
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -2027,20 +2021,21 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1754,
+      "proposables": 1759,
       "proposables_avec_photo": 0,
       "photos_mises": 0,
       "fichier_reecrit": false,
       "octets": 727336
     }
   ],
-  "avec_image": 4634,
-  "total": 6042,
+  "avec_image": 4636,
+  "total": 6063,
   "photos": {
-    "sans_photo": 1408,
+    "sans_photo": 1427,
     "raisons": {
-      "aucune image": 1280,
+      "aucune image": 1296,
       "trop petite (400×400)": 1,
+      "trop petite (300×300)": 1,
       "trop petite (232×375)": 1,
       "trop petite (343×330)": 1,
       "trop petite (127×111)": 1,
@@ -2059,7 +2054,7 @@
       "adresse Facebook qui expire": 6,
       "trop petite (466×339)": 1,
       "trop petite (358×200)": 5,
-      "trop petite (427×427)": 1,
+      "trop petite (427×427)": 2,
       "trop petite (477×357)": 1,
       "trop petite (200×200)": 1,
       "trop petite (447×447)": 1,
@@ -2086,6 +2081,7 @@
       "trop petite (360×480)": 1,
       "trop petite (256×256)": 1,
       "trop petite (156×122)": 1,
+      "trop petite (225×225)": 1,
       "trop petite (421×421)": 1,
       "trop petite (455×230)": 1,
       "trop petite (494×494)": 1,
@@ -2299,7 +2295,7 @@
         "lieu": "Eglise Saint-Loup",
         "ville": "Namur",
         "source": "Agenda communal de Namur",
-        "raison": "aucune image"
+        "raison": "trop petite (300×300)"
       },
       {
         "id": "lcp-westerlo-expo-westelse-kunstenaars-2026-11-21-771861e0",
@@ -2566,14 +2562,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "imio-176e56df1c954f0689190432e7f26089-2026-12-11",
-        "titre": "Noël en famille",
-        "lieu": "Place Saint-Etienne",
-        "ville": "Liège",
-        "source": "Agenda communal de Liège",
-        "raison": "aucune image"
-      },
-      {
         "id": "lcp-kasterlee-winterfabrik-winterfestival-2026-12-11-477379f4",
         "titre": "WinterFabrik Winterfestival",
         "lieu": "Boekweitbaan, paardenterrein Lustige dravers Kasterlee",
@@ -2790,6 +2778,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "lcp-maasmechelen-winter-efteling-met-jeugdwerkers-2026-12-30-b6bb45a1",
+        "titre": "Winter Efteling met jeugdwerkers",
+        "lieu": "VZW Thebe - Jeugdhuis 't Lont",
+        "ville": "Maasmechelen",
+        "source": "Commune de Maasmechelen (UiT)",
+        "raison": "aucune image"
+      },
+      {
         "id": "web-visithuy-visites-guid-es-aux-flambeaux-2026-12-30",
         "titre": "Visites guidées aux flambeaux",
         "lieu": "Huy",
@@ -2963,6 +2959,14 @@
         "lieu": "Café The Joker",
         "ville": "Anvers",
         "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "lcp-geel-trefquiz-voor-het-goede-doel-2026-12-30-14114a42",
+        "titre": "Trefquiz voor het goede doel",
+        "lieu": "Parochiecentrum St-Amands",
+        "ville": "Geel",
+        "source": "Commune de Geel (UiT)",
         "raison": "aucune image"
       },
       {
@@ -3184,7 +3188,7 @@
       {
         "id": "imio-0ff87907da6d4325842f83c737ec5219-2026-12-31",
         "titre": "Réveillon de gala façon Las Vegas avec le Bounty Danceclub",
-        "lieu": "Braine-l'Alleud",
+        "lieu": "Rue des Combattants 3",
         "ville": "Braine-l'Alleud",
         "source": "Agenda communal de Braine-l'Alleud",
         "raison": "aucune image"
@@ -3280,7 +3284,7 @@
       {
         "id": "imio-488618125c5a4d7ba9e278915a21cfab-2027-01-01",
         "titre": "Feu d'artifice",
-        "lieu": "Cerfontaine",
+        "lieu": "Place de l'Eglise",
         "ville": "Cerfontaine",
         "source": "Agenda communal de Cerfontaine",
         "raison": "aucune image"
@@ -3360,7 +3364,7 @@
       {
         "id": "imio-d975a0fce27a4facbf82a75fcd3a117d-2027-01-01",
         "titre": "Last Post Mémorial Ploegsteerrt",
-        "lieu": "Comines-Warneton",
+        "lieu": "Rue de Messines 159",
         "ville": "Comines-Warneton",
         "source": "Agenda communal de Comines-Warneton",
         "raison": "aucune image"
@@ -3408,7 +3412,7 @@
       {
         "id": "imio-bc21db8984ae4a4cb0ca719cf0054f02-2027-01-02",
         "titre": "Mini marché - Samedi matin - Ferrières",
-        "lieu": "Ferrières",
+        "lieu": "Place de Chablis 14A",
         "ville": "Ferrières",
         "source": "Agenda communal de Ferrières",
         "raison": "aucune image"
@@ -3576,7 +3580,7 @@
       {
         "id": "imio-4d29da119b414198bf044253267cac09-2027-01-03",
         "titre": "Le marché de Chastre",
-        "lieu": "Chastre",
+        "lieu": "Avenue du Castillon 71",
         "ville": "Chastre",
         "source": "Agenda communal de Chastre",
         "raison": "aucune image"
@@ -3616,7 +3620,7 @@
       {
         "id": "imio-4625f5d4913040e5ac40f34047698986-2027-01-03",
         "titre": "Lys Nature Visite Guidée Réserve Naturelle Ornithologique Ploegsteert",
-        "lieu": "Comines-Warneton",
+        "lieu": "Rue du Gheer",
         "ville": "Comines-Warneton",
         "source": "Agenda communal de Comines-Warneton",
         "raison": "aucune image"
@@ -3680,46 +3684,38 @@
       {
         "id": "imio-88012cb4f4bb4d7a9772fd7c53dc90b7-2027-01-03",
         "titre": "Dimanche gratuit",
-        "lieu": "Comines-Warneton",
+        "lieu": "Rue des Arts 3",
         "ville": "Comines-Warneton",
         "source": "Agenda communal de Comines-Warneton",
-        "raison": "aucune image"
-      },
-      {
-        "id": "lcp-genk-nieuwjaarsconcert-brassband-de-grensbewoners-uit-sm-2027-01-03-9f2e0711",
-        "titre": "Nieuwjaarsconcert \"Brassband De Grensbewoners uit Smeermaas \"",
-        "lieu": "Casino Modern Waterschei",
-        "ville": "Genk",
-        "source": "Commune de Genk (UiT)",
         "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 6042,
-    "photo": 4634,
-    "debut": 5365,
-    "fin": 2931,
-    "prix": 2480,
-    "reservation": 4586,
-    "adresse": 5891
+    "total": 6063,
+    "photo": 4636,
+    "debut": 5388,
+    "fin": 2948,
+    "prix": 2579,
+    "reservation": 4603,
+    "adresse": 5918
   },
-  "minutes": 17.0,
+  "minutes": 14.4,
   "durees": {
-    "Spa-Francorchamps": 7,
+    "Spa-Francorchamps": 8,
     "Manuel": 0,
-    "Pages web (IA)": 214,
-    "Agendas WordPress": 123,
-    "Agendas communaux (iMio)": 152,
-    "Agendas communaux flamands": 129,
+    "Pages web (IA)": 198,
+    "Agendas WordPress": 145,
+    "Agendas communaux (iMio)": 157,
+    "Agendas communaux flamands": 123,
     "Dépôt": 0,
     "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 31,
+    "Ticketmaster": 28,
     "Doublons": 2,
-    "Pages des billetteries": 167,
-    "Lieux": 105,
-    "Photos des événements": 86,
+    "Pages des billetteries": 86,
+    "Lieux": 103,
+    "Photos des événements": 7,
     "Photos des hôtels": 0
   }
 }
