@@ -54,6 +54,12 @@ a = L.lire_fiche(ANCIENNE, BASE + "/activiteiten/detail/2/x")
 verifier("ancienne mise en page : adresse de la carte, prix, deux jours", a["rue"] == "Rijksweg 357" and a["cp"] == "3630" and a["prix"] == 5.0 and a["dates"][0][:2] == ["2027-01-02T10:00", "2027-01-03T18:00"] and L.categorie(a) == "fair")
 heures = L.dates('<h2><span>Wanneer</span></h2><ul id=events-list-dates><li><span class=date>5 januari 2027</span> van 19.30 u. tot 23 u.</li></ul>')
 verifier("« 19.30 u. » sans manger le jour", heures and heures[0][0].strftime("%d %H:%M") == "05 19:30" and heures[0][1].hour == 23)
+VIEILLE = """<h1 class="heading"><span>Lichtfestival</span></h1><div class="short box">Wandel.</div><h2 class="heading"><span>Wanneer</span></h2>
+<ul id="eventdates" class="list"><li class="item "><div class="date " >02 januari 2027 (za)</div><div class="hours" ><span>van </span>17.30 u<span> tot </span>23.15 u</div></li></ul></div>
+<div class="locationdetail box"><h2 class="heading"><span>Waar</span></h2><dl><dd class='name'>Plantentuin</dd><dd class='adress'><span class='street'>Nieuwelaan 38</span><span class='postal'>1860 </span><span class='city'>Meise</span></dd></dl></div>"""
+v = L.lire_fiche(VIEILLE, BASE + "/activiteitendetail/1/x")
+verifier("très ancienne mise en page (« activiteitendetail »)", v["titre"] == "Lichtfestival" and v["lieu"] == "Plantentuin" and v["rue"] == "Nieuwelaan 38" and v["cp"] == "1860" and v["ville"] == "Meise" and v["dates"][0][:2] == ["2027-01-02T17:30", "2027-01-02T23:15"])
+verifier("liens « activiteitendetail » reconnus", L.liens_de_la_liste('<a href="/activiteitendetail/9/wijnfestival">x</a>', BASE) == [BASE + "/activiteitendetail/9/wijnfestival"])
 verifier("page d'erreur : rien", L.lire_fiche("<h1 class=page-heading><span>Pagina niet gevonden</span></h1>", BASE) is None)
 
 # ------------------------------------------------------------ ce qui n'est pas une sortie

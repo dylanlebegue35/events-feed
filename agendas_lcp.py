@@ -1,6 +1,7 @@
 """Agendas des sites communaux flamands faits avec « Icordis » (LCP nv) : la commune y affiche son agenda UiT
 (concerts, fêtes, marchés, brocantes, sport, expos, famille). Plus de 130 communes utilisent les mêmes pages
-(« /activiteiten » puis « /activiteiten/detail/<n°>/<titre> ») : un seul lecteur, sans IA, sans clé et sans frais.
+(« /activiteiten » puis « /activiteiten/detail/<n°>/<titre> », ou l'ancienne forme « /activiteitenoverzicht » puis
+« /activiteitendetail/<n°>/<titre> ») : un seul lecteur, sans IA, sans clé et sans frais.
 Branché dans sources.json, « agendas_lcp » (30/12/2026).
 
 Le site est un tiers (il peut être piraté) : chaque champ est nettoyé et borné, les liens restent sur le domaine du site,
@@ -35,8 +36,8 @@ OUBLIER_JOURS = 7           # liste illisible depuis une semaine : plus rien de 
 ATTENTE = 1.0               # robots.txt : « Crawl-delay: 1 »
 OCTETS_MAX = 3_000_000
 
-CHEMINS = ("/activiteiten", "/events", "/kalender")
-_DETAIL = re.compile(r"""href=["']?((?:https?://[^/"'\s>]+)?/(?:activiteiten|events|kalender)/detail/\d{1,9}/[^"'\s>?#]{0,200})""")
+CHEMINS = ("/activiteiten", "/events", "/kalender", "/activiteitenoverzicht")
+_DETAIL = re.compile(r"""href=["']?((?:https?://[^/"'\s>]+)?/(?:(?:activiteiten|events|kalender)/detail|activiteitendetail)/\d{1,9}/[^"'\s>?#]{0,200})""")
 MOIS = {m: i + 1 for i, m in enumerate("januari februari maart april mei juni juli augustus september oktober november december".split())}
 MOIS.update({"jan": 1, "feb": 2, "mrt": 3, "apr": 4, "jun": 6, "jul": 7, "aug": 8, "sep": 9, "sept": 9, "okt": 10, "nov": 11, "dec": 12})
 _DATE = re.compile(r"(?<!\d)(\d{1,2})\s+(" + "|".join(sorted(MOIS, key=len, reverse=True)) + r")\.?\s+(20\d\d)(?!\d)", re.I)
@@ -142,7 +143,7 @@ def _apres_titre(page, mots, taille=3000):
 
 
 def _bloc_dates(page):
-    m = re.search(r"""id=["']?events-list-dates["']?[^>]*>""", page)
+    m = re.search(r"""id=["']?(?:events-list-dates|eventdates)["']?[^>]*>""", page)
     if m:
         bloc = page[m.end():m.end() + 20000]
     else:
@@ -198,9 +199,9 @@ def dates(page):
 
 def lire_fiche(page, lien):
     """Ce que dit une page de détail, nettoyé et borné, ou None si ce n'est pas une fiche lisible."""
-    if not page or "events-detail" not in page and "event-detail" not in page and "events-list-dates" not in page:
+    if not page or not any(m in page for m in ("events-detail", "event-detail", "events-list-dates", 'id="eventdates"')):
         return None
-    h1 = re.search(r"<h1[^>]*page-heading[^>]*>\s*(?:<span[^>]*>)?(.*?)</(?:span|h1)>", page, re.S)
+    h1 = re.search(r"""<h1[^>]*class=["']?(?:page-)?heading\b[^>]*>\s*(?:<span[^>]*>)?(.*?)</(?:span|h1)>""", page, re.S)
     titre = _texte(h1.group(1), 160) if h1 else ""
     quand = dates(page)
     if not titre or not quand:
@@ -212,13 +213,13 @@ def lire_fiche(page, lien):
     lieu = _apres_titre(page, "Waar|Locatie")
 
     def classe(nom):
-        m = re.search(r"""class=["']?(?:location(?:-|__)%s|txt-%s)["']?[^>]*>(.*?)</""" % (nom, nom), lieu, re.S)
+        m = re.search(r"""class=["']?(?:location(?:-|__)%s|txt-%s|%s)["']?[^>]*>(.*?)</""" % (nom, nom, nom), lieu, re.S)
         return _texte(m.group(1), 90) if m else ""
 
     nom = classe("name")
-    rue = _texte((re.search(r"""class=["']?txt-street["']?[^>]*>(.*?)</span>""", lieu, re.S) or [None, ""])[1], 90)
-    ville = _texte((re.search(r"""class=["']?txt-city["']?[^>]*>(.*?)</span>""", lieu, re.S) or [None, ""])[1], 60)
-    cp = (re.search(r"""class=["']?txt-postal["']?[^>]*>(?:\s*<span>[^<]*</span>)?\s*(\d{4})""", lieu) or [None, ""])[1]
+    rue = _texte((re.search(r"""class=["']?(?:txt-)?street["']?[^>]*>(.*?)</span>""", lieu, re.S) or [None, ""])[1], 90)
+    ville = _texte((re.search(r"""class=["']?(?:txt-)?city["']?[^>]*>(.*?)</span>""", lieu, re.S) or [None, ""])[1], 60)
+    cp = (re.search(r"""class=["']?(?:txt-)?postal["']?[^>]*>(?:\s*<span>[^<]*</span>)?\s*(\d{4})""", lieu) or [None, ""])[1]
     if not rue:                                          # ancienne mise en page : l'adresse est dans le lien vers la carte
         m = re.search(r"""maps\.google\.com/maps\?q=([^"'<>]{3,200})""", lieu)
         adresse = _texte(html.unescape(m.group(1)), 200) if m else ""
@@ -235,7 +236,7 @@ def lire_fiche(page, lien):
     prix_txt = _texte(_apres_titre(page, "Prijs", 1500), 300)
     desc = ""
     for motif in (r"""id=["']?eventdetail["']?[^>]*>(.*?)</div>""", r"""class=["'](?:long|short)["'][^>]*>(.*?)</div>""",
-                  r"""class=(?:long|short)\b[^>]*>(.*?)</div>""", r"""<h2[^>]*>\s*<span>Wat</span>\s*</h2>(.*?)(?=<h2\b)"""):
+                  r"""class=(?:long|short)\b[^>]*>(.*?)</div>""", r"""class=["']short box["'][^>]*>(.*?)</div>""", r"""<h2[^>]*>\s*<span>Wat</span>\s*</h2>(.*?)(?=<h2\b)"""):
         m = re.search(motif, corps, re.S)
         if m:
             desc = _texte(m.group(1), 600)
