@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:26:41",
+ "generated": "2026-12-30T15:33:38",
  "events": [
   {
    "id": "dt-ff96cf5a-7532-35ea-936d-f5052220fc82",
@@ -495,8 +495,8 @@
    "lon": 1.35309,
    "start": "2027-01-01T09:00:00",
    "end": "2027-01-04T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Plaine_africaine_beauval.jpg/1280px-Plaine_africaine_beauval.jpg",
+   "image_credit": "Photo : ZooParc de Beauval Avenue du Blanc · Daniel Jolivet / Wikimedia Commons, CC BY 2.0",
    "url": "https://www.zoobeauval.com/noel-a-beauval",
    "page_url": null,
    "summary": "Illuminations de Noël au ZooParc de Beauval, un rendez-vous éblouissant et féerique !",
@@ -505,7 +505,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-41c69442-d1bf-357e-b342-a6af1091137b",
@@ -550,6 +551,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
+  },
+  {
+   "id": "rdv-camille-claudel-le-chant-des-mains-theatre-du-grand-orme-le-controis-en-sol-2027-01-08",
+   "title": "Camille Claudel, le chant des mains",
+   "category": "theatre",
+   "venue": "Théâtre du Grand Orme",
+   "city": "Le Controis-en-Sologne",
+   "lat": 47.465434,
+   "lon": 1.38827,
+   "start": "2027-01-08T20:30:00",
+   "end": "2027-01-08T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.controis-en-sologne.fr/spectacle-camille-claudel-le-chant-des-mains/",
+   "page_url": "https://www.controis-en-sologne.fr/spectacle-camille-claudel-le-chant-des-mains/",
+   "summary": "Duo piano-voix avec Laure Baert et Guilhem Fabre autour de la vie de Camille Claudel",
+   "price_from": 8.0,
+   "free": false,
+   "price_note": "tarif unique 8 €",
+   "hours": null,
+   "address": "Route de l'Orme, 41120 Le Controis-en-Sologne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-68fb2c59-9bc1-3f64-a033-1e91b4809d19",
@@ -638,6 +667,34 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-place-aux-histoires-mediatheque-robert-gersy-contres-le-co-2027-01-16",
+   "title": "Place aux histoires",
+   "category": "family",
+   "venue": "Médiathèque Robert Gersy (Contres)",
+   "city": "Le Controis-en-Sologne",
+   "lat": 47.419463,
+   "lon": 1.426475,
+   "start": "2027-01-16T10:15:00",
+   "end": "2027-01-16T11:15:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.controis-en-sologne.fr/place-aux-histoires-7/",
+   "page_url": "https://www.controis-en-sologne.fr/place-aux-histoires-7/",
+   "summary": "Un moment de lecture d'histoires à la médiathèque de Contres",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "8 bis Rue André Morand, 41700 Le Controis-en-Sologne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-49bc5f1c-3a31-313e-a4ad-11a8e5acab7d",
@@ -847,8 +904,8 @@
    "lon": 1.335338,
    "start": "2027-02-03T19:00:00",
    "end": "2027-02-03T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Halle_aux_grains_de_blois.jpg/1280px-Halle_aux_grains_de_blois.jpg",
+   "image_credit": "Photo : Halle aux grains · Chatmouettes / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.halleauxgrains.com/site/spectacles/affects/",
    "page_url": "https://www.halleauxgrains.com/site/spectacles/affects/",
    "summary": "Soirée théâtre à Blois : Affects",
@@ -864,7 +921,8 @@
     "spectacle",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-50004989",

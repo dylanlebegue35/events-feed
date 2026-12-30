@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:26:22",
+ "generated": "2026-12-30T15:33:19",
  "events": [
   {
    "id": "dt-a55c3695-4489-3f8f-bc83-78cd286fb865",
@@ -99,8 +99,8 @@
    "lon": 0.93072668,
    "start": "2026-12-30T16:00:00",
    "end": "2026-12-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Verneuil-sur-Avre-IMG_3689.jpg/1280px-Verneuil-sur-Avre-IMG_3689.jpg",
+   "image_credit": "Photo : La Tour Grise · Poudou99 / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "En entrant dans cet ancien donjon médiéval du XIIIème siècle vous plongerez aux portes du duché de Normandie. Découvrez le Verneuil du Moyen Âge. Revivez la célèbre bataille de 1424 qui eut lieu pendant la guerre de Cent Ans. On vous contera aussi l’histoire de M. Duval, qui fit de la tour un hôtel restaurant et qui y a laissé son empreinte ! Finissez votre visite par le chemin de ronde, où les chevaliers du roi de France Philippe Auguste surveillaient autrefois la ville. Vous profiterez ainsi",
@@ -109,7 +109,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-9b327013-b885-3a8e-b495-6da225496819",
@@ -200,6 +201,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-amor-a-mort-risle-en-scene-l-aigle-2027-01-16",
+   "title": "Amor à mort",
+   "category": "theatre",
+   "venue": "Risle en Scène",
+   "city": "L'Aigle",
+   "lat": 48.763879,
+   "lon": 0.62304,
+   "start": "2027-01-16T20:00:00",
+   "end": "2027-01-16T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-laigle.fr/agenda/amor-a-mort/",
+   "page_url": "https://www.ville-laigle.fr/agenda/amor-a-mort/",
+   "summary": "Comédie d'humour noir sur des histoires d'amour qui finissent de façon inattendue",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "2 place de Verdun, 61300 L'Aigle",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-177168ed-8e1e-352f-acc3-2f5723233c42",
    "title": "Concert au P'tit Bar - Strange O'Clock",
    "category": "concert",
@@ -242,6 +271,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-marathon-de-la-lecture-mediatheque-de-l-aigle-l-aigle-2027-01-20",
+   "title": "Marathon de la lecture",
+   "category": "culture",
+   "venue": "Médiathèque de L'Aigle",
+   "city": "L'Aigle",
+   "lat": 48.765802,
+   "lon": 0.625691,
+   "start": "2027-01-20T10:00:00",
+   "end": "2027-01-20T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-laigle.fr/agenda/marathon-de-la-lecture-2026/",
+   "page_url": "https://www.ville-laigle.fr/agenda/marathon-de-la-lecture-2026/",
+   "summary": "12 heures de lectures non-stop à la médiathèque : jeunesse le matin, familles l'après-midi, adultes le soir",
+   "price_from": null,
+   "free": true,
+   "price_note": "gratuit, sur réservation",
+   "hours": null,
+   "address": "12 rue des Tanneurs, 61300 L'Aigle",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-1621d46b-7433-32d0-a295-723e8056e2b8",
@@ -398,6 +455,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-tout-contre-la-terre-risle-en-scene-l-aigle-2027-02-05",
+   "title": "Tout contre la terre",
+   "category": "theatre",
+   "venue": "Risle en Scène",
+   "city": "L'Aigle",
+   "lat": 48.763879,
+   "lon": 0.62304,
+   "start": "2027-02-05T20:00:00",
+   "end": "2027-02-05T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-laigle.fr/agenda/tout-contre-la-terre/",
+   "page_url": "https://www.ville-laigle.fr/agenda/tout-contre-la-terre/",
+   "summary": "Pièce sur un couple de paysans, inspirée du témoignage de Camille Beaurain",
+   "price_from": 3.5,
+   "free": false,
+   "price_note": "15 €, réduit 10 €, -6 ans 3,50 €",
+   "hours": null,
+   "address": "2 place de Verdun, 61300 L'Aigle",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-2c535d6b-1f4d-3d1b-a316-8a2b5cd36085",
    "title": "Concours de belote",
    "category": "sport",
@@ -486,6 +571,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-quichotte-risle-en-scene-l-aigle-2027-02-19",
+   "title": "Quichotte",
+   "category": "theatre",
+   "venue": "Risle en Scène",
+   "city": "L'Aigle",
+   "lat": 48.763879,
+   "lon": 0.62304,
+   "start": "2027-02-19T20:00:00",
+   "end": "2027-02-19T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-laigle.fr/agenda/quichotte/",
+   "page_url": "https://www.ville-laigle.fr/agenda/quichotte/",
+   "summary": "Seul en scène tragi-comique de Bertrand Degrémont",
+   "price_from": 3.5,
+   "free": false,
+   "price_note": "15 €, réduit 10 €, -6 ans 3,50 €",
+   "hours": null,
+   "address": "2 place de Verdun, 61300 L'Aigle",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-99feb81f-3ae4-30a0-b231-71bc5406d3bf",
    "title": "Théâtre contemporain \"ICI\"",
    "category": "theatre",
@@ -517,8 +630,8 @@
    "lon": 0.65507219,
    "start": "2027-02-27T10:00:00",
    "end": "2027-02-28T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Les_Mus%C3%A9ales_de_Tourouvre-au-Perche.jpg/1280px-Les_Mus%C3%A9ales_de_Tourouvre-au-Perche.jpg",
+   "image_credit": "Photo : Les Muséales · Commune de Tourouvre-Au-Perche / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Forts du succès de la première édition, le Salon du livre, des Muséales revient avec sa formule qui fait sa singularité : un moment privilégié de rencontres entre auteurs et lecteurs, un espace de découverte et de valorisation de la création littéraire, dans un esprit convivial et ouvert à tous. Un temps fort culturel pensé comme un espace de dialogue et de convivialité, accessible à tous les publics",
@@ -527,7 +640,8 @@
    "hours": "2 dates : sam. 27 et dim. 28 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-c61ca2ca-2b34-341a-9270-6e929a849803",
@@ -544,6 +658,28 @@
    "url": "https://autheuilpatrimoine.fr/",
    "page_url": null,
    "summary": "Autheuil patrimoine vous propose une nouvelle édition des petites flambées sur la colline d'Autheuil autour de la cheminée. Ce soir, Jean-Léo Dugast, spécialiste du cheval percheron et photographe, nous fera partager sa passion et ses connaissances sur cet animal emblématique de notre territoire. La soirée sera accompagnée d'une petite exposition photographique. Participation Libre et vin chaud",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "dt-1f6dbca1-4a13-3727-9d60-924b0e31daba",
+   "title": "Concours de pétanque",
+   "category": "sport",
+   "venue": "Salle Zunino",
+   "city": "Tourouvre au Perche",
+   "lat": 48.590669,
+   "lon": 0.651875,
+   "start": "2027-02-28T14:00:00",
+   "end": "2027-02-28T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Le Club de pétanque de Tourouvre \"la Pétanque Tourouvraine\" vous propose un concours de pétanque boules pvc en gymnase",
    "price_from": null,
    "free": null,
    "hours": null,

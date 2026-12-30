@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:27:02",
+ "generated": "2026-12-30T15:33:59",
  "events": [
   {
    "id": "dt-a9c836c3-1f50-3a51-9ba6-e5ac8ac573b6",
@@ -310,6 +310,34 @@
    "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
   },
   {
+   "id": "rdv-reveillon-du-nouvel-an-avec-festivy-event-salle-patton-auneau-bleury-saint-symphor-2026-12-31",
+   "title": "Réveillon du Nouvel An avec Festivy Event",
+   "category": "party",
+   "venue": "Salle Patton",
+   "city": "Auneau-Bleury-Saint-Symphorien",
+   "lat": 48.515044,
+   "lon": 1.760436,
+   "start": "2026-12-31T20:00:00",
+   "end": "2027-01-01T03:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-ab2s.fr/fr/evenements/reveillon-du-nouvel-an-2027-jeudi-31-decembre-a-20h-878.html",
+   "page_url": "https://www.ville-ab2s.fr/fr/evenements/reveillon-du-nouvel-an-2027-jeudi-31-decembre-a-20h-878.html",
+   "summary": "Soirée du réveillon organisée par l'association Bienvenue à la salle Patton",
+   "price_from": 20.0,
+   "free": false,
+   "price_note": "60 € adulte, 20 € enfant",
+   "hours": null,
+   "address": "15 Rue Guy de la Vasselais, 28700 Auneau-Bleury-Saint-Symphorien",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "party"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-22277069",
    "title": "Exposition Collective, 200 ans de photographie, 50 ans de galerie - galerie baudoin lebon",
    "category": "expo",
@@ -363,8 +391,8 @@
    "lon": 1.486772,
    "start": "2027-01-05T20:30:00",
    "end": "2027-01-05T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg/1280px-Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg",
+   "image_credit": "Photo : Théâtre de Chartres · Elfix / Wikimedia Commons, Public domain",
    "url": "https://openagenda.com/fnac-spectacles/events/trahisons-theatre-de-chartres",
    "page_url": "https://openagenda.com/fnac-spectacles/events/trahisons-theatre-de-chartres",
    "summary": "Mise en scène Tatiana Vialle. Scénographie Alain Lagarde. Nouvelle traduction Olivier Cadiot. Lumières Christian Pinaud. Musique Lou et Mahut",
@@ -373,7 +401,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "dt-1c177197-c075-39ae-8be3-d67152bdd8f2",
@@ -486,6 +515,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-audition-du-nouvel-an-centre-culturel-de-d-dourdan-2027-01-09",
+   "title": "Audition du Nouvel An",
+   "category": "concert",
+   "venue": "Centre culturel de Dourdan",
+   "city": "Dourdan",
+   "lat": 48.527246,
+   "lon": 2.010747,
+   "start": "2027-01-09T18:00:00",
+   "end": "2027-01-09T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.dourdan.fr/agenda/audition/",
+   "page_url": "https://www.dourdan.fr/agenda/audition/",
+   "summary": "Audition au Centre culturel de Dourdan",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "25 rue des Vergers Saint-Jacques, 91410 Dourdan",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-delicieux-theatre-de-chartres-chartres-2027-01-09",
    "title": "Délicieux",
    "category": "theatre",
@@ -495,8 +552,8 @@
    "lon": 1.486772,
    "start": "2027-01-09T20:30:00",
    "end": "2027-01-09T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg/1280px-Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg",
+   "image_credit": "Photo : Théâtre de Chartres · Elfix / Wikimedia Commons, Public domain",
    "url": "https://www.theatredechartres.fr/spectacles/delicieux-773.html",
    "page_url": "https://www.theatredechartres.fr/spectacles/delicieux-773.html",
    "summary": "Soirée humour à Chartres : Délicieux",
@@ -512,7 +569,8 @@
     "spectacle",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-9ad87f7e-48db-3484-9b46-199d322cabc1",
@@ -590,8 +648,8 @@
    "lon": 1.486772,
    "start": "2027-01-15T20:30:00",
    "end": "2027-01-15T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg/1280px-Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg",
+   "image_credit": "Photo : Théâtre de Chartres · Elfix / Wikimedia Commons, Public domain",
    "url": "https://www.theatredechartres.fr/spectacles/rodeo-775.html",
    "page_url": "https://www.theatredechartres.fr/spectacles/rodeo-775.html",
    "summary": "Soirée humour à Chartres : Rodéo",
@@ -607,7 +665,8 @@
     "spectacle",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-171c5dfe-ec89-3080-b232-c146e5bb00a4",
@@ -676,6 +735,34 @@
    "source": "OpenAgenda (Seeticket)"
   },
   {
+   "id": "rdv-danse-mosaique-par-le-ballet-de-l-ouest-centre-culturel-de-d-dourdan-2027-01-17",
+   "title": "Danse : Mosaïque, par le Ballet de l'Ouest Parisien",
+   "category": "theatre",
+   "venue": "Centre culturel de Dourdan",
+   "city": "Dourdan",
+   "lat": 48.527246,
+   "lon": 2.010747,
+   "start": "2027-01-17T17:00:00",
+   "end": "2027-01-17T19:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.dourdan.fr/agenda/danse/",
+   "page_url": "https://www.dourdan.fr/agenda/danse/",
+   "summary": "Spectacle de danse au Centre culturel de Dourdan",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "25 rue des Vergers Saint-Jacques, 91410 Dourdan",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-77928162",
    "title": "Sélection régionale des Ovinpiades - Rambouillet (78)",
    "category": "culture",
@@ -718,6 +805,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-rendez-vous-des-familles-centre-culturel-de-d-dourdan-2027-01-20",
+   "title": "Rendez-vous des familles",
+   "category": "family",
+   "venue": "Centre culturel de Dourdan",
+   "city": "Dourdan",
+   "lat": 48.527246,
+   "lon": 2.010747,
+   "start": "2027-01-20T14:00:00",
+   "end": "2027-01-20T16:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.dourdan.fr/agenda/rendez-vous-des-familles/",
+   "page_url": "https://www.dourdan.fr/agenda/rendez-vous-des-familles/",
+   "summary": "Après-midi en famille au Centre culturel de Dourdan",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "25 rue des Vergers Saint-Jacques, 91410 Dourdan",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-48838652",
@@ -795,8 +910,8 @@
    "lon": 1.486772,
    "start": "2027-01-22T20:30:00",
    "end": "2027-01-22T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg/1280px-Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg",
+   "image_credit": "Photo : Théâtre de Chartres · Elfix / Wikimedia Commons, Public domain",
    "url": "https://www.theatredechartres.fr/spectacles/laura-domenge-nouveau-spectacle-777.html",
    "page_url": "https://www.theatredechartres.fr/spectacles/laura-domenge-nouveau-spectacle-777.html",
    "summary": "Soirée humour avec Laura Domenge à Chartres",
@@ -812,7 +927,8 @@
     "spectacle",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-8d50e02c-cb7b-3ed2-a778-08cd290f1d9e",
@@ -837,6 +953,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-divertimento-par-le-conservatoire-de-dou-conservatoire-de-dou-dourdan-2027-01-23",
+   "title": "Divertimento par le Conservatoire de Dourdan",
+   "category": "concert",
+   "venue": "Conservatoire de Dourdan",
+   "city": "Dourdan",
+   "lat": 48.530678,
+   "lon": 2.010814,
+   "start": "2027-01-23T17:00:00",
+   "end": "2027-01-23T18:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.dourdan.fr/agenda/divertimento/",
+   "page_url": "https://www.dourdan.fr/agenda/divertimento/",
+   "summary": "Rendez-vous musical du Conservatoire de musique et de danse",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "58 rue de Chartres, 91410 Dourdan",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-laura-domenge-nouveau-spectacle-theatre-de-chartres-chartres-2027-01-23",
    "title": "Laura Domenge : nouveau spectacle",
    "category": "theatre",
@@ -846,8 +990,8 @@
    "lon": 1.486772,
    "start": "2027-01-23T20:30:00",
    "end": "2027-01-23T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg/1280px-Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg",
+   "image_credit": "Photo : Théâtre de Chartres · Elfix / Wikimedia Commons, Public domain",
    "url": "https://www.theatredechartres.fr/spectacles/laura-domenge-nouveau-spectacle-778.html",
    "page_url": "https://www.theatredechartres.fr/spectacles/laura-domenge-nouveau-spectacle-778.html",
    "summary": "Soirée humour avec Laura Domenge à Chartres",
@@ -863,7 +1007,8 @@
     "spectacle",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "rdv-let-s-twist-again-theatre-de-chartres-chartres-2027-01-23",
@@ -875,8 +1020,8 @@
    "lon": 1.486772,
    "start": "2027-01-23T20:30:00",
    "end": "2027-01-23T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg/1280px-Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg",
+   "image_credit": "Photo : Théâtre de Chartres · Elfix / Wikimedia Commons, Public domain",
    "url": "https://www.theatredechartres.fr/spectacles/lets-twist-again--779.html",
    "page_url": "https://www.theatredechartres.fr/spectacles/lets-twist-again--779.html",
    "summary": "Soirée spectacle rétro à Chartres, au rythme du twist",
@@ -892,7 +1037,8 @@
     "spectacle",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-74925988",
@@ -926,8 +1072,8 @@
    "lon": 1.486772,
    "start": "2027-01-26T20:30:00",
    "end": "2027-01-26T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg/1280px-Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg",
+   "image_credit": "Photo : Théâtre de Chartres · Elfix / Wikimedia Commons, Public domain",
    "url": "https://www.theatredechartres.fr/spectacles/la-voix-dun-homme-830.html",
    "page_url": "https://www.theatredechartres.fr/spectacles/la-voix-dun-homme-830.html",
    "summary": "Spectacle musical au Théâtre de Chartres",
@@ -943,7 +1089,8 @@
     "concert",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-72908448",
@@ -1022,8 +1169,8 @@
    "lon": 1.486772,
    "start": "2027-01-30T20:30:00",
    "end": "2027-01-30T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg/1280px-Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg",
+   "image_credit": "Photo : Théâtre de Chartres · Elfix / Wikimedia Commons, Public domain",
    "url": "https://www.theatredechartres.fr/spectacles/clarinette-magique-la-clarinette-dans-tous-ses-etats-781.html",
    "page_url": "https://www.theatredechartres.fr/spectacles/clarinette-magique-la-clarinette-dans-tous-ses-etats-781.html",
    "summary": "Concert à Chartres : Clarinette Magique - La clarinette dans tous ses états",
@@ -1039,7 +1186,8 @@
     "concert",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-37897205-6a65-3d66-947d-bc74015edc0c",
@@ -1062,28 +1210,6 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "oa-60853929",
-   "title": "Yann Guillarme - Libre ! - Tournée",
-   "category": "theatre",
-   "venue": "Centre Culturel E. Desouches",
-   "city": "LUCÉ",
-   "lat": 48.439768,
-   "lon": 1.466867,
-   "start": "2027-02-02T20:30:00",
-   "end": "2027-02-02T22:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/yann-guillarme-libre-tournee-9054517",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/yann-guillarme-libre-tournee-9054517",
-   "summary": "Yann GuillarmeLibre !Un spectacle de Yann Guillarme & KazaMise en scène : KazaDurée : 1h15Libre * : Adjectif",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "oa-34248522",
@@ -1250,8 +1376,8 @@
    "lon": 1.486772,
    "start": "2027-02-06T20:30:00",
    "end": "2027-02-06T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg/1280px-Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg",
+   "image_credit": "Photo : Théâtre de Chartres · Elfix / Wikimedia Commons, Public domain",
    "url": "https://openagenda.com/fnac-spectacles/events/la-couleur-des-souvenirs-5282565",
    "page_url": "https://openagenda.com/fnac-spectacles/events/la-couleur-des-souvenirs-5282565",
    "summary": "Fabio Marra trace un portrait tendre et poignant de Vittorio (Dominique Pinon), un artiste peintre atteint de DMLA, dont le champ visuel diminue peu à peu",
@@ -1260,7 +1386,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-78358545",
@@ -1295,8 +1422,8 @@
    "lon": 1.486772,
    "start": "2027-02-09T20:30:00",
    "end": "2027-02-09T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg/1280px-Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg",
+   "image_credit": "Photo : Théâtre de Chartres · Elfix / Wikimedia Commons, Public domain",
    "url": "https://www.theatredechartres.fr/spectacles/hip-hop-life-785.html",
    "page_url": "https://www.theatredechartres.fr/spectacles/hip-hop-life-785.html",
    "summary": "Théâtre et danse hip-hop à Chartres",
@@ -1312,7 +1439,8 @@
     "concert",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-4233316",
@@ -1522,8 +1650,8 @@
    "lon": 1.486772,
    "start": "2027-02-18T20:30:00",
    "end": "2027-02-18T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg/1280px-Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg",
+   "image_credit": "Photo : Théâtre de Chartres · Elfix / Wikimedia Commons, Public domain",
    "url": "https://openagenda.com/fnac-spectacles/events/la-folle-journee-ou-le-mariage-de-figaro-1498633",
    "page_url": "https://openagenda.com/fnac-spectacles/events/la-folle-journee-ou-le-mariage-de-figaro-1498633",
    "summary": "La folle journée ou le Mariage de FigaroDe BeaumarchaisMise en scène : Léna BrébanAvec : Philippe TorretonLéna Bréban adapte et met superbement en scène le célèbre texte de Beaumarchais « Le Mariage",
@@ -1532,7 +1660,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-94312754",
@@ -1588,8 +1717,8 @@
    "lon": 1.486772,
    "start": "2027-02-23T20:30:00",
    "end": "2027-02-23T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg/1280px-Chartres%2C_Place_de_Ravenne%2C_th%C3%A9%C3%A2tre_municipal.jpg",
+   "image_credit": "Photo : Théâtre de Chartres · Elfix / Wikimedia Commons, Public domain",
    "url": "https://openagenda.com/fnac-spectacles/events/marc-lavoine-dans-la-peau-avec-alain-lanty-au-piano-tournee-8373894",
    "page_url": "https://openagenda.com/fnac-spectacles/events/marc-lavoine-dans-la-peau-avec-alain-lanty-au-piano-tournee-8373894",
    "summary": "Après un premier volet de la tournée Dans la peau en 2021, Marc Lavoine prolonge cette parenthèse rare et intime avec un nouveau rendez-vous en piano-voix",
@@ -1598,7 +1727,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "dt-61f1fcf0-7a6f-38fe-a474-0d234c9d1263",

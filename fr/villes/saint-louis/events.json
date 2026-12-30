@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:23:41",
+ "generated": "2026-12-30T15:30:40",
  "events": [
   {
    "id": "dt-1e33ffbf-0b65-366a-bd3a-1458890e15c9",
@@ -406,7 +406,7 @@
    "lat": 47.58704,
    "lon": 7.565926,
    "start": "2027-01-08T10:00:00",
-   "end": "2027-06-25T23:00:00",
+   "end": "2027-07-16T23:00:00",
    "image": null,
    "image_credit": null,
    "url": null,
@@ -414,7 +414,7 @@
    "summary": "Le Restaurant de la Poste, brasserie-restaurant située au cœur de Saint-Louis, vous invite à une soirée musicale en compagnie de Claire Litzler. Chanteuse, pianiste et percussionniste, l’artiste vous donne rendez-vous dès 19h pour un concert dans une ambiance chaleureuse et conviviale. Réservation conseillée par téléphone ou par mail",
    "price_from": null,
    "free": true,
-   "hours": "6 dates : ven. 8 janv., ven. 5 févr., jeu. 4 mars, ven. 16 avr., ven. 14 mai et ven. 25 juin",
+   "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
@@ -2050,29 +2050,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "dt-856a57a0-257c-3deb-9629-b209d49bef68",
-   "title": "Spectacle - Michael Jackson",
-   "category": "concert",
-   "venue": "Blotzheim",
-   "city": "Blotzheim",
-   "lat": 47.590014,
-   "lon": 7.49532,
-   "start": "2027-02-27T21:00:00",
-   "end": "2027-02-27T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/michael-jackson-the-show-billet/idmanif/672624/idseance/4422470",
-   "page_url": null,
-   "summary": "Le temps d'une soirée exceptionnelle, plongez au cœur de l'univers mythique de Michael Jackson. De Thriller à Billie Jean, en passant par Smooth Criminal et Beat It, redécouvrez tous les grands hits qui ont marqué l'histoire de la musique. Que vous soyez fan de la première heure ou simplement amateur de grands spectacles, préparez-vous à chanter, vibrer et exécuter vos meilleurs moonwalks",
-   "price_from": null,
-   "free": null,
-   "hours": "Heure non précisée (voir l'office de tourisme)",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "time_known": true
-  },
-  {
    "id": "dt-ba604119-7147-38a5-96e1-f064275536b2",
    "title": "Soirée de carnaval",
    "category": "fair",
@@ -2095,26 +2072,27 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "oa-5862062",
-   "title": "Michael Jackson - The Show",
-   "category": "party",
-   "venue": "Casino Barrière Blotzheim",
-   "city": "BLOTZHEIM",
+   "id": "dt-856a57a0-257c-3deb-9629-b209d49bef68",
+   "title": "Spectacle - Michael Jackson",
+   "category": "concert",
+   "venue": "Blotzheim",
+   "city": "Blotzheim",
    "lat": 47.590014,
    "lon": 7.49532,
    "start": "2027-02-27T21:00:00",
    "end": "2027-02-27T23:00:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/michael-jackson-the-show",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/michael-jackson-the-show",
-   "summary": "Le temps d'une soirée exceptionnelle, plongez au cœur de l'univers mythique de Michael Jackson",
+   "url": "https://www.ticketmaster.fr/fr/manifestation/michael-jackson-the-show-billet/idmanif/672624/idseance/4422470",
+   "page_url": null,
+   "summary": "Le temps d'une soirée exceptionnelle, plongez au cœur de l'univers mythique de Michael Jackson. De Thriller à Billie Jean, en passant par Smooth Criminal et Beat It, redécouvrez tous les grands hits qui ont marqué l'histoire de la musique. Que vous soyez fan de la première heure ou simplement amateur de grands spectacles, préparez-vous à chanter, vibrer et exécuter vos meilleurs moonwalks",
    "price_from": null,
    "free": null,
-   "hours": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "time_known": true
   },
   {
    "id": "dt-61f38c4d-473d-33c6-9678-dbc3f02e41fa",

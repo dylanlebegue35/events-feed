@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:24:08",
+ "generated": "2026-12-30T15:31:07",
  "events": [
   {
    "id": "dt-2633a55b-1b59-329c-a815-83b1b317d111",
@@ -91,28 +91,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "tm-ZkyMmBwZ1A7178f",
-   "title": "Theatre Antique d'Orange",
-   "category": "theatre",
-   "venue": "THEATRE ANTIQUE",
-   "city": "Orange",
-   "lat": 44.135959,
-   "lon": 4.807595,
-   "start": "2026-12-30T09:00:00",
-   "end": "2026-12-31T09:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/theatre-antique-d-orange-billet/idmanif/651437/idtier/18864121",
-   "page_url": null,
-   "summary": "THEATRE ANTIQUE D'ORANGE à Orange, THEATRE ANTIQUE",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster"
-  },
-  {
    "id": "dt-e6497b61-01d8-3ef0-91bd-038ce87b30bf",
    "title": "Feu d'artifice de Noël",
    "category": "sport",
@@ -133,6 +111,29 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "tm-ZkyMmBwZ1A71784",
+   "title": "Theatre Antique d'Orange",
+   "category": "theatre",
+   "venue": "THEATRE ANTIQUE",
+   "city": "Orange",
+   "lat": 44.135959,
+   "lon": 4.807595,
+   "start": "2026-12-31T09:00:00",
+   "end": "2026-12-31T09:00:00",
+   "image": "https://theatre-antique.com/wp-content/uploads/2025/01/OS2.jpg",
+   "image_credit": "Photo : THEATRE ANTIQUE · site officiel",
+   "url": "https://www.ticketmaster.fr/fr/manifestation/theatre-antique-d-orange-billet/idmanif/651437/idtier/18864121",
+   "page_url": null,
+   "summary": "THEATRE ANTIQUE D'ORANGE à Orange, THEATRE ANTIQUE",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "dt-3bfc64a1-6282-30d7-ab8a-5c8e3d723e58",
@@ -188,8 +189,8 @@
    "lon": 4.694211,
    "start": "2026-12-31T10:00:00",
    "end": "2026-12-31T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.monsamm.com/gallery/644a3d9e117750.80847495-xl.webp",
+   "image_credit": "Photo : Hôtel-Restaurant le Domaine des Oliviers · site officiel",
    "url": null,
    "page_url": null,
    "summary": "Menu avec apéritif de bienvenue et accord mets & vins. Possibilité de formules dîner du réveillon & nuit à l'hôtel",
@@ -198,7 +199,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-f667a1b4-0d06-32c9-8b91-6e8b11117be2",
@@ -232,8 +234,8 @@
    "lon": 4.694211,
    "start": "2027-01-01T10:00:00",
    "end": "2027-01-01T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.monsamm.com/gallery/644a3d9e117750.80847495-xl.webp",
+   "image_credit": "Photo : Hôtel-Restaurant le Domaine des Oliviers · site officiel",
    "url": null,
    "page_url": null,
    "summary": "Première résolution de 2027 : se faire plaisir autour d'une belle table !",
@@ -242,7 +244,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-f797e6b8-81fe-335d-82a4-374e23be9c8d",
@@ -701,28 +704,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "oa-33086948",
-   "title": "Bénabar, Tournée",
-   "category": "culture",
-   "venue": "SALLE GEORGES FONTAINE",
-   "city": "ST PAUL TROIS CHATEAUX",
-   "lat": 44.345789,
-   "lon": 4.763089,
-   "start": "2027-02-06T20:30:00",
-   "end": "2027-02-06T22:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/benabar-tournee-7741157",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/benabar-tournee-7741157",
-   "summary": "Bénabar revient !",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "dt-c17d40d1-14fc-3d6c-96d1-fc7bd618eb79",
    "title": "Concert d'orgue : Sylvie Pérez",
    "category": "concert",
@@ -928,19 +909,20 @@
    "city": "Bagnols-sur-Cèze",
    "lat": 44.159036,
    "lon": 4.620599,
-   "start": "2027-02-28T10:00:00",
+   "start": "2027-02-28T14:30:00",
    "end": "2027-02-28T23:00:00",
    "image": null,
    "image_credit": null,
-   "url": null,
-   "page_url": null,
+   "url": "https://openagenda.com/fnac-spectacles/events/celtic-kanan-9615345",
+   "page_url": "https://openagenda.com/fnac-spectacles/events/celtic-kanan-9615345",
    "summary": "Avec ce nouveau spectacle, embarquez aux côtés de l’équipage de Celtic Kanan pour un voyage enivrant et une épopée intense au cœur des terres celtiques. Laissez-vous transporter dans l’ambiance festive et la magie des pubs et ports d’Irlande, d’Écosse",
    "price_from": 39.0,
    "free": null,
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "time_known": true
   }
  ]
 }

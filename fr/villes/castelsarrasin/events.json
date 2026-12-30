@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:24:40",
+ "generated": "2026-12-30T15:31:38",
  "events": [
   {
    "id": "dt-c2d8b4c5-137a-38bf-a99f-29f6f75cbe58",
@@ -113,6 +113,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-concert-royal-des-harmonies-du-departeme-espace-descazeaux-castelsarrasin-2027-01-10",
+   "title": "Concert Royal des harmonies du département",
+   "category": "concert",
+   "venue": "Espace Descazeaux",
+   "city": "Castelsarrasin",
+   "lat": 44.037215,
+   "lon": 1.110747,
+   "start": "2027-01-10T16:00:00",
+   "end": "2027-01-10T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-castelsarrasin.fr/agenda/article/musique-concert-royal",
+   "page_url": "https://www.ville-castelsarrasin.fr/agenda/article/musique-concert-royal",
+   "summary": "Les harmonies du Tarn-et-Garonne réunies pour fêter la nouvelle année",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "place Omer Sarraut, 82100 Castelsarrasin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-6ed6c818-8fdc-367e-811b-0f2891a2f9a6",
    "title": "Cinéma à Lauzerte : \"Oklahoma honey\"",
    "category": "cinema",
@@ -144,8 +172,8 @@
    "lon": 1.353068,
    "start": "2027-01-15T19:30:00",
    "end": "2027-05-14T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Stade_Sapiac_-_Tribune_Pr%C3%A9sidentielle.jpg/1280px-Stade_Sapiac_-_Tribune_Pr%C3%A9sidentielle.jpg",
+   "image_credit": "Photo : Stade de Sapiac · DadC82 / Wikimedia Commons, CC BY-SA 3.0",
    "url": null,
    "page_url": null,
    "summary": "Vibrez et venez vivre l'expérience des matchs de l'USM en PRO D2 à domicile à la cuvette de Sapiac !",
@@ -154,7 +182,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-49996007",
@@ -223,6 +252,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-siyotanka-en-concert-espace-descazeaux-castelsarrasin-2027-01-17",
+   "title": "Siyotanka en concert",
+   "category": "concert",
+   "venue": "Espace Descazeaux",
+   "city": "Castelsarrasin",
+   "lat": 44.037215,
+   "lon": 1.110747,
+   "start": "2027-01-17T16:00:00",
+   "end": "2027-01-17T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-castelsarrasin.fr/agenda/article/musique-syotanka",
+   "page_url": "https://www.ville-castelsarrasin.fr/agenda/article/musique-syotanka",
+   "summary": "Concert gratuit à l'Espace Descazeaux",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "place Omer Sarraut, 82100 Castelsarrasin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-4ec59b37-0bf3-3fb2-b204-7cc3026d2afe",
    "title": "Marcel & Monsieur Pagnol",
    "category": "cinema",
@@ -289,6 +346,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-nuits-de-la-lecture-soiree-etoilee-mediatheque-de-caste-castelsarrasin-2027-01-22",
+   "title": "Nuits de la lecture : soirée étoilée",
+   "category": "culture",
+   "venue": "Médiathèque de Castelsarrasin",
+   "city": "Castelsarrasin",
+   "lat": 44.036918,
+   "lon": 1.110207,
+   "start": "2027-01-22T18:00:00",
+   "end": "2027-01-22T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-castelsarrasin.fr/agenda/article/les-nuits-de-la-lecture",
+   "page_url": "https://www.ville-castelsarrasin.fr/agenda/article/les-nuits-de-la-lecture",
+   "summary": "Soirée à la médiathèque avec spectacle de 18h30 à 19h30 sur inscription",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "1 rue du Collège, 82100 Castelsarrasin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-38878271",
    "title": "Coups du sort",
    "category": "culture",
@@ -331,6 +416,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "rdv-parents-soiree-humour-espace-descazeaux-castelsarrasin-2027-01-23",
+   "title": "Parents, soirée humour",
+   "category": "theatre",
+   "venue": "Espace Descazeaux",
+   "city": "Castelsarrasin",
+   "lat": 44.037215,
+   "lon": 1.110747,
+   "start": "2027-01-23T21:00:00",
+   "end": "2027-01-23T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-castelsarrasin.fr/agenda/article/humour-parents",
+   "page_url": "https://www.ville-castelsarrasin.fr/agenda/article/humour-parents",
+   "summary": "Spectacle d'humour à l'Espace Descazeaux, gratuit pour les moins de 12 ans",
+   "price_from": 15.0,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "place Omer Sarraut, 82100 Castelsarrasin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-77343646",
@@ -377,6 +490,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-agathe-et-la-fabrikado-mediatheque-de-caste-castelsarrasin-2027-01-27",
+   "title": "Agathe et la Fabrikado",
+   "category": "family",
+   "venue": "Médiathèque de Castelsarrasin",
+   "city": "Castelsarrasin",
+   "lat": 44.036918,
+   "lon": 1.110207,
+   "start": "2027-01-27T16:00:00",
+   "end": "2027-01-27T17:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-castelsarrasin.fr/agenda/article/jeune-public-agathe-et-la-fabrikado",
+   "page_url": "https://www.ville-castelsarrasin.fr/agenda/article/jeune-public-agathe-et-la-fabrikado",
+   "summary": "Spectacle jeune public gratuit sur réservation",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "1 rue du Collège, 82100 Castelsarrasin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-c40233f8-a207-3280-a5ac-e24915b69b1c",
    "title": "Cinéma à Lauzerte : \"Le Chant des Oliviers\"",
    "category": "cinema",
@@ -419,6 +560,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-alors-raconte-un-dernier-pour-la-route-espace-descazeaux-castelsarrasin-2027-01-29",
+   "title": "Alors... Raconte : Un dernier pour la route",
+   "category": "theatre",
+   "venue": "Espace Descazeaux",
+   "city": "Castelsarrasin",
+   "lat": 44.037215,
+   "lon": 1.110747,
+   "start": "2027-01-29T20:30:00",
+   "end": "2027-01-29T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-castelsarrasin.fr/agenda/article/alors-raconte-un-dernier-pour-la-route",
+   "page_url": "https://www.ville-castelsarrasin.fr/agenda/article/alors-raconte-un-dernier-pour-la-route",
+   "summary": "Spectacle à l'Espace Descazeaux",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "place Omer Sarraut, 82100 Castelsarrasin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-41770764",
@@ -487,6 +656,34 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
+   "id": "rdv-guitarisiaque-avec-mark-jensen-espace-descazeaux-castelsarrasin-2027-01-30",
+   "title": "Guitarisiaque avec Mark Jensen",
+   "category": "concert",
+   "venue": "Espace Descazeaux",
+   "city": "Castelsarrasin",
+   "lat": 44.037215,
+   "lon": 1.110747,
+   "start": "2027-01-30T20:30:00",
+   "end": "2027-01-30T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-castelsarrasin.fr/agenda/article/musique-guitarisiaque-mark-jensen",
+   "page_url": "https://www.ville-castelsarrasin.fr/agenda/article/musique-guitarisiaque-mark-jensen",
+   "summary": "Concert de guitare gratuit à l'Espace Descazeaux",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "place Omer Sarraut, 82100 Castelsarrasin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7oOxF",
    "title": "Le Diner de Conde",
    "category": "theatre",
@@ -540,8 +737,8 @@
    "lon": 1.353625,
    "start": "2027-01-31T17:00:00",
    "end": "2027-01-31T19:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Montauban_-_Olympe_de_Gouges_theater.jpg/1280px-Montauban_-_Olympe_de_Gouges_theater.jpg",
+   "image_credit": "Photo : THEATRE OLYMPE DE GOUGES · Didier Descouens / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://openagenda.com/fnac-spectacles/events/quatuor-zaide-9079969",
    "page_url": "https://openagenda.com/fnac-spectacles/events/quatuor-zaide-9079969",
    "summary": "Le très en vue Quatuor Zaïde affirme avec éclat sa singularité inspirante au gré d’une carrière internationale qui le conduit dans les plus prestigieuses salles du monde",
@@ -550,7 +747,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "dt-45a7c0cc-686a-3a51-a954-14232b88f915",
@@ -617,6 +815,34 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-cine-gouter-leo-le-chant-des-oceans-cinema-vox-de-castel-castelsarrasin-2027-02-10",
+   "title": "Ciné-goûter : Léo, le chant des océans",
+   "category": "family",
+   "venue": "Cinéma Vox de Castelsarrasin",
+   "city": "Castelsarrasin",
+   "lat": 44.037319,
+   "lon": 1.109842,
+   "start": "2027-02-10T15:00:00",
+   "end": "2027-02-10T17:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-castelsarrasin.fr/agenda/article/cine-gouter-leo-le-chant-des-oceans",
+   "page_url": "https://www.ville-castelsarrasin.fr/agenda/article/cine-gouter-leo-le-chant-des-oceans",
+   "summary": "Séance de cinéma avec goûter pour les enfants, réservation conseillée",
+   "price_from": 4.0,
+   "free": false,
+   "price_note": "adulte 4,80 €",
+   "hours": null,
+   "address": "11 rue du Collège, 82100 Castelsarrasin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7oxxA",
@@ -881,6 +1107,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-culottee-soiree-humour-espace-descazeaux-castelsarrasin-2027-02-26",
+   "title": "Culottée, soirée humour",
+   "category": "theatre",
+   "venue": "Espace Descazeaux",
+   "city": "Castelsarrasin",
+   "lat": 44.037215,
+   "lon": 1.110747,
+   "start": "2027-02-26T21:00:00",
+   "end": "2027-02-26T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-castelsarrasin.fr/agenda/article/humour-culottee",
+   "page_url": "https://www.ville-castelsarrasin.fr/agenda/article/humour-culottee",
+   "summary": "Spectacle d'humour à l'Espace Descazeaux, gratuit pour les moins de 12 ans",
+   "price_from": 25.0,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "place Omer Sarraut, 82100 Castelsarrasin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7u-a_",

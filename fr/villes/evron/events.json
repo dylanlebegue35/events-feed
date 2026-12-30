@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:26:06",
+ "generated": "2026-12-30T15:33:04",
  "events": [
   {
    "id": "dt-feeac356-e774-34ee-8359-c3307d7470ce",
@@ -77,8 +77,8 @@
    "lon": -0.3484523,
    "start": "2026-12-30T10:00:00",
    "end": "2026-12-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Panoss.jpg/1280px-Panoss.jpg",
+   "image_credit": "Photo : Chateau de Sainte Suzanne · Jp.morteveille / Wikimedia Commons, CC BY-SA 3.0",
    "url": null,
    "page_url": null,
    "summary": "Découverte du château de Sainte-Suzanne à la lueur des lanternes",
@@ -87,7 +87,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-428aa036-1571-330d-a5a0-049e56e0b95c",
@@ -99,8 +100,8 @@
    "lon": -0.4976329,
    "start": "2026-12-30T10:00:00",
    "end": "2026-12-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Jublains_museum.JPG/1280px-Jublains_museum.JPG",
+   "image_credit": "Photo : Musée archéologique de Jublains · Pascal Radigue / Wikimedia Commons, CC BY 3.0",
    "url": null,
    "page_url": null,
    "summary": "RDV au Musée archéologique de Jublains pour un atelier familles !",
@@ -109,7 +110,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-7b26eaaa-4a97-307e-93f6-414bb77e861f",
@@ -143,8 +145,8 @@
    "lon": -0.4976329,
    "start": "2026-12-30T10:00:00",
    "end": "2027-01-03T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Jublains_museum.JPG/1280px-Jublains_museum.JPG",
+   "image_credit": "Photo : Musée archéologique de Jublains · Pascal Radigue / Wikimedia Commons, CC BY 3.0",
    "url": null,
    "page_url": null,
    "summary": "RDV au Musée de Jublains pour une visite guidée !",
@@ -153,7 +155,8 @@
    "hours": "3 dates : mer. 30 déc., sam. 2 et dim. 3 janv.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-f8e491f0-edb1-32a2-9901-29362f88d39b",
@@ -420,6 +423,28 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "pdl-8b9cfc366c330dc0",
+   "title": "Ma région Virtuose - Les Anches Hantées",
+   "category": "concert",
+   "venue": "Parking",
+   "city": "Vimartin-sur-Orthe",
+   "lat": 48.2105924,
+   "lon": -0.2065339,
+   "start": "2027-01-09T10:30:00",
+   "end": "2027-01-09T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Ma région Virtuose - Les Anches Hantées à Vimartin-sur-Orthe",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+  },
+  {
    "id": "dt-f8a6768e-c034-32c7-a59b-93635dbe43e2",
    "title": "Spectacle Remi Comptines : La Totomobile en fête",
    "category": "theatre",
@@ -441,28 +466,6 @@
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)",
    "time_known": true
-  },
-  {
-   "id": "pdl-8b9cfc366c330dc0",
-   "title": "Ma région Virtuose - Les Anches Hantées",
-   "category": "concert",
-   "venue": "Parking",
-   "city": "Vimartin-sur-Orthe",
-   "lat": 48.2105924,
-   "lon": -0.2065339,
-   "start": "2027-01-09T10:30:00",
-   "end": "2027-01-09T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Ma région Virtuose - Les Anches Hantées à Vimartin-sur-Orthe",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
   },
   {
    "id": "tm-ZkyMmBwZ1A7adko",
@@ -639,28 +642,6 @@
    "audience": [],
    "tags": [],
    "source": "Pays de la Loire (offices de tourisme, ODbL)"
-  },
-  {
-   "id": "dt-4932dd94-23d3-316a-a7ee-302512b5a64c",
-   "title": "Appel a Participation - La Semaine des Droits des Femmes",
-   "category": "party",
-   "venue": "Guibs Beer",
-   "city": "Mayenne",
-   "lat": 48.2847683,
-   "lon": -0.6253641,
-   "start": "2027-01-16T10:00:00",
-   "end": "2027-02-20T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.guibsbeer.fr/",
-   "page_url": null,
-   "summary": "Guibs Beer vous propose une soirée jeux",
-   "price_from": null,
-   "free": null,
-   "hours": "2 dates : sam. 16 janv. et sam. 20 févr.",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "pdl-bc6c9a8cab412db9",
@@ -1310,8 +1291,8 @@
    "lon": -0.6231078,
    "start": "2027-02-11T10:00:00",
    "end": "2027-02-14T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Mayenne_-_Chapelle_des_Calvairiennes_-_PA00109557_-_003.jpg/1280px-Mayenne_-_Chapelle_des_Calvairiennes_-_PA00109557_-_003.jpg",
+   "image_credit": "Photo : Chapelle des Calvairiennes · Thesupermat / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.kiosque-mayenne.org/kiosque-mayenne_53-tours-6_306.phtml",
    "page_url": null,
    "summary": "Le Kiosque et les étudiant.es e design d'objet et design graphique de l'EESAB site de Rennes vous présentent Dessiner le temps",
@@ -1320,7 +1301,8 @@
    "hours": "3 dates : jeu. 11, ven. 12 et sam. 13 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7u7Je",
@@ -1640,8 +1622,8 @@
    "lon": -0.4976329,
    "start": "2027-02-21T10:00:00",
    "end": "2027-02-28T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Jublains_museum.JPG/1280px-Jublains_museum.JPG",
+   "image_credit": "Photo : Musée archéologique de Jublains · Pascal Radigue / Wikimedia Commons, CC BY 3.0",
    "url": null,
    "page_url": null,
    "summary": "RDV au Musée de Jublains pour une visite guidée !",
@@ -1650,7 +1632,8 @@
    "hours": "3 dates : dim. 21, ven. 26 et dim. 28 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "pdl-31587ad7dcbf7407",
@@ -1662,8 +1645,8 @@
    "lon": -0.4976329,
    "start": "2027-02-21T15:00:00",
    "end": "2027-02-21T16:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Jublains_museum.JPG/1280px-Jublains_museum.JPG",
+   "image_credit": "Photo : Musée archéologique de Jublains · Pascal Radigue / Wikimedia Commons, CC BY 3.0",
    "url": null,
    "page_url": null,
    "summary": "CONCERT AU MUSEE : DUO ROPA à Jublains",
@@ -1672,7 +1655,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+   "source": "Pays de la Loire (offices de tourisme, ODbL)",
+   "image_lieu": true
   },
   {
    "id": "dt-64089332-db1f-3593-9ef2-3fbfd0e1827a",
@@ -1728,8 +1712,8 @@
    "lon": -0.4976329,
    "start": "2027-02-24T14:30:00",
    "end": "2027-02-24T16:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Jublains_museum.JPG/1280px-Jublains_museum.JPG",
+   "image_credit": "Photo : Musée archéologique de Jublains · Pascal Radigue / Wikimedia Commons, CC BY 3.0",
    "url": null,
    "page_url": null,
    "summary": "ATELIER FAMILLE L'ECRITURE A L'EPOQUE ROMAINE à Jublains",
@@ -1738,7 +1722,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Pays de la Loire (offices de tourisme, ODbL)"
+   "source": "Pays de la Loire (offices de tourisme, ODbL)",
+   "image_lieu": true
   }
  ]
 }

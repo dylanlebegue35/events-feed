@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:23:49",
+ "generated": "2026-12-30T15:30:48",
  "events": [
   {
    "id": "dt-f5624017-3f53-3fa3-bbb0-86c18ba907dc",
@@ -99,8 +99,8 @@
    "lon": -1.294801,
    "start": "2027-01-05T10:00:00",
    "end": "2027-01-05T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/W1459-StGeorgesDM_79412.jpg/1280px-W1459-StGeorgesDM_79412.jpg",
+   "image_credit": "Photo : Saint-Georges-de-Montaigu · Llann Wé² / Wikimedia Commons, CC BY-SA 3.0",
    "url": null,
    "page_url": null,
    "summary": "MECANISME DU CLIMAT - Conférence à Montaigu-Vendée",
@@ -109,7 +109,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-4314c52a-d393-364b-84c8-10b460ccd847",
@@ -156,6 +157,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-les-mercredis-du-jeu-mediatheque-de-valle-vallet-2027-01-06",
+   "title": "Les mercredis du jeu",
+   "category": "family",
+   "venue": "Médiathèque de Vallet",
+   "city": "Vallet",
+   "lat": 47.162135,
+   "lon": -1.268075,
+   "start": "2027-01-06T16:30:00",
+   "end": "2027-01-06T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.vallet.fr/evenement/les-mercredis-du-jeu/2027-01-06/",
+   "page_url": "https://www.vallet.fr/evenement/les-mercredis-du-jeu/2027-01-06/",
+   "summary": "Jeux en entrée libre à la médiathèque de Vallet, le mercredi après-midi",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "16 rue Émile Gabory, 44330 Vallet",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-6db1343a-b4e2-30f0-950e-232264e92fdd",
    "title": "HAPPY APOCALYPSE - Théâtre",
    "category": "theatre",
@@ -200,6 +229,90 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-les-samedis-du-jeu-realite-virtuelle-mediatheque-de-valle-vallet-2027-01-09",
+   "title": "Les samedis du jeu : réalité virtuelle",
+   "category": "family",
+   "venue": "Médiathèque de Vallet",
+   "city": "Vallet",
+   "lat": 47.162135,
+   "lon": -1.268075,
+   "start": "2027-01-09T14:30:00",
+   "end": "2027-01-09T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.vallet.fr/evenement/les-samedis-du-jeu-2/",
+   "page_url": "https://www.vallet.fr/evenement/les-samedis-du-jeu-2/",
+   "summary": "Session multijoueur en réalité virtuelle à la médiathèque, entrée libre dès 13 ans",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "16 rue Émile Gabory, 44330 Vallet",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-vin-chaud-sur-le-marche-de-vallet-mairie-de-vallet-par-vallet-2027-01-10",
+   "title": "Vin chaud sur le marché de Vallet",
+   "category": "food",
+   "venue": "Mairie de Vallet, parvis",
+   "city": "Vallet",
+   "lat": 47.162199,
+   "lon": -1.266932,
+   "start": "2027-01-10T10:00:00",
+   "end": "2027-01-10T13:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.vallet.fr/evenement/vin-chaud-sur-le-marche/",
+   "page_url": "https://www.vallet.fr/evenement/vin-chaud-sur-le-marche/",
+   "summary": "Vin chaud ou chocolat chaud avec les élus pendant le marché",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "11 rue François Luneau, 44330 Vallet",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "food"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-conference-1598-nantes-et-l-histoire-cinema-le-cep-vallet-2027-01-11",
+   "title": "Conférence : 1598, Nantes et l'Histoire",
+   "category": "culture",
+   "venue": "Cinéma Le Cep",
+   "city": "Vallet",
+   "lat": 47.162517,
+   "lon": -1.264107,
+   "start": "2027-01-11T14:30:00",
+   "end": "2027-01-11T16:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.vallet.fr/evenement/conference-19/",
+   "page_url": "https://www.vallet.fr/evenement/conference-19/",
+   "summary": "Conférence de Guy Saupin organisée par l'Université permanente",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "8 boulevard Évariste Dejoie, 44330 Vallet",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-99959802-63f0-3af9-a39c-8b0687416204",
    "title": "TOUT CONTRE LA TERRE - Théâtre",
    "category": "theatre",
@@ -242,6 +355,28 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "pdl-83c2adf07cd7418b",
+   "title": "Ciné-débat Sur la ligne de train Nantes - Legé",
+   "category": "cinema",
+   "venue": "Legé",
+   "city": "Legé",
+   "lat": 46.8850428,
+   "lon": -1.5983147,
+   "start": "2027-01-15T20:45:00",
+   "end": "2027-01-15T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Ciné-débat Sur la ligne de train Nantes - Legé à Legé",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Pays de la Loire (offices de tourisme, ODbL)"
   },
   {
    "id": "dt-ecebaa4f-b669-3022-9e30-010d601f2063",
@@ -354,6 +489,34 @@
    "source": "OpenAgenda (Agence C'est à Dire)"
   },
   {
+   "id": "rdv-les-bouffons-jouent-hibernatus-le-champilambart-vallet-2027-01-22",
+   "title": "Les Bouffons jouent Hibernatus",
+   "category": "theatre",
+   "venue": "Le Champilambart",
+   "city": "Vallet",
+   "lat": 47.165141,
+   "lon": -1.265708,
+   "start": "2027-01-22T20:30:00",
+   "end": "2027-01-22T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.vallet.fr/evenement/theatre-les-bouffons-3/2027-01-22/",
+   "page_url": "https://www.vallet.fr/evenement/theatre-les-bouffons-3/2027-01-22/",
+   "summary": "La troupe Les Bouffons joue Hibernatus, de Jean Bernard-Luc, au Champilambart",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "13 route des Dorices, 44330 Vallet",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-989af2ca-6f62-3c5e-94fa-33e768261679",
    "title": "MONSIEUR JO - Théâtre par les 3 Coups",
    "category": "theatre",
@@ -420,6 +583,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-les-bouffons-jouent-hibernatus-le-champilambart-vallet-2027-01-23",
+   "title": "Les Bouffons jouent Hibernatus",
+   "category": "theatre",
+   "venue": "Le Champilambart",
+   "city": "Vallet",
+   "lat": 47.165141,
+   "lon": -1.265708,
+   "start": "2027-01-23T20:30:00",
+   "end": "2027-01-23T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.vallet.fr/evenement/theatre-les-bouffons-3/2027-01-23/",
+   "page_url": "https://www.vallet.fr/evenement/theatre-les-bouffons-3/2027-01-23/",
+   "summary": "La troupe Les Bouffons joue Hibernatus, de Jean Bernard-Luc, au Champilambart",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "13 route des Dorices, 44330 Vallet",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-2dceb448-ce43-3d4a-894e-073eff05d4ac",
    "title": "MEGA LOTO - Lions Club",
    "category": "sport",
@@ -440,6 +631,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-les-bouffons-jouent-hibernatus-le-champilambart-vallet-2027-01-24",
+   "title": "Les Bouffons jouent Hibernatus",
+   "category": "theatre",
+   "venue": "Le Champilambart",
+   "city": "Vallet",
+   "lat": 47.165141,
+   "lon": -1.265708,
+   "start": "2027-01-24T15:00:00",
+   "end": "2027-01-24T16:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.vallet.fr/evenement/theatre-les-bouffons-3/2027-01-24/",
+   "page_url": "https://www.vallet.fr/evenement/theatre-les-bouffons-3/2027-01-24/",
+   "summary": "La troupe Les Bouffons joue Hibernatus, de Jean Bernard-Luc, au Champilambart",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "13 route des Dorices, 44330 Vallet",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-359ad52e-69fb-35d1-9c4a-2c76a4733c5b",
@@ -561,8 +780,8 @@
    "lon": -1.294801,
    "start": "2027-02-02T10:00:00",
    "end": "2027-02-02T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/W1459-StGeorgesDM_79412.jpg/1280px-W1459-StGeorgesDM_79412.jpg",
+   "image_credit": "Photo : Saint-Georges-de-Montaigu · Llann Wé² / Wikimedia Commons, CC BY-SA 3.0",
    "url": null,
    "page_url": null,
    "summary": "LE MUR DE BERLIN ET L'INCROYABLE DEVELOPPEMENT DES MURS DANS LE MONDE - Conférence à Montaigu-Vendée",
@@ -571,7 +790,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-17445845",
@@ -704,6 +924,28 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "pdl-cab56db2036f53a1",
+   "title": "Projection Sur la ligne de train Nantes - Legé",
+   "category": "cinema",
+   "venue": "Legé",
+   "city": "Legé",
+   "lat": 46.8850428,
+   "lon": -1.5983147,
+   "start": "2027-02-13T18:00:00",
+   "end": "2027-02-13T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Projection Sur la ligne de train Nantes - Legé à Legé",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Pays de la Loire (offices de tourisme, ODbL)"
   },
   {
    "id": "dt-e6aecd24-610e-3537-97cd-99d5f74b47ff",

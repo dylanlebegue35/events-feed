@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:26:55",
+ "generated": "2026-12-30T15:33:52",
  "events": [
   {
    "id": "dt-9ef168f4-bb6a-393d-a887-852aaa8f9169",
@@ -97,7 +97,7 @@
    "city": "Fenouillet",
    "lat": 43.679397,
    "lon": 1.390632,
-   "start": "2026-12-30T10:00:00",
+   "start": "2026-12-30T14:30:00",
    "end": "2027-01-29T18:00:00",
    "image": "https://img.openagenda.com/main/a4180221710f4013aef3379b12423252.base.image.jpg",
    "image_credit": null,
@@ -134,6 +134,28 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "oa-98713247",
+   "title": "Balade photographique",
+   "category": "outdoor",
+   "venue": "Maison de la biodiversité",
+   "city": "Paulhac",
+   "lat": 43.774054,
+   "lon": 1.565171,
+   "start": "2026-12-31T14:00:00",
+   "end": "2026-12-31T16:00:00",
+   "image": "https://img.openagenda.com/main/9680ec41c5d0490191329ad688d3afe4.base.image.jpg",
+   "image_credit": "AUDREY THIBOUST",
+   "url": "https://openagenda.com/haute-garonne-le-departement/events/balade-photographique-4846610",
+   "page_url": "https://openagenda.com/haute-garonne-le-departement/events/balade-photographique-4846610",
+   "summary": "Réussir à prendre la photo de ses rêves !",
+   "price_from": null,
+   "free": true,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (La Maison de la biodiversité)"
+  },
+  {
    "id": "dt-c2d8b4c5-137a-38bf-a99f-29f6f75cbe58",
    "title": "Le bon plan",
    "category": "theatre",
@@ -155,28 +177,6 @@
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)",
    "time_known": true
-  },
-  {
-   "id": "oa-98713247",
-   "title": "Balade photographique",
-   "category": "outdoor",
-   "venue": "Maison de la biodiversité",
-   "city": "Paulhac",
-   "lat": 43.774054,
-   "lon": 1.565171,
-   "start": "2026-12-31T14:00:00",
-   "end": "2026-12-31T16:00:00",
-   "image": "https://img.openagenda.com/main/9680ec41c5d0490191329ad688d3afe4.base.image.jpg",
-   "image_credit": "AUDREY THIBOUST",
-   "url": "https://openagenda.com/haute-garonne-le-departement/events/balade-photographique-4846610",
-   "page_url": "https://openagenda.com/haute-garonne-le-departement/events/balade-photographique-4846610",
-   "summary": "Réussir à prendre la photo de ses rêves !",
-   "price_from": null,
-   "free": true,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (La Maison de la biodiversité)"
   },
   {
    "id": "tm-ZkyMmBwZ1A7uAvo",
@@ -377,6 +377,62 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-heure-des-petites-oreilles-mediatheque-leon-eeckhoutte-villemur-sur-2027-01-09",
+   "title": "Heure des petites oreilles",
+   "category": "family",
+   "venue": "Médiathèque Léon Eeckhoutte",
+   "city": "Villemur-sur-Tarn",
+   "lat": 43.855652,
+   "lon": 1.480531,
+   "start": "2027-01-09T11:00:00",
+   "end": "2027-01-09T12:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.mairie-villemur-sur-tarn.fr/site/agenda/lagenda-des-manifestations-a-villemur/heure-des-petites-oreilles-4805725",
+   "page_url": "https://www.mairie-villemur-sur-tarn.fr/site/agenda/lagenda-des-manifestations-a-villemur/heure-des-petites-oreilles-4805725",
+   "summary": "Des histoires pour les enfants à la médiathèque",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Avenue Léon Eeckhoutte, 31340 Villemur-sur-Tarn",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-cinema-gratuit-camembert-puis-dune-3-les-greniers-du-roy-villemur-sur-tarn-2027-01-09",
+   "title": "Cinéma gratuit : Camembert puis Dune 3",
+   "category": "cinema",
+   "venue": "Les Greniers du Roy",
+   "city": "Villemur-sur-Tarn",
+   "lat": 43.865218,
+   "lon": 1.505679,
+   "start": "2027-01-09T18:00:00",
+   "end": "2027-01-09T23:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.mairie-villemur-sur-tarn.fr/site/cinema-gratuit-en-janvier-decouvrez-la-programmation/",
+   "page_url": "https://www.mairie-villemur-sur-tarn.fr/site/cinema-gratuit-en-janvier-decouvrez-la-programmation/",
+   "summary": "Deux films offerts : Camembert à 18 h et Dune, troisième partie à 21 h, sans réservation",
+   "price_from": null,
+   "free": true,
+   "price_note": "entrée libre",
+   "hours": null,
+   "address": "4 Rue de l'Hospice, 31340 Villemur-sur-Tarn",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "cinema"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-20501096",
    "title": "Soirée Back to the 80's - Flash Gordon",
    "category": "party",
@@ -487,6 +543,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-cinema-gratuit-en-famille-leo-le-chant-les-greniers-du-roy-villemur-sur-tarn-2027-01-10",
+   "title": "Cinéma gratuit en famille : Léo, le chant des océans",
+   "category": "cinema",
+   "venue": "Les Greniers du Roy",
+   "city": "Villemur-sur-Tarn",
+   "lat": 43.865218,
+   "lon": 1.505679,
+   "start": "2027-01-10T15:00:00",
+   "end": "2027-01-10T16:36:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.mairie-villemur-sur-tarn.fr/site/cinema-gratuit-en-janvier-decouvrez-la-programmation/",
+   "page_url": "https://www.mairie-villemur-sur-tarn.fr/site/cinema-gratuit-en-janvier-decouvrez-la-programmation/",
+   "summary": "Film d'animation offert aux enfants et aux familles, sans réservation",
+   "price_from": null,
+   "free": true,
+   "price_note": "entrée libre",
+   "hours": null,
+   "address": "4 Rue de l'Hospice, 31340 Villemur-sur-Tarn",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "cinema"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-801edafb-e28c-3f10-9052-181537a351fd",
    "title": "Match PRO D2 à Sapiac",
    "category": "sport",
@@ -496,8 +580,8 @@
    "lon": 1.353068,
    "start": "2027-01-15T19:30:00",
    "end": "2027-05-14T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Stade_Sapiac_-_Tribune_Pr%C3%A9sidentielle.jpg/1280px-Stade_Sapiac_-_Tribune_Pr%C3%A9sidentielle.jpg",
+   "image_credit": "Photo : Stade de Sapiac · DadC82 / Wikimedia Commons, CC BY-SA 3.0",
    "url": null,
    "page_url": null,
    "summary": "Vibrez et venez vivre l'expérience des matchs de l'USM en PRO D2 à domicile à la cuvette de Sapiac !",
@@ -506,7 +590,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-49996007",
@@ -883,6 +968,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-festival-de-theatre-pour-les-enfants-du-m-les-greniers-du-roy-villemur-sur-tarn-2027-01-29",
+   "title": "Festival de théâtre pour les Enfants du Mékong",
+   "category": "theatre",
+   "venue": "Les Greniers du Roy",
+   "city": "Villemur-sur-Tarn",
+   "lat": 43.865218,
+   "lon": 1.505679,
+   "start": "2027-01-29T19:00:00",
+   "end": "2027-01-29T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.mairie-villemur-sur-tarn.fr/site/agenda/lagenda-des-manifestations-a-villemur/festival-de-theatre-caritatif-pour-les-enfants-du-mekong",
+   "page_url": "https://www.mairie-villemur-sur-tarn.fr/site/agenda/lagenda-des-manifestations-a-villemur/festival-de-theatre-caritatif-pour-les-enfants-du-mekong",
+   "summary": "Quatre pièces du 29 au 31 janvier au profit de l'association Les Enfants du Mékong",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "4 Rue de l'Hospice, 31340 Villemur-sur-Tarn",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-41770764",
    "title": "Denise jardinière vous invite chez elle",
    "category": "outdoor",
@@ -969,6 +1082,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-dedicace-de-gilles-barre-mediatheque-leon-eeckhoutte-villemur-sur-2027-01-30",
+   "title": "Dédicace de Gilles Barré",
+   "category": "culture",
+   "venue": "Médiathèque Léon Eeckhoutte",
+   "city": "Villemur-sur-Tarn",
+   "lat": 43.855652,
+   "lon": 1.480531,
+   "start": "2027-01-30T10:00:00",
+   "end": "2027-01-30T12:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.mairie-villemur-sur-tarn.fr/site/agenda/lagenda-des-manifestations-a-villemur/dedicace-3639013",
+   "page_url": "https://www.mairie-villemur-sur-tarn.fr/site/agenda/lagenda-des-manifestations-a-villemur/dedicace-3639013",
+   "summary": "Rencontre avec l'auteur pour son roman L'héritière des clous",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Avenue Léon Eeckhoutte, 31340 Villemur-sur-Tarn",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-c3487ca7-8a02-3bf7-81d9-412a24f052dd",
@@ -1090,8 +1231,8 @@
    "lon": 1.353625,
    "start": "2027-01-31T17:00:00",
    "end": "2027-01-31T19:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Montauban_-_Olympe_de_Gouges_theater.jpg/1280px-Montauban_-_Olympe_de_Gouges_theater.jpg",
+   "image_credit": "Photo : THEATRE OLYMPE DE GOUGES · Didier Descouens / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://openagenda.com/fnac-spectacles/events/quatuor-zaide-9079969",
    "page_url": "https://openagenda.com/fnac-spectacles/events/quatuor-zaide-9079969",
    "summary": "Le très en vue Quatuor Zaïde affirme avec éclat sa singularité inspirante au gré d’une carrière internationale qui le conduit dans les plus prestigieuses salles du monde",
@@ -1100,7 +1241,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "dt-cb76c912-5c25-33a4-a251-4bafc812e350",
@@ -1233,6 +1375,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-cinema-gratuit-changer-l-eau-des-fleurs-les-greniers-du-roy-villemur-sur-tarn-2027-02-06",
+   "title": "Cinéma gratuit : Changer l'eau des fleurs puis Jumanji",
+   "category": "cinema",
+   "venue": "Les Greniers du Roy",
+   "city": "Villemur-sur-Tarn",
+   "lat": 43.865218,
+   "lon": 1.505679,
+   "start": "2027-02-06T18:00:00",
+   "end": "2027-02-06T23:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.mairie-villemur-sur-tarn.fr/site/agenda/lagenda-des-manifestations-a-villemur/cinema-gratuit-les-6-et-7-fevrier-a-villemur",
+   "page_url": "https://www.mairie-villemur-sur-tarn.fr/site/agenda/lagenda-des-manifestations-a-villemur/cinema-gratuit-les-6-et-7-fevrier-a-villemur",
+   "summary": "Deux films offerts à 18 h et 21 h, sans réservation",
+   "price_from": null,
+   "free": true,
+   "price_note": "entrée libre",
+   "hours": null,
+   "address": "4 Rue de l'Hospice, 31340 Villemur-sur-Tarn",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "cinema"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7oOx9",

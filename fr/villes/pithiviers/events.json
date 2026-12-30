@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:25:50",
+ "generated": "2026-12-30T15:32:48",
  "events": [
   {
    "id": "dt-5c59999e-9766-394c-9fd4-55d2cc6b9268",
@@ -229,7 +229,7 @@
    "city": "Sury-aux-bois",
    "lat": 47.968,
    "lon": 2.37892,
-   "start": "2026-12-30T09:30:00",
+   "start": "2026-12-30T14:00:00",
    "end": "2026-12-31T16:00:00",
    "image": "https://img.openagenda.com/main/4ea8714c8d92443387f73ada14c1e920.base.image.jpg",
    "image_credit": "Rafael Fernandes",
@@ -574,6 +574,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-amis-pour-la-vie-centre-culturel-le-grand-ecrin-le-malesh-2027-01-29",
+   "title": "Amis pour la vie",
+   "category": "theatre",
+   "venue": "Centre culturel Le Grand Écrin",
+   "city": "Le Malesherbois",
+   "lat": 48.299185,
+   "lon": 2.397541,
+   "start": "2027-01-29T20:30:00",
+   "end": "2027-01-29T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.lemalesherbois.fr/2026/12/15/amis-pour-la-vie-comedie/",
+   "page_url": "https://www.lemalesherbois.fr/2026/12/15/amis-pour-la-vie-comedie/",
+   "summary": "Comédie avec Davy Sardou et Alysson Paradis : un dîner entre amis bouleversé par une révélation",
+   "price_from": 10.0,
+   "free": false,
+   "price_note": "20 €, 10 € réduit",
+   "hours": null,
+   "address": "Rue André Malraux, 45330 Le Malesherbois",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-d8d0fcf1-5907-356f-96a1-f1e1c4e4b866",
    "title": "Soirée années 80-90",
    "category": "family",
@@ -814,6 +842,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-philipp-vibes-amoureusement-centre-culturel-le-grand-ecrin-le-malesh-2027-02-27",
+   "title": "Philipp Vibes : Amoureusement",
+   "category": "concert",
+   "venue": "Centre culturel Le Grand Écrin",
+   "city": "Le Malesherbois",
+   "lat": 48.299185,
+   "lon": 2.397541,
+   "start": "2027-02-27T20:30:00",
+   "end": "2027-02-27T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.lemalesherbois.fr/2026/12/15/philipp-vibes-amoureusement-concert/",
+   "page_url": "https://www.lemalesherbois.fr/2026/12/15/philipp-vibes-amoureusement-concert/",
+   "summary": "Concert mêlant variété française, R&B et influences afro",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Rue André Malraux, 45330 Le Malesherbois",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
   }
  ]
 }

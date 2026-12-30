@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:21:35",
+ "generated": "2026-12-30T15:28:39",
  "events": [
   {
    "id": "dt-93a69d7a-a546-3c87-bfee-f19c2670ff57",
@@ -486,28 +486,6 @@
    "source": "OpenAgenda (Bibliothèque nationale et universitaire de Strasbourg - Bnu)"
   },
   {
-   "id": "oa-78975159",
-   "title": "Visite sensorielle, \"NEO-ANALOG\"",
-   "category": "expo",
-   "venue": "Stimultania",
-   "city": "Strasbourg",
-   "lat": 48.586412,
-   "lon": 7.738789,
-   "start": "2026-12-30T10:00:00",
-   "end": "2026-12-30T11:30:00",
-   "image": "https://img.openagenda.com/main/d56fe6c0395c45f0babac8f16f168de2.base.image.jpg",
-   "image_credit": "©Stimultania",
-   "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-sensorielle-neo-analog-2400713",
-   "page_url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-sensorielle-neo-analog-2400713",
-   "summary": "En famille, visitez l’exposition collective NEO-ANALOG, la photographie après l’image – avec vos tout-petits et notre médiatrice",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
-  },
-  {
    "id": "oa-5194914",
    "title": "NEO-ANALOG, une exposition collective",
    "category": "expo",
@@ -583,8 +561,8 @@
    "lon": 7.749235,
    "start": "2026-12-30T17:00:00",
    "end": "2027-02-04T21:50:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Temple_Neuf_%28Strasbourg%29.jpg/1280px-Temple_Neuf_%28Strasbourg%29.jpg",
+   "image_credit": "Photo : TEMPLE NEUF · Robert Cutts from Bristol, England, UK / Wikimedia Commons, CC BY 2.0",
    "url": "https://openagenda.com/fnac-spectacles/events/celeste-les-piliers-des-cieux-strasbourg",
    "page_url": "https://openagenda.com/fnac-spectacles/events/celeste-les-piliers-des-cieux-strasbourg",
    "summary": "Céleste Expérience présente :CélesteLes Piliers des CieuxCÉLESTE est un spectacle de vidéomapping immersif qui repousse les limites de l'architecture et de la lumière pour offrir une expérience",
@@ -593,7 +571,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A78tjd",
@@ -605,8 +584,8 @@
    "lon": 7.747746,
    "start": "2026-12-30T17:00:00",
    "end": "2027-02-07T21:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Temple_Neuf_%28Strasbourg%29.jpg/1280px-Temple_Neuf_%28Strasbourg%29.jpg",
+   "image_credit": "Photo : TEMPLE NEUF · Robert Cutts from Bristol, England, UK / Wikimedia Commons, CC BY 2.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/celeste-les-piliers-des-cieux-billet/idmanif/674030/idseance/4429703",
    "page_url": null,
    "summary": "CÉLESTE à Strasbourg, TEMPLE NEUF",
@@ -615,7 +594,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "dt-3ec1f728-10f5-3946-ae85-97812241a46e",
@@ -759,8 +739,8 @@
    "lon": 7.749235,
    "start": "2027-01-01T19:20:00",
    "end": "2027-02-07T21:50:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Temple_Neuf_%28Strasbourg%29.jpg/1280px-Temple_Neuf_%28Strasbourg%29.jpg",
+   "image_credit": "Photo : TEMPLE NEUF · Robert Cutts from Bristol, England, UK / Wikimedia Commons, CC BY 2.0",
    "url": "https://openagenda.com/fnac-spectacles/events/celeste-les-piliers-des-cieux-strasbourg-1432922",
    "page_url": "https://openagenda.com/fnac-spectacles/events/celeste-les-piliers-des-cieux-strasbourg-1432922",
    "summary": "Céleste Expérience présente :CélesteLes Piliers des CieuxCÉLESTE est un spectacle de vidéomapping immersif qui repousse les limites de l'architecture et de la lumière pour offrir une expérience",
@@ -769,7 +749,64 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-expo-martin-luther-king-droit-a-la-li-bibliotheque-nationale-et-strasbourg-2027-01-02",
+   "title": "Expo : Martin Luther King, droit à la liberté",
+   "category": "expo",
+   "venue": "Bibliothèque nationale et universitaire (BNU)",
+   "city": "Strasbourg",
+   "lat": 48.587261,
+   "lon": 7.755462,
+   "start": "2027-01-02T10:00:00",
+   "end": "2027-01-02T19:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/588902805/martin-luther-king-droit-a-la-liberte",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/588902805/martin-luther-king-droit-a-la-liberte",
+   "summary": "Le mouvement des droits civiques et l’engagement de Martin Luther King, en documents et archives",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "6 place de la République, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-expo-titanic-un-voyage-immersif-parc-des-expositions-de-s-strasbourg-2027-01-02",
+   "title": "Expo : Titanic, un voyage immersif",
+   "category": "expo",
+   "venue": "Parc des expositions de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.596931,
+   "lon": 7.754328,
+   "start": "2027-01-02T10:00:00",
+   "end": "2027-01-02T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/610118621/titanic-un-voyage-immersif",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/610118621/titanic-un-voyage-immersif",
+   "summary": "Exposition immersive sur le Titanic : reconstitutions, objets d’époque et réalité virtuelle",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Avenue Herrenschmidt, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7GdOP",
@@ -1016,6 +1053,64 @@
    "source": "Facebook (relevé)"
   },
   {
+   "id": "rdv-capra-une-chevre-au-theatre-national-d-theatre-national-de-stras-strasbourg-2027-01-06",
+   "title": "CAPRA (une chèvre) au Théâtre national de Strasbourg",
+   "category": "theatre",
+   "venue": "Théâtre national de Strasbourg (TnS)",
+   "city": "Strasbourg",
+   "lat": 48.586088,
+   "lon": 7.755432,
+   "start": "2027-01-06T20:00:00",
+   "end": "2027-01-06T23:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg/1280px-Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Théâtre National de Strasbourg · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.tns.fr/agenda/capra-une-chevre",
+   "page_url": "https://www.tns.fr/agenda/capra-une-chevre",
+   "summary": "Dans CAPRA (une chèvre), Jeanne Candel et ses complices nous proposent d’entrer dans le ventre d’une poétesse, comme on entrerait dans les paysa",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "1 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-capra-une-chevre-au-theatre-national-d-theatre-national-de-stras-strasbourg-2027-01-07",
+   "title": "CAPRA (une chèvre) au Théâtre national de Strasbourg",
+   "category": "theatre",
+   "venue": "Théâtre national de Strasbourg (TnS)",
+   "city": "Strasbourg",
+   "lat": 48.586088,
+   "lon": 7.755432,
+   "start": "2027-01-07T20:00:00",
+   "end": "2027-01-07T23:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg/1280px-Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Théâtre National de Strasbourg · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.tns.fr/agenda/capra-une-chevre",
+   "page_url": "https://www.tns.fr/agenda/capra-une-chevre",
+   "summary": "Dans CAPRA (une chèvre), Jeanne Candel et ses complices nous proposent d’entrer dans le ventre d’une poétesse, comme on entrerait dans les paysa",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "1 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
    "id": "fb-1619195119442139",
    "title": "Candlelight : Le meilleur de Hans Zimmer",
    "category": "concert",
@@ -1025,8 +1120,8 @@
    "lon": 7.760104,
    "start": "2027-01-08T19:00:00",
    "end": "2027-01-08T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Neustadt_%2852297126552%29.jpg/1280px-Neustadt_%2852297126552%29.jpg",
+   "image_credit": "Photo : Église réformée Saint-Paul, 1 Place du Général Eisenhower, Strasbourg · Kent Wang from Barcelona, Spain / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://www.facebook.com/events/1619195119442139/",
    "page_url": "https://www.facebook.com/events/1619195119442139/",
    "summary": "À Strasbourg, le vendredi 8 janvier à 19 h. Toutes les infos sur la page Facebook de l'événement",
@@ -1035,7 +1130,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Facebook (relevé)"
+   "source": "Facebook (relevé)",
+   "image_lieu": true
   },
   {
    "id": "oa-62075105",
@@ -1082,6 +1178,35 @@
    "source": "OpenAgenda (Shotgun)"
   },
   {
+   "id": "rdv-capra-une-chevre-au-theatre-national-d-theatre-national-de-stras-strasbourg-2027-01-08",
+   "title": "CAPRA (une chèvre) au Théâtre national de Strasbourg",
+   "category": "theatre",
+   "venue": "Théâtre national de Strasbourg (TnS)",
+   "city": "Strasbourg",
+   "lat": 48.586088,
+   "lon": 7.755432,
+   "start": "2027-01-08T20:00:00",
+   "end": "2027-01-08T23:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg/1280px-Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Théâtre National de Strasbourg · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.tns.fr/agenda/capra-une-chevre",
+   "page_url": "https://www.tns.fr/agenda/capra-une-chevre",
+   "summary": "Dans CAPRA (une chèvre), Jeanne Candel et ses complices nous proposent d’entrer dans le ventre d’une poétesse, comme on entrerait dans les paysa",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "1 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
    "id": "dt-35f43f97-7beb-367e-a63e-fdaa669df22f",
    "title": "Cours de taille : taille d'hiver",
    "category": "workshop",
@@ -1126,6 +1251,91 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-expo-a-tire-daile-anna-sommer-musee-tomi-ungerer-strasbourg-2027-01-09",
+   "title": "Expo : À tire-d’aile, Anna Sommer",
+   "category": "expo",
+   "venue": "Musée Tomi Ungerer",
+   "city": "Strasbourg",
+   "lat": 48.585734,
+   "lon": 7.755044,
+   "start": "2027-01-09T10:00:00",
+   "end": "2027-01-09T18:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Strasbourg_Mus%C3%A9e_Tomi_Ungerer_d%C3%A9cembre_2012.JPG/1280px-Strasbourg_Mus%C3%A9e_Tomi_Ungerer_d%C3%A9cembre_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Musée Tomi-Ungerer – Centre international de l'illustration · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/583296702/a-tire-d-aile-anna-sommer-en-dialogue-avec-les-collections",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/583296702/a-tire-d-aile-anna-sommer-en-dialogue-avec-les-collections",
+   "summary": "Collages et dessins d’Anna Sommer en dialogue avec les collections du musée Tomi Ungerer",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "2 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-expo-martin-luther-king-droit-a-la-li-bibliotheque-nationale-et-strasbourg-2027-01-09",
+   "title": "Expo : Martin Luther King, droit à la liberté",
+   "category": "expo",
+   "venue": "Bibliothèque nationale et universitaire (BNU)",
+   "city": "Strasbourg",
+   "lat": 48.587261,
+   "lon": 7.755462,
+   "start": "2027-01-09T10:00:00",
+   "end": "2027-01-09T19:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/588902805/martin-luther-king-droit-a-la-liberte",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/588902805/martin-luther-king-droit-a-la-liberte",
+   "summary": "Le mouvement des droits civiques et l’engagement de Martin Luther King, en documents et archives",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "6 place de la République, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-expo-titanic-un-voyage-immersif-parc-des-expositions-de-s-strasbourg-2027-01-09",
+   "title": "Expo : Titanic, un voyage immersif",
+   "category": "expo",
+   "venue": "Parc des expositions de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.596931,
+   "lon": 7.754328,
+   "start": "2027-01-09T10:00:00",
+   "end": "2027-01-09T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/610118621/titanic-un-voyage-immersif",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/610118621/titanic-un-voyage-immersif",
+   "summary": "Exposition immersive sur le Titanic : reconstitutions, objets d’époque et réalité virtuelle",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Avenue Herrenschmidt, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-2398255",
    "title": "L'image à l'œuvre | Lucien Blumer entre peinture et photographie",
    "category": "expo",
@@ -1146,6 +1356,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
+  },
+  {
+   "id": "rdv-racing-strasbourg-le-havre-coupe-de-f-stade-de-la-meinau-strasbourg-2027-01-09",
+   "title": "Racing Strasbourg – Le Havre (Coupe de France)",
+   "category": "sport",
+   "venue": "Stade de la Meinau",
+   "city": "Strasbourg",
+   "lat": 48.559132,
+   "lon": 7.753507,
+   "start": "2027-01-09T15:00:00",
+   "end": "2027-01-09T17:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/627293247/racing-strasbourg-le-havre",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/627293247/racing-strasbourg-le-havre",
+   "summary": "16es de finale de la Coupe de France : le Racing reçoit Le Havre à la Meinau",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "12 rue de l'Extenwoerth, 67100 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "sport"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-18702759",
@@ -1324,28 +1562,6 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-45157776",
-   "title": "With U2 Day - Tournée",
-   "category": "concert",
-   "venue": "Salle Erasme",
-   "city": "STRASBOURG",
-   "lat": 48.579831,
-   "lon": 7.761454,
-   "start": "2027-01-10T17:30:00",
-   "end": "2027-01-10T19:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/with-u2-day-tournee-957204",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/with-u2-day-tournee-957204",
-   "summary": "WITH U2 DAYWith U2 Day vous fait revivre en concert avec passion le son, l'énergie et la puissance du groupe de rock mythique U2.Les quatre membres, amis à la ville et complices sur scène",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A7Gvbe",
    "title": "With U2 Day",
    "category": "concert",
@@ -1487,8 +1703,8 @@
    "lon": 7.767371,
    "start": "2027-01-14T19:00:00",
    "end": "2027-01-14T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.espacedjango.eu/wp-content/uploads/2023/11/espace-django-clilia-zanetti-1.jpg",
+   "image_credit": "Photo : Espace Django - Strasbourg · site officiel",
    "url": "https://www.facebook.com/events/1778405506585859/",
    "page_url": "https://www.facebook.com/events/1778405506585859/",
    "summary": "À Strasbourg, le jeudi 14 janvier à 19 h. Toutes les infos sur la page Facebook de l'événement",
@@ -1497,7 +1713,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Facebook (relevé)"
+   "source": "Facebook (relevé)",
+   "image_lieu": true
   },
   {
    "id": "oa-50464095",
@@ -1542,6 +1759,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (POLE-SUD, CDCN Strasbourg)"
+  },
+  {
+   "id": "rdv-de-lautre-cote-le-monde-a-la-pokop-la-pokop-strasbourg-2027-01-15",
+   "title": "De l’autre côté, le monde à La Pokop",
+   "category": "theatre",
+   "venue": "La Pokop",
+   "city": "Strasbourg",
+   "lat": 48.575901,
+   "lon": 7.762149,
+   "start": "2027-01-15T18:00:00",
+   "end": "2027-01-15T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.lapokop.fr/index%2Ephp/programmation/de-lautre-cote-le-monde-1",
+   "page_url": "https://www.lapokop.fr/index%2Ephp/programmation/de-lautre-cote-le-monde-1",
+   "summary": "De l'autre côté, le monde est un spectacle déambulatoire. Les spectateurs sont invités à suivre Monsieur S qui n'arrive pas à quitter sa maison",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "19 rue du Jura, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "fb-1507517531342556",
@@ -1610,6 +1855,90 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-expo-le-cardinal-de-rohan-et-laffaire-galerie-heitz-palais-roh-strasbourg-2027-01-16",
+   "title": "Expo : Le cardinal de Rohan et l’affaire du collier",
+   "category": "expo",
+   "venue": "Galerie Heitz, Palais Rohan",
+   "city": "Strasbourg",
+   "lat": 48.581237,
+   "lon": 7.752004,
+   "start": "2027-01-16T10:00:00",
+   "end": "2027-01-16T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/588060291/au-crepuscule-de-l-ancien-regime-le-cardinal-de-rohan-et-l-affaire-du-collier",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/588060291/au-crepuscule-de-l-ancien-regime-le-cardinal-de-rohan-et-l-affaire-du-collier",
+   "summary": "Première exposition consacrée à l’affaire du collier de la reine",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "2 place du Château, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-expo-martin-luther-king-droit-a-la-li-bibliotheque-nationale-et-strasbourg-2027-01-16",
+   "title": "Expo : Martin Luther King, droit à la liberté",
+   "category": "expo",
+   "venue": "Bibliothèque nationale et universitaire (BNU)",
+   "city": "Strasbourg",
+   "lat": 48.587261,
+   "lon": 7.755462,
+   "start": "2027-01-16T10:00:00",
+   "end": "2027-01-16T19:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/588902805/martin-luther-king-droit-a-la-liberte",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/588902805/martin-luther-king-droit-a-la-liberte",
+   "summary": "Le mouvement des droits civiques et l’engagement de Martin Luther King, en documents et archives",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "6 place de la République, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-expo-titanic-un-voyage-immersif-parc-des-expositions-de-s-strasbourg-2027-01-16",
+   "title": "Expo : Titanic, un voyage immersif",
+   "category": "expo",
+   "venue": "Parc des expositions de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.596931,
+   "lon": 7.754328,
+   "start": "2027-01-16T10:00:00",
+   "end": "2027-01-16T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/610118621/titanic-un-voyage-immersif",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/610118621/titanic-un-voyage-immersif",
+   "summary": "Exposition immersive sur le Titanic : reconstitutions, objets d’époque et réalité virtuelle",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Avenue Herrenschmidt, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "fb-1396475372265801",
    "title": "BACHATA - Stage & Soirée mensuel",
    "category": "party",
@@ -1630,6 +1959,35 @@
    "audience": [],
    "tags": [],
    "source": "Facebook (relevé)"
+  },
+  {
+   "id": "rdv-sig-strasbourg-jl-bourg-basket-rhenus-sport-strasbourg-2027-01-16",
+   "title": "SIG Strasbourg – JL Bourg (basket)",
+   "category": "sport",
+   "venue": "Rhénus Sport",
+   "city": "Strasbourg",
+   "lat": 48.599124,
+   "lon": 7.764062,
+   "start": "2027-01-16T18:30:00",
+   "end": "2027-01-16T20:30:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Rhenus_Sport_2013.jpg/1280px-Rhenus_Sport_2013.jpg",
+   "image_credit": "Photo : Rhénus Sport · Tux 67 / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/625521879/sig-strasbourg-jl-bourg",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/625521879/sig-strasbourg-jl-bourg",
+   "summary": "La SIG reçoit la JL Bourg au Rhénus en Betclic Élite",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "sport"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A78-46",
@@ -1674,6 +2032,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "rdv-racing-strasbourg-le-mans-ligue-1-stade-de-la-meinau-strasbourg-2027-01-16",
+   "title": "Racing Strasbourg – Le Mans (Ligue 1)",
+   "category": "sport",
+   "venue": "Stade de la Meinau",
+   "city": "Strasbourg",
+   "lat": 48.559132,
+   "lon": 7.753507,
+   "start": "2027-01-16T20:45:00",
+   "end": "2027-01-16T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/615598630/rcsa-vs-le-mans",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/615598630/rcsa-vs-le-mans",
+   "summary": "Match de Ligue 1 au stade de la Meinau",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "12 rue de l'Extenwoerth, 67100 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "sport"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-1b01fec9-a821-3ba8-ab2c-4b59515a1314",
@@ -1808,6 +2194,35 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
+   "id": "rdv-les-indesirables-au-theatre-national-de-theatre-national-de-stras-strasbourg-2027-01-19",
+   "title": "Les Indésirables au Théâtre national de Strasbourg",
+   "category": "theatre",
+   "venue": "Théâtre national de Strasbourg (TnS)",
+   "city": "Strasbourg",
+   "lat": 48.586088,
+   "lon": 7.755432,
+   "start": "2027-01-19T20:00:00",
+   "end": "2027-01-19T23:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg/1280px-Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Théâtre National de Strasbourg · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.tns.fr/agenda/les-indesirables-0",
+   "page_url": "https://www.tns.fr/agenda/les-indesirables-0",
+   "summary": "Mère oiseau et vermine, parasite et mendiant d’amour, pigeons et pauvre petite, sorcière et crapaud. Ce bestiaire, à la fois merveilleux et monst",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "1 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
    "id": "oa-87031224",
    "title": "Festival / Katerina Andreou - Bless This Mess",
    "category": "festival",
@@ -1940,6 +2355,35 @@
    "source": "OpenAgenda (Seeticket)"
   },
   {
+   "id": "rdv-les-indesirables-au-theatre-national-de-theatre-national-de-stras-strasbourg-2027-01-20",
+   "title": "Les Indésirables au Théâtre national de Strasbourg",
+   "category": "theatre",
+   "venue": "Théâtre national de Strasbourg (TnS)",
+   "city": "Strasbourg",
+   "lat": 48.586088,
+   "lon": 7.755432,
+   "start": "2027-01-20T20:00:00",
+   "end": "2027-01-20T23:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg/1280px-Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Théâtre National de Strasbourg · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.tns.fr/agenda/les-indesirables-0",
+   "page_url": "https://www.tns.fr/agenda/les-indesirables-0",
+   "summary": "Mère oiseau et vermine, parasite et mendiant d’amour, pigeons et pauvre petite, sorcière et crapaud. Ce bestiaire, à la fois merveilleux et monst",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "1 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
    "id": "fb-2289990131754794",
    "title": "La Veille Boîte de Monsieur Walter",
    "category": "culture",
@@ -1984,28 +2428,6 @@
    "source": "OpenAgenda (POLE-SUD, CDCN Strasbourg)"
   },
   {
-   "id": "oa-51578038",
-   "title": "Resolve - Tournée",
-   "category": "concert",
-   "venue": "La Laiterie - Grande Salle",
-   "city": "STRASBOURG",
-   "lat": 48.575899,
-   "lon": 7.729054,
-   "start": "2027-01-21T19:00:00",
-   "end": "2027-01-21T21:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/resolve-tournee",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/resolve-tournee",
-   "summary": "Depuis la sortie de \"Human\", le groupe n’a cessé de repousser ses limites, enchaînant les tournées internationales et les performances marquantes aux côtés de Landmvrks, While She Sleeps ou Rise Of",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A7Gffz",
    "title": "Resolve",
    "category": "concert",
@@ -2026,6 +2448,35 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-les-indesirables-au-theatre-national-de-theatre-national-de-stras-strasbourg-2027-01-21",
+   "title": "Les Indésirables au Théâtre national de Strasbourg",
+   "category": "theatre",
+   "venue": "Théâtre national de Strasbourg (TnS)",
+   "city": "Strasbourg",
+   "lat": 48.586088,
+   "lon": 7.755432,
+   "start": "2027-01-21T20:00:00",
+   "end": "2027-01-21T23:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg/1280px-Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Théâtre National de Strasbourg · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.tns.fr/agenda/les-indesirables-0",
+   "page_url": "https://www.tns.fr/agenda/les-indesirables-0",
+   "summary": "Mère oiseau et vermine, parasite et mendiant d’amour, pigeons et pauvre petite, sorcière et crapaud. Ce bestiaire, à la fois merveilleux et monst",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "1 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A71Fxa",
@@ -2204,6 +2655,63 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-expo-a-tire-daile-anna-sommer-musee-tomi-ungerer-strasbourg-2027-01-23",
+   "title": "Expo : À tire-d’aile, Anna Sommer",
+   "category": "expo",
+   "venue": "Musée Tomi Ungerer",
+   "city": "Strasbourg",
+   "lat": 48.585734,
+   "lon": 7.755044,
+   "start": "2027-01-23T10:00:00",
+   "end": "2027-01-23T18:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Strasbourg_Mus%C3%A9e_Tomi_Ungerer_d%C3%A9cembre_2012.JPG/1280px-Strasbourg_Mus%C3%A9e_Tomi_Ungerer_d%C3%A9cembre_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Musée Tomi-Ungerer – Centre international de l'illustration · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/583296702/a-tire-d-aile-anna-sommer-en-dialogue-avec-les-collections",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/583296702/a-tire-d-aile-anna-sommer-en-dialogue-avec-les-collections",
+   "summary": "Collages et dessins d’Anna Sommer en dialogue avec les collections du musée Tomi Ungerer",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "2 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-expo-titanic-un-voyage-immersif-parc-des-expositions-de-s-strasbourg-2027-01-23",
+   "title": "Expo : Titanic, un voyage immersif",
+   "category": "expo",
+   "venue": "Parc des expositions de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.596931,
+   "lon": 7.754328,
+   "start": "2027-01-23T10:00:00",
+   "end": "2027-01-23T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/610118621/titanic-un-voyage-immersif",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/610118621/titanic-un-voyage-immersif",
+   "summary": "Exposition immersive sur le Titanic : reconstitutions, objets d’époque et réalité virtuelle",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Avenue Herrenschmidt, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "fb-1025273136577576",
    "title": "2027 Cérémonie de lune",
    "category": "culture",
@@ -2359,28 +2867,6 @@
    "image_lieu": true
   },
   {
-   "id": "fb-1116802011311357",
-   "title": "Constantinople, Kiya Tabassian & Dani de Moron - Duende & Hâl",
-   "category": "culture",
-   "venue": "Église Saint-Guillaume, Strasbourg",
-   "city": "Strasbourg",
-   "lat": 48.582042,
-   "lon": 7.757666,
-   "start": "2027-01-24T16:00:00",
-   "end": "2027-01-24T19:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.facebook.com/events/1116802011311357/",
-   "page_url": "https://www.facebook.com/events/1116802011311357/",
-   "summary": "À Strasbourg, le dimanche 24 janvier à 16 h. Toutes les infos sur la page Facebook de l'événement",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Facebook (relevé)"
-  },
-  {
    "id": "oa-61610295",
    "title": "Duende & Hâl",
    "category": "talks",
@@ -2395,28 +2881,6 @@
    "url": "https://openagenda.com/fnac-spectacles/events/duende-and-hal",
    "page_url": "https://openagenda.com/fnac-spectacles/events/duende-and-hal",
    "summary": "Élans flamencos L’émerveillement et l’inspiration – ce que l’on nomme duende dans le flamenco et hâl dans la musique persane – trouvent dans cette rencontre exceptionnelle leur plus haute expression",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-76107259",
-   "title": "Festival Mondial de la Magie - Troisième Edition",
-   "category": "festival",
-   "venue": "Zénith de Strasbourg Europe",
-   "city": "ECKBOLSHEIM",
-   "lat": 48.593306,
-   "lon": 7.686897,
-   "start": "2027-01-24T17:30:00",
-   "end": "2027-01-24T19:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/festival-mondial-de-la-magie-troisieme-edition-8753460",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/festival-mondial-de-la-magie-troisieme-edition-8753460",
-   "summary": "Compte tenu du volume sonore en salle le spectacle est déconseillé aux enfants de moins de 4 ans.Le nouveau show, considéré comme le plus grand spectacle de magie d’Europe, a déjà conquis plus de",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -2467,6 +2931,34 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-racing-strasbourg-lyon-ligue-1-stade-de-la-meinau-strasbourg-2027-01-24",
+   "title": "Racing Strasbourg – Lyon (Ligue 1)",
+   "category": "sport",
+   "venue": "Stade de la Meinau",
+   "city": "Strasbourg",
+   "lat": 48.559132,
+   "lon": 7.753507,
+   "start": "2027-01-24T20:45:00",
+   "end": "2027-01-24T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/615598775/rcsa-vs-lyon",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/615598775/rcsa-vs-lyon",
+   "summary": "Match de Ligue 1 au stade de la Meinau",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "12 rue de l'Extenwoerth, 67100 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "sport"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-31370789",
@@ -2667,6 +3159,34 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
+   "id": "rdv-la-gouineraie-sandra-calderan-et-rebec-maillon-theatre-de-stras-strasbourg-2027-01-27",
+   "title": "La Gouineraie, Sandra Calderan et Rébecca Chaillon au Maillon",
+   "category": "theatre",
+   "venue": "Maillon, Théâtre de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.599462,
+   "lon": 7.761474,
+   "start": "2027-01-27T20:30:00",
+   "end": "2027-01-27T23:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://maillon.eu/spectacle/1090.la-gouineraie--sandra-calderan-et-rebecca-chaillon",
+   "page_url": "https://maillon.eu/spectacle/1090.la-gouineraie--sandra-calderan-et-rebecca-chaillon",
+   "summary": "Une gouineraie, ce serait une communauté de vie ni hippie ni new age, une famille d’aujourd’hui, une utopie en forme de contre-modèle familial et social, contre l’homophobie et le racisme, dont",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "1 boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-26233465",
    "title": "Feldup",
    "category": "culture",
@@ -2755,6 +3275,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-la-gouineraie-sandra-calderan-et-rebec-maillon-theatre-de-stras-strasbourg-2027-01-28",
+   "title": "La Gouineraie, Sandra Calderan et Rébecca Chaillon au Maillon",
+   "category": "theatre",
+   "venue": "Maillon, Théâtre de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.599462,
+   "lon": 7.761474,
+   "start": "2027-01-28T20:30:00",
+   "end": "2027-01-28T23:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://maillon.eu/spectacle/1090.la-gouineraie--sandra-calderan-et-rebecca-chaillon",
+   "page_url": "https://maillon.eu/spectacle/1090.la-gouineraie--sandra-calderan-et-rebecca-chaillon",
+   "summary": "Une gouineraie, ce serait une communauté de vie ni hippie ni new age, une famille d’aujourd’hui, une utopie en forme de contre-modèle familial et social, contre l’homophobie et le racisme, dont",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "1 boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-53562700",
    "title": "Ayrton Gomes dans P’tit con",
    "category": "theatre",
@@ -2799,6 +3347,34 @@
    "source": "OpenAgenda (Shotgun)"
   },
   {
+   "id": "rdv-la-parabole-du-seum-rebecca-chaillon-e-maillon-theatre-de-stras-strasbourg-2027-01-29",
+   "title": "La Parabole du Seum, Rébecca Chaillon et Céline Champinot au Maillon",
+   "category": "theatre",
+   "venue": "Maillon, Théâtre de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.599462,
+   "lon": 7.761474,
+   "start": "2027-01-29T20:00:00",
+   "end": "2027-01-29T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://maillon.eu/spectacle/1091.la-parabole-du-seum--rebecca-chaillon-et-celine-champinot",
+   "page_url": "https://maillon.eu/spectacle/1091.la-parabole-du-seum--rebecca-chaillon-et-celine-champinot",
+   "summary": "Un titre poétique qui juxtapose le lexique de la religion et celui de la colère sociale, une allusion à la Parabole du Semeur, roman afrofuturiste d’Octavia E",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "1 boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A78A0M",
    "title": "Clair Obscur: Expedition 33",
    "category": "cinema",
@@ -2830,8 +3406,8 @@
    "lon": 7.76772,
    "start": "2027-01-29T20:30:00",
    "end": "2027-01-29T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.espacedjango.eu/wp-content/uploads/2023/11/espace-django-clilia-zanetti-1.jpg",
+   "image_credit": "Photo : Espace Django · site officiel",
    "url": "https://www.espacedjango.eu/evenement/sebastien-kauffmann/",
    "page_url": "https://www.espacedjango.eu/evenement/sebastien-kauffmann/",
    "summary": "Concert à l'Espace Django",
@@ -2847,7 +3423,8 @@
     "soirée",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-14162539",
@@ -2870,6 +3447,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (CLB PRODUCTION)"
+  },
+  {
+   "id": "rdv-dj-set-nabila-mekkid-au-maillon-maillon-theatre-de-stras-strasbourg-2027-01-29",
+   "title": "DJ set, Nabila Mekkid au Maillon",
+   "category": "party",
+   "venue": "Maillon, Théâtre de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.599462,
+   "lon": 7.761474,
+   "start": "2027-01-29T22:30:00",
+   "end": "2027-01-30T01:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://maillon.eu/spectacle/1168.dj-set--nabila-mekkid",
+   "page_url": "https://maillon.eu/spectacle/1168.dj-set--nabila-mekkid",
+   "summary": "avec Nabila Mekkid, performeuse dans La Parabole du Seum Un DJ set pour prolonger sur le dancefloor les histoires, les identités et les imaginaires traversés dans La Parabole du Seum",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "1 boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "party"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-68982423",
@@ -2914,6 +3519,63 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-expo-le-cardinal-de-rohan-et-laffaire-galerie-heitz-palais-roh-strasbourg-2027-01-30",
+   "title": "Expo : Le cardinal de Rohan et l’affaire du collier",
+   "category": "expo",
+   "venue": "Galerie Heitz, Palais Rohan",
+   "city": "Strasbourg",
+   "lat": 48.581237,
+   "lon": 7.752004,
+   "start": "2027-01-30T10:00:00",
+   "end": "2027-01-30T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/588060291/au-crepuscule-de-l-ancien-regime-le-cardinal-de-rohan-et-l-affaire-du-collier",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/588060291/au-crepuscule-de-l-ancien-regime-le-cardinal-de-rohan-et-l-affaire-du-collier",
+   "summary": "Première exposition consacrée à l’affaire du collier de la reine",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "2 place du Château, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-sig-strasbourg-saint-quentin-basket-rhenus-sport-strasbourg-2027-01-30",
+   "title": "SIG Strasbourg – Saint-Quentin (basket)",
+   "category": "sport",
+   "venue": "Rhénus Sport",
+   "city": "Strasbourg",
+   "lat": 48.599124,
+   "lon": 7.764062,
+   "start": "2027-01-30T18:30:00",
+   "end": "2027-01-30T20:30:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Rhenus_Sport_2013.jpg/1280px-Rhenus_Sport_2013.jpg",
+   "image_credit": "Photo : Rhénus Sport · Tux 67 / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/625522395/sig-strasbourg-saint-quentin",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/625522395/sig-strasbourg-saint-quentin",
+   "summary": "La SIG reçoit Saint-Quentin au Rhénus en Betclic Élite",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "sport"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-45248975",
@@ -3004,26 +3666,32 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-68772698",
-   "title": "Claudio Capéo - Tournée",
-   "category": "culture",
-   "venue": "Zénith de Strasbourg Europe",
-   "city": "ECKBOLSHEIM",
-   "lat": 48.593306,
-   "lon": 7.686897,
+   "id": "rdv-la-parabole-du-seum-rebecca-chaillon-e-maillon-theatre-de-stras-strasbourg-2027-01-30",
+   "title": "La Parabole du Seum, Rébecca Chaillon et Céline Champinot au Maillon",
+   "category": "theatre",
+   "venue": "Maillon, Théâtre de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.599462,
+   "lon": 7.761474,
    "start": "2027-01-30T20:00:00",
-   "end": "2027-01-30T22:00:00",
+   "end": "2027-01-30T23:00:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/claudio-capeo-tournee-2160972",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/claudio-capeo-tournee-2160972",
-   "summary": "Artiste multi-récompensé et recordman des ventes de disques avec plus d’un million et demi d’albums vendus, Claudio Capéo est l’un des artistes les plus plébiscités de la scène française des années",
+   "url": "https://maillon.eu/spectacle/1091.la-parabole-du-seum--rebecca-chaillon-et-celine-champinot",
+   "page_url": "https://maillon.eu/spectacle/1091.la-parabole-du-seum--rebecca-chaillon-et-celine-champinot",
+   "summary": "Un titre poétique qui juxtapose le lexique de la religion et celui de la colère sociale, une allusion à la Parabole du Semeur, roman afrofuturiste d’Octavia E",
    "price_from": null,
    "free": null,
+   "price_note": null,
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "address": "1 boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7uPfJ",
@@ -3092,28 +3760,6 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-70653545",
-   "title": "Feu! Chatterton - Tournée",
-   "category": "theatre",
-   "venue": "Zénith de Strasbourg Europe",
-   "city": "ECKBOLSHEIM",
-   "lat": 48.593306,
-   "lon": 7.686897,
-   "start": "2027-01-31T19:00:00",
-   "end": "2027-01-31T21:00:00",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Les_Rendez-Vous_Soniques_2015_-_Feu%21_Chatterton.JPG/1280px-Les_Rendez-Vous_Soniques_2015_-_Feu%21_Chatterton.JPG",
-   "image_credit": "Photo : Feu! Chatterton · Xfigpower / Wikimedia Commons, CC BY-SA 3.0",
-   "url": "https://openagenda.com/fnac-spectacles/events/feu-chatterton-tournee-7711019",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/feu-chatterton-tournee-7711019",
-   "summary": "Feu! Chatterton est de retour, plus incandescent que jamais !",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A788Ps",
    "title": "Feu! Chatterton",
    "category": "concert",
@@ -3156,28 +3802,6 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
-  },
-  {
-   "id": "oa-74885519",
-   "title": "Véronic Dicaire - Enchantée ! - Tournée",
-   "category": "theatre",
-   "venue": "Zénith de Strasbourg Europe",
-   "city": "ECKBOLSHEIM",
-   "lat": 48.593306,
-   "lon": 7.686897,
-   "start": "2027-02-02T20:00:00",
-   "end": "2027-02-02T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/veronic-dicaire-enchantee-tournee-5993385",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/veronic-dicaire-enchantee-tournee-5993385",
-   "summary": "en accord avec Hervé Productions et O&D Productions. C’est le grand retour de Véronic Dicaire !Dans ce nouveau spectacle « Enchantée !",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "tm-ZkyMmBwZ1A7FJjJ",
@@ -3334,26 +3958,61 @@
    "source": "Ticketmaster"
   },
   {
-   "id": "oa-18422646",
-   "title": "Marine Leonardi - Mauvaise Graine - Tournée",
-   "category": "culture",
-   "venue": "Zénith de Strasbourg Europe",
-   "city": "ECKBOLSHEIM",
-   "lat": 48.593306,
-   "lon": 7.686897,
+   "id": "rdv-concert-de-musique-de-chambre-a-la-pokop-la-pokop-strasbourg-2027-02-03",
+   "title": "Concert de musique de chambre à La Pokop",
+   "category": "theatre",
+   "venue": "La Pokop",
+   "city": "Strasbourg",
+   "lat": 48.575901,
+   "lon": 7.762149,
    "start": "2027-02-03T20:00:00",
-   "end": "2027-02-03T22:00:00",
+   "end": "2027-02-03T23:00:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/marine-leonardi-mauvaise-graine-tournee-4522684",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/marine-leonardi-mauvaise-graine-tournee-4522684",
-   "summary": "MARINE LEONARDI Dans Mauvaise Graine, Marine Leonardi part de son quotidien de mère pour regarder de près la vie de couple et les attentes qui pèsent sur les femmes",
+   "url": "https://www.lapokop.fr/index%2Ephp/programmation/concert-de-musique-de-chambre-3",
+   "page_url": "https://www.lapokop.fr/index%2Ephp/programmation/concert-de-musique-de-chambre-3",
+   "summary": "L’Orchestre Universitaire de Strasbourg vous propose un nouveau concert de musique de chambre à la Pokop ! Venez déconstruire vos aprioris sur la",
    "price_from": null,
    "free": null,
+   "price_note": null,
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "address": "19 rue du Jura, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-l-hors-presence-au-theatre-national-de-s-theatre-national-de-stras-strasbourg-2027-02-03",
+   "title": "L'hors-présence au Théâtre national de Strasbourg",
+   "category": "theatre",
+   "venue": "Théâtre national de Strasbourg (TnS)",
+   "city": "Strasbourg",
+   "lat": 48.586088,
+   "lon": 7.755432,
+   "start": "2027-02-03T20:00:00",
+   "end": "2027-02-03T23:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg/1280px-Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Théâtre National de Strasbourg · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.tns.fr/agenda/lhors-presence",
+   "page_url": "https://www.tns.fr/agenda/lhors-presence",
+   "summary": "Dans un village déserté, deux frères et une sœur sont au chevet d'une jeune femme qui se sait condamnée. Dans ce huis clos haletant, les personna",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "1 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "tm-rZ7SnyZ1A77gox",
@@ -3398,6 +4057,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (POLE-SUD, CDCN Strasbourg)"
+  },
+  {
+   "id": "rdv-black-final-girls-rebecca-chaillon-et-maillon-theatre-de-stras-strasbourg-2027-02-03",
+   "title": "Black Final Girls, Rébecca Chaillon et Mélissa Laveaux au Maillon",
+   "category": "theatre",
+   "venue": "Maillon, Théâtre de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.599462,
+   "lon": 7.761474,
+   "start": "2027-02-03T20:30:00",
+   "end": "2027-02-03T23:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://maillon.eu/spectacle/1133.black-final-girls--rebecca-chaillon-et-melissa-laveaux",
+   "page_url": "https://maillon.eu/spectacle/1133.black-final-girls--rebecca-chaillon-et-melissa-laveaux",
+   "summary": "Et si les femmes n’étaient pas toujours les victimes que l’on voit mourir à moitié nues dans les séries policières ?",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "1 boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-74839165",
@@ -3466,6 +4153,35 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
+   "id": "rdv-l-hors-presence-au-theatre-national-de-s-theatre-national-de-stras-strasbourg-2027-02-04",
+   "title": "L'hors-présence au Théâtre national de Strasbourg",
+   "category": "theatre",
+   "venue": "Théâtre national de Strasbourg (TnS)",
+   "city": "Strasbourg",
+   "lat": 48.586088,
+   "lon": 7.755432,
+   "start": "2027-02-04T20:00:00",
+   "end": "2027-02-04T23:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg/1280px-Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Théâtre National de Strasbourg · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.tns.fr/agenda/lhors-presence",
+   "page_url": "https://www.tns.fr/agenda/lhors-presence",
+   "summary": "Dans un village déserté, deux frères et une sœur sont au chevet d'une jeune femme qui se sait condamnée. Dans ce huis clos haletant, les personna",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "1 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
    "id": "tm-ZkyMmBwZ1A78dvV",
    "title": "Jeanfi Janssens",
    "category": "theatre",
@@ -3486,6 +4202,34 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-ou-la-chevre-est-attachee-il-faut-quel-maillon-theatre-de-stras-strasbourg-2027-02-04",
+   "title": "Où la chèvre est attachée, il faut qu’elle broute, Rébecca Chaillon au Maillon",
+   "category": "theatre",
+   "venue": "Maillon, Théâtre de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.599462,
+   "lon": 7.761474,
+   "start": "2027-02-04T20:30:00",
+   "end": "2027-02-04T23:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://maillon.eu/spectacle/1092.ou-la-chevre-est-attachee-il-faut-quelle-broute--rebecca-chaillon",
+   "page_url": "https://maillon.eu/spectacle/1092.ou-la-chevre-est-attachee-il-faut-quelle-broute--rebecca-chaillon",
+   "summary": "Comment questionner les discriminations corporelles dans et à travers le sport ?",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "1 boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-c75b7bd9-2023-3d23-a785-0c9cc095f367",
@@ -3532,6 +4276,34 @@
    "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
   },
   {
+   "id": "rdv-black-final-girls-rebecca-chaillon-et-maillon-theatre-de-stras-strasbourg-2027-02-05",
+   "title": "Black Final Girls, Rébecca Chaillon et Mélissa Laveaux au Maillon",
+   "category": "theatre",
+   "venue": "Maillon, Théâtre de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.599462,
+   "lon": 7.761474,
+   "start": "2027-02-05T18:30:00",
+   "end": "2027-02-05T21:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://maillon.eu/spectacle/1133.black-final-girls--rebecca-chaillon-et-melissa-laveaux",
+   "page_url": "https://maillon.eu/spectacle/1133.black-final-girls--rebecca-chaillon-et-melissa-laveaux",
+   "summary": "Et si les femmes n’étaient pas toujours les victimes que l’on voit mourir à moitié nues dans les séries policières ?",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "1 boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-67706210",
    "title": "Revnoir - Sometimes I Feel you, Sometimes I Don't Tour",
    "category": "concert",
@@ -3574,6 +4346,35 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-l-hors-presence-au-theatre-national-de-s-theatre-national-de-stras-strasbourg-2027-02-05",
+   "title": "L'hors-présence au Théâtre national de Strasbourg",
+   "category": "theatre",
+   "venue": "Théâtre national de Strasbourg (TnS)",
+   "city": "Strasbourg",
+   "lat": 48.586088,
+   "lon": 7.755432,
+   "start": "2027-02-05T20:00:00",
+   "end": "2027-02-05T23:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg/1280px-Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Théâtre National de Strasbourg · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.tns.fr/agenda/lhors-presence",
+   "page_url": "https://www.tns.fr/agenda/lhors-presence",
+   "summary": "Dans un village déserté, deux frères et une sœur sont au chevet d'une jeune femme qui se sait condamnée. Dans ce huis clos haletant, les personna",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "1 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7GIGA",
@@ -3673,8 +4474,8 @@
    "lon": 7.76772,
    "start": "2027-02-05T20:30:00",
    "end": "2027-02-05T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.espacedjango.eu/wp-content/uploads/2023/11/espace-django-clilia-zanetti-1.jpg",
+   "image_credit": "Photo : Espace Django · site officiel",
    "url": "https://www.espacedjango.eu/evenement/noe-preszow/",
    "page_url": "https://www.espacedjango.eu/evenement/noe-preszow/",
    "summary": "Chanson à fleur de peau avec Noé Preszow",
@@ -3690,7 +4491,8 @@
     "soirée",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "fb-1716008010138389",
@@ -3702,8 +4504,8 @@
    "lon": 7.760104,
    "start": "2027-02-05T21:00:00",
    "end": "2027-02-06T00:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Neustadt_%2852297126552%29.jpg/1280px-Neustadt_%2852297126552%29.jpg",
+   "image_credit": "Photo : Église réformée Saint-Paul, 1 Place du Général Eisenhower, Strasbourg · Kent Wang from Barcelona, Spain / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://www.facebook.com/events/1716008010138389/",
    "page_url": "https://www.facebook.com/events/1716008010138389/",
    "summary": "À Strasbourg, le vendredi 5 février à 21 h. Toutes les infos sur la page Facebook de l'événement",
@@ -3712,7 +4514,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Facebook (relevé)"
+   "source": "Facebook (relevé)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-ou-la-chevre-est-attachee-il-faut-quel-maillon-theatre-de-stras-strasbourg-2027-02-05",
+   "title": "Où la chèvre est attachée, il faut qu’elle broute, Rébecca Chaillon au Maillon",
+   "category": "theatre",
+   "venue": "Maillon, Théâtre de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.599462,
+   "lon": 7.761474,
+   "start": "2027-02-05T21:00:00",
+   "end": "2027-02-06T00:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://maillon.eu/spectacle/1092.ou-la-chevre-est-attachee-il-faut-quelle-broute--rebecca-chaillon",
+   "page_url": "https://maillon.eu/spectacle/1092.ou-la-chevre-est-attachee-il-faut-quelle-broute--rebecca-chaillon",
+   "summary": "Comment questionner les discriminations corporelles dans et à travers le sport ?",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "1 boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-5a6cfbde-920b-37c1-9e92-1ac03ded3548",
@@ -3779,6 +4610,35 @@
    "audience": [],
    "tags": [],
    "source": "Facebook (relevé)"
+  },
+  {
+   "id": "rdv-expo-a-tire-daile-anna-sommer-musee-tomi-ungerer-strasbourg-2027-02-06",
+   "title": "Expo : À tire-d’aile, Anna Sommer",
+   "category": "expo",
+   "venue": "Musée Tomi Ungerer",
+   "city": "Strasbourg",
+   "lat": 48.585734,
+   "lon": 7.755044,
+   "start": "2027-02-06T10:00:00",
+   "end": "2027-02-06T18:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Strasbourg_Mus%C3%A9e_Tomi_Ungerer_d%C3%A9cembre_2012.JPG/1280px-Strasbourg_Mus%C3%A9e_Tomi_Ungerer_d%C3%A9cembre_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Musée Tomi-Ungerer – Centre international de l'illustration · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/583296702/a-tire-d-aile-anna-sommer-en-dialogue-avec-les-collections",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/583296702/a-tire-d-aile-anna-sommer-en-dialogue-avec-les-collections",
+   "summary": "Collages et dessins d’Anna Sommer en dialogue avec les collections du musée Tomi Ungerer",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "2 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-36762414",
@@ -3861,28 +4721,6 @@
    "url": "https://openagenda.com/fnac-spectacles/events/poil-de-la-bete-3568392",
    "page_url": "https://openagenda.com/fnac-spectacles/events/poil-de-la-bete-3568392",
    "summary": "Présenté par le préo mairie Oberhausbergen Imaginez sur scène... un troupeau de canes, deux chiens, quelques poulettes et un pianiste habile à l’improvisation",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-7149686",
-   "title": "Thomas Marty - Nouveau Spectacle - Tournée",
-   "category": "theatre",
-   "venue": "Zénith de Strasbourg Europe",
-   "city": "ECKBOLSHEIM",
-   "lat": 48.593306,
-   "lon": 7.686897,
-   "start": "2027-02-06T20:00:00",
-   "end": "2027-02-06T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/thomas-marty-nouveau-spectacle-tournee-666505",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/thomas-marty-nouveau-spectacle-tournee-666505",
-   "summary": "Après le succès de son premier spectacle, Thomas Marty revient sur scène pour nous raconter ses nouvelles aventures",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -4067,6 +4905,35 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-la-fuite-des-requins-au-theatre-national-theatre-national-de-stras-strasbourg-2027-02-09",
+   "title": "La Fuite des requins au Théâtre national de Strasbourg",
+   "category": "theatre",
+   "venue": "Théâtre national de Strasbourg (TnS)",
+   "city": "Strasbourg",
+   "lat": 48.586088,
+   "lon": 7.755432,
+   "start": "2027-02-09T19:00:00",
+   "end": "2027-02-09T22:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg/1280px-Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Théâtre National de Strasbourg · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.tns.fr/agenda/la-fuite-des-requins-0",
+   "page_url": "https://www.tns.fr/agenda/la-fuite-des-requins-0",
+   "summary": "Déroulé de la soirée :19:00 Jeu Vidéo Rend Violent (1h10)20:10 Entracte (30 min)20:40 La Fuite des requins (1h15)Avec plus de 4 000 points de vent",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "1 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
    "id": "tm-ZkyMmBwZ1A78vON",
    "title": "David Voinson",
    "category": "theatre",
@@ -4133,6 +5000,35 @@
    "source": "OpenAgenda (POLE-SUD, CDCN Strasbourg)"
   },
   {
+   "id": "rdv-la-fuite-des-requins-au-theatre-national-theatre-national-de-stras-strasbourg-2027-02-10",
+   "title": "La Fuite des requins au Théâtre national de Strasbourg",
+   "category": "theatre",
+   "venue": "Théâtre national de Strasbourg (TnS)",
+   "city": "Strasbourg",
+   "lat": 48.586088,
+   "lon": 7.755432,
+   "start": "2027-02-10T19:00:00",
+   "end": "2027-02-10T22:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg/1280px-Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Théâtre National de Strasbourg · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.tns.fr/agenda/la-fuite-des-requins-0",
+   "page_url": "https://www.tns.fr/agenda/la-fuite-des-requins-0",
+   "summary": "Déroulé de la soirée :19:00 Jeu Vidéo Rend Violent (1h10)20:10 Entracte (30 min)20:40 La Fuite des requins (1h15)Avec plus de 4 000 points de vent",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "1 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7u9vA",
    "title": "The Last Internationale",
    "category": "concert",
@@ -4177,6 +5073,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-beyond-circumstances-au-maillon-maillon-theatre-de-stras-strasbourg-2027-02-10",
+   "title": "Beyond, Circumstances au Maillon",
+   "category": "theatre",
+   "venue": "Maillon, Théâtre de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.599462,
+   "lon": 7.761474,
+   "start": "2027-02-10T20:30:00",
+   "end": "2027-02-10T23:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://maillon.eu/spectacle/1134.beyond--circumstances",
+   "page_url": "https://maillon.eu/spectacle/1134.beyond--circumstances",
+   "summary": "Curieux objet que l’échelle, qui ne sert que lorsqu’on la pose",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "1 boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-bonne-nuit-arkange-espace-django-strasbourg-2027-02-10",
    "title": "Bonne Nuit + Arkange",
    "category": "concert",
@@ -4186,8 +5110,8 @@
    "lon": 7.76772,
    "start": "2027-02-10T20:30:00",
    "end": "2027-02-10T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.espacedjango.eu/wp-content/uploads/2023/11/espace-django-clilia-zanetti-1.jpg",
+   "image_credit": "Photo : Espace Django · site officiel",
    "url": "https://www.espacedjango.eu/evenement/bonne-nuit-arkange/",
    "page_url": "https://www.espacedjango.eu/evenement/bonne-nuit-arkange/",
    "summary": "Deux artistes à découvrir à l'Espace Django",
@@ -4203,7 +5127,37 @@
     "soirée",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-la-fuite-des-requins-au-theatre-national-theatre-national-de-stras-strasbourg-2027-02-11",
+   "title": "La Fuite des requins au Théâtre national de Strasbourg",
+   "category": "theatre",
+   "venue": "Théâtre national de Strasbourg (TnS)",
+   "city": "Strasbourg",
+   "lat": 48.586088,
+   "lon": 7.755432,
+   "start": "2027-02-11T19:00:00",
+   "end": "2027-02-11T22:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg/1280px-Strasbourg_7_place_de_la_R%C3%A9publique_ancien_Landesausschuss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Théâtre National de Strasbourg · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.tns.fr/agenda/la-fuite-des-requins-0",
+   "page_url": "https://www.tns.fr/agenda/la-fuite-des-requins-0",
+   "summary": "Déroulé de la soirée :19:00 Jeu Vidéo Rend Violent (1h10)20:10 Entracte (30 min)20:40 La Fuite des requins (1h15)Avec plus de 4 000 points de vent",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "1 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-93714564",
@@ -4294,6 +5248,62 @@
    "source": "OpenAgenda (Shotgun)"
   },
   {
+   "id": "rdv-chere-natalie-a-la-pokop-la-pokop-strasbourg-2027-02-11",
+   "title": "Chère Natalie à La Pokop",
+   "category": "theatre",
+   "venue": "La Pokop",
+   "city": "Strasbourg",
+   "lat": 48.575901,
+   "lon": 7.762149,
+   "start": "2027-02-11T20:00:00",
+   "end": "2027-02-11T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.lapokop.fr/index%2Ephp/programmation/chere-natalie",
+   "page_url": "https://www.lapokop.fr/index%2Ephp/programmation/chere-natalie",
+   "summary": "Au milieu d’un parc Violette rencontre Natalie. Natalie est belle, impressionnante et libre. Mais surtout Natalie est morte. Violette se met alors �",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "19 rue du Jura, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-beyond-circumstances-au-maillon-maillon-theatre-de-stras-strasbourg-2027-02-11",
+   "title": "Beyond, Circumstances au Maillon",
+   "category": "theatre",
+   "venue": "Maillon, Théâtre de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.599462,
+   "lon": 7.761474,
+   "start": "2027-02-11T20:30:00",
+   "end": "2027-02-11T23:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://maillon.eu/spectacle/1134.beyond--circumstances",
+   "page_url": "https://maillon.eu/spectacle/1134.beyond--circumstances",
+   "summary": "Curieux objet que l’échelle, qui ne sert que lorsqu’on la pose",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "1 boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-13502300",
    "title": "Trajectoires - Contrôle | Émancipation : les usages sociaux de la photographie",
    "category": "expo",
@@ -4316,6 +5326,34 @@
    "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
   },
   {
+   "id": "rdv-beyond-circumstances-au-maillon-maillon-theatre-de-stras-strasbourg-2027-02-12",
+   "title": "Beyond, Circumstances au Maillon",
+   "category": "theatre",
+   "venue": "Maillon, Théâtre de Strasbourg",
+   "city": "Strasbourg",
+   "lat": 48.599462,
+   "lon": 7.761474,
+   "start": "2027-02-12T19:00:00",
+   "end": "2027-02-12T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://maillon.eu/spectacle/1134.beyond--circumstances",
+   "page_url": "https://maillon.eu/spectacle/1134.beyond--circumstances",
+   "summary": "Curieux objet que l’échelle, qui ne sert que lorsqu’on la pose",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "1 boulevard de Dresde, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A78gvg",
    "title": "Ino Casablanca",
    "category": "concert",
@@ -4336,28 +5374,6 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
-  },
-  {
-   "id": "oa-10274819",
-   "title": "Michèle Laroque & Kad Merad - L'Âge Bête - Tournée",
-   "category": "talks",
-   "venue": "Zénith de Strasbourg Europe",
-   "city": "ECKBOLSHEIM",
-   "lat": 48.593306,
-   "lon": 7.686897,
-   "start": "2027-02-12T20:00:00",
-   "end": "2027-02-12T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/michele-laroque-and-kad-merad-lage-bete-tournee-338164",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/michele-laroque-and-kad-merad-lage-bete-tournee-338164",
-   "summary": "Texte et mise en scène : Olivier BarouxBenoit et Claire viennent de se rencontrer, ils veulent vivre leur nouvelle histoire à fond, sans limites",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "oa-10815205",
@@ -4426,28 +5442,6 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-44126674",
-   "title": "Tristan Lopin",
-   "category": "culture",
-   "venue": "PMC - SALLE SCHWEITZER",
-   "city": "STRASBOURG",
-   "lat": 48.601986,
-   "lon": 7.783522,
-   "start": "2027-02-12T20:00:00",
-   "end": "2027-02-12T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/seeticket/events/tristan-lopin-4610466",
-   "page_url": "https://openagenda.com/seeticket/events/tristan-lopin-4610466",
-   "summary": "J'avais prévu plein de trucs pour le futur. Ça avait l'air d'être dans super longtemps. Je pensais vraiment avoir grave le temps et puis finalement pas tant que ça apparemment. Je crois que mon",
-   "price_from": 36.0,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
-  },
-  {
    "id": "oa-9761032",
    "title": "Nach",
    "category": "culture",
@@ -4468,6 +5462,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Seeticket)"
+  },
+  {
+   "id": "rdv-chere-natalie-a-la-pokop-la-pokop-strasbourg-2027-02-12",
+   "title": "Chère Natalie à La Pokop",
+   "category": "theatre",
+   "venue": "La Pokop",
+   "city": "Strasbourg",
+   "lat": 48.575901,
+   "lon": 7.762149,
+   "start": "2027-02-12T20:00:00",
+   "end": "2027-02-12T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.lapokop.fr/index%2Ephp/programmation/chere-natalie",
+   "page_url": "https://www.lapokop.fr/index%2Ephp/programmation/chere-natalie",
+   "summary": "Au milieu d’un parc Violette rencontre Natalie. Natalie est belle, impressionnante et libre. Mais surtout Natalie est morte. Violette se met alors �",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "19 rue du Jura, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7aKPV",
@@ -4492,6 +5514,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-expo-le-cardinal-de-rohan-et-laffaire-galerie-heitz-palais-roh-strasbourg-2027-02-13",
+   "title": "Expo : Le cardinal de Rohan et l’affaire du collier",
+   "category": "expo",
+   "venue": "Galerie Heitz, Palais Rohan",
+   "city": "Strasbourg",
+   "lat": 48.581237,
+   "lon": 7.752004,
+   "start": "2027-02-13T10:00:00",
+   "end": "2027-02-13T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/588060291/au-crepuscule-de-l-ancien-regime-le-cardinal-de-rohan-et-l-affaire-du-collier",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/588060291/au-crepuscule-de-l-ancien-regime-le-cardinal-de-rohan-et-l-affaire-du-collier",
+   "summary": "Première exposition consacrée à l’affaire du collier de la reine",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "2 place du Château, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-23581419",
    "title": "La Revanche de Godzilla",
    "category": "culture",
@@ -4506,28 +5556,6 @@
    "url": "https://openagenda.com/fnac-spectacles/events/la-revanche-de-godzilla-9848684",
    "page_url": "https://openagenda.com/fnac-spectacles/events/la-revanche-de-godzilla-9848684",
    "summary": "Présenté par le préo mairie OberhausbergenGodzilla c’est le surnom par lequel Thomas, mon ennemi juré, m’interpellait au collège",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-12043070",
-   "title": "La Lettre - Tournée",
-   "category": "culture",
-   "venue": "P.M.C - Salle Erasme",
-   "city": "STRASBOURG",
-   "lat": 48.597395,
-   "lon": 7.758543,
-   "start": "2027-02-13T20:00:00",
-   "end": "2027-02-13T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/la-lettre-tournee-5557090",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/la-lettre-tournee-5557090",
-   "summary": "LA LETTRE Mise en scène : Edouard Pluvieux Avec : Maxime Gasteuil, Camille Combal, Charlotte Gabris, Jean-François Cayre, Coline Heraud et Eliott Paya Texte : Sarra El Borj et Thomas Hoff Production",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -4822,50 +5850,6 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-51903892",
-   "title": "Bénabar, Tournée",
-   "category": "culture",
-   "venue": "Salle Erasme",
-   "city": "STRASBOURG",
-   "lat": 48.579831,
-   "lon": 7.761454,
-   "start": "2027-02-17T20:00:00",
-   "end": "2027-02-17T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/benabar-tournee-4352436",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/benabar-tournee-4352436",
-   "summary": "Bénabar revient !",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-5440310",
-   "title": "Luc Langevin - L'Illusionniste Là Où l'Impossible Prend Vie",
-   "category": "theatre",
-   "venue": "Zénith de Strasbourg Europe",
-   "city": "ECKBOLSHEIM",
-   "lat": 48.593306,
-   "lon": 7.686897,
-   "start": "2027-02-17T20:00:00",
-   "end": "2027-02-17T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/luc-langevin-lillusionniste-la-ou-limpossible-prend-vie-7317816",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/luc-langevin-lillusionniste-la-ou-limpossible-prend-vie-7317816",
-   "summary": "En accord avec O&D Productions Et La Tribu.Luc Langevin est enfin de retour avec un tout nouveau spectacle de grande envergure.Au sommet de son art et en parfaite maîtrise de son talent unique, il",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A71afJ",
    "title": "Benabar",
    "category": "concert",
@@ -4997,28 +5981,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-50190248",
-   "title": "Messmer - 13Hz",
-   "category": "culture",
-   "venue": "Zenith de Strasbourg - Europe",
-   "city": "Eckbolsheim-Strasbourg",
-   "lat": 48.581152,
-   "lon": 7.681513,
-   "start": "2027-02-18T20:00:00",
-   "end": "2027-02-18T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/seeticket/events/messmer-13hz-4082535",
-   "page_url": "https://openagenda.com/seeticket/events/messmer-13hz-4082535",
-   "summary": "Ne manquez pas votre dernière chance de vivre l'expérience la plus envoûtante du moment ! Le Fascinateur Messmer, maître incontesté de l'hypnose, clôture en apothéose sa tournée 13Hz avec quelques",
-   "price_from": 50.0,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
   },
   {
    "id": "oa-56492417",
@@ -5153,28 +6115,6 @@
    "source": "OpenAgenda (POLE-SUD, CDCN Strasbourg)"
   },
   {
-   "id": "oa-84760646",
-   "title": "Nawell Madani, Nawell Tout Court - Tournée",
-   "category": "culture",
-   "venue": "Zénith de Strasbourg Europe",
-   "city": "ECKBOLSHEIM",
-   "lat": 48.593306,
-   "lon": 7.686897,
-   "start": "2027-02-19T20:00:00",
-   "end": "2027-02-19T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/nawell-madani-nawell-tout-court-tournee-6124487",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/nawell-madani-nawell-tout-court-tournee-6124487",
-   "summary": null,
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "tm-rZ7SnyZ1A7ekbb",
    "title": "Nawell Madani",
    "category": "theatre",
@@ -5219,26 +6159,33 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-47750828",
-   "title": "Le Lac des Cygnes - International Festival Ballet & Festival Orchestra - Paris & Tournée",
-   "category": "festival",
-   "venue": "Zénith de Strasbourg Europe",
-   "city": "ECKBOLSHEIM",
-   "lat": 48.593306,
-   "lon": 7.686897,
-   "start": "2027-02-20T20:00:00",
-   "end": "2027-02-20T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/le-lac-des-cygnes-international-festival-ballet-and-festival-orchestra-paris-and-tournee-3005272",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/le-lac-des-cygnes-international-festival-ballet-and-festival-orchestra-paris-and-tournee-3005272",
-   "summary": "Une féerie de beauté, d'élégance et de grâce : \"Le lac des cygnes\"Le meilleur ballet classique de tous les tempsMusique : P. I. TschaikowskyChorégraphie : L. Ivanov et M. PetipaDécors et costumes : V",
+   "id": "rdv-expo-a-tire-daile-anna-sommer-musee-tomi-ungerer-strasbourg-2027-02-20",
+   "title": "Expo : À tire-d’aile, Anna Sommer",
+   "category": "expo",
+   "venue": "Musée Tomi Ungerer",
+   "city": "Strasbourg",
+   "lat": 48.585734,
+   "lon": 7.755044,
+   "start": "2027-02-20T10:00:00",
+   "end": "2027-02-20T18:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Strasbourg_Mus%C3%A9e_Tomi_Ungerer_d%C3%A9cembre_2012.JPG/1280px-Strasbourg_Mus%C3%A9e_Tomi_Ungerer_d%C3%A9cembre_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image_credit": "Photo : Musée Tomi-Ungerer – Centre international de l'illustration · Claude TRUONG-NGOC / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/583296702/a-tire-d-aile-anna-sommer-en-dialogue-avec-les-collections",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/583296702/a-tire-d-aile-anna-sommer-en-dialogue-avec-les-collections",
+   "summary": "Collages et dessins d’Anna Sommer en dialogue avec les collections du musée Tomi Ungerer",
    "price_from": null,
    "free": null,
+   "price_note": null,
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "address": "2 avenue de la Marseillaise, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A78Yjo",
@@ -5417,6 +6364,34 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
+   "id": "rdv-memoire-des-luttes-a-la-pokop-la-pokop-strasbourg-2027-02-25",
+   "title": "Mémoire des luttes à La Pokop",
+   "category": "theatre",
+   "venue": "La Pokop",
+   "city": "Strasbourg",
+   "lat": 48.575901,
+   "lon": 7.762149,
+   "start": "2027-02-25T19:00:00",
+   "end": "2027-02-25T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.lapokop.fr/index%2Ephp/programmation/memoire-des-luttes",
+   "page_url": "https://www.lapokop.fr/index%2Ephp/programmation/memoire-des-luttes",
+   "summary": "Il y a 30 ans, le 29 mars 1997, 50 000 personnes descendent dans les rues de Strasbourg pour protester contre la tenue du congrès du Front national",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "19 rue du Jura, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-4776104",
    "title": "TeddyBear - La Laiterie",
    "category": "concert",
@@ -5505,28 +6480,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "oa-58761191",
-   "title": "Dynamite Shakers - Tournée",
-   "category": "workshop",
-   "venue": "La Laiterie - Grande Salle",
-   "city": "STRASBOURG",
-   "lat": 48.575899,
-   "lon": 7.729054,
-   "start": "2027-02-26T18:45:00",
-   "end": "2027-02-26T20:45:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/dynamite-shakers-tournee-8981534",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/dynamite-shakers-tournee-8981534",
-   "summary": "Les Dynamite Shakers ont choisi la difficulté, le désir, les guitares et l’aventure. Ces quatre amis ont fait un pacte dans la cour de récré : former un groupe et dessiner l’avenir",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A78JqA",
    "title": "Dynamite Shakers Johnny Mafia",
    "category": "concert",
@@ -5593,26 +6546,32 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "oa-35532216",
-   "title": "Le Roi Soleil - Tournée",
-   "category": "theatre",
-   "venue": "Zénith de Strasbourg Europe",
-   "city": "ECKBOLSHEIM",
-   "lat": 48.593306,
-   "lon": 7.686897,
-   "start": "2027-02-27T15:00:00",
-   "end": "2027-02-27T22:30:00",
+   "id": "rdv-expo-le-cardinal-de-rohan-et-laffaire-galerie-heitz-palais-roh-strasbourg-2027-02-27",
+   "title": "Expo : Le cardinal de Rohan et l’affaire du collier",
+   "category": "expo",
+   "venue": "Galerie Heitz, Palais Rohan",
+   "city": "Strasbourg",
+   "lat": 48.581237,
+   "lon": 7.752004,
+   "start": "2027-02-27T10:00:00",
+   "end": "2027-02-27T18:00:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/le-roi-soleil-tournee-5179729",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/le-roi-soleil-tournee-5179729",
-   "summary": "Après un retour triomphal pour ses 20 ans, le spectacle mythique Le Roi Soleil, produit par Dove Attia et mis en scène par Kamel Ouali, poursuit sa tournée à succès et annonce de nouvelles dates en",
+   "url": "https://www.strasbourg.eu/evenement/-/entity/id/588060291/au-crepuscule-de-l-ancien-regime-le-cardinal-de-rohan-et-l-affaire-du-collier",
+   "page_url": "https://www.strasbourg.eu/evenement/-/entity/id/588060291/au-crepuscule-de-l-ancien-regime-le-cardinal-de-rohan-et-l-affaire-du-collier",
+   "summary": "Première exposition consacrée à l’affaire du collier de la reine",
    "price_from": null,
    "free": null,
+   "price_note": null,
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "address": "2 place du Château, 67000 Strasbourg",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7GJjE",

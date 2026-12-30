@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:21:41",
+ "generated": "2026-12-30T15:28:43",
  "events": [
   {
    "id": "dt-b77f089d-2bc3-3db7-943c-01469b91edc2",
@@ -44,28 +44,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Maison de l'architecture et de la ville PACA)"
-  },
-  {
-   "id": "oa-96889527",
-   "title": "Architecture contemporaine remarquable, un siècle d’architecture en France",
-   "category": "expo",
-   "venue": "Chapelle de la Médiathèque Chalucet",
-   "city": "Toulon",
-   "lat": 43.127893,
-   "lon": 5.926374,
-   "start": "2026-12-30T10:00:00",
-   "end": "2027-02-17T18:30:00",
-   "image": "https://img.openagenda.com/main/29434e7c55104d2da68ef03b29f17ed2.base.image.jpg",
-   "image_credit": "©01-Piscine-du-Port-Marchand.-Alfred-Henry-1972.-Toulon-@Clement-Guillaume",
-   "url": "https://openagenda.com/bicentenaire-photographie-fr/events/architecture-contemporaine-remarquable-un-siecle-darchitecture-en-france-1009544",
-   "page_url": "https://openagenda.com/bicentenaire-photographie-fr/events/architecture-contemporaine-remarquable-un-siecle-darchitecture-en-france-1009544",
-   "summary": "À l’occasion du Bicentenaire de la photographie, le Réseau des Maisons de l’Architecture présente une exposition itinérante produite en lien avec le ministère de la Culture. Elle réunit 59 de 30 1930",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
   },
   {
    "id": "oa-80865011",
@@ -209,8 +187,8 @@
    "lon": 5.931503,
    "start": "2026-12-31T20:00:00",
    "end": "2026-12-31T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/var-tourisme/events/les-pecheurs-de-perles-5757479",
    "page_url": "https://openagenda.com/var-tourisme/events/les-pecheurs-de-perles-5757479",
    "summary": "L'histoire se déroule à Ceylan et raconte l'amitié de deux pêcheurs, Nadir et Zurga, mise à l'épreuve lorsqu'ils tombent tous deux amoureux de la prêtresse Leïla",
@@ -219,7 +197,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-24174713",
@@ -231,8 +210,8 @@
    "lon": 5.935806,
    "start": "2026-12-31T20:00:00",
    "end": "2026-12-31T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://openagenda.com/var-tourisme/events/les-femmes-sont-parfaites-les-hommes-font-ce-quils-peuvent-tournee-4461972",
    "page_url": "https://openagenda.com/var-tourisme/events/les-femmes-sont-parfaites-les-hommes-font-ce-quils-peuvent-tournee-4461972",
    "summary": "Un spectacle qui réconcilie enfin les hommes et les femmes. Les femmes rêvent que leurs maris les écoutent plus. Les hommes rêvent que leurs femmes parlent moins",
@@ -241,7 +220,92 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-la-creche-animee-de-toulon-place-de-la-liberte-toulon-2027-01-02",
+   "title": "La crèche animée de Toulon",
+   "category": "family",
+   "venue": "Place de la Liberté",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-01-02T10:30:00",
+   "end": "2027-01-02T21:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.toulon.fr/agenda/la-creche-animee",
+   "page_url": "https://www.toulon.fr/agenda/la-creche-animee",
+   "summary": "Implantée au cœur du marché de Noël, la crèche animée de Toulon portée par l’association Sous les lumières de Toulon s'apprête de nouveau à émerveiller petits et grands avec ses personnages",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-le-village-des-enfants-de-toulon-place-d-armes-toulon-2027-01-02",
+   "title": "Le Village des Enfants de Toulon",
+   "category": "fair",
+   "venue": "Place d'Armes",
+   "city": "Toulon",
+   "lat": 43.124065,
+   "lon": 5.929173,
+   "start": "2027-01-02T10:30:00",
+   "end": "2027-01-02T21:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.toulon.fr/agenda/le-village-des-enfants",
+   "page_url": "https://www.toulon.fr/agenda/le-village-des-enfants",
+   "summary": "Conçu comme un espace chaleureux et familial, le Village des Enfants est, depuis 3 ans, le rendez-vous incontournable des familles toulonnaises et des visiteurs de passage",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Place d'Armes, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "fair"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-marche-de-noel-de-toulon-place-de-la-liberte-toulon-2027-01-02",
+   "title": "Marché de Noël de Toulon",
+   "category": "fair",
+   "venue": "Place de la Liberté",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-01-02T10:30:00",
+   "end": "2027-01-02T21:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.toulon.fr/agenda/marche-de-noel",
+   "page_url": "https://www.toulon.fr/agenda/marche-de-noel",
+   "summary": "Le marché de Noël de Toulon est devenu un incontournable pour les habitants et les visiteurs, attirant des milliers de personnes en quête d’authenticité et de magie",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "fair"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-9be857ad-acb2-3f3c-993f-c8b61cf6a523",
@@ -264,6 +328,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-les-secrets-du-cake-vapeur-au-telegraphe-le-telegraphe-toulon-2027-01-06",
+   "title": "Les secrets du cake vapeur au Télégraphe",
+   "category": "workshop",
+   "venue": "Le Télégraphe",
+   "city": "Toulon",
+   "lat": 43.124694,
+   "lon": 5.930931,
+   "start": "2027-01-06T10:00:00",
+   "end": "2027-01-06T13:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.letelegraphe.org/fr/agenda/1156/cakes-vapeur",
+   "page_url": "https://www.letelegraphe.org/fr/agenda/1156/cakes-vapeur",
+   "summary": "Grâce aux conseils avisés de Jennifer Martin, apprenez à réussir votre cake à la vapeur !",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "2 rue Hippolyte Duprat, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "workshop"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-93202475",
@@ -319,8 +411,8 @@
    "lon": 5.936543,
    "start": "2027-01-08T20:30:00",
    "end": "2027-01-09T20:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Toulon_095.jpg/1280px-Toulon_095.jpg",
+   "image_credit": "Photo : CAFE THEATRE PORTE D'ITALIE · Rvalette / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/les-glandeurs-nature-eleves-en-plein-air-billet/idmanif/664956/idtier/18864121",
    "page_url": null,
    "summary": "LES GLANDEURS NATURE ELEVES EN PLEIN AIR à Toulon, CAFE THEATRE PORTE D'ITALIE",
@@ -329,7 +421,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7uPjF",
@@ -429,8 +522,8 @@
    "lon": 5.931503,
    "start": "2027-01-09T20:00:00",
    "end": "2027-01-09T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/var-tourisme/events/il-etait-une-fois-ennio-morricone-and-nino-rota-688231",
    "page_url": "https://openagenda.com/var-tourisme/events/il-etait-une-fois-ennio-morricone-and-nino-rota-688231",
    "summary": "Ce spectacle n'est pas un ciné-concert. Les images des films ne seront pas diffusées",
@@ -439,7 +532,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7a__I",
@@ -464,6 +558,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-concert-de-noel-de-musique-traditionnell-temple-protestant-toulon-2027-01-10",
+   "title": "Concert de Noël de musique traditionnelle provençale",
+   "category": "concert",
+   "venue": "Temple Protestant",
+   "city": "Toulon",
+   "lat": 43.125221,
+   "lon": 5.933854,
+   "start": "2027-01-10T16:00:00",
+   "end": "2027-01-10T19:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.toulon.fr/agenda/concert-de-noel-de-musique-traditionnelle-provencale",
+   "page_url": "https://www.toulon.fr/agenda/concert-de-noel-de-musique-traditionnelle-provencale",
+   "summary": "Venez partager un moment convivial autour de la musique provençale avec l'association Pau A Cha Pau (Ensemble de tambourinaires)",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "22 rue Picot, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-56410911",
    "title": "Les Goguettes (en Trio mais à Quatre) - 3ème Quinquennat - Tournée",
    "category": "concert",
@@ -486,6 +608,34 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
+   "id": "rdv-diana-hp-et-mathias-allamane-le-liberte-scene-nationa-toulon-2027-01-12",
+   "title": "Diana HP et Mathias Allamane",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-01-12T12:15:00",
+   "end": "2027-01-12T15:15:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/jazz-a-porquerolles-2027/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/jazz-a-porquerolles-2027/",
+   "summary": "La Scène nationale vous convie à une pause déjeuner autour d’une proposition artistique, suivie d’un repas local et de saison",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7CaQF",
    "title": "Les Grandes Pages Italiennes",
    "category": "theatre",
@@ -495,8 +645,8 @@
    "lon": 5.935492,
    "start": "2027-01-12T20:00:00",
    "end": "2027-01-14T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/les-grandes-pages-italiennes-billet/idmanif/668852/idseance/4389688",
    "page_url": null,
    "summary": "LES GRANDES PAGES ITALIENNES à Toulon, PALAIS NEPTUNE",
@@ -505,7 +655,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-22965131",
@@ -528,6 +679,62 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "rdv-massi-sirot-au-telegraphe-le-telegraphe-toulon-2027-01-14",
+   "title": "MASSI SIROT au Télégraphe",
+   "category": "culture",
+   "venue": "Le Télégraphe",
+   "city": "Toulon",
+   "lat": 43.124694,
+   "lon": 5.930931,
+   "start": "2027-01-14T19:00:00",
+   "end": "2027-01-14T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.letelegraphe.org/fr/agenda/1166/icionestici",
+   "page_url": "https://www.letelegraphe.org/fr/agenda/1166/icionestici",
+   "summary": "Ce projet est conçu spécialement pour le Telegraphe ; il prend en compte son histoire et s’appuie sur ses fortes spécificités spatiales, matériologiques et sonores : le rez-de-chaussée, la montée",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "2 rue Hippolyte Duprat, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-les-grandes-pages-italiennes-opera-de-t-opera-de-toulon-au-palais-toulon-2027-01-14",
+   "title": "Les grandes pages italiennes (Opéra de Toulon)",
+   "category": "theatre",
+   "venue": "Opéra de Toulon au Palais Neptune",
+   "city": "Toulon",
+   "lat": 43.121095,
+   "lon": 5.936074,
+   "start": "2027-01-14T20:00:00",
+   "end": "2027-01-14T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.operadetoulon.fr/spectacles/lyrique-et-theatre-musical-les-grandes-pages-italiennes/690.htm",
+   "page_url": "https://www.operadetoulon.fr/spectacles/lyrique-et-theatre-musical-les-grandes-pages-italiennes/690.htm",
+   "summary": "Retrouvez les informations sur le programme de l'Opéra de Toulon : lyrique, opéra, spectacle, concert, théâtre, ballet, danse",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Avenue de Besagne, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A783j-",
@@ -756,6 +963,62 @@
    "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
   },
   {
+   "id": "rdv-voix-en-fete-salle-mozart-toulon-2027-01-18",
+   "title": "Voix en fête",
+   "category": "concert",
+   "venue": "Salle Mozart",
+   "city": "Toulon",
+   "lat": 43.125672,
+   "lon": 5.927958,
+   "start": "2027-01-18T15:30:00",
+   "end": "2027-01-18T18:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.toulon.fr/agenda/concert-voix-en-fete",
+   "page_url": "https://www.toulon.fr/agenda/concert-voix-en-fete",
+   "summary": "Concert du Nouvel An de Prom'Opéra avec trois grandes voix lyriques : Aurélie Jarjaye, Arnaud Hervé et Norbert Dol, dans une brillante programmation allant de l’Opéra à la Comédie Musicale",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "166 boulevard Général Leclerc, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-vagabondages-et-conversations-chateauvallon-scene-nati-ollioules-2027-01-19",
+   "title": "Vagabondages et Conversations",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-01-19T19:30:00",
+   "end": "2027-01-19T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "summary": "Christian Ubl sème des gestes au gré des espaces qu’il parcourt",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-81669142",
    "title": "Amine Radi",
    "category": "theatre",
@@ -800,6 +1063,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-vagabondages-et-conversations-chateauvallon-scene-nati-ollioules-2027-01-20",
+   "title": "Vagabondages et Conversations",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-01-20T19:30:00",
+   "end": "2027-01-20T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "summary": "Christian Ubl sème des gestes au gré des espaces qu’il parcourt",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-17383",
    "title": "Les Quatre Saisons - Un Ballet sur la Musique d'Antonio Vivaldi - Tournée",
    "category": "theatre",
@@ -809,8 +1100,8 @@
    "lon": 5.931503,
    "start": "2027-01-20T20:00:00",
    "end": "2027-01-20T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/var-tourisme/events/les-quatre-saisons-un-ballet-sur-la-musique-dantonio-vivaldi-tournee-8446313",
    "page_url": "https://openagenda.com/var-tourisme/events/les-quatre-saisons-un-ballet-sur-la-musique-dantonio-vivaldi-tournee-8446313",
    "summary": "Les Quatre Saisons Partez pour un voyage chorégraphique sur la musique des Quatre Saisons d’Antonio Vivaldi.Un grand spectacle pour toute la famille, à ne pas manquer !Spectacle à partir de 6 ans",
@@ -819,7 +1110,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-vagabondages-et-conversations-chateauvallon-scene-nati-ollioules-2027-01-21",
+   "title": "Vagabondages et Conversations",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-01-21T19:30:00",
+   "end": "2027-01-21T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "summary": "Christian Ubl sème des gestes au gré des espaces qu’il parcourt",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-23501999",
@@ -886,6 +1206,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "rdv-le-pas-du-monde-le-liberte-scene-nationa-toulon-2027-01-22",
+   "title": "Le Pas du Monde",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-01-22T20:00:00",
+   "end": "2027-01-22T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/le-pas-du-monde/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/le-pas-du-monde/",
+   "summary": "Les virtuoses du Collectif XY sont de retour !",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7CoqU",
@@ -985,8 +1333,8 @@
    "lon": 5.936543,
    "start": "2027-01-22T20:30:00",
    "end": "2027-01-23T20:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Toulon_095.jpg/1280px-Toulon_095.jpg",
+   "image_credit": "Photo : CAFE THEATRE PORTE D'ITALIE · Rvalette / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/il-est-con-mais-je-l-aime-billet/idmanif/664957/idtier/18864121",
    "page_url": null,
    "summary": "IL EST CON MAIS JE L'AIME à Toulon, CAFE THEATRE PORTE D'ITALIE",
@@ -995,7 +1343,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "dt-8a6f1df8-79a5-387c-9cf3-68e60b969d34",
@@ -1018,6 +1367,90 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-teranga-au-telegraphe-le-telegraphe-toulon-2027-01-23",
+   "title": "Teranga au Télégraphe",
+   "category": "party",
+   "venue": "Le Télégraphe",
+   "city": "Toulon",
+   "lat": 43.124694,
+   "lon": 5.930931,
+   "start": "2027-01-23T11:00:00",
+   "end": "2027-01-23T14:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.letelegraphe.org/fr/agenda/1163/teranga",
+   "page_url": "https://www.letelegraphe.org/fr/agenda/1163/teranga",
+   "summary": "*]:h-full [&>*]:w-full [&_iframe]:absolute [&_iframe]:inset-0 [&_iframe]:h-full [&_iframe]:w-full [&_iframe]:border-0\" data-event-video-player>",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "2 rue Hippolyte Duprat, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "party"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-rc-toulon-aviron-bayonnais-rugby-stade-mayol-rc-toulon-toulon-2027-01-23",
+   "title": "RC Toulon – Aviron Bayonnais (rugby)",
+   "category": "sport",
+   "venue": "Stade Mayol (RC Toulon)",
+   "city": "Toulon",
+   "lat": 43.120223,
+   "lon": 5.932347,
+   "start": "2027-01-23T16:35:00",
+   "end": "2027-01-23T19:35:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://rctoulon.com/rct-calendrier-des-matchs/",
+   "page_url": "https://rctoulon.com/rct-calendrier-des-matchs/",
+   "summary": "Le RC Toulon reçoit Aviron Bayonnais au stade Mayol",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Avenue de la République, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "sport"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-le-pas-du-monde-le-liberte-scene-nationa-toulon-2027-01-23",
+   "title": "Le Pas du Monde",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-01-23T18:00:00",
+   "end": "2027-01-23T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/le-pas-du-monde/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/le-pas-du-monde/",
+   "summary": "Les virtuoses du Collectif XY sont de retour !",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7G7Zv",
@@ -1130,28 +1563,6 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-20319806",
-   "title": "L'Invitation - Tournée",
-   "category": "cinema",
-   "venue": "Théâtre Galli",
-   "city": "SANARY-SUR-MER",
-   "lat": 43.118494,
-   "lon": 5.803457,
-   "start": "2027-01-23T20:30:00",
-   "end": "2027-01-23T22:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/var-tourisme/events/linvitation-tournee-3111784",
-   "page_url": "https://openagenda.com/var-tourisme/events/linvitation-tournee-3111784",
-   "summary": "FREDERIC CHAU et GUY LECLUYSE dans la célèbre comédie jouée par GAD EL MALEH : \"L'INVITATION\"Deux stars du cinéma français, 35 millions d’entrées à eux deux !Frédéric Chau (Qu’est-ce qu’on a fait au",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "oa-34726784",
    "title": "Roman Doduik - Première Dame, Tournée",
    "category": "theatre",
@@ -1218,6 +1629,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-le-pas-du-monde-le-liberte-scene-nationa-toulon-2027-01-24",
+   "title": "Le Pas du Monde",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-01-24T17:00:00",
+   "end": "2027-01-24T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/le-pas-du-monde/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/le-pas-du-monde/",
+   "summary": "Les virtuoses du Collectif XY sont de retour !",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-rZ7SnyZ1A7vza9",
    "title": "Nawell Madani",
    "category": "theatre",
@@ -1238,6 +1677,62 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-le-sobrelier-benoit-donofrio-le-liberte-scene-nationa-toulon-2027-01-26",
+   "title": "Le Sobrelier — Benoît d’Onofrio",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-01-26T18:30:00",
+   "end": "2027-01-26T21:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/le-sobrelier-benoit-donofrio/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/le-sobrelier-benoit-donofrio/",
+   "summary": "Trois rendez-vous pour découvrir et échanger avec celles et ceux qui font vivre nos terroirs et nos savoir-faire",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-l-heure-exquise-opera-de-toulon-opera-de-toulon-au-palais-toulon-2027-01-26",
+   "title": "L'Heure exquise (Opéra de Toulon)",
+   "category": "concert",
+   "venue": "Opéra de Toulon au Palais Neptune",
+   "city": "Toulon",
+   "lat": 43.121095,
+   "lon": 5.936074,
+   "start": "2027-01-26T19:00:00",
+   "end": "2027-01-26T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.operadetoulon.fr/spectacles/musique-de-chambre-l-heure-exquise/707.htm",
+   "page_url": "https://www.operadetoulon.fr/spectacles/musique-de-chambre-l-heure-exquise/707.htm",
+   "summary": "Retrouvez les informations sur le programme de l'Opéra de Toulon : lyrique, opéra, spectacle, concert, théâtre, ballet, danse",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Avenue de Besagne, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-93707204",
@@ -1284,6 +1779,62 @@
    "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
   },
   {
+   "id": "rdv-la-chair-est-triste-helas-le-liberte-scene-nationa-toulon-2027-01-27",
+   "title": "La chair est triste hélas",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-01-27T20:00:00",
+   "end": "2027-01-27T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/la-chair-est-triste-helas/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/la-chair-est-triste-helas/",
+   "summary": "« Un jour, j’ai arrêté le sexe avec les hommes », écrivait Ovidie dans son roman paru en 2023",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-mickey-et-la-fin-du-monde-ou-comment-j-le-liberte-scene-nationa-toulon-2027-01-28",
+   "title": "Mickey et la fin du monde — ou comment j’ai enterré mon père",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-01-28T19:30:00",
+   "end": "2027-01-28T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/mickey-et-la-fin-du-monde-ou-comment-jai-enterre-mon-pere/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/mickey-et-la-fin-du-monde-ou-comment-jai-enterre-mon-pere/",
+   "summary": "À la disparition de son père, immigré algérien, Hannah voit les silences se fissurer",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7aw1F",
    "title": "Shen Yun",
    "category": "theatre",
@@ -1326,6 +1877,62 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "rdv-la-nuit-des-conservatoires-conservatoire-tpm-site-toulon-2027-01-29",
+   "title": "La Nuit des Conservatoires",
+   "category": "concert",
+   "venue": "Conservatoire TPM - Site de Toulon",
+   "city": "Toulon",
+   "lat": 43.128657,
+   "lon": 5.930341,
+   "start": "2027-01-29T18:00:00",
+   "end": "2027-01-29T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.toulon.fr/agenda/la-nuit-des-conservatoires",
+   "page_url": "https://www.toulon.fr/agenda/la-nuit-des-conservatoires",
+   "summary": "Fort des succès des deux dernières éditions, qui ont rassemblé près de 7500 spectateurs au total, le Conservatoire TPM ouvre à nouveau les portes de son site de Toulon pour une soirée –",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "168 bd du Commandant Nicolas, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-mickey-et-la-fin-du-monde-ou-comment-j-le-liberte-scene-nationa-toulon-2027-01-29",
+   "title": "Mickey et la fin du monde — ou comment j’ai enterré mon père",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-01-29T19:30:00",
+   "end": "2027-01-29T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/mickey-et-la-fin-du-monde-ou-comment-jai-enterre-mon-pere/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/mickey-et-la-fin-du-monde-ou-comment-jai-enterre-mon-pere/",
+   "summary": "À la disparition de son père, immigré algérien, Hannah voit les silences se fissurer",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-12361945",
@@ -1394,6 +2001,146 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-exposition-des-diplome-e-s-dnsep-art-202-port-des-createurs-toulon-2027-01-30",
+   "title": "Exposition des Diplômé(e)s DNSEP Art 2026 de l'ESADTPM \"Corridors\"",
+   "category": "expo",
+   "venue": "Port des Créateurs",
+   "city": "Toulon",
+   "lat": 43.122203,
+   "lon": 5.930484,
+   "start": "2027-01-30T10:00:00",
+   "end": "2027-01-30T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.toulon.fr/agenda/exposition-des-diplomees-dnsep-art-2026-de-lesadtpm-corridors",
+   "page_url": "https://www.toulon.fr/agenda/exposition-des-diplomees-dnsep-art-2026-de-lesadtpm-corridors",
+   "summary": "Exposition collective des diplômé(e)s (DNSEP Art 2026) de l'École Supérieure d'Art et de Design TPM dans 2 lieux différents : le Port des Créateurs et le metaxu",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Place des Savonnières, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-la-dictee-du-rotary-toulon-levant-libert-mediatheque-chalucet-toulon-2027-01-30",
+   "title": "La Dictée du Rotary Toulon Levant Liberté",
+   "category": "talks",
+   "venue": "Médiathèque Chalucet",
+   "city": "Toulon",
+   "lat": 43.127893,
+   "lon": 5.926374,
+   "start": "2027-01-30T14:00:00",
+   "end": "2027-01-30T15:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.toulon.fr/agenda/la-dictee-du-rotary-toulon-levant-liberte",
+   "page_url": "https://www.toulon.fr/agenda/la-dictee-du-rotary-toulon-levant-liberte",
+   "summary": "Dans le cadre de leur action contre l’illettrisme le Rotary Toulon Levant Liberté, le Club de Toulon et les Inners Wheels organisent une dictée sur le modèle de la dictée de Pivot",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "5 rue Chalucet, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "talks"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-de-la-terre-a-lassiette-chateauvallon-scene-nati-ollioules-2027-01-30",
+   "title": "De la terre à l’assiette",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-01-30T15:00:00",
+   "end": "2027-01-30T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/de-la-terre-a-lassiette/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/de-la-terre-a-lassiette/",
+   "summary": "Comment reconnaître un légume de saison ?",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-fusees-chateauvallon-scene-nati-ollioules-2027-01-30",
+   "title": "Fusées",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-01-30T18:00:00",
+   "end": "2027-01-30T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/fusees/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/fusees/",
+   "summary": "C’est l’histoire de deux astronautes abandonnés dans le cosmos",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-mickey-et-la-fin-du-monde-ou-comment-j-le-liberte-scene-nationa-toulon-2027-01-30",
+   "title": "Mickey et la fin du monde — ou comment j’ai enterré mon père",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-01-30T18:30:00",
+   "end": "2027-01-30T21:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/mickey-et-la-fin-du-monde-ou-comment-jai-enterre-mon-pere/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/mickey-et-la-fin-du-monde-ou-comment-jai-enterre-mon-pere/",
+   "summary": "À la disparition de son père, immigré algérien, Hannah voit les silences se fissurer",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-2be65dec-807f-3243-85f7-d7101c5e7b51",
    "title": "Fest Noz : Cel and Pepper & Celtic Souleù",
    "category": "concert",
@@ -1425,8 +2172,8 @@
    "lon": 5.930397,
    "start": "2027-01-30T20:00:00",
    "end": "2027-01-30T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Toulon_%C3%A9glise_Saint-Louis.jpg/1280px-Toulon_%C3%A9glise_Saint-Louis.jpg",
+   "image_credit": "Photo : EGLISE SAINT LOUIS · Rvalette / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/var-tourisme/events/violons-de-prague-7201941",
    "page_url": "https://openagenda.com/var-tourisme/events/violons-de-prague-7201941",
    "summary": "Un voyage dans la beauté de la musique classique... Plus qu'un concert...un remède",
@@ -1435,7 +2182,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-75567248",
@@ -1563,8 +2311,8 @@
    "lon": 5.932094,
    "start": "2027-02-03T20:00:00",
    "end": "2027-02-03T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/var-tourisme/events/les-etoiles-du-cirque-de-pekin-odyssee-2022377",
    "page_url": "https://openagenda.com/var-tourisme/events/les-etoiles-du-cirque-de-pekin-odyssee-2022377",
    "summary": "\"La Chine a inventé les arts de l'acrobatie il y a 5000 ans. Aujourd'hui, le Cirque Phénix et Alain M. Pacherie le réinventent avec ODYSSÉE, un spectacle flamboyant, urbain et universel. Les Étoiles",
@@ -1573,7 +2321,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7uPjP",
@@ -1598,6 +2347,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-voyage-en-terre-ayurvedique-au-telegraph-le-telegraphe-toulon-2027-02-04",
+   "title": "Voyage en terre ayurvédique au Télégraphe",
+   "category": "workshop",
+   "venue": "Le Télégraphe",
+   "city": "Toulon",
+   "lat": 43.124694,
+   "lon": 5.930931,
+   "start": "2027-02-04T10:00:00",
+   "end": "2027-02-04T13:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.letelegraphe.org/fr/agenda/1158/atelierkapha",
+   "page_url": "https://www.letelegraphe.org/fr/agenda/1158/atelierkapha",
+   "summary": "Avec Sandra Hoche, personnalisez votre nutrition en fonction de votre besoin unique",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "2 rue Hippolyte Duprat, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "workshop"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-62297012",
    "title": "Eric Fraticelli - 30 ans, What Happened ?",
    "category": "cinema",
@@ -1607,8 +2384,8 @@
    "lon": 5.931503,
    "start": "2027-02-04T20:00:00",
    "end": "2027-02-04T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/var-tourisme/events/eric-fraticelli-30-ans-what-happened-4430453",
    "page_url": "https://openagenda.com/var-tourisme/events/eric-fraticelli-30-ans-what-happened-4430453",
    "summary": "Après des années d’absence sur scène, Éric Fraticelli fête ses 30 ans de carrière dans un spectacle mêlant sketchs cultes, références à ses films et à ses vidéos ayant fait le buzz sur les réseaux",
@@ -1617,7 +2394,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-zone-dattente-le-liberte-scene-nationa-toulon-2027-02-04",
+   "title": "Zone d’Attente",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-02-04T20:00:00",
+   "end": "2027-02-04T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/zone-dattente/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/zone-dattente/",
+   "summary": "Macha Makeïeff renoue avec l’humour et le burlesque qui ont fait le charme de nombre de ses spectacles",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-61923269",
@@ -1642,6 +2448,34 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
+   "id": "rdv-bertrand-allais-le-gout-du-bon-pain-chateauvallon-scene-nati-ollioules-2027-02-05",
+   "title": "Bertrand Allais — Le goût du bon pain !",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-02-05T18:30:00",
+   "end": "2027-02-05T21:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/bertrand-allais-le-gout-du-bon-pain/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/bertrand-allais-le-gout-du-bon-pain/",
+   "summary": "Trois rendez-vous pour découvrir et échanger avec celles et ceux qui font vivre nos terroirs et nos savoir-faire",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-21658281",
    "title": "Flashdance, The Musical - Tournée",
    "category": "culture",
@@ -1651,8 +2485,8 @@
    "lon": 5.931503,
    "start": "2027-02-05T20:00:00",
    "end": "2027-02-05T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/var-tourisme/events/flashdance-the-musical-tournee-4464082",
    "page_url": "https://openagenda.com/var-tourisme/events/flashdance-the-musical-tournee-4464082",
    "summary": "En accord avec Sarah Prod (L-V-D-)",
@@ -1661,7 +2495,64 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-fuck-me-chateauvallon-scene-nati-ollioules-2027-02-05",
+   "title": "Fuck me",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-02-05T20:00:00",
+   "end": "2027-02-05T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/fuck-me/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/fuck-me/",
+   "summary": "Tantôt entièrement nus, simplement équipés de bottes et de genouillères noires, tantôt vêtus d’uniformes, cinq danseurs accompagnent Marina Otero dans cette création libre et insolente",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-zone-dattente-le-liberte-scene-nationa-toulon-2027-02-05",
+   "title": "Zone d’Attente",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-02-05T20:00:00",
+   "end": "2027-02-05T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/zone-dattente/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/zone-dattente/",
+   "summary": "Macha Makeïeff renoue avec l’humour et le burlesque qui ont fait le charme de nombre de ses spectacles",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7F_0N",
@@ -1673,8 +2564,8 @@
    "lon": 5.935631,
    "start": "2027-02-05T20:00:00",
    "end": "2027-02-05T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/flashdance-the-musical-billet/idmanif/643064/idseance/4219923",
    "page_url": null,
    "summary": "FLASHDANCE à Toulon, ZENITH DE TOULON",
@@ -1683,7 +2574,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-39500135",
@@ -1739,8 +2631,8 @@
    "lon": 5.935806,
    "start": "2027-02-05T20:30:00",
    "end": "2027-02-05T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://openagenda.com/var-tourisme/events/adel-fugazi-le-temps-dune-pause-tournee-9046640",
    "page_url": "https://openagenda.com/var-tourisme/events/adel-fugazi-le-temps-dune-pause-tournee-9046640",
    "summary": "Dans ce spectacle mêlant absurde et originalité, Adel vous offre une pause.Une pause à tout ce brouhaha extérieur.En abordant des sujets légers et universels",
@@ -1749,7 +2641,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7GAGw",
@@ -1783,8 +2676,8 @@
    "lon": 5.936543,
    "start": "2027-02-05T20:30:00",
    "end": "2027-02-06T20:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Toulon_095.jpg/1280px-Toulon_095.jpg",
+   "image_credit": "Photo : CAFE THEATRE PORTE D'ITALIE · Rvalette / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/sortie-de-couple-billet/idmanif/664958/idtier/18864121",
    "page_url": null,
    "summary": "SORTIE DE COUPLE à Toulon, CAFE THEATRE PORTE D'ITALIE",
@@ -1793,7 +2686,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7uPjE",
@@ -1816,6 +2710,35 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-3e-salon-bien-etre-medecine-douces-min-palais-des-congres-neptun-toulon-2027-02-06",
+   "title": "3e Salon Bien-Etre, Médecine Douces, Minéraux et Salon Paranormal et Arts Divinatoires",
+   "category": "fair",
+   "venue": "Palais des Congrès Neptune",
+   "city": "Toulon",
+   "lat": 43.121095,
+   "lon": 5.936074,
+   "start": "2027-02-06T10:00:00",
+   "end": "2027-02-06T19:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais des Congrès Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
+   "url": "https://www.toulon.fr/agenda/3e-salon-bien-etre-medecine-douces-mineraux-et-salon-paranormal-et-arts-divinatoires",
+   "page_url": "https://www.toulon.fr/agenda/3e-salon-bien-etre-medecine-douces-mineraux-et-salon-paranormal-et-arts-divinatoires",
+   "summary": "Durant un week-end, rencontrez des thérapeutes, exposants, créateurs, coachs, artisans et professionnels du bien-être, des minéraux ou des arts divinatoires et profitez de conférences gratuites !",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Av. de Besagne, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "fair"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-13523153",
@@ -1928,6 +2851,175 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-3e-salon-bien-etre-medecine-douces-min-palais-des-congres-neptun-toulon-2027-02-07",
+   "title": "3e Salon Bien-Etre, Médecine Douces, Minéraux et Salon Paranormal et Arts Divinatoires",
+   "category": "fair",
+   "venue": "Palais des Congrès Neptune",
+   "city": "Toulon",
+   "lat": 43.121095,
+   "lon": 5.936074,
+   "start": "2027-02-07T10:00:00",
+   "end": "2027-02-07T19:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais des Congrès Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
+   "url": "https://www.toulon.fr/agenda/3e-salon-bien-etre-medecine-douces-mineraux-et-salon-paranormal-et-arts-divinatoires",
+   "page_url": "https://www.toulon.fr/agenda/3e-salon-bien-etre-medecine-douces-mineraux-et-salon-paranormal-et-arts-divinatoires",
+   "summary": "Durant un week-end, rencontrez des thérapeutes, exposants, créateurs, coachs, artisans et professionnels du bien-être, des minéraux ou des arts divinatoires et profitez de conférences gratuites !",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Av. de Besagne, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "fair"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-becaud-le-toulonnais-salle-mozart-toulon-2027-02-08",
+   "title": "Bécaud le Toulonnais",
+   "category": "concert",
+   "venue": "Salle Mozart",
+   "city": "Toulon",
+   "lat": 43.125672,
+   "lon": 5.927958,
+   "start": "2027-02-08T15:30:00",
+   "end": "2027-02-08T18:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.toulon.fr/agenda/concert-becaud-le-toulonnais",
+   "page_url": "https://www.toulon.fr/agenda/concert-becaud-le-toulonnais",
+   "summary": "À l'occasion des 100 ans de sa naissance, Prom'Opéra rend hommage au plus grand Artiste Toulonnais, surnommé \"Monsieur 100 000 volts...\"",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "166 boulevard Général Leclerc, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-le-gout-ca-se-cultive-le-liberte-scene-nationa-toulon-2027-02-08",
+   "title": "Le goût, ça se cultive !",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-02-08T19:00:00",
+   "end": "2027-02-08T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/le-gout-ca-se-cultive/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/le-gout-ca-se-cultive/",
+   "summary": "Le goût se découvre, s’éduque et se cultive",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-je-suis-trop-vert-le-liberte-scene-nationa-toulon-2027-02-09",
+   "title": "Je suis trop vert",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-02-09T19:00:00",
+   "end": "2027-02-09T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/je-suis-trop-vert/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/je-suis-trop-vert/",
+   "summary": "Ses spectacles sont de véritables pépites, à la croisée du théâtre, de la musique et de la poésie",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-je-suis-trop-vert-le-liberte-scene-nationa-toulon-2027-02-10",
+   "title": "Je suis trop vert",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-02-10T14:30:00",
+   "end": "2027-02-10T17:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/je-suis-trop-vert/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/je-suis-trop-vert/",
+   "summary": "Ses spectacles sont de véritables pépites, à la croisée du théâtre, de la musique et de la poésie",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-la-pastasciutta-antifascista-de-casa-cer-chateauvallon-scene-nati-ollioules-2027-02-10",
+   "title": "La Pastasciutta antifascista de casa Cervi",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-02-10T19:30:00",
+   "end": "2027-02-10T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/la-pastasciutta-antifascista-de-casa-cervi/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/la-pastasciutta-antifascista-de-casa-cervi/",
+   "summary": "L’alimentation est politique ! La Pastasciutta antifascista de casa Cervi est une épopée culinaire, un acte socio-magique qui retrace l’histoire d’une famille italienne de partisan·es qui, en",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-94176959",
    "title": "Dans le Couloir - Tournée",
    "category": "theatre",
@@ -1948,6 +3040,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "rdv-la-pastasciutta-antifascista-de-casa-cer-chateauvallon-scene-nati-ollioules-2027-02-11",
+   "title": "La Pastasciutta antifascista de casa Cervi",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-02-11T19:30:00",
+   "end": "2027-02-11T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/la-pastasciutta-antifascista-de-casa-cervi/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/la-pastasciutta-antifascista-de-casa-cervi/",
+   "summary": "L’alimentation est politique ! La Pastasciutta antifascista de casa Cervi est une épopée culinaire, un acte socio-magique qui retrace l’histoire d’une famille italienne de partisan·es qui, en",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-61450884",
@@ -1981,8 +3101,8 @@
    "lon": 5.931503,
    "start": "2027-02-12T20:00:00",
    "end": "2027-02-12T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/var-tourisme/events/naim-chapitre-3-tournee-809274",
    "page_url": "https://openagenda.com/var-tourisme/events/naim-chapitre-3-tournee-809274",
    "summary": "LL PROD (L-2-007049).Tout public à partir de 14 ans.Durée : 1H10Nouvel opus les tatatontons !",
@@ -1991,7 +3111,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-cetait-notre-terre-le-liberte-scene-nationa-toulon-2027-02-12",
+   "title": "C’était notre terre",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-02-12T20:00:00",
+   "end": "2027-02-12T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/cetait-notre-terre/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/cetait-notre-terre/",
+   "summary": "Dans cette adaptation de la saga familiale de Mathieu Belezi, cinq personnages nous racontent, à leur manière, la fin de l’Algérie française",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-rZ7SnyZ1A7vAO8",
@@ -2003,8 +3152,8 @@
    "lon": 5.935631,
    "start": "2027-02-12T20:00:00",
    "end": "2027-02-12T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/naim-chapitre-3-billet/idmanif/615062/idtier/18864121",
    "page_url": null,
    "summary": "NAÏM à Toulon, ZENITH DE TOULON",
@@ -2013,7 +3162,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-13137989",
@@ -2047,8 +3197,8 @@
    "lon": 5.935806,
    "start": "2027-02-12T20:30:00",
    "end": "2027-02-12T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://openagenda.com/var-tourisme/events/mur-mure-tournee-3249003",
    "page_url": "https://openagenda.com/var-tourisme/events/mur-mure-tournee-3249003",
    "summary": "Avec Clovis Cornillac, Judith El Zein, Lilou Fogli, Arnaud Maillard et Boris TerralUne pièce de Lilou FogliMise en scène : Jérémie Lippmann LAISSEZ-VOUS ENTRAÎNER AU CŒUR DE CETTE COMÉDIE INVENTIVE",
@@ -2057,7 +3207,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-49578137",
@@ -2168,6 +3319,62 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-conference-marseille-1940-1942-fuir-association-a-de-toulon-toulon-2027-02-13",
+   "title": "Conférence : Marseille 1940-1942 : fuir l'Europe",
+   "category": "talks",
+   "venue": "Association A de Toulon",
+   "city": "Toulon",
+   "lat": 43.123503,
+   "lon": 5.934008,
+   "start": "2027-02-13T11:00:00",
+   "end": "2027-02-13T14:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.toulon.fr/agenda/conference-marseille-1940-1942-fuir-leurope",
+   "page_url": "https://www.toulon.fr/agenda/conference-marseille-1940-1942-fuir-leurope",
+   "summary": "Conférence : Marseille 1940-1942 : fuir l'Europe",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "9 rue Fougassière, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "talks"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-cetait-notre-terre-le-liberte-scene-nationa-toulon-2027-02-13",
+   "title": "C’était notre terre",
+   "category": "theatre",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-02-13T18:00:00",
+   "end": "2027-02-13T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/cetait-notre-terre/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/cetait-notre-terre/",
+   "summary": "Dans cette adaptation de la saga familiale de Mathieu Belezi, cinq personnages nous racontent, à leur manière, la fin de l’Algérie française",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-37835910",
@@ -2289,8 +3496,8 @@
    "lon": 5.930341,
    "start": "2027-02-13T21:00:00",
    "end": "2027-02-14T01:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://zenith-toulon.com/programmation/guinguette-hot-club/",
    "page_url": "https://zenith-toulon.com/programmation/guinguette-hot-club/",
    "summary": "Un grand spectacle au Zénith de Toulon",
@@ -2306,7 +3513,8 @@
     "soirée",
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-53457042",
@@ -2395,6 +3603,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-plutot-le-feu-que-les-larmes-chateauvallon-scene-nati-ollioules-2027-02-16",
+   "title": "Plutôt le feu que les larmes",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-02-16T20:00:00",
+   "end": "2027-02-16T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/plutot-le-feu-que-les-larmes/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/plutot-le-feu-que-les-larmes/",
+   "summary": "La chorégraphe Marina Gomes, fervente défenseuse des parcours invisibilisés, s’attache à mettre en lumière leurs récits",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-17292976",
@@ -2494,8 +3730,8 @@
    "lon": 5.935806,
    "start": "2027-02-17T20:30:00",
    "end": "2027-02-17T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://openagenda.com/var-tourisme/events/tom-baldetti-tome-1-tournee-1010582",
    "page_url": "https://openagenda.com/var-tourisme/events/tom-baldetti-tome-1-tournee-1010582",
    "summary": "Mise en scène : Marion Mézadorian Tom aime les gens, il sait les regarder et a compris comment les faire rire",
@@ -2504,29 +3740,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
-   "id": "oa-71880274",
-   "title": "La Lettre - Tournée",
-   "category": "culture",
-   "venue": "Zénith de Toulon",
-   "city": "TOULON",
-   "lat": 43.12814,
-   "lon": 5.931503,
-   "start": "2027-02-18T20:00:00",
-   "end": "2027-02-18T22:00:00",
+   "id": "rdv-melha-bedia-30-dates-pour-voir-si-j-sui-theatre-le-colbert-toulon-2027-02-17",
+   "title": "Melha Bedia \"30 dates pour voir si j'suis encore rigolote\"",
+   "category": "theatre",
+   "venue": "Théâtre Le Colbert",
+   "city": "Toulon",
+   "lat": 43.125841,
+   "lon": 5.933552,
+   "start": "2027-02-17T20:30:00",
+   "end": "2027-02-17T23:30:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/var-tourisme/events/la-lettre-tournee-1345740",
-   "page_url": "https://openagenda.com/var-tourisme/events/la-lettre-tournee-1345740",
-   "summary": "LA LETTRE Mise en scène : Edouard Pluvieux Avec : Maxime Gasteuil, Camille Combal, Charlotte Gabris, Jean-François Cayre, Coline Heraud et Eliott Paya Texte : Sarra El Borj et Thomas Hoff Production",
+   "url": "https://www.toulon.fr/agenda/spectacle-melha-bedia-30-dates-pour-voir-si-jsuis-encore-rigolote",
+   "page_url": "https://www.toulon.fr/agenda/spectacle-melha-bedia-30-dates-pour-voir-si-jsuis-encore-rigolote",
+   "summary": "\"En vrai venez aux 30 dates pour voir si je suis encore rigolote, j’ai plus aucune limite, j’ai lâché la rampe...\"",
    "price_from": null,
    "free": null,
+   "price_note": null,
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "address": "34 rue Victor Clappier, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A71aON",
@@ -2538,8 +3781,8 @@
    "lon": 5.935631,
    "start": "2027-02-18T20:00:00",
    "end": "2027-02-18T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/la-lettre-billet/idmanif/651918/idseance/4289823",
    "page_url": null,
    "summary": "LA LETTRE à Toulon, ZENITH DE TOULON",
@@ -2548,7 +3791,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-2094043",
@@ -2560,8 +3804,8 @@
    "lon": 5.935806,
    "start": "2027-02-18T20:30:00",
    "end": "2027-02-18T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://openagenda.com/var-tourisme/events/charlie-haid-intensement-mentaliste-tournee-4429011",
    "page_url": "https://openagenda.com/var-tourisme/events/charlie-haid-intensement-mentaliste-tournee-4429011",
    "summary": "Après une tournée à succès dans toute la francophonie, Charlie Haid amène son mentalisme toujours plus loin.À la fois drôle, souriant et impressionnant, Charlie surprend par la sincérité de son",
@@ -2570,7 +3814,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-77517907",
@@ -2593,6 +3838,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "rdv-a-cumpagnia-chateauvallon-scene-nati-ollioules-2027-02-19",
+   "title": "A Cumpagnia",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-02-19T20:00:00",
+   "end": "2027-02-19T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/a-cumpagnia/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/a-cumpagnia/",
+   "summary": "A Cumpagnia est un ensemble de chanteurs et musiciens engagés dans la préservation du patrimoine musical corse",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-rZ7SnyZ1A7Ab-A",
@@ -2736,8 +4009,8 @@
    "lon": 5.932094,
    "start": "2027-02-20T20:00:00",
    "end": "2027-02-20T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/var-tourisme/events/les-musiques-de-john-williams-et-hans-zimmer-1718763",
    "page_url": "https://openagenda.com/var-tourisme/events/les-musiques-de-john-williams-et-hans-zimmer-1718763",
    "summary": "NOUVEAU PROGRAMME - Après une tournée triomphale en 2025 qui a conquis plus de 100 000 spectateurs, Les musiques de John Williams & Hans Zimmer en concert symphonique revient à l'affiche dans",
@@ -2746,7 +4019,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7Gaqg",
@@ -2758,8 +4032,8 @@
    "lon": 5.935631,
    "start": "2027-02-20T20:00:00",
    "end": "2027-02-20T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/les-musiques-de-jwilliams-et-hzimmer-billet/idmanif/655392/idseance/4309775",
    "page_url": null,
    "summary": "LES MUSIQUES DE J.WILLIAMS ET H.ZIMMER à Toulon, ZENITH DE TOULON",
@@ -2768,7 +4042,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-76006390",
@@ -2793,26 +4068,32 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-99794988",
-   "title": "Le Filip - En tournée",
+   "id": "rdv-charlie-et-la-chocolaterie-le-liberte-scene-nationa-toulon-2027-02-24",
+   "title": "Charlie et la Chocolaterie",
    "category": "theatre",
-   "venue": "THEATRE LE COLBERT",
-   "city": "TOULON",
-   "lat": 43.126046,
-   "lon": 5.933384,
-   "start": "2027-02-26T20:30:00",
-   "end": "2027-02-26T22:30:00",
+   "venue": "Le Liberté, scène nationale",
+   "city": "Toulon",
+   "lat": 43.126057,
+   "lon": 5.930735,
+   "start": "2027-02-24T14:30:00",
+   "end": "2027-02-24T17:30:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/var-tourisme/events/le-filip-en-tournee-7565478",
-   "page_url": "https://openagenda.com/var-tourisme/events/le-filip-en-tournee-7565478",
-   "summary": "et Agence Mère.LE FILIPUne soirée tranquille ?Non, Le Filip vient d’arriver.De verres en verres, de pièces en pièces, de confessions en confidences, elle va vous faire traverser ses tunnels jusqu'au",
+   "url": "https://www.chateauvallon-liberte.fr/evenement/charlie-et-la-chocolaterie/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/charlie-et-la-chocolaterie/",
+   "summary": "Charlie est un enfant issu d’une famille pauvre",
    "price_from": null,
-   "free": null,
+   "free": false,
+   "price_note": null,
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "address": "Place de la Liberté, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7GxZx",

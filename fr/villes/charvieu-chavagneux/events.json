@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:25:21",
+ "generated": "2026-12-30T15:32:18",
  "events": [
   {
    "id": "dt-b1731fd7-8252-3a82-8a8c-61f36c22a429",
@@ -22,28 +22,6 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "oa-52224968",
-   "title": "Le Sapin des Comptines - Théâtre à L'Ouest Lyon",
-   "category": "theatre",
-   "venue": "THEATRE A L'OUEST - LYON",
-   "city": "DECINES CHARPIEU",
-   "lat": 45.76826,
-   "lon": 4.979795,
-   "start": "2026-12-30T11:00:00",
-   "end": "2026-12-30T13:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/le-sapin-des-comptines-theatre-a-louest-lyon",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/le-sapin-des-comptines-theatre-a-louest-lyon",
-   "summary": "Présenté par le Théâtre à l'Ouest - Lyon Bonhomme de couleurs attend Noël avec impatience",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "oa-33426971",
@@ -187,8 +165,8 @@
    "lon": 4.97957,
    "start": "2027-01-04T20:30:00",
    "end": "2027-01-04T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Stade_Lumi%C3%A8re.jpg/1280px-Stade_Lumi%C3%A8re.jpg",
+   "image_credit": "Photo : Ninkasi OL Vallée · AsGunReview / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
    "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
    "summary": "Blind test musical en équipes au Ninkasi OL Vallée, les scores s'affichent en direct sur les écrans",
@@ -203,7 +181,8 @@
    "tags": [
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-42429807",
@@ -281,8 +260,8 @@
    "lon": 4.956181,
    "start": "2027-01-09T20:30:00",
    "end": "2027-01-09T20:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Toboggan_D%C3%A9cines.JPG/1280px-Toboggan_D%C3%A9cines.JPG",
+   "image_credit": "Photo : LE TOBOGGAN · This picture belongs to Xavier Caré. Please credit : Xavier / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/cali-billet/idmanif/664949/idtier/18864121",
    "page_url": null,
    "summary": "CALI à Lyon, LE TOBOGGAN",
@@ -291,7 +270,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-41879964",
@@ -325,8 +305,8 @@
    "lon": 4.97957,
    "start": "2027-01-11T20:30:00",
    "end": "2027-01-11T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Stade_Lumi%C3%A8re.jpg/1280px-Stade_Lumi%C3%A8re.jpg",
+   "image_credit": "Photo : Ninkasi OL Vallée · AsGunReview / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
    "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
    "summary": "Blind test musical en équipes au Ninkasi OL Vallée, les scores s'affichent en direct sur les écrans",
@@ -341,7 +321,8 @@
    "tags": [
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-dcd52b40-c783-3053-9be1-dcabb47e7888",
@@ -441,8 +422,8 @@
    "lon": 4.956181,
    "start": "2027-01-14T20:30:00",
    "end": "2027-01-14T20:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Toboggan_D%C3%A9cines.JPG/1280px-Toboggan_D%C3%A9cines.JPG",
+   "image_credit": "Photo : LE TOBOGGAN · This picture belongs to Xavier Caré. Please credit : Xavier / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/elodie-arnould-billet/idmanif/666611/idtier/18864121",
    "page_url": null,
    "summary": "ELODIE ARNOULD à Lyon, LE TOBOGGAN",
@@ -451,7 +432,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "dt-7f7c7ff2-8b9b-3fdf-bfdd-1a41e5394730",
@@ -542,28 +524,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "oa-27271550",
-   "title": "La Belle Au Bois Dormant - Par Le Grand Ballet de Kiev",
-   "category": "theatre",
-   "venue": "Centre Culturel L'Odyssée",
-   "city": "PUSIGNAN",
-   "lat": 45.764526,
-   "lon": 5.060748,
-   "start": "2027-01-16T20:30:00",
-   "end": "2027-01-16T22:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/la-belle-au-bois-dormant-par-le-grand-ballet-de-kiev-8982805",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/la-belle-au-bois-dormant-par-le-grand-ballet-de-kiev-8982805",
-   "summary": "ballets » : ainsi le qualifiait Rudolf Noureev",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A7C8qJ",
    "title": "La Belle au Bois Dormant",
    "category": "theatre",
@@ -617,8 +577,8 @@
    "lon": 4.956181,
    "start": "2027-01-17T17:00:00",
    "end": "2027-01-17T17:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Toboggan_D%C3%A9cines.JPG/1280px-Toboggan_D%C3%A9cines.JPG",
+   "image_credit": "Photo : LE TOBOGGAN · This picture belongs to Xavier Caré. Please credit : Xavier / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/il-a-la-cote-devos-billet/idmanif/666617/idtier/18864121",
    "page_url": null,
    "summary": "IL A LA COTE DEVOS à Lyon, LE TOBOGGAN",
@@ -627,7 +587,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "rdv-blind-test-du-lundi-au-ninkasi-ol-vallee-2027-01-18",
@@ -639,8 +600,8 @@
    "lon": 4.97957,
    "start": "2027-01-18T20:30:00",
    "end": "2027-01-18T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Stade_Lumi%C3%A8re.jpg/1280px-Stade_Lumi%C3%A8re.jpg",
+   "image_credit": "Photo : Ninkasi OL Vallée · AsGunReview / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
    "page_url": "https://www.ninkasi.fr/agenda/crazy-blind-test-159/",
    "summary": "Blind test musical en équipes au Ninkasi OL Vallée, les scores s'affichent en direct sur les écrans",
@@ -655,7 +616,8 @@
    "tags": [
     "entre potes"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-44948643",
@@ -766,6 +728,29 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "tm-ZkyMmBwZ1A7uMqb",
+   "title": "Simone Veil, les Combats d'Une Effrontee",
+   "category": "theatre",
+   "venue": "LE TOBOGGAN",
+   "city": "Decines Charpieu",
+   "lat": 45.768829,
+   "lon": 4.956181,
+   "start": "2027-01-21T20:30:00",
+   "end": "2027-01-21T20:30:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Toboggan_D%C3%A9cines.JPG/1280px-Toboggan_D%C3%A9cines.JPG",
+   "image_credit": "Photo : LE TOBOGGAN · This picture belongs to Xavier Caré. Please credit : Xavier / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.ticketmaster.fr/fr/manifestation/simone-veil-les-combats-d-une-effrontee-billet/idmanif/666604/idtier/18864121",
+   "page_url": null,
+   "summary": "SIMONE VEIL, LES COMBATS D'UNE EFFRONTEE à Lyon, LE TOBOGGAN",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-16012374",
@@ -1312,28 +1297,6 @@
    "url": "https://openagenda.com/fnac-spectacles/events/gaetan-petit-ainsi-va-la-vie-3823372",
    "page_url": "https://openagenda.com/fnac-spectacles/events/gaetan-petit-ainsi-va-la-vie-3823372",
    "summary": "Gaëtan n’aime pas qu’on dise de lui que c’est un gars du Nord. C’est un gars du Pas-de-Calais",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-80713475",
-   "title": "Si J'Avais Un Marteau - L'Odyssée de Pusignan",
-   "category": "culture",
-   "venue": "Centre Culturel L'Odyssée",
-   "city": "PUSIGNAN",
-   "lat": 45.764526,
-   "lon": 5.060748,
-   "start": "2027-02-07T15:30:00",
-   "end": "2027-02-07T17:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/si-javais-un-marteau-lodyssee-de-pusignan",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/si-javais-un-marteau-lodyssee-de-pusignan",
-   "summary": "À 18 ans, Arnaud a fui sa famille et son père, ancien sosie de Claude François, qui le forçait à devenir « Mini Clo-Clo »",
    "price_from": null,
    "free": null,
    "hours": null,

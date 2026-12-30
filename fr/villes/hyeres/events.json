@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:22:34",
+ "generated": "2026-12-30T15:29:35",
  "events": [
   {
    "id": "dt-e13a4170-6ef5-3bb3-a8a2-54e395be2f78",
@@ -166,8 +166,8 @@
    "lon": 5.935806,
    "start": "2026-12-31T20:00:00",
    "end": "2026-12-31T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://openagenda.com/var-tourisme/events/les-femmes-sont-parfaites-les-hommes-font-ce-quils-peuvent-tournee-4461972",
    "page_url": "https://openagenda.com/var-tourisme/events/les-femmes-sont-parfaites-les-hommes-font-ce-quils-peuvent-tournee-4461972",
    "summary": "Un spectacle qui réconcilie enfin les hommes et les femmes. Les femmes rêvent que leurs maris les écoutent plus. Les hommes rêvent que leurs femmes parlent moins",
@@ -176,7 +176,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "dt-9be857ad-acb2-3f3c-993f-c8b61cf6a523",
@@ -320,8 +321,8 @@
    "lon": 5.935631,
    "start": "2027-01-09T20:00:00",
    "end": "2027-01-09T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/il-etait-une-fois-billet/idmanif/642155/idseance/4206859",
    "page_url": null,
    "summary": "IL ÉTAIT UNE FOIS... à Toulon, ZENITH DE TOULON",
@@ -330,7 +331,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7a__I",
@@ -355,6 +357,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-concert-de-noel-de-musique-traditionnell-temple-protestant-toulon-2027-01-10",
+   "title": "Concert de Noël de musique traditionnelle provençale",
+   "category": "concert",
+   "venue": "Temple Protestant",
+   "city": "Toulon",
+   "lat": 43.125221,
+   "lon": 5.933854,
+   "start": "2027-01-10T16:00:00",
+   "end": "2027-01-10T19:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.toulon.fr/agenda/concert-de-noel-de-musique-traditionnelle-provencale",
+   "page_url": "https://www.toulon.fr/agenda/concert-de-noel-de-musique-traditionnelle-provencale",
+   "summary": "Venez partager un moment convivial autour de la musique provençale avec l'association Pau A Cha Pau (Ensemble de tambourinaires)",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "22 rue Picot, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-43489883",
    "title": "Les Grandes Pages Italiennes",
    "category": "theatre",
@@ -364,8 +394,8 @@
    "lon": 5.935806,
    "start": "2027-01-12T20:00:00",
    "end": "2027-01-14T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://openagenda.com/var-tourisme/events/les-grandes-pages-italiennes",
    "page_url": "https://openagenda.com/var-tourisme/events/les-grandes-pages-italiennes",
    "summary": "Extraits de L'Elixir d'amour de Donizetti, La Traviata de Verdi et La Bohème de PucciniRéservation pour les personnes à mobilité réduite",
@@ -374,7 +404,8 @@
    "hours": "2 dates : mar. 12 et jeu. 14 janv.",
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "dt-7ad153dd-5370-3e48-b9d9-e71052e858bc",
@@ -397,6 +428,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-les-grandes-pages-italiennes-opera-de-t-opera-de-toulon-au-palais-toulon-2027-01-14",
+   "title": "Les grandes pages italiennes (Opéra de Toulon)",
+   "category": "theatre",
+   "venue": "Opéra de Toulon au Palais Neptune",
+   "city": "Toulon",
+   "lat": 43.121095,
+   "lon": 5.936074,
+   "start": "2027-01-14T20:00:00",
+   "end": "2027-01-14T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.operadetoulon.fr/spectacles/lyrique-et-theatre-musical-les-grandes-pages-italiennes/690.htm",
+   "page_url": "https://www.operadetoulon.fr/spectacles/lyrique-et-theatre-musical-les-grandes-pages-italiennes/690.htm",
+   "summary": "Retrouvez les informations sur le programme de l'Opéra de Toulon : lyrique, opéra, spectacle, concert, théâtre, ballet, danse",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Avenue de Besagne, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-31613917",
@@ -569,8 +628,8 @@
    "lon": 5.935631,
    "start": "2027-01-20T20:00:00",
    "end": "2027-01-20T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/les-quatre-saisons-ballet-billet/idmanif/647929/idtier/18864121",
    "page_url": null,
    "summary": "LES QUATRE SAISONS à Toulon, ZENITH DE TOULON",
@@ -579,7 +638,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-14668613",
@@ -613,8 +673,8 @@
    "lon": 6.131436,
    "start": "2027-01-21T20:30:00",
    "end": "2027-01-21T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Casino_Hy%C3%A8res_les_Palmiers.jpg/1280px-Casino_Hy%C3%A8res_les_Palmiers.jpg",
+   "image_credit": "Photo : CASINO DES PALMIERS · Baptiste Rossi / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/var-tourisme/events/pv",
    "page_url": "https://openagenda.com/var-tourisme/events/pv",
    "summary": "PV est le point de rencontre entre stand-up, personnage et improvisation, il est aussi drôle que touchant ! Laisser vous emporter dans son imaginaire débordant et surprenant ! PV a toujours eu",
@@ -623,7 +683,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "oa-950283",
@@ -679,8 +740,8 @@
    "lon": 5.935714,
    "start": "2027-01-22T20:00:00",
    "end": "2027-01-22T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais des Congrès Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://openagenda.com/var-tourisme/events/jeanfi-janssens-807909",
    "page_url": "https://openagenda.com/var-tourisme/events/jeanfi-janssens-807909",
    "summary": "JEANFI JANSSENS Tombé du Ciel Auteurs : Jean-Philippe JANSSENS Mise en scène : Eric Théobald Durée 1h20mn. Env. Productions : CHCUT DISCRET PRODUCTIONS Chez Jeanfi, l'aventure est au coin de la",
@@ -689,7 +750,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "oa-27866393",
@@ -890,6 +952,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-l-heure-exquise-opera-de-toulon-opera-de-toulon-au-palais-toulon-2027-01-26",
+   "title": "L'Heure exquise (Opéra de Toulon)",
+   "category": "concert",
+   "venue": "Opéra de Toulon au Palais Neptune",
+   "city": "Toulon",
+   "lat": 43.121095,
+   "lon": 5.936074,
+   "start": "2027-01-26T19:00:00",
+   "end": "2027-01-26T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.operadetoulon.fr/spectacles/musique-de-chambre-l-heure-exquise/707.htm",
+   "page_url": "https://www.operadetoulon.fr/spectacles/musique-de-chambre-l-heure-exquise/707.htm",
+   "summary": "Retrouvez les informations sur le programme de l'Opéra de Toulon : lyrique, opéra, spectacle, concert, théâtre, ballet, danse",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Avenue de Besagne, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7aw1F",
    "title": "Shen Yun",
    "category": "theatre",
@@ -987,8 +1077,8 @@
    "lon": 6.131421,
    "start": "2027-01-30T16:00:00",
    "end": "2027-01-30T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Casino_Hy%C3%A8res_les_Palmiers.jpg/1280px-Casino_Hy%C3%A8res_les_Palmiers.jpg",
+   "image_credit": "Photo : CASINO PARTOUCHE DE HYERES LES PALMIERS · Baptiste Rossi / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/plein-les-yeux-billet/idmanif/674666/idseance/4433817",
    "page_url": null,
    "summary": "PLEIN LES YEUX à Hyères, CASINO PARTOUCHE DE HYERES LES PALMIERS",
@@ -997,7 +1087,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-18549621",
@@ -1103,8 +1194,8 @@
    "lon": 5.935631,
    "start": "2027-02-05T20:00:00",
    "end": "2027-02-05T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/flashdance-the-musical-billet/idmanif/643064/idseance/4219923",
    "page_url": null,
    "summary": "FLASHDANCE à Toulon, ZENITH DE TOULON",
@@ -1113,7 +1204,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-19911327",
@@ -1169,8 +1261,8 @@
    "lon": 5.935806,
    "start": "2027-02-05T20:30:00",
    "end": "2027-02-05T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://openagenda.com/var-tourisme/events/adel-fugazi-le-temps-dune-pause-tournee-9046640",
    "page_url": "https://openagenda.com/var-tourisme/events/adel-fugazi-le-temps-dune-pause-tournee-9046640",
    "summary": "Dans ce spectacle mêlant absurde et originalité, Adel vous offre une pause.Une pause à tout ce brouhaha extérieur.En abordant des sujets légers et universels",
@@ -1179,29 +1271,37 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
-   "id": "tm-ZkyMmBwZ1A7u-88",
-   "title": "Laurent Barat",
-   "category": "theatre",
-   "venue": "THEATRE LE COLBERT",
+   "id": "rdv-3e-salon-bien-etre-medecine-douces-min-palais-des-congres-neptun-toulon-2027-02-06",
+   "title": "3e Salon Bien-Etre, Médecine Douces, Minéraux et Salon Paranormal et Arts Divinatoires",
+   "category": "fair",
+   "venue": "Palais des Congrès Neptune",
    "city": "Toulon",
-   "lat": 43.125849,
-   "lon": 5.933327,
-   "start": "2027-02-06T20:30:00",
-   "end": "2027-02-06T20:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/laurent-barat-billet/idmanif/663730/idtier/18864121",
-   "page_url": null,
-   "summary": "LAURENT BARAT à Toulon, THEATRE LE COLBERT",
+   "lat": 43.121095,
+   "lon": 5.936074,
+   "start": "2027-02-06T10:00:00",
+   "end": "2027-02-06T19:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais des Congrès Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
+   "url": "https://www.toulon.fr/agenda/3e-salon-bien-etre-medecine-douces-mineraux-et-salon-paranormal-et-arts-divinatoires",
+   "page_url": "https://www.toulon.fr/agenda/3e-salon-bien-etre-medecine-douces-mineraux-et-salon-paranormal-et-arts-divinatoires",
+   "summary": "Durant un week-end, rencontrez des thérapeutes, exposants, créateurs, coachs, artisans et professionnels du bien-être, des minéraux ou des arts divinatoires et profitez de conférences gratuites !",
    "price_from": null,
    "free": null,
+   "price_note": null,
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster"
+   "address": "Av. de Besagne, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "fair"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-fc91b848-8ee1-3201-9cb8-1ea4d8d569ed",
@@ -1224,6 +1324,35 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-3e-salon-bien-etre-medecine-douces-min-palais-des-congres-neptun-toulon-2027-02-07",
+   "title": "3e Salon Bien-Etre, Médecine Douces, Minéraux et Salon Paranormal et Arts Divinatoires",
+   "category": "fair",
+   "venue": "Palais des Congrès Neptune",
+   "city": "Toulon",
+   "lat": 43.121095,
+   "lon": 5.936074,
+   "start": "2027-02-07T10:00:00",
+   "end": "2027-02-07T19:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais des Congrès Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
+   "url": "https://www.toulon.fr/agenda/3e-salon-bien-etre-medecine-douces-mineraux-et-salon-paranormal-et-arts-divinatoires",
+   "page_url": "https://www.toulon.fr/agenda/3e-salon-bien-etre-medecine-douces-mineraux-et-salon-paranormal-et-arts-divinatoires",
+   "summary": "Durant un week-end, rencontrez des thérapeutes, exposants, créateurs, coachs, artisans et professionnels du bien-être, des minéraux ou des arts divinatoires et profitez de conférences gratuites !",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Av. de Besagne, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "fair"
+   ],
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-85634737",
@@ -1345,8 +1474,8 @@
    "lon": 5.935631,
    "start": "2027-02-12T20:00:00",
    "end": "2027-02-12T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/naim-chapitre-3-billet/idmanif/615062/idtier/18864121",
    "page_url": null,
    "summary": "NAÏM à Toulon, ZENITH DE TOULON",
@@ -1355,7 +1484,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-24674871",
@@ -1367,8 +1497,8 @@
    "lon": 5.935806,
    "start": "2027-02-12T20:30:00",
    "end": "2027-02-12T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://openagenda.com/var-tourisme/events/mur-mure-tournee-3249003",
    "page_url": "https://openagenda.com/var-tourisme/events/mur-mure-tournee-3249003",
    "summary": "Avec Clovis Cornillac, Judith El Zein, Lilou Fogli, Arnaud Maillard et Boris TerralUne pièce de Lilou FogliMise en scène : Jérémie Lippmann LAISSEZ-VOUS ENTRAÎNER AU CŒUR DE CETTE COMÉDIE INVENTIVE",
@@ -1377,29 +1507,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-49578137",
-   "title": "Eihwar + Hindarfjäll \"Witches & Vikings Tour\" @Le Live",
-   "category": "concert",
-   "venue": "ZÉNITH DE TOULON",
-   "city": "Toulon",
-   "lat": 43.12863,
-   "lon": 5.932323,
-   "start": "2027-02-12T20:30:00",
-   "end": "2027-02-12T23:30:00",
-   "image": "https://img.openagenda.com/main/2279058f06704d85bb5d542549c705ed.base.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/var-tourisme/events/eihwar-hindarfjall-witches-and-vikings-tour-le-live",
-   "page_url": "https://openagenda.com/var-tourisme/events/eihwar-hindarfjall-witches-and-vikings-tour-le-live",
-   "summary": "Le concert se déroule au Live - petite salle du Zénith de Toulon. Placement libre debout - Ouverture des portes 20h00. ---- Witches & Vikings: une soirée pagan exceptionnelle avec EIHWAR et",
-   "price_from": 22.99,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Shotgun)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-57108194",
@@ -1422,6 +1531,28 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "tm-ZkyMmBwZ1A78Yjz",
+   "title": "Eihwar Hindarfjall",
+   "category": "party",
+   "venue": "LE LIVE TOULON",
+   "city": "Toulon",
+   "lat": 43.126656,
+   "lon": 5.935631,
+   "start": "2027-02-12T20:30:00",
+   "end": "2027-02-12T20:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/eihwar-hindarfjall-billet/idmanif/674153/idseance/4430738",
+   "page_url": null,
+   "summary": "EIHWAR HINDARFJALL à Toulon, LE LIVE TOULON",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Ticketmaster"
   },
   {
    "id": "tm-ZkyMmBwZ1A7G08E",
@@ -1447,26 +1578,32 @@
    "image_lieu": true
   },
   {
-   "id": "tm-ZkyMmBwZ1A7uarZ",
-   "title": "Charlotte Boisselier",
-   "category": "theatre",
-   "venue": "THEATRE LE COLBERT",
+   "id": "rdv-conference-marseille-1940-1942-fuir-association-a-de-toulon-toulon-2027-02-13",
+   "title": "Conférence : Marseille 1940-1942 : fuir l'Europe",
+   "category": "talks",
+   "venue": "Association A de Toulon",
    "city": "Toulon",
-   "lat": 43.125849,
-   "lon": 5.933327,
-   "start": "2027-02-13T20:30:00",
-   "end": "2027-02-13T20:30:00",
+   "lat": 43.123503,
+   "lon": 5.934008,
+   "start": "2027-02-13T11:00:00",
+   "end": "2027-02-13T14:00:00",
    "image": null,
    "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/charlotte-boisselier-billet/idmanif/661131/idtier/18864121",
-   "page_url": null,
-   "summary": "CHARLOTTE BOISSELIER à Toulon, THEATRE LE COLBERT",
+   "url": "https://www.toulon.fr/agenda/conference-marseille-1940-1942-fuir-leurope",
+   "page_url": "https://www.toulon.fr/agenda/conference-marseille-1940-1942-fuir-leurope",
+   "summary": "Conférence : Marseille 1940-1942 : fuir l'Europe",
    "price_from": null,
    "free": null,
+   "price_note": null,
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster"
+   "address": "9 rue Fougassière, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "talks"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-rZ7SnyZ1A7AMaJ",
@@ -1535,28 +1672,6 @@
    "source": "OpenAgenda (CLB PRODUCTION)"
   },
   {
-   "id": "tm-ZkyMmBwZ1A78fOe",
-   "title": "Demain Je Me Marie",
-   "category": "theatre",
-   "venue": "THEATRE LE COLBERT",
-   "city": "Toulon",
-   "lat": 43.125849,
-   "lon": 5.933327,
-   "start": "2027-02-14T18:00:00",
-   "end": "2027-02-14T20:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/demain-je-me-marie-billet/idmanif/672420/idseance/4414802",
-   "page_url": null,
-   "summary": "DEMAIN JE ME MARIE à Toulon, THEATRE LE COLBERT",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster"
-  },
-  {
    "id": "oa-71837223",
    "title": "La mécanique du couple",
    "category": "theatre",
@@ -1601,28 +1716,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "tm-ZkyMmBwZ1A78eGO",
-   "title": "Melha Bedia",
-   "category": "theatre",
-   "venue": "THEATRE LE COLBERT",
-   "city": "Toulon",
-   "lat": 43.125849,
-   "lon": 5.933327,
-   "start": "2027-02-16T20:30:00",
-   "end": "2027-02-17T20:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/melha-bedia-billet/idmanif/671137/idseance/4402320",
-   "page_url": null,
-   "summary": "MELHA BEDIA à Toulon, THEATRE LE COLBERT",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A7FP--",
    "title": "Veronic Dicaire",
    "category": "theatre",
@@ -1654,8 +1747,8 @@
    "lon": 5.935806,
    "start": "2027-02-17T20:30:00",
    "end": "2027-02-17T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://openagenda.com/var-tourisme/events/tom-baldetti-tome-1-tournee-1010582",
    "page_url": "https://openagenda.com/var-tourisme/events/tom-baldetti-tome-1-tournee-1010582",
    "summary": "Mise en scène : Marion Mézadorian Tom aime les gens, il sait les regarder et a compris comment les faire rire",
@@ -1664,7 +1757,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-melha-bedia-30-dates-pour-voir-si-j-sui-theatre-le-colbert-toulon-2027-02-17",
+   "title": "Melha Bedia \"30 dates pour voir si j'suis encore rigolote\"",
+   "category": "theatre",
+   "venue": "Théâtre Le Colbert",
+   "city": "Toulon",
+   "lat": 43.125841,
+   "lon": 5.933552,
+   "start": "2027-02-17T20:30:00",
+   "end": "2027-02-17T23:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.toulon.fr/agenda/spectacle-melha-bedia-30-dates-pour-voir-si-jsuis-encore-rigolote",
+   "page_url": "https://www.toulon.fr/agenda/spectacle-melha-bedia-30-dates-pour-voir-si-jsuis-encore-rigolote",
+   "summary": "\"En vrai venez aux 30 dates pour voir si je suis encore rigolote, j’ai plus aucune limite, j’ai lâché la rampe...\"",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "34 rue Victor Clappier, 83000 Toulon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-7ea89456-9722-3c6f-8497-a0f38cf564f2",
@@ -1698,8 +1820,8 @@
    "lon": 5.935631,
    "start": "2027-02-18T20:00:00",
    "end": "2027-02-18T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/la-lettre-billet/idmanif/651918/idseance/4289823",
    "page_url": null,
    "summary": "LA LETTRE à Toulon, ZENITH DE TOULON",
@@ -1708,7 +1830,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-17607171",
@@ -1720,8 +1843,8 @@
    "lon": 5.935714,
    "start": "2027-02-18T20:30:00",
    "end": "2027-02-18T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg/1280px-Mang%27Azur_-_2008_-_File_attente_-_P1010278.jpg",
+   "image_credit": "Photo : Palais des Congrès Neptune · yves Tennevin / Wikimedia Commons, CC BY-SA 2.0",
    "url": "https://openagenda.com/var-tourisme/events/charlie-haid-3066326",
    "page_url": "https://openagenda.com/var-tourisme/events/charlie-haid-3066326",
    "summary": "Après une tournée à succès dans toute la francophonie, Charlie Haid amène son mentalisme toujours plus loin.À la fois drôle, souriant et impressionnant, Charlie surprend par la sincérité de son",
@@ -1730,7 +1853,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "tm-rZ7SnyZ1A7Ab-A",
@@ -1786,8 +1910,8 @@
    "lon": 5.935631,
    "start": "2027-02-20T20:00:00",
    "end": "2027-02-20T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omega_Zenith_Tolon.jpg/1280px-Omega_Zenith_Tolon.jpg",
+   "image_credit": "Photo : ZENITH DE TOULON · Lembeye / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/les-musiques-de-jwilliams-et-hzimmer-billet/idmanif/655392/idseance/4309775",
    "page_url": null,
    "summary": "LES MUSIQUES DE J.WILLIAMS ET H.ZIMMER à Toulon, ZENITH DE TOULON",
@@ -1796,29 +1920,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
-  },
-  {
-   "id": "tm-ZkyMmBwZ1A7G7-b",
-   "title": "Jamais le Deuxieme Soir",
-   "category": "theatre",
-   "venue": "THEATRE LE COLBERT",
-   "city": "Toulon",
-   "lat": 43.125849,
-   "lon": 5.933327,
-   "start": "2027-02-20T20:30:00",
-   "end": "2027-02-20T20:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/jamais-le-deuxieme-soir-billet/idmanif/654082/idtier/18864121",
-   "page_url": null,
-   "summary": "JAMAIS LE DEUXIEME SOIR à Toulon, THEATRE LE COLBERT",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "dt-68df4a26-aec8-3865-b3b6-d98b0e8758fe",
@@ -1843,28 +1946,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "tm-ZkyMmBwZ1A7GxZx",
-   "title": "Le Filip",
-   "category": "theatre",
-   "venue": "THEATRE LE COLBERT",
-   "city": "Toulon",
-   "lat": 43.125849,
-   "lon": 5.933327,
-   "start": "2027-02-26T20:30:00",
-   "end": "2027-02-26T20:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/le-filip-billet/idmanif/657527/idseance/4322022",
-   "page_url": null,
-   "summary": "LE FILIP à Toulon, THEATRE LE COLBERT",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster"
-  },
-  {
    "id": "oa-79570217",
    "title": "Comment Draguer Après 50 Ans - Tournée",
    "category": "theatre",
@@ -1874,8 +1955,8 @@
    "lon": 6.13201,
    "start": "2027-02-27T20:30:00",
    "end": "2027-02-27T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Casino_Hy%C3%A8res_les_Palmiers.jpg/1280px-Casino_Hy%C3%A8res_les_Palmiers.jpg",
+   "image_credit": "Photo : CASINO DES PALMIERS · Baptiste Rossi / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/var-tourisme/events/comment-draguer-apres-50-ans-tournee-5032250",
    "page_url": "https://openagenda.com/var-tourisme/events/comment-draguer-apres-50-ans-tournee-5032250",
    "summary": "Une comédie pleine d'autodérision sur les rendez-vous amoureux... où tout peut basculer sur un malentendu !",
@@ -1884,29 +1965,30 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
-   "id": "tm-rZ7SnyZ1A7AeG3",
-   "title": "Thomas GT",
-   "category": "theatre",
-   "venue": "THEATRE LE COLBERT",
-   "city": "Toulon",
-   "lat": 43.125849,
-   "lon": 5.933327,
-   "start": "2027-02-27T20:30:00",
-   "end": "2027-02-27T20:30:00",
+   "id": "dt-88f1bfc6-bd7b-3b02-9114-dde213483a7a",
+   "title": "Randonnée d'observation de la nature au sommet des Barres de Cuers",
+   "category": "culture",
+   "venue": "Office de tourisme Intercommunal Cuers, Collobrières, Pierrefeu du Var, La Londe les Maures",
+   "city": "Cuers",
+   "lat": 43.237864,
+   "lon": 6.073191,
+   "start": "2027-02-28T14:00:00",
+   "end": "2027-02-28T23:00:00",
    "image": null,
    "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/thomas-gt-billet/idmanif/632381/idseance/4142312",
+   "url": "https://www.mpmtourisme.com/",
    "page_url": null,
-   "summary": "THOMAS GT à Toulon, THEATRE LE COLBERT",
-   "price_from": null,
+   "summary": "Grand randonneur ou marcheur occasionnel, arpentez les sentiers de notre territoire à la découverte d’une nature préservée et de panoramas à couper le souffle",
+   "price_from": 10.0,
    "free": null,
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "DATAtourisme (offices de tourisme)"
   }
  ]
 }

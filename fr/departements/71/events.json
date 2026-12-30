@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:28:08",
+ "generated": "2026-12-30T15:35:03",
  "events": [
   {
    "id": "dt-855488f7-9054-39d0-8e3c-93be325c4be4",
@@ -253,8 +253,8 @@
    "lon": 4.65786241,
    "start": "2026-12-30T10:00:00",
    "end": "2026-12-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.cluny-tourisme.com/app/uploads/2023/02/044-etienne-ramousse-petr-msb-patrimoine-site-internet-2021.webp",
+   "image_credit": "Photo : Office de Tourisme · site officiel",
    "url": null,
    "page_url": null,
    "summary": "Votre guide vous attend devant l’Office de Tourisme pour une découverte de la cité-médiévale de Cluny en 1h30. Cluny, c’est une abbaye, mais c’est aussi une cité médiévale exceptionnelle. Accolées au mur d’enceinte de l’abbaye, plus de 150 maisons se sont successivement construites courant le Moyen-Age. Cette visite vous éclairera sur cette ville, son organisation, ses maisons médiévales et le lien qu’entretenait la ville avec l’abbaye. Cette visite n’inclut pas l’accès au cloître de l'Abbaye",
@@ -263,7 +263,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-f747af00-c4be-3414-a2e9-7728fc5c7200",
@@ -275,8 +276,8 @@
    "lon": 4.65786,
    "start": "2026-12-30T10:00:00",
    "end": "2027-01-02T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.cluny-tourisme.com/app/uploads/2023/02/044-etienne-ramousse-petr-msb-patrimoine-site-internet-2021.webp",
+   "image_credit": "Photo : Office de Tourisme de Cluny Sud Bourgogne · site officiel",
    "url": null,
    "page_url": null,
    "summary": "A travers ce spectacle ascensionnel et exceptionnel, venez découvrir - ou redécouvrir - la Tour des Fromages et son point de vue unique à 360° sur la ville de Cluny et sa vallée. La Crieuse de Bonaventure vous invite dans cette aventure digne des alpinismes explorateurs d’hier à aujourd’hui. Spectacle tout public, d’une durée de 35min, conseillé à partir de 6 ans. Tisane offerte à l’issue de la représentation Attention l’ascension de la Tour des Fromages comporte beaucoup de marches et n’est",
@@ -285,7 +286,8 @@
    "hours": "2 dates : mer. 30 déc. et sam. 2 janv.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-1043a769-2273-379a-9304-190add5d373f",
@@ -772,29 +774,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "dt-7cf8c85f-1b41-3661-b66b-19348eb55d32",
-   "title": "Nicolas Peyrac",
-   "category": "culture",
-   "venue": "Salle des Arcades",
-   "city": "Tournus",
-   "lat": 46.5571805,
-   "lon": 4.91424341,
-   "start": "2027-01-09T20:00:00",
-   "end": "2027-01-09T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/nicolas-peyrac-en-toute-liberte-6631404",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/nicolas-peyrac-en-toute-liberte-6631404",
-   "summary": "Nicolas PEYRAC Rester sur l’essentiel. Rester fidèle à ses mots, à ses notes, à ses histoires. Depuis plusieurs années, j’ai retrouvé ce plaisir simple d’être seul sur scène. Juste moi, ma guitare et au plus proche de vous. Dans un nouvel écrin, propice à l’intimité et au partage, je viendrai à votre rencontre avec cette nouvelle tournée : EN TOUTE LIBERTÉ. Rester libre de puiser dans mon répertoire, de raconter l’histoire des chansons, de réveiller des titres cachés au fil des albums et de",
-   "price_from": null,
-   "free": null,
-   "hours": "Heure non précisée (voir l'office de tourisme)",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "time_known": true
-  },
-  {
    "id": "dt-c50ad088-4cfe-3516-b80b-cb4bde4bce07",
    "title": "Théâtre \"11 scènes entre Réception et Chambre\" par \"La Compagnie à Contretemps\"",
    "category": "theatre",
@@ -859,6 +838,29 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "dt-7cf8c85f-1b41-3661-b66b-19348eb55d32",
+   "title": "Nicolas Peyrac",
+   "category": "culture",
+   "venue": "Salle des Arcades",
+   "city": "Tournus",
+   "lat": 46.5571805,
+   "lon": 4.91424341,
+   "start": "2027-01-09T20:00:00",
+   "end": "2027-01-09T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://openagenda.com/fnac-spectacles/events/nicolas-peyrac-en-toute-liberte-6631404",
+   "page_url": "https://openagenda.com/fnac-spectacles/events/nicolas-peyrac-en-toute-liberte-6631404",
+   "summary": "Nicolas PEYRAC Rester sur l’essentiel. Rester fidèle à ses mots, à ses notes, à ses histoires. Depuis plusieurs années, j’ai retrouvé ce plaisir simple d’être seul sur scène. Juste moi, ma guitare et au plus proche de vous. Dans un nouvel écrin, propice à l’intimité et au partage, je viendrai à votre rencontre avec cette nouvelle tournée : EN TOUTE LIBERTÉ. Rester libre de puiser dans mon répertoire, de raconter l’histoire des chansons, de réveiller des titres cachés au fil des albums et de",
+   "price_from": null,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)",
+   "time_known": true
   },
   {
    "id": "dt-4cde8d53-1989-3361-a422-01284a3e70b2",
@@ -1244,14 +1246,37 @@
    "lon": 4.91224,
    "start": "2027-01-18T10:00:00",
    "end": "2027-01-18T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Palais_de_justice_Tournus.JPG/1280px-Palais_de_justice_Tournus.JPG",
+   "image_credit": "Photo : Palais de Justice - salle 15 · Clément Bucco-Lechat / Wikimedia Commons, CC BY-SA 3.0",
    "url": null,
    "page_url": null,
    "summary": "Federico Garcia Lorca (1898-1936), est avant tout un poète lyrique qui a su donner âme et vie aux choses de l’existence apparemment anodines. Sa poésie l’a révélé comme un vulgarisateur de l’identité andalouse dont il a fait un modèle esthétique, fondé sur la fantaisie et la surprise, ancré dans les drames du quotidien. Il fut aussi un dramaturge novateur, utilisant le théâtre pour sublimer la réalité de la vie des oubliés ou des invisibles. Détesté par les nationalistes, il fut assassiné dès",
    "price_from": null,
    "free": true,
    "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
+  },
+  {
+   "id": "dt-7ea09a70-b787-3f9c-96a3-b4bfb8022732",
+   "title": "Stage de couture imaginaire - \"Glisse comme l'éclair, fermeture à glissière !\"",
+   "category": "workshop",
+   "venue": "Maison du Terroir",
+   "city": "Genouilly",
+   "lat": 46.6511789,
+   "lon": 4.57424416,
+   "start": "2027-01-18T10:00:00",
+   "end": "2027-04-26T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Animé par Amélie Vayssade. 3 dates : 10 janvier, 1er mars et 26 mai 2027 Venez inventer, créer, essayer, échanger, discuter, travailler, mélanger vos univers et vos idées lors de trois séances, indépendantes les unes des autres, qui seront consacrées à la fermeture à glissière. Brillante invention esthétique et pratique, elle ouvre et ferme 2 tissus. Nous chercherons à la détourner en réalisant des objets du plus quotidien au plus artistique",
+   "price_from": 20.0,
+   "free": null,
+   "hours": "3 dates : lun. 18 janv., lun. 1 mars et lun. 26 avr.",
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
@@ -1277,28 +1302,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Cie Caminos)"
-  },
-  {
-   "id": "dt-7ea09a70-b787-3f9c-96a3-b4bfb8022732",
-   "title": "Stage de couture imaginaire - \"Glisse comme l'éclair, fermeture à glissière !\"",
-   "category": "workshop",
-   "venue": "Maison du Terroir",
-   "city": "Genouilly",
-   "lat": 46.6511789,
-   "lon": 4.57424416,
-   "start": "2027-01-18T10:00:00",
-   "end": "2027-04-26T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Animé par Amélie Vayssade. 3 dates : 10 janvier, 1er mars et 26 mai 2027 Venez inventer, créer, essayer, échanger, discuter, travailler, mélanger vos univers et vos idées lors de trois séances, indépendantes les unes des autres, qui seront consacrées à la fermeture à glissière. Brillante invention esthétique et pratique, elle ouvre et ferme 2 tissus. Nous chercherons à la détourner en réalisant des objets du plus quotidien au plus artistique",
-   "price_from": 20.0,
-   "free": null,
-   "hours": "3 dates : lun. 18 janv., lun. 1 mars et lun. 26 avr.",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
   },
   {
    "id": "oa-21257271",
@@ -1684,8 +1687,8 @@
    "lon": 4.65767122,
    "start": "2027-01-28T10:00:00",
    "end": "2027-01-28T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.lesartscluny.fr/wp-content/uploads/2017/09/cinema-cluny-1280.jpg",
+   "image_credit": "Photo : Théâtre Les Arts · site officiel",
    "url": null,
    "page_url": null,
    "summary": "Compagnie du Détour. Chronique d’une famille ordinaire racontée par un lapin insolite. France a 13 ans. Elle essaye de se tuer, souvent mais elle se rate, toujours. Pendant ses tentatives ratées, son père performe sur un vélo connecté, sa mère défie le temps en cuisine en filmant ses recettes express, quant à Pierre, son grand frère, il attend impatiemment sa première fois... Personne ne remarque le malaise de France, sauf Pan, son lapin blanc. C’est lui qui raconte l’histoire. Assa, la nouvelle",
@@ -1694,7 +1697,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-57f520a0-ae24-329d-8046-f4ea0b1bbf04",
@@ -1948,8 +1952,8 @@
    "lon": 4.65767658,
    "start": "2027-02-04T10:00:00",
    "end": "2027-02-04T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.lesartscluny.fr/wp-content/uploads/2017/09/cinema-cluny-1280.jpg",
+   "image_credit": "Photo : Théâtre Les Arts · site officiel",
    "url": null,
    "page_url": null,
    "summary": "Compagnie Ume Théâtre. Puissant récit d’émancipation, Tumeur ou Tutu suit le cheminement d’une jeune fille de ses 3 ans à ses 27 ans. Entre la violence de la mère, les silences dérangeants du père, et le \"ça ne nous regarde pas\" du monde extérieur, l’enfant invente des mots, renomme le monde à sa façon pour tenter de le comprendre, donnant à sa voix une force créatrice et humoristique unique. La découverte des mathématiques puis de l'amour, lui donneront l'illusion d'une résolution. Comme dans",
@@ -1958,7 +1962,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-2d7ff66c-62e3-3acc-bff2-44b9838cc226",
@@ -2410,8 +2415,8 @@
    "lon": 4.65767927,
    "start": "2027-02-19T10:00:00",
    "end": "2027-02-19T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.lesartscluny.fr/wp-content/uploads/2017/09/cinema-cluny-1280.jpg",
+   "image_credit": "Photo : Théâtre Les Arts · site officiel",
    "url": null,
    "page_url": null,
    "summary": "Ma mémoire est un glaçon c’est l’histoire d’une petite fille, Zola, et de sa grand-mère Yaya dont la mémoire fond peu à peu. Vu au travers du regard de cette petite fille, le spectacle explore les mécanismes de la mémoire, la fragilité du souvenir et ce qu’il reste de nous quand tout s’échappe. Entre poésie, humour et douceur, ce spectacle met en scène les liens qui se réinventent face à l’oubli. Un voyage où l’imaginaire devient refuge pour retenir ce qui disparaît. COLLECTIF LES IMMERGÉ·ES",
@@ -2420,7 +2425,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-45222ce1-5109-3281-80f1-b19d6c471f78",

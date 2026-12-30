@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:25:05",
+ "generated": "2026-12-30T15:32:03",
  "events": [
   {
    "id": "qfap-125087",
@@ -33,8 +33,8 @@
    "lon": 3.28682,
    "start": "2026-12-30T14:30:00",
    "end": "2026-12-30T16:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/0_Provins_-_Grange_aux_D%C3%AEmes_%282%29.JPG/1280px-0_Provins_-_Grange_aux_D%C3%AEmes_%282%29.JPG",
+   "image_credit": "Photo : Grange aux Dîmes · Jean-Pol GRANDMONT / Wikimedia Commons, CC BY 4.0",
    "url": "https://provins.net/atelier-calligraphie/",
    "page_url": "https://provins.net/atelier-calligraphie/",
    "summary": "Atelier créatif de calligraphie au 1er étage de la Grange aux Dîmes, habituellement fermé au public",
@@ -49,7 +49,8 @@
    "tags": [
     "atelier"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "rdv-reveillon-deguise-patinoire-provins-2026-12-31",
@@ -133,6 +134,62 @@
    "source": "Site officiel du lieu"
   },
   {
+   "id": "rdv-conference-les-ecrans-et-le-developpemen-espace-culturel-dulc-nangis-2027-01-08",
+   "title": "Conférence : les écrans et le développement des enfants",
+   "category": "culture",
+   "venue": "Espace culturel Dulcie September de Nangis",
+   "city": "Nangis",
+   "lat": 48.555463,
+   "lon": 3.013199,
+   "start": "2027-01-08T18:30:00",
+   "end": "2027-01-08T20:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://ville-nangis.fr/agenda-nangis/conference-surexposition-aux-ecrans-quels-impacts-sur-le-developpement-de-nos-enfants/",
+   "page_url": "https://ville-nangis.fr/agenda-nangis/conference-surexposition-aux-ecrans-quels-impacts-sur-le-developpement-de-nos-enfants/",
+   "summary": "Conférence gratuite en entrée libre, ouverture des portes à 18 h 30",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "mail Britaud, 77370 Nangis",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-la-puce-a-l-oreille-de-feydeau-espace-culturel-dulc-nangis-2027-01-09",
+   "title": "La Puce à l'oreille, de Feydeau",
+   "category": "theatre",
+   "venue": "Espace culturel Dulcie September de Nangis",
+   "city": "Nangis",
+   "lat": 48.555463,
+   "lon": 3.013199,
+   "start": "2027-01-09T20:30:00",
+   "end": "2027-01-09T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://ville-nangis.fr/agenda-nangis/theatre-la-puce-a-loreille/",
+   "page_url": "https://ville-nangis.fr/agenda-nangis/theatre-la-puce-a-loreille/",
+   "summary": "Le vaudeville de Feydeau par la troupe amateur Les Blouses en Scène",
+   "price_from": 20.0,
+   "free": false,
+   "price_note": "habitants : 15 € ou 12 €",
+   "hours": null,
+   "address": "mail Britaud, 77370 Nangis",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-2713366",
    "title": "La Contrebasse de P. Süskind - La Compagnie Errance",
    "category": "theatre",
@@ -175,6 +232,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
+  },
+  {
+   "id": "rdv-nuits-de-la-lecture-contes-escape-game-e-mediatheque-claude-p-nangis-2027-01-23",
+   "title": "Nuits de la lecture : contes, escape game et film",
+   "category": "culture",
+   "venue": "Médiathèque Claude Pasquier",
+   "city": "Nangis",
+   "lat": 48.555236,
+   "lon": 3.013277,
+   "start": "2027-01-23T10:30:00",
+   "end": "2027-01-23T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://ville-nangis.fr/agenda-nangis/11%e1%b5%89-edition-des-nuits-de-la-lecture-autour-du-theme-de-lenfance-2/",
+   "page_url": "https://ville-nangis.fr/agenda-nangis/11%e1%b5%89-edition-des-nuits-de-la-lecture-autour-du-theme-de-lenfance-2/",
+   "summary": "Lecture de contes, escape game autour du Petit Prince et projection le soir",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "mail Britaud, 77370 Nangis",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-1742433",

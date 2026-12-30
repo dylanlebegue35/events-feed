@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:21:48",
+ "generated": "2026-12-30T15:28:51",
  "events": [
   {
    "id": "dt-ee6ac3e5-f370-379a-a9e6-fdc217f8be63",
@@ -77,8 +77,8 @@
    "lon": 4.35851,
    "start": "2026-12-31T14:30:00",
    "end": "2027-02-11T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://nimes-tourisme.com/app/uploads/2026/11/header-rdv-nimes-automne-hiver-bd-1-scaled.jpg",
+   "image_credit": "Photo : RDV à l'Office de Tourisme · site officiel",
    "url": "https://nimes-tourisme.com/",
    "page_url": null,
    "summary": "Parcourez plus de 2 000 ans d’histoire à travers les ruelles de l’Écusson, centre historique de la ville et site patrimonial remarquable (SPR)",
@@ -87,7 +87,8 @@
    "hours": "2 dates : jeu. 31 déc. et jeu. 11 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-37955459",
@@ -143,7 +144,7 @@
    "lon": 4.163519,
    "start": "2026-12-31T20:00:00",
    "end": "2027-01-01T04:00:00",
-   "image": null,
+   "image": "https://i0.wp.com/monauberge.com/wp-content/uploads/2025/07/entree-hotel-restaurant-1_1600.webp?w=1600&ssl=1",
    "page_url": "https://monauberge.com/agenda-soiree-lunel-auberge/soiree-du-reveillon-2026/",
    "url": "https://monauberge.com/agenda-soiree-lunel-auberge/soiree-du-reveillon-2026/",
    "summary": "[et_pb_section fb_built= »1′′ module_class= »ild_bg_marron_2_gauche » _builder_version= »4.27.4′′ _module_preset= »default » global_colors_info= »{} »][et_pb_row column_structure= »2_5,3_5′′ module_class= »ild_ligne_100′′ _builder_version= »4.27.4′′ _module_preset= »default » global_colors_info= »{} »][e",
@@ -153,8 +154,9 @@
    "tags": [],
    "source": "Mon Auberge (Lunel)",
    "address": "Pont de Lunel, 34400 Lunel",
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Mon Auberge · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "rdv-grand-concert-du-nouvel-an-par-les-volques-nimes-2027-01-01",
@@ -319,6 +321,34 @@
    "source": "Site officiel du lieu"
   },
   {
+   "id": "rdv-estevez-panos-y-cia-theatre-de-nimes-salle-be-2027-01-08",
+   "title": "Flamenco : Estévez / Paños y Cía",
+   "category": "theatre",
+   "venue": "Théâtre de Nîmes (salle Bernadette Lafont)",
+   "city": "Nîmes",
+   "lat": 43.837888,
+   "lon": 4.357436,
+   "start": "2027-01-08T20:30:00",
+   "end": "2027-01-08T21:50:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/estevez-panos-y-cia-2/",
+   "page_url": "https://theatredenimes.com/spectacle/estevez-panos-y-cia-2/",
+   "summary": "Danse flamenca au Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 20",
+   "price_from": 9.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 20 h 30 à 21 h 50",
+   "address": "place de la Calade, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "spectacle"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-thibaut-del-corral-magie-et-mentalisme-la-comedie-de-nimes-nimes-2027-01-08",
    "title": "Thibaut Del Corral : magie et mentalisme",
    "category": "theatre",
@@ -401,8 +431,8 @@
    "lon": 4.35851,
    "start": "2027-01-09T14:30:00",
    "end": "2027-01-09T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://nimes-tourisme.com/app/uploads/2026/11/header-rdv-nimes-automne-hiver-bd-1-scaled.jpg",
+   "image_credit": "Photo : RDV à l'Office de Tourisme · site officiel",
    "url": "https://nimes-tourisme.com/",
    "page_url": null,
    "summary": "Sous Auguste, la colonie de Nîmes se dote d’un rempart de près de 7km dont certaines portions sont encore visibles aujourd’hui",
@@ -411,7 +441,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-17b95538-384b-3eb3-a220-02e5aace1082",
@@ -436,6 +467,90 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-alejandro-hurtado-theatre-de-nimes-petit-te-2027-01-09",
+   "title": "Flamenco : Alejandro Hurtado",
+   "category": "concert",
+   "venue": "Théâtre de Nîmes (Petit Temple)",
+   "city": "Nîmes",
+   "lat": 43.839154,
+   "lon": 4.356368,
+   "start": "2027-01-09T16:00:00",
+   "end": "2027-01-09T17:15:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/alejandro-hurtado/",
+   "page_url": "https://theatredenimes.com/spectacle/alejandro-hurtado/",
+   "summary": "Concert du Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 15",
+   "price_from": 9.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 16 h à 17 h 15",
+   "address": "rue Claude Brousson, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-persecucion-theatre-de-nimes-salle-be-2027-01-09",
+   "title": "Flamenco : Persecución",
+   "category": "theatre",
+   "venue": "Théâtre de Nîmes (salle Bernadette Lafont)",
+   "city": "Nîmes",
+   "lat": 43.837888,
+   "lon": 4.357436,
+   "start": "2027-01-09T20:30:00",
+   "end": "2027-01-09T21:50:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/persecucion-2/",
+   "page_url": "https://theatredenimes.com/spectacle/persecucion-2/",
+   "summary": "Danse flamenca au Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 20",
+   "price_from": 9.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 20 h 30 à 21 h 50",
+   "address": "place de la Calade, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "spectacle"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-lydie-fuerte-theatre-de-nimes-hors-les-2027-01-10",
+   "title": "Flamenco : Lydie Fuerte",
+   "category": "concert",
+   "venue": "Théâtre de Nîmes hors les murs : Musée de la Romanité",
+   "city": "Nîmes",
+   "lat": 43.833799,
+   "lon": 4.359365,
+   "start": "2027-01-10T11:00:00",
+   "end": "2027-01-10T12:10:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/lydie-fuerte/",
+   "page_url": "https://theatredenimes.com/spectacle/lydie-fuerte/",
+   "summary": "Concert du Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 10",
+   "price_from": 9.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 11 h à 12 h 10",
+   "address": "16 boulevard des Arènes, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-6f6ab25b-f570-34a3-9a3d-23e921999206",
    "title": "Héros, Magiciens et Fantômes du Baroque Concert de la Galette",
    "category": "concert",
@@ -458,6 +573,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-stephanie-fuster-theatre-de-nimes-petit-te-2027-01-10",
+   "title": "Flamenco : Stéphanie Fuster",
+   "category": "theatre",
+   "venue": "Théâtre de Nîmes (Petit Temple)",
+   "city": "Nîmes",
+   "lat": 43.839154,
+   "lon": 4.356368,
+   "start": "2027-01-10T15:00:00",
+   "end": "2027-01-10T16:15:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/stephanie-fuster-3/",
+   "page_url": "https://theatredenimes.com/spectacle/stephanie-fuster-3/",
+   "summary": "Danse flamenca au Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 15",
+   "price_from": 5.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 15 h à 16 h 15",
+   "address": "rue Claude Brousson, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "spectacle"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-80827902",
    "title": "Simone Veil - Les Combats D'une Effrontée - Tournée",
    "category": "culture",
@@ -478,6 +621,62 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "rdv-andres-marin-theatre-de-nimes-salle-be-2027-01-10",
+   "title": "Flamenco : Andrés Marín",
+   "category": "theatre",
+   "venue": "Théâtre de Nîmes (salle Bernadette Lafont)",
+   "city": "Nîmes",
+   "lat": 43.837888,
+   "lon": 4.357436,
+   "start": "2027-01-10T18:00:00",
+   "end": "2027-01-10T19:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/andres-marin-4/",
+   "page_url": "https://theatredenimes.com/spectacle/andres-marin-4/",
+   "summary": "Danse flamenca au Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 30",
+   "price_from": 9.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 18 h à 19 h 30",
+   "address": "place de la Calade, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "spectacle"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-yinka-esi-graves-theatre-de-nimes-salle-de-2027-01-13",
+   "title": "Flamenco : Yinka Esi Graves",
+   "category": "theatre",
+   "venue": "Théâtre de Nîmes (salle de l'Odéon)",
+   "city": "Nîmes",
+   "lat": 43.839347,
+   "lon": 4.365241,
+   "start": "2027-01-13T18:00:00",
+   "end": "2027-01-13T18:40:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/yinka-esi-graves-4/",
+   "page_url": "https://theatredenimes.com/spectacle/yinka-esi-graves-4/",
+   "summary": "Danse flamenca au Festival Flamenco du Théâtre de Nîmes. Durée 40 min",
+   "price_from": 9.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 18 h à 18 h 40",
+   "address": "rue Pierre Semard, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "spectacle"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "rdv-carton-comedy-club-la-cale-a-biere-nimes-la-cale-a-biere-bouillargues-2027-01-13",
@@ -510,6 +709,90 @@
    "source": "Site officiel du lieu"
   },
   {
+   "id": "rdv-rafaela-carrasco-theatre-de-nimes-salle-be-2027-01-13",
+   "title": "Flamenco : Rafaela Carrasco",
+   "category": "theatre",
+   "venue": "Théâtre de Nîmes (salle Bernadette Lafont)",
+   "city": "Nîmes",
+   "lat": 43.837888,
+   "lon": 4.357436,
+   "start": "2027-01-13T21:00:00",
+   "end": "2027-01-13T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/rafaela-carrasco-2/",
+   "page_url": "https://theatredenimes.com/spectacle/rafaela-carrasco-2/",
+   "summary": "Danse flamenca au Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 00",
+   "price_from": 9.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 21 h à 22 h",
+   "address": "place de la Calade, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "spectacle"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-joni-jimenez-theatre-de-nimes-salle-de-2027-01-14",
+   "title": "Flamenco : Joni Jiménez",
+   "category": "concert",
+   "venue": "Théâtre de Nîmes (salle de l'Odéon)",
+   "city": "Nîmes",
+   "lat": 43.839347,
+   "lon": 4.365241,
+   "start": "2027-01-14T18:00:00",
+   "end": "2027-01-14T19:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/joni-jimenez/",
+   "page_url": "https://theatredenimes.com/spectacle/joni-jimenez/",
+   "summary": "Concert du Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 00",
+   "price_from": 9.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 18 h à 19 h",
+   "address": "rue Pierre Semard, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-israel-fernandez-diego-del-morao-theatre-de-nimes-salle-be-2027-01-14",
+   "title": "Flamenco : Israel Fernández & Diego del Morao",
+   "category": "concert",
+   "venue": "Théâtre de Nîmes (salle Bernadette Lafont)",
+   "city": "Nîmes",
+   "lat": 43.837888,
+   "lon": 4.357436,
+   "start": "2027-01-14T21:00:00",
+   "end": "2027-01-14T22:10:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/israel-fernandez-diego-del-morao/",
+   "page_url": "https://theatredenimes.com/spectacle/israel-fernandez-diego-del-morao/",
+   "summary": "Concert du Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 10",
+   "price_from": 9.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 21 h à 22 h 10",
+   "address": "place de la Calade, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-jam-session-du-jeudi-a-the-riff-2027-01-14",
    "title": "Jam session du jeudi à The Riff",
    "category": "concert",
@@ -536,6 +819,34 @@
     "concert",
     "jam",
     "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-david-lagos-theatre-de-nimes-salle-de-2027-01-15",
+   "title": "Flamenco : David Lagos",
+   "category": "concert",
+   "venue": "Théâtre de Nîmes (salle de l'Odéon)",
+   "city": "Nîmes",
+   "lat": 43.839347,
+   "lon": 4.365241,
+   "start": "2027-01-15T18:00:00",
+   "end": "2027-01-15T19:10:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/david-lagos/",
+   "page_url": "https://theatredenimes.com/spectacle/david-lagos/",
+   "summary": "Concert du Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 10",
+   "price_from": 9.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 18 h à 19 h 10",
+   "address": "rue Pierre Semard, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
    ],
    "source": "Site officiel du lieu"
   },
@@ -592,6 +903,34 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
+   "id": "rdv-ballet-flamenco-de-andalucia-theatre-de-nimes-salle-be-2027-01-15",
+   "title": "Flamenco : Ballet Flamenco de Andalucía",
+   "category": "theatre",
+   "venue": "Théâtre de Nîmes (salle Bernadette Lafont)",
+   "city": "Nîmes",
+   "lat": 43.837888,
+   "lon": 4.357436,
+   "start": "2027-01-15T21:00:00",
+   "end": "2027-01-15T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/ballet-flamenco-de-andalucia-3/",
+   "page_url": "https://theatredenimes.com/spectacle/ballet-flamenco-de-andalucia-3/",
+   "summary": "Danse flamenca au Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 00",
+   "price_from": 10.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 21 h à 22 h",
+   "address": "place de la Calade, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "spectacle"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "fb-2189020865354871",
    "title": "20ème Rencontre d’Égyptologie de Nîmes",
    "category": "talks",
@@ -623,8 +962,8 @@
    "lon": 4.362699,
    "start": "2027-01-16T14:30:00",
    "end": "2027-01-16T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/N%C3%AEmes_-_%C3%A9glise_Saint-Luc_de_N%C3%AEmes_-2026-10-12.jpg/1280px-N%C3%AEmes_-_%C3%A9glise_Saint-Luc_de_N%C3%AEmes_-2026-10-12.jpg",
+   "image_credit": "Photo : Rdv à l'Eglise Saint-Luc · Jvillafruela / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://nimes-tourisme.com/",
    "page_url": null,
    "summary": "Avec sa tour haute de 25 mètres, l’église Saint-Luc se pose comme un phare dans un quartier dont le nom vient d’une croix érigée jadis au sommet de la colline",
@@ -633,7 +972,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-a8bf1ca4-b1ca-3d91-90cb-97c3658fc77b",
@@ -702,6 +1042,62 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-mayte-martin-theatre-de-nimes-salle-be-2027-01-16",
+   "title": "Flamenco : Mayte Martín",
+   "category": "concert",
+   "venue": "Théâtre de Nîmes (salle Bernadette Lafont)",
+   "city": "Nîmes",
+   "lat": 43.837888,
+   "lon": 4.357436,
+   "start": "2027-01-16T21:00:00",
+   "end": "2027-01-16T22:20:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/mayte-martin-2/",
+   "page_url": "https://theatredenimes.com/spectacle/mayte-martin-2/",
+   "summary": "Concert du Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 20",
+   "price_from": 9.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 21 h à 22 h 20",
+   "address": "place de la Calade, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-la-venidera-theatre-de-nimes-salle-de-2027-01-17",
+   "title": "Flamenco : La Venidera",
+   "category": "theatre",
+   "venue": "Théâtre de Nîmes (salle de l'Odéon)",
+   "city": "Nîmes",
+   "lat": 43.839347,
+   "lon": 4.365241,
+   "start": "2027-01-17T15:00:00",
+   "end": "2027-01-17T16:10:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/la-venidera/",
+   "page_url": "https://theatredenimes.com/spectacle/la-venidera/",
+   "summary": "Danse flamenca au Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 10",
+   "price_from": 9.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 15 h à 16 h 10",
+   "address": "rue Pierre Semard, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "spectacle"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-80689572",
    "title": "Anthony Joubert - Le Dîner de Cons",
    "category": "culture",
@@ -722,6 +1118,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "rdv-manuel-linan-compania-theatre-de-nimes-salle-be-2027-01-17",
+   "title": "Flamenco : Manuel Liñán & Compañía",
+   "category": "theatre",
+   "venue": "Théâtre de Nîmes (salle Bernadette Lafont)",
+   "city": "Nîmes",
+   "lat": 43.837888,
+   "lon": 4.357436,
+   "start": "2027-01-17T18:00:00",
+   "end": "2027-01-17T19:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/manuel-linan-compania/",
+   "page_url": "https://theatredenimes.com/spectacle/manuel-linan-compania/",
+   "summary": "Danse flamenca au Festival Flamenco du Théâtre de Nîmes. Durée environ 1 h 30",
+   "price_from": 10.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 18 h à 19 h 30",
+   "address": "place de la Calade, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "spectacle"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-79423737",
@@ -806,8 +1230,8 @@
    "lon": 4.35851,
    "start": "2027-01-23T14:30:00",
    "end": "2027-01-23T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://nimes-tourisme.com/app/uploads/2026/11/header-rdv-nimes-automne-hiver-bd-1-scaled.jpg",
+   "image_credit": "Photo : RDV à l'Office de Tourisme · site officiel",
    "url": "https://nimes-tourisme.com/",
    "page_url": null,
    "summary": "L’antique Nemausus nous a laissé de ses édifices publics d’exceptionnels vestiges",
@@ -816,7 +1240,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-649b51e2-ae2b-35c6-9d5c-20d0622d179a",
@@ -901,8 +1326,8 @@
    "lon": 4.35851,
    "start": "2027-01-30T14:30:00",
    "end": "2027-01-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://nimes-tourisme.com/app/uploads/2026/11/header-rdv-nimes-automne-hiver-bd-1-scaled.jpg",
+   "image_credit": "Photo : RDV à l'Office de Tourisme · site officiel",
    "url": "https://nimes-tourisme.com/",
    "page_url": null,
    "summary": "Lors d’un séjour dans la ville, libre ou contraint, éphémère ou prolongé, au gré d’une saison de leur vie, les écrivains les plus timides en ont susurré la beauté du bout des lèvres, les plus téméraires, eux, en ont clamé la grandeur avec fougue",
@@ -911,7 +1336,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "rdv-acrylik-impro-impro-jazz-nimes-2027-01-30",
@@ -1051,6 +1477,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
+  },
+  {
+   "id": "rdv-brad-mehldau-theatre-de-nimes-salle-be-2027-02-03",
+   "title": "Brad Mehldau",
+   "category": "concert",
+   "venue": "Théâtre de Nîmes (salle Bernadette Lafont)",
+   "city": "Nîmes",
+   "lat": 43.837888,
+   "lon": 4.357436,
+   "start": "2027-02-03T19:00:00",
+   "end": "2027-02-03T20:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://theatredenimes.com/spectacle/brad-mehldau/",
+   "page_url": "https://theatredenimes.com/spectacle/brad-mehldau/",
+   "summary": "Le pianiste de jazz Brad Mehldau en concert au Théâtre de Nîmes, environ 1 h 30",
+   "price_from": 10.0,
+   "free": null,
+   "price_note": null,
+   "hours": "De 19 h à 20 h 30",
+   "address": "place de la Calade, 30000 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-4ffd395e-0214-3ccf-9576-117361fa29c7",
@@ -1201,8 +1655,8 @@
    "lon": 4.363804,
    "start": "2027-02-06T14:30:00",
    "end": "2027-03-27T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%C3%89glise_Saint-Baudile_de_N%C3%AEmes_%28France%29.JPG/1280px-%C3%89glise_Saint-Baudile_de_N%C3%AEmes_%28France%29.JPG",
+   "image_credit": "Photo : Rendez-vous sur le parvis de l'église Saint Baudile · Florent Pécassou / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://nimes-tourisme.com/",
    "page_url": null,
    "summary": "Après la 14e édition du festival de l’Expo de Ouf porté par l’association Le Spot, les murs des quartiers Gambetta et Richelieu se parent de nouvelles fresques",
@@ -1211,7 +1665,8 @@
    "hours": "2 dates : sam. 6 févr. et sam. 27 mars",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-35095446",
@@ -1341,8 +1796,8 @@
    "lon": 4.35851,
    "start": "2027-02-13T14:30:00",
    "end": "2027-02-13T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://nimes-tourisme.com/app/uploads/2026/11/header-rdv-nimes-automne-hiver-bd-1-scaled.jpg",
+   "image_credit": "Photo : RDV à l'Office de Tourisme · site officiel",
    "url": "https://nimes-tourisme.com/",
    "page_url": null,
    "summary": "À l’occasion de la Saint Valentin, Nîmes se met à nu !",
@@ -1351,7 +1806,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-2f734ec1-8d11-314f-b3c5-6589463e3b71",
@@ -1429,8 +1885,8 @@
    "lon": 4.35851,
    "start": "2027-02-18T14:30:00",
    "end": "2027-02-18T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://nimes-tourisme.com/app/uploads/2026/11/header-rdv-nimes-automne-hiver-bd-1-scaled.jpg",
+   "image_credit": "Photo : RDV à l'Office de Tourisme · site officiel",
    "url": "https://nimes-tourisme.com/",
    "page_url": null,
    "summary": "Nîmes dispose d’un patrimoine antique particulièrement riche et parmi le mieux conservé du monde",
@@ -1439,7 +1895,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-49673379",
@@ -1495,8 +1952,8 @@
    "lon": 4.35851,
    "start": "2027-02-20T14:30:00",
    "end": "2027-02-20T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://nimes-tourisme.com/app/uploads/2026/11/header-rdv-nimes-automne-hiver-bd-1-scaled.jpg",
+   "image_credit": "Photo : RDV à l'Office de Tourisme · site officiel",
    "url": "https://nimes-tourisme.com/",
    "page_url": null,
    "summary": "Suivez le guide à la découverte des spécialités locales",
@@ -1505,7 +1962,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-25590108",

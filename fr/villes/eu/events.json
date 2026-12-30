@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:26:53",
+ "generated": "2026-12-30T15:33:49",
  "events": [
   {
    "id": "dt-25b22cd6-64de-3d03-9725-1af25bdf39f7",
@@ -187,8 +187,8 @@
    "lon": 1.2232686,
    "start": "2026-12-30T10:00:00",
    "end": "2026-12-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/MHVQ3.jpg/1280px-MHVQ3.jpg",
+   "image_credit": "Photo : Musée d'Histoire de la Vie Quotidienne · MHVQ / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "En compagnie de l’artiste plasticienne culinaire Hélène Souillard, venez créer votre fausse buche de noël / Faux toast de noël qui épatera tous vos convives ! Atelier créatif culinaire pour adultes et enfants (à partir de 7 ans) Durée : 2h",
@@ -197,7 +197,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-4c1613b1-3dc3-37af-bd76-2917297cd9e6",
@@ -649,8 +650,8 @@
    "lon": 1.4168705,
    "start": "2027-01-10T09:00:00",
    "end": "2027-01-10T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.chateau-eu.fr/spec/files/styles/full/public/2025-07/element-majeur_0.jpg?itok=1CjpSB5Y",
+   "image_credit": "Photo : Parc du Château · site officiel",
    "url": null,
    "page_url": null,
    "summary": "Marche ou running ouvert à tous. Boucle de 2,5 Km à volonté. Restauration sur place. Inscription : 10€ (dont 5€ reversé à la SPA). De 9h à 15h (6h possible) Animaux acceptés",
@@ -659,7 +660,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-6d2b3acb-afbc-3e64-bafa-f5e83856617b",
@@ -1256,28 +1258,6 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-73122403",
-   "title": "Cali",
-   "category": "theatre",
-   "venue": "Pavillon Des Bains",
-   "city": "MERS LES BAINS",
-   "lat": 50.066876,
-   "lon": 1.384404,
-   "start": "2027-01-30T20:00:00",
-   "end": "2027-01-30T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/seeticket/events/cali-6959477",
-   "page_url": "https://openagenda.com/seeticket/events/cali-6959477",
-   "summary": "Nouvel album, nouvelle tournée, nouveau spectacle ! Cali a toujours ce besoin vital de proximité, de sincérité, de partage avec le public. Il veut vivre à fond ces moments d'amour, ces vibrations",
-   "price_from": 36.0,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
-  },
-  {
    "id": "dt-d612bb43-74ba-352c-a969-2cb467aabb4a",
    "title": "[Animation] Galette des rois",
    "category": "talks",
@@ -1674,28 +1654,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "tm-ZkyMmBwZ1A7uzGA",
-   "title": "Capris c'Est Fini...",
-   "category": "concert",
-   "venue": "SALLE MICHEL AUDIARD",
-   "city": "Eu",
-   "lat": 50.054892,
-   "lon": 1.423102,
-   "start": "2027-02-19T20:00:00",
-   "end": "2027-02-19T20:00:00",
-   "image": "https://s1.ticketm.net/dam/a/727/8cf0b88e-d318-403f-8447-8150a4b93727_SOURCE",
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/capris-c-est-fini-billet/idmanif/666841/idseance/4378305",
-   "page_url": null,
-   "summary": "Avec sa voix puissante, et sa sincérité à fleur de peau, Hervé Vilard mêle la poésie de la grande variété française à des mélodies populaires devenues intemporelles. Propulsé au rang de légende planétaire dès l’adolescence avec « Capri c’est fini », Hervé s’impose immédiatement comme une idole, porté par des titres cultes comme « Nous », « Venise pour l’éternité », « Reviens » ou « Méditerranéenne ». Tarif Carré or : 49€ | Catégorie 1 : 39€",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster"
-  },
-  {
    "id": "oa-90184660",
    "title": "Hervé Vilard - Capri...C'est Fini...Nous...Reviens...",
    "category": "wellness",
@@ -1716,6 +1674,28 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "tm-ZkyMmBwZ1A7uzGA",
+   "title": "Capris c'Est Fini...",
+   "category": "concert",
+   "venue": "SALLE MICHEL AUDIARD",
+   "city": "Eu",
+   "lat": 50.054892,
+   "lon": 1.423102,
+   "start": "2027-02-19T20:00:00",
+   "end": "2027-02-19T20:00:00",
+   "image": "https://s1.ticketm.net/dam/a/727/8cf0b88e-d318-403f-8447-8150a4b93727_SOURCE",
+   "image_credit": null,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/capris-c-est-fini-billet/idmanif/666841/idseance/4378305",
+   "page_url": null,
+   "summary": "Avec sa voix puissante, et sa sincérité à fleur de peau, Hervé Vilard mêle la poésie de la grande variété française à des mélodies populaires devenues intemporelles. Propulsé au rang de légende planétaire dès l’adolescence avec « Capri c’est fini », Hervé s’impose immédiatement comme une idole, porté par des titres cultes comme « Nous », « Venise pour l’éternité », « Reviens » ou « Méditerranéenne ». Tarif Carré or : 49€ | Catégorie 1 : 39€",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Ticketmaster"
   },
   {
    "id": "dt-513373bf-956a-3a98-b2fd-79901e86a08f",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:23:54",
+ "generated": "2026-12-30T15:30:53",
  "events": [
   {
    "id": "dt-701c4a92-8b4d-3ef9-81fc-65178f5c14fc",
@@ -122,8 +122,8 @@
    "lon": -3.41138,
    "start": "2026-12-26T16:00:00",
    "end": "2026-12-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Chateau_de_Tonquedec_01.jpg/1280px-Chateau_de_Tonquedec_01.jpg",
+   "image_credit": "Photo : Château de Tonquédec · Mikko Koponen / Wikimedia Commons, CC BY 2.0",
    "url": null,
    "page_url": null,
    "summary": "Pour la Seconde Édition, le Château de Tonquédec vous accueille autour de Noël ! Venez découvrir la forteresse illuminée et contribuer à la faire vivre joyeusement avec de beaux souvenirs en famille ou entre amis Buvette avec goûter : chocolat chaud, hypocras - vin chaud et gourmandises Échoppe pour de jolies idées cadeaux ! Saint Nicolas sera même présent au Château Samedi 26 décembre !",
@@ -132,7 +132,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-70495d43-b037-3845-9ac3-b3419036d003",
@@ -232,8 +233,8 @@
    "lon": -3.43635,
    "start": "2026-12-31T10:00:00",
    "end": "2026-12-31T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.letrestrignel.com/wp-content/uploads/2025/01/Le-Trestrignel-Restaurant-Perros-Guirec-Restaurant-Interieur-4.0-Studio.webp",
+   "image_credit": "Photo : Trestrignel · site officiel",
    "url": null,
    "page_url": null,
    "summary": "À l'occasion de la Saint-Sylvestre, le restaurant des Bassans vous propose un menu spécial pour le déjeuner du réveillon",
@@ -242,7 +243,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-32364932-ed7b-3401-bdca-ffd8ae974446",
@@ -276,8 +278,8 @@
    "lon": -3.43635,
    "start": "2026-12-31T10:00:00",
    "end": "2026-12-31T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.letrestrignel.com/wp-content/uploads/2025/01/Le-Trestrignel-Restaurant-Perros-Guirec-Restaurant-Interieur-4.0-Studio.webp",
+   "image_credit": "Photo : Trestrignel · site officiel",
    "url": null,
    "page_url": null,
    "summary": "À l'occasion de la Saint-Sylvestre, le restaurant des Bassans vous propose un menu spécial pour le dîner du réveillon",
@@ -286,7 +288,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-51ff8899-b6f6-3663-b8ec-2d32e6e5d409",
@@ -487,28 +490,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "dt-e2a5a2c3-2215-3154-88b7-284f1cf9a106",
-   "title": "Nouvel An - Nom de Zeus !",
-   "category": "party",
-   "venue": "Perros-Guirec",
-   "city": "Perros-Guirec",
-   "lat": 48.81595,
-   "lon": -3.45902,
-   "start": "2026-12-31T23:00:00",
-   "end": "2026-12-31T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Pour terminer 2026 en beauté, le Nom de Zeus passe en mode club et accueille Juaneleff ! Scannez le QR code et balancez vos meilleurs sons ! Vous avez des goûts musicaux discutables ? Pas de souci, DJ Juan saura faire le tri et vous ambiancer jusqu’au petit matin ! Direction 2027 au Zeus ! Jeudi 31 décembre, de 23h à 6h. Nom de Zeus, Trestraou, Perros-Guirec. Sans réservation",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
    "id": "dt-d99a70ff-928f-3f36-9abf-5c28b2ec831c",
    "title": "Dîner du Nouvel An - La Table de mon Père - Castel Beau Site",
    "category": "party",
@@ -619,6 +600,28 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "dt-e2a5a2c3-2215-3154-88b7-284f1cf9a106",
+   "title": "Nouvel An - Nom de Zeus !",
+   "category": "party",
+   "venue": "Perros-Guirec",
+   "city": "Perros-Guirec",
+   "lat": 48.81595,
+   "lon": -3.45902,
+   "start": "2026-12-31T23:00:00",
+   "end": "2026-12-31T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Pour terminer 2026 en beauté, le Nom de Zeus passe en mode club et accueille Juaneleff ! Scannez le QR code et balancez vos meilleurs sons ! Vous avez des goûts musicaux discutables ? Pas de souci, DJ Juan saura faire le tri et vous ambiancer jusqu’au petit matin ! Direction 2027 au Zeus ! Jeudi 31 décembre, de 23h à 6h. Nom de Zeus, Trestraou, Perros-Guirec. Sans réservation",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
    "id": "dt-51d4269b-f06c-34cb-8b73-1a835394a824",
    "title": "Nouvel An - Dj Set - au Café Breton",
    "category": "party",
@@ -672,8 +675,8 @@
    "lon": -3.45929,
    "start": "2027-01-01T10:00:00",
    "end": "2027-01-01T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Plage_et_quartier_de_Trestraou_%282015%29.JPG/1280px-Plage_et_quartier_de_Trestraou_%282015%29.JPG",
+   "image_credit": "Photo : Plage de Trestraou · Florian Pépellin / Wikimedia Commons, CC BY-SA 3.0",
    "url": null,
    "page_url": null,
    "summary": "Brunch avec des produits sucrés et salés, charcuteries, viennoiseries, fruits frais... Savourez aussi des plats chauds et des desserts gourmands",
@@ -682,7 +685,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-9819607f-3799-31df-b669-bcacafed435b",
@@ -1332,8 +1336,8 @@
    "lon": -3.5247961,
    "start": "2027-01-30T10:00:00",
    "end": "2027-01-31T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Radome-cite-des-telecoms.jpg",
+   "image_credit": "Photo : Cité des Télécoms · clb / Wikimedia Commons, Public domain",
    "url": null,
    "page_url": null,
    "summary": "Deux journées entièrement consacrées aux rencontres entre célibataires dans un lieu exceptionnel privatisé. Des ateliers de rencontre en petits groupes, du pitch dating et des duos de connexion pour favoriser les affinités. Des conférences, des professionnels et de belles surprises pour vivre une expérience de rencontre unique en France",
@@ -1342,7 +1346,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-5e510c39-181c-3c79-9fd6-f252f3fcb170",
