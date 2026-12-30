@@ -22,7 +22,7 @@ def hote_public(url):
     return bool(ips) and all(ip.is_global for ip in ips)
 
 
-def fetch(url, timeout=30, max_octets=None):
+def fetch(url, timeout=30, max_octets=None, accept=None):
     """Texte d'une page (http ou https). Revue adverse du 14/12, point 4 : sans limite, un site piraté envoyait 315 Mo
     en 0,7 s et le robot montait à 1 Go de mémoire (plusieurs Go en 25 s : passage entier perdu). La réponse est coupée
     au-delà de FETCH_MAX_OCTETS (erreur : la source est traitée comme en panne), jamais d'adresse interne, de protocole
@@ -37,7 +37,8 @@ def fetch(url, timeout=30, max_octets=None):
         _last_visit[host] = time.monotonic()
     p = subprocess.Popen(["curl", "-sLg", "--proto", "=http,https", "--proto-redir", "=http,https", "--max-redirs", "5",
                           "--connect-timeout", "10", "--max-time", str(timeout), "--max-filesize", str(limite), "-A",
-                          "Mozilla/5.0 (compatible; StudioAppsBot/1.0; +events-feed)", "--", url],
+                          "Mozilla/5.0 (compatible; StudioAppsBot/1.0; +events-feed)", *(["-H", f"Accept: {accept}"] if accept else []),
+                          "--", url],
                          stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
     try:
         corps = p.stdout.read(limite + 1)
