@@ -251,8 +251,8 @@ def lire_fiche(page, lien):
         return _paddle(page)
     if not page or not any(m in page for m in ("events-detail", "event-detail", "events-list-dates", 'id="eventdates"')):
         return None
-    h1 = re.search(r"""<h1[^>]*class=["']?(?:page-)?heading\b[^>]*>\s*(?:<span[^>]*>)?(.*?)</(?:span|h1)>""", page, re.S)
-    titre = _texte(h1.group(1), 160) if h1 else ""
+    h1 = next((m for m in re.finditer(r"<h1\b([^>]*)>(.*?)</h1>", page, re.S) if "logo" not in m.group(1) + m.group(2)[:60]), None)
+    titre = _texte(re.split(r"""<span[^>]*class=["']?icon-fly""", h1.group(2))[0], 160) if h1 else ""
     quand = dates(page)
     if not titre or not quand:
         return None
@@ -312,6 +312,8 @@ def categorie(f):
     if EXCLUS.search(titre):
         return None
     types = " | ".join(f.get("types") or []).lower()
+    if "route" in types and f.get("nb_dates", 1) == 1 and BONS.search(titre) and not re.search(r"cursus|lessenreeks|kamp|lezing", types):
+        return "sport"                                   # « Nieuwjaarstocht » : un départ, un jour
     for motif, cat in TYPES:
         if re.search(motif, types):
             if cat == "sport" and re.search("sportactiviteit", types) and not BONS.search(titre):
@@ -323,6 +325,11 @@ def categorie(f):
         if re.search(motif, titre, re.I):
             return cat
     return None
+
+
+def a_venir(f, aujourd_hui):
+    """Vrai s'il reste une date à venir (même au-delà des 45 jours : la fiche reste en mémoire)."""
+    return f.get("nb_dates", 1) <= DATES_MAX and any(d[1][:10] >= aujourd_hui.isoformat() for d in f.get("dates") or [])
 
 
 def prochaine_date(f, aujourd_hui):
@@ -347,23 +354,28 @@ def position(rue, cp, ville, fetch):
     """([lat, lon], commune) d'une adresse, seulement si la rue (et le code postal) trouvés sont bien ceux demandés."""
     if not rue or not (cp or ville):
         return None
-    rue_simple = re.split(r"[,/(]", rue)[0].strip()
-    q = f"{rue_simple}, {cp} {ville}".strip()
-    res = json.loads(fetch(GEOCODEUR + quote(q), timeout=15, max_octets=200_000)).get("LocationResult") or []
+    rue_simple = re.split(r"[,/(]| z ?/ ?n\b| zn\b", rue, flags=re.I)[0].strip()
+    sans_numero = re.sub(r"\s+\d.*$", "", rue_simple)                  # numéro absent du registre : la rue seule
+    sans_initiale = re.sub(r"^(?:[A-Za-z]{1,2}\.\s*)+", "", sans_numero)   # « A. Nelissenlaan »
     voulu = normal(rue_simple)
-    for r in res[:3]:
-        voie = normal(r.get("Thoroughfarename"))
-        if not voie or not re.search(r"(^| )%s($| )" % re.escape(voie), voulu):
+    for essai in dict.fromkeys([rue_simple, sans_numero, sans_initiale]):
+        if len(essai) < 4:
             continue
-        if cp and r.get("Zipcode") and str(r["Zipcode"]) != cp:
-            continue
-        loc = r.get("Location") or {}
-        try:
-            lat, lon = float(loc["Lat_WGS84"]), float(loc["Lon_WGS84"])
-        except (KeyError, TypeError, ValueError):
-            continue
-        if 50.6 <= lat <= 51.6 and 2.4 <= lon <= 6.0:
-            return [round(lat, 6), round(lon, 6), _texte(r.get("Municipality"), 60)]
+        q = f"{essai}, {cp} {ville}".strip()
+        res = json.loads(fetch(GEOCODEUR + quote(q), timeout=15, max_octets=200_000)).get("LocationResult") or []
+        for r in res[:3]:
+            voie = normal(r.get("Thoroughfarename"))
+            if not voie or not re.search(r"(^| )%s($| )" % re.escape(voie), voulu):
+                continue
+            if cp and r.get("Zipcode") and str(r["Zipcode"]) != cp:
+                continue
+            loc = r.get("Location") or {}
+            try:
+                lat, lon = float(loc["Lat_WGS84"]), float(loc["Lon_WGS84"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if 50.6 <= lat <= 51.6 and 2.4 <= lon <= 6.0:
+                return [round(lat, 6), round(lon, 6), _texte(r.get("Municipality"), 60)]
     return None
 
 
@@ -425,7 +437,7 @@ def lire_source(s, memo, geo, verrou, fetch, aujourd_hui, fini, dormir=time.slee
                     f = vu.get("f") if vu else None
                     if vu is None:
                         continue                         # page en panne : réessayée au passage suivant
-                garder = f and not f["annule"] and categorie(f) and prochaine_date(f, aujourd_hui)
+                garder = f and not f["annule"] and categorie(f) and a_venir(f, aujourd_hui)
                 vu = fiches[lien] = {"lu": jour, "f": f if garder else None}
         f = vu.get("f")
         if not f or not prochaine_date(f, aujourd_hui):
