@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:23:51",
+ "generated": "2026-12-30T15:30:50",
  "events": [
   {
    "id": "dt-087d76b0-c69f-32ab-9a63-85dbcd9a301f",
@@ -1156,8 +1156,8 @@
    "lon": 4.36399,
    "start": "2027-01-30T10:00:00",
    "end": "2027-01-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Maison_syndicat_mineurs_Montceau_Mines_1.jpg/1280px-Maison_syndicat_mineurs_Montceau_Mines_1.jpg",
+   "image_credit": "Photo : Salle du syndicat des mineurs · Chabe01 / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Cet hiver, il y a un spectacle à ne surtout pas manquer ! La Compagnie Guignol Rhône-Alpes pose ses valises près de chez vous pour vous faire vivre une aventure exceptionnelle avec son grand spectacle familial : \"Guignol et Rio, le majestueux perroquet\". Préparez-vous à embarquer pour un incroyable voyage au cœur du Brésil ! Au programme : des éclats de rire, des rebondissements, des surprises, de la samba, des couleurs et une bonne dose de folie carnavalesque ! Mais attention, les enfants ne",
@@ -1166,7 +1166,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-877f9601-2a7c-3053-b424-4ebfee047fce",
@@ -2073,29 +2074,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "dt-1cb2c2ad-5b77-3c0c-aeb0-ea23710994ff",
-   "title": "Dans le couloir",
-   "category": "theatre",
-   "venue": "L'Embarcadère",
-   "city": "Montceau-les-Mines",
-   "lat": 46.6766615,
-   "lon": 4.36128003,
-   "start": "2027-02-27T20:30:00",
-   "end": "2027-02-27T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/dans-le-couloir-tournee-5914637",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/dans-le-couloir-tournee-5914637",
-   "summary": "C’est un vieux couple, ils s’aiment toujours et chaque détail devient prétexte à chamaillerie. Mais derrière une porte close, leur fils se tait. Dans le Couloir est une comédie aux dialogues mordants, qui nous fait rire, nous bouleverse, nous interpelle. Un huis clos drôle et profondément humain, où les petites scènes du quotidien deviennent, sous la plume de Grumberg, irrésistibles de vérité et d’humour",
-   "price_from": 30.0,
-   "free": null,
-   "hours": "Heure non précisée (voir l'office de tourisme)",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "time_known": true
-  },
-  {
    "id": "dt-d7ec73ff-6fe5-3ae0-8b67-7b1595933ed4",
    "title": "Stage savonnerie",
    "category": "workshop",
@@ -2138,6 +2116,29 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "dt-1cb2c2ad-5b77-3c0c-aeb0-ea23710994ff",
+   "title": "Dans le couloir",
+   "category": "theatre",
+   "venue": "L'Embarcadère",
+   "city": "Montceau-les-Mines",
+   "lat": 46.6766615,
+   "lon": 4.36128003,
+   "start": "2027-02-27T20:30:00",
+   "end": "2027-02-27T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://openagenda.com/fnac-spectacles/events/dans-le-couloir-tournee-5914637",
+   "page_url": "https://openagenda.com/fnac-spectacles/events/dans-le-couloir-tournee-5914637",
+   "summary": "C’est un vieux couple, ils s’aiment toujours et chaque détail devient prétexte à chamaillerie. Mais derrière une porte close, leur fils se tait. Dans le Couloir est une comédie aux dialogues mordants, qui nous fait rire, nous bouleverse, nous interpelle. Un huis clos drôle et profondément humain, où les petites scènes du quotidien deviennent, sous la plume de Grumberg, irrésistibles de vérité et d’humour",
+   "price_from": 30.0,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)",
+   "time_known": true
   }
  ]
 }

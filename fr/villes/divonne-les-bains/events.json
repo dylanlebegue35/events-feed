@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:25:22",
+ "generated": "2026-12-30T15:32:19",
  "events": [
   {
    "id": "dt-0c4597cd-d142-34be-b68d-f24c03a7035d",
@@ -33,8 +33,8 @@
    "lon": 6.104323,
    "start": "2026-12-06T10:00:00",
    "end": "2027-01-03T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Vue_sur_la_fa%C3%A7ade_Est_du_ch%C3%A2teau_de_Voltaire_depuis_le_jardin_fran%C3%A7ais.jpg/1280px-Vue_sur_la_fa%C3%A7ade_Est_du_ch%C3%A2teau_de_Voltaire_depuis_le_jardin_fran%C3%A7ais.jpg",
+   "image_credit": "Photo : Château de Voltaire · Chateau de Voltaire / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "En décembre, découvrez le fabuleux Noël des Sirènes au château de Voltaire imaginé par E&C Events et Pom'Violette !",
@@ -43,7 +43,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-9cccdf22-d9e2-3760-92ae-aea51a7291a4",
@@ -276,8 +277,8 @@
    "lon": 6.104323,
    "start": "2026-12-31T14:30:00",
    "end": "2027-01-02T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Vue_sur_la_fa%C3%A7ade_Est_du_ch%C3%A2teau_de_Voltaire_depuis_le_jardin_fran%C3%A7ais.jpg/1280px-Vue_sur_la_fa%C3%A7ade_Est_du_ch%C3%A2teau_de_Voltaire_depuis_le_jardin_fran%C3%A7ais.jpg",
+   "image_credit": "Photo : Château de Voltaire · Chateau de Voltaire / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Profitez des derniers jours de l'exposition pour parcourir avec notre médiatrice l’exposition Candide et redécouvrez avec elle l’histoire de cet ouvrage emblématique de Voltaire qui prit forme dans ses demeures des Délices et de Ferney",
@@ -286,7 +287,8 @@
    "hours": "2 dates : jeu. 31 déc. et sam. 2 janv.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-ebf1a6cb-6a29-3b27-93af-ff5adaece49c",
@@ -408,8 +410,8 @@
    "lon": 6.06877,
    "start": "2027-01-01T10:00:00",
    "end": "2027-01-03T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/2020-01-12_Les_Tuffes_Nordic_Centre_%282020_Winter_Youth_Olympics%29_by_Sandro_Halank%E2%80%93008.jpg/1280px-2020-01-12_Les_Tuffes_Nordic_Centre_%282020_Winter_Youth_Olympics%29_by_Sandro_Halank%E2%80%93008.jpg",
+   "image_credit": "Photo : Stade des Tuffes · Sandro Halank, Wikimedia Commons / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Pour la première fois de son histoire, le Tour de Ski fait étape en France ! La station des Rousses accueillera les trois premières étapes de cette compétition majeure de la Coupe du Monde de ski de fond. Au cœur des Montagnes du Jura, les meilleurs fondeurs et fondeuses du monde se retrouveront pour trois jours de compétition, dans une ambiance sportive et festive. L’événement est organisé par l’association Jura Ski Events, au stade nordique des Tuffes du CNSNMM. Programme des compétitions",
@@ -418,7 +420,36 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-patinoire-du-village-gourmand-a-divonne-place-perdtemps-divonne-les-bains-2027-01-02",
+   "title": "Patinoire du Village Gourmand à Divonne",
+   "category": "family",
+   "venue": "Place Perdtemps",
+   "city": "Divonne-les-Bains",
+   "lat": 46.356963,
+   "lon": 6.144638,
+   "start": "2027-01-02T10:00:00",
+   "end": "2027-01-02T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.paysdegex-montsjura.com/agenda/la-patinoire-du-village-gourmand/",
+   "page_url": "https://www.paysdegex-montsjura.com/agenda/la-patinoire-du-village-gourmand/",
+   "summary": "Patinoire de glace et chalets gourmands au centre de Divonne",
+   "price_from": 6.0,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "place Perdtemps, 01220 Divonne-les-Bains",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-7c4e1053-4815-3222-87be-792607a6ee9b",
@@ -636,28 +667,6 @@
    "price_from": 5.0,
    "free": null,
    "hours": "Heure non précisée (voir l'office de tourisme)",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-50f52e6e-c25e-37cd-9537-6fa16ea94918",
-   "title": "Comment attraper une étoile ?",
-   "category": "theatre",
-   "venue": "Théâtre-cinéma Le Bordeau",
-   "city": "Saint-Genis-Pouilly",
-   "lat": 46.244166,
-   "lon": 6.021401,
-   "start": "2027-01-09T10:00:00",
-   "end": "2027-01-09T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://mediatheque.saint-genis-pouilly.fr/",
-   "page_url": null,
-   "summary": "la médiathèque vous offre un moment magique et poétique au théâtre cinéma Le Bordeau !",
-   "price_from": null,
-   "free": null,
-   "hours": null,
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
@@ -1024,8 +1033,8 @@
    "lon": 6.06884,
    "start": "2027-01-20T10:00:00",
    "end": "2027-01-20T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/2020-01-12_Les_Tuffes_Nordic_Centre_%282020_Winter_Youth_Olympics%29_by_Sandro_Halank%E2%80%93008.jpg/1280px-2020-01-12_Les_Tuffes_Nordic_Centre_%282020_Winter_Youth_Olympics%29_by_Sandro_Halank%E2%80%93008.jpg",
+   "image_credit": "Photo : Stade Nordique des Tuffes · Sandro Halank, Wikimedia Commons / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://www.latransju.com/evenements/la-transju-jeunes/",
    "page_url": null,
    "summary": "La Transju'jeunes c'est un rassemblement exceptionnel de pas moins de 3000 fondeurs et fondeuses en herbe (de 7 à 19 ans). Ces graines de champions se réuniront entre camarade d'école, de club, amis ou en famille, à la Station des Rousses, pour participer à une nouvelle édition de la plus belle fête du ski de fond et de la jeunesse en France !",
@@ -1034,7 +1043,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-43300f16-41b9-31dc-8096-e0d15343aee8",
@@ -1465,8 +1475,8 @@
    "lon": 6.10714,
    "start": "2027-02-07T16:30:00",
    "end": "2027-02-07T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Temple_Protestant_Ferney_Voltaire_1.jpg/1280px-Temple_Protestant_Ferney_Voltaire_1.jpg",
+   "image_credit": "Photo : Temple de Ferney-Voltaire · Chabe01 / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Concert organisé par l'association des Amis de l'orgue du temple de Ferney-Voltaire",
@@ -1475,7 +1485,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-5cf09441-32b8-3967-b515-2f53481874c6",
@@ -2038,8 +2049,8 @@
    "lon": 6.099136,
    "start": "2027-02-20T19:30:00",
    "end": "2027-03-15T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Vue_sur_la_fa%C3%A7ade_Est_du_ch%C3%A2teau_de_Voltaire_depuis_le_jardin_fran%C3%A7ais.jpg/1280px-Vue_sur_la_fa%C3%A7ade_Est_du_ch%C3%A2teau_de_Voltaire_depuis_le_jardin_fran%C3%A7ais.jpg",
+   "image_credit": "Photo : Château de Voltaire · Chateau de Voltaire / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Le festival Antigel fait une nouvelle halte dans la ville de Ferney-Voltaire ! Découvrez le concert de Spafford Campbell, un duo qui fait dialoguer violon et guitare ! Dans le cadre de la saison culturelle au pays de Voltaire",
@@ -2048,7 +2059,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-97da7115-7019-3fc6-9187-45ab516b97ed",

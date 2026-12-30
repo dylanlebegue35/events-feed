@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:21:34",
+ "generated": "2026-12-30T15:28:37",
  "events": [
   {
    "id": "dt-7d410a22-c990-3cf9-9f11-f509a3cd708a",
@@ -385,8 +385,8 @@
    "lon": 3.8237482,
    "start": "2026-12-30T10:00:00",
    "end": "2027-02-27T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Pierres_Vives_by_Zaha_Hadid.jpg/1280px-Pierres_Vives_by_Zaha_Hadid.jpg",
+   "image_credit": "Photo : Archives départementales · Choinowski / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Présentation de documents d'archives publiques",
@@ -395,7 +395,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-1f7fb961-bd84-37bf-b146-9e1583a6d599",
@@ -583,8 +584,8 @@
    "lon": 3.88132635,
    "start": "2026-12-30T10:00:00",
    "end": "2027-03-14T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.montpellier-tourisme.fr/app/uploads/montpelliertourisme/2023/06/thumbs/A.Allies_HeraultTourisme_2023_KT7A9190-min-1200x1600.webp",
+   "image_credit": "Photo : Office de Tourisme de Montpellier · site officiel",
    "url": "https://book.montpellier-tourisme.fr/fr/voir-faire/2886665/centre-historique-lessentielle/afficher-les-details?sorting=st%3Drnd%3Bso%3Da&search=s%3D20261001%3Be%3D20270331&filter=c%3D32319%2C51385%2C3",
    "page_url": null,
    "summary": "Revivez l'essor prodigieux et le destin exceptionnel que Montpellier s'est forgé au cours des siècles : optez pour une découverte du centre historique de Montpellier avec notre visite de 2h",
@@ -593,7 +594,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-83fdb194-e2ff-30fb-bfc0-3380b4ede179",
@@ -838,50 +840,6 @@
    "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
   },
   {
-   "id": "oa-51480428",
-   "title": "Lucien Hervé. Dialogue avec le Soleil",
-   "category": "expo",
-   "venue": "Pavillon Populaire",
-   "city": "Montpellier",
-   "lat": 43.610247,
-   "lon": 3.881948,
-   "start": "2026-12-30T10:00:00",
-   "end": "2027-04-11T18:00:00",
-   "image": "https://img.openagenda.com/main/60910306503c421f92e68a5307111483.base.image.jpg",
-   "image_credit": "Lucien HERVÉ. La Haute Cour de Justice, Chandigahr, Inde, 1955. © Judith HERVÉ ELKAN, Paris…",
-   "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lucien-herve-ombre-et-lumiere",
-   "page_url": "https://openagenda.com/bicentenaire-photographie-fr/events/lucien-herve-ombre-et-lumiere",
-   "summary": "En hiver 2026-2027, le Pavillon Populaire, Espace d’Art photographique de la Ville de Montpellier consacrera une rétrospective inédite à Lucien HERVÉ, grand maître de la photographie française du XXe",
-   "price_from": null,
-   "free": true,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
-  },
-  {
-   "id": "oa-10803177",
-   "title": "Robin des Bois",
-   "category": "family",
-   "venue": "Théâtre de l'Étoile",
-   "city": "Castelnau-le-Lez",
-   "lat": 43.63778,
-   "lon": 3.926486,
-   "start": "2026-12-30T11:00:00",
-   "end": "2027-02-17T12:15:00",
-   "image": "https://img.openagenda.com/main/95b3f1c40d204da2957ec93081995dfb.base.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/theatre-de-letoile/events/robin-des-bois-2169919",
-   "page_url": "https://openagenda.com/theatre-de-letoile/events/robin-des-bois-2169919",
-   "summary": "On raconte bien des histoires et des légendes à dormir debout à propos de Robin des bois... On raconte bien des histoires et des légendes à dormir debout à propos de Robin des bois",
-   "price_from": 15.0,
-   "free": null,
-   "hours": "6 dates : mer. 30 déc., dim. 3 janv., sam. 6, mer. 10, sam. 13 et mer. 17 févr.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Théâtre de l’Étoile)"
-  },
-  {
    "id": "oa-41808465",
    "title": "L'Atelier Nebout // Lieux et Liens",
    "category": "workshop",
@@ -925,6 +883,28 @@
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)",
    "time_known": true
+  },
+  {
+   "id": "oa-51480428",
+   "title": "Lucien Hervé. Dialogue avec le Soleil",
+   "category": "expo",
+   "venue": "Pavillon Populaire",
+   "city": "Montpellier",
+   "lat": 43.610247,
+   "lon": 3.881948,
+   "start": "2026-12-30T14:00:00",
+   "end": "2027-04-11T18:00:00",
+   "image": "https://img.openagenda.com/main/60910306503c421f92e68a5307111483.base.image.jpg",
+   "image_credit": "Lucien HERVÉ. La Haute Cour de Justice, Chandigahr, Inde, 1955. © Judith HERVÉ ELKAN, Paris…",
+   "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lucien-herve-ombre-et-lumiere",
+   "page_url": "https://openagenda.com/bicentenaire-photographie-fr/events/lucien-herve-ombre-et-lumiere",
+   "summary": "En hiver 2026-2027, le Pavillon Populaire, Espace d’Art photographique de la Ville de Montpellier consacrera une rétrospective inédite à Lucien HERVÉ, grand maître de la photographie française du XXe",
+   "price_from": null,
+   "free": true,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
   },
   {
    "id": "oa-133793",
@@ -1004,8 +984,8 @@
    "lon": 3.874052,
    "start": "2026-12-30T18:00:00",
    "end": "2026-12-30T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://carrerondelet.fr/wp-content/uploads/2023/08/salle-carre-rondelet-profil-salle-plateau-nu7.jpg",
+   "image_credit": "Photo : Carré Rondelet · site officiel",
    "url": "https://openagenda.com/fnac-spectacles/events/gainsbourg-et-moi-2358441",
    "page_url": "https://openagenda.com/fnac-spectacles/events/gainsbourg-et-moi-2358441",
    "summary": "Présenté par L'Association CabomundoUn air de Javanaise, des \"initials\" rêvés, une nouvelle Mélodie Nelson...Farah Erfani chante sa découverte de Gainsbourg, revisite des classiques et perles rares",
@@ -1014,29 +994,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-27620102",
-   "title": "K-Pop Forever ! - Tournée",
-   "category": "concert",
-   "venue": "Le Zénith Sud",
-   "city": "MONTPELLIER",
-   "lat": 43.615385,
-   "lon": 3.929491,
-   "start": "2026-12-30T19:30:00",
-   "end": "2026-12-30T21:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/k-pop-forever-tournee-6679739",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/k-pop-forever-tournee-6679739",
-   "summary": "en accord avec Taylor Entertainment et Act One Présents",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7F-j0",
@@ -1458,29 +1417,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "dt-3828ed9f-e751-3f9c-af80-71344299aa49",
-   "title": "Concert Gospel à Montpellier - The Sounds of Soul & Gospel Tour - Div'addy Quartet",
-   "category": "concert",
-   "venue": "Montpellier",
-   "city": "Montpellier",
-   "lat": 43.612034,
-   "lon": 3.87932399,
-   "start": "2026-12-31T18:00:00",
-   "end": "2026-12-31T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://book.montpellier-tourisme.fr/fr/voir-faire/2920444/concerts-fin-dann%C3%A9e-%C3%A0-la-basilique-notre-dame-des-tables/afficher-les-details?filter=c%3D63404%2C33858%2C32320%3Bd%3D20220408%7C999",
-   "page_url": null,
-   "summary": "Laissez-vous emporter par la puissance et l'énergie communicative du \"Div'Addy Quartet\" lors d'un voyage vibrant au cœur des plus grands chants traditionnels ! Il est des voix qui impressionnent. D’autres qui émeuvent. Et puis il y a celles qui rassemblent",
-   "price_from": 11.0,
-   "free": null,
-   "hours": "Heure non précisée (voir l'office de tourisme)",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "time_known": true
-  },
-  {
    "id": "oa-20979755",
    "title": "Bienvenue en Camargue",
    "category": "theatre",
@@ -1556,8 +1492,8 @@
    "lon": 3.874052,
    "start": "2026-12-31T18:00:00",
    "end": "2026-12-31T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://carrerondelet.fr/wp-content/uploads/2023/08/salle-carre-rondelet-profil-salle-plateau-nu7.jpg",
+   "image_credit": "Photo : Carré Rondelet · site officiel",
    "url": "https://openagenda.com/fnac-spectacles/events/gainsbourg-et-moi-3582423",
    "page_url": "https://openagenda.com/fnac-spectacles/events/gainsbourg-et-moi-3582423",
    "summary": "Présenté par L'Association CabomundoUn air de Javanaise, des \"initials\" rêvés, une nouvelle Mélodie Nelson...Farah Erfani chante sa découverte de Gainsbourg, revisite des classiques et perles rares",
@@ -1566,7 +1502,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-87362785",
@@ -1685,6 +1622,29 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "dt-3828ed9f-e751-3f9c-af80-71344299aa49",
+   "title": "Concert Gospel à Montpellier - The Sounds of Soul & Gospel Tour - Div'addy Quartet",
+   "category": "concert",
+   "venue": "Montpellier",
+   "city": "Montpellier",
+   "lat": 43.612034,
+   "lon": 3.87932399,
+   "start": "2026-12-31T20:30:00",
+   "end": "2026-12-31T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://book.montpellier-tourisme.fr/fr/voir-faire/2920444/concerts-fin-dann%C3%A9e-%C3%A0-la-basilique-notre-dame-des-tables/afficher-les-details?filter=c%3D63404%2C33858%2C32320%3Bd%3D20220408%7C999",
+   "page_url": null,
+   "summary": "Laissez-vous emporter par la puissance et l'énergie communicative du \"Div'Addy Quartet\" lors d'un voyage vibrant au cœur des plus grands chants traditionnels ! Il est des voix qui impressionnent. D’autres qui émeuvent. Et puis il y a celles qui rassemblent",
+   "price_from": 11.0,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)",
+   "time_known": true
   },
   {
    "id": "oa-73057227",
@@ -1946,8 +1906,8 @@
    "lon": 3.88132635,
    "start": "2027-01-02T10:00:00",
    "end": "2027-02-27T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.montpellier-tourisme.fr/app/uploads/montpelliertourisme/2023/06/thumbs/A.Allies_HeraultTourisme_2023_KT7A9190-min-1200x1600.webp",
+   "image_credit": "Photo : Office de Tourisme de Montpellier · site officiel",
    "url": "https://book.montpellier-francia.es/es/actividad/2892246/visita-guiada-en-espa%C3%B1ol-centro-hist%C3%B3rico/showdetails?sorting=st%3Drnd%3Bso%3Da&filter=c%3D51450",
    "page_url": null,
    "summary": "Visite en espagnol du centre historique",
@@ -1956,7 +1916,8 @@
    "hours": "3 dates : sam. 2, mer. 6 janv. et sam. 27 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-7c6cfd44-5a1d-3ba1-bccb-b44e69290493",
@@ -2201,6 +2162,28 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "oa-10803177",
+   "title": "Robin des Bois",
+   "category": "family",
+   "venue": "Théâtre de l'Étoile",
+   "city": "Castelnau-le-Lez",
+   "lat": 43.63778,
+   "lon": 3.926486,
+   "start": "2027-01-03T11:00:00",
+   "end": "2027-02-17T12:15:00",
+   "image": "https://img.openagenda.com/main/95b3f1c40d204da2957ec93081995dfb.base.image.jpg",
+   "image_credit": null,
+   "url": "https://openagenda.com/theatre-de-letoile/events/robin-des-bois-2169919",
+   "page_url": "https://openagenda.com/theatre-de-letoile/events/robin-des-bois-2169919",
+   "summary": "On raconte bien des histoires et des légendes à dormir debout à propos de Robin des bois... On raconte bien des histoires et des légendes à dormir debout à propos de Robin des bois",
+   "price_from": 15.0,
+   "free": null,
+   "hours": "5 dates : dim. 3 janv., sam. 6, mer. 10, sam. 13 et mer. 17 févr.",
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Théâtre de l’Étoile)"
+  },
+  {
    "id": "oa-4373163",
    "title": "Ados sur TikTok, Parents qui déblok",
    "category": "culture",
@@ -2320,8 +2303,8 @@
    "lon": 3.858736,
    "start": "2027-01-05T18:00:00",
    "end": "2027-01-05T21:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.tropisme.coop/images/la_halle_tropisme_tiers_lieu_montpellier.jpg",
+   "image_credit": "Photo : Halle Tropisme · site officiel",
    "url": "https://www.tropisme.coop/agenda/les-mardis-jeux",
    "page_url": "https://www.tropisme.coop/agenda/les-mardis-jeux",
    "summary": "Soirée jeux à la Halle : jeux de société, tournois et découvertes, seul ou entre amis",
@@ -2337,7 +2320,8 @@
     "entre potes",
     "gratuit"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-a588e05a-30d0-3657-b1e3-8a1841ef3730",
@@ -2598,8 +2582,8 @@
    "lon": 3.881248,
    "start": "2027-01-07T20:00:00",
    "end": "2027-01-07T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Corum_%289404140332%29.jpg/1280px-Corum_%289404140332%29.jpg",
+   "image_credit": "Photo : LE CORUM-OPERA BERLIOZ · Peter from Salisbury, UK / Wikimedia Commons, CC BY 2.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/the-musical-story-of-elvis-billet/idmanif/653835/idseance/4303700",
    "page_url": null,
    "summary": "THE MUSICAL STORY OF ELVIS à Montpellier, LE CORUM-OPERA BERLIOZ",
@@ -2608,7 +2592,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-28912200",
@@ -2738,8 +2723,8 @@
    "lon": 3.881248,
    "start": "2027-01-08T19:30:00",
    "end": "2027-01-08T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
+   "image_credit": "Photo : Le Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/acid-arab-live-8389915",
    "page_url": "https://openagenda.com/fnac-spectacles/events/acid-arab-live-8389915",
    "summary": "Acid Arab construit depuis plus de dix ans l’une des signatures les plus singulières de la scène électronique française",
@@ -2748,7 +2733,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-33590868",
@@ -3413,8 +3399,8 @@
    "lon": 3.858736,
    "start": "2027-01-12T18:00:00",
    "end": "2027-01-12T21:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.tropisme.coop/images/la_halle_tropisme_tiers_lieu_montpellier.jpg",
+   "image_credit": "Photo : Halle Tropisme · site officiel",
    "url": "https://www.tropisme.coop/agenda/les-mardis-jeux",
    "page_url": "https://www.tropisme.coop/agenda/les-mardis-jeux",
    "summary": "Soirée jeux à la Halle : jeux de société, tournois et découvertes, seul ou entre amis",
@@ -3430,7 +3416,8 @@
     "entre potes",
     "gratuit"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-9ee233ba-4588-3a96-98ef-e8d752b4a1a7",
@@ -3454,28 +3441,6 @@
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)",
    "time_known": true
-  },
-  {
-   "id": "oa-62073347",
-   "title": "Il Était Une Fois... Ennio Morricone & Nino Rota",
-   "category": "cinema",
-   "venue": "Le Zénith Sud",
-   "city": "MONTPELLIER",
-   "lat": 43.615385,
-   "lon": 3.929491,
-   "start": "2027-01-12T20:00:00",
-   "end": "2027-01-12T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/il-etait-une-fois-ennio-morricone-and-nino-rota-9245305",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/il-etait-une-fois-ennio-morricone-and-nino-rota-9245305",
-   "summary": "Ce spectacle n'est pas un ciné-concert. Les images des films ne seront pas diffusées",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "tm-ZkyMmBwZ1A7Fk-p",
@@ -3553,8 +3518,8 @@
    "lon": 3.8237482,
    "start": "2027-01-13T10:00:00",
    "end": "2027-01-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Pierres_Vives_by_Zaha_Hadid.jpg/1280px-Pierres_Vives_by_Zaha_Hadid.jpg",
+   "image_credit": "Photo : Archives départementales · Choinowski / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "À l’occasion du bicentenaire de la photographie, les Archives départementales de l'Hérault vous invitent à découvrir la richesse de leurs fonds photographiques à travers une visite guidée accessible à tous",
@@ -3563,7 +3528,8 @@
    "hours": "2 dates : mer. 13 et sam. 30 janv.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "rdv-comedy-club-du-mercredi-au-redline-montpellier-redline-montpellier-2027-01-06-2027-01-13",
@@ -3766,8 +3732,8 @@
    "lon": 3.929491,
    "start": "2027-01-14T20:00:00",
    "end": "2027-01-14T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Montpellier_Grammont-Zenith.JPG/1280px-Montpellier_Grammont-Zenith.JPG",
+   "image_credit": "Photo : Le Zénith Sud · 34 super héros / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/clement-viktorovitch-lart-de-ne-pas-dire-tournee-2027-5308312",
    "page_url": "https://openagenda.com/fnac-spectacles/events/clement-viktorovitch-lart-de-ne-pas-dire-tournee-2027-5308312",
    "summary": "et Academie Rhetorique",
@@ -3776,7 +3742,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7Gb-O",
@@ -4038,8 +4005,8 @@
    "lon": 3.881519,
    "start": "2027-01-15T19:30:00",
    "end": "2027-01-15T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
+   "image_credit": "Photo : Le Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/seeticket/events/zaoui-nava",
    "page_url": "https://openagenda.com/seeticket/events/zaoui-nava",
    "summary": "Raphaël Faget-Zaoui est auteur, compositeur, interprète et musicien. Après le succès phénoménal de Thérapie Taxi (+400.000 albums vendus, 800M de streams, + de 350.000 spectateurs), Raphael se lance",
@@ -4048,7 +4015,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "oa-97650180",
@@ -4060,8 +4028,8 @@
    "lon": 3.881248,
    "start": "2027-01-15T19:30:00",
    "end": "2027-01-15T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
+   "image_credit": "Photo : Le Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/zaoui-1072380",
    "page_url": "https://openagenda.com/fnac-spectacles/events/zaoui-1072380",
    "summary": "Raphaël Faget-Zaoui est auteur, compositeur, interprète et musicien",
@@ -4070,7 +4038,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "fb-1806294690443536",
@@ -4126,8 +4095,8 @@
    "lon": 3.952154,
    "start": "2027-01-15T20:00:00",
    "end": "2027-01-15T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Arena_montpellier.jpg",
+   "image_credit": "Photo : SUD DE FRANCE ARENA · Jonath841 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/claudio-capeo-tournee-5490051",
    "page_url": "https://openagenda.com/fnac-spectacles/events/claudio-capeo-tournee-5490051",
    "summary": "Artiste multi-récompensé et recordman des ventes de disques avec plus d’un million et demi d’albums vendus, Claudio Capéo est l’un des artistes les plus plébiscités de la scène française des années",
@@ -4136,7 +4105,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-rZ7SnyZ1AdPdob",
@@ -4523,7 +4493,7 @@
    "lon": 3.8812,
    "start": "2027-01-16T10:00:00",
    "end": "2027-01-16T10:00:00",
-   "image": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
    "page_url": "https://rockstore.fr/myd-tatyana-jane-16-janvier-2027/",
    "url": "https://rockstore.fr/myd-tatyana-jane-16-janvier-2027/",
    "summary": "Soirée Club Sandwich avec MYD et Tatyana Jane au Rockstore, Montpellier",
@@ -4537,8 +4507,9 @@
    ],
    "source": "Rockstore (Montpellier)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-94503538",
@@ -4661,8 +4632,8 @@
    "lon": 3.881365,
    "start": "2027-01-16T23:59:00",
    "end": "2027-01-17T05:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
+   "image_credit": "Photo : Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://rockstore.fr/jetlag-gang-16-janvier-2027/",
    "page_url": "https://rockstore.fr/jetlag-gang-16-janvier-2027/",
    "summary": "Nuit reggaeton et néo-flamenco pour les majeurs",
@@ -4678,7 +4649,8 @@
     "soirée",
     "DJ"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-22bef798-ffd6-387e-95ae-06ee7cc31d55",
@@ -4910,8 +4882,8 @@
    "lon": 3.858736,
    "start": "2027-01-19T18:00:00",
    "end": "2027-01-19T21:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.tropisme.coop/images/la_halle_tropisme_tiers_lieu_montpellier.jpg",
+   "image_credit": "Photo : Halle Tropisme · site officiel",
    "url": "https://www.tropisme.coop/agenda/les-mardis-jeux",
    "page_url": "https://www.tropisme.coop/agenda/les-mardis-jeux",
    "summary": "Soirée jeux à la Halle : jeux de société, tournois et découvertes, seul ou entre amis",
@@ -4927,7 +4899,8 @@
     "entre potes",
     "gratuit"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-50e81020-d3ae-3510-8108-bfabce69eff0",
@@ -5159,8 +5132,8 @@
    "lon": 3.8237482,
    "start": "2027-01-21T10:00:00",
    "end": "2027-01-21T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Pierres_Vives_by_Zaha_Hadid.jpg/1280px-Pierres_Vives_by_Zaha_Hadid.jpg",
+   "image_credit": "Photo : Archives départementales · Choinowski / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Dans le cadre des \"Jeudis de l’histoire\", cycle de rencontres autour d'auteurs, de spécialistes, proposé par les Archives départementales de l'Hérault",
@@ -5169,7 +5142,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-86945776",
@@ -5387,7 +5361,7 @@
    "lon": 3.8812,
    "start": "2027-01-22T10:00:00",
    "end": "2027-01-22T10:00:00",
-   "image": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
    "page_url": "https://rockstore.fr/eiga-22-janvier-2027/",
    "url": "https://rockstore.fr/eiga-22-janvier-2027/",
    "summary": "Concert gratuit annoncé au Rockstore, Montpellier",
@@ -5401,8 +5375,9 @@
    ],
    "source": "Rockstore (Montpellier)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-21908651",
@@ -5436,8 +5411,8 @@
    "lon": 3.858736,
    "start": "2027-01-22T20:00:00",
    "end": "2027-01-22T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.tropisme.coop/images/la_halle_tropisme_tiers_lieu_montpellier.jpg",
+   "image_credit": "Photo : Halle Tropisme · site officiel",
    "url": "https://www.tropisme.coop/agenda/karaoke-27",
    "page_url": "https://www.tropisme.coop/agenda/karaoke-27",
    "summary": "Karaoké dans le café de la Halle, même si on chante faux",
@@ -5454,7 +5429,8 @@
     "entre potes",
     "gratuit"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7odO6",
@@ -5818,8 +5794,8 @@
    "lon": 3.858736,
    "start": "2027-01-23T19:00:00",
    "end": "2027-01-23T23:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.tropisme.coop/images/la_halle_tropisme_tiers_lieu_montpellier.jpg",
+   "image_credit": "Photo : Halle Tropisme · site officiel",
    "url": "https://www.tropisme.coop/agenda/bash-tropisme-10-mid-lc-alcid",
    "page_url": "https://www.tropisme.coop/agenda/bash-tropisme-10-mid-lc-alcid",
    "summary": "Soirée bass music avec plusieurs DJ, à la Halle Tropisme",
@@ -5835,7 +5811,8 @@
     "soirée",
     "électro"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "oa-82325658",
@@ -5847,8 +5824,8 @@
    "lon": 3.881248,
    "start": "2027-01-23T19:30:00",
    "end": "2027-01-23T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
+   "image_credit": "Photo : Le Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/resolve-tournee-6958303",
    "page_url": "https://openagenda.com/fnac-spectacles/events/resolve-tournee-6958303",
    "summary": "Depuis la sortie de \"Human\", le groupe n’a cessé de repousser ses limites, enchaînant les tournées internationales et les performances marquantes aux côtés de Landmvrks, While She Sleeps ou Rise Of",
@@ -5857,7 +5834,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7GO0E",
@@ -5869,8 +5847,8 @@
    "lon": 3.881519,
    "start": "2027-01-23T19:30:00",
    "end": "2027-01-23T19:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
+   "image_credit": "Photo : Le Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/resolve-silent-planet-spleen-billet/idmanif/657222/idseance/4320927",
    "page_url": null,
    "summary": "RESOLVE SILENT PLANET SPLEEN à Montpellier, LE ROCKSTORE",
@@ -5879,7 +5857,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7oA4b",
@@ -5935,8 +5914,8 @@
    "lon": 3.881365,
    "start": "2027-01-23T23:59:00",
    "end": "2027-01-24T05:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
+   "image_credit": "Photo : Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://rockstore.fr/dynamo-23-janvier-2027/",
    "page_url": "https://rockstore.fr/dynamo-23-janvier-2027/",
    "summary": "Dancehall, shatta, afro et amapiano avec DJ et MC, pour les majeurs",
@@ -5952,7 +5931,8 @@
     "soirée",
     "DJ"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "dt-0ff36b25-9281-31fb-95f9-67f67b9c2151",
@@ -6140,8 +6120,8 @@
    "lon": 3.946725,
    "start": "2027-01-25T10:00:00",
    "end": "2027-01-27T17:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Parc_de_exposition_de_Montpellier_-_entr%C3%A9e_sud.jpg/1280px-Parc_de_exposition_de_Montpellier_-_entr%C3%A9e_sud.jpg",
+   "image_credit": "Photo : Parc des expositions, Montpellier (34) · Marianne Casamance / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://openagenda.com/toutes-les-chambres-agriculture-agregees/events/27-au-29-janvier-salon-professionnel-dedie-aux-vins-et-boissons-alcoolisees-bio",
    "page_url": "https://openagenda.com/toutes-les-chambres-agriculture-agregees/events/27-au-29-janvier-salon-professionnel-dedie-aux-vins-et-boissons-alcoolisees-bio",
    "summary": "La 34ème édition du salon Millésime BIO aura lieu du 25 au 27 janvier 2027 au Parc des Expositions de Montpellier",
@@ -6150,7 +6130,8 @@
    "hours": "3 dates : lun. 25, mar. 26 et mer. 27 janv.",
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Chambre d'agriculture du Gard)"
+   "source": "OpenAgenda (Chambre d'agriculture du Gard)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A78V17",
@@ -6338,8 +6319,8 @@
    "lon": 3.881519,
    "start": "2027-01-28T19:30:00",
    "end": "2027-01-28T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
+   "image_credit": "Photo : Le Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/seeticket/events/zed-yun-pavarotti-9396493",
    "page_url": "https://openagenda.com/seeticket/events/zed-yun-pavarotti-9396493",
    "summary": "Après la sortie de son nouveau single « Si Dieu fume », Zed Yun Pavarotti annonce son grand retour sur scène avec une tournée surprise pensée pour ses fans les plus fidèles. Avant les grandes",
@@ -6348,7 +6329,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "rdv-grand-ensemble-koa-victoire-2-saint-jean-de-vedas-2027-01-28",
@@ -6595,8 +6577,8 @@
    "lon": 3.881248,
    "start": "2027-01-29T20:00:00",
    "end": "2027-01-29T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Corum_%289404140332%29.jpg/1280px-Corum_%289404140332%29.jpg",
+   "image_credit": "Photo : LE CORUM-OPERA BERLIOZ · Peter from Salisbury, UK / Wikimedia Commons, CC BY 2.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/naim-chapitre-3-billet/idmanif/615180/idseance/4049120",
    "page_url": null,
    "summary": "NAÏM à Montpellier, LE CORUM-OPERA BERLIOZ",
@@ -6605,7 +6587,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "dt-3e26066d-b9e9-3099-95e4-333e143ff88b",
@@ -6673,28 +6656,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Théâtre de l’Étoile)"
-  },
-  {
-   "id": "oa-78437639",
-   "title": "Nick Mukoko - Chronic, Tournée",
-   "category": "theatre",
-   "venue": "Kawa Théâtre",
-   "city": "MONTPELLIER",
-   "lat": 43.602779,
-   "lon": 3.868171,
-   "start": "2027-01-29T21:00:00",
-   "end": "2027-01-29T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/nick-mukoko-chronic-tournee-370813",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/nick-mukoko-chronic-tournee-370813",
-   "summary": "Nick Mukoko est un humoriste à l’énergie explosive",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "tm-ZkyMmBwZ1A78IAO",
@@ -7036,8 +6997,8 @@
    "lon": 3.8237482,
    "start": "2027-01-30T10:00:00",
    "end": "2027-01-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Pierres_Vives_by_Zaha_Hadid.jpg/1280px-Pierres_Vives_by_Zaha_Hadid.jpg",
+   "image_credit": "Photo : Archives départementales · Choinowski / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Les Archives vous proposent des projections documentaires sur l'histoire de la photographie",
@@ -7046,7 +7007,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "web-rockstore-montpellier-guts-4h-set-club-sandwich-2027-01-30-efcea817",
@@ -7058,7 +7020,7 @@
    "lon": 3.8812,
    "start": "2027-01-30T10:00:00",
    "end": "2027-01-30T10:00:00",
-   "image": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
    "page_url": "https://rockstore.fr/guts-30-janvier-2027/",
    "url": "https://rockstore.fr/guts-30-janvier-2027/",
    "summary": "Soirée Club Sandwich avec Guts en set de 4h au Rockstore, Montpellier",
@@ -7072,8 +7034,9 @@
    ],
    "source": "Rockstore (Montpellier)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-09981795-126e-30e5-a342-6e69524098bc",
@@ -7512,8 +7475,8 @@
    "lon": 3.881519,
    "start": "2027-02-03T19:30:00",
    "end": "2027-02-03T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
+   "image_credit": "Photo : Le Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/seeticket/events/cali-5323860",
    "page_url": "https://openagenda.com/seeticket/events/cali-5323860",
    "summary": "Nouvel album, nouvelle tournée, nouveau spectacle ! Cali a toujours ce besoin vital de proximité, de sincérité, de partage avec le public. Il veut vivre à fond ces moments d'amour, ces vibrations",
@@ -7522,29 +7485,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
-  },
-  {
-   "id": "oa-38989055",
-   "title": "Cali - Tournée",
-   "category": "theatre",
-   "venue": "Le Rockstore",
-   "city": "MONTPELLIER",
-   "lat": 43.606213,
-   "lon": 3.881248,
-   "start": "2027-02-03T19:30:00",
-   "end": "2027-02-03T21:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/cali-tournee-2554060",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/cali-tournee-2554060",
-   "summary": "CaliEn tournéeCali revient sur scène pour un nouvelle tournée et un nouveau spectacle.Cali nous entraîne, depuis ses débuts, dans un univers musical où la sincérité se vit à fleur de peau",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "oa-7553669",
@@ -7556,8 +7498,8 @@
    "lon": 3.929491,
    "start": "2027-02-03T20:00:00",
    "end": "2027-02-03T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Montpellier_Grammont-Zenith.JPG/1280px-Montpellier_Grammont-Zenith.JPG",
+   "image_credit": "Photo : Le Zénith Sud · 34 super héros / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/forever-tribute-to-michael-jackson-tournee-4670265",
    "page_url": "https://openagenda.com/fnac-spectacles/events/forever-tribute-to-michael-jackson-tournee-4670265",
    "summary": "FOREVER THE BEST SHOW ABOUT THE KING OF POP Le 25 juin 2009, le monde a perdu l'artiste POP le plus influent de tous les temps. Un départ inattendu qui a bouleversé la planète",
@@ -7566,7 +7508,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-rZ7SnyZ1A7Ad-I",
@@ -7834,28 +7777,6 @@
    "time_known": true
   },
   {
-   "id": "oa-8507295",
-   "title": "Antoine Donneaux - Imitateur Mais Pas Que ! - Tournée",
-   "category": "theatre",
-   "venue": "Théâtre de la Salle Bleue",
-   "city": "PALAVAS-LES-FLOTS",
-   "lat": 43.530717,
-   "lon": 3.928689,
-   "start": "2027-02-04T20:30:00",
-   "end": "2027-02-04T22:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/antoine-donneaux-imitateur-mais-pas-que-tournee",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/antoine-donneaux-imitateur-mais-pas-que-tournee",
-   "summary": "Genre : Humoriste-ImitateurDurée : 1h20Auteurs : Antoine Donneaux et Mathieu DebatyMise en scène : Mathieu DebatyAntoine Donneaux a un problème",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "oa-94857103",
    "title": "Antoine Donneaux - Palavas - 04/02/27",
    "category": "theatre",
@@ -8041,7 +7962,7 @@
    "lon": 3.8812,
    "start": "2027-02-05T10:00:00",
    "end": "2027-02-05T10:00:00",
-   "image": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
    "page_url": "https://rockstore.fr/feldup-showerheads-twinstar-05-fevrier-2027/",
    "url": "https://rockstore.fr/feldup-showerheads-twinstar-05-fevrier-2027/",
    "summary": "Concert annoncé au Rockstore, Montpellier",
@@ -8053,30 +7974,9 @@
    "tags": [],
    "source": "Rockstore (Montpellier)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
-  },
-  {
-   "id": "oa-39202033",
-   "title": "The World Of Queen - L'Eternelle Légende - Tournée",
-   "category": "culture",
-   "venue": "Le Zénith Sud",
-   "city": "MONTPELLIER",
-   "lat": 43.615385,
-   "lon": 3.929491,
-   "start": "2027-02-05T20:30:00",
-   "end": "2027-02-05T22:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/the-world-of-queen-leternelle-legende-tournee-4875896",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/the-world-of-queen-leternelle-legende-tournee-4875896",
-   "summary": null,
-   "price_from": null,
-   "free": null,
+   "image_credit": "Photo : Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A716F8",
@@ -8220,8 +8120,8 @@
    "lon": 3.881248,
    "start": "2027-02-06T19:30:00",
    "end": "2027-02-06T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
+   "image_credit": "Photo : Le Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/bamby-9589755",
    "page_url": "https://openagenda.com/fnac-spectacles/events/bamby-9589755",
    "summary": "Originaire de la Guyane, Bamby est l’artiste féminine la plus écoutée de ce territoire et est une figure incontournable de la musique Dancehall",
@@ -8230,29 +8130,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-31452570",
-   "title": "Lio - Tournée",
-   "category": "concert",
-   "venue": "SALLE PASTEUR-CORUM",
-   "city": "MONTPELLIER",
-   "lat": 43.610489,
-   "lon": 3.880992,
-   "start": "2027-02-06T20:00:00",
-   "end": "2027-02-06T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/lio-tournee-7711365",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/lio-tournee-7711365",
-   "summary": "Révélée par son single incontournable Banana Split, Lio représente aujourd’hui l’une des plus grandes icônes pop francophone.La sortie de Banana Split en 1979 ouvre la voie à une série de tubes",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-67963949",
@@ -8264,8 +8143,8 @@
    "lon": 3.929491,
    "start": "2027-02-06T20:00:00",
    "end": "2027-02-06T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Montpellier_Grammont-Zenith.JPG/1280px-Montpellier_Grammont-Zenith.JPG",
+   "image_credit": "Photo : Le Zénith Sud · 34 super héros / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/flashdance-the-musical-tournee-2887145",
    "page_url": "https://openagenda.com/fnac-spectacles/events/flashdance-the-musical-tournee-2887145",
    "summary": "En accord avec Sarah Prod (L-V-D-)",
@@ -8274,7 +8153,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7F_7e",
@@ -8319,28 +8199,6 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
-  },
-  {
-   "id": "oa-28658533",
-   "title": "The Ocean",
-   "category": "culture",
-   "venue": "VICTOIRE 2 - DOMAINE DU MAS DE GRILLE",
-   "city": "ST JEAN DE VEDAS",
-   "lat": 43.573556,
-   "lon": 3.853292,
-   "start": "2027-02-06T20:30:00",
-   "end": "2027-02-06T22:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/the-ocean-4261849",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/the-ocean-4261849",
-   "summary": "Présenté par Garmonbozia (L2-V-R-22-7252 / L3-V-R-22-7253).Avec leur précédent album, Holocene, The Ocean a clôturé sa série d’albums inspirés de la paléontologie, qui avait débuté en 2007 avec",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "oa-64838333",
@@ -8536,8 +8394,8 @@
    "lon": 3.929491,
    "start": "2027-02-07T18:00:00",
    "end": "2027-02-07T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Montpellier_Grammont-Zenith.JPG/1280px-Montpellier_Grammont-Zenith.JPG",
+   "image_credit": "Photo : Le Zénith Sud · 34 super héros / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/eric-fraticelli-30-ans-what-happened",
    "page_url": "https://openagenda.com/fnac-spectacles/events/eric-fraticelli-30-ans-what-happened",
    "summary": "Après des années d’absence sur scène, Éric Fraticelli fête ses 30 ans de carrière dans un spectacle mêlant sketchs cultes, références à ses films et à ses vidéos ayant fait le buzz sur les réseaux",
@@ -8546,29 +8404,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-43503757",
-   "title": "Bénabar, Tournée",
-   "category": "culture",
-   "venue": "Le Corum",
-   "city": "MONTPELLIER",
-   "lat": 43.610489,
-   "lon": 3.880992,
-   "start": "2027-02-07T18:00:00",
-   "end": "2027-02-07T20:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/benabar-tournee-3394652",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/benabar-tournee-3394652",
-   "summary": "Bénabar revient !",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7FS4o",
@@ -8888,7 +8725,7 @@
    "lon": 3.8812,
    "start": "2027-02-11T10:00:00",
    "end": "2027-02-11T10:00:00",
-   "image": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
    "page_url": "https://rockstore.fr/nto-11-fevrier-2027/",
    "url": "https://rockstore.fr/nto-11-fevrier-2027/",
    "summary": "Soirée NTO au Rockstore, Montpellier",
@@ -8902,8 +8739,9 @@
    ],
    "source": "Rockstore (Montpellier)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-40913425",
@@ -8926,28 +8764,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Théâtre de l’Étoile)"
-  },
-  {
-   "id": "oa-57294504",
-   "title": "Nawell Madani, Nawell Tout Court - Tournée",
-   "category": "culture",
-   "venue": "Le Zénith Sud",
-   "city": "MONTPELLIER",
-   "lat": 43.615385,
-   "lon": 3.929491,
-   "start": "2027-02-11T20:00:00",
-   "end": "2027-02-11T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/nawell-madani-nawell-tout-court-tournee-2257818",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/nawell-madani-nawell-tout-court-tournee-2257818",
-   "summary": null,
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "tm-ZkyMmBwZ1A77ZZ_",
@@ -9091,8 +8907,8 @@
    "lon": 3.929491,
    "start": "2027-02-12T20:30:00",
    "end": "2027-02-12T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Montpellier_Grammont-Zenith.JPG/1280px-Montpellier_Grammont-Zenith.JPG",
+   "image_credit": "Photo : Le Zénith Sud · 34 super héros / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/keenv-a-nos-20-ans-tournee-4013082",
    "page_url": "https://openagenda.com/fnac-spectacles/events/keenv-a-nos-20-ans-tournee-4013082",
    "summary": "Vous avez fait de l’Équilibre Tour une aventure inoubliable",
@@ -9101,7 +8917,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-rZ7SnyZ1A7AMkK",
@@ -9641,28 +9458,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "oa-51841206",
-   "title": "Véronic Dicaire - Enchantée ! - Tournée",
-   "category": "theatre",
-   "venue": "Le Zénith Sud",
-   "city": "MONTPELLIER",
-   "lat": 43.615385,
-   "lon": 3.929491,
-   "start": "2027-02-16T20:00:00",
-   "end": "2027-02-16T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/veronic-dicaire-enchantee-tournee-4977254",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/veronic-dicaire-enchantee-tournee-4977254",
-   "summary": "en accord avec Hervé Productions et O&D Productions. C’est le grand retour de Véronic Dicaire !Dans ce nouveau spectacle « Enchantée !",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A7FJuK",
    "title": "Veronic Dicaire",
    "category": "theatre",
@@ -10037,28 +9832,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "oa-97620675",
-   "title": "Chimène Badi : Entre Nous !",
-   "category": "concert",
-   "venue": "Le Zénith Sud",
-   "city": "MONTPELLIER",
-   "lat": 43.615385,
-   "lon": 3.929491,
-   "start": "2027-02-20T15:30:00",
-   "end": "2027-02-20T17:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/chimene-badi-entre-nous",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/chimene-badi-entre-nous",
-   "summary": "Immense interprète, à la voix puissante et rare, Chimène BADI entame une nouvelle tournée LIVE dans laquelle elle reprend ses titres : « Entre nous », « Là-Haut » en passant par « Je viens du Sud »",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A7awFJ",
    "title": "Chimene Badi",
    "category": "concert",
@@ -10222,8 +9995,8 @@
    "lon": 3.881248,
    "start": "2027-02-25T19:30:00",
    "end": "2027-02-25T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
+   "image_credit": "Photo : Le Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/noe-preszow-5758074",
    "page_url": "https://openagenda.com/fnac-spectacles/events/noe-preszow-5758074",
    "summary": "En deux albums studio (« À nous » et « [prèchof] »), un album de versions acoustiques (« De ton vivant ») et un album live (« Comment fais-tu pour vivre ?",
@@ -10232,7 +10005,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-10848456",
@@ -10244,8 +10018,8 @@
    "lon": 3.929491,
    "start": "2027-02-25T20:00:00",
    "end": "2027-02-25T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Montpellier_Grammont-Zenith.JPG/1280px-Montpellier_Grammont-Zenith.JPG",
+   "image_credit": "Photo : Le Zénith Sud · 34 super héros / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/hoshi-bonjour-docteur-tour-8732103",
    "page_url": "https://openagenda.com/fnac-spectacles/events/hoshi-bonjour-docteur-tour-8732103",
    "summary": "Portée par le succès fulgurant du Cœur Parapluie Tour, avec près de 100 concerts et plus d’un demi-million de spectateurs, Hoshi revient en 2027 avec Bonjour Docteur Tour, une tournée évènement qui",
@@ -10254,7 +10028,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-22991814",
@@ -10332,8 +10107,8 @@
    "lon": 3.881519,
    "start": "2027-02-26T19:30:00",
    "end": "2027-02-26T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chapelle_Cordeliers_Montpellier.jpg/1280px-Chapelle_Cordeliers_Montpellier.jpg",
+   "image_credit": "Photo : Le Rockstore · Sapin88 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/seeticket/events/johnny-jane-1502160",
    "page_url": "https://openagenda.com/seeticket/events/johnny-jane-1502160",
    "summary": "Johnny Jane est enfin de retour avec « Les roses », un premier single qui annonce un nouvel album à paraître cette année. Entre exaltation, poésie et mélancolie, l'artiste qui cite aussi bien King",
@@ -10342,7 +10117,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "oa-31900100",
@@ -10564,50 +10340,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-66054076",
-   "title": "La Lettre - Tournée",
-   "category": "culture",
-   "venue": "Le Zénith Sud",
-   "city": "MONTPELLIER",
-   "lat": 43.615385,
-   "lon": 3.929491,
-   "start": "2027-02-27T20:00:00",
-   "end": "2027-02-27T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/la-lettre-tournee-8248493",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/la-lettre-tournee-8248493",
-   "summary": "LA LETTRE Mise en scène : Edouard Pluvieux Avec : Maxime Gasteuil, Camille Combal, Charlotte Gabris, Jean-François Cayre, Coline Heraud et Eliott Paya Texte : Sarra El Borj et Thomas Hoff Production",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-87263743",
-   "title": "TOUTE L'HISTOIRE DE LA PEINTURE, un spectacle de Hector Obalk",
-   "category": "theatre",
-   "venue": "Le Corum",
-   "city": "MONTPELLIER",
-   "lat": 43.628554,
-   "lon": 3.897972,
-   "start": "2027-02-27T20:00:00",
-   "end": "2027-02-27T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/seeticket/events/toute-lhistoire-de-la-peinture-un-spectacle-de-hector-obalk",
-   "page_url": "https://openagenda.com/seeticket/events/toute-lhistoire-de-la-peinture-un-spectacle-de-hector-obalk",
-   "summary": "Hector Obalk, fameux critique et historien d'art, a mis en scène un spectacle en musique et en images sur l'histoire de la peinture occidentale. Des musiciens accompagnent un écran géant projetant",
-   "price_from": 30.0,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
   },
   {
    "id": "tm-ZkyMmBwZ1A71aje",

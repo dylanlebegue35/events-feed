@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:25:48",
+ "generated": "2026-12-30T15:32:45",
  "events": [
   {
    "id": "dt-e0d351bc-8770-3a26-bb37-1b2f63bffb5c",
@@ -211,8 +211,8 @@
    "lon": 3.54937,
    "start": "2026-12-30T10:00:00",
    "end": "2026-12-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/%C3%89glise_Sainte_Genevi%C3%A8ve_%28Auxerre%29.jpg/1280px-%C3%89glise_Sainte_Genevi%C3%A8ve_%28Auxerre%29.jpg",
+   "image_credit": "Photo : Eglise Sainte Geneviève · FredSeiller / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Concert Exceptionnel de la Maitrise de Saint-Marc et de ses Choristes, sous la direction de Nicolas Porte",
@@ -221,7 +221,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-c3b44438-6fe0-341b-9ab8-e665d7c488e1",
@@ -577,6 +578,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-nicolas-benoit-humour-et-musique-salle-claude-debussy-joigny-2027-01-09",
+   "title": "Nicolas Benoit, humour et musique",
+   "category": "theatre",
+   "venue": "Salle Claude Debussy",
+   "city": "Joigny",
+   "lat": 47.983343,
+   "lon": 3.39135,
+   "start": "2027-01-09T20:30:00",
+   "end": "2027-01-09T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "page_url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "summary": "Spectacle d'humour et de musique à partir de 14 ans",
+   "price_from": 12.0,
+   "free": false,
+   "price_note": "réduit 8 €",
+   "hours": null,
+   "address": "61 rue Saint-Jacques, 89300 Joigny",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-338e55f7-0e9f-32a9-a1db-c7a5ffb6f42f",
    "title": "Rando des Rois",
    "category": "sport",
@@ -797,6 +826,62 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-entre-couscous-et-boeuf-bourguignon-conf-salle-claude-debussy-joigny-2027-01-16",
+   "title": "Entre couscous et boeuf bourguignon, conférence",
+   "category": "talks",
+   "venue": "Salle Claude Debussy",
+   "city": "Joigny",
+   "lat": 47.983343,
+   "lon": 3.39135,
+   "start": "2027-01-16T20:30:00",
+   "end": "2027-01-16T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "page_url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "summary": "Conférence gesticulée à partir de 12 ans sur la transmission des récits",
+   "price_from": 12.0,
+   "free": false,
+   "price_note": "réduit 8 €",
+   "hours": null,
+   "address": "61 rue Saint-Jacques, 89300 Joigny",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "talks"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-carte-blanche-a-michael-marchetti-au-bad-badiane-social-club-joigny-2027-01-16",
+   "title": "Carte blanche à Michaël Marchetti au Badiane",
+   "category": "concert",
+   "venue": "Badiane Social Club",
+   "city": "Joigny",
+   "lat": 47.97884,
+   "lon": 3.395026,
+   "start": "2027-01-16T21:00:00",
+   "end": "2027-01-17T00:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "page_url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "summary": "Concert rock et chanson française, puis karaoké",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "17 bis avenue Gambetta, 89300 Joigny",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-7d4d37a2-7b8e-33ee-ad06-969c44852bbf",
    "title": "Balad'Santé avec Rando Pleine Nature",
    "category": "sport",
@@ -905,6 +990,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-contes-qui-comptent-spectacle-du-conserv-salle-claude-debussy-joigny-2027-01-22",
+   "title": "Contes qui comptent, spectacle du conservatoire",
+   "category": "family",
+   "venue": "Salle Claude Debussy",
+   "city": "Joigny",
+   "lat": 47.983343,
+   "lon": 3.39135,
+   "start": "2027-01-22T20:00:00",
+   "end": "2027-01-22T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "page_url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "summary": "Spectacle jeune public en musique, gratuit pour tous",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "61 rue Saint-Jacques, 89300 Joigny",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-18aeb91d-61bc-3353-8a2f-fbd4b9e94a43",
@@ -1017,6 +1130,62 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-a-la-vie-a-l-amour-spectacle-a-cappella-salle-claude-debussy-joigny-2027-01-23",
+   "title": "À la vie, à l'amour, spectacle a cappella",
+   "category": "concert",
+   "venue": "Salle Claude Debussy",
+   "city": "Joigny",
+   "lat": 47.983343,
+   "lon": 3.39135,
+   "start": "2027-01-23T17:00:00",
+   "end": "2027-01-23T18:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "page_url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "summary": "Spectacle vocal de la compagnie Maïa suivi d'une dégustation",
+   "price_from": 6.0,
+   "free": false,
+   "price_note": "sur inscription",
+   "hours": null,
+   "address": "61 rue Saint-Jacques, 89300 Joigny",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-jocelyne-baures-au-badiane-social-club-badiane-social-club-joigny-2027-01-23",
+   "title": "Jocelyne Baurès au Badiane Social Club",
+   "category": "concert",
+   "venue": "Badiane Social Club",
+   "city": "Joigny",
+   "lat": 47.97884,
+   "lon": 3.395026,
+   "start": "2027-01-23T21:00:00",
+   "end": "2027-01-24T00:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "page_url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "summary": "Concert entre jazz, blues et chanson française",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "17 bis avenue Gambetta, 89300 Joigny",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-eaac666f-c363-300c-9f46-d56d1bdf774d",
    "title": "Bal à la voix des Airs du Temps avec Yvon Davy - Festival Les Airs d'Hiver",
    "category": "festival",
@@ -1037,6 +1206,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-concert-de-l-harmonie-de-joigny-salle-claude-debussy-joigny-2027-01-24",
+   "title": "Concert de l'Harmonie de Joigny",
+   "category": "concert",
+   "venue": "Salle Claude Debussy",
+   "city": "Joigny",
+   "lat": 47.983343,
+   "lon": 3.39135,
+   "start": "2027-01-24T17:00:00",
+   "end": "2027-01-24T19:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "page_url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "summary": "L'Harmonie de Joigny et l'Orchestre Junior en entrée libre",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "61 rue Saint-Jacques, 89300 Joigny",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-52cae37e-cce2-30aa-84f7-e40edeff97e6",
@@ -1081,6 +1278,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-mon-skyblog-humour-avec-alexis-loizon-salle-claude-debussy-joigny-2027-01-29",
+   "title": "Mon Skyblog, humour avec Alexis Loizon",
+   "category": "theatre",
+   "venue": "Salle Claude Debussy",
+   "city": "Joigny",
+   "lat": 47.983343,
+   "lon": 3.39135,
+   "start": "2027-01-29T20:00:00",
+   "end": "2027-01-29T21:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "page_url": "https://www.joigny-tourisme.com/index.php/agenda",
+   "summary": "Spectacle d'humour aux Vendredis de Debussy",
+   "price_from": 12.0,
+   "free": false,
+   "price_note": "réduit 8 €",
+   "hours": null,
+   "address": "61 rue Saint-Jacques, 89300 Joigny",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-795a8dc0-d03c-3381-88b6-162b1f2812a0",

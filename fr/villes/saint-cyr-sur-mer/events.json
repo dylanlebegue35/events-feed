@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:25:04",
+ "generated": "2026-12-30T15:32:02",
  "events": [
   {
    "id": "dt-b77f089d-2bc3-3db7-943c-01469b91edc2",
@@ -77,8 +77,8 @@
    "lon": 5.540358,
    "start": "2026-12-05T10:00:00",
    "end": "2027-01-02T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/H%C3%B4tel_de_ville_de_Cassis.jpg/1280px-H%C3%B4tel_de_ville_de_Cassis.jpg",
+   "image_credit": "Photo : Hôtel de Ville de Cassis Place Baragnon · Sinjid / Wikimedia Commons, CC BY-SA 3.0",
    "url": null,
    "page_url": null,
    "summary": "Du 5 décembre 2026 au 2 janvier 2027, venez découvrir l'exposition \"Noël au Musée : sous la lumière de Noël, treize douceurs\" au Musée municipal de Cassis",
@@ -87,7 +87,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-3ee3bbdc-6d9f-3d92-ba6d-c0b75b936859",
@@ -154,28 +155,6 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "oa-77093954",
-   "title": "Stage de sensibilisation à la sécurité routière à Gémenos",
-   "category": "workshop",
-   "venue": "Hotel Le Provence",
-   "city": "Gémenos",
-   "lat": 43.298773,
-   "lon": 5.621731,
-   "start": "2026-12-30T08:15:00",
-   "end": "2026-12-31T16:30:00",
-   "image": "https://img.openagenda.com/main/1f706a8c2c5b4a09a8f97e623f50b148.base.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-gemenos",
-   "page_url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-gemenos",
-   "summary": "Stage des 30 et 31 décembre 2026, Hotel Le Provence, 13420 Gémenos. Deux jours de formation agréée par la préfecture, qui permettent de récupérer jusqu'à 4 points sur le permis de conduire",
-   "price_from": null,
-   "free": null,
-   "hours": "2 dates : mer. 30 et jeu. 31 déc.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
   },
   {
    "id": "dt-bc26c713-8897-3225-a11b-9f282089ac40",
@@ -464,28 +443,6 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-97635008",
-   "title": "Stage de sensibilisation à la sécurité routière à Gémenos",
-   "category": "workshop",
-   "venue": "Hotel Le Provence",
-   "city": "Gémenos",
-   "lat": 43.298773,
-   "lon": 5.621731,
-   "start": "2027-01-15T09:00:00",
-   "end": "2027-01-16T17:00:00",
-   "image": "https://img.openagenda.com/main/089bc918fdeb44e489196d49fc481fe4.base.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-gemenos-3523283",
-   "page_url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-gemenos-3523283",
-   "summary": "Stage des 15 et 16 janvier 2027, Hotel Le Provence, 13420 Gémenos. Deux jours de formation agréée par la préfecture, qui permettent de récupérer jusqu'à 4 points sur le permis de conduire",
-   "price_from": null,
-   "free": null,
-   "hours": "2 dates : ven. 15 et sam. 16 janv.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A71pjI",
    "title": "Fada Comedy Club",
    "category": "theatre",
@@ -596,6 +553,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-vagabondages-et-conversations-chateauvallon-scene-nati-ollioules-2027-01-19",
+   "title": "Vagabondages et Conversations",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-01-19T19:30:00",
+   "end": "2027-01-19T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "summary": "Christian Ubl sème des gestes au gré des espaces qu’il parcourt",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7uPjK",
    "title": "La Belle au Bois Dormant",
    "category": "theatre",
@@ -616,6 +601,34 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-vagabondages-et-conversations-chateauvallon-scene-nati-ollioules-2027-01-20",
+   "title": "Vagabondages et Conversations",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-01-20T19:30:00",
+   "end": "2027-01-20T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "summary": "Christian Ubl sème des gestes au gré des espaces qu’il parcourt",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-3c6a62c2-8ecc-36fd-a973-ae8b0a2098d7",
@@ -640,6 +653,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-vagabondages-et-conversations-chateauvallon-scene-nati-ollioules-2027-01-21",
+   "title": "Vagabondages et Conversations",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-01-21T19:30:00",
+   "end": "2027-01-21T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "summary": "Christian Ubl sème des gestes au gré des espaces qu’il parcourt",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-65907554",
    "title": "Mars & Vénus",
    "category": "theatre",
@@ -660,28 +701,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-24751222",
-   "title": "Stage de sensibilisation à la sécurité routière à Gémenos",
-   "category": "workshop",
-   "venue": "Hotel Le Provence",
-   "city": "Gémenos",
-   "lat": 43.298773,
-   "lon": 5.621731,
-   "start": "2027-01-22T09:00:00",
-   "end": "2027-01-23T17:00:00",
-   "image": "https://img.openagenda.com/main/20ed15e6820e46cf948c5f53b419f5fd.base.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-gemenos-5165951",
-   "page_url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-gemenos-5165951",
-   "summary": "Stage des 22 et 23 janvier 2027, Hotel Le Provence, 13420 Gémenos. Deux jours de formation agréée par la préfecture, qui permettent de récupérer jusqu'à 4 points sur le permis de conduire",
-   "price_from": null,
-   "free": null,
-   "hours": "2 dates : ven. 22 et sam. 23 janv.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
   },
   {
    "id": "tm-ZkyMmBwZ1A7u7bP",
@@ -748,28 +767,6 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
-  },
-  {
-   "id": "oa-45590448",
-   "title": "Un Ado Peut en Cacher un Autre - Tournée",
-   "category": "culture",
-   "venue": "THEATRE SEVOLKER",
-   "city": "GEMENOS",
-   "lat": 43.288093,
-   "lon": 5.621113,
-   "start": "2027-01-23T20:30:00",
-   "end": "2027-01-23T22:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/un-ado-peut-en-cacher-un-autre-tournee",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/un-ado-peut-en-cacher-un-autre-tournee",
-   "summary": "Marina vit seule. Enfin presque seule. Elle est accompagnée de Sandro, son seul et unique enfant qui entre dans l’adolescence",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "dt-663f9801-fb31-3c1d-b7af-453b664f108f",
@@ -882,20 +879,20 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-20319806",
-   "title": "L'Invitation - Tournée",
-   "category": "cinema",
-   "venue": "Théâtre Galli",
-   "city": "SANARY-SUR-MER",
-   "lat": 43.118494,
-   "lon": 5.803457,
+   "id": "oa-45590448",
+   "title": "Un Ado Peut en Cacher un Autre - Tournée",
+   "category": "culture",
+   "venue": "THEATRE SEVOLKER",
+   "city": "GEMENOS",
+   "lat": 43.288093,
+   "lon": 5.621113,
    "start": "2027-01-23T20:30:00",
    "end": "2027-01-23T22:30:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/var-tourisme/events/linvitation-tournee-3111784",
-   "page_url": "https://openagenda.com/var-tourisme/events/linvitation-tournee-3111784",
-   "summary": "FREDERIC CHAU et GUY LECLUYSE dans la célèbre comédie jouée par GAD EL MALEH : \"L'INVITATION\"Deux stars du cinéma français, 35 millions d’entrées à eux deux !Frédéric Chau (Qu’est-ce qu’on a fait au",
+   "url": "https://openagenda.com/fnac-spectacles/events/un-ado-peut-en-cacher-un-autre-tournee",
+   "page_url": "https://openagenda.com/fnac-spectacles/events/un-ado-peut-en-cacher-un-autre-tournee",
+   "summary": "Marina vit seule. Enfin presque seule. Elle est accompagnée de Sandro, son seul et unique enfant qui entre dans l’adolescence",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -968,28 +965,6 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "oa-3620886",
-   "title": "Marius - Tournée",
-   "category": "culture",
-   "venue": "La Chaudronnerie - Salle Michel Simon",
-   "city": "LA CIOTAT",
-   "lat": 43.172131,
-   "lon": 5.603853,
-   "start": "2027-01-26T20:00:00",
-   "end": "2027-01-26T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/marius-tournee",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/marius-tournee",
-   "summary": "MARIUSDe Marcel PAGNOL Mise en scène : Jean-Philippe DaguerreAvec Juliette Béhar, Grégoire Bourbier, Romain Lagarde, Teddy Mélis, Christophe Mie, Solange Milhaud et Geoffrey PalisseLE GRENIER DE",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "tm-ZkyMmBwZ1A7ud8F",
@@ -1146,6 +1121,62 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-de-la-terre-a-lassiette-chateauvallon-scene-nati-ollioules-2027-01-30",
+   "title": "De la terre à l’assiette",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-01-30T15:00:00",
+   "end": "2027-01-30T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/de-la-terre-a-lassiette/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/de-la-terre-a-lassiette/",
+   "summary": "Comment reconnaître un légume de saison ?",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-fusees-chateauvallon-scene-nati-ollioules-2027-01-30",
+   "title": "Fusées",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-01-30T18:00:00",
+   "end": "2027-01-30T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/fusees/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/fusees/",
+   "summary": "C’est l’histoire de deux astronautes abandonnés dans le cosmos",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-2be65dec-807f-3243-85f7-d7101c5e7b51",
    "title": "Fest Noz : Cel and Pepper & Celtic Souleù",
    "category": "concert",
@@ -1190,28 +1221,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "tm-ZkyMmBwZ1A7uPj-",
-   "title": "Edgar-Yves JR.",
-   "category": "theatre",
-   "venue": "THEATRE GALLI",
-   "city": "Sanary Sur Mer",
-   "lat": 43.116955,
-   "lon": 5.799363,
-   "start": "2027-01-30T20:30:00",
-   "end": "2027-01-30T20:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/edgar-yves-jr-billet/idmanif/664585/idtier/18864121",
-   "page_url": "https://openagenda.com/var-tourisme/events/edgar-yves-jr-vigilance-tournee-4469978",
-   "summary": "EDGAR-YVES JR. à Toulon, THEATRE GALLI",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster"
-  },
-  {
    "id": "oa-75567248",
    "title": "Bakian Chante Aznavour",
    "category": "theatre",
@@ -1248,6 +1257,28 @@
    "url": "https://www.ticketmaster.fr/fr/manifestation/le-jour-g-billet/idmanif/653922/idtier/18864121",
    "page_url": null,
    "summary": "LE JOUR G à Toulon, THEATRE DAUDET",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Ticketmaster"
+  },
+  {
+   "id": "tm-ZkyMmBwZ1A7uPj-",
+   "title": "Edgar-Yves JR.",
+   "category": "theatre",
+   "venue": "THEATRE GALLI",
+   "city": "Sanary Sur Mer",
+   "lat": 43.116955,
+   "lon": 5.799363,
+   "start": "2027-01-30T20:30:00",
+   "end": "2027-01-30T20:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/edgar-yves-jr-billet/idmanif/664585/idtier/18864121",
+   "page_url": "https://openagenda.com/var-tourisme/events/edgar-yves-jr-vigilance-tournee-4469978",
+   "summary": "EDGAR-YVES JR. à Toulon, THEATRE GALLI",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -1298,6 +1329,62 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-bertrand-allais-le-gout-du-bon-pain-chateauvallon-scene-nati-ollioules-2027-02-05",
+   "title": "Bertrand Allais — Le goût du bon pain !",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-02-05T18:30:00",
+   "end": "2027-02-05T21:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/bertrand-allais-le-gout-du-bon-pain/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/bertrand-allais-le-gout-du-bon-pain/",
+   "summary": "Trois rendez-vous pour découvrir et échanger avec celles et ceux qui font vivre nos terroirs et nos savoir-faire",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-fuck-me-chateauvallon-scene-nati-ollioules-2027-02-05",
+   "title": "Fuck me",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-02-05T20:00:00",
+   "end": "2027-02-05T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/fuck-me/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/fuck-me/",
+   "summary": "Tantôt entièrement nus, simplement équipés de bottes et de genouillères noires, tantôt vêtus d’uniformes, cinq danseurs accompagnent Marina Otero dans cette création libre et insolente",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-39500135",
@@ -1454,6 +1541,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-la-pastasciutta-antifascista-de-casa-cer-chateauvallon-scene-nati-ollioules-2027-02-10",
+   "title": "La Pastasciutta antifascista de casa Cervi",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-02-10T19:30:00",
+   "end": "2027-02-10T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/la-pastasciutta-antifascista-de-casa-cervi/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/la-pastasciutta-antifascista-de-casa-cervi/",
+   "summary": "L’alimentation est politique ! La Pastasciutta antifascista de casa Cervi est une épopée culinaire, un acte socio-magique qui retrace l’histoire d’une famille italienne de partisan·es qui, en",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-71006908",
    "title": "Le Ballet de Milan - Bolero & la Vie en Rose",
    "category": "theatre",
@@ -1496,6 +1611,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "rdv-la-pastasciutta-antifascista-de-casa-cer-chateauvallon-scene-nati-ollioules-2027-02-11",
+   "title": "La Pastasciutta antifascista de casa Cervi",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-02-11T19:30:00",
+   "end": "2027-02-11T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/la-pastasciutta-antifascista-de-casa-cervi/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/la-pastasciutta-antifascista-de-casa-cervi/",
+   "summary": "L’alimentation est politique ! La Pastasciutta antifascista de casa Cervi est une épopée culinaire, un acte socio-magique qui retrace l’histoire d’une famille italienne de partisan·es qui, en",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7o4bv",
@@ -1652,6 +1795,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-plutot-le-feu-que-les-larmes-chateauvallon-scene-nati-ollioules-2027-02-16",
+   "title": "Plutôt le feu que les larmes",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-02-16T20:00:00",
+   "end": "2027-02-16T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.chateauvallon-liberte.fr/evenement/plutot-le-feu-que-les-larmes/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/plutot-le-feu-que-les-larmes/",
+   "summary": "La chorégraphe Marina Gomes, fervente défenseuse des parcours invisibilisés, s’attache à mettre en lumière leurs récits",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7u7_d",
    "title": "Potiche",
    "category": "theatre",
@@ -1762,26 +1933,32 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-5160059",
-   "title": "Stage de sensibilisation à la sécurité routière à Gémenos",
-   "category": "workshop",
-   "venue": "Hotel Le Provence",
-   "city": "Gémenos",
-   "lat": 43.298773,
-   "lon": 5.621731,
-   "start": "2027-02-19T09:00:00",
-   "end": "2027-02-20T17:00:00",
-   "image": "https://img.openagenda.com/main/cd8c1196d408459f9956ddcd5b030854.base.image.jpg",
+   "id": "rdv-a-cumpagnia-chateauvallon-scene-nati-ollioules-2027-02-19",
+   "title": "A Cumpagnia",
+   "category": "theatre",
+   "venue": "Châteauvallon, scène nationale",
+   "city": "Ollioules",
+   "lat": 43.147123,
+   "lon": 5.878567,
+   "start": "2027-02-19T20:00:00",
+   "end": "2027-02-19T23:00:00",
+   "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-gemenos-561766",
-   "page_url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-gemenos-561766",
-   "summary": "Stage des 19 et 20 février 2027, Hotel Le Provence, 13420 Gémenos. Deux jours de formation agréée par la préfecture, qui permettent de récupérer jusqu'à 4 points sur le permis de conduire",
+   "url": "https://www.chateauvallon-liberte.fr/evenement/a-cumpagnia/",
+   "page_url": "https://www.chateauvallon-liberte.fr/evenement/a-cumpagnia/",
+   "summary": "A Cumpagnia est un ensemble de chanteurs et musiciens engagés dans la préservation du patrimoine musical corse",
    "price_from": null,
-   "free": null,
-   "hours": "2 dates : ven. 19 et sam. 20 févr.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "795 chemin de Châteauvallon, 83190 Ollioules",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-41463312",

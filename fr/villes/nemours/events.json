@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:24:53",
+ "generated": "2026-12-30T15:31:51",
  "events": [
   {
    "id": "dt-4a78db2a-76ee-3f2f-92c9-407182b2227d",
@@ -553,6 +553,34 @@
    "source": "OpenAgenda (TEST Loiret - Tourinsoft)"
   },
   {
+   "id": "rdv-amis-pour-la-vie-centre-culturel-le-grand-ecrin-le-malesh-2027-01-29",
+   "title": "Amis pour la vie",
+   "category": "theatre",
+   "venue": "Centre culturel Le Grand Écrin",
+   "city": "Le Malesherbois",
+   "lat": 48.299185,
+   "lon": 2.397541,
+   "start": "2027-01-29T20:30:00",
+   "end": "2027-01-29T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.lemalesherbois.fr/2026/12/15/amis-pour-la-vie-comedie/",
+   "page_url": "https://www.lemalesherbois.fr/2026/12/15/amis-pour-la-vie-comedie/",
+   "summary": "Comédie avec Davy Sardou et Alysson Paradis : un dîner entre amis bouleversé par une révélation",
+   "price_from": 10.0,
+   "free": false,
+   "price_note": "20 €, 10 € réduit",
+   "hours": null,
+   "address": "Rue André Malraux, 45330 Le Malesherbois",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-71c09ea3-a20f-31f7-a682-9c2fe8d84c6e",
    "title": "Stage de Linogravure avec Laurence Nobile",
    "category": "workshop",
@@ -650,8 +678,8 @@
    "lon": 2.783275,
    "start": "2027-02-06T10:30:00",
    "end": "2027-02-28T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Rosa_Bonheur%27s_atelier_in_Thomery%2C_2009-09-19_001.jpg/1280px-Rosa_Bonheur%27s_atelier_in_Thomery%2C_2009-09-19_001.jpg",
+   "image_credit": "Photo : Chateau Rosa Bonheur · Architect : unknownPhotography : Teofilo / Wikimedia Commons, CC BY-SA 2.0",
    "url": null,
    "page_url": null,
    "summary": "Le Château de Rosa Bonheur prépare une nouvelle exposition consacrée au lien profond qui unissait l’artiste à la forêt de Fontainebleau",
@@ -660,7 +688,8 @@
    "hours": "2 dates : sam. 6 et mer. 24 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-78163911",
@@ -727,6 +756,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "rdv-philipp-vibes-amoureusement-centre-culturel-le-grand-ecrin-le-malesh-2027-02-27",
+   "title": "Philipp Vibes : Amoureusement",
+   "category": "concert",
+   "venue": "Centre culturel Le Grand Écrin",
+   "city": "Le Malesherbois",
+   "lat": 48.299185,
+   "lon": 2.397541,
+   "start": "2027-02-27T20:30:00",
+   "end": "2027-02-27T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.lemalesherbois.fr/2026/12/15/philipp-vibes-amoureusement-concert/",
+   "page_url": "https://www.lemalesherbois.fr/2026/12/15/philipp-vibes-amoureusement-concert/",
+   "summary": "Concert mêlant variété française, R&B et influences afro",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Rue André Malraux, 45330 Le Malesherbois",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
   }
  ]
 }

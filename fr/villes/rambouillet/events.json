@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:23:25",
+ "generated": "2026-12-30T15:30:25",
  "events": [
   {
    "id": "qfap-127079",
@@ -55,8 +55,8 @@
    "lon": 1.971525,
    "start": "2026-11-28T10:00:00",
    "end": "2027-01-03T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://franceminiature.fr/adobe/dynamicmedia/deliver/dm-aid--928197ca-db10-4fbb-a2e5-6e9c5ed61426/msm1.jpg?quality=85&preferwebp=true&width=2500",
+   "image_credit": "Photo : France Miniature · site officiel",
    "url": "https://www.franceminiature.fr/fr",
    "page_url": null,
    "summary": "France Miniature se transforme à l’occasion de Noël. À la nuit tombée, le parc change de visage et, surtout, de perspective : monuments familiers, paysages miniatures et décors lumineux composent un parcours inédit à découvrir en famille",
@@ -65,7 +65,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-ce3ac0d0-4e9d-3179-963d-c98cc1c310bb",
@@ -165,8 +166,8 @@
    "lon": 1.977237,
    "start": "2026-12-30T15:00:00",
    "end": "2026-12-30T17:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://lachouettespectacles.fr/media/commun-partage-reseaux-sociaux.jpg",
+   "image_credit": "Photo : La Chouette Spectacles · site officiel",
    "url": "https://openagenda.com/fnac-spectacles/events/les-aventures-de-noel-a-la-chouette",
    "page_url": "https://openagenda.com/fnac-spectacles/events/les-aventures-de-noel-a-la-chouette",
    "summary": "À la recherche des décorations de Noël dans le grenier de leur grand-mère, Lily et Théo découvrent un mystérieux livre magique qui les transporte au cœur du Pôle Nord",
@@ -175,7 +176,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-reveillon-du-nouvel-an-avec-festivy-event-salle-patton-auneau-bleury-saint-symphor-2026-12-31",
+   "title": "Réveillon du Nouvel An avec Festivy Event",
+   "category": "party",
+   "venue": "Salle Patton",
+   "city": "Auneau-Bleury-Saint-Symphorien",
+   "lat": 48.515044,
+   "lon": 1.760436,
+   "start": "2026-12-31T20:00:00",
+   "end": "2027-01-01T03:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ville-ab2s.fr/fr/evenements/reveillon-du-nouvel-an-2027-jeudi-31-decembre-a-20h-878.html",
+   "page_url": "https://www.ville-ab2s.fr/fr/evenements/reveillon-du-nouvel-an-2027-jeudi-31-decembre-a-20h-878.html",
+   "summary": "Soirée du réveillon organisée par l'association Bienvenue à la salle Patton",
+   "price_from": 20.0,
+   "free": false,
+   "price_note": "60 € adulte, 20 € enfant",
+   "hours": null,
+   "address": "15 Rue Guy de la Vasselais, 28700 Auneau-Bleury-Saint-Symphorien",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "party"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-22277069",
@@ -354,6 +384,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-audition-du-nouvel-an-centre-culturel-de-d-dourdan-2027-01-09",
+   "title": "Audition du Nouvel An",
+   "category": "concert",
+   "venue": "Centre culturel de Dourdan",
+   "city": "Dourdan",
+   "lat": 48.527246,
+   "lon": 2.010747,
+   "start": "2027-01-09T18:00:00",
+   "end": "2027-01-09T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.dourdan.fr/agenda/audition/",
+   "page_url": "https://www.dourdan.fr/agenda/audition/",
+   "summary": "Audition au Centre culturel de Dourdan",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "25 rue des Vergers Saint-Jacques, 91410 Dourdan",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-35149928",
    "title": "Génération 80",
    "category": "theatre",
@@ -363,8 +421,8 @@
    "lon": 1.977237,
    "start": "2027-01-09T19:30:00",
    "end": "2027-03-27T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://lachouettespectacles.fr/media/commun-partage-reseaux-sociaux.jpg",
+   "image_credit": "Photo : La Chouette Spectacles · site officiel",
    "url": "https://openagenda.com/fnac-spectacles/events/generation-80-5136035",
    "page_url": "https://openagenda.com/fnac-spectacles/events/generation-80-5136035",
    "summary": "Ce spectacle est un voyage dans le temps, un retour sur les 10 années les plus folles et colorées de la fin du 20ème siècle",
@@ -373,7 +431,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-88249867",
@@ -627,8 +686,8 @@
    "lon": 1.977237,
    "start": "2027-01-17T12:30:00",
    "end": "2027-03-20T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://lachouettespectacles.fr/media/commun-partage-reseaux-sociaux.jpg",
+   "image_credit": "Photo : La Chouette Spectacles · site officiel",
    "url": "https://openagenda.com/fnac-spectacles/events/revue-de-la-chouette",
    "page_url": "https://openagenda.com/fnac-spectacles/events/revue-de-la-chouette",
    "summary": "Nouveau spectacle : La Revue La dernière création signée La Chouette Spectacles !",
@@ -637,7 +696,36 @@
    "hours": "6 dates : dim. 17, jeu. 21, sam. 23, jeu. 28 janv., sam. 27 févr. et sam. 20 mars",
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-danse-mosaique-par-le-ballet-de-l-ouest-centre-culturel-de-d-dourdan-2027-01-17",
+   "title": "Danse : Mosaïque, par le Ballet de l'Ouest Parisien",
+   "category": "theatre",
+   "venue": "Centre culturel de Dourdan",
+   "city": "Dourdan",
+   "lat": 48.527246,
+   "lon": 2.010747,
+   "start": "2027-01-17T17:00:00",
+   "end": "2027-01-17T19:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.dourdan.fr/agenda/danse/",
+   "page_url": "https://www.dourdan.fr/agenda/danse/",
+   "summary": "Spectacle de danse au Centre culturel de Dourdan",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "25 rue des Vergers Saint-Jacques, 91410 Dourdan",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-77928162",
@@ -706,6 +794,34 @@
    "source": "OpenAgenda (La Semaine du Vivant 2027)"
   },
   {
+   "id": "rdv-rendez-vous-des-familles-centre-culturel-de-d-dourdan-2027-01-20",
+   "title": "Rendez-vous des familles",
+   "category": "family",
+   "venue": "Centre culturel de Dourdan",
+   "city": "Dourdan",
+   "lat": 48.527246,
+   "lon": 2.010747,
+   "start": "2027-01-20T14:00:00",
+   "end": "2027-01-20T16:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.dourdan.fr/agenda/rendez-vous-des-familles/",
+   "page_url": "https://www.dourdan.fr/agenda/rendez-vous-des-familles/",
+   "summary": "Après-midi en famille au Centre culturel de Dourdan",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "25 rue des Vergers Saint-Jacques, 91410 Dourdan",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-64995662",
    "title": "Aicha Redouane & Habib Yammine",
    "category": "culture",
@@ -737,8 +853,8 @@
    "lon": 2.042981,
    "start": "2027-01-20T20:30:00",
    "end": "2027-01-21T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Montigny_le_Bx_Place_Pompidou-Th%C3%A9atre.jpg/1280px-Montigny_le_Bx_Place_Pompidou-Th%C3%A9atre.jpg",
+   "image_credit": "Photo : Théâtre de Saint-Quentin en Yvelines - Scène Nationale · Egbpl / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/i-will-survive-theatre-de-saint-quentin-en-yvelines-scene-nationale",
    "page_url": "https://openagenda.com/fnac-spectacles/events/i-will-survive-theatre-de-saint-quentin-en-yvelines-scene-nationale",
    "summary": "I Will SurviveSuccès, reprise ! Sensation de la saison 25-26, la dernière création des Chiens de Navarre revient au T/SQY",
@@ -747,7 +863,8 @@
    "hours": "2 dates : mer. 20 et jeu. 21 janv.",
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-96125513",
@@ -904,6 +1021,34 @@
    "source": "OpenAgenda (Tableau de bord - Agenda du Département théâtre - Service régional de la création - Drac Île-de-France)"
   },
   {
+   "id": "rdv-divertimento-par-le-conservatoire-de-dou-conservatoire-de-dou-dourdan-2027-01-23",
+   "title": "Divertimento par le Conservatoire de Dourdan",
+   "category": "concert",
+   "venue": "Conservatoire de Dourdan",
+   "city": "Dourdan",
+   "lat": 48.530678,
+   "lon": 2.010814,
+   "start": "2027-01-23T17:00:00",
+   "end": "2027-01-23T18:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.dourdan.fr/agenda/divertimento/",
+   "page_url": "https://www.dourdan.fr/agenda/divertimento/",
+   "summary": "Rendez-vous musical du Conservatoire de musique et de danse",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "58 rue de Chartres, 91410 Dourdan",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-11226550",
    "title": "Umlaut Big Band...",
    "category": "concert",
@@ -913,8 +1058,8 @@
    "lon": 2.042981,
    "start": "2027-01-23T20:30:00",
    "end": "2027-01-23T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Montigny_le_Bx_Place_Pompidou-Th%C3%A9atre.jpg/1280px-Montigny_le_Bx_Place_Pompidou-Th%C3%A9atre.jpg",
+   "image_credit": "Photo : Théâtre de Saint-Quentin en Yvelines - Scène Nationale · Egbpl / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/umlaut-big-band-2618844",
    "page_url": "https://openagenda.com/fnac-spectacles/events/umlaut-big-band-2618844",
    "summary": "Ce big band de jeunes virtuoses s'est d'abord constitué pour recréer la musique des grands orchestres de jazz des années 30 et 40",
@@ -923,7 +1068,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-18448737",
@@ -1221,8 +1367,8 @@
    "lon": 2.042981,
    "start": "2027-02-02T20:30:00",
    "end": "2027-02-04T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Montigny_le_Bx_Place_Pompidou-Th%C3%A9atre.jpg/1280px-Montigny_le_Bx_Place_Pompidou-Th%C3%A9atre.jpg",
+   "image_credit": "Photo : Théâtre de Saint-Quentin en Yvelines - Petite Salle · Egbpl / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/la-vie-secrete-des-vieux-2858188",
    "page_url": "https://openagenda.com/fnac-spectacles/events/la-vie-secrete-des-vieux-2858188",
    "summary": "La Vie Secrète des VieuxTout ce que vous avez toujours voulu savoir sur la vie intime de nos aînés, sans avoir jamais osé demander !",
@@ -1231,7 +1377,8 @@
    "hours": "3 dates : mar. 2, mer. 3 et jeu. 4 févr.",
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-79121036",
@@ -1441,8 +1588,8 @@
    "lon": 2.042981,
    "start": "2027-02-23T20:30:00",
    "end": "2027-02-23T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Montigny_le_Bx_Place_Pompidou-Th%C3%A9atre.jpg/1280px-Montigny_le_Bx_Place_Pompidou-Th%C3%A9atre.jpg",
+   "image_credit": "Photo : Théâtre de Saint-Quentin en Yvelines - Scène Nationale · Egbpl / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/radio-live-reunies-6342709",
    "page_url": "https://openagenda.com/fnac-spectacles/events/radio-live-reunies-6342709",
    "summary": "Radio Live - Réuni·esDe Kigali à Damas, trois récits de vie puissants réunis sur scène !",
@@ -1451,7 +1598,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-8498273",
@@ -1518,28 +1666,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Scènes 2 Guyancourt la Batterie – Ferme de Bel Ebat)"
-  },
-  {
-   "id": "oa-35681901",
-   "title": "La Jalousie - Tournée",
-   "category": "concert",
-   "venue": "TEC - Théâtre Coluche",
-   "city": "PLAISIR",
-   "lat": 48.823017,
-   "lon": 1.958159,
-   "start": "2027-02-26T20:30:00",
-   "end": "2027-02-26T22:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/la-jalousie-tournee-9370736",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/la-jalousie-tournee-9370736",
-   "summary": "« La Jalousie », pièce mythique de Sacha GUITRY, portée par une mise en scène élégante de Michel FAU, des costumes et des décors flamboyants, rend ainsi hommage à cette figure iconique du théâtre",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "oa-36560425",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:23:13",
+ "generated": "2026-12-30T15:30:13",
  "events": [
   {
    "id": "dt-81c6ffd1-d2dc-32db-9693-d4eaaa5f8407",
@@ -33,8 +33,8 @@
    "lon": 3.16373,
    "start": "2026-12-01T10:00:00",
    "end": "2026-12-31T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Nevers_saint-arigle_01.JPG",
+   "image_credit": "Photo : Marché Saint Arigle · Cypris / Wikimedia Commons, CC BY-SA 3.0",
    "url": null,
    "page_url": null,
    "summary": "La boutique \"La Place des Artisans\" ce sont plusieurs artistes qui vous donnent rendez-vous au Marché Saint Arigle à Nevers, cellules 6 et 7. Vous ferez la rencontre d'une céramiste, d'un coutelier, d'une créatrice de bougies décorées à la main, d'une couturière et teinturière végétale, d'une souffleuse et fileuse de verre, d'une artiste verrier... La boutique est ouverte du mardi au samedi de 10h à 12h30 et de 13h30 à 19h. Le samedi 19 décembre vers 16h, moment convivial autour de vin et",
@@ -43,7 +43,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-abcd8339-249f-3199-a79c-db73305cd941",
@@ -112,28 +113,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "oa-95072721",
-   "title": "40 frissons de D'Jazz, déclics photographiques",
-   "category": "concert",
-   "venue": "Musée de la Faïence et des Beaux-Arts",
-   "city": "Nevers",
-   "lat": 46.9861,
-   "lon": 3.154588,
-   "start": "2026-12-30T13:00:00",
-   "end": "2026-12-31T18:00:00",
-   "image": "https://img.openagenda.com/main/e26cdc5163f040ee95ade4d960091368.base.image.jpg",
-   "image_credit": "Ville de Nevers _ ESAAB",
-   "url": "https://openagenda.com/planlibre/events/40-frissons-de-djazz-declics-photographiques",
-   "page_url": "https://openagenda.com/planlibre/events/40-frissons-de-djazz-declics-photographiques",
-   "summary": "40 FRISSONS DE D'JAZZ - Déclics photographiques Exposition organisée dans le cadre de la 40e édition du D'Jazz Nevers Festival à découvrir du 6 novembre au 31 décembre au Musée de la Faïence et des Beaux-Arts de Nevers. À l'occasion des 40 ans du D'Jazz Nevers Festival, le musée de la Faïence et des Beaux-Arts expose un florilège de photographies issues des archives du festival. Maxim François, Mephisto, Christophe Deschanel, Pascal Chareyron ou encore Véronique Guillien racontent en images",
-   "price_from": null,
-   "free": true,
-   "hours": "2 dates : mer. 30 et jeu. 31 déc.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Musée de la Faïence et des Beaux-Arts de Nevers)"
-  },
-  {
    "id": "dt-3c7ea8c3-f353-3812-9463-a267e648a12a",
    "title": "Atelier / animation enfant : Atelier de gâteaux",
    "category": "family",
@@ -177,28 +156,6 @@
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)",
    "image_lieu": true
-  },
-  {
-   "id": "oa-6387584",
-   "title": "La mode en palimpseste : 1950-2010",
-   "category": "expo",
-   "venue": "La Maison",
-   "city": "Nevers",
-   "lat": 46.986193,
-   "lon": 3.161104,
-   "start": "2026-12-30T10:30:00",
-   "end": "2027-02-13T13:00:00",
-   "image": "https://img.openagenda.com/main/5d0c567d101245c98ade38719911abf3.base.image.jpg",
-   "image_credit": "© Peter Knapp / Apollonia van Ravenstein et Susan en Pierre Cardin pour le magazine Vogue Paris…",
-   "url": "https://openagenda.com/bicentenaire-photographie-fr/events/la-mode-en-palimpseste-1950-2010-7988599",
-   "page_url": "https://openagenda.com/bicentenaire-photographie-fr/events/la-mode-en-palimpseste-1950-2010-7988599",
-   "summary": "Fruit d’une collaboration entre La Maison et le musée Nicéphore Niépce de Chalon-sur-Saône, cette exposition de photographie \"La mode en palimpseste : 1950-2010\" propose une lecture de la photographie de mode comme surface de ré-écriture permanente, à l’instar d’un palimpseste, ce parchemin dont on gratte les inscriptions pour pouvoir y écrire à nouveau. De Jean Moral à Kate Barry, en passant par Peter Knapp, Jean-François Bauret et Sacha, cinq regards issus des collections du musée composent",
-   "price_from": null,
-   "free": true,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
   },
   {
    "id": "dt-a7138f5e-321d-39a7-9807-ed56ca8d24ee",
@@ -288,6 +245,50 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "oa-6387584",
+   "title": "La mode en palimpseste : 1950-2010",
+   "category": "expo",
+   "venue": "La Maison",
+   "city": "Nevers",
+   "lat": 46.986193,
+   "lon": 3.161104,
+   "start": "2026-12-30T10:30:00",
+   "end": "2027-02-13T13:00:00",
+   "image": "https://img.openagenda.com/main/5d0c567d101245c98ade38719911abf3.base.image.jpg",
+   "image_credit": "© Peter Knapp / Apollonia van Ravenstein et Susan en Pierre Cardin pour le magazine Vogue Paris…",
+   "url": "https://openagenda.com/bicentenaire-photographie-fr/events/la-mode-en-palimpseste-1950-2010-7988599",
+   "page_url": "https://openagenda.com/bicentenaire-photographie-fr/events/la-mode-en-palimpseste-1950-2010-7988599",
+   "summary": "Fruit d’une collaboration entre La Maison et le musée Nicéphore Niépce de Chalon-sur-Saône, cette exposition de photographie \"La mode en palimpseste : 1950-2010\" propose une lecture de la photographie de mode comme surface de ré-écriture permanente, à l’instar d’un palimpseste, ce parchemin dont on gratte les inscriptions pour pouvoir y écrire à nouveau. De Jean Moral à Kate Barry, en passant par Peter Knapp, Jean-François Bauret et Sacha, cinq regards issus des collections du musée composent",
+   "price_from": null,
+   "free": true,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Bicentenaire de la Photographie - 2026-2027)"
+  },
+  {
+   "id": "oa-95072721",
+   "title": "40 frissons de D'Jazz, déclics photographiques",
+   "category": "concert",
+   "venue": "Musée de la Faïence et des Beaux-Arts",
+   "city": "Nevers",
+   "lat": 46.9861,
+   "lon": 3.154588,
+   "start": "2026-12-30T13:00:00",
+   "end": "2026-12-31T18:00:00",
+   "image": "https://img.openagenda.com/main/e26cdc5163f040ee95ade4d960091368.base.image.jpg",
+   "image_credit": "Ville de Nevers _ ESAAB",
+   "url": "https://openagenda.com/planlibre/events/40-frissons-de-djazz-declics-photographiques",
+   "page_url": "https://openagenda.com/planlibre/events/40-frissons-de-djazz-declics-photographiques",
+   "summary": "40 FRISSONS DE D'JAZZ - Déclics photographiques Exposition organisée dans le cadre de la 40e édition du D'Jazz Nevers Festival à découvrir du 6 novembre au 31 décembre au Musée de la Faïence et des Beaux-Arts de Nevers. À l'occasion des 40 ans du D'Jazz Nevers Festival, le musée de la Faïence et des Beaux-Arts expose un florilège de photographies issues des archives du festival. Maxim François, Mephisto, Christophe Deschanel, Pascal Chareyron ou encore Véronique Guillien racontent en images",
+   "price_from": null,
+   "free": true,
+   "hours": "2 dates : mer. 30 et jeu. 31 déc.",
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Musée de la Faïence et des Beaux-Arts de Nevers)"
   },
   {
    "id": "dt-8df25034-2c4e-3796-9765-fc06748c417e",
@@ -453,8 +454,8 @@
    "lon": 3.39241084,
    "start": "2027-01-09T10:00:00",
    "end": "2027-01-09T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.espace-elodie.fr/wp-content/uploads/2022/01/salle1.jpg",
+   "image_credit": "Photo : Espace Elodie · site officiel",
    "url": null,
    "page_url": null,
    "summary": "Une pièce de Daniel Soulier Mise en scène par Jean-Marc Galéra « Après l’amour » est une comédie d’un réalisme féroce. Le dialogue est précis, impitoyable parfois ; il s’en dégage une poésie toute crue, toute sèche, et pourtant pleine d’humanité. On déguste le quotidien d’un vieux couple trop ordinaire pour être ordinaire, et qui nous fait glisser du rire aux larmes. Elle, Jeanne, l’épouse acariâtre, malheureuse de nature, qui a passé sa vie à tout économiser, même les sentiments. Lui, Henri",
@@ -463,7 +464,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-be46567b-2a81-3080-a4fe-7c9642aef058",
@@ -630,8 +632,8 @@
    "lon": 3.16888,
    "start": "2027-01-15T10:00:00",
    "end": "2027-01-15T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Caf%C3%A9_Charbon.JPG/1280px-Caf%C3%A9_Charbon.JPG",
+   "image_credit": "Photo : Café Charbon · Original uploader was Olivier2000 at fr.wikipedia / Wikimedia Commons, CC BY-SA 1.0",
    "url": null,
    "page_url": null,
    "summary": "Sortie de résidence #Gratuit Toute fraîche sortie de sa résidence de création, voilà une musique inouïe au sens propre du terme. Dès lors, à quoi s’attendre ? Quelques indices pour commencer : ce titre, tout d’abord, « Équilibre(s) » au singulier pluriel, manière de suggérer une forme de sérénité, mais sans doute aussi des couleurs contrastées, peut-être même des pôles opposés et complémentaires ; l’instrumentation ensuite, où la sonorité pleine et ronde de la trompette et du bugle vient se",
@@ -640,7 +642,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-aadb86b0-18ac-316e-ab9b-2f82c93bb4a0",
@@ -652,8 +655,8 @@
    "lon": 3.16888,
    "start": "2027-01-16T10:00:00",
    "end": "2027-01-16T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Caf%C3%A9_Charbon.JPG/1280px-Caf%C3%A9_Charbon.JPG",
+   "image_credit": "Photo : Café Charbon · Original uploader was Olivier2000 at fr.wikipedia / Wikimedia Commons, CC BY-SA 1.0",
    "url": null,
    "page_url": null,
    "summary": "THE SPITFIRES [rock UK] The Spitfires incarne tout ce qu’on aime le plus dans le rock anglais, celui qui se fusionne avec le meilleur de la pop pour distiller des paroles engagées où la critique sociale devient le moteur de toutes les énergies sur scène et dans le public. Le ‘nu-mod’ anglais se voit incarné de nouveau, dans le son oui, mais aussi jusque dans le total look Fred Perry, les chaussettes à motifs, les belles guitares et les pattes sur les tempes. Billy Sullivan, working class hero",
@@ -662,7 +665,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-74111368",
@@ -961,8 +965,8 @@
    "lon": 3.16888,
    "start": "2027-01-30T10:00:00",
    "end": "2027-01-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Caf%C3%A9_Charbon.JPG/1280px-Caf%C3%A9_Charbon.JPG",
+   "image_credit": "Photo : Café Charbon · Original uploader was Olivier2000 at fr.wikipedia / Wikimedia Commons, CC BY-SA 1.0",
    "url": "https://www.reseau-printemps.com/",
    "page_url": null,
    "summary": "À l’issue d’une première vague de sélection, les talents bourguignons montent sur scène à Nevers face au jury et au public pour nous faire découvrir leur univers. Venez découvrir celles et ceux qui feront la scène française de demain et qui finiront peut-être par jouer sur la scène du Printemps de Bourges Crédit Mutuel en avril 2027 !",
@@ -971,7 +975,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-76647122",
@@ -1137,8 +1142,8 @@
    "lon": 3.16888,
    "start": "2027-02-05T10:00:00",
    "end": "2027-02-05T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Caf%C3%A9_Charbon.JPG/1280px-Caf%C3%A9_Charbon.JPG",
+   "image_credit": "Photo : Café Charbon · Original uploader was Olivier2000 at fr.wikipedia / Wikimedia Commons, CC BY-SA 1.0",
    "url": null,
    "page_url": null,
    "summary": "La Ciguë [Berry] C’est au croisement des chemins de terre et des zones industrielles que l’on retrouve ce duo. Une musique où le violon se frotte aux pédales d’effets et à la batterie, des titres originaux et engagés qui mettent le trad au centre et qui rappellent que le parquet est, avant tout, un sol qui tremble sous l’urgence du présent. Rouache [Berry] Des airs du Berry arrachés à la terre et labourés au son des machines pour en extraire un folklore mutant. Le trio nous propose un bal entre",
@@ -1147,7 +1152,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-38282372",
@@ -1269,8 +1275,8 @@
    "lon": 3.16888,
    "start": "2027-02-12T10:00:00",
    "end": "2027-02-12T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Caf%C3%A9_Charbon.JPG/1280px-Caf%C3%A9_Charbon.JPG",
+   "image_credit": "Photo : Café Charbon · Original uploader was Olivier2000 at fr.wikipedia / Wikimedia Commons, CC BY-SA 1.0",
    "url": "https://billetterie.cafe-charbon-nevers.com/share/event/312-MISTER-GANG-CRETE-ET-MOUSTACHE",
    "page_url": null,
    "summary": "MISTER GANG Originaire de l’Essonne, Mister Gang voit le jour en 1990 et s’impose rapidement comme une figure du reggae français. Après plus de 1 000 concerts et plusieurs albums, dont Liberté illégale (1999) et Paris – Lisbonne – Pointe-à-Pitre (2001), le groupe développe un reggae chaleureux et métissé, aux influences roots, ragga, rock, funk et hip-hop, porté par des textes engagés et chantés en plusieurs langues. Le collectif rallume la flamme vingt ans plus tard. Avec neuf musiciens sur",
@@ -1279,7 +1285,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-30a2a267-e83b-3fee-8d35-ab6bee283bb1",
@@ -1478,28 +1485,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (CLB PRODUCTION)"
-  },
-  {
-   "id": "oa-80983507",
-   "title": "Faites l'Apéro pas la Guerre (Tournée)",
-   "category": "party",
-   "venue": "THEATRE MUNICIPAL DE NEVERS",
-   "city": "NEVERS",
-   "lat": 46.988169,
-   "lon": 3.159634,
-   "start": "2027-02-21T18:30:00",
-   "end": "2027-02-21T20:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/faites-lapero-pas-la-guerre-tournee-8550905",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/faites-lapero-pas-la-guerre-tournee-8550905",
-   "summary": "Faut-il rester sobre en toutes circonstances ? Matthieu Jolibert a pris une grande résolution",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "oa-92887483",

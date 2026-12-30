@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:23:07",
+ "generated": "2026-12-30T15:30:07",
  "events": [
   {
    "id": "dt-b8e44c68-61b8-3d39-b860-3d6515c9ee63",
@@ -11,8 +11,8 @@
    "lon": 6.104323,
    "start": "2026-12-06T10:00:00",
    "end": "2027-01-03T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Vue_sur_la_fa%C3%A7ade_Est_du_ch%C3%A2teau_de_Voltaire_depuis_le_jardin_fran%C3%A7ais.jpg/1280px-Vue_sur_la_fa%C3%A7ade_Est_du_ch%C3%A2teau_de_Voltaire_depuis_le_jardin_fran%C3%A7ais.jpg",
+   "image_credit": "Photo : Château de Voltaire · Chateau de Voltaire / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "En décembre, découvrez le fabuleux Noël des Sirènes au château de Voltaire imaginé par E&C Events et Pom'Violette !",
@@ -21,7 +21,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-685cbd43-23d8-3566-bfac-236bd80f147d",
@@ -55,8 +56,8 @@
    "lon": 6.104323,
    "start": "2026-12-31T14:30:00",
    "end": "2027-01-02T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Vue_sur_la_fa%C3%A7ade_Est_du_ch%C3%A2teau_de_Voltaire_depuis_le_jardin_fran%C3%A7ais.jpg/1280px-Vue_sur_la_fa%C3%A7ade_Est_du_ch%C3%A2teau_de_Voltaire_depuis_le_jardin_fran%C3%A7ais.jpg",
+   "image_credit": "Photo : Château de Voltaire · Chateau de Voltaire / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Profitez des derniers jours de l'exposition pour parcourir avec notre médiatrice l’exposition Candide et redécouvrez avec elle l’histoire de cet ouvrage emblématique de Voltaire qui prit forme dans ses demeures des Délices et de Ferney",
@@ -65,7 +66,8 @@
    "hours": "2 dates : jeu. 31 déc. et sam. 2 janv.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-18760e37-fdf1-3425-afa1-0314721a54ba",
@@ -154,6 +156,34 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-patinoire-du-village-gourmand-a-divonne-place-perdtemps-divonne-les-bains-2027-01-02",
+   "title": "Patinoire du Village Gourmand à Divonne",
+   "category": "family",
+   "venue": "Place Perdtemps",
+   "city": "Divonne-les-Bains",
+   "lat": 46.356963,
+   "lon": 6.144638,
+   "start": "2027-01-02T10:00:00",
+   "end": "2027-01-02T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.paysdegex-montsjura.com/agenda/la-patinoire-du-village-gourmand/",
+   "page_url": "https://www.paysdegex-montsjura.com/agenda/la-patinoire-du-village-gourmand/",
+   "summary": "Patinoire de glace et chalets gourmands au centre de Divonne",
+   "price_from": 6.0,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "place Perdtemps, 01220 Divonne-les-Bains",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-69e1dfd3-7a4a-319c-a68b-52edaaef9b50",
@@ -605,8 +635,8 @@
    "lon": 6.236584,
    "start": "2027-01-16T20:30:00",
    "end": "2027-01-16T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.chateau-rouge.net/wp-content/uploads/2021/08/Chateau-Rouge-%C2%A9-Gilles-Bertrand-scaled.jpg",
+   "image_credit": "Photo : Château Rouge - Grande Salle · site officiel",
    "url": "https://openagenda.com/fnac-spectacles/events/zelie-tournee-6362295",
    "page_url": "https://openagenda.com/fnac-spectacles/events/zelie-tournee-6362295",
    "summary": "Présenté par W LIVE (2-010421 (L2) et 3-010420 (L3)).Poings serrés, sourcils froncés, intense et bouillonnante, Zélie chante et danse sa force et sa sensibilité dominante sur des chansons",
@@ -615,29 +645,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-53972483",
-   "title": "Zélie",
-   "category": "culture",
-   "venue": "Château Rouge",
-   "city": "ANNEMASSE",
-   "lat": 46.188796,
-   "lon": 6.235664,
-   "start": "2027-01-16T20:30:00",
-   "end": "2027-01-16T22:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/seeticket/events/zelie-1913192",
-   "page_url": "https://openagenda.com/seeticket/events/zelie-1913192",
-   "summary": "Zélie chante sa force et sa sensibilité. Personnelle et intime, sa plume se fait universelle. Ruptures amoureuses, rapport des jeunes femmes à leurs corps, conséquences du divorce des parents sur",
-   "price_from": 16.8,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "dt-fd3a5cb7-70d1-3e94-bca3-a5a2daa01796",
@@ -737,8 +746,8 @@
    "lon": 6.236584,
    "start": "2027-01-20T20:30:00",
    "end": "2027-01-21T21:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.chateau-rouge.net/wp-content/uploads/2021/08/Chateau-Rouge-%C2%A9-Gilles-Bertrand-scaled.jpg",
+   "image_credit": "Photo : Château Rouge - Grande Salle · site officiel",
    "url": "https://openagenda.com/fnac-spectacles/events/le-menteur-chateau-rouge-annemasse",
    "page_url": "https://openagenda.com/fnac-spectacles/events/le-menteur-chateau-rouge-annemasse",
    "summary": "Présenté par Château Rouge .En 1643, après le succès du Cid, Corneille abandonne les destins tragiques pour la comédie",
@@ -747,7 +756,8 @@
    "hours": "2 dates : mer. 20 et jeu. 21 janv.",
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "dt-fa16f6e5-da0c-3932-9f07-6d416afdedb9",
@@ -869,8 +879,8 @@
    "lon": 6.236346,
    "start": "2027-01-23T20:30:00",
    "end": "2027-01-23T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.chateau-rouge.net/wp-content/uploads/2021/08/Chateau-Rouge-%C2%A9-Gilles-Bertrand-scaled.jpg",
+   "image_credit": "Photo : GRANDE SALLE CHATEAU ROUGE · site officiel",
    "url": "https://openagenda.com/seeticket/events/flavia-coelho-3953410",
    "page_url": "https://openagenda.com/seeticket/events/flavia-coelho-3953410",
    "summary": "Flavia Coelho, artiste franco-brésilienne au talent éclatant, présente un spectacle unique qui allie musique et récit personnel. Entre gouaille fougueuse et passion contagieuse, elle nous invite à",
@@ -879,7 +889,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "dt-a4f8207c-4b53-3dc0-8463-9031676f7683",
@@ -1001,8 +1012,8 @@
    "lon": 6.235664,
    "start": "2027-01-28T20:30:00",
    "end": "2027-01-28T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.chateau-rouge.net/wp-content/uploads/2021/08/Chateau-Rouge-%C2%A9-Gilles-Bertrand-scaled.jpg",
+   "image_credit": "Photo : Château Rouge · site officiel",
    "url": "https://openagenda.com/seeticket/events/gallowstreet-793970",
    "page_url": "https://openagenda.com/seeticket/events/gallowstreet-793970",
    "summary": "Gallowstreet, c'est une fanfare futuriste qui produit de véritables collisions electro. Cuivres, batterie et synthétiseurs se transforment en véritable machine à groover qui marie l'énergie de la",
@@ -1011,7 +1022,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "dt-e961ba8c-3a97-30f8-90fb-262c8682d2ee",
@@ -1177,8 +1189,8 @@
    "lon": 6.235368,
    "start": "2027-02-05T20:30:00",
    "end": "2027-02-05T20:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.chateau-rouge.net/wp-content/uploads/2021/08/Chateau-Rouge-%C2%A9-Gilles-Bertrand-scaled.jpg",
+   "image_credit": "Photo : CHATEAU ROUGE - SALLE DE CONCERT · site officiel",
    "url": "https://www.ticketmaster.fr/fr/manifestation/brain-damage-x-sir-jean-mahom-billet/idmanif/670492/idseance/4400154",
    "page_url": "https://openagenda.com/fnac-spectacles/events/brain-damage-x-sir-jean",
    "summary": "BRAIN DAMAGE X SIR JEAN MAHOM à Annemasse, CHATEAU ROUGE - SALLE DE CONCERT",
@@ -1187,7 +1199,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "dt-3c96c7bf-5ed2-3d29-aaf3-12ebe27ca728",
@@ -1265,8 +1278,8 @@
    "lon": 6.10714,
    "start": "2027-02-07T16:30:00",
    "end": "2027-02-07T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Temple_Protestant_Ferney_Voltaire_1.jpg/1280px-Temple_Protestant_Ferney_Voltaire_1.jpg",
+   "image_credit": "Photo : Temple de Ferney-Voltaire · Chabe01 / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Concert organisé par l'association des Amis de l'orgue du temple de Ferney-Voltaire",
@@ -1275,7 +1288,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-5cf09441-32b8-3967-b515-2f53481874c6",
@@ -1397,8 +1411,8 @@
    "lon": 6.236584,
    "start": "2027-02-11T20:30:00",
    "end": "2027-02-11T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.chateau-rouge.net/wp-content/uploads/2021/08/Chateau-Rouge-%C2%A9-Gilles-Bertrand-scaled.jpg",
+   "image_credit": "Photo : Château Rouge - Grande Salle · site officiel",
    "url": "https://openagenda.com/fnac-spectacles/events/assassin-tournee-7813702",
    "page_url": "https://openagenda.com/fnac-spectacles/events/assassin-tournee-7813702",
    "summary": "Assassin est un groupe mythique de hip-hop français, fondé à Paris au milieu des années 1980, emmené par son leader charismatique Rockin’ Squat, figure majeure du rap engagé en France",
@@ -1407,29 +1421,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-43345108",
-   "title": "Assassin",
-   "category": "concert",
-   "venue": "Château Rouge",
-   "city": "ANNEMASSE",
-   "lat": 46.188796,
-   "lon": 6.235664,
-   "start": "2027-02-11T20:30:00",
-   "end": "2027-02-11T22:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/seeticket/events/assassin-7655512",
-   "page_url": "https://openagenda.com/seeticket/events/assassin-7655512",
-   "summary": "Figure de proue du mouvement hip hop en France dans les années 80, Assassin est le premier groupe de rap à décrocher un disque d'or en totale indépendance. En 2026, le mythique groupe de Rockin'",
-   "price_from": 18.8,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "dt-fcb5f1bc-699b-3a5e-a6f9-cf9fe1d1c1f8",
@@ -1727,8 +1720,8 @@
    "lon": 6.099136,
    "start": "2027-02-20T19:30:00",
    "end": "2027-03-15T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Vue_sur_la_fa%C3%A7ade_Est_du_ch%C3%A2teau_de_Voltaire_depuis_le_jardin_fran%C3%A7ais.jpg/1280px-Vue_sur_la_fa%C3%A7ade_Est_du_ch%C3%A2teau_de_Voltaire_depuis_le_jardin_fran%C3%A7ais.jpg",
+   "image_credit": "Photo : Château de Voltaire · Chateau de Voltaire / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Le festival Antigel fait une nouvelle halte dans la ville de Ferney-Voltaire ! Découvrez le concert de Spafford Campbell, un duo qui fait dialoguer violon et guitare ! Dans le cadre de la saison culturelle au pays de Voltaire",
@@ -1737,7 +1730,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-44103152",

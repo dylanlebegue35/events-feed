@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:27:50",
+ "generated": "2026-12-30T15:34:45",
  "events": [
   {
    "id": "dt-ff96cf5a-7532-35ea-936d-f5052220fc82",
@@ -319,8 +319,8 @@
    "lon": 1.35309,
    "start": "2027-01-01T09:00:00",
    "end": "2027-01-04T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Plaine_africaine_beauval.jpg/1280px-Plaine_africaine_beauval.jpg",
+   "image_credit": "Photo : ZooParc de Beauval Avenue du Blanc · Daniel Jolivet / Wikimedia Commons, CC BY 2.0",
    "url": "https://www.zoobeauval.com/noel-a-beauval",
    "page_url": null,
    "summary": "Illuminations de Noël au ZooParc de Beauval, un rendez-vous éblouissant et féerique !",
@@ -329,7 +329,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-41c69442-d1bf-357e-b342-a6af1091137b",
@@ -1133,8 +1134,8 @@
    "lon": 0.96891,
    "start": "2027-02-13T14:00:00",
    "end": "2027-02-13T18:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.maisonbotanique.com/wp-content/uploads/2023/01/IMG_0508-3.jpg",
+   "image_credit": "Photo : Maison Botanique · site officiel",
    "url": "https://openagenda.com/territoires-vendomois/events/stage-boule-lumineuse-en-laine-feutree-a-boursay",
    "page_url": "https://openagenda.com/territoires-vendomois/events/stage-boule-lumineuse-en-laine-feutree-a-boursay",
    "summary": "Créez votre boule lumineuse. Stage : boule lumineuse en laine feutrée à Boursay. Créez votre propre boule lumineuse en laine feutrée lors de ce stage créatif. Réservation obligatoire. Formatrice",
@@ -1143,7 +1144,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Vendôme Tourisme)"
+   "source": "OpenAgenda (Vendôme Tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-61888102",
@@ -1342,6 +1344,28 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "oa-81343886",
+   "title": "Théâtre « Tout le plaisir est pour nous » à Droué",
+   "category": "theatre",
+   "venue": "Espace socio culturel",
+   "city": "Droué",
+   "lat": 48.039707,
+   "lon": 1.074188,
+   "start": "2027-02-28T15:00:00",
+   "end": "2027-02-28T17:00:00",
+   "image": "https://img.openagenda.com/main/357755eb4c5b41789bdf395b06eb6218.base.image.jpg",
+   "image_credit": "Office de Tourisme de Vendôme",
+   "url": "https://openagenda.com/vendome-tourisme/events/theatre-tout-le-plaisir-est-pour-nous-a-droue",
+   "page_url": "https://openagenda.com/vendome-tourisme/events/theatre-tout-le-plaisir-est-pour-nous-a-droue",
+   "summary": "65éme saison théâtrale de l’amicale Laïque de Naveil avec la pièce « Tout le plaisir est pour nous » de de Ray Cooney & John Chapman, adaptation de Sébastien Castro pour une comédie en 2 actes",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Vendôme Tourisme)"
   }
  ]
 }

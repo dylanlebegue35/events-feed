@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:26:44",
+ "generated": "2026-12-30T15:33:40",
  "events": [
   {
    "id": "dt-e4978b41-8ce1-3a76-a721-c3a2bffb44bc",
@@ -231,8 +231,8 @@
    "lon": 1.353068,
    "start": "2027-01-15T19:30:00",
    "end": "2027-05-14T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Stade_Sapiac_-_Tribune_Pr%C3%A9sidentielle.jpg/1280px-Stade_Sapiac_-_Tribune_Pr%C3%A9sidentielle.jpg",
+   "image_credit": "Photo : Stade de Sapiac · DadC82 / Wikimedia Commons, CC BY-SA 3.0",
    "url": null,
    "page_url": null,
    "summary": "Vibrez et venez vivre l'expérience des matchs de l'USM en PRO D2 à domicile à la cuvette de Sapiac !",
@@ -241,7 +241,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7oOxA",
@@ -442,6 +443,34 @@
    "source": "OpenAgenda (Suzon Mouilleau, conteuse)"
   },
   {
+   "id": "rdv-concert-d-eleves-des-cles-musicales-ecole-de-musique-du-quercy-caussadais-ca-2027-01-28",
+   "title": "Concert d'élèves des Clés Musicales",
+   "category": "concert",
+   "venue": "École de musique du Quercy Caussadais",
+   "city": "Caussade",
+   "lat": 44.160777,
+   "lon": 1.540806,
+   "start": "2027-01-28T18:30:00",
+   "end": "2027-01-28T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.quercycaussadais.fr/agenda/articles/concert-deleves",
+   "page_url": "https://www.quercycaussadais.fr/agenda/articles/concert-deleves",
+   "summary": "Soirée de musiques actuelles amplifiées par les élèves de l'école de musique",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "4 Rue Lavoisier, 82300 Caussade",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-299e5605-6e94-340e-9cec-384c5b62fcc2",
    "title": "Fête de la truffe à Lalbenque",
    "category": "fair",
@@ -583,8 +612,8 @@
    "lon": 1.353625,
    "start": "2027-01-31T17:00:00",
    "end": "2027-01-31T19:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Montauban_-_Olympe_de_Gouges_theater.jpg/1280px-Montauban_-_Olympe_de_Gouges_theater.jpg",
+   "image_credit": "Photo : THEATRE OLYMPE DE GOUGES · Didier Descouens / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://openagenda.com/fnac-spectacles/events/quatuor-zaide-9079969",
    "page_url": "https://openagenda.com/fnac-spectacles/events/quatuor-zaide-9079969",
    "summary": "Le très en vue Quatuor Zaïde affirme avec éclat sa singularité inspirante au gré d’une carrière internationale qui le conduit dans les plus prestigieuses salles du monde",
@@ -593,7 +622,64 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-audition-clarinette-flute-traversiere-et-ecole-de-musique-du-quercy-caussadais-ca-2027-02-03",
+   "title": "Audition clarinette, flûte traversière et saxophone",
+   "category": "concert",
+   "venue": "École de musique du Quercy Caussadais",
+   "city": "Caussade",
+   "lat": 44.160777,
+   "lon": 1.540806,
+   "start": "2027-02-03T15:00:00",
+   "end": "2027-02-03T16:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.quercycaussadais.fr/agenda/articles/auditions-clarinette-flute-traversiere-et-saxophone",
+   "page_url": "https://www.quercycaussadais.fr/agenda/articles/auditions-clarinette-flute-traversiere-et-saxophone",
+   "summary": "Audition-concert des élèves de l'école de musique Les clés musicales",
+   "price_from": 0.0,
+   "free": true,
+   "price_note": "entrée libre et gratuite",
+   "hours": null,
+   "address": "4 Rue Lavoisier, 82300 Caussade",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-audition-guitare-et-musiques-actuelles-ecole-de-musique-du-quercy-caussadais-ca-2027-02-04",
+   "title": "Audition guitare et musiques actuelles",
+   "category": "concert",
+   "venue": "École de musique du Quercy Caussadais",
+   "city": "Caussade",
+   "lat": 44.160777,
+   "lon": 1.540806,
+   "start": "2027-02-04T18:30:00",
+   "end": "2027-02-04T19:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.quercycaussadais.fr/agenda/articles/auditions-classes-guitare-et-musiques-actuelles",
+   "page_url": "https://www.quercycaussadais.fr/agenda/articles/auditions-classes-guitare-et-musiques-actuelles",
+   "summary": "Audition-concert des classes de guitare et de musiques actuelles",
+   "price_from": 0.0,
+   "free": true,
+   "price_note": "entrée libre et gratuite",
+   "hours": null,
+   "address": "4 Rue Lavoisier, 82300 Caussade",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-45a7c0cc-686a-3a51-a954-14232b88f915",

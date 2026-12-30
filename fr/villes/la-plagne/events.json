@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:27:09",
+ "generated": "2026-12-30T15:34:06",
  "events": [
   {
    "id": "dt-63c46c3e-fb5b-3bcd-bc4e-0f0338efe824",
@@ -44,6 +44,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-olympiades-givrees-plagne-soleil-la-plagne-tarentaise-2026-12-30",
+   "title": "Olympiades givrées",
+   "category": "family",
+   "venue": "Plagne Soleil",
+   "city": "La Plagne Tarentaise",
+   "lat": 45.508157,
+   "lon": 6.686639,
+   "start": "2026-12-30T16:30:00",
+   "end": "2026-12-30T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/olympiades-givrees-2",
+   "page_url": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/olympiades-givrees-2",
+   "summary": "Jeux et défis en plein air avec les animateurs de l'office de tourisme",
+   "price_from": null,
+   "free": true,
+   "price_note": "gratuit",
+   "hours": null,
+   "address": "Plagne Soleil, 73210 La Plagne Tarentaise",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "rdv-tournoi-de-jeux-video-a-la-mediatheque-de-val-d-isere-mediatheque-maison-de-val-val-d-2026-12-30",
@@ -201,8 +229,8 @@
    "lon": 6.566993,
    "start": "2026-12-31T16:30:00",
    "end": "2026-12-31T18:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://www.chaudanne.com/wp-content/themes/diadao-106-sdkcustom-chaudanne/assets/images/homepage/chaudanne-homepage-winter-mobile.webp",
+   "image_credit": "Photo : La Chaudanne, Méribel · site officiel",
    "url": "https://www.meribel.net/apidae/warm-up-du-nouvel-an/",
    "page_url": "https://www.meribel.net/apidae/warm-up-du-nouvel-an/",
    "summary": "Après-ski avec DJ Rio avant le réveillon",
@@ -218,7 +246,8 @@
     "soirée",
     "ski"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Site officiel du lieu",
+   "image_lieu": true
   },
   {
    "id": "rdv-nouvel-an-de-courchevelle-les-femmes-aux-platines-courchevel-12-31",
@@ -427,8 +456,8 @@
    "lon": 6.907062,
    "start": "2026-12-31T20:00:00",
    "end": "2026-12-31T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lac_de_Tignes_2.jpg/1280px-Lac_de_Tignes_2.jpg",
+   "image_credit": "Photo : Tignes le Lac · Tiia Monto / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.tignes.net/agenda/evenements/nouvel-an",
    "page_url": null,
    "summary": "Une soirée festive en plein coeur du domaine de Tignes, à 2100 mètres d’altitude ça vous tente ? Cette année, on met le paquet pour une soirée qui sera mémorable !",
@@ -437,7 +466,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "rdv-nouvel-an-2027-a-arc-1950-les-arcs-2026-12-31",
@@ -584,6 +614,34 @@
    "source": "Site officiel du lieu"
   },
   {
+   "id": "rdv-la-nuit-du-pompon-rouge-reveillon-front-de-neige-de-plagne-bellecote-la-pl-2026-12-31",
+   "title": "La Nuit du Pompon Rouge (réveillon)",
+   "category": "party",
+   "venue": "Front de neige de Plagne Bellecôte",
+   "city": "La Plagne Tarentaise",
+   "lat": 45.513568,
+   "lon": 6.697876,
+   "start": "2026-12-31T22:30:00",
+   "end": "2027-01-01T01:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/la-nuit-du-pompon-rouge",
+   "page_url": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/la-nuit-du-pompon-rouge",
+   "summary": "Réveillon en plein air sur le front de neige : DJ sets et feu d'artifice à minuit",
+   "price_from": null,
+   "free": false,
+   "price_note": null,
+   "hours": null,
+   "address": "Bellecôte, 73210 La Plagne Tarentaise",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "party"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-reveillon-en-live-au-rambler-avec-hook-meribel-12-31",
    "title": "Réveillon en live au Rambler avec Hook",
    "category": "party",
@@ -609,6 +667,34 @@
    "tags": [
     "soirée",
     "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-disco-plagnou-place-du-carreau-les-coches-la-plagne-t-2027-01-01",
+   "title": "Disco Plagnou",
+   "category": "family",
+   "venue": "Place du Carreau, Les Coches",
+   "city": "La Plagne Tarentaise",
+   "lat": 45.554286,
+   "lon": 6.730564,
+   "start": "2027-01-01T17:00:00",
+   "end": "2027-01-01T18:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/disco-plagnou",
+   "page_url": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/disco-plagnou",
+   "summary": "Boum en plein air pour petits et grands avec la mascotte Plagnou",
+   "price_from": null,
+   "free": true,
+   "price_note": "gratuit",
+   "hours": null,
+   "address": "Les Coches, 73210 La Plagne Tarentaise",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
    ],
    "source": "Site officiel du lieu"
   },
@@ -661,35 +747,6 @@
     "fat bike",
     "gratuit",
     "chaque dimanche"
-   ],
-   "source": "Site officiel du lieu"
-  },
-  {
-   "id": "rdv-marche-du-lundi-val-d-isere-2027-01-04",
-   "title": "Marché hebdomadaire de Val d'Isère",
-   "category": "fair",
-   "venue": "Val Village et centre village",
-   "city": "Val-d'Isère",
-   "lat": 45.4487,
-   "lon": 6.9809,
-   "start": "2027-01-04T09:00:00",
-   "end": "2027-01-04T17:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.valdisere.com/evenements-animations/marche-val-disere-fr-4358533/",
-   "page_url": "https://www.valdisere.com/evenements-animations/marche-val-disere-fr-4358533/",
-   "summary": "Petit marché du lundi au cœur du village : produits locaux et frais, de 9 h jusqu'en fin de journée",
-   "price_from": null,
-   "free": true,
-   "price_note": "Accès libre",
-   "hours": "De 9 h à la fin de journée",
-   "address": "Val Village, 73150 Val-d'Isère",
-   "audience": [
-    "young"
-   ],
-   "tags": [
-    "marché",
-    "chaque lundi"
    ],
    "source": "Site officiel du lieu"
   },
@@ -1158,8 +1215,8 @@
    "lon": 6.848474,
    "start": "2027-01-13T10:00:00",
    "end": "2027-01-13T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Centre_de_La_Rosi%C3%A8re-Montvalezan_en_soir%C3%A9e_%28%C3%A9t%C3%A9_2019%29.JPG/1280px-Centre_de_La_Rosi%C3%A8re-Montvalezan_en_soir%C3%A9e_%28%C3%A9t%C3%A9_2019%29.JPG",
+   "image_credit": "Photo : La Rosière Centre · Florian Pépellin / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://www.freerideworldtour.com/",
    "page_url": null,
    "summary": "Le Freeride World Tour Qualifier 4★ débarque à La Rosière ! Sur la mythique face nord du Mont Valaisan, les meilleurs skieurs et snowboardeurs freeride s'affrontent pour décrocher leur place sur le Freeride World Tour. Spectacle garanti !",
@@ -1168,7 +1225,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-les-60-ans-du-logo-la-plagne-dj-flambe-stade-de-slalom-jean-luc-cretier-plagne-2027-01-13",
+   "title": "Les 60 ans du logo La Plagne : DJ, flambeaux et feu d'artifice",
+   "category": "party",
+   "venue": "Stade de slalom Jean-Luc Crétier, Plagne Centre",
+   "city": "La Plagne Tarentaise",
+   "lat": 45.506069,
+   "lon": 6.675518,
+   "start": "2027-01-13T17:00:00",
+   "end": "2027-01-13T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/les-60-ans-du-logo-la-plagne",
+   "page_url": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/les-60-ans-du-logo-la-plagne",
+   "summary": "Soirée avec DJ set, descente aux flambeaux et feu d'artifice",
+   "price_from": null,
+   "free": true,
+   "price_note": "gratuit",
+   "hours": null,
+   "address": "Plagne Centre, 73210 La Plagne Tarentaise",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "party"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "rdv-bubble-foot-sur-la-neige-a-arc-1950-passerelle-du-prince-des-cimes-arc-1950-les-arcs-2026-12-30-2027-01-13",
@@ -1328,8 +1414,8 @@
    "lon": 6.827539,
    "start": "2027-01-16T10:00:00",
    "end": "2027-01-16T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Arc_1950_and_Arc_2000_from_Bois_de_l%27Ours_piste_%28top%29.jpg/1280px-Arc_1950_and_Arc_2000_from_Bois_de_l%27Ours_piste_%28top%29.jpg",
+   "image_credit": "Photo : Arc 1950 le village · DimiTalen / Wikimedia Commons, CC0",
    "url": null,
    "page_url": null,
    "summary": "A l’occasion de la compétition French Freeride Junior Tour organisée par Evolution 2 Arc 1950 Le Village accueillera du 16 au 22 janvier des jeunes freeriders qui viendront se mesurer sur les meilleurs spots du domaine skiable des Arcs",
@@ -1338,7 +1424,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "rdv-tournoi-de-futsal-adultes-a-val-d-isere-centre-aquasportif-de-val-d-isere-val-d-isere-2027-01-16",
@@ -1432,8 +1519,8 @@
    "lon": 6.827539,
    "start": "2027-01-18T10:00:00",
    "end": "2027-01-18T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Arc_1950_and_Arc_2000_from_Bois_de_l%27Ours_piste_%28top%29.jpg/1280px-Arc_1950_and_Arc_2000_from_Bois_de_l%27Ours_piste_%28top%29.jpg",
+   "image_credit": "Photo : Arc 1950 le village · DimiTalen / Wikimedia Commons, CC0",
    "url": null,
    "page_url": null,
    "summary": "A l’occasion de la compétition French Freeride World Qualifier organisée par Evolution 2 Arc 1950. Le Village accueillera des freeriders du monde entier qui viendront se mesurer sur les meilleurs spots du domaine skiable des Arcs",
@@ -1442,7 +1529,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "rdv-mountain-shaker-festival-de-tignes-tignes-2027-01-19",
@@ -1484,8 +1572,8 @@
    "lon": 6.904305,
    "start": "2027-01-19T15:00:00",
    "end": "2027-01-20T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lac_de_Tignes_2.jpg/1280px-Lac_de_Tignes_2.jpg",
+   "image_credit": "Photo : Tignes le Lac · Tiia Monto / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://tignesmountainshaker.net/event/fise-xperience-series/",
    "page_url": null,
    "summary": "Temps fort incontournable du Mountain Shaker, la tournée FISE World Series s’arrête pour cette année encore à Tignes pour une compétition et un show que vous ne verrez nulle part ailleurs ! Rendez-vous à Tignes les 19 et 20 janvier 2027",
@@ -1494,7 +1582,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "rdv-concerts-et-dj-sets-apres-ski-au-chrismaran-meribel-12-29-2027-01-19",
@@ -1557,8 +1646,8 @@
    "lon": 6.827539,
    "start": "2027-01-20T10:00:00",
    "end": "2027-01-20T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Arc_1950_and_Arc_2000_from_Bois_de_l%27Ours_piste_%28top%29.jpg/1280px-Arc_1950_and_Arc_2000_from_Bois_de_l%27Ours_piste_%28top%29.jpg",
+   "image_credit": "Photo : Arc 1950 le village · DimiTalen / Wikimedia Commons, CC0",
    "url": null,
    "page_url": null,
    "summary": "A l’occasion de la compétition French Freeride World Qualifier organisée par Evolution 2 Arc 1950 Le Village accueillera des freeriders du monde entier qui viendront se mesurer sur les meilleurs spots du domaine skiable des Arcs",
@@ -1567,7 +1656,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "rdv-mountain-shaker-festival-de-tignes-concerts-et-animations-tignes-01-20",
@@ -1966,30 +2056,30 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "rdv-fete-de-la-sainte-agathe-a-montchavin-montchavin-les-coches-2027-02-03",
+   "id": "rdv-fete-de-la-sainte-agathe-a-montchavin-front-de-neige-de-montchavin-la-plagne-t-2027-02-03",
    "title": "Fête de la Sainte-Agathe à Montchavin",
-   "category": "festival",
-   "venue": "Village de Montchavin",
-   "city": "Montchavin-les-Coches",
-   "lat": 45.559415,
-   "lon": 6.73726,
+   "category": "fair",
+   "venue": "Front de neige de Montchavin",
+   "city": "La Plagne Tarentaise",
+   "lat": 45.559897,
+   "lon": 6.735516,
    "start": "2027-02-03T15:00:00",
-   "end": "2027-02-03T18:00:00",
+   "end": "2027-02-03T19:00:00",
    "image": null,
    "image_credit": null,
    "url": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/fete-de-la-sainte-agathe",
    "page_url": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/fete-de-la-sainte-agathe",
-   "summary": "Fête du village : visite guidée, show des moniteurs de ski et bénédiction des skis. Heure de fin estimée",
+   "summary": "Fête de village : sculpture sur bois, jeux, fanfare et visite guidée",
    "price_from": null,
    "free": true,
-   "price_note": null,
-   "hours": "15 h",
-   "address": "Montchavin, 73210 Montchavin-les-Coches",
+   "price_note": "gratuit",
+   "hours": null,
+   "address": "Montchavin, 73210 La Plagne Tarentaise",
    "audience": [
     "young"
    ],
    "tags": [
-    "fête de village"
+    "fair"
    ],
    "source": "Site officiel du lieu"
   },

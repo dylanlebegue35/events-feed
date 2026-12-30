@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:23:56",
+ "generated": "2026-12-30T15:30:55",
  "events": [
   {
    "id": "dt-3d282f0a-d081-3fdf-82db-b4026771853a",
@@ -88,6 +88,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-new-year-reloaded-2-dj-set-groovewax-la-cantine-thones-2027-01-02",
+   "title": "New Year Reloaded 2 : DJ set Groovewax",
+   "category": "party",
+   "venue": "La Cantine",
+   "city": "Thônes",
+   "lat": 45.88113,
+   "lon": 6.325017,
+   "start": "2027-01-02T18:00:00",
+   "end": "2027-01-03T02:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.thonescoeurdesvallees.com/agenda/soiree-new-year-reloaded-2/",
+   "page_url": "https://www.thonescoeurdesvallees.com/agenda/soiree-new-year-reloaded-2/",
+   "summary": "DJ set hip-hop, reggae, dancehall et électro avec Groovewax",
+   "price_from": 6.0,
+   "free": false,
+   "price_note": "6 € sur prévente",
+   "hours": null,
+   "address": "1 Rue des Clefs, 74230 Thônes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "party"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-ce93fcd9-bd7b-3bb0-b47b-60e5623eccf0",
@@ -266,6 +294,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-opera-au-cinema-rusalka-cinema-edelweiss-thones-2027-01-21",
+   "title": "Opéra au cinéma : Rusalka",
+   "category": "cinema",
+   "venue": "Cinéma Edelweiss",
+   "city": "Thônes",
+   "lat": 45.88168,
+   "lon": 6.325795,
+   "start": "2027-01-21T19:30:00",
+   "end": "2027-01-21T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.thonescoeurdesvallees.com/agenda/opera-rusalka/",
+   "page_url": "https://www.thonescoeurdesvallees.com/agenda/opera-rusalka/",
+   "summary": "L'opéra de Dvořák sur grand écran au cinéma de Thônes",
+   "price_from": 14.0,
+   "free": false,
+   "price_note": "16 €, 14 € abonnés",
+   "hours": null,
+   "address": "Passage des Addebouts, 74230 Thônes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "cinema"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7uMrb",
    "title": "Le Connard Parfait n'Existe Pas",
    "category": "theatre",
@@ -310,6 +366,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-theatre-les-naufrages-de-kerivot-espace-cur-des-vallees-thones-2027-01-23",
+   "title": "Théâtre : Les naufragés de Kerivot",
+   "category": "theatre",
+   "venue": "Espace Cœur des Vallées",
+   "city": "Thônes",
+   "lat": 45.880418,
+   "lon": 6.32201,
+   "start": "2027-01-23T20:00:00",
+   "end": "2027-01-23T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.thonescoeurdesvallees.com/agenda/theatre-les-naufrages-de-kerivot/",
+   "page_url": "https://www.thonescoeurdesvallees.com/agenda/theatre-les-naufrages-de-kerivot/",
+   "summary": "Comédie : quatre vacancières parisiennes aux prises avec la pluie bretonne",
+   "price_from": 12.0,
+   "free": false,
+   "price_note": "tarif unique 12 €",
+   "hours": null,
+   "address": "Rue du Pré de Foire, 74230 Thônes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-a1c6a6de-b977-33f2-93a1-56939c2caf66",
    "title": "23e Festival de l'humour : Les Sommets du Rire",
    "category": "festival",
@@ -341,8 +425,8 @@
    "lon": 6.416908,
    "start": "2027-01-31T09:00:00",
    "end": "2027-01-31T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Col_de_Merdassier_%40_Piste_Armoise_01.jpg/1280px-Col_de_Merdassier_%40_Piste_Armoise_01.jpg",
+   "image_credit": "Photo : Col de Merdassier · Rémih / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "À vos raquettes : la prochaine rando hivernale gourmande se déroulera le dimanche 31 janvier 2027 à Manigod !",
@@ -351,7 +435,120 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-exposition-paysages-en-sursis-bernard-ja-salle-des-2-lachat-thones-2027-02-06",
+   "title": "Exposition Paysages en sursis (Bernard Janody)",
+   "category": "expo",
+   "venue": "Salle des 2 Lachat",
+   "city": "Thônes",
+   "lat": 45.88144,
+   "lon": 6.3244,
+   "start": "2027-02-06T09:00:00",
+   "end": "2027-02-06T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.thonescoeurdesvallees.com/agenda/exposition-paysages-en-sursis/",
+   "page_url": "https://www.thonescoeurdesvallees.com/agenda/exposition-paysages-en-sursis/",
+   "summary": "Peintures et collages de Bernard Janody, du 6 février au 13 mars",
+   "price_from": null,
+   "free": true,
+   "price_note": "entrée libre",
+   "hours": null,
+   "address": "1 Rue Blanche, 74230 Thônes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "expo"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-natasha-st-pier-en-piano-voix-espace-cur-des-vallees-thones-2027-02-10",
+   "title": "Natasha St-Pier en piano-voix",
+   "category": "concert",
+   "venue": "Espace Cœur des Vallées",
+   "city": "Thônes",
+   "lat": 45.880418,
+   "lon": 6.32201,
+   "start": "2027-02-10T20:30:00",
+   "end": "2027-02-10T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.thonescoeurdesvallees.com/agenda/concert-natasha-st-pier/",
+   "page_url": "https://www.thonescoeurdesvallees.com/agenda/concert-natasha-st-pier/",
+   "summary": "Natasha St-Pier présente son spectacle piano-voix Mon histoire d'amour c'est vous",
+   "price_from": 25.0,
+   "free": false,
+   "price_note": "de 25 € à 40 €",
+   "hours": null,
+   "address": "Rue du Pré de Foire, 74230 Thônes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-carnaval-de-thones-et-boum-des-enfants-espace-cur-des-vallees-thones-2027-02-13",
+   "title": "Carnaval de Thônes et boum des enfants",
+   "category": "family",
+   "venue": "Espace Cœur des Vallées",
+   "city": "Thônes",
+   "lat": 45.880418,
+   "lon": 6.32201,
+   "start": "2027-02-13T16:30:00",
+   "end": "2027-02-13T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.thonescoeurdesvallees.com/agenda/carnaval/",
+   "page_url": "https://www.thonescoeurdesvallees.com/agenda/carnaval/",
+   "summary": "Défilé vers le centre-ville puis boum animée par un DJ, avec buvette",
+   "price_from": null,
+   "free": true,
+   "price_note": "gratuit",
+   "hours": null,
+   "address": "Rue du Pré de Foire, 74230 Thônes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-soiree-doudoune-dj-sous-chapiteau-place-avet-soiree-sous-chapiteau-thone-2027-02-13",
+   "title": "Soirée doudoune : DJ sous chapiteau",
+   "category": "party",
+   "venue": "Place Avet (soirée sous chapiteau)",
+   "city": "Thônes",
+   "lat": 45.881699,
+   "lon": 6.323133,
+   "start": "2027-02-13T18:00:00",
+   "end": "2027-02-13T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.thonescoeurdesvallees.com/agenda/soiree-doudoune/",
+   "page_url": "https://www.thonescoeurdesvallees.com/agenda/soiree-doudoune/",
+   "summary": "Soirée d'hiver avec tartiflette, vin chaud et DJ sous chapiteau",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Place Avet, 74230 Thônes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "party"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-77095505",
@@ -385,8 +582,8 @@
    "lon": 6.416908,
    "start": "2027-02-24T18:00:00",
    "end": "2027-02-24T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Col_de_Merdassier_%40_Piste_Armoise_01.jpg/1280px-Col_de_Merdassier_%40_Piste_Armoise_01.jpg",
+   "image_credit": "Photo : Col de Merdassier · Rémih / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Pour cette sixième édition, l'Office de Tourisme de Manigod et ses partenaires vous invitent à découvrir l'évolution de la pratique du ski. Cette soirée promet d'être grandiose !",
@@ -395,7 +592,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A737ob",

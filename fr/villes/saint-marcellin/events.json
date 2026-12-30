@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:26:19",
+ "generated": "2026-12-30T15:33:16",
  "events": [
   {
    "id": "dt-f6b32231-5287-3603-b4d7-19184f36dd32",
@@ -55,8 +55,8 @@
    "lon": 5.129378,
    "start": "2026-12-21T14:30:00",
    "end": "2027-01-03T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%C3%89glise_Saint-Paul-l%C3%A8s-Romans_2012-08-26-004.jpg/1280px-%C3%89glise_Saint-Paul-l%C3%A8s-Romans_2012-08-26-004.jpg",
+   "image_credit": "Photo : Eglise · Sequajectrof / Wikimedia Commons, CC BY-SA 3.0",
    "url": null,
    "page_url": null,
    "summary": "La Paroisse St Jacques en Pays de Romans vous invite à découvrir son exposition de crèches au cœur de l'église de Saint Paul les Romans à l'occasion des fêtes de fin d'année. Certains tableaux de Michel Cornu (artiste local) seront également présentés",
@@ -65,7 +65,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-f7b23c7f-fc3e-3988-8f07-c3276fc8621f",
@@ -97,7 +98,7 @@
    "city": "Pont-en-Royans",
    "lat": 45.060775,
    "lon": 5.345335,
-   "start": "2026-12-30T09:00:00",
+   "start": "2026-12-30T14:00:00",
    "end": "2027-01-23T18:00:00",
    "image": "https://img.openagenda.com/main/60af0d74d5f04ebeb23bc1ab1c7c3e28.base.image.jpg",
    "image_credit": "©droits reserves",
@@ -121,8 +122,8 @@
    "lon": 5.118883,
    "start": "2026-12-31T16:00:00",
    "end": "2026-12-31T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Chapelle_Saint-Th%C3%A9obald_de_Gillons_%28Ch%C3%A2tillon-Saint-Jean%29.jpg/1280px-Chapelle_Saint-Th%C3%A9obald_de_Gillons_%28Ch%C3%A2tillon-Saint-Jean%29.jpg",
+   "image_credit": "Photo : Chapelle de Gillons · FredSeiller / Wikimedia Commons, CC0",
    "url": null,
    "page_url": null,
    "summary": "Les Chants de Noël à la chapelle de Gillons sont une rencontre musicale et spirituelle unique avec les moines bénédictins de l'Abbaye Notre-Dame de Triors",
@@ -131,7 +132,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-82d279df-0821-3df5-b9f2-7701f3edd996",
@@ -193,28 +195,6 @@
    "page_url": null,
    "summary": "Le restaurant \"Chez Lapapem\" organise son traditionnel réveillon de la Saint-Sylvestre ! La soirée comprend un cocktail de bienvenue, un banquet gastronomique ainsi qu'une animation musicale assurée par DJ Sam pour danser jusqu'au bout de la nuit !",
    "price_from": 90.0,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-ef9e7ccd-7945-3d69-9dda-7e304d5e1c15",
-   "title": "Réveillon du Jour de l'An",
-   "category": "sport",
-   "venue": "Ensemble Charles Bringuier",
-   "city": "Chatuzange-le-Goubet",
-   "lat": 45.006825,
-   "lon": 5.091793,
-   "start": "2026-12-31T19:00:00",
-   "end": "2026-12-31T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Le CG Pétanque Goubetoise organise son traditionnel réveillon du Jour de l'An avec au programme un repas préparé avec soin par le restaurant Lapapem de Peyrins et une animation musicale par Laser et Son",
-   "price_from": 75.0,
    "free": null,
    "hours": null,
    "audience": [],
@@ -1059,6 +1039,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-comme-une-image-le-diapason-saint-marcellin-2027-01-20",
+   "title": "Comme une image",
+   "category": "family",
+   "venue": "Le Diapason",
+   "city": "Saint-Marcellin",
+   "lat": 45.147623,
+   "lon": 5.322774,
+   "start": "2027-01-20T16:00:00",
+   "end": "2027-01-20T16:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.diapason-saint-marcellin.fr/spectacles/comme-une-image",
+   "page_url": "https://www.diapason-saint-marcellin.fr/spectacles/comme-une-image",
+   "summary": "Spectacle jeune public dès 2 ans : les images d'un livre prennent vie (Cie La Clinquaille)",
+   "price_from": 10.0,
+   "free": false,
+   "price_note": "plein tarif 10 €",
+   "hours": null,
+   "address": "11 Rue Jean Rony, 38160 Saint-Marcellin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-2b39ce58-1943-3650-832f-1d032b694ced",
    "title": "Nuits de la lecture",
    "category": "talks",
@@ -1345,28 +1353,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "dt-59875a9c-ef60-373c-b6a0-89dd8540c2e3",
-   "title": "Gala des Reines",
-   "category": "theatre",
-   "venue": "Complexe Vercors",
-   "city": "Bourg-de-Péage",
-   "lat": 45.038298,
-   "lon": 5.056048,
-   "start": "2027-01-23T19:30:00",
-   "end": "2027-01-23T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Le Gala des Reines est le spectacle annuel du nouvel an organisé en janvier par le club GR Bourg-de-Péage au Complexe Vercors !",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
    "id": "dt-e8674fa9-e2e6-3ce9-9c53-1b19ff4d6b7e",
    "title": "Soirée jeux à la ludothèque",
    "category": "party",
@@ -1587,6 +1573,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-opium-magie-a-huis-clos-le-diapason-saint-marcellin-2027-01-29",
+   "title": "Opium, magie à huis clos",
+   "category": "theatre",
+   "venue": "Le Diapason",
+   "city": "Saint-Marcellin",
+   "lat": 45.147623,
+   "lon": 5.322774,
+   "start": "2027-01-29T20:30:00",
+   "end": "2027-01-29T21:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.diapason-saint-marcellin.fr/spectacles/opium-1",
+   "page_url": "https://www.diapason-saint-marcellin.fr/spectacles/opium-1",
+   "summary": "Expérience de magie immersive dès 10 ans par la compagnie 32 novembre",
+   "price_from": 20.0,
+   "free": false,
+   "price_note": "plein tarif 20 €, séances à 18 h et 20 h 30",
+   "hours": null,
+   "address": "11 Rue Jean Rony, 38160 Saint-Marcellin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-35ecb736-8ac4-3668-8c97-725ae941130f",
    "title": "Visite guidée : L'église Notre-Dame de Lourdes",
    "category": "culture",
@@ -1596,8 +1610,8 @@
    "lon": 5.053961,
    "start": "2027-01-30T10:30:00",
    "end": "2027-01-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Romans-sur-Is%C3%A8re_Notre_Dame_de_Lourdes.jpg/1280px-Romans-sur-Is%C3%A8re_Notre_Dame_de_Lourdes.jpg",
+   "image_credit": "Photo : Devant l'église Notre Dame de Lourdes · Aimelaime / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Construite entre 1937 et 1940, l'église Notre-Dame de Lourdes est l'un des rares exemples d'église Art déco sur le territoire. Les choix artistiques des décors peints, des vitraux et de son autel révèlent un ensemble résolument moderne",
@@ -1606,7 +1620,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-opium-magie-a-huis-clos-seances-du-same-le-diapason-saint-marcellin-2027-01-30",
+   "title": "Opium, magie à huis clos (séances du samedi)",
+   "category": "theatre",
+   "venue": "Le Diapason",
+   "city": "Saint-Marcellin",
+   "lat": 45.147623,
+   "lon": 5.322774,
+   "start": "2027-01-30T17:00:00",
+   "end": "2027-01-30T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.diapason-saint-marcellin.fr/spectacles/opium-4",
+   "page_url": "https://www.diapason-saint-marcellin.fr/spectacles/opium-4",
+   "summary": "Magie à huis clos dès 10 ans, avec des séances à 11 h, 14 h 30 et 17 h",
+   "price_from": 20.0,
+   "free": false,
+   "price_note": "plein tarif 20 €, séances à 11 h, 14 h 30 et 17 h",
+   "hours": null,
+   "address": "11 Rue Jean Rony, 38160 Saint-Marcellin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-a30c9834-a607-3106-bebc-50e8d370589d",
@@ -1646,28 +1689,6 @@
    "page_url": null,
    "summary": "Venez écouter Michel Avallone, accompagné de Stéphanie Meyer et Fred Jaupart, dans un répertoire mêlant tendresse, émotion, poésie et fraternité",
    "price_from": 10.0,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-3d65aa2a-a0e7-3808-9bf0-438de8cddac2",
-   "title": "Film de romance d’art & d’essai - Romans d'Amour Festival",
-   "category": "festival",
-   "venue": "Cinéma Lumière",
-   "city": "Romans-sur-Isère",
-   "lat": 45.046353,
-   "lon": 5.050532,
-   "start": "2027-02-02T20:00:00",
-   "end": "2027-02-02T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Dans le cadre du Romans d'Amour Festival Film non défini (en principe en sortie nationale)",
-   "price_from": 8.0,
    "free": null,
    "hours": null,
    "audience": [],
@@ -1756,28 +1777,6 @@
    "page_url": null,
    "summary": "Cette conférence s’adresse à tous ceux qui souhaitent acquérir ou réviser les connaissances pratiques fondamentales sur la neige, le manteau neigeux et les avalanches, quelle que soit sa pratique",
    "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-9c05c930-4efb-3d9a-ba54-13dc4b12b2b5",
-   "title": "Soirée théâtre : \"Un chien dans un jeu de fille\"",
-   "category": "sport",
-   "venue": "Salle Charles Bringuier",
-   "city": "Chatuzange-le-Goubet",
-   "lat": 45.006825,
-   "lon": 5.091793,
-   "start": "2027-02-05T20:30:00",
-   "end": "2027-02-05T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": null,
-   "page_url": null,
-   "summary": "Une comédie pleine d’humour, de tendresse et de situations improbables... avec forcément un peu de mordant !",
-   "price_from": 20.0,
    "free": null,
    "hours": null,
    "audience": [],
@@ -1959,6 +1958,34 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "rdv-force-tendresse-le-diapason-saint-marcellin-2027-02-12",
+   "title": "Force Tendresse",
+   "category": "theatre",
+   "venue": "Le Diapason",
+   "city": "Saint-Marcellin",
+   "lat": 45.147623,
+   "lon": 5.322774,
+   "start": "2027-02-12T20:00:00",
+   "end": "2027-02-12T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.diapason-saint-marcellin.fr/spectacles/force-tendresse",
+   "page_url": "https://www.diapason-saint-marcellin.fr/spectacles/force-tendresse",
+   "summary": "Spectacle de danse et d'arts numériques dès 6 ans (Cie I Wanna Be)",
+   "price_from": 12.0,
+   "free": false,
+   "price_note": "14 €, réduit 12 €",
+   "hours": null,
+   "address": "11 Rue Jean Rony, 38160 Saint-Marcellin",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-decff40c-0062-3c90-b418-1c940d068eda",
@@ -2168,8 +2195,8 @@
    "lon": 5.07308,
    "start": "2027-02-27T10:30:00",
    "end": "2027-02-27T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Eglise_de_Pizan%C3%A7on.jpg/1280px-Eglise_de_Pizan%C3%A7on.jpg",
+   "image_credit": "Photo : Devant l'église Saint-Michel de Pizançon · Mairie de Chatuzange le Goubet / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Suivez notre guide-conférencier au cœur de Pizançon pour une visite historique de ce charmant village",
@@ -2178,7 +2205,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   }
  ]
 }

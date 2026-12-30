@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:23:16",
+ "generated": "2026-12-30T15:30:16",
  "events": [
   {
    "id": "dt-56719f84-4817-346a-b070-13dacd478be4",
@@ -33,8 +33,8 @@
    "lon": 4.815537,
    "start": "2026-12-30T10:00:00",
    "end": "2027-02-06T16:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sucriere-2011.JPG/1280px-Sucriere-2011.JPG",
+   "image_credit": "Photo : LA SUCRIERE · Bourrel / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/exposition-robert-doisneau-billet/idmanif/658717/idseance/4334688",
    "page_url": null,
    "summary": "EXPOSITION ROBERT DOISNEAU à Lyon, LA SUCRIERE",
@@ -43,7 +43,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
+  },
+  {
+   "id": "web-le-sucre-lyon-gar-on-sauvage-r-veillon-2026-12-31-ddb9b4e7",
+   "title": "Garçon Sauvage - Réveillon",
+   "category": "party",
+   "venue": "Le Sucre",
+   "city": "Lyon",
+   "lat": 45.7366,
+   "lon": 4.8151,
+   "start": "2026-12-31T10:00:00",
+   "end": "2026-12-31T10:00:00",
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
+   "page_url": "https://le-sucre.eu/events/garcon-sauvage-nye/",
+   "url": "https://le-sucre.eu/events/garcon-sauvage-nye/",
+   "summary": "Réveillon avec Garçon Sauvage, L'Homme Seul, Lana Cotta, La Drag, Milf Ta Mère et ZANNI LALUNE",
+   "price_from": null,
+   "free": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée"
+   ],
+   "source": "Le Sucre (Lyon)",
+   "end_known": null,
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "fb-3516039271890651",
@@ -68,35 +97,6 @@
    "source": "Facebook (relevé)"
   },
   {
-   "id": "rdv-reveillon-garcon-sauvage-au-sucre-le-sucre-lyon-2026-12-31",
-   "title": "Réveillon Garçon Sauvage au Sucre",
-   "category": "party",
-   "venue": "Le Sucre",
-   "city": "Lyon",
-   "lat": 45.737057,
-   "lon": 4.815269,
-   "start": "2026-12-31T22:30:00",
-   "end": "2027-01-01T05:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://le-sucre.eu/events/garcon-sauvage-nye/",
-   "page_url": "https://le-sucre.eu/events/garcon-sauvage-nye/",
-   "summary": "Le réveillon du 31 avec DJs et performances drag",
-   "price_from": null,
-   "free": null,
-   "price_note": null,
-   "hours": "À 22 h 30",
-   "address": "50 Quai Rambaud, 69002 Lyon",
-   "audience": [
-    "young"
-   ],
-   "tags": [
-    "soirée",
-    "entre potes"
-   ],
-   "source": "Site officiel du lieu"
-  },
-  {
    "id": "web-le-sucre-lyon-club-69-2027-01-02-2a3946e3",
    "title": "Club 69",
    "category": "party",
@@ -106,7 +106,7 @@
    "lon": 4.8151,
    "start": "2027-01-02T10:00:00",
    "end": "2027-01-02T10:00:00",
-   "image": null,
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/club-69/",
    "url": "https://le-sucre.eu/events/club-69/",
    "summary": "Soirée electronic acid house braindance avec Mézigue b2b Binary Digit",
@@ -120,8 +120,9 @@
    ],
    "source": "Le Sucre (Lyon)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-95119010",
@@ -133,8 +134,8 @@
    "lon": 4.832246,
    "start": "2027-01-02T16:35:00",
    "end": "2027-01-02T18:35:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Matmut_stadium_de_gerland.jpg/1280px-Matmut_stadium_de_gerland.jpg",
+   "image_credit": "Photo : Matmut Stadium · Cessna69 / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://openagenda.com/fnac-spectacles/events/lou-rugby-saison-20262027-9759778",
    "page_url": "https://openagenda.com/fnac-spectacles/events/lou-rugby-saison-20262027-9759778",
    "summary": "LOU RUGBYTop 14 - Saison 2026/2027Date et heure non contractuelles, susceptibles d'être modifiées. Aucun remboursement en cas de report",
@@ -143,7 +144,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A73ePs",
@@ -155,8 +157,8 @@
    "lon": 4.82905,
    "start": "2027-01-02T16:35:00",
    "end": "2027-01-02T16:35:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Matmut_stadium_de_gerland.jpg/1280px-Matmut_stadium_de_gerland.jpg",
+   "image_credit": "Photo : MATMUT STADIUM DE GERLAND - LYON · Cessna69 / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/lou-rugby-racing-92-billet/idmanif/681988/idseance/4482971",
    "page_url": null,
    "summary": "LOU RUGBY / RACING 92 à Lyon, MATMUT STADIUM DE GERLAND - LYON",
@@ -165,65 +167,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
-   "id": "rdv-mezigue-b2b-binary-digit-le-sucre-lyon-2027-01-02",
-   "title": "Mézigue b2b Binary Digit",
+   "id": "web-le-sucre-lyon-s-society-2027-01-03-cca38a25",
+   "title": "S.society",
    "category": "party",
    "venue": "Le Sucre",
    "city": "Lyon",
-   "lat": 45.737057,
-   "lon": 4.815269,
-   "start": "2027-01-02T23:00:00",
-   "end": "2027-01-03T05:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://le-sucre.eu/events/club-69/",
-   "page_url": "https://le-sucre.eu/events/club-69/",
-   "summary": "Soirée électro et acid au Sucre",
-   "price_from": null,
-   "free": null,
-   "price_note": null,
-   "hours": "À 23 h",
-   "address": "50 Quai Rambaud, 69002 Lyon",
-   "audience": [
-    "young"
-   ],
-   "tags": [
-    "soirée",
-    "entre potes"
-   ],
-   "source": "Site officiel du lieu"
-  },
-  {
-   "id": "rdv-s-society-caline-pawlowski-le-sucre-lyon-2027-01-03",
-   "title": "S.society : Caline + Pawlowski",
-   "category": "party",
-   "venue": "Le Sucre",
-   "city": "Lyon",
-   "lat": 45.737057,
-   "lon": 4.815269,
-   "start": "2027-01-03T18:00:00",
-   "end": "2027-01-04T00:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://le-sucre.eu/events/s-society-171/",
+   "lat": 45.7366,
+   "lon": 4.8151,
+   "start": "2027-01-03T10:00:00",
+   "end": "2027-01-03T10:00:00",
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/s-society-171/",
-   "summary": "Trance et acid le dimanche",
+   "url": "https://le-sucre.eu/events/s-society-171/",
+   "summary": "Soirée bouncy trance acid avec DJ Caline Pawlowski, Tess Kamu",
    "price_from": null,
    "free": null,
-   "price_note": null,
-   "hours": "À 18 h",
-   "address": "50 Quai Rambaud, 69002 Lyon",
    "audience": [
     "young"
    ],
    "tags": [
-    "soirée",
-    "entre potes"
+    "soirée"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Le Sucre (Lyon)",
+   "end_known": null,
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "rdv-blind-test-du-lundi-au-ninkasi-grand-parilly-2027-01-04",
@@ -276,6 +249,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-terreur-au-theatre-ponsard-theatre-francois-pon-vienne-2027-01-07",
+   "title": "Terreur, au Théâtre Ponsard",
+   "category": "theatre",
+   "venue": "Théâtre François Ponsard",
+   "city": "Vienne",
+   "lat": 45.524983,
+   "lon": 4.876554,
+   "start": "2027-01-07T20:30:00",
+   "end": "2027-01-07T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/terreur",
+   "page_url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/terreur",
+   "summary": "Un procès au théâtre où le public joue le rôle du jury",
+   "price_from": 12.0,
+   "free": false,
+   "price_note": "de 12 à 28 €",
+   "hours": null,
+   "address": "4 rue Chantelouve, 38200 Vienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "web-le-sucre-lyon-club-x-crush-2027-01-08-de3bc1bd",
    "title": "Club x Crush",
    "category": "party",
@@ -285,7 +286,7 @@
    "lon": 4.8151,
    "start": "2027-01-08T10:00:00",
    "end": "2027-01-08T10:00:00",
-   "image": null,
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/club-x-crush-2/",
    "url": "https://le-sucre.eu/events/club-x-crush-2/",
    "summary": "Soirée R&B Afro house avec Bonka, DJ Lilli, Musa Louis Romeo et SANTO",
@@ -299,8 +300,9 @@
    ],
    "source": "Le Sucre (Lyon)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "fb-2100839147233089",
@@ -334,8 +336,8 @@
    "lon": 4.839938,
    "start": "2027-01-08T20:00:00",
    "end": "2027-01-08T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://halle-tony-garnier.fr/storage/42725/conversions/seo-accueil-seo.jpg",
+   "image_credit": "Photo : Halle Tony Garnier · site officiel",
    "url": "https://openagenda.com/seeticket/events/goldmen-7928620",
    "page_url": "https://openagenda.com/seeticket/events/goldmen-7928620",
    "summary": "Actuellement en tournée événement, rassemblant des centaines de milliers de fans à travers la France, les GOLDMEN seront de retour en 2026pour un nouveau show 100% tubes, de l'univers de",
@@ -344,7 +346,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "oa-92846211",
@@ -370,6 +373,34 @@
    "image_lieu": true
   },
   {
+   "id": "rdv-visite-du-chateau-de-roussillon-chateau-de-roussillo-roussillon-2027-01-09",
+   "title": "Visite du château de Roussillon",
+   "category": "culture",
+   "venue": "Château de Roussillon",
+   "city": "Roussillon",
+   "lat": 45.373446,
+   "lon": 4.8112,
+   "start": "2027-01-09T09:30:00",
+   "end": "2027-01-09T11:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://ville-roussillon-isere.fr/prochaine-visite-pour-mieux-comprendre-samedi-9-janvier/",
+   "page_url": "https://ville-roussillon-isere.fr/prochaine-visite-pour-mieux-comprendre-samedi-9-janvier/",
+   "summary": "Visite gratuite du château avec Roussillon Évocations, sur réservation",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "rue Grande, 38150 Roussillon",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "web-le-sucre-lyon-cinthie-2027-01-09-8d1085d2",
    "title": "Cinthie",
    "category": "party",
@@ -379,7 +410,7 @@
    "lon": 4.8151,
    "start": "2027-01-09T10:00:00",
    "end": "2027-01-09T10:00:00",
-   "image": null,
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/club-73/",
    "url": "https://le-sucre.eu/events/club-73/",
    "summary": "Soirée house avec Cinthie, Danny Parton, Mike Parton et Ariane",
@@ -393,8 +424,9 @@
    ],
    "source": "Le Sucre (Lyon)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-21398712",
@@ -417,28 +449,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-19370044",
-   "title": "Harry Potter et le Prince de Sang-Mêlé en Cine-Concert",
-   "category": "cinema",
-   "venue": "Halle Tony Garnier",
-   "city": "LYON",
-   "lat": 45.730425,
-   "lon": 4.839938,
-   "start": "2027-01-09T20:00:00",
-   "end": "2027-01-09T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/seeticket/events/harry-potter-et-le-prince-de-sang-mele-en-cine-concert-6248254",
-   "page_url": "https://openagenda.com/seeticket/events/harry-potter-et-le-prince-de-sang-mele-en-cine-concert-6248254",
-   "summary": "Revivez l'un des chapitres les plus sombres et fascinants de la saga lors d'un ciné-concert exceptionnel ! Avec plus de 70 musiciens sur scène, le Yellow Socks Orchestra interprétera en live la",
-   "price_from": 25.0,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
   },
   {
    "id": "tm-ZkyMmBwZ1A7az43",
@@ -464,31 +474,58 @@
    "image_lieu": true
   },
   {
-   "id": "rdv-cinthie-au-sucre-le-sucre-lyon-2027-01-09",
-   "title": "Cinthie au Sucre",
+   "id": "web-le-sucre-lyon-s-society-2027-01-10-d56562d5",
+   "title": "S.society",
    "category": "party",
    "venue": "Le Sucre",
    "city": "Lyon",
-   "lat": 45.737057,
-   "lon": 4.815269,
-   "start": "2027-01-09T23:00:00",
-   "end": "2027-01-10T05:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://le-sucre.eu/events/club-73/",
-   "page_url": "https://le-sucre.eu/events/club-73/",
-   "summary": "Nuit house sur le toit de la Sucrière",
+   "lat": 45.7366,
+   "lon": 4.8151,
+   "start": "2027-01-10T10:00:00",
+   "end": "2027-01-10T10:00:00",
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
+   "page_url": "https://le-sucre.eu/events/s-society-172/",
+   "url": "https://le-sucre.eu/events/s-society-172/",
+   "summary": "Soirée techno avec MARRØN, Maemm et 44hz",
    "price_from": null,
    "free": null,
-   "price_note": null,
-   "hours": "À 23 h",
-   "address": "50 Quai Rambaud, 69002 Lyon",
    "audience": [
     "young"
    ],
    "tags": [
-    "soirée",
-    "entre potes"
+    "soirée"
+   ],
+   "source": "Le Sucre (Lyon)",
+   "end_known": null,
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-quatuor-ellipsos-en-concert-theatre-francois-pon-vienne-2027-01-10",
+   "title": "Quatuor Ellipsos en concert",
+   "category": "concert",
+   "venue": "Théâtre François Ponsard",
+   "city": "Vienne",
+   "lat": 45.524983,
+   "lon": 4.876554,
+   "start": "2027-01-10T16:00:00",
+   "end": "2027-01-10T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/quatuor-ellipsos",
+   "page_url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/quatuor-ellipsos",
+   "summary": "Concert du quatuor de saxophones Ellipsos",
+   "price_from": 16.0,
+   "free": false,
+   "price_note": "de 16 à 38 €",
+   "hours": null,
+   "address": "4 rue Chantelouve, 38200 Vienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
    ],
    "source": "Site officiel du lieu"
   },
@@ -513,35 +550,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "rdv-s-society-marrn-maemm-le-sucre-lyon-2027-01-10",
-   "title": "S.society : Marrøn + Maemm",
-   "category": "party",
-   "venue": "Le Sucre",
-   "city": "Lyon",
-   "lat": 45.737057,
-   "lon": 4.815269,
-   "start": "2027-01-10T18:00:00",
-   "end": "2027-01-11T00:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://le-sucre.eu/events/s-society-172/",
-   "page_url": "https://le-sucre.eu/events/s-society-172/",
-   "summary": "Techno du dimanche au Sucre",
-   "price_from": null,
-   "free": null,
-   "price_note": null,
-   "hours": "À 18 h",
-   "address": "50 Quai Rambaud, 69002 Lyon",
-   "audience": [
-    "young"
-   ],
-   "tags": [
-    "soirée",
-    "entre potes"
-   ],
-   "source": "Site officiel du lieu"
   },
   {
    "id": "rdv-blind-test-du-lundi-au-ninkasi-grand-parilly-2027-01-11",
@@ -594,29 +602,6 @@
    "source": "Ticketmaster"
   },
   {
-   "id": "fb-547311711735310",
-   "title": "One Night of Queen à la Halle Tony Garnier de Lyon",
-   "category": "culture",
-   "venue": "Halle Tony Garnier",
-   "city": "Lyon 7e Arrondissement",
-   "lat": 45.731784,
-   "lon": 4.822401,
-   "start": "2027-01-13T20:00:00",
-   "end": "2027-01-13T23:00:00",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Halle_Tony_Garnier_-_Lyon.JPG/1280px-Halle_Tony_Garnier_-_Lyon.JPG",
-   "image_credit": "Photo : Halle Tony-Garnier · Myrelingues / Wikimedia Commons, CC BY-SA 3.0",
-   "url": "https://www.facebook.com/events/547311711735310/",
-   "page_url": "https://www.facebook.com/events/547311711735310/",
-   "summary": "À Lyon 7e Arrondissement, Halle Tony Garnier, le mercredi 13 janvier à 20 h. Toutes les infos sur la page Facebook de l'événement",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Facebook (relevé)",
-   "image_lieu": true
-  },
-  {
    "id": "oa-12402929",
    "title": "One Night of Queen",
    "category": "culture",
@@ -626,8 +611,8 @@
    "lon": 4.839938,
    "start": "2027-01-13T20:00:00",
    "end": "2027-01-13T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://halle-tony-garnier.fr/storage/42725/conversions/seo-accueil-seo.jpg",
+   "image_credit": "Photo : Halle Tony Garnier · site officiel",
    "url": "https://openagenda.com/seeticket/events/one-night-of-queen-4671634",
    "page_url": "https://openagenda.com/seeticket/events/one-night-of-queen-4671634",
    "summary": "ONE NIGHT OF QUEEN THE WORKS TOUR THE SHOW MUST GO ON... Après le triomphe des tournées 2022-2023 et 2024 et ses 350 000 billets vendus dans l'hexagone, c'est un Gary Mullen au sommet de son art",
@@ -636,29 +621,7 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
-  },
-  {
-   "id": "oa-43339585",
-   "title": "One Night of Queen - Wembley Show",
-   "category": "culture",
-   "venue": "Halle Tony Garnier",
-   "city": "LYON",
-   "lat": 45.729801,
-   "lon": 4.825069,
-   "start": "2027-01-13T20:00:00",
-   "end": "2027-01-13T22:00:00",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Halle_Tony_Garnier_-_Lyon.JPG/1280px-Halle_Tony_Garnier_-_Lyon.JPG",
-   "image_credit": "Photo : Halle Tony-Garnier · Myrelingues / Wikimedia Commons, CC BY-SA 3.0",
-   "url": "https://openagenda.com/fnac-spectacles/events/one-night-of-queen-wembley-show-7553170",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/one-night-of-queen-wembley-show-7553170",
-   "summary": "ONE NIGHT OF QUEEN WEMBLEY 86 QUEEN comme vous ne l’avez jamais vu... !",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)",
+   "source": "OpenAgenda (Seeticket)",
    "image_lieu": true
   },
   {
@@ -693,8 +656,8 @@
    "lon": 4.839938,
    "start": "2027-01-14T20:00:00",
    "end": "2027-01-14T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://halle-tony-garnier.fr/storage/42725/conversions/seo-accueil-seo.jpg",
+   "image_credit": "Photo : Halle Tony Garnier · site officiel",
    "url": "https://openagenda.com/seeticket/events/les-chevaliers-du-fiel-3764448",
    "page_url": "https://openagenda.com/seeticket/events/les-chevaliers-du-fiel-3764448",
    "summary": "Les Chevaliers du Fiel dans Vacances à Dubaï Quelle est la destination à la mode ? La plus chébran ? La plus fashion du moment : Dubaï ! Critiquée, enviée, rêvée, détestée elle est le paradis des",
@@ -703,30 +666,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
-   "id": "oa-73413637",
-   "title": "Les Chevaliers du Fiel - Vacances à Dubaï (Tournée)",
-   "category": "culture",
-   "venue": "Halle Tony Garnier",
-   "city": "LYON",
-   "lat": 45.729801,
-   "lon": 4.825069,
-   "start": "2027-01-14T20:00:00",
-   "end": "2027-01-14T22:00:00",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Halle_Tony_Garnier_-_Lyon.JPG/1280px-Halle_Tony_Garnier_-_Lyon.JPG",
-   "image_credit": "Photo : Halle Tony-Garnier · Myrelingues / Wikimedia Commons, CC BY-SA 3.0",
-   "url": "https://openagenda.com/fnac-spectacles/events/les-chevaliers-du-fiel-vacances-a-dubai-tournee-4861647",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/les-chevaliers-du-fiel-vacances-a-dubai-tournee-4861647",
-   "summary": "Les Chevaliers du Fiel Vacances à DubaïAvec : Eric Carrière et Francis GinibreEcrit et mis en en scène par Eric Carrière Quelle est la destination à la mode ?",
-   "price_from": null,
-   "free": null,
+   "id": "rdv-les-secrets-de-la-meduse-theatre-francois-pon-vienne-2027-01-14",
+   "title": "Les Secrets de la Méduse",
+   "category": "theatre",
+   "venue": "Théâtre François Ponsard",
+   "city": "Vienne",
+   "lat": 45.524983,
+   "lon": 4.876554,
+   "start": "2027-01-14T20:30:00",
+   "end": "2027-01-14T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/les-secrets-de-la-meduse",
+   "page_url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/les-secrets-de-la-meduse",
+   "summary": "Spectacle de la saison du Théâtre François Ponsard",
+   "price_from": 12.0,
+   "free": false,
+   "price_note": "de 12 à 28 €",
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)",
-   "image_lieu": true
+   "address": "4 rue Chantelouve, 38200 Vienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "web-le-sucre-lyon-blob-party-2027-01-15-58577d37",
@@ -738,7 +707,7 @@
    "lon": 4.8151,
    "start": "2027-01-15T10:00:00",
    "end": "2027-01-15T10:00:00",
-   "image": null,
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/blob-party-2/",
    "url": "https://le-sucre.eu/events/blob-party-2/",
    "summary": "Soirée electro rap hyperpop avec Cellulaire, Kixaena, sanderscore, MYEN, vertt et rosaliedu38",
@@ -752,8 +721,9 @@
    ],
    "source": "Le Sucre (Lyon)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-76227740",
@@ -787,8 +757,8 @@
    "lon": 4.839938,
    "start": "2027-01-15T20:00:00",
    "end": "2027-01-15T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://halle-tony-garnier.fr/storage/42725/conversions/seo-accueil-seo.jpg",
+   "image_credit": "Photo : Halle Tony Garnier · site officiel",
    "url": "https://openagenda.com/seeticket/events/la-soiree-drolement-bien",
    "page_url": "https://openagenda.com/seeticket/events/la-soiree-drolement-bien",
    "summary": "La Halle Tony Garnier comme vous ne l'avez jamais vue ! Le vendredi 15 janvier, la plus grande salle du festival se transforme en un comedy club géant pour une soirée totalement inédite. Retrouvez",
@@ -797,7 +767,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "oa-36093072",
@@ -832,7 +803,7 @@
    "lon": 4.8151,
    "start": "2027-01-16T10:00:00",
    "end": "2027-01-16T10:00:00",
-   "image": null,
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/club-62/",
    "url": "https://le-sucre.eu/events/club-62/",
    "summary": "Soirée disco house avec Bellaire, Mely et Patxi",
@@ -846,8 +817,9 @@
    ],
    "source": "Le Sucre (Lyon)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-14172906",
@@ -882,8 +854,8 @@
    "lon": 4.839938,
    "start": "2027-01-16T15:00:00",
    "end": "2027-01-16T17:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://halle-tony-garnier.fr/storage/42725/conversions/seo-accueil-seo.jpg",
+   "image_credit": "Photo : Halle Tony Garnier · site officiel",
    "url": "https://openagenda.com/seeticket/events/lion-le-roi-est-de-retour",
    "page_url": "https://openagenda.com/seeticket/events/lion-le-roi-est-de-retour",
    "summary": "Philippe Delmas Organisation présente LION, LE ROI EST DE RETOUR Le spectacle mythique Plongez au cœur de la savane pour 1h20 de magie pure ! Portée par 16 artistes talentueux qui enchantent la",
@@ -892,7 +864,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "oa-78149008",
@@ -904,8 +877,8 @@
    "lon": 4.839938,
    "start": "2027-01-16T20:30:00",
    "end": "2027-01-16T22:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://halle-tony-garnier.fr/storage/42725/conversions/seo-accueil-seo.jpg",
+   "image_credit": "Photo : Halle Tony Garnier · site officiel",
    "url": "https://openagenda.com/seeticket/events/olivier-de-benoist-927206",
    "page_url": "https://openagenda.com/seeticket/events/olivier-de-benoist-927206",
    "summary": "Olivier de Benoist cherchait le bonheur et il a trouvé une famille. Bien décidé à ne pas laisser ce revers temporaire le détourner de son objectif, cet incorrigible optimiste se lance dans une quête",
@@ -914,7 +887,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "oa-46919515",
@@ -939,35 +913,6 @@
    "source": "OpenAgenda (Shotgun)"
   },
   {
-   "id": "rdv-bellaire-mely-et-patxi-le-sucre-lyon-2027-01-16",
-   "title": "Bellaire, Mely et Patxi",
-   "category": "party",
-   "venue": "Le Sucre",
-   "city": "Lyon",
-   "lat": 45.737057,
-   "lon": 4.815269,
-   "start": "2027-01-16T23:00:00",
-   "end": "2027-01-17T05:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://le-sucre.eu/events/club-62/",
-   "page_url": "https://le-sucre.eu/events/club-62/",
-   "summary": "Soirée disco et house",
-   "price_from": null,
-   "free": null,
-   "price_note": null,
-   "hours": "À 23 h",
-   "address": "50 Quai Rambaud, 69002 Lyon",
-   "audience": [
-    "young"
-   ],
-   "tags": [
-    "soirée",
-    "entre potes"
-   ],
-   "source": "Site officiel du lieu"
-  },
-  {
    "id": "dt-d483f950-17ec-3bc1-b993-0f969e58b2f3",
    "title": "Atelier des fondamentaux de la méthode Wim Hof",
    "category": "talks",
@@ -990,6 +935,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "web-le-sucre-lyon-s-society-2027-01-17-d5596645",
+   "title": "S.society",
+   "category": "party",
+   "venue": "Le Sucre",
+   "city": "Lyon",
+   "lat": 45.7366,
+   "lon": 4.8151,
+   "start": "2027-01-17T10:00:00",
+   "end": "2027-01-17T10:00:00",
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
+   "page_url": "https://le-sucre.eu/events/s-society-173/",
+   "url": "https://le-sucre.eu/events/s-society-173/",
+   "summary": "Soirée techno avec Ignez, Justine Perry et Soām",
+   "price_from": null,
+   "free": null,
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée"
+   ],
+   "source": "Le Sucre (Lyon)",
+   "end_known": null,
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
+  },
+  {
    "id": "oa-90177746",
    "title": "Lou Rugby - Saison 2026/2027",
    "category": "sport",
@@ -999,8 +972,8 @@
    "lon": 4.832246,
    "start": "2027-01-17T14:00:00",
    "end": "2027-01-17T16:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Matmut_stadium_de_gerland.jpg/1280px-Matmut_stadium_de_gerland.jpg",
+   "image_credit": "Photo : Matmut Stadium · Cessna69 / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://openagenda.com/fnac-spectacles/events/lou-rugby-saison-20262027",
    "page_url": "https://openagenda.com/fnac-spectacles/events/lou-rugby-saison-20262027",
    "summary": "LOU RUGBYTop 14 - Saison 2026/2027Date et heure non contractuelles, susceptibles d'être modifiées. Aucun remboursement en cas de report",
@@ -1009,7 +982,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7o7ke",
@@ -1021,8 +995,8 @@
    "lon": 4.82905,
    "start": "2027-01-17T14:00:00",
    "end": "2027-01-17T14:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Matmut_stadium_de_gerland.jpg/1280px-Matmut_stadium_de_gerland.jpg",
+   "image_credit": "Photo : MATMUT STADIUM DE GERLAND - LYON · Cessna69 / Wikimedia Commons, CC BY-SA 4.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/lou-rugby-newcastle-red-bulls-billet/idmanif/676459/idseance/4444182",
    "page_url": null,
    "summary": "LOU RUGBY / NEWCASTLE RED BULLS à Lyon, MATMUT STADIUM DE GERLAND - LYON",
@@ -1031,36 +1005,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
-  },
-  {
-   "id": "rdv-s-society-ignez-justine-perry-le-sucre-lyon-2027-01-17",
-   "title": "S.society : Ignez + Justine Perry",
-   "category": "party",
-   "venue": "Le Sucre",
-   "city": "Lyon",
-   "lat": 45.737057,
-   "lon": 4.815269,
-   "start": "2027-01-17T18:00:00",
-   "end": "2027-01-18T00:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://le-sucre.eu/events/s-society-173/",
-   "page_url": "https://le-sucre.eu/events/s-society-173/",
-   "summary": "Techno du dimanche au Sucre",
-   "price_from": null,
-   "free": null,
-   "price_note": null,
-   "hours": "À 18 h",
-   "address": "50 Quai Rambaud, 69002 Lyon",
-   "audience": [
-    "young"
-   ],
-   "tags": [
-    "soirée",
-    "entre potes"
-   ],
-   "source": "Site officiel du lieu"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "rdv-blind-test-du-lundi-au-ninkasi-grand-parilly-2027-01-18",
@@ -1111,6 +1057,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Seeticket)"
+  },
+  {
+   "id": "rdv-l-illusion-comique-au-manege-le-manege-theatre-fr-vienne-2027-01-19",
+   "title": "L'Illusion comique au Manège",
+   "category": "theatre",
+   "venue": "Le Manège, Théâtre François Ponsard",
+   "city": "Vienne",
+   "lat": 45.513213,
+   "lon": 4.865758,
+   "start": "2027-01-19T20:30:00",
+   "end": "2027-01-19T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/lillusion-comique",
+   "page_url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/lillusion-comique",
+   "summary": "La pièce de Corneille jouée au Manège",
+   "price_from": 12.0,
+   "free": false,
+   "price_note": "de 12 à 28 €",
+   "hours": null,
+   "address": "30 avenue Général Leclerc, 38200 Vienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-aa8594ae-af15-3c30-958d-f13ed020a230",
@@ -1201,33 +1175,32 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "rdv-club-silk-ruiz-osc1-le-sucre-lyon-2027-01-22",
-   "title": "Club Silk : Ruiz OSC1",
+   "id": "web-le-sucre-lyon-club-silk-2027-01-22-2ae1b292",
+   "title": "Club Silk",
    "category": "party",
    "venue": "Le Sucre",
    "city": "Lyon",
-   "lat": 45.737057,
-   "lon": 4.815269,
-   "start": "2027-01-22T23:00:00",
-   "end": "2027-01-23T05:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://le-sucre.eu/events/club-silk/",
+   "lat": 45.7366,
+   "lon": 4.8151,
+   "start": "2027-01-22T10:00:00",
+   "end": "2027-01-22T10:00:00",
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/club-silk/",
-   "summary": "Nuit techno hardgroove",
+   "url": "https://le-sucre.eu/events/club-silk/",
+   "summary": "Soirée techno hardgroove avec Silk, RUIZ, OSC1, naka, Djoude et Fatima Koanda",
    "price_from": null,
    "free": null,
-   "price_note": null,
-   "hours": "À 23 h",
-   "address": "50 Quai Rambaud, 69002 Lyon",
    "audience": [
     "young"
    ],
    "tags": [
-    "soirée",
-    "entre potes"
+    "soirée"
    ],
-   "source": "Site officiel du lieu"
+   "source": "Le Sucre (Lyon)",
+   "end_known": null,
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "web-le-sucre-lyon-skream-open-to-close-2027-01-23-6a5b3f28",
@@ -1239,7 +1212,7 @@
    "lon": 4.8151,
    "start": "2027-01-23T10:00:00",
    "end": "2027-01-23T10:00:00",
-   "image": null,
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/skream-opent-to-close/",
    "url": "https://le-sucre.eu/events/skream-opent-to-close/",
    "summary": "Soirée dubstep, UK garage et UK house avec Skream",
@@ -1253,8 +1226,9 @@
    ],
    "source": "Le Sucre (Lyon)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-58467413-2189-3af3-a5d3-fbcd7e0102ae",
@@ -1288,7 +1262,7 @@
    "lon": 4.8151,
    "start": "2027-01-24T10:00:00",
    "end": "2027-01-24T10:00:00",
-   "image": null,
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/s-society-174/",
    "url": "https://le-sucre.eu/events/s-society-174/",
    "summary": "Soirée techno acid techno avec 999999999 (live), COCOX et CNTRL",
@@ -1302,8 +1276,9 @@
    ],
    "source": "Le Sucre (Lyon)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-9abf8a0c-07af-3629-9ab9-00b72b829d3f",
@@ -1373,28 +1348,6 @@
    "image_lieu": true
   },
   {
-   "id": "oa-54463857",
-   "title": "Disney sur Glace",
-   "category": "theatre",
-   "venue": "Halle Tony Garnier",
-   "city": "LYON",
-   "lat": 45.730425,
-   "lon": 4.839938,
-   "start": "2027-01-27T14:00:00",
-   "end": "2027-01-31T16:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/seeticket/events/disney-sur-glace-9072425",
-   "page_url": "https://openagenda.com/seeticket/events/disney-sur-glace-9072425",
-   "summary": "Voyagez à travers la magie Disney et vivez un moment magique en famille! Avec Mary Poppins, le Roi Lion, Aladdin et bien plus encore... Disney sur Glace, le spectacle incontournable",
-   "price_from": 28.0,
-   "free": null,
-   "hours": "4 dates : mer. 27, ven. 29, sam. 30 et dim. 31 janv.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
-  },
-  {
    "id": "dt-7b8b8461-c61b-3d3b-9c00-9bfed0dd690a",
    "title": "Au fil du jeu // spectacle très jeune public",
    "category": "theatre",
@@ -1439,6 +1392,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-marius-d-apres-pagnol-au-manege-le-manege-theatre-fr-vienne-2027-01-28",
+   "title": "Marius, d'après Pagnol, au Manège",
+   "category": "theatre",
+   "venue": "Le Manège, Théâtre François Ponsard",
+   "city": "Vienne",
+   "lat": 45.513213,
+   "lon": 4.865758,
+   "start": "2027-01-28T20:30:00",
+   "end": "2027-01-28T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/marius",
+   "page_url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/marius",
+   "summary": "La pièce de Marcel Pagnol jouée au Manège",
+   "price_from": 16.0,
+   "free": false,
+   "price_note": "de 16 à 38 €",
+   "hours": null,
+   "address": "30 avenue Général Leclerc, 38200 Vienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "web-le-sucre-lyon-club-x-tssrct-2027-01-29-59b081c5",
    "title": "Club x TSSRCT",
    "category": "party",
@@ -1448,7 +1429,7 @@
    "lon": 4.8151,
    "start": "2027-01-29T10:00:00",
    "end": "2027-01-29T10:00:00",
-   "image": null,
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/club-x-tssrct/",
    "url": "https://le-sucre.eu/events/club-x-tssrct/",
    "summary": "Soirée techno avec cub x TSSRCT, line-up à venir",
@@ -1462,8 +1443,9 @@
    ],
    "source": "Le Sucre (Lyon)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-69389433",
@@ -1497,7 +1479,7 @@
    "lon": 4.8151,
    "start": "2027-01-30T10:00:00",
    "end": "2027-01-30T10:00:00",
-   "image": null,
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/club-74/",
    "url": "https://le-sucre.eu/events/club-74/",
    "summary": "Soirée progressive house, techno et trance avec Flo Massé, Marie Montexier et IMA:R",
@@ -1511,8 +1493,9 @@
    ],
    "source": "Le Sucre (Lyon)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "oa-81092500",
@@ -1569,7 +1552,7 @@
    "lon": 4.8151,
    "start": "2027-01-31T10:00:00",
    "end": "2027-01-31T10:00:00",
-   "image": null,
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/s-society-175/",
    "url": "https://le-sucre.eu/events/s-society-175/",
    "summary": "Soirée techno electro avec Majes Dica (live) et ENIRAM",
@@ -1583,8 +1566,9 @@
    ],
    "source": "Le Sucre (Lyon)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "fb-1278131416729235",
@@ -1619,8 +1603,8 @@
    "lon": 4.839938,
    "start": "2027-02-02T20:00:00",
    "end": "2027-02-02T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://halle-tony-garnier.fr/storage/42725/conversions/seo-accueil-seo.jpg",
+   "image_credit": "Photo : Halle Tony Garnier · site officiel",
    "url": "https://openagenda.com/seeticket/events/forever-4196459",
    "page_url": "https://openagenda.com/seeticket/events/forever-4196459",
    "summary": "FOREVER THE BEST SHOW ABOUT THE KING OF POP Le 25 juin 2009, le monde a perdu l'artiste POP le plus influent de tous les temps. Un départ inattendu qui a bouleversé la planète. MICHAEL JACKSON a",
@@ -1629,7 +1613,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-une-histoire-de-france-au-manege-le-manege-theatre-fr-vienne-2027-02-02",
+   "title": "Une histoire de France au Manège",
+   "category": "theatre",
+   "venue": "Le Manège, Théâtre François Ponsard",
+   "city": "Vienne",
+   "lat": 45.513213,
+   "lon": 4.865758,
+   "start": "2027-02-02T20:30:00",
+   "end": "2027-02-02T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/une-histoire-de-france",
+   "page_url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/une-histoire-de-france",
+   "summary": "Spectacle de la saison du Théâtre François Ponsard",
+   "price_from": 16.0,
+   "free": false,
+   "price_note": "de 16 à 38 €",
+   "hours": null,
+   "address": "30 avenue Général Leclerc, 38200 Vienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7u71Z",
@@ -1742,28 +1755,6 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-52481014",
-   "title": "Mona Guba",
-   "category": "concert",
-   "venue": "Péniche Loupika",
-   "city": "Lyon",
-   "lat": 45.73673,
-   "lon": 4.814566,
-   "start": "2027-02-05T20:00:00",
-   "end": "2027-02-05T22:30:00",
-   "image": "https://img.openagenda.com/main/d3ec054a91bb485bb1733198464e3fd6.base.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/shotgun/events/mona-guba-3317434",
-   "page_url": "https://openagenda.com/shotgun/events/mona-guba-3317434",
-   "summary": "MONA GUBA FR - Rap Dans un monde où le simple fait d'être une femme dans ce milieu incarne un combat, Mona Guba articule des textes à la fois piquants et sincères. Elle mélange les genres pour",
-   "price_from": 21.99,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Shotgun)"
-  },
-  {
    "id": "oa-32838745",
    "title": "Aldebert",
    "category": "culture",
@@ -1773,8 +1764,8 @@
    "lon": 4.839938,
    "start": "2027-02-06T15:00:00",
    "end": "2027-02-06T17:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://halle-tony-garnier.fr/storage/42725/conversions/seo-accueil-seo.jpg",
+   "image_credit": "Photo : Halle Tony Garnier · site officiel",
    "url": "https://openagenda.com/seeticket/events/aldebert-9306393",
    "page_url": "https://openagenda.com/seeticket/events/aldebert-9306393",
    "summary": "Enfantillages a 18 ans ? Non mais c'est n'imp' ! Autant dire qu'il n'a jamais été question pour Aldebert de passer à l'âge adulte et qu'il compte bien garder son âme d'enfant ! Alors quoi de mieux",
@@ -1783,7 +1774,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "oa-31762113",
@@ -1852,6 +1844,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-trio-moragues-phillips-et-desert-theatre-francois-pon-vienne-2027-02-07",
+   "title": "Trio Moraguès, Phillips et Désert",
+   "category": "concert",
+   "venue": "Théâtre François Ponsard",
+   "city": "Vienne",
+   "lat": 45.524983,
+   "lon": 4.876554,
+   "start": "2027-02-07T16:00:00",
+   "end": "2027-02-07T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/pascal-moragues-xavier-phillips-claire-desert",
+   "page_url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/pascal-moragues-xavier-phillips-claire-desert",
+   "summary": "Concert de musique classique en trio",
+   "price_from": 16.0,
+   "free": false,
+   "price_note": "de 16 à 38 €",
+   "hours": null,
+   "address": "4 rue Chantelouve, 38200 Vienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-35472975",
    "title": "The Music of SQUARE ENIX",
    "category": "concert",
@@ -1861,8 +1881,8 @@
    "lon": 4.839938,
    "start": "2027-02-07T18:00:00",
    "end": "2027-02-07T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://halle-tony-garnier.fr/storage/42725/conversions/seo-accueil-seo.jpg",
+   "image_credit": "Photo : Halle Tony Garnier · site officiel",
    "url": "https://openagenda.com/seeticket/events/the-music-of-square-enix",
    "page_url": "https://openagenda.com/seeticket/events/the-music-of-square-enix",
    "summary": "Par les créateurs de Distant Worlds : music from FINAL FANTASY et NieR:Orchestra Concert, The Music of SQUARE ENIX - Magic, Memories, and Melodies célèbre les mondes inoubliables et les bandes",
@@ -1871,7 +1891,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "oa-60224069",
@@ -1927,7 +1948,7 @@
    "lon": 4.8151,
    "start": "2027-02-10T10:00:00",
    "end": "2027-02-10T10:00:00",
-   "image": null,
+   "image": "https://le-sucre.eu/wp-content/uploads/2026/12/lesucre.jpg",
    "page_url": "https://le-sucre.eu/events/concert-8/",
    "url": "https://le-sucre.eu/events/concert-8/",
    "summary": "Concert de CHLOE",
@@ -1937,8 +1958,9 @@
    "tags": [],
    "source": "Le Sucre (Lyon)",
    "end_known": null,
-   "image_credit": null,
-   "hours": null
+   "image_credit": "Photo : Le Sucre · site officiel",
+   "hours": null,
+   "image_lieu": true
   },
   {
    "id": "dt-53f4e537-779e-3d9c-a4fd-74f73bba4745",
@@ -1950,8 +1972,8 @@
    "lon": 4.875301,
    "start": "2027-02-10T16:00:00",
    "end": "2027-04-21T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/H%C3%B4tel_Ville_-_Vienne_%28FR38%29_-_2026-05-14_-_8.jpg/1280px-H%C3%B4tel_Ville_-_Vienne_%28FR38%29_-_2026-05-14_-_8.jpg",
+   "image_credit": "Photo : Hôtel de Ville · Chabe01 / Wikimedia Commons, CC BY-SA 4.0",
    "url": null,
    "page_url": null,
    "summary": "Des salons emblématiques aux recoins les plus confidentiels, partez à la découverte de l’Hôtel de Ville !",
@@ -1960,7 +1982,8 @@
    "hours": "3 dates : mer. 10 févr., mer. 24 mars et mer. 21 avr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-28165805",
@@ -1972,8 +1995,8 @@
    "lon": 4.839938,
    "start": "2027-02-10T20:00:00",
    "end": "2027-02-10T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://halle-tony-garnier.fr/storage/42725/conversions/seo-accueil-seo.jpg",
+   "image_credit": "Photo : Halle Tony Garnier · site officiel",
    "url": "https://openagenda.com/seeticket/events/nawell-madani-4085662",
    "page_url": "https://openagenda.com/seeticket/events/nawell-madani-4085662",
    "summary": "Entre charge mentale, notoriété et tentation du botox, Nawell revient plus mature que jamais pour son nouveau spectacle ! À une époque où tout va trop vite, cette touche-à-tout prend le temps de",
@@ -1982,7 +2005,36 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
+  },
+  {
+   "id": "rdv-didier-gustin-au-manege-le-manege-theatre-fr-vienne-2027-02-11",
+   "title": "Didier Gustin au Manège",
+   "category": "theatre",
+   "venue": "Le Manège, Théâtre François Ponsard",
+   "city": "Vienne",
+   "lat": 45.513213,
+   "lon": 4.865758,
+   "start": "2027-02-11T20:30:00",
+   "end": "2027-02-11T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/didier-gustin",
+   "page_url": "https://www.theatre-francois-ponsard.fr/saison/tous-publics/didier-gustin",
+   "summary": "Spectacle de Didier Gustin au Manège",
+   "price_from": 16.0,
+   "free": false,
+   "price_note": "de 16 à 38 €",
+   "hours": null,
+   "address": "30 avenue Général Leclerc, 38200 Vienne",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-10419929",
@@ -2038,8 +2090,8 @@
    "lon": 4.839938,
    "start": "2027-02-19T19:30:00",
    "end": "2027-02-21T18:30:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://halle-tony-garnier.fr/storage/42725/conversions/seo-accueil-seo.jpg",
+   "image_credit": "Photo : Halle Tony Garnier · site officiel",
    "url": "https://openagenda.com/seeticket/events/holiday-on-ice-541186",
    "page_url": "https://openagenda.com/seeticket/events/holiday-on-ice-541186",
    "summary": "HOLIDAY ON ICE 2027 · CINEMA OF DREAMS L'HISTOIRE... Lorsque la patinoire se transforme en écran de cinéma, c'est un voyage dans un monde plein de rêves qui commence : trois amis découvrent un cinéma",
@@ -2048,7 +2100,8 @@
    "hours": "3 dates : ven. 19, sam. 20 et dim. 21 févr.",
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "source": "OpenAgenda (Seeticket)",
+   "image_lieu": true
   },
   {
    "id": "oa-65664987",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:22:28",
+ "generated": "2026-12-30T15:29:29",
  "events": [
   {
    "id": "oa-35160424",
@@ -77,8 +77,8 @@
    "lon": 6.767225,
    "start": "2026-12-30T20:00:00",
    "end": "2026-12-30T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Saint_Raphael_Notre_Dame_de_la_Victoire.jpg/1280px-Saint_Raphael_Notre_Dame_de_la_Victoire.jpg",
+   "image_credit": "Photo : Basilique Notre-Dame-de-la-Victoire · MartinPutz / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/var-tourisme/events/concert-du-nouvel-an-vivaldi-les-4-saisons-7195356",
    "page_url": "https://openagenda.com/var-tourisme/events/concert-du-nouvel-an-vivaldi-les-4-saisons-7195356",
    "summary": "CONCERT DE NOEL - VIVALDI LES 4 SAISONSCORELLI : CONCERTO POUR LA NUIT DE NOËLMINUIT, CHRETIENSPACHELBEL : CANONCACCINI : AVE MARIASCHUBERT : AVE MARIAANTONIO VIVALDI : LES QUATRE SAISONSOrchestre",
@@ -87,7 +87,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-67144171",
@@ -354,6 +355,34 @@
    "source": "OpenAgenda (Ville de Draguignan)"
   },
   {
+   "id": "rdv-conference-vienne-capitale-de-la-valse-espace-culturel-de-fayence-fayence-2027-01-14",
+   "title": "Conférence : Vienne, capitale de la valse",
+   "category": "talks",
+   "venue": "Espace culturel de Fayence",
+   "city": "Fayence",
+   "lat": 43.623128,
+   "lon": 6.695819,
+   "start": "2027-01-14T18:30:00",
+   "end": "2027-01-14T21:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.paysdefayence.com/evenements/conference-la-mediterranee/",
+   "page_url": "https://www.paysdefayence.com/evenements/conference-la-mediterranee/",
+   "summary": "Conférence du soir à l'Espace culturel de Fayence",
+   "price_from": 4.0,
+   "free": false,
+   "price_note": "4 € adhérent, 7 € sinon",
+   "hours": null,
+   "address": "2 Rue du Terme, 83440 Fayence",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "talks"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-66387682",
    "title": "Stage de sensibilisation à la sécurité routière à Mandelieu-la-Napoule",
    "category": "workshop",
@@ -418,28 +447,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "tm-ZkyMmBwZ1A7Co-w",
-   "title": "En Apparence",
-   "category": "theatre",
-   "venue": "THEATRE DE L'ESPLANADE",
-   "city": "Draguignan",
-   "lat": 43.536832,
-   "lon": 6.463521,
-   "start": "2027-01-15T19:30:00",
-   "end": "2027-01-15T19:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/en-apparence-billet/idmanif/669559/idseance/4391872",
-   "page_url": null,
-   "summary": "EN APPARENCE à Draguignan, THEATRE DE L'ESPLANADE",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster"
   },
   {
    "id": "oa-23040909",
@@ -530,6 +537,62 @@
    "source": "OpenAgenda (Ville de Draguignan)"
   },
   {
+   "id": "rdv-andre-manoukian-le-carre-sainte-maxi-sainte-maxime-2027-01-16",
+   "title": "André Manoukian",
+   "category": "concert",
+   "venue": "Le Carré Sainte-Maxime",
+   "city": "Sainte-Maxime",
+   "lat": 43.325277,
+   "lon": 6.624129,
+   "start": "2027-01-16T20:30:00",
+   "end": "2027-01-16T22:30:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Portrait_de_Andr%C3%A9_Manoukian_-_ZEVENT_2026_par_Micka%C3%ABl_Schauli.jpg/1280px-Portrait_de_Andr%C3%A9_Manoukian_-_ZEVENT_2026_par_Micka%C3%ABl_Schauli.jpg",
+   "image_credit": "Photo : Andre Manoukian · Mickaël Schauli / Wikimedia Commons, CC BY-SA 4.0",
+   "url": "https://www.sainte-maxime.fr/evenement/andre-manoukian/",
+   "page_url": "https://www.sainte-maxime.fr/evenement/andre-manoukian/",
+   "summary": "Spectacle d'André Manoukian au Carré Sainte-Maxime",
+   "price_from": 30.0,
+   "free": false,
+   "price_note": "dès 15 € jeunes",
+   "hours": null,
+   "address": "107 route du Plan de la Tour, 83120 Sainte-Maxime",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-rassemblement-de-voitures-anciennes-place-leon-roux-centre-village-fayence-2027-01-17",
+   "title": "Rassemblement de voitures anciennes",
+   "category": "motorsport",
+   "venue": "Place Léon Roux (centre village)",
+   "city": "Fayence",
+   "lat": 43.623789,
+   "lon": 6.695991,
+   "start": "2027-01-17T09:30:00",
+   "end": "2027-01-17T12:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.paysdefayence.com/evenements/rassemblement-de-voitures-anciennes-17/",
+   "page_url": "https://www.paysdefayence.com/evenements/rassemblement-de-voitures-anciennes-17/",
+   "summary": "Voitures anciennes exposées au centre du village le 3e dimanche du mois",
+   "price_from": null,
+   "free": true,
+   "price_note": "entrée libre",
+   "hours": null,
+   "address": "Place Léon Roux, 83440 Fayence",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "motorsport"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-56210913",
    "title": "Concert du Nouvel An",
    "category": "concert",
@@ -550,6 +613,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Seeticket)"
+  },
+  {
+   "id": "rdv-spectacle-comment-pecho-a-travers-les-a-espace-culturel-de-fayence-fayence-2027-01-22",
+   "title": "Spectacle : Comment pécho à travers les âges",
+   "category": "theatre",
+   "venue": "Espace culturel de Fayence",
+   "city": "Fayence",
+   "lat": 43.623128,
+   "lon": 6.695819,
+   "start": "2027-01-22T20:30:00",
+   "end": "2027-01-22T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.paysdefayence.com/evenements/comment-pecho-a-travers-les-ages/",
+   "page_url": "https://www.paysdefayence.com/evenements/comment-pecho-a-travers-les-ages/",
+   "summary": "Spectacle sur l'art de séduire au fil des siècles",
+   "price_from": 2.0,
+   "free": false,
+   "price_note": "15 € adulte, 10 € ado, dès 2 € enfant",
+   "hours": null,
+   "address": "2 Rue du Terme, 83440 Fayence",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-54823636",
@@ -574,48 +665,60 @@
    "source": "OpenAgenda (Ville de Draguignan)"
   },
   {
-   "id": "oa-11514079",
-   "title": "C'est pas facile d'être heureux quand on va mal",
+   "id": "rdv-nuits-de-la-lecture-je-voulais-juste-jo-salle-du-coulet-tourrettes-2027-01-23",
+   "title": "Nuits de la lecture : Je voulais juste jouer au foot",
    "category": "theatre",
-   "venue": "SALLE ROBERT MANUEL",
-   "city": "LES ISSAMBRES",
-   "lat": 43.34733,
-   "lon": 6.71222,
-   "start": "2027-01-23T20:30:00",
-   "end": "2027-01-23T22:30:00",
+   "venue": "Salle du Coulet",
+   "city": "Tourrettes",
+   "lat": 43.616413,
+   "lon": 6.706932,
+   "start": "2027-01-23T18:30:00",
+   "end": "2027-01-23T19:30:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/var-tourisme/events/cest-pas-facile-detre-heureux-quand-on-va-mal-6472706",
-   "page_url": "https://openagenda.com/var-tourisme/events/cest-pas-facile-detre-heureux-quand-on-va-mal-6472706",
-   "summary": "À partir de 14 ans [b]Une pièce de théâtre aux 2 Molières en 2024 : Meilleure comédie et Meilleur auteur francophone vivant ![/b] Nora et Jonathan sont en couple depuis bien trop longtemps. Et c'est",
-   "price_from": 11.8,
-   "free": null,
+   "url": "https://www.paysdefayence.com/evenements/les-nuits-de-la-lecture-je-voulais-juste-jouer-au-foot-gratuit/",
+   "page_url": "https://www.paysdefayence.com/evenements/les-nuits-de-la-lecture-je-voulais-juste-jouer-au-foot-gratuit/",
+   "summary": "Lecture théâtrale à la salle du Coulet, à Tourrettes",
+   "price_from": null,
+   "free": true,
+   "price_note": "gratuit",
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "address": "174 Route de la Grande Bastide, 83440 Tourrettes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
-   "id": "oa-65668698",
-   "title": "Nature Morte / Cirque le Roux",
+   "id": "rdv-nature-morte-par-le-cirque-le-roux-le-carre-sainte-maxi-sainte-maxime-2027-01-23",
+   "title": "Nature morte, par le Cirque Le Roux",
    "category": "theatre",
-   "venue": "Carré Ste-Maxime",
-   "city": "SAINTE MAXIME",
-   "lat": 43.331406,
-   "lon": 6.580749,
+   "venue": "Le Carré Sainte-Maxime",
+   "city": "Sainte-Maxime",
+   "lat": 43.325277,
+   "lon": 6.624129,
    "start": "2027-01-23T20:30:00",
-   "end": "2027-01-23T22:30:00",
+   "end": "2027-01-23T22:00:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/var-tourisme/events/nature-morte-cirque-le-roux-5726557",
-   "page_url": "https://openagenda.com/var-tourisme/events/nature-morte-cirque-le-roux-5726557",
-   "summary": "Après son formidable Entre Chiens et louves, le Cirque Le Roux poursuit sa recherche au croisement du cirque, du théâtre physique et de la composition visuelle. Sa nouvelle création Nature Morte",
-   "price_from": 19.0,
-   "free": null,
+   "url": "https://www.sainte-maxime.fr/evenement/nature-morte/",
+   "page_url": "https://www.sainte-maxime.fr/evenement/nature-morte/",
+   "summary": "Création entre cirque, théâtre physique et image",
+   "price_from": 25.0,
+   "free": false,
+   "price_note": "dès 12,50 € jeunes",
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "address": "107 route du Plan de la Tour, 83120 Sainte-Maxime",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A78PG6",
@@ -838,6 +941,34 @@
    "source": "OpenAgenda (Seeticket)"
   },
   {
+   "id": "rdv-salon-maison-et-projets-centre-de-fayence-fayence-2027-01-30",
+   "title": "Salon maison et projets",
+   "category": "fair",
+   "venue": "Centre de Fayence",
+   "city": "Fayence",
+   "lat": 43.62314,
+   "lon": 6.692182,
+   "start": "2027-01-30T10:00:00",
+   "end": "2027-01-30T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.paysdefayence.com/evenements/salon-maison-et-projets-2/",
+   "page_url": "https://www.paysdefayence.com/evenements/salon-maison-et-projets-2/",
+   "summary": "Salon autour de la maison et des projets, les 30 et 31 janvier",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "Rue Comtesse de Villeneuve, 83440 Fayence",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "fair"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "dt-37bef7f0-02ee-3e4b-9997-a34357655910",
    "title": "Le mimosa et ses compagnons de Tanneron.- balades commentées",
    "category": "culture",
@@ -880,6 +1011,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Seeticket)"
+  },
+  {
+   "id": "rdv-imminentes-le-carre-sainte-maxi-sainte-maxime-2027-01-30",
+   "title": "Imminentes",
+   "category": "theatre",
+   "venue": "Le Carré Sainte-Maxime",
+   "city": "Sainte-Maxime",
+   "lat": 43.325277,
+   "lon": 6.624129,
+   "start": "2027-01-30T20:30:00",
+   "end": "2027-01-30T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.sainte-maxime.fr/evenement/imminentes/",
+   "page_url": "https://www.sainte-maxime.fr/evenement/imminentes/",
+   "summary": "Spectacle au Carré Sainte-Maxime",
+   "price_from": 25.0,
+   "free": false,
+   "price_note": "dès 12,50 € jeunes",
+   "hours": null,
+   "address": "107 route du Plan de la Tour, 83120 Sainte-Maxime",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7GyoN",
@@ -1014,26 +1173,60 @@
    "source": "OpenAgenda (Ville de Draguignan)"
   },
   {
-   "id": "oa-51151763",
-   "title": "Joachim Horsley",
-   "category": "theatre",
-   "venue": "Théâtre de l'Esplanade - Grande Salle",
-   "city": "DRAGUIGNAN",
-   "lat": 43.536844,
-   "lon": 6.463547,
-   "start": "2027-02-05T20:30:00",
-   "end": "2027-02-05T22:30:00",
+   "id": "rdv-spectacle-jeune-public-calins-poulpe-salle-77-rue-comtesse-de-villeneuve-faye-2027-02-05",
+   "title": "Spectacle jeune public : Câlins Poulpe",
+   "category": "family",
+   "venue": "Salle 77 rue Comtesse de Villeneuve",
+   "city": "Fayence",
+   "lat": 43.623145,
+   "lon": 6.692331,
+   "start": "2027-02-05T19:00:00",
+   "end": "2027-02-05T20:00:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/var-tourisme/events/joachim-horsley-8451849",
-   "page_url": "https://openagenda.com/var-tourisme/events/joachim-horsley-8451849",
-   "summary": "Avec Superfusion, Joachim Horsley confirme son goût pour les croisements culturels et musicaux",
-   "price_from": null,
-   "free": null,
+   "url": "https://www.paysdefayence.com/evenements/spectacle-jeune-public-calins-poulpe/",
+   "page_url": "https://www.paysdefayence.com/evenements/spectacle-jeune-public-calins-poulpe/",
+   "summary": "Spectacle joyeux pour enfants qui parle d'amitié et de consentement",
+   "price_from": 3.0,
+   "free": false,
+   "price_note": "dès 6 € adulte, 3 € enfant",
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "address": "77 Rue Comtesse de Villeneuve, 83440 Fayence",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-haroun-en-spectacle-le-carre-sainte-maxi-sainte-maxime-2027-02-05",
+   "title": "Haroun en spectacle",
+   "category": "theatre",
+   "venue": "Le Carré Sainte-Maxime",
+   "city": "Sainte-Maxime",
+   "lat": 43.325277,
+   "lon": 6.624129,
+   "start": "2027-02-05T20:30:00",
+   "end": "2027-02-05T22:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.sainte-maxime.fr/evenement/haroun/",
+   "page_url": "https://www.sainte-maxime.fr/evenement/haroun/",
+   "summary": "Spectacle d'humour d'Haroun",
+   "price_from": 45.0,
+   "free": false,
+   "price_note": "dès 22,50 € jeunes",
+   "hours": null,
+   "address": "107 route du Plan de la Tour, 83120 Sainte-Maxime",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A78P49",
@@ -1300,26 +1493,32 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "oa-66039549",
-   "title": "Post Panamax / Kubilai Khan Investigations",
+   "id": "rdv-post-panamax-le-carre-sainte-maxi-sainte-maxime-2027-02-11",
+   "title": "Post Panamax",
    "category": "theatre",
-   "venue": "Carré Ste-Maxime",
-   "city": "SAINTE MAXIME",
-   "lat": 43.331406,
-   "lon": 6.580749,
+   "venue": "Le Carré Sainte-Maxime",
+   "city": "Sainte-Maxime",
+   "lat": 43.325277,
+   "lon": 6.624129,
    "start": "2027-02-11T20:30:00",
-   "end": "2027-02-11T22:30:00",
+   "end": "2027-02-11T22:00:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/var-tourisme/events/post-panamax-kubilai-khan-investigations-7962432",
-   "page_url": "https://openagenda.com/var-tourisme/events/post-panamax-kubilai-khan-investigations-7962432",
-   "summary": "La compagnie toulonnaise Kubilai khan Investigations a le voyage cheville au corps depuis trente ans ! Aujourd'hui, en résonance avec le ballet mécanique des marchandises portuaires, sa nouvelle",
-   "price_from": 13.5,
-   "free": null,
+   "url": "https://www.sainte-maxime.fr/evenement/post-panamax/",
+   "page_url": "https://www.sainte-maxime.fr/evenement/post-panamax/",
+   "summary": "Spectacle au Carré Sainte-Maxime",
+   "price_from": 18.0,
+   "free": false,
+   "price_note": "dès 9 € jeunes",
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "address": "107 route du Plan de la Tour, 83120 Sainte-Maxime",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7CFva",
@@ -1432,26 +1631,32 @@
    "source": "OpenAgenda (AgendaTrad)"
   },
   {
-   "id": "oa-85652467",
-   "title": "Le Grand Bal / Compagnie Dyptik",
+   "id": "rdv-le-grand-bal-le-carre-sainte-maxi-sainte-maxime-2027-02-13",
+   "title": "Le Grand Bal",
    "category": "party",
-   "venue": "Carré Ste-Maxime",
-   "city": "SAINTE MAXIME",
-   "lat": 43.331406,
-   "lon": 6.580749,
+   "venue": "Le Carré Sainte-Maxime",
+   "city": "Sainte-Maxime",
+   "lat": 43.325277,
+   "lon": 6.624129,
    "start": "2027-02-13T20:30:00",
    "end": "2027-02-13T22:30:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/var-tourisme/events/le-grand-bal-compagnie-dyptik-1571333",
-   "page_url": "https://openagenda.com/var-tourisme/events/le-grand-bal-compagnie-dyptik-1571333",
-   "summary": "Fruit d'une complicité créative entre Souhail Marchiche et Mehdi Meghari, Le Grand bal est une fiction dansée par huit interprètes intenses et rayonnants. Toujours curieux et avide de créer leur",
-   "price_from": 19.0,
-   "free": null,
+   "url": "https://www.sainte-maxime.fr/evenement/le-grand-bal/",
+   "page_url": "https://www.sainte-maxime.fr/evenement/le-grand-bal/",
+   "summary": "Soirée Le Grand Bal au Carré Sainte-Maxime",
+   "price_from": 25.0,
+   "free": false,
+   "price_note": "dès 12,50 € jeunes",
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
+   "address": "107 route du Plan de la Tour, 83120 Sainte-Maxime",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "party"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-64618418",
@@ -1520,26 +1725,32 @@
    "source": "OpenAgenda (Ville de Draguignan)"
   },
   {
-   "id": "oa-63766814",
-   "title": "Richard III",
+   "id": "rdv-potiche-avec-clementine-celarie-le-carre-sainte-maxi-sainte-maxime-2027-02-19",
+   "title": "Potiche, avec Clémentine Célarié",
    "category": "theatre",
-   "venue": "Théâtre de l'Esplanade - Grande Salle",
-   "city": "DRAGUIGNAN",
-   "lat": 43.536844,
-   "lon": 6.463547,
+   "venue": "Le Carré Sainte-Maxime",
+   "city": "Sainte-Maxime",
+   "lat": 43.325277,
+   "lon": 6.624129,
    "start": "2027-02-19T20:30:00",
    "end": "2027-02-19T22:30:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/var-tourisme/events/richard-iii-9986632",
-   "page_url": "https://openagenda.com/var-tourisme/events/richard-iii-9986632",
-   "summary": "Quand les trois coups résonnent et que le rideau se lève, les acteurs-manipulateurs entrent dans la danse, tantôt soldats et messagers, tantôt gardes du corps et serviteurs",
-   "price_from": null,
-   "free": null,
+   "url": "https://www.sainte-maxime.fr/evenement/potiche/",
+   "page_url": "https://www.sainte-maxime.fr/evenement/potiche/",
+   "summary": "La pièce de boulevard de Barillet et Grédy avec Clémentine Célarié et Philippe Uchan",
+   "price_from": 45.0,
+   "free": false,
+   "price_note": "dès 22,50 € jeunes",
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "address": "107 route du Plan de la Tour, 83120 Sainte-Maxime",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "theatre"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A78P33",
@@ -1586,6 +1797,28 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "oa-66427014",
+   "title": "La Légende de l'île Caméléon. Joël Foulet",
+   "category": "theatre",
+   "venue": "Espace De Vinci",
+   "city": "Mandelieu-la-Napoule",
+   "lat": 43.543915,
+   "lon": 6.935914,
+   "start": "2027-02-20T11:00:00",
+   "end": "2027-02-20T11:30:00",
+   "image": "https://img.openagenda.com/main/e67dac2128914b6a881611ccb9648320.base.image.jpg",
+   "image_credit": "Joël Foulet",
+   "url": "https://openagenda.com/rncap/events/la-legende-de-lile-cameleon-joel-foulet-8304222",
+   "page_url": "https://openagenda.com/rncap/events/la-legende-de-lile-cameleon-joel-foulet-8304222",
+   "summary": "Un spectacle familial qui évoque en filigrane le vivre-ensemble",
+   "price_from": null,
+   "free": true,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (La Compagnie de la Hulotte)"
+  },
+  {
    "id": "dt-068c2219-c5d3-3d45-8ef7-bbb38696b195",
    "title": "Balades commentées: Le mimosa et ses compagnons de Tanneron",
    "category": "culture",
@@ -1609,26 +1842,32 @@
    "time_known": true
   },
   {
-   "id": "oa-66427014",
-   "title": "La Légende de l'île Caméléon. Joël Foulet",
-   "category": "theatre",
-   "venue": "Espace De Vinci",
-   "city": "Mandelieu-la-Napoule",
-   "lat": 43.543915,
-   "lon": 6.935914,
-   "start": "2027-02-20T11:00:00",
-   "end": "2027-02-20T11:30:00",
-   "image": "https://img.openagenda.com/main/e67dac2128914b6a881611ccb9648320.base.image.jpg",
-   "image_credit": "Joël Foulet",
-   "url": "https://openagenda.com/rncap/events/la-legende-de-lile-cameleon-joel-foulet-8304222",
-   "page_url": "https://openagenda.com/rncap/events/la-legende-de-lile-cameleon-joel-foulet-8304222",
-   "summary": "Un spectacle familial qui évoque en filigrane le vivre-ensemble",
-   "price_from": null,
-   "free": true,
+   "id": "rdv-spectacle-familial-alice-au-pays-des-ne-espace-culturel-de-fayence-fayence-2027-02-20",
+   "title": "Spectacle familial : Alice au pays des neiges",
+   "category": "family",
+   "venue": "Espace culturel de Fayence",
+   "city": "Fayence",
+   "lat": 43.623128,
+   "lon": 6.695819,
+   "start": "2027-02-20T16:00:00",
+   "end": "2027-02-20T18:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.paysdefayence.com/evenements/theatre-lhomme-qui-plantait-des-arbres-de-jean-giono/",
+   "page_url": "https://www.paysdefayence.com/evenements/theatre-lhomme-qui-plantait-des-arbres-de-jean-giono/",
+   "summary": "Spectacle familial à l'Espace culturel de Fayence",
+   "price_from": 4.0,
+   "free": false,
+   "price_note": "6 € adulte, 4 € enfant",
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (La Compagnie de la Hulotte)"
+   "address": "2 Rue du Terme, 83440 Fayence",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A78P-z",

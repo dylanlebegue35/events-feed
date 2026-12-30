@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:27:05",
+ "generated": "2026-12-30T15:34:01",
  "events": [
   {
    "id": "dt-609a9191-2764-363e-a891-a0b2327fc973",
@@ -59,35 +59,13 @@
    "image_credit": "OT",
    "url": null,
    "page_url": null,
-   "summary": "Flow du matin à la Ferme Thermale à Eugénie-les-Bains",
+   "summary": "YOGA & WELLNESS Tous les rendez-vous pour respirer, bouger et prendre soin de soi. Une autre façon de savourer les fêtes, dans la douceur d’Eugénie. MORNING ou EVENING FLOW & HATHA YOGA Le rituel du matin, Morning Flow de 30 minutes, éveille le corps et l’esprit à travers la respiration, l’ancrage et des mouvements en pleine conscience. Rendez-vous à la Ferme Thermale à 10h les jours suivants: Lundi 21 décembre – Mardi 22 décembre – Lundi 28 décembre – Mercredi 30 décembre – Vendredi 1er janvier",
    "price_from": 25.0,
    "free": null,
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "oa-85715987",
-   "title": "Test 2 expositions",
-   "category": "expo",
-   "venue": "Médiathèque Le Houga",
-   "city": "Le Houga",
-   "lat": 43.775966,
-   "lon": -0.166307,
-   "start": "2026-12-30T10:00:00",
-   "end": "2027-01-17T15:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/escambis-agenda-du-reseau-des-bibliotheques-du-gers/events/test-2-expositions",
-   "page_url": "https://openagenda.com/escambis-agenda-du-reseau-des-bibliotheques-du-gers/events/test-2-expositions",
-   "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Escambis - agenda du réseau des bibliothèques du Gers)"
   },
   {
    "id": "dt-618d55a6-e2ab-337c-9b92-f849025858ed",
@@ -286,6 +264,28 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "oa-85715987",
+   "title": "Test 2 expositions",
+   "category": "expo",
+   "venue": "Médiathèque Le Houga",
+   "city": "Le Houga",
+   "lat": 43.775966,
+   "lon": -0.166307,
+   "start": "2026-12-31T10:00:00",
+   "end": "2027-01-17T15:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://openagenda.com/escambis-agenda-du-reseau-des-bibliotheques-du-gers/events/test-2-expositions",
+   "page_url": "https://openagenda.com/escambis-agenda-du-reseau-des-bibliotheques-du-gers/events/test-2-expositions",
+   "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Escambis - agenda du réseau des bibliothèques du Gers)"
   },
   {
    "id": "dt-415d7bae-1e2e-3e44-aac4-dec2dadac34e",
@@ -1023,8 +1023,8 @@
    "lon": -0.038073,
    "start": "2027-02-27T10:00:00",
    "end": "2027-02-28T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Coupes_de_P%C3%A2ques_2017_Nogaro_11_%2833384275703%29_%28cropped%29.jpg/1280px-Coupes_de_P%C3%A2ques_2017_Nogaro_11_%2833384275703%29_%28cropped%29.jpg",
+   "image_credit": "Photo : Circuit Paul Armagnac · F.123 / Wikimedia Commons, CC BY 2.0",
    "url": "https://www.circuit-nogaro.com/",
    "page_url": null,
    "summary": "La Coupe de France des Circuits est ouverte aux amateurs désireux de faire de la compétition sur circuit à moindre frais. Plusieurs catégories existent selon la classe des véhicules (berlines/GT, monoplaces, protos)",
@@ -1033,7 +1033,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-c513434e-b85d-32f9-a657-3def93a6c278",

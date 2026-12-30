@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:23:20",
+ "generated": "2026-12-30T15:30:19",
  "events": [
   {
    "id": "dt-02783d62-bb51-3f6b-b3ec-e5a0a2d18e2b",
@@ -77,8 +77,8 @@
    "lon": 7.4884,
    "start": "2026-12-23T15:00:00",
    "end": "2026-12-30T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Palais_Carnoles_7.jpg/1280px-Palais_Carnoles_7.jpg",
+   "image_credit": "Photo : Jardin du Palais de Carnolès · Tangopaso / Wikimedia Commons, Public domain",
    "url": null,
    "page_url": null,
    "summary": "Les mercredis 23 et 30 décembre, les Jardins d’exception de Menton vous invitent à célébrer les fêtes autrement, au Palais de Carnolès, autour d'un atelier créatif et gourmand inspiré de leur patrimoine végétal",
@@ -87,7 +87,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "wp-les-incompris-menton-happy-new-year-2026-12-31-e9bfccb2",
@@ -113,28 +114,6 @@
    "hours": null
   },
   {
-   "id": "oa-16477926",
-   "title": "Ana Godefroy - On s'accroche - Tournée",
-   "category": "wellness",
-   "venue": "THEATRE LINO VENTURA",
-   "city": "NICE",
-   "lat": 43.738961,
-   "lon": 7.30815,
-   "start": "2027-01-08T20:00:00",
-   "end": "2027-01-08T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/ana-godefroy-on-saccroche-tournee-9255362",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/ana-godefroy-on-saccroche-tournee-9255362",
-   "summary": "Avec On s’accroche, Ana Godefroy nous offre un moment intimiste et personnel dans lequel elle analyse avec un œil aiguisé les failles de sa génération. Je plaisante bien sûr",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A787P6",
    "title": "Ana Godefroy",
    "category": "theatre",
@@ -155,6 +134,34 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-suivez-le-guide-bibliotheque-romain-gary-nice-2027-01-09",
+   "title": "Suivez le guide !",
+   "category": "culture",
+   "venue": "Bibliothèque Romain Gary",
+   "city": "Nice",
+   "lat": 43.719864,
+   "lon": 7.293771,
+   "start": "2027-01-09T15:00:00",
+   "end": "2027-01-09T15:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.nice.fr/lieux/bibliotheque-romain-gary/",
+   "page_url": "https://www.nice.fr/lieux/bibliotheque-romain-gary/",
+   "summary": "Les premiers samedis du mois, vos bibliothécaires vous proposent une visite commentée des espaces de la Bibliothèque et de son exposition en cours",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "21 bis boulevard Dubouchage, 06300 Nice",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-47797827",
@@ -311,6 +318,34 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
+   "id": "rdv-louve-y-es-tu-bbox-nice-2027-01-20",
+   "title": "Louve y es-tu ?",
+   "category": "family",
+   "venue": "Salle BlackBox – AnimaNice Bon Voyage",
+   "city": "Nice",
+   "lat": 43.723061,
+   "lon": 7.289568,
+   "start": "2027-01-20T15:00:00",
+   "end": "2027-01-20T17:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.nice.fr/agenda/louve-y-es-tu/20270120-1500/",
+   "page_url": "https://www.nice.fr/agenda/louve-y-es-tu/20270120-1500/",
+   "summary": "Spectacle pour enfants à la salle BlackBox",
+   "price_from": null,
+   "free": null,
+   "price_note": null,
+   "hours": null,
+   "address": "2 pont René Coty, 06300 Nice",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "tm-ZkyMmBwZ1A7GP8Y",
    "title": "Sofia Belabbes",
    "category": "theatre",
@@ -355,72 +390,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "oa-59525007",
-   "title": "Félix Junier - C'est Pas Grave - Tournée",
-   "category": "theatre",
-   "venue": "STOCKFISH",
-   "city": "NICE",
-   "lat": 43.71034,
-   "lon": 7.28522,
-   "start": "2027-01-22T20:00:00",
-   "end": "2027-01-22T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/felix-junier-cest-pas-grave-tournee-3151368",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/felix-junier-cest-pas-grave-tournee-3151368",
-   "summary": "Spectacle interdit au moins de 15 ans.Porté par un humour absurde, Félix propose un spectacle à la fois décalé et profondément humain",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-9648205",
-   "title": "REF SESSION #19 Outcast Torino @ Frigo 16",
-   "category": "party",
-   "venue": "Le 109",
-   "city": "Nice",
-   "lat": 43.716667,
-   "lon": 7.284023,
-   "start": "2027-01-22T20:00:00",
-   "end": "2027-01-23T04:00:00",
-   "image": "https://img.openagenda.com/main/294b851ab97f4ed98eefa35169309a08.base.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/shotgun/events/ref-session-19-outcast-torino-frigo-16",
-   "page_url": "https://openagenda.com/shotgun/events/ref-session-19-outcast-torino-frigo-16",
-   "summary": "REF SESSION #19 x OUTCAST TORINO HOUSE OF HOUSE MUSIC Le vendredi 22 janvier 2027, REF accueille Outcast Torino au Frigo 16, à Nice. Depuis Turin, Outcast développe depuis plus de dix ans une",
-   "price_from": 0.0,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Shotgun)"
-  },
-  {
-   "id": "oa-54908196",
-   "title": "Zohra Hamiti - Houria les Yeux Verts - Enfin moi ! - Tournée",
-   "category": "theatre",
-   "venue": "THEATRE LINO VENTURA",
-   "city": "NICE",
-   "lat": 43.738961,
-   "lon": 7.30815,
-   "start": "2027-01-22T20:30:00",
-   "end": "2027-01-22T22:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/zohra-hamiti-houria-les-yeux-verts-enfin-moi-tournee-5106274",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/zohra-hamiti-houria-les-yeux-verts-enfin-moi-tournee-5106274",
-   "summary": "en accord avec HLYV Production. Houria Les Yeux Verts, c’est une humoriste populaire, authentique et sans filtre",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A7G0FF",
    "title": "Houria les Yeux Verts",
    "category": "theatre",
@@ -443,6 +412,34 @@
    "source": "Ticketmaster"
   },
   {
+   "id": "rdv-lectures-pour-petites-oreilles-bibliotheque-saint-roch-nice-2027-01-23",
+   "title": "Lectures pour petites oreilles",
+   "category": "family",
+   "venue": "Bibliothèque Saint-Roch",
+   "city": "Nice",
+   "lat": 43.714261,
+   "lon": 7.290101,
+   "start": "2027-01-23T10:00:00",
+   "end": "2027-01-23T10:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.nice.fr/lieux/bibliotheque-saint-roch/",
+   "page_url": "https://www.nice.fr/lieux/bibliotheque-saint-roch/",
+   "summary": "Séance de contes pour enfants. Pars à l’aventure au fil des pages et des histoires racontées par les bibliothécaires",
+   "price_from": null,
+   "free": true,
+   "price_note": null,
+   "hours": null,
+   "address": "14 rue Acchiardi de Saint-Léger, 06300 Nice",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-657947",
    "title": "Michel Fugain - C'est L'Histoire d'une Belle Histoire",
    "category": "culture",
@@ -457,28 +454,6 @@
    "url": "https://openagenda.com/fnac-spectacles/events/michel-fugain-cest-lhistoire-dune-belle-histoire-7275637",
    "page_url": "https://openagenda.com/fnac-spectacles/events/michel-fugain-cest-lhistoire-dune-belle-histoire-7275637",
    "summary": "MICHEL FUGAIN C’est l’histoire d’une belle Histoire Il y a des voix qui traversent le temps sans en prendre une ride. Celle de Michel Fugain en fait partie",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-50810422",
-   "title": "Crossover Club",
-   "category": "culture",
-   "venue": "Frigo 16",
-   "city": "NICE",
-   "lat": 43.717359,
-   "lon": 7.28411,
-   "start": "2027-01-29T20:00:00",
-   "end": "2027-01-29T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/crossover-club-4624957",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/crossover-club-4624957",
-   "summary": "Présenté par Allover PLATESV-R- en accord avec Panda Events",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -509,28 +484,6 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
-   "id": "oa-32259055",
-   "title": "Jean-Benoît Diallo - Libre Arbitre - Tournée",
-   "category": "theatre",
-   "venue": "THEATRE LINO VENTURA",
-   "city": "NICE",
-   "lat": 43.738961,
-   "lon": 7.30815,
-   "start": "2027-01-30T20:00:00",
-   "end": "2027-01-30T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/jean-benoit-diallo-libre-arbitre-tournee-468373",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/jean-benoit-diallo-libre-arbitre-tournee-468373",
-   "summary": "Dans son nouveau spectacle Libre Arbitre, Jean-Benoît Diallo s’interroge avec humour sur une question essentielle : avons-nous encore vraiment le choix de nos vies ?",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A7GEA3",
    "title": "Jean-Benoit Diallo",
    "category": "theatre",
@@ -551,6 +504,62 @@
    "audience": [],
    "tags": [],
    "source": "Ticketmaster"
+  },
+  {
+   "id": "rdv-zannalee-en-concert-bbox-nice-2027-01-30",
+   "title": "Zannalee en concert",
+   "category": "concert",
+   "venue": "Salle BlackBox – AnimaNice Bon Voyage",
+   "city": "Nice",
+   "lat": 43.723061,
+   "lon": 7.289568,
+   "start": "2027-01-30T20:30:00",
+   "end": "2027-01-30T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.nice.fr/agenda/zannalee/20270130-2030/",
+   "page_url": "https://www.nice.fr/agenda/zannalee/20270130-2030/",
+   "summary": "Concert de Zannalee à la salle BlackBox, un samedi soir",
+   "price_from": 7.0,
+   "free": false,
+   "price_note": "de 7 € à 10 €",
+   "hours": null,
+   "address": "2 pont René Coty, 06300 Nice",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
+   "id": "rdv-le-prince-sans-rire-bbox-nice-2027-02-03",
+   "title": "Le prince sans rire",
+   "category": "family",
+   "venue": "Salle BlackBox – AnimaNice Bon Voyage",
+   "city": "Nice",
+   "lat": 43.723061,
+   "lon": 7.289568,
+   "start": "2027-02-03T15:00:00",
+   "end": "2027-02-03T17:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.nice.fr/agenda/le-prince-sans-rire/20270203-1500/",
+   "page_url": "https://www.nice.fr/agenda/le-prince-sans-rire/20270203-1500/",
+   "summary": "Spectacle pour enfants à la salle BlackBox, à petit prix",
+   "price_from": 3.0,
+   "free": false,
+   "price_note": "3 €",
+   "hours": null,
+   "address": "2 pont René Coty, 06300 Nice",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "family"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "oa-56723466",
@@ -575,26 +584,32 @@
    "source": "OpenAgenda (Seeticket)"
   },
   {
-   "id": "oa-68855012",
-   "title": "Kevin Levy - Cocu - Tournée",
-   "category": "theatre",
-   "venue": "THEATRE LINO VENTURA",
-   "city": "NICE",
-   "lat": 43.738961,
-   "lon": 7.30815,
-   "start": "2027-02-06T18:00:00",
-   "end": "2027-02-06T20:00:00",
+   "id": "rdv-kemmler-en-concert-ventura-nice-2027-02-05",
+   "title": "Kemmler en concert",
+   "category": "concert",
+   "venue": "Théâtre Lino Ventura",
+   "city": "Nice",
+   "lat": 43.739135,
+   "lon": 7.308038,
+   "start": "2027-02-05T20:30:00",
+   "end": "2027-02-05T22:30:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/kevin-levy-cocu-tournee-1829393",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/kevin-levy-cocu-tournee-1829393",
-   "summary": "Kevin Levy apprend qu’il est Cocu après 9 ans de relation. A travers son spectacle, il va devoir trouver les mots pour soigner ses maux",
-   "price_from": null,
-   "free": null,
+   "url": "https://theatres.nice.fr/evenement/kemmler-avec-heyra-en-premiere-partie",
+   "page_url": "https://theatres.nice.fr/evenement/kemmler-avec-heyra-en-premiere-partie",
+   "summary": "Le rappeur Kemmler en concert au Théâtre Lino Ventura, avec Heyra en première partie",
+   "price_from": 25.0,
+   "free": false,
+   "price_note": "25 €",
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "address": "168 boulevard de l'Ariane, 06300 Nice",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7G0F8",
@@ -619,26 +634,32 @@
    "source": "Ticketmaster"
   },
   {
-   "id": "oa-26291947",
-   "title": "Julien Santini - Tournée",
-   "category": "theatre",
-   "venue": "THEATRE LINO VENTURA",
-   "city": "NICE",
-   "lat": 43.738961,
-   "lon": 7.30815,
-   "start": "2027-02-06T21:00:00",
-   "end": "2027-02-06T23:00:00",
+   "id": "rdv-montmartre-m-entends-tu-bbox-nice-2027-02-06",
+   "title": "Montmartre, m'entends-tu ?",
+   "category": "culture",
+   "venue": "Salle BlackBox – AnimaNice Bon Voyage",
+   "city": "Nice",
+   "lat": 43.723061,
+   "lon": 7.289568,
+   "start": "2027-02-06T20:30:00",
+   "end": "2027-02-06T22:30:00",
    "image": null,
    "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/julien-santini-tournee-7062599",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/julien-santini-tournee-7062599",
-   "summary": "« Entrer dans l’univers de Santini, c’est découvrir que sur scène tout est possible !Entre Stand-up et humour décalé, le comédien nous fait part de ses observations et de son parcours, jonglant tout",
-   "price_from": null,
-   "free": null,
+   "url": "https://www.nice.fr/agenda/montmartre-mentends-tu/20270206-2030/",
+   "page_url": "https://www.nice.fr/agenda/montmartre-mentends-tu/20270206-2030/",
+   "summary": "Pièce de théâtre à la salle BlackBox",
+   "price_from": 10.0,
+   "free": false,
+   "price_note": "de 10 € à 15 €",
    "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "address": "2 pont René Coty, 06300 Nice",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "culture"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "tm-ZkyMmBwZ1A7u-8x",
@@ -694,8 +715,8 @@
    "lon": 7.497574,
    "start": "2027-02-09T08:30:00",
    "end": "2027-02-11T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Menton_BW_2011-06-05_18-25-40_s.jpg/1280px-Menton_BW_2011-06-05_18-25-40_s.jpg",
+   "image_credit": "Photo : Palais de l'Europe - Office de Tourisme · Berthold Werner / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.fete-du-citron.com/",
    "page_url": null,
    "summary": "Plongez au cœur des préparatifs de la Fête du Citron® lors d’une expérience immersive mêlant découverte des ateliers de création des structures et visite d’un domaine d’agrumes. Une rencontre unique avec l’envers du décor de cet événement emblématique",
@@ -704,51 +725,8 @@
    "hours": "2 dates : mar. 9 et jeu. 11 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "oa-81206775",
-   "title": "Stage de sensibilisation à la sécurité routière à Nice",
-   "category": "workshop",
-   "venue": "Hotel Esatitude",
-   "city": "Nice",
-   "lat": 43.71517,
-   "lon": 7.289471,
-   "start": "2027-02-10T08:15:00",
-   "end": "2027-02-11T16:30:00",
-   "image": "https://img.openagenda.com/main/487fbde1ce054d72ba0bc283c324084a.base.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-nice-452969",
-   "page_url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-nice-452969",
-   "summary": "Stage des 10 et 11 février 2027, Hotel Esatitude, 06300 Nice. Deux jours de formation agréée par la préfecture, qui permettent de récupérer jusqu'à 4 points sur le permis de conduire",
-   "price_from": null,
-   "free": null,
-   "hours": "2 dates : mer. 10 et jeu. 11 févr.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
-  },
-  {
-   "id": "dt-8ab2a1e6-d02d-3198-82eb-18f313615526",
-   "title": "Le Grand Charivari - Carnaval de Nice",
-   "category": "sport",
-   "venue": "Maison du Carnaval",
-   "city": "Nice",
-   "lat": 43.704975,
-   "lon": 7.288528,
-   "start": "2027-02-10T16:00:00",
-   "end": "2027-02-10T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.nicecarnaval.com/",
-   "page_url": null,
-   "summary": "Le grand Charivari prendra place rue Richelmi, devant la Maison du Carnaval, à l'occasion des derniers préparatifs. Un grand rassemblement populaire et festif avec de nombreuses animations",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-6de8835e-f7c1-3316-9eba-51eedc4fe1d6",
@@ -760,8 +738,8 @@
    "lon": 7.497515,
    "start": "2027-02-13T08:30:00",
    "end": "2027-02-24T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Menton_BW_2011-06-05_18-25-40_s.jpg/1280px-Menton_BW_2011-06-05_18-25-40_s.jpg",
+   "image_credit": "Photo : Palais de l'Europe - Office de Tourisme · Berthold Werner / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.fete-du-citron.com/",
    "page_url": null,
    "summary": "Découvrez les coulisses de la Fête du Citron® lors d’une visite en français : rencontrez un jardinier, participez au fruitage des motifs, savourez un petit-déjeuner mentonnais et profitez d’une projection privée au Palais de l’Europe",
@@ -770,7 +748,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-8002178e-d2bd-3291-8eef-818f409f2bbe",
@@ -782,8 +761,8 @@
    "lon": 7.49729,
    "start": "2027-02-13T08:30:00",
    "end": "2027-02-28T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Menton_BW_2011-06-05_18-25-40_s.jpg/1280px-Menton_BW_2011-06-05_18-25-40_s.jpg",
+   "image_credit": "Photo : Palais de l'Europe - Office de Tourisme · Berthold Werner / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.fete-du-citron.com/",
    "page_url": null,
    "summary": "Les citrons de Menton se rencontrent lors des balades côtières ou les balcons reliant les villages perchés, on appréciera ce contraste entre falaises calcaires et eaux bleues de la Méditerranée dans un paysage où la végétation apporte couleurs et senteurs",
@@ -793,7 +772,8 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)",
-   "time_known": true
+   "time_known": true,
+   "image_lieu": true
   },
   {
    "id": "dt-2c1c9e9c-e89b-351a-a23a-424e1480398a",
@@ -850,8 +830,8 @@
    "lon": 7.497751,
    "start": "2027-02-13T09:00:00",
    "end": "2027-02-28T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Menton_BW_2011-06-05_18-25-40_s.jpg/1280px-Menton_BW_2011-06-05_18-25-40_s.jpg",
+   "image_credit": "Photo : Le Palais de l'Europe · Berthold Werner / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.fete-du-citron.com/",
    "page_url": "https://openagenda.com/seeticket/events/salon-des-orchidees-et-du-jardin-dhiver",
    "summary": "A l'occasion de la Fête du Citron®, venez découvrir au 1er étage du Palais de l'Europe le Salon des Orchidées. Présenté par l’Association des Orchidophiles et Epiphytophiles de France, les orchidées ont aussi leur jardin",
@@ -860,7 +840,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-fed55730-8878-381d-8f80-fedd2497c310",
@@ -982,8 +963,8 @@
    "lon": 7.488228,
    "start": "2027-02-13T15:00:00",
    "end": "2027-02-27T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Palais_Carnoles_7.jpg/1280px-Palais_Carnoles_7.jpg",
+   "image_credit": "Photo : Palais de Carnolès · Tangopaso / Wikimedia Commons, Public domain",
    "url": "https://www.fete-du-citron.com/",
    "page_url": null,
    "summary": "Entourant l'ancien Palais des Princes de Monaco, le jardin du Palais de Carnolès dispose d'une collection de 140 variétés d'agrumes agréée, Collection nationale par le Conservatoire des Collections Végétales spécialisées",
@@ -992,29 +973,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "oa-489903",
-   "title": "Dédo - Apocalypse Now Now, Tournée",
-   "category": "culture",
-   "venue": "Le Stockfish",
-   "city": "NICE",
-   "lat": 43.71034,
-   "lon": 7.28522,
-   "start": "2027-02-13T20:00:00",
-   "end": "2027-02-13T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/dedo-apocalypse-now-now-tournee-1320916",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/dedo-apocalypse-now-now-tournee-1320916",
-   "summary": "Présenté par BONNE NOUVELLE PRODUCTIONS (Lic",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-62900941",
@@ -1026,8 +986,8 @@
    "lon": 7.49999,
    "start": "2027-02-13T20:00:00",
    "end": "2027-02-13T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/D6007_casino_menton.jpg",
+   "image_credit": "Photo : Casino Barrière Menton · Guy Lebègue / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/anthony-joubert-le-diner-de-cons",
    "page_url": "https://openagenda.com/fnac-spectacles/events/anthony-joubert-le-diner-de-cons",
    "summary": "Présenté par Aseca ProdComme le dit Anthony Joubert : personne ne peut faire mieux que Jacques Villeret dans son domaine. Mais nous pouvons le faire différemment !",
@@ -1036,29 +996,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-66442349",
-   "title": "Multi Prizme II @ le 109 [Nice]",
-   "category": "party",
-   "venue": "Le 109",
-   "city": "Nice",
-   "lat": 43.716667,
-   "lon": 7.284023,
-   "start": "2027-02-13T20:00:00",
-   "end": "2027-02-14T04:00:00",
-   "image": "https://img.openagenda.com/main/d3797195dac34ad4b5603ca6df0580ec.base.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/shotgun/events/multi-prizme-ii-le-109-nice",
-   "page_url": "https://openagenda.com/shotgun/events/multi-prizme-ii-le-109-nice",
-   "summary": "🌀 MULTI PRIZME IS BACK — Après une première édition sold out, MULTI PRIZME revient au 109 à NICE pour une nouvelle immersion au cœur de la techno. PLUS GRAND. PLUS INTENSE. PLUS DE",
-   "price_from": 16.43,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Shotgun)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-70899118",
@@ -1081,6 +1020,34 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
+  },
+  {
+   "id": "rdv-festi-rock-last-rainbow-bbox-nice-2027-02-13",
+   "title": "Festi'Rock : Last Rainbow",
+   "category": "concert",
+   "venue": "Salle BlackBox – AnimaNice Bon Voyage",
+   "city": "Nice",
+   "lat": 43.723061,
+   "lon": 7.289568,
+   "start": "2027-02-13T20:30:00",
+   "end": "2027-02-13T22:30:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.nice.fr/agenda/festirock-last-rainbow/20270213-2030/",
+   "page_url": "https://www.nice.fr/agenda/festirock-last-rainbow/20270213-2030/",
+   "summary": "Soirée rock avec Last Rainbow à la salle BlackBox",
+   "price_from": 7.0,
+   "free": false,
+   "price_note": "de 7 € à 10 €",
+   "hours": null,
+   "address": "2 pont René Coty, 06300 Nice",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert"
+   ],
+   "source": "Site officiel du lieu"
   },
   {
    "id": "dt-7e9ed490-cf86-37e6-ae30-a2db2f03cf46",
@@ -1158,8 +1125,8 @@
    "lon": 7.515371,
    "start": "2027-02-15T10:00:00",
    "end": "2027-02-22T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Fontana_Rosa.jpg/1280px-Fontana_Rosa.jpg",
+   "image_credit": "Photo : Jardin Fontana Rosa · auteur inconnu / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://boutique.menton-riviera-merveilles.fr/",
    "page_url": null,
    "summary": "Sur les pas de l’écrivain et homme politique espagnol, Vicente Blasco Ibañez. Ce jardin coloré de céramiques valenciennes et mentonnaises, hommage à la littérature, fait la part belle à l’art de vivre méditerranéen et nous transporte vers Al-Andalus",
@@ -1168,7 +1135,8 @@
    "hours": "2 dates : lun. 15 et lun. 22 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-f62c94cb-3aae-322b-9494-7f28a34429fe",
@@ -1224,8 +1192,8 @@
    "lon": 7.497515,
    "start": "2027-02-15T18:00:00",
    "end": "2027-02-22T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Menton_BW_2011-06-05_18-25-40_s.jpg/1280px-Menton_BW_2011-06-05_18-25-40_s.jpg",
+   "image_credit": "Photo : Palais de l'Europe - Office de Tourisme · Berthold Werner / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.fete-du-citron.com/",
    "page_url": null,
    "summary": "Découvrez les coulisses de la Fête du Citron® lors d’une expérience exclusivement en français, alliant visite guidée, projection privée d’un reportage au Palais de l’Europe et dégustation de spécialités mentonnaises accompagnées de boissons locales",
@@ -1234,7 +1202,8 @@
    "hours": "3 dates : lun. 15, sam. 20 et lun. 22 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-ba370089-156e-3283-8d6a-d34e6f512148",
@@ -1268,8 +1237,8 @@
    "lon": 7.497502,
    "start": "2027-02-16T10:00:00",
    "end": "2027-02-23T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Menton_BW_2011-06-05_18-25-40_s.jpg/1280px-Menton_BW_2011-06-05_18-25-40_s.jpg",
+   "image_credit": "Photo : Palais de l'Europe - Office de Tourisme · Berthold Werner / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.fete-du-citron.com/",
    "page_url": null,
    "summary": "Venez suivre les pas d'illustres hivernants venus profiter de la douceur du climat mentonnais entre 1850 et 1914 depuis le Palais de l’Europe jusqu’au quartier de la Condamine",
@@ -1278,7 +1247,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-6afe4aa7-fe42-3774-b037-4edb5453a7c2",
@@ -1356,8 +1326,8 @@
    "lon": 7.475201,
    "start": "2027-02-16T15:00:00",
    "end": "2027-02-26T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Jardin_Serre_de_la_Madone_-_DSC04128.JPG/1280px-Jardin_Serre_de_la_Madone_-_DSC04128.JPG",
+   "image_credit": "Photo : Jardin Serre de la Madone · Daderot / Wikimedia Commons, Public domain",
    "url": "https://www.fete-du-citron.com/",
    "page_url": null,
    "summary": "Pour les 102 ans de Serre de la Madone, découvrez (ou redécouvrez) au cours d'une visite guidée un jardin unique, classé aux titre des monuments historiques",
@@ -1366,7 +1336,8 @@
    "hours": "4 dates : mar. 16, ven. 19, mar. 23 et ven. 26 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-5d5cff85-6637-3218-9b52-9d67c24d6e9a",
@@ -1598,8 +1569,8 @@
    "lon": 7.498809,
    "start": "2027-02-18T10:00:00",
    "end": "2027-02-25T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/D6007_casino_menton.jpg",
+   "image_credit": "Photo : Casino Barrière Menton · Guy Lebègue / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.fete-du-citron.com/",
    "page_url": null,
    "summary": "Une parade de chars illuminés sous les étoiles. Rendez-vous les jeudis 19 et 26 février 2026 de 21h à 22h15 sur la promenade du soleil à Menton. La soirée se clôture en apothéose avec un spectacle pyrotechnique à 22h30",
@@ -1608,7 +1579,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-e71bc8d7-3846-329c-a239-00fb7002a278",
@@ -1620,8 +1592,8 @@
    "lon": 7.489761,
    "start": "2027-02-18T10:00:00",
    "end": "2027-02-25T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Menton_BW_2011-06-05_19-33-54.JPG/1280px-Menton_BW_2011-06-05_19-33-54.JPG",
+   "image_credit": "Photo : Le Riviera Palace · Berthold Werner / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.fete-du-citron.com/",
    "page_url": null,
    "summary": "Les parcs des anciens palaces sont complantés d’une végétation luxuriante, ils vous ouvrent leurs portes pour vous livrer leur splendeur",
@@ -1630,7 +1602,8 @@
    "hours": "2 dates : jeu. 18 et jeu. 25 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-6871d7c3-f332-30dc-9517-90dc19065f8f",
@@ -1664,8 +1637,8 @@
    "lon": 7.498261,
    "start": "2027-02-18T14:00:00",
    "end": "2027-02-27T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Menton_BW_2011-06-05_18-25-40_s.jpg/1280px-Menton_BW_2011-06-05_18-25-40_s.jpg",
+   "image_credit": "Photo : Palais de l'Europe - Salon Monaco (2ème étage) · Berthold Werner / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.fete-du-citron.com/",
    "page_url": null,
    "summary": "Initiation à l'art de décorer des biscuits sablés. Initiez-vous au glaçage royal avec tout le matériel fourni !",
@@ -1674,7 +1647,8 @@
    "hours": "4 dates : jeu. 18, ven. 19, ven. 26 et sam. 27 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-281d518c-3ce7-3fca-9100-333fb1da5150",
@@ -1686,8 +1660,8 @@
    "lon": 7.475201,
    "start": "2027-02-18T15:00:00",
    "end": "2027-02-25T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Jardin_Serre_de_la_Madone_-_DSC04128.JPG/1280px-Jardin_Serre_de_la_Madone_-_DSC04128.JPG",
+   "image_credit": "Photo : Jardin Serre de la Madone · Daderot / Wikimedia Commons, Public domain",
    "url": "https://www.fete-du-citron.com/",
    "page_url": null,
    "summary": "La direction des jardins d'exception de Menton, en partenariat avec l'office du tourisme de Menton et la prestigieuse maison Fragonard, sont heureux de vous proposer une visite/atelier autour du parfum",
@@ -1696,29 +1670,8 @@
    "hours": "2 dates : jeu. 18 et jeu. 25 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "oa-6643658",
-   "title": "Crossover Club",
-   "category": "culture",
-   "venue": "Frigo 16",
-   "city": "NICE",
-   "lat": 43.717359,
-   "lon": 7.28411,
-   "start": "2027-02-18T20:00:00",
-   "end": "2027-02-18T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/crossover-club",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/crossover-club",
-   "summary": "Présenté par Allover PLATESV-R- en accord avec Panda Events",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-0fafed0b-88c3-3969-8fe2-b6b82b31282d",
@@ -1752,8 +1705,8 @@
    "lon": 7.516223,
    "start": "2027-02-19T10:00:00",
    "end": "2027-02-26T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://cdn.prod.website-files.com/5c9241949b119479d200d1b5/5c9cae06e3044d447c5732a1_Preview.jpg",
+   "image_credit": "Photo : Domaine des Colombières (Entrée haute uniquemet) · site officiel",
    "url": "https://www.fete-du-citron.com/",
    "page_url": null,
    "summary": "Œuvre de Ferdinand Bac (1859-1952), petit-fils du Roi Jérôme de Westphalie. La promenade dans le jardin est un voyage autour de la Méditerranée antique, où la mythologie grecque reprend vie. Classé Monument Historique",
@@ -1762,7 +1715,8 @@
    "hours": "2 dates : ven. 19 et ven. 26 févr.",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "tm-ZkyMmBwZ1A7uzvp",
@@ -1774,8 +1728,8 @@
    "lon": 7.499984,
    "start": "2027-02-20T20:00:00",
    "end": "2027-02-20T20:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/D6007_casino_menton.jpg",
+   "image_credit": "Photo : CASINO BARRIERE DE MENTON · Guy Lebègue / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.ticketmaster.fr/fr/manifestation/le-sosie-billet/idmanif/666772/idtier/18864121",
    "page_url": null,
    "summary": "LE SOSIE à Menton, CASINO BARRIERE DE MENTON",
@@ -1784,7 +1738,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "Ticketmaster"
+   "source": "Ticketmaster",
+   "image_lieu": true
   },
   {
    "id": "oa-35185059",
@@ -1950,8 +1905,8 @@
    "lon": 7.49999,
    "start": "2027-02-27T20:00:00",
    "end": "2027-02-27T22:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/D6007_casino_menton.jpg",
+   "image_credit": "Photo : Casino Barrière Menton · Guy Lebègue / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://openagenda.com/fnac-spectacles/events/le-grand-soir-les-plus-grandes-musiques-de-films",
    "page_url": "https://openagenda.com/fnac-spectacles/events/le-grand-soir-les-plus-grandes-musiques-de-films",
    "summary": "Présenté par Aseca ProdLes plus grandes musiques de films par LE GRAND SOIRNé d’un hommage vibrant à Michel Legrand, Le Grand Soir s’est peu à peu transformé en une véritable déclaration d’amour à",
@@ -1960,7 +1915,8 @@
    "hours": null,
    "audience": [],
    "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
   },
   {
    "id": "oa-80911414",

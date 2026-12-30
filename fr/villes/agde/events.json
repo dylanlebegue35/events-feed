@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:23:21",
+ "generated": "2026-12-30T15:30:21",
  "events": [
   {
    "id": "dt-0a98d0fd-d18e-361c-89ae-77a6d21572c2",
@@ -819,8 +819,8 @@
    "lon": 3.507689,
    "start": "2027-01-17T10:00:00",
    "end": "2027-01-17T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Cap_d%27Agde_%C3%A9t%C3%A9_2007_201.jpg/1280px-Cap_d%27Agde_%C3%A9t%C3%A9_2007_201.jpg",
+   "image_credit": "Photo : LE CAP D'AGDE · Alex699 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.saisonculturelle-agde.fr/",
    "page_url": null,
    "summary": "Avec Clémentine Célarié, Philippe Lelièvre, Paloma, Benjamin Siksou, Jérôme Pouly et Alexie Ribes mise en scène, Charles Templon assisté de Félix Beaupérin",
@@ -829,7 +829,8 @@
    "hours": "Heure non précisée (voir l'office de tourisme)",
    "audience": [],
    "tags": [],
-   "source": "DATAtourisme (offices de tourisme)"
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "oa-27194353",
@@ -1030,29 +1031,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "dt-0d96acdb-07d1-34cf-b3c2-3bb166aec9f9",
-   "title": "Ac/Di Tribute",
-   "category": "culture",
-   "venue": "Vias",
-   "city": "Vias",
-   "lat": 43.312634,
-   "lon": 3.408561,
-   "start": "2027-01-22T20:30:00",
-   "end": "2027-01-22T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/ac-di-tribute-ac-dc-billet/idmanif/670386/idseance/4399807",
-   "page_url": null,
-   "summary": "Depuis 2018, AC/DI propose un véritable Big Show consacré à AC/DC, avec les éléments emblématiques qui ont fait la légende du groupe",
-   "price_from": 20.0,
-   "free": null,
-   "hours": "Heure non précisée (voir l'office de tourisme)",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "time_known": true
-  },
-  {
    "id": "dt-b4e9c306-bd1d-3f11-9822-ed8b4ded855e",
    "title": "Heure du Conte « Pyjama »",
    "category": "family",
@@ -1117,6 +1095,29 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
+  },
+  {
+   "id": "dt-0d96acdb-07d1-34cf-b3c2-3bb166aec9f9",
+   "title": "Ac/Di Tribute",
+   "category": "culture",
+   "venue": "Vias",
+   "city": "Vias",
+   "lat": 43.312634,
+   "lon": 3.408561,
+   "start": "2027-01-22T20:30:00",
+   "end": "2027-01-22T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/ac-di-tribute-ac-dc-billet/idmanif/670386/idseance/4399807",
+   "page_url": null,
+   "summary": "Depuis 2018, AC/DI propose un véritable Big Show consacré à AC/DC, avec les éléments emblématiques qui ont fait la légende du groupe",
+   "price_from": 20.0,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)",
+   "time_known": true
   },
   {
    "id": "dt-287941cb-a9f7-31d7-a440-9074d2774aee",
@@ -1656,8 +1657,8 @@
    "lon": 3.507689,
    "start": "2027-02-03T20:30:00",
    "end": "2027-02-03T23:00:00",
-   "image": null,
-   "image_credit": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Cap_d%27Agde_%C3%A9t%C3%A9_2007_201.jpg/1280px-Cap_d%27Agde_%C3%A9t%C3%A9_2007_201.jpg",
+   "image_credit": "Photo : LE CAP D'AGDE · Alex699 / Wikimedia Commons, CC BY-SA 3.0",
    "url": "https://www.saisonculturelle-agde.fr/",
    "page_url": "https://openagenda.com/fnac-spectacles/events/un-chateau-de-cartes-tournee-6684271",
    "summary": "Théâtre - comédie dramatique De Hadrien Raccah >> avec Gérard Darmon, Isabelle Gélinas et Stéphan Wojtowicz",
@@ -1667,7 +1668,8 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)",
-   "time_known": true
+   "time_known": true,
+   "image_lieu": true
   },
   {
    "id": "dt-206acc62-2e32-39b2-9c2e-8e70aecf47bd",
@@ -1832,29 +1834,6 @@
    "source": "Ticketmaster"
   },
   {
-   "id": "dt-edfea71c-8d0e-3dfe-814f-e6928884af61",
-   "title": "Boulevard des Italiens - Roberto Alagna",
-   "category": "concert",
-   "venue": "LE CAP D'AGDE",
-   "city": "Agde",
-   "lat": 43.288027,
-   "lon": 3.507689,
-   "start": "2027-02-13T20:30:00",
-   "end": "2027-02-13T23:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.saisonculturelle-agde.fr/",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/roberto-alagna-boulevard-des-italiens-6222864",
-   "summary": "Le célèbre ténor franco-sicilien Roberto Alagna, qui a inscrit à son répertoire plus d'une soixantaine de rôles en près de 40 ans de carrière, nous propose ic un récital ensoleillé de chansons",
-   "price_from": 40.0,
-   "free": null,
-   "hours": "Heure non précisée (voir l'office de tourisme)",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "time_known": true
-  },
-  {
    "id": "rdv-stand-up-carton-comedy-club-a-beziers-v-and-b-beziers-beziers-2027-02-13",
    "title": "Stand-up Carton Comedy Club à Béziers",
    "category": "theatre",
@@ -1883,6 +1862,30 @@
     "entre potes"
    ],
    "source": "Site officiel du lieu"
+  },
+  {
+   "id": "dt-edfea71c-8d0e-3dfe-814f-e6928884af61",
+   "title": "Boulevard des Italiens - Roberto Alagna",
+   "category": "concert",
+   "venue": "LE CAP D'AGDE",
+   "city": "Agde",
+   "lat": 43.288027,
+   "lon": 3.507689,
+   "start": "2027-02-13T20:30:00",
+   "end": "2027-02-13T23:00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Cap_d%27Agde_%C3%A9t%C3%A9_2007_201.jpg/1280px-Cap_d%27Agde_%C3%A9t%C3%A9_2007_201.jpg",
+   "image_credit": "Photo : LE CAP D'AGDE · Alex699 / Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://www.saisonculturelle-agde.fr/",
+   "page_url": "https://openagenda.com/fnac-spectacles/events/roberto-alagna-boulevard-des-italiens-6222864",
+   "summary": "Le célèbre ténor franco-sicilien Roberto Alagna, qui a inscrit à son répertoire plus d'une soixantaine de rôles en près de 40 ans de carrière, nous propose ic un récital ensoleillé de chansons",
+   "price_from": 40.0,
+   "free": null,
+   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)",
+   "time_known": true,
+   "image_lieu": true
   },
   {
    "id": "dt-b33295f2-2af9-3564-bc1d-7b605012516a",

@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-30T12:28:05",
+  "genere": "2026-12-30T14:34:50",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -51,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41756,
+      "page_caracteres": 41740,
       "ia_a_trouve": 123,
       "gardes": 123,
       "ecartes": 0,
@@ -60,7 +60,7 @@
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7300,
+      "page_caracteres": 7293,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
@@ -89,17 +89,17 @@
       "ia_a_trouve": 3,
       "gardes": 1,
       "ecartes": 2,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Ville de Huy",
       "ok": true,
-      "page_caracteres": 6021,
+      "page_caracteres": 5262,
       "ia_a_trouve": 3,
       "gardes": 3,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -109,8 +109,6 @@
       "ia_a_trouve": 9,
       "gardes": 6,
       "ecartes": 3,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -124,20 +122,20 @@
     },
     {
       "source": "Théâtre de Liège",
-      "ok": true,
-      "page_caracteres": 6403,
-      "ia_a_trouve": 3,
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : page presque vide (74 caractères)",
       "gardes": 3,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "ecartes": 0
     },
     {
       "source": "Opéra Royal de Wallonie",
       "ok": true,
-      "page_caracteres": 14382,
+      "page_caracteres": 14452,
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -193,18 +191,10 @@
     },
     {
       "source": "Botanique (Bruxelles)",
-      "ok": true,
-      "page_caracteres": 0,
-      "ia_a_trouve": 0,
-      "gardes": 56,
-      "ecartes": 1,
-      "lecture": "page, sans IA",
-      "fiches_sur_la_page": 57,
-      "annulees_ou_reportees": 1,
-      "gardees_en_memoire": 1,
-      "pages_evenement_lues": 0,
-      "sans_heure_pour_l_instant": 3,
-      "extrait_reponse_ia": ""
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://botanique.be/fr/calendar",
+      "gardes": 32,
+      "ecartes": 1
     },
     {
       "source": "Trix (Anvers)",
@@ -217,7 +207,7 @@
       "fiches_sur_la_page": 109,
       "annulees_ou_reportees": 1,
       "gardees_en_memoire": 0,
-      "pages_evenement_lues": 0,
+      "pages_evenement_lues": 3,
       "sans_heure_pour_l_instant": 1,
       "extrait_reponse_ia": ""
     },
@@ -252,8 +242,7 @@
       "source": "Trefpunt (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_inchangee": true,
+      "reprise_de_la_lecture_du": "2026-12-30",
       "ia_a_trouve": 40,
       "gardes": 14,
       "ecartes": 26
@@ -262,11 +251,7 @@
       "source": "The Music Village (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 23195,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-30",
       "ia_a_trouve": 45,
       "gardes": 45,
       "ecartes": 0
@@ -284,7 +269,8 @@
       "source": "Kinky Star (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-29",
+      "lu_aujourd_hui": true,
+      "page_inchangee": true,
       "ia_a_trouve": 11,
       "gardes": 11,
       "ecartes": 0
@@ -293,15 +279,20 @@
       "source": "Amai Comedy Club (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-29",
+      "lu_aujourd_hui": true,
+      "page_caracteres": 7065,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
       "ia_a_trouve": 5,
       "gardes": 5,
       "ecartes": 0
     },
     {
       "source": "STUK (Louvain)",
-      "ok": true,
+      "ok": false,
       "agenda_ia": true,
+      "erreur": "curl 92 pour https://www.stuk.be/nl/agenda",
       "reprise_de_la_lecture_du": "2026-12-29",
       "ia_a_trouve": 12,
       "gardes": 11,
@@ -329,16 +320,16 @@
       "source": "Chez Guillaume (Namur)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_inchangee": true,
+      "reprise_de_la_lecture_du": "2026-12-30",
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0
     },
     {
       "source": "VK Vaartkapoen (Molenbeek)",
-      "ok": true,
+      "ok": false,
       "agenda_ia": true,
+      "erreur": "curl 28 pour https://www.vaartkapoen.be/en/VKconcerts",
       "reprise_de_la_lecture_du": "2026-12-29",
       "ia_a_trouve": 20,
       "gardes": 14,
@@ -349,8 +340,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 3,
-      "secondes": 57,
+      "appels_ia_du_jour": 4,
+      "secondes": 21,
       "sans_cle": false
     },
     {
@@ -390,17 +381,15 @@
     },
     {
       "source": "Le Hangar (Liège)",
-      "ok": true,
-      "recus": 0,
-      "gardes": 0,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://lehangar.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-30",
+      "gardes_du_passage_precedent": 0
     },
     {
       "source": "Le Comedy Ket (Bruxelles)",
-      "ok": true,
-      "recus": 50,
-      "gardes": 25,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 20
     },
     {
       "source": "Le King's Comedy Club (Bruxelles)",
@@ -418,17 +407,15 @@
     },
     {
       "source": "4AD (Dixmude)",
-      "ok": true,
-      "recus": 16,
-      "gardes": 16,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 92 pour https://www.4ad.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-30",
+      "gardes_du_passage_precedent": 10
     },
     {
       "source": "'t Uilekot (Herzele)",
-      "ok": true,
-      "recus": 5,
-      "gardes": 5,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 4
     },
     {
       "source": "Centre culturel de Nivelles",
@@ -460,10 +447,9 @@
     },
     {
       "source": "Plaza Arthouse Cinema (Mons)",
-      "ok": true,
-      "recus": 50,
-      "gardes": 30,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 26
     },
     {
       "source": "Les Chiroux (Liège)",
@@ -495,10 +481,9 @@
     },
     {
       "source": "Bar Fino (La Panne)",
-      "ok": true,
-      "recus": 2,
-      "gardes": 2,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 92 pour https://barfino.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-30",
+      "gardes_du_passage_precedent": 2
     },
     {
       "source": "Levels Comedy Club (Gand)",
@@ -516,16 +501,16 @@
     },
     {
       "source": "Radar Event Hall (Lokeren)",
-      "ok": true,
-      "recus": 4,
-      "gardes": 4,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 92 pour https://radareventhall.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-30",
+      "gardes_du_passage_precedent": 3
     },
     {
       "source": "Centre culturel d'Ans",
-      "ok": false,
-      "erreur": "curl 28 pour https://centreculturelans.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-30",
-      "gardes_du_passage_precedent": 28
+      "ok": true,
+      "recus": 50,
+      "gardes": 37,
+      "mal_formes": 0
     },
     {
       "source": "Centre culturel de Soignies",
@@ -655,10 +640,9 @@
     },
     {
       "source": "Filmhuis Klappei (Anvers)",
-      "ok": true,
-      "recus": 39,
-      "gardes": 29,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 24
     },
     {
       "source": "Ville de Seraing",
@@ -676,10 +660,9 @@
     },
     {
       "source": "Commune de Zandhoven",
-      "ok": true,
-      "recus": 50,
-      "gardes": 32,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 92 pour https://zandhoven.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-30",
+      "gardes_du_passage_precedent": 28
     },
     {
       "source": "Commune de Brunehaut",
@@ -755,7 +738,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 204,
+      "pages_lues": 189,
       "pages_lues_par_ia": 25
     },
     {
@@ -766,7 +749,7 @@
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 71
+      "appliquees": 48
     },
     {
       "source": "Google : photos servies dans l'app ?",
@@ -781,7 +764,7 @@
     {
       "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "villes gardées du passage précédent : Gand"
+      "erreur": "villes gardées du passage précédent : Louvain, Bruges, Hasselt, Bruxelles, Namur, Charleroi"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
@@ -802,15 +785,9 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 3250,
-      "notes_publiees": 9732,
-      "retires": 655,
+      "notes_publiees": 9729,
+      "retires": 524,
       "exemples_retires": [
-        "Asia Express (Mons) : 3.6",
-        "Lunch Garden (Mons) : 3.9",
-        "Cocotte (Mons) : fermé",
-        "Pizza Hut (Mons) : 3.7",
-        "La Pizzarella (Mons) : 3.4",
-        "La Primavera (Mons) : 3.6",
         "Pizza Hut (Verviers) : 3.8",
         "You Fu (Huy) : 3.5",
         "Yummy (Huy) : 3.5",
@@ -819,9 +796,15 @@
         "Lunch Garden (Tournai) : 3.8",
         "Pizzeria Adriatic (Tournai) : 3.1",
         "Le Boudoir (Tournai) : 3.8",
-        "Chez Cheng (Tournai) : 3.8"
+        "Chez Cheng (Tournai) : 3.8",
+        "L'Original Pizza (Tournai) : 3.9",
+        "Tiffany's (Tournai) : 3.8",
+        "Lombardia (Anvers) : 3.9",
+        "Brasserie 1920 (Anvers) : 3.8",
+        "Mandarin (Anvers) : 3.9",
+        "Berlin (Anvers) : 3.8"
       ],
-      "a_lire": 1831
+      "a_lire": 1827
     },
     {
       "source": "Google : budget du mois",
@@ -839,34 +822,30 @@
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 984,
-      "en_attente_de_note": 2839
+      "publies": 916,
+      "en_attente_de_note": 2840
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 3,
-      "cartes": 2709,
-      "reservations": 267
+      "sites_lus": 0,
+      "cartes": 2705,
+      "reservations": 265
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 49
+      "fusionnes": 44
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
       "ok": true,
       "erreur": null,
       "fixees_a_la_main": 2,
-      "gardees": 14645,
-      "nouvelles": 3,
-      "changent_de_lieu": 3,
-      "exemples_changent_de_lieu": [
-        "east-side-story-namur",
-        "gaston-co-namur",
-        "mamma-mina-namur"
-      ],
+      "gardees": 14648,
+      "nouvelles": 0,
+      "changent_de_lieu": 0,
+      "exemples_changent_de_lieu": [],
       "reservees_aux_hebergements": 3108
     },
     {
@@ -882,21 +861,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 10833,
-      "fichiers_ecrits": 1,
+      "references": 10832,
+      "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 4051,
-      "total": 4321,
-      "copiees_dans_posters": 8,
+      "avec_photo": 4186,
+      "total": 4459,
+      "copiees_dans_posters": 95,
       "grandes_versions": 87,
-      "photos_du_lieu": 116,
+      "photos_du_lieu": 130,
       "copies_effacees": 0,
-      "pages_relues": 6,
-      "secondes": 18
+      "pages_relues": 23,
+      "secondes": 60
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -907,23 +886,23 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1324,
+      "proposables": 1347,
       "proposables_avec_photo": 0,
       "photos_mises": 0,
       "fichier_reecrit": false,
       "octets": 727336
     }
   ],
-  "avec_image": 4051,
-  "total": 4321,
+  "avec_image": 4186,
+  "total": 4459,
   "photos": {
-    "sans_photo": 270,
+    "sans_photo": 273,
     "raisons": {
-      "aucune image": 174,
-      "jamais vérifiable": 50,
+      "aucune image": 175,
+      "trop petite (275×154)": 1,
+      "adresse cassée (202)": 47,
       "trop petite (275×147)": 7,
       "trop petite (100×100)": 4,
-      "trop petite (300×147)": 7,
       "image trop lourde": 1,
       "adresse Facebook qui expire": 6,
       "trop petite (358×200)": 5,
@@ -932,29 +911,22 @@
       "trop petite (334×334)": 1,
       "trop petite (320×213)": 2,
       "trop petite (200×250)": 1,
+      "pas une image JPEG, PNG ou WebP": 7,
+      "trop petite (25×19)": 5,
       "trop petite (318×269)": 2,
-      "trop petite (480×480)": 1,
-      "trop petite (451×451)": 1,
+      "trop petite (30×30)": 1,
       "trop petite (256×256)": 1,
-      "trop petite (156×122)": 1,
       "trop petite (421×421)": 1,
       "trop petite (455×230)": 1,
       "trop petite (494×494)": 1,
-      "trop petite (448×448)": 1
+      "trop petite (448×448)": 1,
+      "adresse cassée (404)": 1
     },
     "liste": [
       {
         "id": "web-visithuy-exposition-de-ch-teau-en-galerie-2026-12-12",
         "titre": "Exposition : de château en galerie",
         "lieu": "Huy",
-        "ville": "Huy",
-        "source": "VisitHuy",
-        "raison": "aucune image"
-      },
-      {
-        "id": "web-visithuy-tr-sor-de-la-coll-giale-2026-12-22",
-        "titre": "Trésor de la Collégiale",
-        "lieu": "Collégiale Notre-Dame",
         "ville": "Huy",
         "source": "VisitHuy",
         "raison": "aucune image"
@@ -974,6 +946,14 @@
         "ville": "Huy",
         "source": "VisitHuy",
         "raison": "aucune image"
+      },
+      {
+        "id": "local-essen-oepsie-kerstmuts-2026-12-30",
+        "titre": "Oepsie ! De kerstmuts is foetsie (spectacle de magie pour enfants)",
+        "lieu": "Spiegeltent",
+        "ville": "Essen",
+        "source": "Essen (agenda communal)",
+        "raison": "trop petite (275×154)"
       },
       {
         "id": "fbx-1982368213148476",
@@ -1061,7 +1041,7 @@
         "lieu": "Zik-Zak",
         "ville": "Ittre",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "fbx-1511105487745618",
@@ -1133,6 +1113,14 @@
         "lieu": "4 chaussée de Tirlemont , 1370 Jodoigne, Belgium",
         "ville": "Jodoigne",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "local-arendonk-oudjaar-fuif-2026-12-31",
+        "titre": "Oudjaar : fête de la Saint-Sylvestre à Voorheide",
+        "lieu": "Parochiecentrum Voorheide",
+        "ville": "Arendonk",
+        "source": "Arendonk (agenda communal)",
         "raison": "aucune image"
       },
       {
@@ -1344,20 +1332,12 @@
         "raison": "trop petite (100×100)"
       },
       {
-        "id": "rdv-hal-5-chante-2027-01-07",
-        "titre": "Hal 5 chante",
-        "lieu": "Hal 5",
-        "ville": "Louvain",
-        "source": "manuel",
-        "raison": "trop petite (300×147)"
-      },
-      {
         "id": "nuit2-maison-culturelle-de-quaregnon-emily-loizeau-2027-01-07-27392e32",
         "titre": "Emily Loizeau",
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "fbx-1779269876663219",
@@ -1504,14 +1484,6 @@
         "raison": "adresse Facebook qui expire"
       },
       {
-        "id": "fbx-1489193476413110",
-        "titre": "LE TREFLE 2027",
-        "lieu": "Brasserie Les Montagnards",
-        "ville": "Olne",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
         "id": "wp-habay-tourisme-bain-sonore-2027-01-10-939a56b7",
         "titre": "Bain sonore",
         "lieu": "Houdemont",
@@ -1616,14 +1588,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "rdv-danse-libre-a-hal-5-2027-01-13",
-        "titre": "Danse libre à Hal 5",
-        "lieu": "Hal 5",
-        "ville": "Louvain",
-        "source": "manuel",
-        "raison": "trop petite (300×147)"
-      },
-      {
         "id": "web-kinky-star-gand-underscore-presents-tba-2027-01-13-2631092b",
         "titre": "Underscore_ Presents: TBA",
         "lieu": "Kinky Star",
@@ -1637,7 +1601,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "fbx-1141855765486904",
@@ -1661,7 +1625,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "fbx-1672817941308510",
@@ -1725,7 +1689,7 @@
         "lieu": "Zik-Zak",
         "ville": "Ittre",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "fbx-2307553949821016",
@@ -1789,7 +1753,7 @@
         "lieu": "Zik-Zak",
         "ville": "Ittre",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "rdv-karaoke-du-samedi-au-pixels-2027-01-16",
@@ -1896,14 +1860,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "nuit2-centre-culturel-de-jodoigne-les-c-vennes-2027-01-21-b5b23a8f",
-        "titre": "Les Cévennes",
-        "lieu": "Chapelle Notre-Dame du Marché",
-        "ville": "Jodoigne",
-        "source": "manuel",
-        "raison": "jamais vérifiable"
-      },
-      {
         "id": "fbx-3913849932086100",
         "titre": "C'est jeudi ! Concert au MAD café : Thomas iLy",
         "lieu": "MAD café",
@@ -1933,6 +1889,14 @@
         "lieu": "rue rouge croix 6/9, 7180 Seneffe, Belgium",
         "ville": "Seneffe",
         "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "local-zonnebeke-droomjob-sammy-neyrinck-2027-01-22",
+        "titre": "Droomjob : Sammy Neyrinck (conférence sur 25 ans de reportage sportif)",
+        "lieu": "OC De Leege Platse (Beselare)",
+        "ville": "Zonnebeke",
+        "source": "Zonnebeke (agenda communal)",
         "raison": "aucune image"
       },
       {
@@ -1973,7 +1937,7 @@
         "lieu": "Zik-Zak",
         "ville": "Ittre",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "fbx-1714395843669427",
@@ -1998,6 +1962,14 @@
         "ville": "Quevaucamps",
         "source": "Le Harby (Quevaucamps)",
         "raison": "adresse Facebook qui expire"
+      },
+      {
+        "id": "local-zonnebeke-toveressentocht-2027-01-24",
+        "titre": "9e Toveressentocht (marche d'hiver à Beselare)",
+        "lieu": "OC De Leege Platse (Beselare)",
+        "ville": "Zonnebeke",
+        "source": "Zonnebeke (agenda communal)",
+        "raison": "aucune image"
       },
       {
         "id": "fbx-1127110443010102",
@@ -2029,7 +2001,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-centre-culturel-bruegel-ce-que-tu-croyais-faire-de-moi-2-2027-01-24-82d14e87",
@@ -2048,12 +2020,28 @@
         "raison": "aucune image"
       },
       {
+        "id": "local-ganshoren-exploration-du-monde-a-ganshoren-albanie-le-souffl-2027-01-26",
+        "titre": "Exploration du monde à Ganshoren : Albanie, le souffle des Balkans",
+        "lieu": "Hall des Sports de Ganshoren",
+        "ville": "Ganshoren",
+        "source": "Commune de Ganshoren",
+        "raison": "pas une image JPEG, PNG ou WebP"
+      },
+      {
         "id": "wp-habay-tourisme-b-b-bouquine-comptines-racontines-babilla-2027-01-27-c6e24672",
         "titre": "Bébé bouquine – comptines, racontines, babillages et petites histoires",
         "lieu": "Bibliothèque de Habay",
         "ville": "Habay-la-Neuve",
         "source": "Habay Tourisme",
         "raison": "trop petite (275×147)"
+      },
+      {
+        "id": "local-soumagne-lheure-du-conte-a-la-bibliotheque-de-soumagne-2027-01-27",
+        "titre": "L’heure du conte à la bibliothèque de Soumagne",
+        "lieu": "Bibliothèque de Soumagne",
+        "ville": "Soumagne",
+        "source": "Commune de Soumagne",
+        "raison": "trop petite (25×19)"
       },
       {
         "id": "fbx-1206251021825651",
@@ -2077,7 +2065,7 @@
         "lieu": "Zik-Zak",
         "ville": "Ittre",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-maison-culturelle-de-quaregnon-atelier-djing-2027-01-28-716715e6",
@@ -2085,7 +2073,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "fbx-1627178512436467",
@@ -2102,22 +2090,6 @@
         "ville": "Gand",
         "source": "manuel",
         "raison": "aucune image"
-      },
-      {
-        "id": "rdv-danse-libre-a-hal-5-2027-01-28",
-        "titre": "Danse libre à Hal 5",
-        "lieu": "Hal 5",
-        "ville": "Louvain",
-        "source": "manuel",
-        "raison": "trop petite (300×147)"
-      },
-      {
-        "id": "nuit2-ld-260a4c798866e4",
-        "titre": "Roots - Een groeitraject naar vrije keuzes binnen je familiesysteem",
-        "lieu": "Pastory",
-        "ville": "Gand",
-        "source": "manuel",
-        "raison": "trop petite (480×480)"
       },
       {
         "id": "wp-commune-de-zandhoven-familiegroep-dementie-2027-01-29-1b75204d",
@@ -2173,7 +2145,7 @@
         "lieu": "Zik-Zak",
         "ville": "Ittre",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "wp-habay-tourisme-ab-ro-d-hiver-2027-01-31-a6489a14",
@@ -2184,20 +2156,20 @@
         "raison": "trop petite (275×147)"
       },
       {
-        "id": "nuit2-centre-culturel-de-jodoigne-les-b-tises-de-violette-2027-01-31-dfe0d843",
-        "titre": "Les bêtises de Violette",
-        "lieu": "Chapelle Notre-Dame du Marché",
-        "ville": "Jodoigne",
-        "source": "manuel",
-        "raison": "jamais vérifiable"
-      },
-      {
         "id": "nuit2-maison-culturelle-de-quaregnon-giovanni-battista-bassani-2027-01-31-4fda5568",
         "titre": "Giovanni Battista Bassani un orphée oublié !",
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
+      },
+      {
+        "id": "local-soumagne-les-trophees-sportifs-de-soumagne-2027-01-31",
+        "titre": "Les trophées sportifs de Soumagne",
+        "lieu": "Centre sportif de Soumagne",
+        "ville": "Soumagne",
+        "source": "Commune de Soumagne",
+        "raison": "trop petite (25×19)"
       },
       {
         "id": "wp-commune-de-zandhoven-lezing-ronde-van-frankrijk-met-chri-2027-02-02-6f4d6811",
@@ -2205,7 +2177,7 @@
         "lieu": "Den Blijk",
         "ville": "Zandhoven",
         "source": "Commune de Zandhoven",
-        "raison": "trop petite (451×451)"
+        "raison": "trop petite (30×30)"
       },
       {
         "id": "nuit2-maison-culturelle-de-quaregnon-atelier-beatbox-2027-02-04-e795bb8a",
@@ -2213,15 +2185,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
-      },
-      {
-        "id": "rdv-hal-5-chante-2027-02-04",
-        "titre": "Hal 5 chante",
-        "lieu": "Hal 5",
-        "ville": "Louvain",
-        "source": "manuel",
-        "raison": "trop petite (300×147)"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-maison-culturelle-de-quaregnon-mexique-l-cho-des-cit-s-m-2027-02-05-1a41d85b",
@@ -2229,7 +2193,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-zik-zak-ittre-giac-taylor-release-party-jagwar-2027-02-05-73978cea",
@@ -2237,7 +2201,7 @@
         "lieu": "Zik-Zak",
         "ville": "Ittre",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "rdv-feeling-social-pratique-salsa-bachata-kizomba-2027-02-05",
@@ -2285,7 +2249,7 @@
         "lieu": "Zik-Zak",
         "ville": "Ittre",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-maison-culturelle-de-quaregnon-cara-bis-tatouye-2027-02-06-30c89bdc",
@@ -2293,7 +2257,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit-carnaval-d-eupen-cortege-des-enfants-2027-02-07",
@@ -2309,7 +2273,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit-carnaval-d-eupen-grand-cortege-du-lundi-des-roses-2027-02-08",
@@ -2344,14 +2308,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "rdv-danse-libre-a-hal-5-2027-02-10",
-        "titre": "Danse libre à Hal 5",
-        "lieu": "Hal 5",
-        "ville": "Louvain",
-        "source": "manuel",
-        "raison": "trop petite (300×147)"
-      },
-      {
         "id": "web-visithuy-albanie-perle-des-balkans-2027-02-11",
         "titre": "Albanie, perle des Balkans",
         "lieu": "Huy",
@@ -2365,7 +2321,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "fbx-1444705030709807",
@@ -2389,7 +2345,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-centre-culturel-bruegel-ceci-n-est-pas-une-saint-valenti-2027-02-12-4ff7f6f5",
@@ -2398,6 +2354,14 @@
         "ville": "Bruxelles",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "local-berchem-sainte-agathe-visite-guidee-de-la-facade-aubecq-2027-02-13",
+        "titre": "Visite guidée de la façade Aubecq",
+        "lieu": "Façade Aubecq",
+        "ville": "Berchem-Sainte-Agathe",
+        "source": "Commune de Ganshoren",
+        "raison": "pas une image JPEG, PNG ou WebP"
       },
       {
         "id": "nuit2-maison-culturelle-de-quaregnon-atelier-d-arpentagne-l-in-2027-02-13-48e6bb31",
@@ -2421,7 +2385,7 @@
         "lieu": "Zik-Zak",
         "ville": "Ittre",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "fbx-2312297932900950",
@@ -2448,11 +2412,11 @@
         "raison": "aucune image"
       },
       {
-        "id": "fbx-2127207737892017",
-        "titre": "Jogging en Duo 2027 - OLNE",
-        "lieu": "Brasserie Les Montagnards",
-        "ville": "Olne",
-        "source": "Facebook (extension)",
+        "id": "nuit-carnaval-de-ninove-2027-cortege-2027-02-14",
+        "titre": "Carnaval de Ninove 2027 : le cortège (De Roze Zondagstrein)",
+        "lieu": "Centre de Ninove",
+        "ville": "Ninove",
+        "source": "manuel",
         "raison": "aucune image"
       },
       {
@@ -2493,7 +2457,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "rdv-open-mic-comedie-au-rock-cafe-2027-02-15",
@@ -2502,6 +2466,14 @@
         "ville": "Louvain",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "local-ganshoren-exploration-du-monde-a-ganshoren-les-naxi-aux-conf-2027-02-16",
+        "titre": "Exploration du monde à Ganshoren : les Naxi aux confins de la Chine",
+        "lieu": "Hall des Sports de Ganshoren",
+        "ville": "Ganshoren",
+        "source": "Commune de Ganshoren",
+        "raison": "pas une image JPEG, PNG ou WebP"
       },
       {
         "id": "wp-commune-de-chaudfontaine-conf-rence-histoire-de-l-art-2027-02-18-0ab7751a",
@@ -2517,7 +2489,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-maison-culturelle-de-quaregnon-f-minicides-une-histoire--2027-02-18-e6b32c99",
@@ -2525,7 +2497,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "nuit2-centre-culturel-bruegel-la-petite-prison-dans-la-prairie-2027-02-18-9f998601",
@@ -2542,32 +2514,42 @@
         "ville": "Liège",
         "source": "manuel",
         "raison": "aucune image"
+      },
+      {
+        "id": "tm-Z698xZG2Z1kbeONbf",
+        "titre": "Connolly Haves (uk)",
+        "lieu": "Spirit of 66",
+        "ville": "Verviers",
+        "source": "Ticketmaster",
+        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 4321,
-    "photo": 4051,
-    "debut": 3918,
-    "fin": 1485,
-    "prix": 1800,
-    "reservation": 2869,
-    "adresse": 4184
+    "total": 4459,
+    "photo": 4186,
+    "debut": 4037,
+    "fin": 1552,
+    "prix": 1820,
+    "reservation": 3007,
+    "adresse": 4321
   },
-  "minutes": 16.2,
+  "minutes": 15.4,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 7,
     "Manuel": 0,
-    "Pages web (IA)": 219,
-    "Agendas WordPress": 139,
+    "Pages web (IA)": 168,
+    "Agendas WordPress": 123,
+    "Agendas communaux (iMio)": 0,
+    "Agendas communaux flamands": 0,
     "Dépôt": 0,
-    "Propositions de l'app": 2,
+    "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
     "Ticketmaster": 24,
     "Doublons": 1,
-    "Pages des billetteries": 453,
-    "Lieux": 109,
-    "Photos des événements": 18,
+    "Pages des billetteries": 437,
+    "Lieux": 100,
+    "Photos des événements": 60,
     "Photos des hôtels": 0
   }
 }
