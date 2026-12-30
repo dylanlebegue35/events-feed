@@ -105,7 +105,7 @@ def lien_sur(url, https_seulement=False):
     url = url.strip()
     ok = url.startswith("https://") or (not https_seulement and url.startswith("http://"))
     hote = re.split(r"[/?#]", url.split("://", 1)[-1])[0]
-    return url if ok and hote and "@" not in hote and not any(c in url for c in '"<>\\ \n\r\t') else None
+    return url if ok and hote and "@" not in hote and not any(c in '"<>\\ \n\r\t' or "\ud800" <= c <= "\udfff" for c in url) else None
 
 
 COURRIEL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
@@ -116,7 +116,7 @@ def texte(valeur, maxi):
     du sens d'écriture, et pas plus long que maxi."""
     if not isinstance(valeur, str):
         return ""
-    propre = "".join(" " if unicodedata.category(c) in ("Cc", "Cf", "Zl", "Zp") else c for c in valeur)
+    propre = "".join(" " if unicodedata.category(c) in ("Cc", "Cf", "Cs", "Zl", "Zp") else c for c in valeur)
     propre = " ".join(propre.split())
     return propre if len(propre) <= maxi else propre[:maxi - 1].rstrip() + "…"
 
@@ -154,6 +154,7 @@ def nettoyer(brut, cadre=BELGIQUE_CADRE):
         "free": brut.get("free") is True,
         "price_from": nombre(brut.get("price_from"), 0.01, 10000),
         "source": texte(brut.get("source"), 80),
+        "hours": texte(brut.get("hours"), 2000),
     }
     return ev if ev["title"] and ev["lat"] is not None and ev["lon"] is not None and ev["start"] else None
 
@@ -234,39 +235,85 @@ def _mots(titre):
     return {m for m in normaliser(titre).split() if m not in MOTS_VIDES and len(m) > 1}
 
 
+UNE_DATE = re.compile(r"(?:lun|mar|mer|jeu|ven|sam|dim)\. (\d{1,2})(?: (janv|févr|mars|avr|mai|juin|juil|août|sept|oct|nov|déc)[a-zé]*)?")
+MOIS_COURTS = {"janv": 1, "févr": 2, "mars": 3, "avr": 4, "mai": 5, "juin": 6, "juil": 7, "août": 8, "sept": 9, "oct": 10,
+               "nov": 11, "déc": 12}
+
+
+def dates_jouees(ev, debut):
+    """« 3 dates : ven. 30, sam. 31 janv. et sam. 6 févr. » → les vrais jours. None si la fiche ne les donne pas toutes."""
+    m = re.match(r"(\d{1,3}) dates? : ", ev["hours"])
+    if not m:
+        return None
+    trouvees, mois, jours = UNE_DATE.findall(ev["hours"][m.end():]), None, []
+    for jour, nom in reversed(trouvees):          # le mois n'est écrit qu'après le dernier jour de chaque mois
+        mois = MOIS_COURTS.get(nom) if nom else mois
+        if not mois:
+            return None
+        jours.append((mois, int(jour)))
+    annee, avant, dates = debut.year, None, set()
+    for mois, jour in reversed(jours):
+        if avant and mois < avant:
+            annee += 1
+        avant = mois
+        try:
+            dates.add(datetime(annee, mois, jour).date())
+        except ValueError:
+            return None
+    return dates if len(trouvees) == int(m.group(1)) and debut.date() in dates else None
+
+
+def _reperes(item):
+    """Ce qui sert à comparer deux fiches, calculé une seule fois par fiche."""
+    ev = item["ev"]
+    lieu = _mots(ev["venue"]) | _mots(ev["city"])
+    mots = _mots(ev["title"])
+    item["mots"] = mots - lieu or mots            # « Untel, Le République, Lille » : la salle n'est pas un point commun
+    item["salle"] = _mots(ev["venue"]) - _mots(ev["city"]) - {"salle", "theatre", "centre", "espace", "bar", "cafe", "club"}
+    item["nombres"] = set(re.findall(r"\d+", ev["title"]))
+
+
 def _meme_sortie(a, b):
-    """Le même spectacle vu par deux sources : même jour, à moins de 1,5 km, et presque le même titre."""
+    """Le même spectacle vu par deux sources : même jour, même salle, et presque le même titre."""
+    communs = a["mots"] & b["mots"]
+    if a["jour"] != b["jour"] or not communs:
+        return False
+    if a["nombres"] and b["nombres"] and a["nombres"] != b["nombres"]:
+        return False                              # « 3-5 ans » et « 6-10 ans »
     loin = km(a["ev"]["lat"], a["ev"]["lon"], b["ev"]["lat"], b["ev"]["lon"])
-    if a["jour"] != b["jour"] or loin > 1.5:
+    if loin > 1.5 or loin > 0.3 and not a["salle"] & b["salle"]:
         return False
-    ma, mb = _mots(a["ev"]["title"]), _mots(b["ev"]["title"])
-    if not ma or not mb:
-        return False
-    if ma == mb:
+    if a["mots"] == b["mots"] and loin <= 0.3:
         return True
-    proches = not (a["heure_connue"] and b["heure_connue"]) or abs(a["debut"] - b["debut"]) <= timedelta(minutes=45)
-    court = min(ma, mb, key=len)
-    communs = ma & mb
-    if not proches:
+    if a["heure_connue"] and b["heure_connue"] and abs(a["debut"] - b["debut"]) > timedelta(minutes=45):
         return False
-    if court == communs and (len(court) >= 2 or loin < 0.3 and len(min(court)) >= 5):     # « Takfarinas (en concert) »
+    court = min(len(a["mots"]), len(b["mots"]))
+    if len(communs) == court and (court >= 2 or loin < 0.3 and len(min(communs)) >= 5):     # « Takfarinas (en concert) »
         return True
-    if len(communs) >= 0.7 * len(ma | mb):
+    if len(communs) >= 0.7 * len(a["mots"] | b["mots"]):
         return True
     # titres plus différents : seulement entre deux sources (une même source annonce deux ateliers voisins, pas deux fois le même)
-    return a["ev"]["source"] != b["ev"]["source"] and loin < 0.3 and len(communs) >= 2 and 2 * len(communs) >= len(court)
+    return a["ev"]["source"] != b["ev"]["source"] and loin < 0.3 and len(communs) >= 2 and 2 * len(communs) >= court
 
 
 def sans_doublons(items):
-    """Garde la fiche la plus complète (heure, puis affiche, puis lien) de chaque sortie."""
+    """Garde une fiche par sortie : l'officielle avant Facebook, puis celle qui a l'heure, l'affiche et un lien.
+    Une fiche au titre fourre-tout ne peut pas en effacer plusieurs : ce qu'elle remplace doit aussi se ressembler."""
     def note(i):
         ev = i["ev"]
-        return (i["heure_connue"], bool(lien_sur(ev["image"], https_seulement=True)), bool(lien_sur(ev["url"] or ev["page_url"])))
-    garde = []
+        return (not ev["source"].lower().startswith("facebook"), i["heure_connue"],
+                bool(lien_sur(ev["image"], https_seulement=True)), bool(lien_sur(ev["url"] or ev["page_url"])))
+    for item in items:
+        _reperes(item)
+    garde = {}                                    # par jour : [fiche gardée, celles qu'elle remplace]
     for item in sorted(items, key=note, reverse=True):
-        if not any(_meme_sortie(item, g) for g in garde):
-            garde.append(item)
-    return garde
+        groupes = garde.setdefault(item["jour"], [])
+        groupe = next((g for g in groupes if all(_meme_sortie(item, x) for x in g)), None)
+        if groupe:
+            groupe.append(item)
+        else:
+            groupes.append([item])
+    return [g[0] for groupes in garde.values() for g in groupes]
 
 
 def equilibrer(items, maxi):
@@ -319,22 +366,28 @@ def _choisir_un(brut, lat, lon, rayon, debut, fin, maintenant, vus, france=False
     f = max(f or s, s)
     connue = not ev["start"].endswith(HEURE_INCONNUE)
     if france:
-        if DEUIL.search(ev["title"]):
+        if DEUIL.search(ev["title"]) and ev["category"] not in ("concert", "theatre", "festival", "cinema"):
             return None
         ranger_fr(ev)
-        if ev["start"][11:16] == "00:00" and ev["category"] != "party":
-            connue = False          # minuit pile : la source n'a pas donné l'heure (sauf en boîte)
+        if ev["start"][11:16] == "00:00" and (ev["category"] != "party" or f == s or (f.hour, f.minute) == (23, 59)):
+            connue = False          # minuit pile : la source n'a pas donné l'heure (sauf une nuit en boîte, 0 h → 6 h)
         if s < debut and f < debut + timedelta(hours=8):
             return None             # la soirée de jeudi qui finit à 2 h n'est pas une sortie du vendredi
     fin_reelle = f if f > s else (s + timedelta(hours=3) if connue else s.replace(hour=23, minute=59))
     if s > fin or fin_reelle < max(debut, maintenant):
         return None
+    jour = max(s.date(), max(debut, maintenant).date())
+    jouees = dates_jouees(ev, s) if france else None
+    if jouees:                      # « mer. 30 et sam. 2 » : le samedi, jamais le vendredi entre les deux
+        jour = min((d for d in jouees if jour <= d <= fin.date()), default=None)
+        if not jour:
+            return None
     cle = (ev["title"].lower(), s.date(), ev["venue"].lower())
     if cle in vus:
         return None
     vus.add(cle)
     return {"ev": ev, "debut": s, "fin": f, "heure_connue": connue,
-            "jour": max(s.date(), max(debut, maintenant).date())}
+            "jour": jour}
 
 
 def carte(item, ville_nom, photo):
@@ -944,20 +997,28 @@ def main():
             du_lieu[lieu["slug"]] = evenements_du_lieu(lieu, evenements, maintenant)
         except Exception as erreur:
             ratees.append(f"lieu {lieu['slug']} ({type(erreur).__name__}: {erreur})")
-    urls = {lien_sur(i["ev"].get("image"), https_seulement=True) for w, m, _, _ in choix.values() for i in w + m}
+    def photos_de(villes):
+        return {lien_sur(i["ev"].get("image"), https_seulement=True) for v in villes if v in choix
+                for i in choix[v][0] + choix[v][1]} - {None}
+    urls, urls_fr = photos_de(VILLES), photos_de(VILLES_FR)
     urls |= {lien_sur(i["ev"].get("image"), https_seulement=True) for items in du_lieu.values() for i in items}
     urls.discard(None)
     valides = images_valides(sorted(urls), not a.sans_verification, maintenant)
+    try:      # à part : une panne des photos françaises ne change rien aux pages belges
+        valides_fr = images_valides(sorted(urls_fr), not a.sans_verification, maintenant)
+    except Exception as erreur:
+        valides_fr = set()
+        ratees.append(f"photos France ({type(erreur).__name__})")
     secours = charger_secours()
     for ville in choix:
         try:
-            contenu, comptes[ville] = page_ville(ville, choix[ville], secours, valides, maintenant)
-            (dossier / f"{ville}.html").write_text(contenu, encoding="utf-8")
+            contenu, comptes[ville] = page_ville(ville, choix[ville], secours, valides_fr if ville in VILLES_FR else valides, maintenant)
+            (dossier / f"{ville}.html").write_bytes(contenu.encode("utf-8"))   # encodé avant d'ouvrir : jamais de page vide
         except Exception as erreur:
             ratees.append(f"{ville} ({type(erreur).__name__}: {erreur})")
     for ville in VILLES:
         comptes.setdefault(ville, 0)
-    print(f"Photos : {len(valides)} sur {len(urls)} s'affichent, les autres sont remplacées par une photo de secours.")
+    print(f"Photos : {len(valides | valides_fr)} sur {len(urls | urls_fr)} s'affichent, les autres sont remplacées par une photo de secours.")
     (dossier / "index.html").write_text(page_index(comptes, maintenant), encoding="utf-8")
     pages_lieux = dossier / "lieu"
     pages_lieux.mkdir(exist_ok=True)
