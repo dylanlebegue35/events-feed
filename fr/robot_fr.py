@@ -1295,7 +1295,7 @@ def facebook_fr(maintenant, horizon):
 # date écrite par le lieu. Le fichier est écrit à la main : il est quand même contrôlé fiche par fiche.
 RDV_FILE = FR / "rendez_vous.json"
 RDV_SOURCE = "Site officiel du lieu"
-RDV_MAX = 2000                 # fiches lues au plus (145 le 14/12, 1 316 le 15/12 ; au-delà, signalé dans le rapport)
+RDV_MAX = 5000                 # fiches lues au plus (145 le 14/12, 1 316 le 15/12 ; au-delà, signalé dans le rapport)
 RDV_ID = re.compile(r"rdv-[a-z0-9-]{3,100}")
 # fr/rendez_vous.json est écrit à partir de recherches faites par des IA : un lien n'est publié que s'il mène au site du lieu
 # (son nom dans le domaine), à une grande plateforme, ou à un organisateur relu à la main (revue adverse du 14/12, point 7 :
@@ -1323,6 +1323,21 @@ RDV_ORGANISATEURS |= {"provins.net", "aubenas-vals.com", "sisteron-alpesprovenca
 RDV_ORGANISATEURS |= {"nimes-tourisme.com", "tourismegard.com", "agglo-compiegne.fr", "compiegne-pierrefonds.fr", "visitpoitiers.fr", "grandpoitiers.fr", "tourisme-mulhouse.com", "saint-etienne.fr", "ville-thiers.fr"}
 # 22/12 : Ariège Pyrénées Tourisme (Ax-les-Thermes) et Alpes de Haute Provence Tourisme (Digne, Manosque)
 RDV_ORGANISATEURS |= {"ariegepyrenees.com", "tourisme-alpes-haute-provence.com"}
+# 30/12 (nuit) : sites officiels (villes, offices de tourisme, théâtres publics, clubs) des recherches ville par ville
+RDV_ORGANISATEURS |= {"angers-sco.fr", "arpajon91.fr", "bernaynormandie.fr", "cavalairesurmer.fr", "chateauvallon-liberte.fr",
+                      "cinema-combourg.fr", "condom.org", "conservatoire-nice.org", "controis-en-sologne.fr", "dourdan.fr",
+                      "entrelacs-savoie.fr", "guichenpontrean.fr", "hac.football", "halluin.fr", "isere.fr",
+                      "isula.corsica", "joigny-tourisme.com", "lac-annecy.com", "lehavre.fr", "lemalesherbois.fr",
+                      "lequai-angers.eu", "lesherbiers.fr", "lorientbretagnesudtourisme.fr", "mairie-larbresle.fr", "mairie-villemur-sur-tarn.fr",
+                      "musee-matisse-nice.org", "nice.fr", "nicecarnaval.com", "olc54.fr", "opera-nice.org",
+                      "orleansloiretbasket.fr", "paysdefayence.com", "paysdegex-montsjura.com", "pontcharra.fr", "quercycaussadais.fr",
+                      "questembert-communaute.fr", "rctoulon.com", "sainte-maxime.fr", "saintjeandemaurienne.fr", "scenenationaledorleans.fr",
+                      "scenesetcines.fr", "sortiracombourg.fr", "stade-de-reims.com", "strasbourg.eu", "tdb-cdn.com",
+                      "theatre-francis-gag.org", "theatre-francois-ponsard.fr", "theatredespenitents.fr", "thonescoeurdesvallees.com", "tnn.fr",
+                      "tns.fr", "toulon.fr", "vallet.fr", "valognes.fr", "ville-ab2s.fr",
+                      "ville-albert.fr", "ville-bormes.fr", "ville-castelsarrasin.fr", "ville-chantonnay.fr", "ville-embrun.fr",
+                      "ville-gravelines.fr", "ville-laigle.fr", "ville-liffre.bzh", "ville-nangis.fr", "ville-pont-audemer.fr",
+                      "ville-romilly-sur-seine.fr", "ville-roussillon-isere.fr", "ville-tergnier.fr", "ville-terrasson.fr"}
 
 
 def hote_propre(url):
@@ -2366,6 +2381,61 @@ def alleger(url):
     return url
 
 
+# Le même spectacle vu par deux sources (30/12 : « Les Années 80 » trois fois le même soir au Zénith de Nancy, placé jusqu'à
+# 4 km d'écart selon la source) : la distance seule ne suffit pas, on compare aussi l'heure, le nom de la salle et le titre.
+MOTS_GENERIQUES_TITRE = {"spectacle", "representation", "concert", "tournee", "tour", "live", "show", "en", "a", "au", "aux",
+                         "le", "la", "les", "l", "de", "du", "des", "d", "et", "un", "une"}
+MOTS_GENERIQUES_SALLE = {"salle", "theatre", "espace", "centre", "culturel", "galerie", "complexe", "grand", "le", "la",
+                         "les", "l", "de", "du", "des", "d", "et"}
+
+
+def _mots_utiles(texte_brut, generiques):
+    return {w for w in re.findall(r"[a-z0-9]+", plat(texte_brut)) if w not in generiques}
+
+
+def meme_spectacle(a, b):
+    """Même jour, heures à 45 min au plus, même salle (nom proche à moins de 5 km, ou moins de 300 m) et même titre."""
+    try:
+        if a["start"][:10] != b["start"][:10]:
+            return False
+        ha, hb = a["start"][11:16], b["start"][11:16]
+        if "00:00" not in (ha, hb) and ha and hb \
+                and abs(int(ha[:2]) * 60 + int(ha[3:]) - int(hb[:2]) * 60 - int(hb[3:])) > 45:
+            return False
+        ta, tb = _mots_utiles(a["title"], MOTS_GENERIQUES_TITRE), _mots_utiles(b["title"], MOTS_GENERIQUES_TITRE)
+        if not ta or not tb or {w for w in ta if w.isdigit()} != {w for w in tb if w.isdigit()}:
+            return False
+        communs = ta & tb
+        if not (ta == tb or (communs == min(ta, tb, key=len) and len(communs) >= 2) or len(communs) >= 0.7 * len(ta | tb)):
+            return False
+        d = km(float(a["lat"]), float(a["lon"]), float(b["lat"]), float(b["lon"]))
+        if d < 0.3:
+            return True
+        ville = _mots_utiles(f"{a.get('city')} {b.get('city')}", MOTS_GENERIQUES_SALLE)
+        sa = _mots_utiles(a.get("venue") or "", MOTS_GENERIQUES_SALLE) - ville
+        sb = _mots_utiles(b.get("venue") or "", MOTS_GENERIQUES_SALLE) - ville
+        return d < 5 and bool(sa & sb)
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
+def sans_doublons_sources(liste, rang):
+    """Une seule fiche par spectacle vu par deux sources différentes : la plus sûre (rang le plus bas), à rang égal celle
+    qui a une image ; elle reprend l'image de l'autre si elle n'en a pas. Deux fiches d'une même source restent."""
+    garde, par_jour = [], {}
+    for e in sorted(liste, key=lambda x: (rang(x), not (x.get("image") or x.get("_images")), x["start"], x["id"])):
+        jour = par_jour.setdefault(e["start"][:10], [])
+        double = next((o for o in jour if o.get("source") != e.get("source") and meme_spectacle(o, e)), None)
+        if double is None:
+            jour.append(e)
+            garde.append(e)
+        else:
+            for champ in ("image", "_images", "image_credit"):
+                if not (double.get("image") or double.get("_images")) and e.get(champ):
+                    double.update({c: e.get(c) for c in ("image", "_images", "image_credit") if c in e})
+    return sorted(garde, key=lambda x: (x["start"], x["id"]))
+
+
 def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=None, lieux_voisins=()):
     """Doublons, photos du lieu, contrôle et écriture du fichier d'une ville ou d'un département ; la liste écrite, ou None.
     encore_ici(e) : pour un département, faux pour un événement du fichier d'avant qui est maintenant près d'une ville ouverte."""
@@ -2424,18 +2494,18 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
     de_fb = lambda x: str(x.get("source", "")).startswith("Facebook")
     ias = [e for e in uniq if de_ia(e)]
     fbs = [e for e in uniq if de_fb(e) and not de_ia(e)]
-    uniq = be.merge_duplicates([e for e in uniq if not de_fb(e) and not de_ia(e)])
+    uniq = sans_doublons_sources(be.merge_duplicates([e for e in uniq if not de_fb(e) and not de_ia(e)]), rang)
     if fbs:
         par_jour = {}
         for e in uniq:
             par_jour.setdefault(e["start"][:10], []).append(e)
-        uniq += [f for f in be.merge_duplicates(fbs) if not any(be._same_event(o, f) for o in par_jour.get(f["start"][:10], []))]
+        uniq += [f for f in be.merge_duplicates(fbs) if not any(be._same_event(o, f) or meme_spectacle(o, f) for o in par_jour.get(f["start"][:10], []))]
         uniq.sort(key=lambda x: (x["start"], x["id"]))
     if ias:
         par_jour = {}
         for e in uniq:
             par_jour.setdefault(e["start"][:10], []).append(e)
-        uniq += [f for f in ias if not any(be._same_event(o, f) for o in par_jour.get(f["start"][:10], []))]
+        uniq += [f for f in ias if not any(be._same_event(o, f) or meme_spectacle(o, f) for o in par_jour.get(f["start"][:10], []))]
         uniq.sort(key=lambda x: (x["start"], x["id"]))
     # n'importe qui peut ouvrir un agenda OpenAgenda : un seul agenda ne peut pas remplir tout un fichier et en chasser les
     # autres événements (revue de sécurité du 1/12, étape 4 ; le plus gros agenda réel, Shotgun à Paris, en a 289)
