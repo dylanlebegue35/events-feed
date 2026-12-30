@@ -46,6 +46,25 @@ VILLES = {
     "louvain-la-neuve": ("Louvain-la-Neuve", 50.6681, 4.6118, 8),
 }
 
+# France (30/12/2026) : les grandes villes qui avaient au moins 12 sorties chaque week-end de janvier. Leurs événements
+# viennent de fr/villes/<ville>/events.json (robot_fr.py, une fois par jour). Même règle que plus haut : à ajouter aussi
+# dans VILLES_FR de sorties-worker/worker.js. Une ville ne va jamais dans les deux listes.
+VILLES_FR = {
+    "paris": ("Paris", 48.8566, 2.3522, 12),
+    "lyon": ("Lyon", 45.7578, 4.8320, 12),
+    "marseille": ("Marseille", 43.2965, 5.3698, 12),
+    "toulouse": ("Toulouse", 43.6045, 1.4440, 12),
+    "bordeaux": ("Bordeaux", 44.8378, -0.5792, 12),
+    "nantes": ("Nantes", 47.2184, -1.5536, 12),
+    "lille": ("Lille", 50.6372, 3.0633, 12),
+    "montpellier": ("Montpellier", 43.6109, 3.8772, 12),
+    "rennes": ("Rennes", 48.1113, -1.6800, 12),
+    "strasbourg": ("Strasbourg", 48.5734, 7.7521, 12),
+    "metz": ("Metz", 49.1193, 6.1757, 12),
+    "nancy": ("Nancy", 48.6921, 6.1844, 12),
+}
+PAGES = {**VILLES, **VILLES_FR}
+
 CATEGORIES = {
     "concert": "Concert", "theatre": "Théâtre", "party": "Soirée", "fair": "Salon", "sport": "Sport",
     "food": "Gastronomie", "cinema": "Cinéma", "family": "En famille", "talks": "Rencontre",
@@ -67,6 +86,8 @@ LIEUX = ICI / "places.json"     # les lieux qui ont une adresse courte (« slug 
 CHOISIS = ICI / "lieux_choisis.json"
 APP_ID = "6833678212"
 APP_STORE = f"https://apps.apple.com/be/app/id{APP_ID}"
+APP_STORE_FRANCE = f"https://apps.apple.com/app/id{APP_ID}"    # sans pays : la boutique de la personne
+FRANCE = ICI / "fr" / "villes"
 MAX_PAR_LIEU = 40
 JOURS_LIEU = 120               # les événements d'un lieu jusqu'à 4 mois à l'avance
 MAX_EN_CE_MOMENT = 6
@@ -106,7 +127,11 @@ def nombre(valeur, mini, maxi):
     return valeur if mini <= valeur <= maxi else None
 
 
-def nettoyer(brut):
+BELGIQUE_CADRE = (49, 52, 2, 7)       # latitudes puis longitudes acceptées
+FRANCE_CADRE = (41, 52, -6, 10)
+
+
+def nettoyer(brut, cadre=BELGIQUE_CADRE):
     """Recopie seulement les champs utiles, au bon type. Tout le reste est ignoré."""
     if not isinstance(brut, dict):
         return None
@@ -116,8 +141,8 @@ def nettoyer(brut):
         "address": texte(brut.get("address"), 200),
         "city": texte(brut.get("city"), 60),
         "category": brut.get("category") if isinstance(brut.get("category"), str) else "",
-        "lat": nombre(brut.get("lat"), 49, 52),
-        "lon": nombre(brut.get("lon"), 2, 7),
+        "lat": nombre(brut.get("lat"), *cadre[:2]),
+        "lon": nombre(brut.get("lon"), *cadre[2:]),
         "start": brut.get("start") if isinstance(brut.get("start"), str) else "",
         "end": brut.get("end") if isinstance(brut.get("end"), str) else None,
         "url": brut.get("url") if isinstance(brut.get("url"), str) else None,
@@ -128,6 +153,7 @@ def nettoyer(brut):
         "summary": COURRIEL.sub("", texte(brut.get("summary"), 300)).strip(),
         "free": brut.get("free") is True,
         "price_from": nombre(brut.get("price_from"), 0.01, 10000),
+        "source": texte(brut.get("source"), 80),
     }
     return ev if ev["title"] and ev["lat"] is not None and ev["lon"] is not None and ev["start"] else None
 
@@ -176,25 +202,114 @@ def prix(ev):
     return ""
 
 
+# ---- France : ce que les sources ouvertes ont de plus brouillon que le robot belge
+PREFIXES_FR = re.compile(r"^(?:spectacle(?:, représentation)?|concert|théâtre|ateliers?, stages? de loisirs|exposition|"
+                         r"festival|visite)\s+[-–:|]\s+", re.I)
+TOURNEE = re.compile(r"\s*[-–,]\s*(?:la\s+)?tourn[ée]e\s*$", re.I)
+PETITS_MOTS = {"de", "des", "du", "la", "le", "les", "et", "a", "au", "aux", "en", "sur", "sous", "d", "l"}
+# un deuil n'est pas une sortie (vu à Lille le 30/12 : un rassemblement en mémoire d'une personne)
+DEUIL = re.compile(r"\ben m[ée]moire d|\bobs[èe]ques\b|\bmarche blanche\b|\bfun[ée]railles\b", re.I)
+MOTS_VIDES = PETITS_MOTS | {"concert", "spectacle", "soiree", "live", "avec", "un", "une"}
+SIGLES = {"MJC", "BBC", "CCN", "TNP", "TNB", "TNS", "CDN", "MC", "DJ", "LGBT", "II", "III", "IV"}
+
+
+def sans_crier(t):
+    """« PALAIS DES CONGRES » → « Palais des Congres ». Un texte qui n'est pas tout en majuscules ne bouge pas."""
+    if len(t) < 5 or t != t.upper():
+        return t
+    mots = re.split(r"([\s'’.-]+)", t)
+    return "".join(m if m in SIGLES else m.lower() if i and m.lower() in PETITS_MOTS else m.capitalize()
+                   for i, m in enumerate(mots))
+
+
+def ranger_fr(ev):
+    titre = TOURNEE.sub("", PREFIXES_FR.sub("", ev["title"])).strip()
+    ev["title"] = sans_crier(titre[:1].upper() + titre[1:]) if len(titre) >= 3 else ev["title"]
+    ev["venue"], ev["city"] = sans_crier(ev["venue"]), sans_crier(ev["city"])
+    return ev
+
+
+def _mots(titre):
+    return {m for m in normaliser(titre).split() if m not in MOTS_VIDES and len(m) > 1}
+
+
+def _meme_sortie(a, b):
+    """Le même spectacle vu par deux sources : même jour, à moins de 1,5 km, et presque le même titre."""
+    loin = km(a["ev"]["lat"], a["ev"]["lon"], b["ev"]["lat"], b["ev"]["lon"])
+    if a["jour"] != b["jour"] or loin > 1.5:
+        return False
+    ma, mb = _mots(a["ev"]["title"]), _mots(b["ev"]["title"])
+    if not ma or not mb:
+        return False
+    if ma == mb:
+        return True
+    proches = not (a["heure_connue"] and b["heure_connue"]) or abs(a["debut"] - b["debut"]) <= timedelta(minutes=45)
+    court = min(ma, mb, key=len)
+    communs = ma & mb
+    if not proches:
+        return False
+    if court == communs and (len(court) >= 2 or loin < 0.3 and len(min(court)) >= 5):     # « Takfarinas (en concert) »
+        return True
+    if len(communs) >= 0.7 * len(ma | mb):
+        return True
+    # titres plus différents : seulement entre deux sources (une même source annonce deux ateliers voisins, pas deux fois le même)
+    return a["ev"]["source"] != b["ev"]["source"] and loin < 0.3 and len(communs) >= 2 and 2 * len(communs) >= len(court)
+
+
+def sans_doublons(items):
+    """Garde la fiche la plus complète (heure, puis affiche, puis lien) de chaque sortie."""
+    def note(i):
+        ev = i["ev"]
+        return (i["heure_connue"], bool(lien_sur(ev["image"], https_seulement=True)), bool(lien_sur(ev["url"] or ev["page_url"])))
+    garde = []
+    for item in sorted(items, key=note, reverse=True):
+        if not any(_meme_sortie(item, g) for g in garde):
+            garde.append(item)
+    return garde
+
+
+def equilibrer(items, maxi):
+    """Trop de sorties pour une page (Paris) : une part égale pour chaque jour, au lieu d'un vendredi qui prend tout.
+    Dans un jour, d'abord les sorties qui ont une affiche et une heure."""
+    if len(items) <= maxi:
+        return items
+    jours = {}
+    for i in items:
+        jours.setdefault(i["jour"], []).append(i)
+    for liste in jours.values():
+        liste.sort(key=lambda i: (not lien_sur(i["ev"]["image"], https_seulement=True), not i["heure_connue"]))
+    garde = []
+    while len(garde) < maxi and any(jours.values()):
+        for liste in jours.values():
+            if liste and len(garde) < maxi:
+                garde.append(liste.pop(0))
+    return garde
+
+
 def choisir(evenements, ville, maintenant):
-    nom, lat, lon, rayon = VILLES[ville]
+    nom, lat, lon, rayon = PAGES[ville]
+    france = ville in VILLES_FR
     debut, fin = fenetre(maintenant)
     weekend, en_ce_moment, vus = [], [], set()
     for brut in evenements:
         try:
-            item = _choisir_un(brut, lat, lon, rayon, debut, fin, maintenant, vus)
+            item = _choisir_un(brut, lat, lon, rayon, debut, fin, maintenant, vus, france)
         except Exception as erreur:   # une fiche bizarre ne doit jamais empêcher les autres pages
             print("Fiche ignorée :", type(erreur).__name__, file=sys.stderr)
             continue
         if item:
             (en_ce_moment if (item["fin"] - item["debut"]).days > 3 else weekend).append(item)
+    if france:
+        weekend, en_ce_moment = equilibrer(sans_doublons(weekend), MAX_PAR_PAGE), sans_doublons(en_ce_moment)
     weekend.sort(key=lambda i: (i["jour"], not i["heure_connue"], i["debut"], i["ev"]["title"]))
+    if france:      # dans un jour, ce qui a une heure affichée d'abord ; ce qui court sur plusieurs jours ensuite
+        weekend.sort(key=lambda i: (i["jour"], not i["heure_connue"] or i["debut"].date() != i["jour"]))
     en_ce_moment.sort(key=lambda i: i["fin"])
     return weekend[:MAX_PAR_PAGE], en_ce_moment[:MAX_EN_CE_MOMENT], debut, fin
 
 
-def _choisir_un(brut, lat, lon, rayon, debut, fin, maintenant, vus):
-    ev = nettoyer(brut)
+def _choisir_un(brut, lat, lon, rayon, debut, fin, maintenant, vus, france=False):
+    ev = nettoyer(brut, FRANCE_CADRE if france else BELGIQUE_CADRE)
     if not ev or km(lat, lon, ev["lat"], ev["lon"]) > rayon:
         return None
     s, f = lire_date(ev["start"]), lire_date(ev["end"] or ev["start"])
@@ -202,6 +317,14 @@ def _choisir_un(brut, lat, lon, rayon, debut, fin, maintenant, vus):
         return None
     f = max(f or s, s)
     connue = not ev["start"].endswith(HEURE_INCONNUE)
+    if france:
+        if DEUIL.search(ev["title"]):
+            return None
+        ranger_fr(ev)
+        if ev["start"][11:16] == "00:00" and ev["category"] != "party":
+            connue = False          # minuit pile : la source n'a pas donné l'heure (sauf en boîte)
+        if s < debut and f < debut + timedelta(hours=8):
+            return None             # la soirée de jeudi qui finit à 2 h n'est pas une sortie du vendredi
     fin_reelle = f if f > s else (s + timedelta(hours=3) if connue else s.replace(hour=23, minute=59))
     if s > fin or fin_reelle < max(debut, maintenant):
         return None
@@ -335,7 +458,7 @@ def date_ld(item, cle):
     return d.date().isoformat() if not item["heure_connue"] else d.isoformat()
 
 
-def evenement_ld(item, ville_nom, lieu=None):
+def evenement_ld(item, ville_nom, lieu=None, pays="BE"):
     ev = item["ev"]
     # sur les pages d'un lieu partenaire, le même filtre que le bouton « Voir l'événement » (lien_du_lieu)
     lien = (lien_du_lieu(lieu, ev.get("url")) or lien_du_lieu(lieu, ev.get("page_url"))) if lieu \
@@ -348,7 +471,7 @@ def evenement_ld(item, ville_nom, lieu=None):
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "location": {"@type": "Place", "name": (ev.get("venue") or ev.get("city") or ville_nom).strip(),
                      "address": {"@type": "PostalAddress", "addressLocality": (ev.get("city") or ville_nom).strip(),
-                                 "addressCountry": "BE"}},
+                                 "addressCountry": pays}},
     }
     if item["fin"] > item["debut"]:
         d["endDate"] = date_ld(item, "fin")
@@ -421,13 +544,14 @@ footer a{text-decoration:none}
 """
 
 
-def page(titre, description, chemin, corps, ld, image=None, metas=""):
+def page(titre, description, chemin, corps, ld, image=None, metas="", pays="Belgique"):
     # l'adresse de la page (canonique, lien et QR du bloc de partage) : toujours https://vivyo.app + un chemin
     # calculé ici (ville connue, slug ou identifiant vérifiés), jamais un lien venu d'un événement
     url = SITE + chemin
     # bandeau de Safari : « Ouvrir » si Vivyo est installé (l'app reçoit cette adresse), sinon « Obtenir »
     banniere = f'<meta name="apple-itunes-app" content="app-id={APP_ID}, app-argument={e(url)}">'
     image = lien_sur(image, https_seulement=True) or f"{SITE}/images/og-image.png"
+    boutique, locale = (APP_STORE_FRANCE, "fr_FR") if pays == "France" else (APP_STORE, "fr_BE")
     return f"""<!doctype html>
 <html lang="fr">
 <head>
@@ -445,34 +569,46 @@ def page(titre, description, chemin, corps, ld, image=None, metas=""):
 <meta property="og:url" content="{e(url)}">
 <meta property="og:image" content="{e(image)}">
 {banniere}{metas}
-<meta property="og:locale" content="fr_BE">
+<meta property="og:locale" content="{locale}">
 <meta property="og:site_name" content="Vivyo">
 <script type="application/ld+json">{json_ld(ld)}</script>
 <style>{STYLE}</style>
 </head>
 <body>
-<nav class="nav"><a class="logo" href="{SITE}/">vivyo</a><a class="app" href="{APP_STORE}">Télécharger l'app</a></nav>
+<nav class="nav"><a class="logo" href="{SITE}/">vivyo</a><a class="app" href="{boutique}">Télécharger l'app</a></nav>
 {corps}
 {bloc_partage(url)}
-<footer><span>© {datetime.now(BRUXELLES).year} Vivyo · Belgique</span><a href="{SITE}/">Accueil</a><a href="{SITE}/sorties">Toutes les villes</a><a href="{SITE}/pro">Organisateurs</a><a href="{SITE}/conditions">Conditions</a><a href="{SITE}/confidentialite">Confidentialité</a><a href="mailto:contact@vivyo.app">contact@vivyo.app</a><a href="https://www.instagram.com/vivyoapp" rel="me noopener">Instagram @vivyoapp</a><a href="https://www.tiktok.com/@vivyoapp" rel="me noopener">TikTok @vivyoapp</a><a href="https://www.facebook.com/Vivyo.officiel" rel="me noopener">Facebook</a></footer>
+<footer><span>© {datetime.now(BRUXELLES).year} Vivyo · {pays}</span><a href="{SITE}/">Accueil</a><a href="{SITE}/sorties">Toutes les villes</a><a href="{SITE}/pro">Organisateurs</a><a href="{SITE}/conditions">Conditions</a><a href="{SITE}/confidentialite">Confidentialité</a><a href="mailto:contact@vivyo.app">contact@vivyo.app</a><a href="https://www.instagram.com/vivyoapp" rel="me noopener">Instagram @vivyoapp</a><a href="https://www.tiktok.com/@vivyoapp" rel="me noopener">TikTok @vivyoapp</a><a href="https://www.facebook.com/Vivyo.officiel" rel="me noopener">Facebook</a></footer>
 </body>
 </html>
 """
 
 
-def bloc_app():
+def bloc_app(boutique=APP_STORE):
     return (f'<section class="app-cta"><h2>Toutes les sorties près de toi, dans une app.</h2>'
             f'<p>Vivyo est sur iPhone : la carte, tes favoris et les rappels, gratuitement.</p>'
-            f'<a class="bouton" href="{APP_STORE}">Télécharger Vivyo sur l\'App Store</a></section>')
+            f'<a class="bouton" href="{boutique}">Télécharger Vivyo sur l\'App Store</a></section>')
 
 
 def autres_villes(sauf=None):
-    liens = "".join(f'<li><a href="{SITE}/sorties/{v}">{e(VILLES[v][0])}</a></li>' for v in VILLES if v != sauf)
+    villes = VILLES_FR if sauf in VILLES_FR else VILLES
+    liens = "".join(f'<li><a href="{SITE}/sorties/{v}">{e(villes[v][0])}</a></li>' for v in villes if v != sauf)
     return liens
 
 
+# les sources ouvertes demandent à être nommées là où leurs données sont montrées
+SOURCES_CITEES = ("OpenAgenda", "DATAtourisme", "Que faire à Paris", "Région Pays de la Loire", "Ticketmaster")
+
+
+def sources_citees(items):
+    vues = {s for i in items for s in SOURCES_CITEES if i["ev"]["source"].startswith(s)}
+    return ", ".join(s for s in SOURCES_CITEES if s in vues)
+
+
 def page_ville(ville, choix, secours, valides, maintenant):
-    nom = VILLES[ville][0]
+    nom = PAGES[ville][0]
+    france = ville in VILLES_FR
+    pays, rythme = ("France", "tous les jours") if france else ("Belgique", "4 fois par jour")
     weekend, en_ce_moment, debut, fin = choix
     photos = dict(zip(map(id, weekend + en_ce_moment), choisir_photos(weekend + en_ce_moment, secours, valides)))
     dates = f"du {debut.day} au {fin.day} {MOIS[fin.month - 1]}" if debut.month == fin.month else \
@@ -480,7 +616,7 @@ def page_ville(ville, choix, secours, valides, maintenant):
     n = len(weekend)
     titre = f"Que faire à {nom} ce week-end ? Sorties {dates} · Vivyo"
     description = (f"{n} sortie{'s' if n > 1 else ''} à {nom} ce week-end ({dates}) : concerts, soirées, théâtre, "
-                   f"expos et bons plans. Le programme est mis à jour 4 fois par jour.")
+                   f"expos et bons plans. Le programme est mis à jour {rythme}.")
     jours = {}
     for item in weekend:
         jours.setdefault(item["jour"], []).append(item)
@@ -494,6 +630,8 @@ def page_ville(ville, choix, secours, valides, maintenant):
         sections += ('<h2>À voir en ce moment</h2><ul class="liste">'
                      + "".join(carte(i, nom, photos[id(i)]) for i in en_ce_moment) + "</ul>")
     maj = f"{jour_long(maintenant)} à {heure(maintenant)}"
+    citees = sources_citees(weekend + en_ce_moment) if france else ""
+    citees = f" Sources : {e(citees)} et les sites des lieux." if citees else ""
     corps = f"""<header class="top">
 <p class="kicker">Sorties à {e(nom)}</p>
 <h1>Que faire à {e(nom)} ce week-end ?</h1>
@@ -502,10 +640,10 @@ def page_ville(ville, choix, secours, valides, maintenant):
 </header>
 <main>
 {sections}
-{bloc_app()}
-<h2>Ce week-end, ailleurs en Belgique</h2>
+{bloc_app(APP_STORE_FRANCE if france else APP_STORE)}
+<h2>Ce week-end, ailleurs en {pays}</h2>
 <ul class="villes">{autres_villes(ville)}</ul>
-<p class="note">Les infos viennent des organisateurs et de sources publiques. Les horaires et les prix peuvent changer : vérifie toujours sur la page de l'événement avant de te déplacer. Tu organises quelque chose à {e(nom)} ? <a href="{SITE}/pro">Fais-le connaître sur Vivyo</a>.</p>
+<p class="note">Les infos viennent des organisateurs et de sources publiques. Les horaires et les prix peuvent changer : vérifie toujours sur la page de l'événement avant de te déplacer. Tu organises quelque chose à {e(nom)} ? <a href="{SITE}/pro">Fais-le connaître sur Vivyo</a>.{citees}</p>
 </main>"""
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -513,28 +651,35 @@ def page_ville(ville, choix, secours, valides, maintenant):
             {"@type": "ListItem", "position": 2, "name": "Sorties", "item": SITE + "/sorties"},
             {"@type": "ListItem", "position": 3, "name": nom, "item": f"{SITE}/sorties/{ville}"}]},
         {"@type": "ItemList", "name": f"Sorties à {nom} ce week-end",
-         "itemListElement": [{"@type": "ListItem", "position": k + 1, "item": evenement_ld(i, nom)}
+         "itemListElement": [{"@type": "ListItem", "position": k + 1, "item": evenement_ld(i, nom, pays="FR" if france else "BE")}
                              for k, i in enumerate(weekend)]}]}
-    return page(titre, description, f"/sorties/{ville}", corps, ld), n
+    return page(titre, description, f"/sorties/{ville}", corps, ld, pays=pays), n
 
 
 def page_index(comptes, maintenant):
     debut, fin = fenetre(maintenant)
-    lignes = "".join(f'<li><a href="{SITE}/sorties/{v}">{e(VILLES[v][0])} · {comptes[v]}</a></li>' for v in VILLES)
+    def lignes(villes):
+        return "".join(f'<li><a href="{SITE}/sorties/{v}">{e(villes[v][0])}{f" · {comptes[v]}" if comptes.get(v) else ""}</a></li>'
+                       for v in villes)
+    dates = f"Du {debut.day} au {fin.day} {MOIS[fin.month - 1]}" if debut.month == fin.month else \
+        f"Du {debut.day} {MOIS[debut.month - 1]} au {fin.day} {MOIS[fin.month - 1]}"
     corps = f"""<header class="top">
-<p class="kicker">Sorties en Belgique</p>
+<p class="kicker">Sorties en Belgique et en France</p>
 <h1>Que faire ce week-end ?</h1>
-<p class="lead">Du {debut.day} au {fin.day} {MOIS[fin.month - 1]} : choisis ta ville. Concerts, soirées, théâtre, expos et bons plans, mis à jour 4 fois par jour.</p>
+<p class="lead">{dates} : choisis ta ville. Concerts, soirées, théâtre, expos et bons plans, mis à jour tous les jours.</p>
 </header>
 <main>
-<ul class="villes">{lignes}</ul>
-{bloc_app()}
+<h2>En Belgique</h2>
+<ul class="villes">{lignes(VILLES)}</ul>
+<h2>En France</h2>
+<ul class="villes">{lignes(VILLES_FR)}</ul>
+{bloc_app(APP_STORE_FRANCE)}
 </main>"""
-    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Que faire ce week-end en Belgique ?",
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Que faire ce week-end en Belgique et en France ?",
           "url": SITE + "/sorties"}
-    return page("Que faire ce week-end en Belgique ? Sorties par ville · Vivyo",
-                "Les sorties du week-end à Liège, Bruxelles, Namur, Mons, Charleroi et Louvain-la-Neuve : "
-                "concerts, soirées, théâtre et expos, mis à jour 4 fois par jour.", "/sorties", corps, ld)
+    return page("Que faire ce week-end ? Sorties par ville, Belgique et France · Vivyo",
+                "Les sorties du week-end à Liège, Bruxelles, Namur, Paris, Lyon, Lille, Nancy et dans 11 autres villes : "
+                "concerts, soirées, théâtre et expos, mis à jour tous les jours.", "/sorties", corps, ld)
 
 
 def normaliser(t):
@@ -773,6 +918,7 @@ def main():
     p.add_argument("--sortie", default=str(SORTIE))
     p.add_argument("--lieux", default=str(LIEUX))
     p.add_argument("--choisis", default=str(CHOISIS), help="lieux_choisis.json : les adresses qui ont une page")
+    p.add_argument("--france", default=str(FRANCE), help="dossier des villes françaises (<ville>/events.json)")
     p.add_argument("--sans-verification", action="store_true", help="ne pas vérifier que les photos s'affichent (tests)")
     a = p.parse_args()
     maintenant = lire_date(a.maintenant) if a.maintenant else datetime.now(BRUXELLES)
@@ -783,6 +929,12 @@ def main():
     for ville in VILLES:
         try:
             choix[ville] = choisir(evenements, ville, maintenant)
+        except Exception as erreur:
+            ratees.append(f"{ville} ({type(erreur).__name__}: {erreur})")
+    for ville in VILLES_FR:      # un fichier français absent ou abîmé : la page d'hier reste, les autres se font
+        try:
+            fiches = json.loads((Path(a.france) / ville / "events.json").read_text(encoding="utf-8"))["events"]
+            choix[ville] = choisir(fiches, ville, maintenant)
         except Exception as erreur:
             ratees.append(f"{ville} ({type(erreur).__name__}: {erreur})")
     lieux, du_lieu = lieux_avec_page(a.lieux, a.choisis), {}
@@ -837,7 +989,7 @@ def main():
     # passage raté du robot. Pour retirer la page d'un lieu, effacer sorties/lieu/<slug>.html à la main.
     if du_lieu:
         print("Pages lieux :", ", ".join(f"{s} {len(i)}" for s, i in du_lieu.items()))
-    print("Pages sorties :", ", ".join(f"{VILLES[v][0]} {n}" for v, n in comptes.items()))
+    print("Pages sorties :", ", ".join(f"{PAGES[v][0]} {n}" for v, n in comptes.items()))
     if ratees:
         print("Pages non refaites :", "; ".join(ratees), file=sys.stderr)
         sys.exit(1)   # l'étape apparaît en rouge dans GitHub, sans bloquer les événements
