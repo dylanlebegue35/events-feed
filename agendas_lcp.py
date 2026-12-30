@@ -15,6 +15,10 @@ Même lecteur pour les sites communaux « Paddle » (Digitaal Vlaanderen : « /n
 « /nl/agenda/e/<titre>/<n° UiT> »), qui donnent en plus la position exacte du lieu ; leur robots.txt demande 10 s entre
 deux pages (« delai » dans sources.json).
 
+Doucement : tous les sites Icordis sont chez le même hébergeur, qui ne répond plus à qui lit trop vite (vu le 30/12 avec
+32 communes à la fois). On lit peu de communes à la fois, on abandonne une commune après 2 échecs de suite, et toute
+la lecture s'arrête après 5 communes en panne de suite ; on n'insiste jamais.
+
 La mémoire (lcp_cache.json) garde les fiches lues : une page n'est relue que tous les quelques jours, et une commune
 en panne garde ses dates de la dernière lecture."""
 import concurrent.futures
@@ -39,6 +43,9 @@ RELIRE_LISTE_JOURS = 2
 RELIRE_FICHE_JOURS = 5
 OUBLIER_JOURS = 7           # liste illisible depuis une semaine : plus rien de cette commune
 ATTENTE = 1.0               # robots.txt : « Crawl-delay: 1 »
+FILS = 4                    # communes lues en même temps, pour chacun des deux hébergeurs (Icordis, Paddle)
+ECHECS_PAR_COMMUNE = 2      # deux pages de suite sans réponse : on laisse cette commune
+PANNES_DE_SUITE = 5         # cinq communes de suite en panne : l'hébergeur freine, on arrête là
 OCTETS_MAX = 3_000_000
 
 CHEMINS = ("/activiteiten", "/events", "/kalender", "/activiteitenoverzicht", "/nl/agenda/zoeken", "/agenda/zoeken")
@@ -60,7 +67,7 @@ EXCLUS = re.compile(
     r"handwerk|brei\w*|haak\w*|mantelzorg\w*|lotgenoten\w*|hulp\w*|mediteren|meditatie|mindful\w*|lezing|nascholing|studiedag|"
     r"vacature|sluiting|gesloten|containerpark|recyclage\w*|inzameling\w*|ophaling|wekelijkse|abonnement\w*|"
     r"okra|neos|s-?plus|plussers|55-?p\w*|ldc|inloop\w*|overleden|rouw\w*|gezondheid\w*|bewegen|sportelclub|wandelclub|koken|"
-    r"samenzijn|verkoop|uitstap|reeks|spel(len)?(namiddag|avond)\w*|kaart- en spel\w*|\w*schaak\w*|\w*schaken|sneukel\w*|"
+    r"samenzijn|verkoop|uitstap|reeks|leden\w*|\w*kaarting|kaart(avond|namiddag)|ontmoeting\w*|samana|repetitie\w*|proefles\w*|bespreken|clubavond|eucharistie\w*|spel(len)?(namiddag|avond)\w*|kaart- en spel\w*|\w*schaak\w*|\w*schaken|sneukel\w*|"
     r"geannuleerd|afgelast|uitgesteld|uitverkocht|volzet|volboekt)\b|(?<!\d)\d{2} ?\+(?!\d)", re.I)
 # Titres qui sont sûrement une sortie
 BONS = re.compile(
@@ -395,13 +402,23 @@ def lire_source(s, memo, geo, verrou, fetch, aujourd_hui, fini, dormir=time.slee
     except (TypeError, ValueError):
         attente = ATTENTE
 
+    echecs = [0]
+
     def page(url):
-        t = fetch(url, timeout=20, max_octets=OCTETS_MAX)
-        dormir(attente)
+        if echecs[0] >= ECHECS_PAR_COMMUNE:
+            raise RuntimeError("le site ne répond plus : relu à un prochain passage")
+        try:
+            t = fetch(url, timeout=15, max_octets=OCTETS_MAX)
+        except Exception:
+            echecs[0] += 1
+            raise
+        finally:
+            dormir(attente)
+        echecs[0] = 0
         return t
 
     if not memo.get("lu") or memo["lu"] <= limite_liste:
-        liens = []
+        liens, coupee = [], False
         for n in range(1, (PAGES_PADDLE if paddle else PAGES_LISTE) + 1):
             if fini():
                 break
@@ -410,12 +427,15 @@ def lire_source(s, memo, geo, verrou, fetch, aujourd_hui, fini, dormir=time.slee
             except Exception:
                 if n == 1:
                     raise
+                coupee = True
                 break
             if not nouveaux:
                 break
             liens += nouveaux
         if not liens:
             raise RuntimeError("aucune activité dans la liste")
+        if coupee:                                       # liste incomplète : les fiches déjà connues restent
+            liens += [l for l in fiches if l not in liens]
         memo["liens"], memo["lu"] = candidats(liens)[:150], jour
     liens = memo.get("liens") or []
     for l in list(fiches):
@@ -428,7 +448,7 @@ def lire_source(s, memo, geo, verrou, fetch, aujourd_hui, fini, dormir=time.slee
             break
         vu = fiches.get(lien)
         if vu is None or vu.get("lu", "") <= limite_fiche and vu.get("f"):
-            if lues >= DETAILS_PAR_PASSAGE or fini():
+            if lues >= DETAILS_PAR_PASSAGE or fini() or echecs[0] >= ECHECS_PAR_COMMUNE:
                 if vu is None:
                     continue
             else:
@@ -512,7 +532,7 @@ def evenements(s, memo, geo, aujourd_hui, noms_fr):
     return out
 
 
-def lire(sources, cache, fetch, aujourd_hui, noms_fr, secondes=300, fils=8, dormir=time.sleep):
+def lire(sources, cache, fetch, aujourd_hui, noms_fr, secondes=300, fils=FILS, dormir=time.sleep):
     """Lit les communes dues (les plus anciennes d'abord) pendant « secondes » au plus, puis publie toutes celles en mémoire.
     Renvoie (événements, compte rendu). cache est modifié sur place : {"sources": {nom: mémoire}, "geo": {adresse: position}}."""
     memos, geo = cache.setdefault("sources", {}), cache.setdefault("geo", {})
@@ -520,25 +540,36 @@ def lire(sources, cache, fetch, aujourd_hui, noms_fr, secondes=300, fils=8, dorm
     fini = lambda: time.monotonic() - debut > secondes
     verrou = threading.Lock()
     actives = [s for s in sources if s.get("enabled", True) and str(s.get("url", "")).startswith("https://") and s.get("name")]
-    ordre = sorted(actives, key=lambda s: str(memos.get(s["name"], {}).get("lu") or ""))
+    memoire = lambda s: memos.get(s["name"]) or {}
+    ordre = sorted(actives, key=lambda s: max(str(memoire(s).get("lu") or ""), str(memoire(s).get("echec") or "")))
     pannes, lues = {}, [0]
 
-    def une(s):
-        if fini():
+    def une(s, suite):
+        if fini() or suite[0] >= PANNES_DE_SUITE:
             return
-        memo = json.loads(json.dumps(memos.get(s["name"]) or {}))
+        memo = json.loads(json.dumps(memoire(s)))
         try:
             n = lire_source(s, memo, geo, verrou, fetch, aujourd_hui, fini, dormir)
         except Exception as ex:
             with verrou:
                 pannes[s["name"]] = str(ex)[:120]
+                suite[0] += 1
+                memos[s["name"]] = dict(memoire(s), echec=aujourd_hui.isoformat())   # elle repasse après les autres
             return
         with verrou:
+            suite[0] = 0
+            memo.pop("echec", None)
             memos[s["name"]] = memo
             lues[0] += n
 
-    with concurrent.futures.ThreadPoolExecutor(max(1, fils)) as ex:
-        list(ex.map(une, ordre))
+    def groupe(liste):                       # un hébergeur : peu de communes à la fois, arrêt s'il freine
+        suite = [0]
+        with concurrent.futures.ThreadPoolExecutor(max(1, fils)) as ex:
+            list(ex.map(lambda s: une(s, suite), liste))
+
+    paddle = [s for s in ordre if str(s.get("path", "")).endswith("agenda/zoeken")]
+    with concurrent.futures.ThreadPoolExecutor(2) as ex:
+        list(ex.map(groupe, [[s for s in ordre if s not in paddle], paddle]))
     out = []
     for s in actives:
         out += evenements(s, memos.get(s["name"]) or {}, geo, aujourd_hui, noms_fr)

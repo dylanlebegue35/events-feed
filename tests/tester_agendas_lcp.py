@@ -132,6 +132,18 @@ for m in cache["sources"].values():
     m["lu"] = "2026-12-01"
 verifier("plus lue depuis une semaine : plus rien", L.lire(S, cache, panne, JOUR, {}, secondes=60, dormir=lambda s: None)[0] == [])
 
+appels = []
+
+
+def muet(url, **kw):
+    appels.append(url)
+    raise RuntimeError("curl 28")
+
+
+beaucoup = [{"name": f"Commune {n}", "url": f"https://www.v{n}.be", "path": "/activiteiten", "city": "V", "nl": "V"} for n in range(40)]
+_, b3 = L.lire(beaucoup, {}, muet, JOUR, {}, secondes=60, fils=1, dormir=lambda s: None)
+verifier("hébergeur qui freine : arrêt après 5 communes, on n'insiste pas", len(appels) == L.PANNES_DE_SUITE and b3["en_panne"] == L.PANNES_DE_SUITE)
+
 sources = json.loads((Path(__file__).resolve().parent.parent / "sources.json").read_text(encoding="utf-8"))["agendas_lcp"]
 verifier("sources.json : https, noms uniques, chemins connus", len({s["name"] for s in sources}) == len(sources)
          and all(s["url"].startswith("https://") and s["path"] in L.CHEMINS and s["city"] and s["nl"] for s in sources))
