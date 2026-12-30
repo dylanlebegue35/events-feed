@@ -2352,6 +2352,61 @@ def alleger(url):
     return url
 
 
+# Le même spectacle vu par deux sources (30/12 : « Les Années 80 » trois fois le même soir au Zénith de Nancy, placé jusqu'à
+# 4 km d'écart selon la source) : la distance seule ne suffit pas, on compare aussi l'heure, le nom de la salle et le titre.
+MOTS_GENERIQUES_TITRE = {"spectacle", "representation", "concert", "tournee", "tour", "live", "show", "en", "a", "au", "aux",
+                         "le", "la", "les", "l", "de", "du", "des", "d", "et", "un", "une"}
+MOTS_GENERIQUES_SALLE = {"salle", "theatre", "espace", "centre", "culturel", "galerie", "complexe", "grand", "le", "la",
+                         "les", "l", "de", "du", "des", "d", "et"}
+
+
+def _mots_utiles(texte_brut, generiques):
+    return {w for w in re.findall(r"[a-z0-9]+", plat(texte_brut)) if w not in generiques}
+
+
+def meme_spectacle(a, b):
+    """Même jour, heures à 45 min au plus, même salle (nom proche à moins de 5 km, ou moins de 300 m) et même titre."""
+    try:
+        if a["start"][:10] != b["start"][:10]:
+            return False
+        ha, hb = a["start"][11:16], b["start"][11:16]
+        if "00:00" not in (ha, hb) and ha and hb \
+                and abs(int(ha[:2]) * 60 + int(ha[3:]) - int(hb[:2]) * 60 - int(hb[3:])) > 45:
+            return False
+        ta, tb = _mots_utiles(a["title"], MOTS_GENERIQUES_TITRE), _mots_utiles(b["title"], MOTS_GENERIQUES_TITRE)
+        if not ta or not tb or {w for w in ta if w.isdigit()} != {w for w in tb if w.isdigit()}:
+            return False
+        communs = ta & tb
+        if not (ta == tb or (communs == min(ta, tb, key=len) and len(communs) >= 2) or len(communs) >= 0.7 * len(ta | tb)):
+            return False
+        d = km(float(a["lat"]), float(a["lon"]), float(b["lat"]), float(b["lon"]))
+        if d < 0.3:
+            return True
+        ville = _mots_utiles(f"{a.get('city')} {b.get('city')}", MOTS_GENERIQUES_SALLE)
+        sa = _mots_utiles(a.get("venue") or "", MOTS_GENERIQUES_SALLE) - ville
+        sb = _mots_utiles(b.get("venue") or "", MOTS_GENERIQUES_SALLE) - ville
+        return d < 5 and bool(sa & sb)
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
+def sans_doublons_sources(liste, rang):
+    """Une seule fiche par spectacle vu par deux sources différentes : la plus sûre (rang le plus bas), à rang égal celle
+    qui a une image ; elle reprend l'image de l'autre si elle n'en a pas. Deux fiches d'une même source restent."""
+    garde, par_jour = [], {}
+    for e in sorted(liste, key=lambda x: (rang(x), not (x.get("image") or x.get("_images")), x["start"], x["id"])):
+        jour = par_jour.setdefault(e["start"][:10], [])
+        double = next((o for o in jour if o.get("source") != e.get("source") and meme_spectacle(o, e)), None)
+        if double is None:
+            jour.append(e)
+            garde.append(e)
+        else:
+            for champ in ("image", "_images", "image_credit"):
+                if not (double.get("image") or double.get("_images")) and e.get(champ):
+                    double.update({c: e.get(c) for c in ("image", "_images", "image_credit") if c in e})
+    return sorted(garde, key=lambda x: (x["start"], x["id"]))
+
+
 def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=None, lieux_voisins=()):
     """Doublons, photos du lieu, contrôle et écriture du fichier d'une ville ou d'un département ; la liste écrite, ou None.
     encore_ici(e) : pour un département, faux pour un événement du fichier d'avant qui est maintenant près d'une ville ouverte."""
@@ -2410,18 +2465,18 @@ def ecrire_zone(dossier, nom, evs, echecs_zone, lieux, maintenant, encore_ici=No
     de_fb = lambda x: str(x.get("source", "")).startswith("Facebook")
     ias = [e for e in uniq if de_ia(e)]
     fbs = [e for e in uniq if de_fb(e) and not de_ia(e)]
-    uniq = be.merge_duplicates([e for e in uniq if not de_fb(e) and not de_ia(e)])
+    uniq = sans_doublons_sources(be.merge_duplicates([e for e in uniq if not de_fb(e) and not de_ia(e)]), rang)
     if fbs:
         par_jour = {}
         for e in uniq:
             par_jour.setdefault(e["start"][:10], []).append(e)
-        uniq += [f for f in be.merge_duplicates(fbs) if not any(be._same_event(o, f) for o in par_jour.get(f["start"][:10], []))]
+        uniq += [f for f in be.merge_duplicates(fbs) if not any(be._same_event(o, f) or meme_spectacle(o, f) for o in par_jour.get(f["start"][:10], []))]
         uniq.sort(key=lambda x: (x["start"], x["id"]))
     if ias:
         par_jour = {}
         for e in uniq:
             par_jour.setdefault(e["start"][:10], []).append(e)
-        uniq += [f for f in ias if not any(be._same_event(o, f) for o in par_jour.get(f["start"][:10], []))]
+        uniq += [f for f in ias if not any(be._same_event(o, f) or meme_spectacle(o, f) for o in par_jour.get(f["start"][:10], []))]
         uniq.sort(key=lambda x: (x["start"], x["id"]))
     # n'importe qui peut ouvrir un agenda OpenAgenda : un seul agenda ne peut pas remplir tout un fichier et en chasser les
     # autres événements (revue de sécurité du 1/12, étape 4 ; le plus gros agenda réel, Shotgun à Paris, en a 289)
