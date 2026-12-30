@@ -2112,9 +2112,23 @@ def lire_choisies():
                              and not CHEMIN_PIEGE.search(x["image"].split("://", 1)[1]) and cle_image(x["image"]) not in refus
                              and isinstance(x.get("image_credit"), str) and 3 <= len(x["image_credit"]) <= 110
                              and LICENCE_LIBRE.search(x["image_credit"]) and not credit_piege(x["image_credit"]))
+        def du_site(x):
+            """30/12 : la photo d'une salle prise sur son site officiel (« site »), relue sur planche. Seulement en https,
+            avec une adresse sans piège ni jeton, sur un site qui porte le nom de la salle (be.own_site)."""
+            u, s, nom = x.get("image"), x.get("site"), x.get("nom")
+            return (isinstance(u, str) and isinstance(s, str) and isinstance(nom, str) and len(u) <= 500
+                    and re.fullmatch(r"https://[^\s\\\"'<>\[\]{}@]+", u) is not None and be._adresse_https(u) == u
+                    and not URL_SIGNEE.search(u) and not CHEMIN_PIEGE.search(u.split("://", 1)[1])
+                    and cle_image(u) not in refus and be.own_site(nom, s) and not credit_piege(nom))
         salles, artistes = {}, {}
         for x in d.get("salles") or []:
-            if valable(x) and isinstance(x.get("lat"), (int, float)) and isinstance(x.get("lon"), (int, float)):
+            if isinstance(x, dict) and "site" in x:
+                if not du_site(x):
+                    continue
+                x = dict(x, image_credit="site officiel")
+            elif not valable(x):
+                continue
+            if isinstance(x.get("lat"), (int, float)) and isinstance(x.get("lon"), (int, float)):
                 for nom in x.get("noms") or []:
                     if isinstance(nom, str) and len(_nom_plat(nom)) >= 4:
                         salles.setdefault(_nom_plat(nom), []).append(x)
