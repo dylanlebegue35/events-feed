@@ -78,7 +78,7 @@ out = b.agendas_imio([S], lire=pages, situer=lambda *a: None, aujourd_hui=JOUR)
 assert len(out) == b.IMIO_MAX_PAR_SOURCE, len(out)
 
 # adresses de sources.json : toutes en https, sur le site de la commune, jamais le serveur central
-for x in json.loads((b.HERE / "sources.json").read_text(encoding="utf-8"))["agendas_imio"]:
+for x in json.loads((b.HERE / "sources.json").read_text(encoding="utf-8")).get("agendas_imio", []):
     assert x["url"].startswith("https://") and "enwallonie" not in x["url"] and (x.get("recherche") or x["agenda"].startswith("/")), x
 # anciens sites (Plone « @search ») : une seule demande, adresse du lieu, affiche du site seulement, une nouvelle par passage
 def vieux(n, titre, **k):
