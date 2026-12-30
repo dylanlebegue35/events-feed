@@ -1338,6 +1338,8 @@ RDV_ORGANISATEURS |= {"angers-sco.fr", "arpajon91.fr", "bernaynormandie.fr", "ca
                       "ville-albert.fr", "ville-bormes.fr", "ville-castelsarrasin.fr", "ville-chantonnay.fr", "ville-embrun.fr",
                       "ville-gravelines.fr", "ville-laigle.fr", "ville-liffre.bzh", "ville-nangis.fr", "ville-pont-audemer.fr",
                       "ville-romilly-sur-seine.fr", "ville-roussillon-isere.fr", "ville-tergnier.fr", "ville-terrasson.fr"}
+# 30/12 (nuit 5 h, France) : offices de tourisme dont l'agenda officiel a été relu ville par ville
+RDV_ORGANISATEURS |= {"saint-nazaire-tourisme.com", "antibesjuanlespins.com", "versailles-tourisme.com", "perpignan.fr"}
 
 
 def hote_propre(url):
