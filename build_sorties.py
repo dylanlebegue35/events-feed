@@ -226,6 +226,7 @@ def ranger_fr(ev):
     titre = TOURNEE.sub("", PREFIXES_FR.sub("", ev["title"])).strip()
     ev["title"] = sans_crier(titre[:1].upper() + titre[1:]) if len(titre) >= 3 else ev["title"]
     ev["venue"], ev["city"] = sans_crier(ev["venue"]), sans_crier(ev["city"])
+    ev["image_credit"] = re.sub(r"^photo\s*:\s*", "", ev["image_credit"], flags=re.I)     # la page écrit déjà « Photo : »
     return ev
 
 
