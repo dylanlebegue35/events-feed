@@ -4370,7 +4370,7 @@ def wordpress_agendas(sources=None, dans_le_pays=None, situer=None):
     return out
 
 
-def _wp_gardes(nom):
+def _wp_gardes(nom, prefixe="wp-"):
     """Les événements à venir d'un agenda WordPress dans le events.json précédent (sa dernière lecture réussie)."""
     try:
         anciens = json.loads(OUT.read_text(encoding="utf-8"))["events"]
@@ -4379,7 +4379,7 @@ def _wp_gardes(nom):
     gardes = []
     for e in anciens:
         try:
-            if e.get("source") != nom or not str(e["id"]).startswith("wp-") or str(e["end"])[:10] < TODAY.isoformat() \
+            if e.get("source") != nom or not str(e["id"]).startswith(prefixe) or str(e["end"])[:10] < TODAY.isoformat() \
                     or str(e["start"])[:10] > (TODAY + timedelta(days=GARDE_HORIZON_JOURS)).isoformat():
                 continue
             e = {k: v for k, v in e.items() if k != "sponsored"}     # la mise en avant est remise (ou non) par apply_sponsors
@@ -4390,6 +4390,281 @@ def _wp_gardes(nom):
         except Exception:
             continue
     return gardes[:WP_MAX_PAR_SOURCE]
+
+
+# ============================================================ Agendas communaux wallons (iMio « iA.Smartweb »), 30/12/2026
+# La plupart des communes wallonnes ont le même logiciel de site : la page /agenda lit sa propre adresse « /agenda/@results »
+# (JSON, 20 fiches par page), et « ?UID=…&fullobjects=1 » donne la rue et le texte d'une fiche. On lit le site de la
+# commune (son robots.txt le permet), JAMAIS le serveur central agenda.enwallonie.be (son robots.txt l'interdit aux robots) :
+# pour la même raison, aucune affiche n'est prise (elles n'existent que là), la photo est celle du lieu ou la carte Vivyo.
+IMIO_CACHE = "imio_fiches.json"      # détails déjà lus (rue, résumé, billets) et date de la dernière lecture de chaque commune
+IMIO_MAX_PAR_SOURCE = 40
+IMIO_HORIZON_JOURS = 120
+IMIO_PAGES = 4                       # 80 fiches au plus par commune (les plus proches d'abord)
+IMIO_DETAILS_PAR_PASSAGE = 300       # nouvelles fiches détaillées par passage (le reste au passage suivant)
+IMIO_SECONDES = 150                  # temps total : au-delà, les communes restantes gardent leur lecture précédente
+IMIO_PAS_UNE_SORTIE = re.compile(
+    r"collecte|don de sang|blutspende|croix.rouge|conseil (communal|de l.action|consultatif|d.administration|des a[iî]n)|gemeinderat|"
+    r"permanences?\b|sprechstunde|blocus|enqu[êe]te|consultation|s[ée]ance d.information|r[ée]union|commission\b|ferm[ée]e?s?\b|fermeture|"
+    r"inscriptions?\b|portes? ouvertes|jobs? [ée]tudiant|job ?day|aidants|alzheimer|parentalit|vaccination|d[ée]pistage|travaux|militaire|"
+    r"v(œ|oe)ux|comm[ée]mora|fun[ée]raire|recyparc|poubelle|d[ée]chets|sapins|[ée]lections?\b|formation|\bstages?\b|\bplaines?\b|\bcours\b|"
+    r"\bgym|je marche pour ma forme|jmpmf|accueil (extra|temps libre|pour tous)|vacances (de|d.[ée]t[ée])|num[ée]rique|guichet|"
+    r"population|[ée]tat civil|emploi|recrutement|appel [àa]|campagne|action damien|[îi]les de paix|c[ée]r[ée]monie|patriotique|armistice|"
+    r"\bmesse\b|c[ée]l[ée]bration|aide administrative|table de conversation|soutien scolaire|[ée]cole des devoirs|collectes? de|"
+    r"rencontre citoyenne|participati[fv]|gottesdienst|\blotto\b|groupe (de )?(soutien|parole)|\bcolis\b|distribution d|informatique|cyber ?caf|"
+    r"zumba|\byoga\b|\bpilates\b|atelier one\b|programme des activit|vous accompagne", re.I)
+IMIO_PLUS_PLACE = re.compile(r"\bcomplets?\b(?! de)|sold ?out|ausverkauft|uitverkocht", re.I)
+IMIO_PAR_TITRE = [(r"march[ée] de no[ëe]l|\bfoire\b|kermesse|f[êe]te foraine", "fair"), (r"brocante|vide.?(grenier|dressing)|donnerie|bourse (aux|d)", "flea"),
+                  (r"\bmarch[ée]\b.*(matin|terroir|producteur|local|gourmand)|march[ée] (du|de) |\bsouper\b|d[îi]ner|d[ée]gustation|brunch|ap[ée]ro", "food"),
+                  (r"conte\b|contes\b|enfant|b[ée]b[ée]|famille|saint.nicolas|chasse aux (oeufs|œufs|tr[ée]sors)", "family")]
+IMIO_SANS_CATEGORIE = [(r"jogging|corrida|\btrail\b|cyclo|\bpadel\b|pickleball|futsal|tournoi|course|escalade|p[ée]tanque", "sport"),
+                       (r"cin[ée]|exploration du monde|avant.premi[èe]re|\bfilm\b", "cinema"), (r"candlelight|chorale|r[ée]cital|hommage [àa]", "concert"),
+                       (r"th[ée][âa]tre|cabaret|humour", "theatre"), (r"blind.?test|quiz|th[ée] dansant|karaok[ée]|carnaval|r[ée]veillon", "party"),
+                       (r"repas|choucroute|raclette|soupe|vin chaud|go[ûu]ter|mittagstisch", "food"), (r"repair.?caf[ée]|atelier", "workshop")]
+IMIO_PAR_CATEGORIE = {"theater_show": "theatre", "conference_debate": "talks", "party_folklore": "party", "stroll_discovery": "outdoor",
+                      "exhibition_artistic_meeting": "expo", "concert_festival": "concert", "projection_cinema": "cinema",
+                      "flea_market_market": "flea", "trade_fair_fair": "fair", "internships_courses": "workshop"}
+
+
+def _imio_categorie(titre, cat):
+    for motif, c in IMIO_PAR_TITRE:
+        if re.search(motif, titre, re.I):
+            return c
+    if cat == "concert_festival" and re.search(r"festival", titre, re.I):
+        return "festival"
+    if isinstance(cat, str) and cat in IMIO_PAR_CATEGORIE:
+        return IMIO_PAR_CATEGORIE[cat]
+    return next((c for motif, c in IMIO_SANS_CATEGORIE + WP_CATEGORY + [(r"\bmarche\b|balade|randonn|promenade", "outdoor")] if re.search(motif, titre, re.I)), "culture")
+
+
+def _imio_heure(v):
+    """« 2026-12-04T10:00:00+00:00 » (temps universel) → heure belge, sans fuseau."""
+    d = datetime.fromisoformat(str(v)[:25])
+    if d.tzinfo:
+        d = d.astimezone(ZoneInfo("Europe/Brussels")).replace(tzinfo=None)
+    return d
+
+
+def _imio_fiche(it, site):
+    """Ce qu'on garde du détail d'une fiche : des textes bornés et nettoyés, des liens sur le site ou une billetterie connue."""
+    texte = it.get("text") if isinstance(it.get("text"), dict) else {}
+    resume = _wp_texte(it.get("description"), 400) or _wp_texte(texte.get("data"), 600)
+    out = {"street": _wp_sans_contact(_wp_texte(it.get("street"), 90)), "number": _wp_texte(it.get("number") and str(it.get("number")), 10),
+           "zipcode": _wp_texte(it.get("zipcode") and str(it.get("zipcode")), 6), "city": _wp_texte(it.get("city"), 50),
+           "summary": _wp_sans_contact(resume)[:300].rstrip(), "free": it.get("free_entry") is True}
+    for champ in ("ticket_url", "event_url"):
+        lien = _wp_lien(it.get(champ))
+        out[champ] = lien if lien and _wp_lien_du_site(lien, site) and not _wp_renvoi(lien) else None
+    return out
+
+
+def _imio_recherche(it, site):
+    """Une fiche des anciens sites iMio (Plone, « /@search ») mise à la forme des autres : position « POINT (lon lat) »,
+    adresse du lieu, texte, affiche (seulement sur le site de la commune). Un rendez-vous répété dont la première date est
+    passée est ignoré : on ne devine pas la suivante."""
+    if it.get("recurrence") and str(it.get("start"))[:10] < TODAY.isoformat():
+        return None
+    point = re.fullmatch(r"POINT \((-?\d{1,3}\.\d+) (-?\d{1,3}\.\d+)\)", str(it.get("coordinates") or ""))
+    lieu = it.get("location") if isinstance(it.get("location"), dict) else {}
+    nom = lieu.get("title") if lieu else it.get("location")
+    fiche = _imio_fiche({"street": lieu.get("street"), "number": lieu.get("number"), "zipcode": lieu.get("zip_code"), "city": lieu.get("city"),
+                         "description": it.get("description"), "text": it.get("text")}, site)
+    fiche["venue"] = _wp_sans_contact(_wp_texte(nom, 90))
+    page = _wp_lien(it.get("@id"), "https")
+    fiche["page"] = page if page and _wp_lien_du_site(page, site) and not _wp_renvoi(page) else None
+    image = it.get("image") if isinstance(it.get("image"), dict) else {}
+    echelles = image.get("scales") if isinstance(image.get("scales"), dict) else {}
+    grande = next((echelles[n] for n in ("large", "preview") if isinstance(echelles.get(n), dict)), image)
+    url = _wp_lien(grande.get("download"), "https")
+    fiche["image"] = url if url and _wp_lien_du_site(url, site) and not _wp_renvoi(url) else None
+    return {"UID": it.get("UID"), "title": it.get("title"), "start": it.get("start"), "end": it.get("end"),
+            "latitude": float(point[2]) if point else None, "longitude": float(point[1]) if point else None,
+            "whole_day": it.get("whole_day"), "open_end": it.get("open_end"), "category": None, "fiche": fiche}
+
+
+def agendas_imio(sources=None, lire=None, situer=None, secondes=None, aujourd_hui=None):
+    """Les agendas des communes iMio (sources.json, « agendas_imio »). Même prudence que wordpress_agendas : chaque champ
+    est vérifié et borné, un événement mal formé est sauté seul, une commune en panne garde sa dernière lecture (4 jours)."""
+    from concurrent.futures import ThreadPoolExecutor
+    vrai = sources is None
+    aujourd_hui = aujourd_hui or TODAY
+    secondes = IMIO_SECONDES if secondes is None else secondes
+    lire = lire or (lambda url: fetch(url, timeout=20, max_octets=3_000_000, accept="application/json"))
+    situer = situer or geocode
+    if vrai:
+        sources = json.loads((HERE / "sources.json").read_text()).get("agendas_imio", [])
+    try:
+        cache = json.loads((HERE / IMIO_CACHE).read_text(encoding="utf-8")) if vrai else {}
+        fiches_lues = {k: v for k, v in cache.get("fiches", {}).items() if isinstance(v, dict)}
+        lectures = {k: v for k, v in cache.get("lectures", {}).items() if isinstance(v, str)}
+        affiches = {k: v for k, v in cache.get("affiches", {}).items() if isinstance(v, str)}      # adresse → vue le
+    except Exception:
+        fiches_lues, lectures, affiches = {}, {}, {}
+    sources = [s for s in sources if s.get("enabled", True) and str(s.get("url", "")).startswith("https://")]
+    t0 = time.time()
+    horizon = aujourd_hui + timedelta(days=IMIO_HORIZON_JOURS)
+    resultats = lambda s: s["url"].rstrip("/") + s.get("agenda", "/agenda") + "/@results"
+
+    def liste(s):
+        items = []
+        try:
+            if s.get("recherche"):      # ancien site iMio : UNE seule demande par passage (son robots.txt demande 120 s)
+                if time.time() - t0 > secondes or (vrai and temps_ecoule(FIN_SOURCES)):
+                    raise RuntimeError("temps écoulé : relu au passage suivant")
+                d = json.loads(lire(f"{s['url'].rstrip('/')}/@search?portal_type=Event&fullobjects=1&b_size=80&sort_on=start"
+                                    f"&end.query={aujourd_hui.isoformat()}&end.range=min"))
+                for x in d["items"][:80]:
+                    try:
+                        items += [y for y in [_imio_recherche(x, s["url"])] if y]
+                    except Exception:
+                        pass
+                return items, None
+            for p in range(IMIO_PAGES):
+                if time.time() - t0 > secondes or (vrai and temps_ecoule(FIN_SOURCES)):
+                    raise RuntimeError("temps écoulé : relu au passage suivant")
+                d = json.loads(lire(f"{resultats(s)}?b_start={p * 20}"))
+                page = d["items"]
+                if not isinstance(page, list):
+                    raise ValueError("réponse sans liste")
+                items += [x for x in page[:20] if isinstance(x, dict)]
+                if len(page) < 20 or str(page[-1].get("start") if isinstance(page[-1], dict) else "")[:10] > horizon.isoformat():
+                    break
+            return items, None
+        except Exception as ex:
+            return [], str(ex)[:200] or type(ex).__name__
+
+    # les communes lues il y a le plus longtemps d'abord : si le temps manque, ce ne sont pas toujours les mêmes qui attendent
+    ordre = sorted(sources, key=lambda s: lectures.get(s["name"], ""))
+    with ThreadPoolExecutor(4) as ex:
+        lues = dict(zip((s["name"] for s in ordre), ex.map(liste, ordre)))
+
+    choisis, vus, bilan = [], set(), {}
+    for s in sources:
+        items, erreur = lues.get(s["name"], ([], "non lue"))
+        b = bilan[s["name"]] = {"erreur": erreur, "recus": len(items), "gardes": 0, "mal_formes": 0}
+        titres = {}
+        for it in sorted(items, key=lambda x: str(x.get("start"))):
+            if b["gardes"] >= min(int(s.get("max") or IMIO_MAX_PAR_SOURCE), 80):
+                break
+            try:
+                uid = str(it["UID"])
+                titre = _wp_sans_contact(_wp_texte(it.get("title"), 160))
+                sd, ed = _imio_heure(it["start"]), _imio_heure(it.get("end") or it["start"])
+                cat = it.get("category") if isinstance(it.get("category"), str) else None
+                if not re.fullmatch(r"[0-9a-f]{32}", uid) or not titre or CANCELLED.search(titre) or IMIO_PLUS_PLACE.search(titre) \
+                        or JEUX_ARGENT.search(titre) or IMIO_PAS_UNE_SORTIE.search(titre) or re.match(r"(annul|report)", titre, re.I) \
+                        or (s.get("ignore_titles") and re.search(s["ignore_titles"], titre)):
+                    continue
+                if ed.date() < aujourd_hui or ed < sd or sd.date() > horizon or (ed - sd).days > (400 if cat == "exhibition_artistic_meeting" else 200) \
+                        or (cat == "internships_courses" and (ed - sd).days >= 2):
+                    continue
+                cle = titre.casefold()
+                if (uid, sd) in vus or (cle, sd, "") in vus or titres.get(cle, 0) >= 3:      # la même fiche dans deux communes ; rendez-vous répété
+                    continue
+                vus.update({(uid, sd), (cle, sd, "")})
+                titres[cle] = titres.get(cle, 0) + 1
+                choisis.append((s, it, uid, titre, sd, ed, cat))
+                b["gardes"] += 1
+            except Exception:
+                b["mal_formes"] += 1
+
+    a_lire, deja = [], set()
+    for s, it, uid, titre, sd, ed, cat in sorted(choisis, key=lambda c: c[4]):
+        if "fiche" not in it and uid not in fiches_lues and uid not in deja:
+            deja.add(uid)
+            a_lire.append((s, uid))
+
+    def detail(cu):
+        s, uid = cu
+        if time.time() - t0 > secondes or (vrai and temps_ecoule(FIN_SOURCES)):
+            return uid, None
+        try:
+            it = json.loads(lire(f"{resultats(s)}?UID={uid}&fullobjects=1"))["items"][0]
+            if it.get("UID") != uid:
+                return uid, None
+            return uid, _imio_fiche(it, s["url"])
+        except Exception:
+            return uid, None
+
+    with ThreadPoolExecutor(4) as ex:
+        nouvelles = [(u, f) for u, f in ex.map(detail, a_lire[:IMIO_DETAILS_PAR_PASSAGE]) if f]
+    fiches_lues.update(nouvelles)
+
+    out, situes, neuves = [], 0, set()
+    for s, it, uid, titre, sd, ed, cat in choisis:
+        try:
+            f = it.get("fiche") or fiches_lues.get(uid) or {}
+            f["vu"] = aujourd_hui.isoformat()
+            rue = " ".join(x for x in (f.get("street"), f.get("number")) if x)
+            ville = s["city"]
+            pos = [it.get("latitude"), it.get("longitude")]
+            if not _wp_en_belgique(pos):
+                if not f.get("street") or situes >= 40:      # sans position ni rue, on n'invente pas l'endroit
+                    continue
+                situes += 1
+                pos = situer(rue, f.get("city") or ville)
+            if not _wp_en_belgique(pos):
+                continue
+            pos = [float(pos[0]), float(pos[1])]
+            # loin de la commune (sortie annoncée ailleurs) : la localité de la fiche, pas la commune
+            if f.get("city") and s.get("lat") and _km(pos, [s["lat"], s["lon"]]) > 9:
+                ville = f["city"].title() if f["city"].isupper() else f["city"]
+            journee = it.get("whole_day") is True or (sd.hour, sd.minute) == (0, 0)
+            if journee:
+                debut, fin, sure = sd.replace(hour=10, minute=0, second=0), ed.replace(hour=23, minute=0, second=0), False
+            elif it.get("open_end") is True or ed <= sd:
+                debut, fin, sure = sd, max(ed, sd + timedelta(hours=3)), False
+            else:
+                debut, fin, sure = sd, ed, True
+            slug = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", titre).encode("ascii", "ignore").decode().lower()).strip("-")[:60]
+            page = f.get("page") or f"{s['url'].rstrip('/')}{s.get('agenda', '/agenda')}/{slug or 'fiche'}?u={uid}"
+            # affiche : au plus UNE nouvelle par commune et par passage (même délai de 120 s demandé par le site) ; la copie
+            # faite par le robot est ensuite gardée d'un passage à l'autre
+            image = f.get("image")
+            if image and image not in affiches and s["name"] in neuves:
+                image = None
+            elif image:
+                if image not in affiches:
+                    neuves.add(s["name"])
+                affiches[image] = aujourd_hui.isoformat()
+            adresse = ", ".join(x for x in (rue, " ".join(x for x in (f.get("zipcode"), f.get("city") or ville) if x)) if x) if rue else None
+            e = {"id": f"imio-{uid}-{debut.date()}", "title": titre, "category": _imio_categorie(titre, cat),
+                 "venue": f.get("venue") or rue or ville, "city": ville, "lat": pos[0], "lon": pos[1],
+                 "start": debut.isoformat(timespec="seconds"), "end": fin.isoformat(timespec="seconds"),
+                 "image": image, "page_url": page, "url": f.get("event_url") or page, "summary": f.get("summary") or "",
+                 "price_from": None, "free": True if f.get("free") else None, "audience": [], "tags": [], "source": s["name"]}
+            if adresse:
+                e["address"] = adresse
+            if f.get("ticket_url"):
+                e["tickets"] = f["ticket_url"]
+            if sure:
+                e["end_known"], e["time_known"] = True, True
+            if any(o["id"] == e["id"] for o in out):
+                continue
+            out.append(e)
+        except Exception:
+            bilan[s["name"]]["mal_formes"] += 1
+
+    for s in sources:
+        b = bilan[s["name"]]
+        if b["erreur"]:
+            recente = vrai and lecture_recente(lectures.get(s["name"]))
+            gardes = _wp_gardes(s["name"], "imio-") if recente else []
+            out += gardes
+            REPORT.append({"source": s["name"], "ok": False, "erreur": b["erreur"], "gardes_du_passage_precedent": len(gardes)})
+        else:
+            lectures[s["name"]] = aujourd_hui.isoformat()
+            REPORT.append({"source": s["name"], "ok": True, "recus": b["recus"], "gardes": b["gardes"], "mal_formes": b["mal_formes"]})
+    if vrai:
+        limite = (aujourd_hui - timedelta(days=30)).isoformat()
+        try:
+            (HERE / IMIO_CACHE).write_text(json.dumps(
+                {"fiches": {k: v for k, v in fiches_lues.items() if str(v.get("vu") or "") >= limite}, "lectures": lectures,
+                 "affiches": {k: v for k, v in affiches.items() if v >= limite}},
+                ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+        except OSError:
+            pass
+    return out
 
 
 def event_from_ai(r, source_name, poster_url=None, default_city="", default_venue=None, hint="culture"):
@@ -4875,7 +5150,9 @@ def enrich_from_pages(events, limit=300, ai_limit=25):
         return info
 
     try:        # réglages illisibles : on complète tout comme avant, sans faire tomber le passage
-        regular = {s["name"] for s in json.loads((HERE / "sources.json").read_text())["pages"] if s.get("regular")}
+        reglages = json.loads((HERE / "sources.json").read_text())
+        regular = {s["name"] for s in reglages["pages"] if s.get("regular")}
+        regular |= {s["name"] for s in reglages.get("agendas_imio", [])}      # fiches déjà lues par leur propre adresse JSON
     except (OSError, ValueError, KeyError, TypeError):
         regular = set()
     for e in sorted(events, key=lambda x: _km([x["lat"], x["lon"]], CENTER)):
@@ -6102,7 +6379,7 @@ def nettoyer_agendas(events, sites):
 
 def main():
     events = []
-    for name, fn in [("Spa-Francorchamps", spa), ("Manuel", manual), ("Pages web (IA)", pages), ("Agendas WordPress", wordpress_agendas), ("Dépôt", inbox), ("Propositions de l'app", submissions), ("Facebook (service tiers)", facebook), ("Ticketmaster", ticketmaster)]:
+    for name, fn in [("Spa-Francorchamps", spa), ("Manuel", manual), ("Pages web (IA)", pages), ("Agendas WordPress", wordpress_agendas), ("Agendas communaux (iMio)", agendas_imio), ("Dépôt", inbox), ("Propositions de l'app", submissions), ("Facebook (service tiers)", facebook), ("Ticketmaster", ticketmaster)]:
         t = time.time()
         try:
             got = fn()
@@ -6124,7 +6401,8 @@ def main():
     t = time.time()
     sites_agendas = {}
     try:
-        sites_agendas = {s["name"]: s["url"] for s in json.loads((HERE / "sources.json").read_text())["agendas_wordpress"]}
+        reglages = json.loads((HERE / "sources.json").read_text())
+        sites_agendas = {s["name"]: s["url"] for s in reglages["agendas_wordpress"] + reglages.get("agendas_imio", [])}
     except Exception as ex:
         print(f"Liste des agendas WordPress : ÉCHEC ({ex})", file=sys.stderr)
     uniq = sans_doublons(events, noms_ia, set(sites_agendas))
