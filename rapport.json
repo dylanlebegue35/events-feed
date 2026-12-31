@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-31T03:24:14",
+  "genere": "2026-12-31T13:01:50",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -35,14 +35,12 @@
       "ia_a_trouve": 9,
       "gardes": 8,
       "ecartes": 1,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 53302,
+      "page_caracteres": 51110,
       "ia_a_trouve": 29,
       "gardes": 29,
       "ecartes": 0,
@@ -53,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41758,
+      "page_caracteres": 41739,
       "ia_a_trouve": 123,
       "gardes": 123,
       "ecartes": 0,
@@ -62,10 +60,12 @@
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7293,
+      "page_caracteres": 7300,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -76,16 +76,18 @@
     {
       "source": "Stavelot",
       "ok": true,
-      "page_caracteres": 38782,
+      "page_caracteres": 39259,
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13642,
+      "page_caracteres": 13615,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
@@ -105,10 +107,12 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10717,
+      "page_caracteres": 11275,
       "ia_a_trouve": 9,
-      "gardes": 6,
-      "ecartes": 3,
+      "gardes": 7,
+      "ecartes": 2,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -118,8 +122,6 @@
       "ia_a_trouve": 2,
       "gardes": 2,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -217,7 +219,7 @@
       "fiches_sur_la_page": 109,
       "annulees_ou_reportees": 1,
       "gardees_en_memoire": 0,
-      "pages_evenement_lues": 3,
+      "pages_evenement_lues": 0,
       "sans_heure_pour_l_instant": 1,
       "extrait_reponse_ia": ""
     },
@@ -237,19 +239,13 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Café Cabron (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 44514,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-31",
       "ia_a_trouve": 35,
       "gardes": 34,
       "ecartes": 1
@@ -258,10 +254,14 @@
       "source": "Trefpunt (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-30",
-      "ia_a_trouve": 40,
+      "lu_aujourd_hui": true,
+      "page_caracteres": 39764,
+      "morceaux": 1,
+      "reponses_coupees": 1,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 39,
       "gardes": 14,
-      "ecartes": 26
+      "ecartes": 25
     },
     {
       "source": "The Music Village (Bruxelles)",
@@ -339,7 +339,8 @@
       "source": "VK Vaartkapoen (Molenbeek)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-29",
+      "lu_aujourd_hui": true,
+      "page_inchangee": true,
       "ia_a_trouve": 20,
       "gardes": 14,
       "ecartes": 6
@@ -349,8 +350,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 1,
-      "secondes": 58,
+      "appels_ia_du_jour": 2,
+      "secondes": 56,
       "sans_cle": false
     },
     {
@@ -615,8 +616,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 0,
-      "gardes": 0,
+      "recus": 15,
+      "gardes": 14,
       "mal_formes": 0
     },
     {
@@ -657,8 +658,8 @@
     {
       "source": "Filmhuis Klappei (Anvers)",
       "ok": true,
-      "recus": 39,
-      "gardes": 29,
+      "recus": 40,
+      "gardes": 30,
       "mal_formes": 0
     },
     {
@@ -685,8 +686,8 @@
     {
       "source": "Commune de Brunehaut",
       "ok": true,
-      "recus": 24,
-      "gardes": 3,
+      "recus": 25,
+      "gardes": 4,
       "mal_formes": 0
     },
     {
@@ -1056,7 +1057,7 @@
     {
       "source": "Agenda communal d'Ans",
       "ok": true,
-      "recus": 1,
+      "recus": 0,
       "gardes": 0,
       "mal_formes": 0
     },
@@ -1189,7 +1190,7 @@
     {
       "source": "Agenda communal de Remicourt",
       "ok": true,
-      "recus": 4,
+      "recus": 3,
       "gardes": 2,
       "mal_formes": 0
     },
@@ -1252,7 +1253,7 @@
     {
       "source": "Agenda communal de Geer",
       "ok": true,
-      "recus": 8,
+      "recus": 7,
       "gardes": 1,
       "mal_formes": 0
     },
@@ -1260,7 +1261,7 @@
       "source": "Agenda communal de Lincent",
       "ok": true,
       "recus": 10,
-      "gardes": 2,
+      "gardes": 3,
       "mal_formes": 0
     },
     {
@@ -1280,7 +1281,7 @@
     {
       "source": "Agenda communal de Trois-Ponts",
       "ok": true,
-      "recus": 5,
+      "recus": 4,
       "gardes": 3,
       "mal_formes": 0
     },
@@ -1364,8 +1365,8 @@
     {
       "source": "Agenda communal de Virton",
       "ok": true,
-      "recus": 10,
-      "gardes": 9,
+      "recus": 13,
+      "gardes": 12,
       "mal_formes": 0
     },
     {
@@ -1386,7 +1387,7 @@
       "source": "Agenda communal d'Ath",
       "ok": true,
       "recus": 60,
-      "gardes": 34,
+      "gardes": 33,
       "mal_formes": 0
     },
     {
@@ -1441,7 +1442,7 @@
     {
       "source": "Agenda communal de Vielsalm",
       "ok": true,
-      "recus": 38,
+      "recus": 37,
       "gardes": 18,
       "mal_formes": 0
     },
@@ -1658,7 +1659,7 @@
     {
       "source": "Agenda communal de Tintigny",
       "ok": true,
-      "recus": 27,
+      "recus": 28,
       "gardes": 9,
       "mal_formes": 0
     },
@@ -1841,12 +1842,12 @@
       "source": "Agendas communaux flamands (LCP)",
       "ok": true,
       "communes": 162,
-      "fiches_lues": 253,
-      "publies": 693,
+      "fiches_lues": 238,
+      "publies": 698,
       "communes_avec_sorties": 131,
       "en_panne": 0,
       "pannes": {},
-      "secondes": 121
+      "secondes": 122
     },
     {
       "source": "Propositions de l'app",
@@ -1855,201 +1856,15 @@
       "publies": 0
     },
     {
-      "source": "Facebook : soirée Liège",
+      "source": "Facebook (service tiers)",
       "ok": true,
-      "recus": 20,
-      "nouveaux": 1
-    },
-    {
-      "source": "Facebook : étudiants TD Liège",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Verviers",
-      "ok": true,
-      "recus": 9,
-      "nouveaux": 3
-    },
-    {
-      "source": "Facebook : étudiants TD Verviers",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Namur",
-      "ok": true,
-      "recus": 20,
-      "nouveaux": 1
-    },
-    {
-      "source": "Facebook : étudiants TD Namur",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Mons",
-      "ok": true,
-      "recus": 20,
-      "nouveaux": 4
-    },
-    {
-      "source": "Facebook : étudiants TD Mons",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Charleroi",
-      "ok": true,
-      "recus": 20,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Charleroi",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Bruxelles",
-      "ok": true,
-      "recus": 10,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Bruxelles",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Louvain-la-Neuve",
-      "ok": true,
-      "recus": 20,
-      "nouveaux": 15
-    },
-    {
-      "source": "Facebook : étudiants TD Louvain-la-Neuve",
-      "ok": true,
-      "recus": 1,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Vielsalm",
-      "ok": true,
-      "recus": 4,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Vielsalm",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Anvers",
-      "ok": true,
-      "recus": 5,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Anvers",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Gand",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Gand",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Louvain",
-      "ok": true,
-      "recus": 14,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Louvain",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Bruges",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Bruges",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Hasselt",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : étudiants TD Hasselt",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Tournai",
-      "ok": true,
-      "recus": 20,
-      "nouveaux": 5
-    },
-    {
-      "source": "Facebook : étudiants TD Tournai",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : soirée Arlon",
-      "ok": true,
-      "recus": 6,
-      "nouveaux": 1
-    },
-    {
-      "source": "Facebook : étudiants TD Arlon",
-      "ok": true,
-      "recus": 0,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : Le Hangar Liège",
-      "ok": true,
-      "recus": 6,
-      "nouveaux": 0
-    },
-    {
-      "source": "Facebook : techno Liège",
-      "ok": true,
-      "recus": 2,
-      "nouveaux": 2
+      "etat": "pas encore l'heure",
+      "gardes": 109
     },
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 77
+      "fusionnes": 78
     },
     {
       "source": "Fiches Facebook",
@@ -2066,8 +1881,8 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 0,
-      "pages_lues_par_ia": 0
+      "pages_lues": 300,
+      "pages_lues_par_ia": 25
     },
     {
       "source": "Images refusées à la relecture",
@@ -2090,6 +1905,11 @@
       ]
     },
     {
+      "source": "Restaurants OpenStreetMap",
+      "ok": false,
+      "erreur": "villes gardées du passage précédent : Tournai"
+    },
+    {
       "source": "Google : photos des lieux (gratuit)",
       "ok": false,
       "erreur": "HTTP 403",
@@ -2109,25 +1929,25 @@
       "lectures_du_mois": 3706,
       "plafond": 3250,
       "notes_publiees": 9520,
-      "retires": 671,
+      "retires": 665,
       "exemples_retires": [
-        "Pizza Hut (Verviers) : 3.8",
-        "You Fu (Huy) : écarté, à relire",
-        "Yummy (Huy) : écarté, à relire",
-        "PizzaChef (Huy) : écarté, à relire",
-        "Hang Chow (Arlon) : écarté, à relire",
-        "Lunch Garden (Tournai) : écarté, à relire",
-        "Pizzeria Adriatic (Tournai) : écarté, à relire",
-        "Le Boudoir (Tournai) : écarté, à relire",
-        "Chez Cheng (Tournai) : écarté, à relire",
-        "L'Original Pizza (Tournai) : écarté, à relire",
-        "Tiffany's (Tournai) : écarté, à relire",
-        "Lombardia (Anvers) : écarté, à relire",
-        "Brasserie 1920 (Anvers) : écarté, à relire",
-        "Mandarin (Anvers) : écarté, à relire",
-        "Berlin (Anvers) : écarté, à relire"
+        "Tom Pouce (Bruges) : 3.5",
+        "Duc De Bourgogne (Bruges) : 3.9",
+        "Pizza Hut (Bruges) : 3.4",
+        "'t Fonteintje (Bruges) : 3.9",
+        "Quick Pizza (Bruges) : 3.7",
+        "Kasteel 't Minnewater (Bruges) : 3.7",
+        "Studio Hall (Bruges) : 3.9",
+        "Molenpoort (Bruges) : 2.9",
+        "Maria van Bourgondië (Bruges) : 3.1",
+        "Marieke van Brugghe (Bruges) : 2.9",
+        "Verdi (Bruges) : 3.9",
+        "De Vlaamsche Pot (Bruges) : 3.8",
+        "Mozarthuys (Bruges) : 3.6",
+        "Huidevettershuis (Bruges) : 3.7",
+        "Molenpoort (Bruges) : 2.9"
       ],
-      "a_lire": 2868
+      "a_lire": 2861
     },
     {
       "source": "Google : budget du mois",
@@ -2145,20 +1965,20 @@
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 1011,
+      "publies": 1009,
       "en_attente_de_note": 2839
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 150,
-      "cartes": 2715,
-      "reservations": 268
+      "cartes": 2713,
+      "reservations": 269
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 52
+      "fusionnes": 51
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
@@ -2185,20 +2005,20 @@
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
       "references": 10830,
-      "fichiers_ecrits": 256,
+      "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 4616,
-      "total": 6060,
+      "avec_photo": 4645,
+      "total": 6090,
       "copiees_dans_posters": 20,
       "grandes_versions": 86,
-      "photos_du_lieu": 127,
-      "copies_effacees": 35,
-      "pages_relues": 72,
-      "secondes": 60
+      "photos_du_lieu": 128,
+      "copies_effacees": 0,
+      "pages_relues": 5,
+      "secondes": 13
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -2209,19 +2029,19 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1759,
+      "proposables": 1760,
       "proposables_avec_photo": 0,
       "photos_mises": 0,
       "fichier_reecrit": false,
       "octets": 727336
     }
   ],
-  "avec_image": 4616,
-  "total": 6060,
+  "avec_image": 4645,
+  "total": 6090,
   "photos": {
-    "sans_photo": 1444,
+    "sans_photo": 1445,
     "raisons": {
-      "aucune image": 1310,
+      "aucune image": 1313,
       "trop petite (400×400)": 1,
       "trop petite (300×300)": 1,
       "trop petite (232×375)": 1,
@@ -2254,26 +2074,25 @@
       "trop petite (300×224)": 1,
       "trop petite (200×250)": 1,
       "trop petite (473×355)": 1,
+      "trop petite (370×247)": 1,
       "pas une image JPEG, PNG ou WebP": 7,
       "trop petite (25×19)": 5,
       "trop petite (318×269)": 2,
       "trop petite (375×170)": 1,
       "trop petite (234×229)": 1,
       "trop petite (358×475)": 1,
-      "jamais vérifiable": 5,
+      "jamais vérifiable": 4,
       "trop petite (439×388)": 1,
       "trop petite (451×451)": 1,
       "trop petite (225×150)": 1,
       "trop petite (432×240)": 1,
       "trop petite (360×480)": 1,
-      "trop petite (256×256)": 1,
       "trop petite (156×122)": 1,
       "trop petite (225×225)": 1,
       "trop petite (421×421)": 1,
       "trop petite (455×230)": 1,
       "trop petite (494×494)": 1,
-      "trop petite (448×448)": 1,
-      "adresse cassée (404)": 1
+      "trop petite (448×448)": 1
     },
     "liste": [
       {
@@ -2498,14 +2317,6 @@
         "lieu": "Place en Piconrue 2B",
         "ville": "Bastogne",
         "source": "Agenda communal de Bastogne",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-8a5196d2578a47689ff977bc020ab829-2026-11-27",
-        "titre": "Village de Noël",
-        "lieu": "Place d'Armes",
-        "ville": "Namur",
-        "source": "Agenda communal de Namur",
         "raison": "aucune image"
       },
       {
@@ -2890,14 +2701,6 @@
         "lieu": "Sint Petrus en Urbanuskerk",
         "ville": "Kruisem",
         "source": "Commune de Kruisem (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-acd62875e7604af089b1d40e9ee93637-2026-12-30",
-        "titre": "Bar à soupe",
-        "lieu": "rue des Combattants 5",
-        "ville": "Vielsalm",
-        "source": "Agenda communal de Vielsalm",
         "raison": "aucune image"
       },
       {
@@ -3875,34 +3678,50 @@
         "ville": "Beauvechain",
         "source": "Agenda communal de Beauvechain",
         "raison": "aucune image"
+      },
+      {
+        "id": "nuit2-ld-810d7c830fa20f",
+        "titre": "Hobbyclub",
+        "lieu": "LSA Lokaal",
+        "ville": "Reet (Rumst)",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-f9638f0ec2354b02aa76081988a4180e-2027-01-04",
+        "titre": "Les aînés au ciné - Avis de tempête",
+        "lieu": "Boulevard des Gérardchamps 7a",
+        "ville": "Verviers",
+        "source": "Agenda communal de Verviers",
+        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 6060,
-    "photo": 4616,
-    "debut": 5390,
-    "fin": 2943,
-    "prix": 2651,
-    "reservation": 4599,
-    "adresse": 5917
+    "total": 6090,
+    "photo": 4645,
+    "debut": 5425,
+    "fin": 2969,
+    "prix": 2681,
+    "reservation": 4631,
+    "adresse": 5948
   },
-  "minutes": 24.4,
+  "minutes": 21.3,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 5,
     "Manuel": 0,
-    "Pages web (IA)": 220,
-    "Agendas WordPress": 111,
-    "Agendas communaux (iMio)": 155,
-    "Agendas communaux flamands": 121,
+    "Pages web (IA)": 214,
+    "Agendas WordPress": 119,
+    "Agendas communaux (iMio)": 57,
+    "Agendas communaux flamands": 122,
     "Dépôt": 0,
     "Propositions de l'app": 2,
-    "Facebook (service tiers)": 473,
-    "Ticketmaster": 24,
-    "Doublons": 1,
-    "Pages des billetteries": 0,
-    "Lieux": 286,
-    "Photos des événements": 60,
+    "Facebook (service tiers)": 10,
+    "Ticketmaster": 23,
+    "Doublons": 2,
+    "Pages des billetteries": 422,
+    "Lieux": 288,
+    "Photos des événements": 13,
     "Photos des hôtels": 0
   }
 }
