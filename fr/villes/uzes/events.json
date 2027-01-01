@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T10:19:43",
+ "generated": "2027-01-01T10:47:06",
  "events": [
   {
    "id": "dt-9cd6105a-b4b9-3f26-874a-cc32054ba209",
@@ -22,51 +22,6 @@
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
-  },
-  {
-   "id": "dt-1dc94369-0c32-3b2c-acae-6fd9bae1edc6",
-   "title": "Nîmes au fil des siècles",
-   "category": "culture",
-   "venue": "RDV à l'Office de Tourisme",
-   "city": "Nîmes",
-   "lat": 43.834691,
-   "lon": 4.35851,
-   "start": "2026-12-31T14:30:00",
-   "end": "2027-02-11T23:00:00",
-   "image": "https://nimes-tourisme.com/app/uploads/2026/11/header-rdv-nimes-automne-hiver-bd-1-scaled.jpg",
-   "image_credit": "Photo : RDV à l'Office de Tourisme · site officiel",
-   "url": "https://nimes-tourisme.com/",
-   "page_url": null,
-   "summary": "Parcourez plus de 2 000 ans d’histoire à travers les ruelles de l’Écusson, centre historique de la ville et site patrimonial remarquable (SPR)",
-   "price_from": 7.0,
-   "free": null,
-   "hours": "2 dates : jeu. 31 déc. et jeu. 11 févr.",
-   "audience": [],
-   "tags": [],
-   "source": "DATAtourisme (offices de tourisme)",
-   "image_lieu": true
-  },
-  {
-   "id": "oa-53378123",
-   "title": "Mes Applis, Mes Amours, Mes Emmerdes - Tournée",
-   "category": "culture",
-   "venue": "Cabaret Hasta Luego",
-   "city": "NIMES",
-   "lat": 43.839114,
-   "lon": 4.429615,
-   "start": "2026-12-31T19:30:00",
-   "end": "2026-12-31T21:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/fnac-spectacles/events/mes-applis-mes-amours-mes-emmerdes-tournee-3868233",
-   "page_url": "https://openagenda.com/fnac-spectacles/events/mes-applis-mes-amours-mes-emmerdes-tournee-3868233",
-   "summary": "Où comment les applications censées vous simplifier la vie peuvent vous la pourrir !",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
    "id": "rdv-grand-concert-du-nouvel-an-par-les-volques-nimes-2027-01-01",
@@ -1036,6 +991,36 @@
    "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
   },
   {
+   "id": "rdv-jam-session-du-jeudi-a-the-riff-2027-01-21",
+   "title": "Jam session du jeudi à The Riff",
+   "category": "concert",
+   "venue": "The Riff Jazz Club",
+   "city": "Nîmes",
+   "lat": 43.835491,
+   "lon": 4.350415,
+   "start": "2027-01-21T21:30:00",
+   "end": "2027-01-22T01:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://jazzclubnimes.fr/jam-session-jazz-nimes-tous-les-jeudis/",
+   "page_url": "https://jazzclubnimes.fr/jam-session-jazz-nimes-tous-les-jeudis/",
+   "summary": "Scène ouverte jazz animée par un hôte : débutants et confirmés montent jouer ensemble",
+   "price_from": null,
+   "free": true,
+   "price_note": "Entrée libre",
+   "hours": "Chaque jeudi à 21 h 30",
+   "address": "36 avenue Jean Jaurès, 30900 Nîmes",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "concert",
+    "jam",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "rdv-madame-raid-a-the-riff-nimes-2027-01-22",
    "title": "Madame RAID à The Riff",
    "category": "theatre",
@@ -1623,6 +1608,29 @@
     "stand-up"
    ],
    "source": "Site officiel du lieu"
+  },
+  {
+   "id": "dt-1dc94369-0c32-3b2c-acae-6fd9bae1edc6",
+   "title": "Nîmes au fil des siècles",
+   "category": "culture",
+   "venue": "RDV à l'Office de Tourisme",
+   "city": "Nîmes",
+   "lat": 43.834691,
+   "lon": 4.35851,
+   "start": "2027-02-11T14:30:00",
+   "end": "2027-02-11T23:00:00",
+   "image": "https://nimes-tourisme.com/app/uploads/2026/11/header-rdv-nimes-automne-hiver-bd-1-scaled.jpg",
+   "image_credit": "Photo : RDV à l'Office de Tourisme · site officiel",
+   "url": "https://nimes-tourisme.com/",
+   "page_url": null,
+   "summary": "Parcourez plus de 2 000 ans d’histoire à travers les ruelles de l’Écusson, centre historique de la ville et site patrimonial remarquable (SPR)",
+   "price_from": 7.0,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)",
+   "image_lieu": true
   },
   {
    "id": "dt-74ae099d-d4b0-36e1-ab5e-1dab43a58d7a",
