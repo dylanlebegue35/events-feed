@@ -1,12 +1,16 @@
 {
-  "genere": "2027-01-01T03:32:14",
+  "genere": "2027-01-01T13:23:40",
   "sources": [
     {
       "source": "Reflektor (Liège)",
-      "ok": false,
-      "erreur": "lecture indisponible, dernière lecture réutilisée : réponse de l'IA coupée : 8 événements au lieu de 18",
-      "gardes": 13,
-      "ecartes": 2
+      "ok": true,
+      "page_caracteres": 13342,
+      "ia_a_trouve": 31,
+      "gardes": 31,
+      "ecartes": 0,
+      "morceaux": 3,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Les Ardentes (Liège)",
@@ -15,9 +19,7 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Tourisme Spa",
@@ -26,9 +28,7 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "VisitHuy",
@@ -37,14 +37,12 @@
       "ia_a_trouve": 9,
       "gardes": 8,
       "ecartes": 1,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 50071,
+      "page_caracteres": 49970,
       "ia_a_trouve": 29,
       "gardes": 29,
       "ecartes": 0,
@@ -55,12 +53,10 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41377,
+      "page_caracteres": 41381,
       "ia_a_trouve": 122,
       "gardes": 122,
       "ecartes": 0,
-      "morceaux": 4,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -70,8 +66,6 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -86,17 +80,15 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "[]"
+      "extrait_reponse_ia": ""
     },
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13456,
-      "ia_a_trouve": 1,
+      "page_caracteres": 13458,
+      "ia_a_trouve": 4,
       "gardes": 1,
-      "ecartes": 0,
+      "ecartes": 3,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -104,7 +96,7 @@
     {
       "source": "Ville de Huy",
       "ok": true,
-      "page_caracteres": 6021,
+      "page_caracteres": 5074,
       "ia_a_trouve": 2,
       "gardes": 2,
       "ecartes": 0,
@@ -115,10 +107,10 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10988,
-      "ia_a_trouve": 8,
-      "gardes": 8,
-      "ecartes": 0,
+      "page_caracteres": 10274,
+      "ia_a_trouve": 9,
+      "gardes": 6,
+      "ecartes": 3,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -130,14 +122,12 @@
       "ia_a_trouve": 2,
       "gardes": 2,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 6403,
+      "page_caracteres": 6384,
       "ia_a_trouve": 2,
       "gardes": 2,
       "ecartes": 0,
@@ -152,8 +142,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -163,16 +151,14 @@
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Fuse (Bruxelles)",
       "ok": true,
-      "page_caracteres": 6063,
-      "ia_a_trouve": 5,
-      "gardes": 5,
+      "page_caracteres": 5991,
+      "ia_a_trouve": 6,
+      "gardes": 6,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -185,8 +171,6 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -196,8 +180,6 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -235,13 +217,13 @@
       "ok": true,
       "page_caracteres": 0,
       "ia_a_trouve": 0,
-      "gardes": 108,
+      "gardes": 109,
       "ecartes": 0,
       "lecture": "page, sans IA",
-      "fiches_sur_la_page": 108,
+      "fiches_sur_la_page": 109,
       "annulees_ou_reportees": 1,
       "gardees_en_memoire": 0,
-      "pages_evenement_lues": 3,
+      "pages_evenement_lues": 0,
       "sans_heure_pour_l_instant": 1,
       "extrait_reponse_ia": ""
     },
@@ -252,8 +234,6 @@
       "ia_a_trouve": 15,
       "gardes": 15,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -263,8 +243,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -307,11 +285,7 @@
       "source": "Kinky Star (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 5137,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2027-01-01",
       "ia_a_trouve": 10,
       "gardes": 10,
       "ecartes": 0
@@ -320,19 +294,27 @@
       "source": "Amai Comedy Club (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-30",
-      "ia_a_trouve": 5,
-      "gardes": 5,
-      "ecartes": 0
+      "lu_aujourd_hui": true,
+      "page_caracteres": 8124,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 7,
+      "gardes": 6,
+      "ecartes": 1
     },
     {
       "source": "STUK (Louvain)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-30",
+      "lu_aujourd_hui": true,
+      "page_caracteres": 7686,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
       "ia_a_trouve": 12,
-      "gardes": 11,
-      "ecartes": 1
+      "gardes": 12,
+      "ecartes": 0
     },
     {
       "source": "Cactus (Bruges)",
@@ -347,11 +329,7 @@
       "source": "Magasin 4 (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 9602,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2027-01-01",
       "ia_a_trouve": 19,
       "gardes": 12,
       "ecartes": 7
@@ -379,8 +357,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 2,
-      "secondes": 34,
+      "appels_ia_du_jour": 4,
+      "secondes": 40,
       "sans_cle": false
     },
     {
@@ -645,8 +623,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 15,
-      "gardes": 14,
+      "recus": 0,
+      "gardes": 0,
       "mal_formes": 0
     },
     {
@@ -869,8 +847,8 @@
     {
       "source": "Agenda communal de Villers-la-Ville",
       "ok": true,
-      "recus": 2,
-      "gardes": 2,
+      "recus": 4,
+      "gardes": 4,
       "mal_formes": 0
     },
     {
@@ -1177,7 +1155,7 @@
     {
       "source": "Agenda communal de Trooz",
       "ok": true,
-      "recus": 9,
+      "recus": 8,
       "gardes": 8,
       "mal_formes": 0
     },
@@ -1212,7 +1190,7 @@
     {
       "source": "Agenda communal de Limbourg",
       "ok": true,
-      "recus": 6,
+      "recus": 5,
       "gardes": 1,
       "mal_formes": 0
     },
@@ -1415,8 +1393,8 @@
     {
       "source": "Agenda communal d'Ath",
       "ok": true,
-      "recus": 59,
-      "gardes": 33,
+      "recus": 58,
+      "gardes": 32,
       "mal_formes": 0
     },
     {
@@ -1443,7 +1421,7 @@
     {
       "source": "Agenda communal de Mettet",
       "ok": true,
-      "recus": 4,
+      "recus": 3,
       "gardes": 1,
       "mal_formes": 0
     },
@@ -1458,7 +1436,7 @@
       "source": "Agenda communal de Neufchâteau",
       "ok": true,
       "recus": 80,
-      "gardes": 18,
+      "gardes": 19,
       "mal_formes": 0
     },
     {
@@ -1583,7 +1561,7 @@
     {
       "source": "Agenda communal de Yvoir",
       "ok": true,
-      "recus": 13,
+      "recus": 11,
       "gardes": 10,
       "mal_formes": 0
     },
@@ -1674,7 +1652,7 @@
     {
       "source": "Agenda communal d'Hélécine",
       "ok": true,
-      "recus": 1,
+      "recus": 0,
       "gardes": 0,
       "mal_formes": 0
     },
@@ -1717,7 +1695,7 @@
       "source": "Agenda communal de Cerfontaine",
       "ok": true,
       "recus": 20,
-      "gardes": 1,
+      "gardes": 0,
       "mal_formes": 0
     },
     {
@@ -1737,7 +1715,7 @@
     {
       "source": "Agenda communal de Wellin",
       "ok": true,
-      "recus": 4,
+      "recus": 3,
       "gardes": 2,
       "mal_formes": 0
     },
@@ -1794,7 +1772,7 @@
       "source": "Agenda communal de Martelange",
       "ok": true,
       "recus": 40,
-      "gardes": 26,
+      "gardes": 25,
       "mal_formes": 0
     },
     {
@@ -1871,12 +1849,12 @@
       "source": "Agendas communaux flamands (LCP)",
       "ok": true,
       "communes": 162,
-      "fiches_lues": 93,
-      "publies": 705,
+      "fiches_lues": 110,
+      "publies": 710,
       "communes_avec_sorties": 130,
       "en_panne": 0,
       "pannes": {},
-      "secondes": 131
+      "secondes": 129
     },
     {
       "source": "Propositions de l'app",
@@ -1893,7 +1871,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 75
+      "fusionnes": 74
     },
     {
       "source": "Fiches Facebook",
@@ -1910,7 +1888,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 47,
+      "pages_lues": 113,
       "pages_lues_par_ia": 25
     },
     {
@@ -1921,7 +1899,7 @@
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 66
+      "appliquees": 65
     },
     {
       "source": "Google : photos servies dans l'app ?",
@@ -1932,6 +1910,14 @@
         "502",
         "502"
       ]
+    },
+    {
+      "source": "Google : restos et bars des communes",
+      "ok": false,
+      "erreur": "The caller does not have permission",
+      "communes_lues": 0,
+      "communes_connues": 556,
+      "lieux": 6344
     },
     {
       "source": "Google : photos des lieux (gratuit)",
@@ -1948,38 +1934,38 @@
     {
       "source": "Google : notes des restos et bars",
       "ok": false,
-      "erreur": "budget des lectures épuisé (gratuit de Google) : reprise plus tard",
+      "erreur": "The caller does not have permission",
       "lues": 0,
-      "lectures_du_mois": 3706,
-      "plafond": 3250,
+      "lectures_du_mois": 0,
+      "plafond": 950,
       "notes_publiees": 9441,
       "retires": 671,
       "exemples_retires": [
-        "Pizza Hut (Hasselt) : 3.8",
-        "Oishii Sushi (Hasselt) : 3.6",
-        "Wok Dynasty (Hasselt) : 3.9",
-        "Tikka 'n Talk (Hasselt) : 3.9",
-        "Pita Aladin (Hasselt) : 3.8",
-        "Skievelat (Bruxelles) : 3.9",
-        "La Terrasse (Bruxelles) : 3.9",
-        "Balmoral (Bruxelles) : 3.9",
-        "Le Taj (Bruxelles) : 3.9",
-        "Kabuki (Bruxelles) : 3.9",
-        "Drug Opera (Bruxelles) : 3.8",
-        "Anata (Bruxelles) : 3.7",
-        "Paradis du Liban (Bruxelles) : 3.9",
-        "Le Cercle des Voyageurs (Bruxelles) : 3.8",
-        "La Molisana (Bruxelles) : 3.6"
+        "Lombardia (Anvers) : écarté, à relire",
+        "Brasserie 1920 (Anvers) : écarté, à relire",
+        "Mandarin (Anvers) : écarté, à relire",
+        "Berlin (Anvers) : écarté, à relire",
+        "Muradim (Anvers) : écarté, à relire",
+        "Ninja (Anvers) : écarté, à relire",
+        "'t Hof van Eden (Anvers) : écarté, à relire",
+        "Sushi Palace (Takeaway) (Anvers) : écarté, à relire",
+        "Kaiseki (Anvers) : écarté, à relire",
+        "Pizza Service (Anvers) : écarté, à relire",
+        "LA plazza (Anvers) : écarté, à relire",
+        "La Torre (Anvers) : écarté, à relire",
+        "De Chinese Muur (Anvers) : écarté, à relire",
+        "Grand Café Flamingo (Anvers) : écarté, à relire",
+        "Mama's Garden (Anvers) : écarté, à relire"
       ],
-      "a_lire": 3946
+      "a_lire": 4246
     },
     {
       "source": "Google : budget du mois",
       "ok": true,
-      "mois": "2026-12",
-      "listes": 980,
-      "lectures": 950,
-      "recherches": 4800,
+      "mois": "2027-01",
+      "listes": 1,
+      "lectures": 0,
+      "recherches": 1,
       "gratuit": {
         "listes": 980,
         "details": 950,
@@ -1995,7 +1981,7 @@
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 117,
+      "sites_lus": 0,
       "cartes": 2713,
       "reservations": 271
     },
@@ -2029,20 +2015,20 @@
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
       "references": 10830,
-      "fichiers_ecrits": 256,
+      "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 4601,
-      "total": 6021,
-      "copiees_dans_posters": 27,
-      "grandes_versions": 91,
+      "avec_photo": 4619,
+      "total": 6031,
+      "copiees_dans_posters": 22,
+      "grandes_versions": 93,
       "photos_du_lieu": 127,
-      "copies_effacees": 27,
-      "pages_relues": 49,
-      "secondes": 114
+      "copies_effacees": 0,
+      "pages_relues": 1,
+      "secondes": 14
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -2053,19 +2039,19 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1740,
+      "proposables": 1743,
       "proposables_avec_photo": 0,
       "photos_mises": 0,
       "fichier_reecrit": false,
       "octets": 727336
     }
   ],
-  "avec_image": 4601,
-  "total": 6021,
+  "avec_image": 4619,
+  "total": 6031,
   "photos": {
-    "sans_photo": 1420,
+    "sans_photo": 1412,
     "raisons": {
-      "aucune image": 1281,
+      "aucune image": 1274,
       "trop petite (400×400)": 1,
       "trop petite (300×300)": 1,
       "trop petite (343×330)": 1,
@@ -2092,7 +2078,7 @@
       "trop petite (355×313)": 1,
       "trop petite (110×110)": 1,
       "trop petite (334×334)": 1,
-      "trop petite (320×213)": 2,
+      "trop petite (320×213)": 3,
       "trop petite (188×206)": 1,
       "trop petite (300×224)": 1,
       "trop petite (200×250)": 1,
@@ -2105,7 +2091,7 @@
       "trop petite (256×256)": 2,
       "trop petite (358×475)": 1,
       "trop petite (439×388)": 1,
-      "jamais vérifiable": 9,
+      "jamais vérifiable": 7,
       "trop petite (451×451)": 1,
       "trop petite (225×150)": 1,
       "trop petite (432×240)": 1,
@@ -2260,6 +2246,14 @@
         "lieu": "Aldi-site",
         "ville": "Heist-op-den-Berg",
         "source": "Commune de Heist-op-den-Berg (UiT)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "web-visithuy-plaisirs-de-no-l-2026-11-20",
+        "titre": "Plaisirs de Noël",
+        "lieu": "Huy",
+        "ville": "Huy",
+        "source": "VisitHuy",
         "raison": "aucune image"
       },
       {
@@ -2671,14 +2665,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "imio-934f314a1b84415cbf875bb5e947a886-2026-12-31",
-        "titre": "Réveillon du nouvel an organisé par L’Harmonie Royale Union de Lorette",
-        "lieu": "Rue d'Audenarde 36",
-        "ville": "Ellezelles",
-        "source": "Agenda communal d'Ath",
-        "raison": "aucune image"
-      },
-      {
         "id": "nuit2-zik-zak-ittre-r-veillon-nouvel-an-2026-12-31-409d0a39",
         "titre": "Réveillon nouvel an",
         "lieu": "Zik-Zak",
@@ -2692,14 +2678,6 @@
         "lieu": "Alhambar",
         "ville": "Mons",
         "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "lcp-lommel-nye-party-2026-12-31-e7574604",
-        "titre": "NYE PARTY",
-        "lieu": "3920 Lommel, Dorp 12",
-        "ville": "Lommel",
-        "source": "Commune de Lommel (UiT)",
         "raison": "aucune image"
       },
       {
@@ -2743,27 +2721,11 @@
         "raison": "aucune image"
       },
       {
-        "id": "lcp-wetteren-new-year-s-bash-18-plus-fuif-2027-01-01-bda76337",
-        "titre": "New Year's Bash 18 plus fuif",
-        "lieu": "9230 Wetteren, Schooldreef",
-        "ville": "Wetteren",
-        "source": "Commune de Wetteren (UiT)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-2210826859810242",
         "titre": "🎉 Nieuwjaar @DeKelt 🎉",
         "lieu": "Joseph Possozplein 6, Halle, België",
         "ville": "Hal",
         "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-488618125c5a4d7ba9e278915a21cfab-2027-01-01",
-        "titre": "Feu d'artifice",
-        "lieu": "Place de l'Eglise",
-        "ville": "Cerfontaine",
-        "source": "Agenda communal de Cerfontaine",
         "raison": "aucune image"
       },
       {
@@ -3180,14 +3142,6 @@
         "lieu": "Rue du Gheer",
         "ville": "Comines-Warneton",
         "source": "Agenda communal de Comines-Warneton",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-8490a19115144191855391083d476e84-2027-01-03",
-        "titre": "Piccola stella",
-        "lieu": "Prisme · Le Théâtre et le Centre Culturel de Namur",
-        "ville": "Namur",
-        "source": "Agenda communal de Namur",
         "raison": "aucune image"
       },
       {
@@ -3717,34 +3671,66 @@
         "ville": "Braine-l'Alleud",
         "source": "Agenda communal de Braine-l'Alleud",
         "raison": "aucune image"
+      },
+      {
+        "id": "imio-cff7a6c5d0bb4f2fbedb95b34797ec21-2027-01-06",
+        "titre": "Club 8-12",
+        "lieu": "place communale 1",
+        "ville": "Rixensart",
+        "source": "Agenda communal de Rixensart",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-90cddd60655c490c82515c3f64717049-2027-01-06",
+        "titre": "Nuit des bibliothèques : atelier doudou \"Un sac pour la nuit !\"",
+        "lieu": "place communale 1",
+        "ville": "Rixensart",
+        "source": "Agenda communal de Rixensart",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-8587f7f773734289ac6719b165278ab2-2027-01-06",
+        "titre": "Labo créatif",
+        "lieu": "Rue Auguste Goemans 20A",
+        "ville": "Beauvechain",
+        "source": "Agenda communal de Beauvechain",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-b7475ba6a4d64bd2ae1e54f14dcc6bb8-2027-01-06",
+        "titre": "Cabane aux histoires",
+        "lieu": "Rue Gustave Delperdange 5 b",
+        "ville": "Bastogne",
+        "source": "Agenda communal de Bastogne",
+        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 6021,
-    "photo": 4601,
-    "debut": 5370,
-    "fin": 2946,
-    "prix": 2680,
-    "reservation": 4615,
-    "adresse": 5877
+    "total": 6031,
+    "photo": 4619,
+    "debut": 5371,
+    "fin": 2934,
+    "prix": 2691,
+    "reservation": 4625,
+    "adresse": 5891
   },
-  "minutes": 24.6,
+  "minutes": 16.2,
   "durees": {
-    "Spa-Francorchamps": 11,
+    "Spa-Francorchamps": 8,
     "Manuel": 0,
-    "Pages web (IA)": 511,
-    "Agendas WordPress": 141,
-    "Agendas communaux (iMio)": 67,
-    "Agendas communaux flamands": 131,
+    "Pages web (IA)": 275,
+    "Agendas WordPress": 127,
+    "Agendas communaux (iMio)": 52,
+    "Agendas communaux flamands": 129,
     "Dépôt": 0,
     "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 28,
-    "Doublons": 2,
-    "Pages des billetteries": 186,
-    "Lieux": 282,
-    "Photos des événements": 114,
+    "Ticketmaster": 30,
+    "Doublons": 1,
+    "Pages des billetteries": 242,
+    "Lieux": 88,
+    "Photos des événements": 14,
     "Photos des hôtels": 0
   }
 }
