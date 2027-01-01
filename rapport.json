@@ -1,14 +1,12 @@
 {
-  "genere": "2026-12-31T22:22:05",
+  "genere": "2027-01-01T03:32:14",
   "sources": [
     {
       "source": "Reflektor (Liège)",
-      "ok": true,
-      "page_caracteres": 13407,
-      "ia_a_trouve": 18,
-      "gardes": 18,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : réponse de l'IA coupée : 8 événements au lieu de 18",
+      "gardes": 13,
+      "ecartes": 2
     },
     {
       "source": "Les Ardentes (Liège)",
@@ -17,7 +15,9 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "Tourisme Spa",
@@ -26,7 +26,9 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "VisitHuy",
@@ -42,7 +44,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 48034,
+      "page_caracteres": 50071,
       "ia_a_trouve": 29,
       "gardes": 29,
       "ecartes": 0,
@@ -53,10 +55,12 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41378,
+      "page_caracteres": 41377,
       "ia_a_trouve": 122,
       "gardes": 122,
       "ecartes": 0,
+      "morceaux": 4,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -82,14 +86,16 @@
       "ia_a_trouve": 0,
       "gardes": 0,
       "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "[]"
     },
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13612,
-      "ia_a_trouve": 2,
-      "gardes": 2,
+      "page_caracteres": 13456,
+      "ia_a_trouve": 1,
+      "gardes": 1,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -98,7 +104,7 @@
     {
       "source": "Ville de Huy",
       "ok": true,
-      "page_caracteres": 5074,
+      "page_caracteres": 6021,
       "ia_a_trouve": 2,
       "gardes": 2,
       "ecartes": 0,
@@ -109,10 +115,10 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10274,
-      "ia_a_trouve": 9,
-      "gardes": 7,
-      "ecartes": 2,
+      "page_caracteres": 10988,
+      "ia_a_trouve": 8,
+      "gardes": 8,
+      "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -120,46 +126,56 @@
     {
       "source": "Village de Noël (Liège)",
       "ok": true,
-      "page_caracteres": 12240,
+      "page_caracteres": 11968,
       "ia_a_trouve": 2,
       "gardes": 2,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Théâtre de Liège",
       "ok": true,
       "page_caracteres": 6403,
-      "ia_a_trouve": 3,
-      "gardes": 3,
+      "ia_a_trouve": 2,
+      "gardes": 2,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Opéra Royal de Wallonie",
       "ok": true,
-      "page_caracteres": 14452,
-      "ia_a_trouve": 7,
-      "gardes": 7,
+      "page_caracteres": 14379,
+      "ia_a_trouve": 6,
+      "gardes": 6,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Rockerill (Charleroi)",
       "ok": true,
-      "page_caracteres": 12458,
+      "page_caracteres": 12467,
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Fuse (Bruxelles)",
       "ok": true,
       "page_caracteres": 6063,
-      "ia_a_trouve": 6,
-      "gardes": 6,
+      "ia_a_trouve": 5,
+      "gardes": 5,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -169,6 +185,8 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -178,6 +196,8 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -215,10 +235,10 @@
       "ok": true,
       "page_caracteres": 0,
       "ia_a_trouve": 0,
-      "gardes": 109,
+      "gardes": 108,
       "ecartes": 0,
       "lecture": "page, sans IA",
-      "fiches_sur_la_page": 109,
+      "fiches_sur_la_page": 108,
       "annulees_ou_reportees": 1,
       "gardees_en_memoire": 0,
       "pages_evenement_lues": 3,
@@ -232,6 +252,8 @@
       "ia_a_trouve": 15,
       "gardes": 15,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -241,6 +263,8 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -258,18 +282,14 @@
       "agenda_ia": true,
       "reprise_de_la_lecture_du": "2026-12-31",
       "ia_a_trouve": 39,
-      "gardes": 14,
-      "ecartes": 25
+      "gardes": 13,
+      "ecartes": 26
     },
     {
       "source": "The Music Village (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 22857,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2026-12-31",
       "ia_a_trouve": 47,
       "gardes": 47,
       "ecartes": 0
@@ -280,16 +300,20 @@
       "agenda_ia": true,
       "reprise_de_la_lecture_du": "2026-12-30",
       "ia_a_trouve": 62,
-      "gardes": 34,
-      "ecartes": 28
+      "gardes": 35,
+      "ecartes": 27
     },
     {
       "source": "Kinky Star (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-30",
-      "ia_a_trouve": 11,
-      "gardes": 11,
+      "lu_aujourd_hui": true,
+      "page_caracteres": 5137,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 10,
+      "gardes": 10,
       "ecartes": 0
     },
     {
@@ -323,7 +347,11 @@
       "source": "Magasin 4 (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-30",
+      "lu_aujourd_hui": true,
+      "page_caracteres": 9602,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
       "ia_a_trouve": 19,
       "gardes": 12,
       "ecartes": 7
@@ -351,8 +379,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 3,
-      "secondes": 50,
+      "appels_ia_du_jour": 2,
+      "secondes": 34,
       "sans_cle": false
     },
     {
@@ -379,8 +407,8 @@
     {
       "source": "LaVallée (Molenbeek)",
       "ok": true,
-      "recus": 2,
-      "gardes": 2,
+      "recus": 1,
+      "gardes": 1,
       "mal_formes": 0
     },
     {
@@ -408,21 +436,21 @@
       "source": "Le King's Comedy Club (Bruxelles)",
       "ok": true,
       "recus": 50,
-      "gardes": 30,
+      "gardes": 29,
       "mal_formes": 0
     },
     {
       "source": "Cohop (Etterbeek)",
       "ok": true,
-      "recus": 32,
-      "gardes": 11,
+      "recus": 31,
+      "gardes": 10,
       "mal_formes": 0
     },
     {
       "source": "4AD (Dixmude)",
       "ok": true,
-      "recus": 16,
-      "gardes": 16,
+      "recus": 15,
+      "gardes": 15,
       "mal_formes": 0
     },
     {
@@ -464,7 +492,7 @@
       "source": "Plaza Arthouse Cinema (Mons)",
       "ok": true,
       "recus": 50,
-      "gardes": 29,
+      "gardes": 32,
       "mal_formes": 0
     },
     {
@@ -519,8 +547,8 @@
     {
       "source": "Radar Event Hall (Lokeren)",
       "ok": true,
-      "recus": 4,
-      "gardes": 4,
+      "recus": 2,
+      "gardes": 2,
       "mal_formes": 0
     },
     {
@@ -568,8 +596,8 @@
     {
       "source": "Tourisme Couvin",
       "ok": true,
-      "recus": 17,
-      "gardes": 12,
+      "recus": 16,
+      "gardes": 11,
       "mal_formes": 0
     },
     {
@@ -617,8 +645,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 0,
-      "gardes": 0,
+      "recus": 15,
+      "gardes": 14,
       "mal_formes": 0
     },
     {
@@ -631,7 +659,7 @@
     {
       "source": "Heemhuis Amalia van Solms",
       "ok": false,
-      "erreur": "curl 92 pour https://amaliavansolms.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-31",
+      "erreur": "curl 92 pour https://amaliavansolms.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-01",
       "gardes_du_passage_precedent": 0,
       "derniere_lecture_reussie": "inconnue"
     },
@@ -709,14 +737,14 @@
       "source": "Commune de Houyet",
       "ok": true,
       "recus": 50,
-      "gardes": 15,
+      "gardes": 16,
       "mal_formes": 0
     },
     {
       "source": "Flordi",
       "ok": true,
-      "recus": 27,
-      "gardes": 23,
+      "recus": 26,
+      "gardes": 22,
       "mal_formes": 0
     },
     {
@@ -744,14 +772,14 @@
       "source": "Agenda communal de Wanze",
       "ok": true,
       "recus": 27,
-      "gardes": 18,
+      "gardes": 19,
       "mal_formes": 0
     },
     {
       "source": "Agenda communal d'Aywaille",
       "ok": true,
-      "recus": 30,
-      "gardes": 24,
+      "recus": 29,
+      "gardes": 23,
       "mal_formes": 0
     },
     {
@@ -785,7 +813,7 @@
     {
       "source": "Agenda communal de Faimes",
       "ok": true,
-      "recus": 8,
+      "recus": 7,
       "gardes": 5,
       "mal_formes": 0
     },
@@ -800,7 +828,7 @@
       "source": "Agenda communal de Namur",
       "ok": true,
       "recus": 80,
-      "gardes": 78,
+      "gardes": 77,
       "mal_formes": 0
     },
     {
@@ -813,8 +841,8 @@
     {
       "source": "Agenda communal de Ciney",
       "ok": true,
-      "recus": 4,
-      "gardes": 4,
+      "recus": 3,
+      "gardes": 3,
       "mal_formes": 0
     },
     {
@@ -848,7 +876,7 @@
     {
       "source": "Agenda communal de Florenville",
       "ok": true,
-      "recus": 2,
+      "recus": 1,
       "gardes": 0,
       "mal_formes": 0
     },
@@ -918,7 +946,7 @@
     {
       "source": "Agenda communal d'Anderlues",
       "ok": true,
-      "recus": 10,
+      "recus": 9,
       "gardes": 8,
       "mal_formes": 0
     },
@@ -967,7 +995,7 @@
     {
       "source": "Agenda communal de Montigny-le-Tilleul",
       "ok": true,
-      "recus": 4,
+      "recus": 3,
       "gardes": 3,
       "mal_formes": 0
     },
@@ -995,8 +1023,8 @@
     {
       "source": "Agenda communal d'Antoing",
       "ok": true,
-      "recus": 2,
-      "gardes": 2,
+      "recus": 1,
+      "gardes": 1,
       "mal_formes": 0
     },
     {
@@ -1044,7 +1072,7 @@
     {
       "source": "Agenda communal de Verviers",
       "ok": true,
-      "recus": 60,
+      "recus": 80,
       "gardes": 38,
       "mal_formes": 0
     },
@@ -1086,7 +1114,7 @@
     {
       "source": "Agenda communal d'Huy",
       "ok": true,
-      "recus": 5,
+      "recus": 4,
       "gardes": 3,
       "mal_formes": 0
     },
@@ -1115,7 +1143,7 @@
       "source": "Agenda communal de Blegny",
       "ok": true,
       "recus": 20,
-      "gardes": 13,
+      "gardes": 12,
       "mal_formes": 0
     },
     {
@@ -1185,7 +1213,7 @@
       "source": "Agenda communal de Limbourg",
       "ok": true,
       "recus": 6,
-      "gardes": 2,
+      "gardes": 1,
       "mal_formes": 0
     },
     {
@@ -1303,7 +1331,7 @@
     {
       "source": "Agenda communal de Mons",
       "ok": true,
-      "recus": 16,
+      "recus": 15,
       "gardes": 10,
       "mal_formes": 0
     },
@@ -1416,7 +1444,7 @@
       "source": "Agenda communal de Mettet",
       "ok": true,
       "recus": 4,
-      "gardes": 2,
+      "gardes": 1,
       "mal_formes": 0
     },
     {
@@ -1430,7 +1458,7 @@
       "source": "Agenda communal de Neufchâteau",
       "ok": true,
       "recus": 80,
-      "gardes": 20,
+      "gardes": 18,
       "mal_formes": 0
     },
     {
@@ -1556,7 +1584,7 @@
       "source": "Agenda communal de Yvoir",
       "ok": true,
       "recus": 13,
-      "gardes": 11,
+      "gardes": 10,
       "mal_formes": 0
     },
     {
@@ -1660,7 +1688,7 @@
     {
       "source": "Agenda communal de Tintigny",
       "ok": true,
-      "recus": 28,
+      "recus": 27,
       "gardes": 8,
       "mal_formes": 0
     },
@@ -1710,7 +1738,7 @@
       "source": "Agenda communal de Wellin",
       "ok": true,
       "recus": 4,
-      "gardes": 3,
+      "gardes": 2,
       "mal_formes": 0
     },
     {
@@ -1843,12 +1871,12 @@
       "source": "Agendas communaux flamands (LCP)",
       "ok": true,
       "communes": 162,
-      "fiches_lues": 237,
-      "publies": 707,
-      "communes_avec_sorties": 131,
+      "fiches_lues": 93,
+      "publies": 705,
+      "communes_avec_sorties": 130,
       "en_panne": 0,
       "pannes": {},
-      "secondes": 122
+      "secondes": 131
     },
     {
       "source": "Propositions de l'app",
@@ -1860,29 +1888,29 @@
       "source": "Facebook (service tiers)",
       "ok": true,
       "etat": "pas encore l'heure",
-      "gardes": 109
+      "gardes": 102
     },
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 77
+      "fusionnes": 75
     },
     {
       "source": "Fiches Facebook",
       "ok": true,
-      "fiches": 254,
+      "fiches": 234,
       "annules": 1,
-      "heures": 250,
-      "fins": 116,
-      "billets": 136,
-      "adresses": 91,
-      "positions": 130,
-      "prix": 33
+      "heures": 230,
+      "fins": 108,
+      "billets": 128,
+      "adresses": 85,
+      "positions": 117,
+      "prix": 32
     },
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 120,
+      "pages_lues": 47,
       "pages_lues_par_ia": 25
     },
     {
@@ -1893,7 +1921,7 @@
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 70
+      "appliquees": 66
     },
     {
       "source": "Google : photos servies dans l'app ?",
@@ -1909,13 +1937,13 @@
       "source": "Google : photos des lieux (gratuit)",
       "ok": false,
       "erreur": "HTTP 403",
-      "a_relire": 292,
+      "a_relire": 424,
       "jamais_cherches": 43,
       "a_rechercher": 0,
       "cherches": 0,
       "trouvees": 0,
       "appels_gratuits": 6,
-      "restent": 335
+      "restent": 467
     },
     {
       "source": "Google : notes des restos et bars",
@@ -1924,26 +1952,26 @@
       "lues": 0,
       "lectures_du_mois": 3706,
       "plafond": 3250,
-      "notes_publiees": 9520,
+      "notes_publiees": 9441,
       "retires": 671,
       "exemples_retires": [
-        "Lunch Garden (Tournai) : écarté, à relire",
-        "Pizzeria Adriatic (Tournai) : écarté, à relire",
-        "Le Boudoir (Tournai) : écarté, à relire",
-        "Chez Cheng (Tournai) : écarté, à relire",
-        "L'Original Pizza (Tournai) : écarté, à relire",
-        "Tiffany's (Tournai) : écarté, à relire",
-        "Lombardia (Anvers) : écarté, à relire",
-        "Brasserie 1920 (Anvers) : écarté, à relire",
-        "Mandarin (Anvers) : écarté, à relire",
-        "Berlin (Anvers) : écarté, à relire",
-        "Muradim (Anvers) : écarté, à relire",
-        "Ninja (Anvers) : écarté, à relire",
-        "'t Hof van Eden (Anvers) : écarté, à relire",
-        "Sushi Palace (Takeaway) (Anvers) : écarté, à relire",
-        "Kaiseki (Anvers) : écarté, à relire"
+        "Pizza Hut (Hasselt) : 3.8",
+        "Oishii Sushi (Hasselt) : 3.6",
+        "Wok Dynasty (Hasselt) : 3.9",
+        "Tikka 'n Talk (Hasselt) : 3.9",
+        "Pita Aladin (Hasselt) : 3.8",
+        "Skievelat (Bruxelles) : 3.9",
+        "La Terrasse (Bruxelles) : 3.9",
+        "Balmoral (Bruxelles) : 3.9",
+        "Le Taj (Bruxelles) : 3.9",
+        "Kabuki (Bruxelles) : 3.9",
+        "Drug Opera (Bruxelles) : 3.8",
+        "Anata (Bruxelles) : 3.7",
+        "Paradis du Liban (Bruxelles) : 3.9",
+        "Le Cercle des Voyageurs (Bruxelles) : 3.8",
+        "La Molisana (Bruxelles) : 3.6"
       ],
-      "a_lire": 2868
+      "a_lire": 3946
     },
     {
       "source": "Google : budget du mois",
@@ -1967,9 +1995,9 @@
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 65,
-      "cartes": 2714,
-      "reservations": 269
+      "sites_lus": 117,
+      "cartes": 2713,
+      "reservations": 271
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
@@ -2001,20 +2029,20 @@
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
       "references": 10830,
-      "fichiers_ecrits": 0,
+      "fichiers_ecrits": 256,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 4652,
-      "total": 6083,
-      "copiees_dans_posters": 17,
-      "grandes_versions": 90,
-      "photos_du_lieu": 128,
-      "copies_effacees": 0,
-      "pages_relues": 1,
-      "secondes": 10
+      "avec_photo": 4601,
+      "total": 6021,
+      "copiees_dans_posters": 27,
+      "grandes_versions": 91,
+      "photos_du_lieu": 127,
+      "copies_effacees": 27,
+      "pages_relues": 49,
+      "secondes": 114
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -2025,29 +2053,28 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1764,
+      "proposables": 1740,
       "proposables_avec_photo": 0,
       "photos_mises": 0,
       "fichier_reecrit": false,
       "octets": 727336
     }
   ],
-  "avec_image": 4652,
-  "total": 6083,
+  "avec_image": 4601,
+  "total": 6021,
   "photos": {
-    "sans_photo": 1431,
+    "sans_photo": 1420,
     "raisons": {
-      "aucune image": 1301,
+      "aucune image": 1281,
       "trop petite (400×400)": 1,
       "trop petite (300×300)": 1,
-      "trop petite (232×375)": 1,
       "trop petite (343×330)": 1,
       "adresse cassée (202)": 47,
       "trop petite (275×147)": 7,
       "trop petite (291×292)": 1,
       "trop petite (275×183)": 1,
       "trop petite (226×169)": 1,
-      "trop petite (100×100)": 4,
+      "trop petite (100×100)": 6,
       "trop petite (188×268)": 2,
       "trop petite (350×350)": 1,
       "trop petite (279×181)": 1,
@@ -2075,9 +2102,10 @@
       "trop petite (318×269)": 2,
       "trop petite (375×170)": 1,
       "trop petite (234×229)": 1,
+      "trop petite (256×256)": 2,
       "trop petite (358×475)": 1,
       "trop petite (439×388)": 1,
-      "jamais vérifiable": 3,
+      "jamais vérifiable": 9,
       "trop petite (451×451)": 1,
       "trop petite (225×150)": 1,
       "trop petite (432×240)": 1,
@@ -2090,14 +2118,6 @@
       "trop petite (448×448)": 1
     },
     "liste": [
-      {
-        "id": "imio-5751c12cb2f84311ae44f8390ab1ca60-2026-01-01",
-        "titre": "Expositions d'art à l'Arvô",
-        "lieu": "Place Saint-Georges",
-        "ville": "Limbourg",
-        "source": "Agenda communal de Limbourg",
-        "raison": "aucune image"
-      },
       {
         "id": "imio-849050ad5f774f8e88c9a05f002a370d-2026-01-31",
         "titre": "Exposition \"Arlon à l'affiche\"",
@@ -2184,30 +2204,6 @@
         "lieu": "Parc de la Boverie 3",
         "ville": "Liège",
         "source": "Agenda communal de Liège",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-e3ce5de198ab4bc7a37d45b86d46cf11-2026-11-01",
-        "titre": "Activités des aînés : novembre & décembre",
-        "lieu": "Rue du Centre 1",
-        "ville": "Somme-Leuze",
-        "source": "Agenda communal de Somme-Leuze",
-        "raison": "aucune image"
-      },
-      {
-        "id": "lcp-meise-wijnfestival-2026-11-01-a496ae8e",
-        "titre": "Wijnfestival.",
-        "lieu": "Oxfam Wereldwinkel",
-        "ville": "Meise",
-        "source": "Commune de Meise (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "lcp-blanckenberghe-kleine-expo-micha-reyniers-2026-11-03-fcfb9612",
-        "titre": "Kleine expo: Micha Reyniers",
-        "lieu": "Bibliotheek Blankenberge",
-        "ville": "Blanckenberghe",
-        "source": "Commune de Blanckenberghe (UiT)",
         "raison": "aucune image"
       },
       {
@@ -2299,14 +2295,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "lcp-geel-expo-resilience-2026-11-23-ed72a251",
-        "titre": "Expo Resilience",
-        "lieu": "Bibliotheek Geel",
-        "ville": "Geel",
-        "source": "Commune de Geel (UiT)",
-        "raison": "aucune image"
-      },
-      {
         "id": "imio-a1709f67605f46978ef39de0e840c815-2026-11-27",
         "titre": "Tous au singulier",
         "lieu": "Place en Piconrue 2B",
@@ -2320,14 +2308,6 @@
         "lieu": "Rue de la Chapelle 30",
         "ville": "Verviers",
         "source": "Agenda communal de Verviers",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-39e7a5c120e74b81b48f0f2e6dbd0815-2026-11-27",
-        "titre": "Les Flâneries 2026",
-        "lieu": "Blegny",
-        "ville": "Blegny",
-        "source": "Agenda communal de Blegny",
         "raison": "aucune image"
       },
       {
@@ -2369,14 +2349,6 @@
         "ville": "Waimes",
         "source": "Agenda communal de Waimes",
         "raison": "aucune image"
-      },
-      {
-        "id": "lcp-ostende-expo-fotoclub-de-meeuwen-2026-12-01-817b4d46",
-        "titre": "Expo fotoclub DE MEEUWEN",
-        "lieu": "Bibliotheek Oostende",
-        "ville": "Ostende",
-        "source": "Commune de Ostende (UiT)",
-        "raison": "trop petite (232×375)"
       },
       {
         "id": "lcp-blanckenberghe-mini-expo-wintergasten-in-de-uitkerkse-po-2026-12-01-614f2c93",
@@ -2507,11 +2479,11 @@
         "raison": "aucune image"
       },
       {
-        "id": "lcp-kasterlee-winterfabrik-winterfestival-2026-12-11-477379f4",
-        "titre": "WinterFabrik Winterfestival",
-        "lieu": "Boekweitbaan, paardenterrein Lustige dravers Kasterlee",
-        "ville": "Kasterlee",
-        "source": "Commune de Kasterlee (UiT)",
+        "id": "lcp-geel-kinder-kerstspel-2026-12-11-9ccfcf37",
+        "titre": "Kinder Kerstspel",
+        "lieu": "Centrumstraten",
+        "ville": "Geel",
+        "source": "Commune de Geel (UiT)",
         "raison": "aucune image"
       },
       {
@@ -2635,6 +2607,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "web-visithuy-tr-sor-de-la-coll-giale-2026-12-22",
+        "titre": "Trésor de la Collégiale",
+        "lieu": "Trésor de la Collégiale Notre-Dame",
+        "ville": "Huy",
+        "source": "VisitHuy",
+        "raison": "aucune image"
+      },
+      {
         "id": "lcp-leeuw-saint-pierre-doeboekje-op-zoek-naar-de-kerstman-2026-12-22-a733de0b",
         "titre": "🎄Doeboekje \"Op zoek naar de kerstman\"🎅",
         "lieu": "Landhuis De Viron",
@@ -2667,22 +2647,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "lcp-kasterlee-nieuwjaar-chocomelk-jenever-uitdelen-aan-kerk-2026-12-31-a2e74753",
-        "titre": "Nieuwjaar chocomelk & jenever uitdelen aan kerk Lichtaart",
-        "lieu": "Grasveld kerk Lichtaart",
-        "ville": "Kasterlee",
-        "source": "Commune de Kasterlee (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "lcp-herzele-grabbel-kerst-happy-noon-year-party-2026-12-31-e6d51743",
-        "titre": "Grabbel Kerst - Happy noon year party!",
-        "lieu": "De Wattenfabriek",
-        "ville": "Herzele",
-        "source": "Commune de Herzele (UiT)",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-1062632603458065",
         "titre": "Nouvel An au Chateau de Bourgogne",
         "lieu": "Place de Bourgogne, 7730 Estaimpuis, Belgique",
@@ -2699,99 +2663,11 @@
         "raison": "aucune image"
       },
       {
-        "id": "imio-87d308be0b1e4f8c9f62feb9059191f8-2026-12-31",
-        "titre": "Feu d'artifice du Nouvel an",
-        "lieu": "Esplanade de la Confluence",
-        "ville": "Namur",
-        "source": "Agenda communal de Namur",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-81aeded832434cfa9d68247de74c0326-2026-12-31",
-        "titre": "Cyclo-cross Mettet",
-        "lieu": "Mettet",
-        "ville": "Mettet",
-        "source": "Agenda communal de Mettet",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-673c863ff5b3404f94d67fe44e79d916-2026-12-31",
-        "titre": "OXFAM : horaires supplémentaires - fêtes de fin d'année",
-        "lieu": "Place Charles Bergh 10",
-        "ville": "Neufchâteau",
-        "source": "Agenda communal de Neufchâteau",
-        "raison": "aucune image"
-      },
-      {
         "id": "lcp-genk-nieuwjaarsnacht-scouts-genk-centrum-2026-12-31-9e0ef8c9",
         "titre": "Nieuwjaarsnacht - Scouts Genk-Centrum",
         "lieu": "Garage 26",
         "ville": "Genk",
         "source": "Commune de Genk (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2560926681076506",
-        "titre": "Apéro du nouvel an au Diap' le 31/12/26 !",
-        "lieu": "Grand'Place, 49, Binche, Belgique",
-        "ville": "Binche",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "lcp-mol-kerstopendeur-in-de-sint-pieter-en-pauwelkerk-2026-12-31-32839910",
-        "titre": "Kerstopendeur in de Sint-Pieter en Pauwelkerk",
-        "lieu": "Sint-Pieter en Pauwelkerk",
-        "ville": "Mol",
-        "source": "Commune de Mol (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "lcp-geel-jumanji-open-world-nv-2026-12-31-269d1f11",
-        "titre": "JUMANJI: OPEN WORLD NV",
-        "lieu": "Studio Geel",
-        "ville": "Geel",
-        "source": "Commune de Geel (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "lcp-tongres-looz-sylvesterconcert-2026-12-31-55299855",
-        "titre": "Sylvesterconcert",
-        "lieu": "O.L.V-Basiliek",
-        "ville": "Tongres-Looz",
-        "source": "Commune de Tongres-Looz (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "lcp-geel-dune-part-three-2026-12-31-64913a2b",
-        "titre": "DUNE: PART THREE",
-        "lieu": "Studio Geel",
-        "ville": "Geel",
-        "source": "Commune de Geel (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "lcp-geel-the-hunger-games-sunrise-on-the-reaping-2026-12-31-aa03f71f",
-        "titre": "THE HUNGER GAMES: SUNRISE ON THE REAPING",
-        "lieu": "Studio Geel",
-        "ville": "Geel",
-        "source": "Commune de Geel (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1416427177147927",
-        "titre": "LE REVEILLON DU REFUGE · CAP SUR 2027",
-        "lieu": "Parc Artisanal de Blegny, 4671 Barchon, Belgium",
-        "ville": "Blegny",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1454428946674685",
-        "titre": "Réveillon du Nouvel An 🥳 Au Galibier !",
-        "lieu": "Chaussée de douai,81, Rumes, Belgique",
-        "ville": "Rumes",
-        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -2803,84 +2679,12 @@
         "raison": "aucune image"
       },
       {
-        "id": "lcp-tremelo-eindejaarsparty-2026-12-31-e8b82b7b",
-        "titre": "eindejaarsparty",
-        "lieu": "Zaal Damiaanschool",
-        "ville": "Tremelo",
-        "source": "Commune de Tremelo (UiT)",
-        "raison": "aucune image"
-      },
-      {
         "id": "nuit2-zik-zak-ittre-r-veillon-nouvel-an-2026-12-31-409d0a39",
         "titre": "Réveillon nouvel an",
         "lieu": "Zik-Zak",
         "ville": "Ittre",
         "source": "manuel",
         "raison": "adresse cassée (202)"
-      },
-      {
-        "id": "fbx-1511105487745618",
-        "titre": "Cabaret du Nouvel An du FrigoChapito",
-        "lieu": "FrigoChapito",
-        "ville": "Wavre",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1747062596349931",
-        "titre": "Nouvel An 2027",
-        "lieu": "Athénée Royal Athus",
-        "ville": "Aubange",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1356598546305068",
-        "titre": "Nouvel an 2026 au Grand Casino de Chaudfontaine",
-        "lieu": "Esplanade 1, 4050 Chaudfontaine, Belgique, Chaudfontaine, Be",
-        "ville": "Chaudfontaine",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1481859996702655",
-        "titre": "✨🍾 NYE · Grande soirée & Dîner · Réveillon du Nouvel An au Chalet x Jacob's x Bo",
-        "lieu": "118 rue Jean Potier, 4100 Seraing, Belgium",
-        "ville": "Seraing",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "lcp-houthulst-de-vredesfakkel-brandt-bovenop-de-vredesmolen-2026-12-31-499c3354",
-        "titre": "De vredesfakkel brandt bovenop de Vredesmolen",
-        "lieu": "Vredesmolen",
-        "ville": "Houthulst",
-        "source": "Commune de Houthulst (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-0ff87907da6d4325842f83c737ec5219-2026-12-31",
-        "titre": "Réveillon de gala façon Las Vegas avec le Bounty Danceclub",
-        "lieu": "Rue des Combattants 3",
-        "ville": "Braine-l'Alleud",
-        "source": "Agenda communal de Braine-l'Alleud",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1825428168483643",
-        "titre": "L'Étrange Réveillon du Collectionneur (jeu immersif et banquet)",
-        "lieu": "Escape Cook",
-        "ville": "Châtelet",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-2197690530800028",
-        "titre": "New Year 2027 - Circus Casino Resort de Namur",
-        "lieu": "Avenue Baron de Moreau 1, 5000 Namur, Belgium",
-        "ville": "Namur",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
       },
       {
         "id": "fbx-1074262555672894",
@@ -2995,6 +2799,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "imio-4fb6750cecbb4c25b8a77f2d830aef33-2027-01-01",
+        "titre": "Activités des aînés : janvier & février",
+        "lieu": "du Centre 2",
+        "ville": "Somme-Leuze",
+        "source": "Agenda communal de Somme-Leuze",
+        "raison": "aucune image"
+      },
+      {
         "id": "fbx-1147803717607588",
         "titre": "Al’Djote du premier de l’an 🥂",
         "lieu": "Grand Place, 32, Binche, Belgique",
@@ -3051,6 +2863,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "lcp-geel-the-hunger-games-sunrise-on-the-reaping-2027-01-01-8ca61691",
+        "titre": "THE HUNGER GAMES: SUNRISE ON THE REAPING",
+        "lieu": "Studio Geel",
+        "ville": "Geel",
+        "source": "Commune de Geel (UiT)",
+        "raison": "aucune image"
+      },
+      {
         "id": "lcp-geel-auwch-2027-01-01-f6b5fba8",
         "titre": "AUWCH",
         "lieu": "Studio Geel",
@@ -3064,6 +2884,30 @@
         "lieu": "Rue de Messines 159",
         "ville": "Comines-Warneton",
         "source": "Agenda communal de Comines-Warneton",
+        "raison": "aucune image"
+      },
+      {
+        "id": "lcp-houthulst-de-vredesfakkel-brandt-bovenop-de-vredesmolen-2027-01-01-2c583ceb",
+        "titre": "De vredesfakkel brandt bovenop de Vredesmolen",
+        "lieu": "Vredesmolen",
+        "ville": "Houthulst",
+        "source": "Commune de Houthulst (UiT)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "lcp-geel-dune-part-three-2027-01-01-2c50322d",
+        "titre": "DUNE: PART THREE",
+        "lieu": "Studio Geel",
+        "ville": "Geel",
+        "source": "Commune de Geel (UiT)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "lcp-geel-werwulf-2027-01-01-641d1968",
+        "titre": "WERWULF",
+        "lieu": "Studio Geel",
+        "ville": "Geel",
+        "source": "Commune de Geel (UiT)",
         "raison": "aucune image"
       },
       {
@@ -3152,6 +2996,14 @@
         "lieu": "Den Boomgaard",
         "ville": "Ranst",
         "source": "Commune de Ranst (UiT)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "lcp-mol-kerstopendeur-in-de-sint-pieter-en-pauwelkerk-2027-01-02-154079f1",
+        "titre": "Kerstopendeur in de Sint-Pieter en Pauwelkerk",
+        "lieu": "Sint-Pieter en Pauwelkerk",
+        "ville": "Mol",
+        "source": "Commune de Mol (UiT)",
         "raison": "aucune image"
       },
       {
@@ -3539,14 +3391,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "lcp-geel-la-bola-negrae-filmparel-2027-01-03-b723b16a",
-        "titre": "LA BOLA NEGRAE [FILMPAREL]",
-        "lieu": "Studio Geel",
-        "ville": "Geel",
-        "source": "Commune de Geel (UiT)",
-        "raison": "aucune image"
-      },
-      {
         "id": "rdv-milonga-du-dimanche-a-la-mi-lune-2027-01-03",
         "titre": "Milonga du dimanche à La Mi'Lune",
         "lieu": "La Mi'Lune",
@@ -3689,34 +3533,218 @@
         "ville": "Mol",
         "source": "Commune de Mol (UiT)",
         "raison": "aucune image"
+      },
+      {
+        "id": "imio-3f47c80807bf413dbf3fea725b8b9a6b-2027-01-05",
+        "titre": "Égalité connectée",
+        "lieu": "Place du Marché 9",
+        "ville": "Verviers",
+        "source": "Agenda communal de Verviers",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-b318c30ac2ee482ea3a1fb6f3d7ef042-2027-01-05",
+        "titre": "40 ans de Namur Capitale : une histoire en mouvement (au Parlement)",
+        "lieu": "Parlement de Wallonie",
+        "ville": "Namur",
+        "source": "Agenda communal de Namur",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-af815f36277a47ef933e8cf016d1d015-2027-01-05",
+        "titre": "\"Instants photographiques, mémoires du futur\" par Geneviève Bruwier",
+        "lieu": "Boulevard du Château",
+        "ville": "Ath",
+        "source": "Agenda communal d'Ath",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-c14f6d1969fe41cca5c6fb9d84c02ad8-2027-01-05",
+        "titre": "Marches mensuelles des 3x20 de Nassogne",
+        "lieu": "Place communale",
+        "ville": "Nassogne",
+        "source": "Agenda communal de Nassogne",
+        "raison": "aucune image"
+      },
+      {
+        "id": "wp-habay-tourisme-viens-marcher-avec-nous-2027-01-05-e0064059",
+        "titre": "»Viens marcher avec nous! »",
+        "lieu": "Pecherie à Rulles",
+        "ville": "Rulles",
+        "source": "Habay Tourisme",
+        "raison": "trop petite (275×147)"
+      },
+      {
+        "id": "imio-d9db29bd2b954edab15f1261fb1e33f5-2027-01-05",
+        "titre": "Marché de Bertogne",
+        "lieu": "place du Commerce",
+        "ville": "Bastogne",
+        "source": "Agenda communal de Bastogne",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-70ccc062323d440d8deaa01042601945-2027-01-05",
+        "titre": "Marché hebdomadaire de Walhain",
+        "lieu": "Walhain",
+        "ville": "Walhain",
+        "source": "Agenda communal de Walhain",
+        "raison": "aucune image"
+      },
+      {
+        "id": "lcp-bourg-leopold-cultuurcafe-iedereen-heeft-recht-op-cultuu-2027-01-05-6a68a064",
+        "titre": "Cultuurcafé: iedereen heeft recht op cultuur!",
+        "lieu": "CC Leopoldsburg",
+        "ville": "Bourg-Léopold",
+        "source": "Commune de Bourg-Léopold (UiT)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-c2bd8b64619949aab6880e94beae52ca-2027-01-05",
+        "titre": "Cycle d'ateliers Lâcher-prise",
+        "lieu": "Chaussée d'Alsemberg 23",
+        "ville": "Braine-l'Alleud",
+        "source": "Agenda communal de Braine-l'Alleud",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-52987527005a49c6a6470739cca29384-2027-01-05",
+        "titre": "Atelier pluridisciplinaire 2",
+        "lieu": "Rue Auguste Goemans 20A",
+        "ville": "Beauvechain",
+        "source": "Agenda communal de Beauvechain",
+        "raison": "aucune image"
+      },
+      {
+        "id": "lcp-bornem-ontdek-in-2027-de-natuur-in-beweging-op-het-noord-2027-01-05-58a3ac3b",
+        "titre": "Ontdek in 2027 de natuur in beweging… op het noordelijk eiland !",
+        "lieu": "Museumkerk Wintam",
+        "ville": "Bornem",
+        "source": "Commune de Bornem (UiT)",
+        "raison": "trop petite (226×169)"
+      },
+      {
+        "id": "imio-5bedc2d24b6245a998ca6cfb88c285cf-2027-01-05",
+        "titre": "Spectacle de François Pirette - Six/Seven",
+        "lieu": "Tubize",
+        "ville": "Tubize",
+        "source": "Agenda communal de Tubize",
+        "raison": "aucune image"
+      },
+      {
+        "id": "lcp-asse-la-vita-va-cosi-film-2027-01-05-b29d3262",
+        "titre": "La Vita va Cosi - Film",
+        "lieu": "Cultuurzaal Oud Gasthuis",
+        "ville": "Asse",
+        "source": "Commune de Asse (UiT)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "rdv-lindy-hop-du-mardi-a-la-mi-lune-2027-01-05",
+        "titre": "Lindy Hop du mardi à La Mi'Lune",
+        "lieu": "La Mi'Lune",
+        "ville": "Liège",
+        "source": "manuel",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-2a33dceed72b473087ada915e63c4898-2027-01-06",
+        "titre": "Atelier scrapbooking et cartes",
+        "lieu": "Rue du Pont 82",
+        "ville": "Rebecq",
+        "source": "Agenda communal de Rebecq",
+        "raison": "aucune image"
+      },
+      {
+        "id": "lcp-zaventem-met-davidfonds-ssw-naar-de-tentoonstelling-jenn-2027-01-06-da0dde4e",
+        "titre": "Met Davidfonds SSW naar de TENTOONSTELLING JENNY MONTIGNY",
+        "lieu": "Cultuurcentrum De Factorij",
+        "ville": "Zaventem",
+        "source": "Commune de Zaventem (UiT)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-1dfe5d86c5dc484681f0b7e9504e8a53-2027-01-06",
+        "titre": "La Maison Turquoise – Lieu de rencontre enfants-parents — 06/01",
+        "lieu": "Rue de l'Ancien Bourg 19",
+        "ville": "Braine-l'Alleud",
+        "source": "Agenda communal de Braine-l'Alleud",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-09f8c61496f2424fb49cb94fca07f5d8-2027-01-06",
+        "titre": "Queer Screams",
+        "lieu": "Théâtre Jardin Passion",
+        "ville": "Namur",
+        "source": "Agenda communal de Namur",
+        "raison": "aucune image"
+      },
+      {
+        "id": "lcp-laethem-saint-martin-tentoonstelling-jaklien-moerman-ond-2027-01-06-799c2c9a",
+        "titre": "Tentoonstelling Jaklien Moerman: \"Onder de Regenboog\"",
+        "lieu": "Openbare bibliotheek",
+        "ville": "Laethem-Saint-Martin",
+        "source": "Commune de Laethem-Saint-Martin (UiT)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-acd62875e7604af089b1d40e9ee93637-2027-01-06",
+        "titre": "Bar à soupe",
+        "lieu": "rue des Combattants 5",
+        "ville": "Vielsalm",
+        "source": "Agenda communal de Vielsalm",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-d0c7ee825c4b4065a36abe671295ce76-2027-01-06",
+        "titre": "Atelier Tricots et Crochets",
+        "lieu": "Rue des Jardinets 2",
+        "ville": "Comines-Warneton",
+        "source": "Agenda communal de Comines-Warneton",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-2afd082d254c42b9bafb6ec84c421ed8-2027-01-06",
+        "titre": "Heure du conte",
+        "lieu": "Place du Marché 9",
+        "ville": "Verviers",
+        "source": "Agenda communal de Verviers",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-45596777ff8449df8b7af5a03399d575-2027-01-06",
+        "titre": "Ludothèque // Jeu m'amuse",
+        "lieu": "Rue des Mésanges Bleues 55",
+        "ville": "Braine-l'Alleud",
+        "source": "Agenda communal de Braine-l'Alleud",
+        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 6083,
-    "photo": 4652,
-    "debut": 5424,
-    "fin": 2955,
-    "prix": 2702,
-    "reservation": 4626,
-    "adresse": 5944
+    "total": 6021,
+    "photo": 4601,
+    "debut": 5370,
+    "fin": 2946,
+    "prix": 2680,
+    "reservation": 4615,
+    "adresse": 5877
   },
-  "minutes": 15.2,
+  "minutes": 24.6,
   "durees": {
-    "Spa-Francorchamps": 6,
+    "Spa-Francorchamps": 11,
     "Manuel": 0,
-    "Pages web (IA)": 226,
-    "Agendas WordPress": 119,
-    "Agendas communaux (iMio)": 45,
-    "Agendas communaux flamands": 122,
+    "Pages web (IA)": 511,
+    "Agendas WordPress": 141,
+    "Agendas communaux (iMio)": 67,
+    "Agendas communaux flamands": 131,
     "Dépôt": 0,
-    "Propositions de l'app": 2,
+    "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
+    "Ticketmaster": 28,
     "Doublons": 2,
-    "Pages des billetteries": 185,
-    "Lieux": 167,
-    "Photos des événements": 10,
+    "Pages des billetteries": 186,
+    "Lieux": 282,
+    "Photos des événements": 114,
     "Photos des hôtels": 0
   }
 }
