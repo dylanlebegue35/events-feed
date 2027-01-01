@@ -1,5 +1,5 @@
 {
-  "genere": "2027-01-01T13:23:40",
+  "genere": "2027-01-01T22:39:08",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -8,8 +8,6 @@
       "ia_a_trouve": 31,
       "gardes": 31,
       "ecartes": 0,
-      "morceaux": 3,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -42,7 +40,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 49970,
+      "page_caracteres": 46601,
       "ia_a_trouve": 29,
       "gardes": 29,
       "ecartes": 0,
@@ -53,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41381,
+      "page_caracteres": 41380,
       "ia_a_trouve": 122,
       "gardes": 122,
       "ecartes": 0,
@@ -62,10 +60,12 @@
     {
       "source": "Standard de Liège",
       "ok": true,
-      "page_caracteres": 7166,
+      "page_caracteres": 7167,
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -86,9 +86,9 @@
       "source": "Pays de Herve",
       "ok": true,
       "page_caracteres": 13458,
-      "ia_a_trouve": 4,
+      "ia_a_trouve": 1,
       "gardes": 1,
-      "ecartes": 3,
+      "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
       "extrait_reponse_ia": ""
@@ -100,8 +100,6 @@
       "ia_a_trouve": 2,
       "gardes": 2,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -111,8 +109,6 @@
       "ia_a_trouve": 9,
       "gardes": 6,
       "ecartes": 3,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -127,9 +123,9 @@
     {
       "source": "Théâtre de Liège",
       "ok": true,
-      "page_caracteres": 6384,
-      "ia_a_trouve": 2,
-      "gardes": 2,
+      "page_caracteres": 6482,
+      "ia_a_trouve": 3,
+      "gardes": 3,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -160,8 +156,6 @@
       "ia_a_trouve": 6,
       "gardes": 6,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -223,7 +217,7 @@
       "fiches_sur_la_page": 109,
       "annulees_ou_reportees": 1,
       "gardees_en_memoire": 0,
-      "pages_evenement_lues": 0,
+      "pages_evenement_lues": 3,
       "sans_heure_pour_l_instant": 1,
       "extrait_reponse_ia": ""
     },
@@ -276,10 +270,14 @@
       "source": "Kavka (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-30",
-      "ia_a_trouve": 62,
-      "gardes": 35,
-      "ecartes": 27
+      "lu_aujourd_hui": true,
+      "page_caracteres": 21250,
+      "morceaux": 1,
+      "reponses_coupees": 1,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 57,
+      "gardes": 34,
+      "ecartes": 23
     },
     {
       "source": "Kinky Star (Gand)",
@@ -294,11 +292,7 @@
       "source": "Amai Comedy Club (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 8124,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2027-01-01",
       "ia_a_trouve": 7,
       "gardes": 6,
       "ecartes": 1
@@ -307,11 +301,7 @@
       "source": "STUK (Louvain)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 7686,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2027-01-01",
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0
@@ -357,8 +347,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 4,
-      "secondes": 40,
+      "appels_ia_du_jour": 5,
+      "secondes": 50,
       "sans_cle": false
     },
     {
@@ -623,8 +613,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 0,
-      "gardes": 0,
+      "recus": 15,
+      "gardes": 14,
       "mal_formes": 0
     },
     {
@@ -1393,7 +1383,7 @@
     {
       "source": "Agenda communal d'Ath",
       "ok": true,
-      "recus": 58,
+      "recus": 57,
       "gardes": 32,
       "mal_formes": 0
     },
@@ -1428,8 +1418,8 @@
     {
       "source": "Agenda communal de Grez-Doiceau",
       "ok": true,
-      "recus": 13,
-      "gardes": 11,
+      "recus": 12,
+      "gardes": 10,
       "mal_formes": 0
     },
     {
@@ -1849,8 +1839,8 @@
       "source": "Agendas communaux flamands (LCP)",
       "ok": true,
       "communes": 162,
-      "fiches_lues": 110,
-      "publies": 710,
+      "fiches_lues": 155,
+      "publies": 712,
       "communes_avec_sorties": 130,
       "en_panne": 0,
       "pannes": {},
@@ -1871,7 +1861,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 74
+      "fusionnes": 78
     },
     {
       "source": "Fiches Facebook",
@@ -1888,7 +1878,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 113,
+      "pages_lues": 54,
       "pages_lues_par_ia": 25
     },
     {
@@ -1912,12 +1902,9 @@
       ]
     },
     {
-      "source": "Google : restos et bars des communes",
+      "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "The caller does not have permission",
-      "communes_lues": 0,
-      "communes_connues": 556,
-      "lieux": 6344
+      "erreur": "villes gardées du passage précédent : Hasselt, Bruxelles"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
@@ -1938,26 +1925,26 @@
       "lues": 0,
       "lectures_du_mois": 0,
       "plafond": 950,
-      "notes_publiees": 9441,
-      "retires": 671,
+      "notes_publiees": 9439,
+      "retires": 565,
       "exemples_retires": [
+        "Pizza Hut (Verviers) : 3.8",
+        "You Fu (Huy) : écarté, à relire",
+        "Yummy (Huy) : écarté, à relire",
+        "PizzaChef (Huy) : écarté, à relire",
+        "Hang Chow (Arlon) : écarté, à relire",
+        "Lunch Garden (Tournai) : écarté, à relire",
+        "Pizzeria Adriatic (Tournai) : écarté, à relire",
+        "Le Boudoir (Tournai) : écarté, à relire",
+        "Chez Cheng (Tournai) : écarté, à relire",
+        "L'Original Pizza (Tournai) : écarté, à relire",
+        "Tiffany's (Tournai) : écarté, à relire",
         "Lombardia (Anvers) : écarté, à relire",
         "Brasserie 1920 (Anvers) : écarté, à relire",
         "Mandarin (Anvers) : écarté, à relire",
-        "Berlin (Anvers) : écarté, à relire",
-        "Muradim (Anvers) : écarté, à relire",
-        "Ninja (Anvers) : écarté, à relire",
-        "'t Hof van Eden (Anvers) : écarté, à relire",
-        "Sushi Palace (Takeaway) (Anvers) : écarté, à relire",
-        "Kaiseki (Anvers) : écarté, à relire",
-        "Pizza Service (Anvers) : écarté, à relire",
-        "LA plazza (Anvers) : écarté, à relire",
-        "La Torre (Anvers) : écarté, à relire",
-        "De Chinese Muur (Anvers) : écarté, à relire",
-        "Grand Café Flamingo (Anvers) : écarté, à relire",
-        "Mama's Garden (Anvers) : écarté, à relire"
+        "Berlin (Anvers) : écarté, à relire"
       ],
-      "a_lire": 4246
+      "a_lire": 4166
     },
     {
       "source": "Google : budget du mois",
@@ -1965,7 +1952,7 @@
       "mois": "2027-01",
       "listes": 1,
       "lectures": 0,
-      "recherches": 1,
+      "recherches": 2,
       "gratuit": {
         "listes": 980,
         "details": 950,
@@ -1975,20 +1962,20 @@
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 1011,
+      "publies": 938,
       "en_attente_de_note": 2839
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
       "sites_lus": 0,
-      "cartes": 2713,
-      "reservations": 271
+      "cartes": 2711,
+      "reservations": 270
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 52
+      "fusionnes": 49
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
@@ -2021,14 +2008,14 @@
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 4619,
-      "total": 6031,
-      "copiees_dans_posters": 22,
-      "grandes_versions": 93,
+      "avec_photo": 4636,
+      "total": 6046,
+      "copiees_dans_posters": 15,
+      "grandes_versions": 94,
       "photos_du_lieu": 127,
       "copies_effacees": 0,
       "pages_relues": 1,
-      "secondes": 14
+      "secondes": 11
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -2046,14 +2033,14 @@
       "octets": 727336
     }
   ],
-  "avec_image": 4619,
-  "total": 6031,
+  "avec_image": 4636,
+  "total": 6046,
   "photos": {
-    "sans_photo": 1412,
+    "sans_photo": 1410,
     "raisons": {
-      "aucune image": 1274,
+      "aucune image": 1271,
       "trop petite (400×400)": 1,
-      "trop petite (300×300)": 1,
+      "trop petite (300×300)": 2,
       "trop petite (343×330)": 1,
       "adresse cassée (202)": 47,
       "trop petite (275×147)": 7,
@@ -2777,14 +2764,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "imio-3ea822199a6d4be2babb61e64a9ed2c6-2027-01-01",
-        "titre": "\"Der Pelzerturm - die Austellung zur Graphic Novel von Henry Kreklow\"",
-        "lieu": "Schwarzer Weg 6",
-        "ville": "Saint-Vith",
-        "source": "Agenda communal de Saint-Vith",
-        "raison": "aucune image"
-      },
-      {
         "id": "fbx-1468504367969564",
         "titre": "Nieuwjaarsdrink au café Den Absjaar (hapjes gratuits et DJ)",
         "lieu": "Café Den Absjaar",
@@ -2841,14 +2820,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "imio-d975a0fce27a4facbf82a75fcd3a117d-2027-01-01",
-        "titre": "Last Post Mémorial Ploegsteerrt",
-        "lieu": "Rue de Messines 159",
-        "ville": "Comines-Warneton",
-        "source": "Agenda communal de Comines-Warneton",
-        "raison": "aucune image"
-      },
-      {
         "id": "lcp-houthulst-de-vredesfakkel-brandt-bovenop-de-vredesmolen-2027-01-01-2c583ceb",
         "titre": "De vredesfakkel brandt bovenop de Vredesmolen",
         "lieu": "Vredesmolen",
@@ -2870,14 +2841,6 @@
         "lieu": "Studio Geel",
         "ville": "Geel",
         "source": "Commune de Geel (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-10bd562d13584411bfea83e3f0dec50f-2027-01-01",
-        "titre": "Cinégrez : Le gâteau du président",
-        "lieu": "Grez-Doiceau",
-        "ville": "Grez-Doiceau",
-        "source": "Agenda communal de Grez-Doiceau",
         "raison": "aucune image"
       },
       {
@@ -3217,6 +3180,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "lcp-zemst-aperitiefconcert-2027-2027-01-03-b082d89c",
+        "titre": "Aperitiefconcert 2027",
+        "lieu": "Polyvalente zaal Regenboogschool",
+        "ville": "Zemst",
+        "source": "Commune de Zemst (UiT)",
+        "raison": "aucune image"
+      },
+      {
         "id": "lcp-zulte-diner-met-live-optreden-van-jack-crooney-conny-bro-2027-01-03-40129192",
         "titre": "Diner met live optreden van Jack Crooney, Conny Brooks & Eric Thomsen",
         "lieu": "Oud Eikenhof 2.0",
@@ -3502,7 +3473,7 @@
         "lieu": "Parlement de Wallonie",
         "ville": "Namur",
         "source": "Agenda communal de Namur",
-        "raison": "aucune image"
+        "raison": "trop petite (300×300)"
       },
       {
         "id": "imio-af815f36277a47ef933e8cf016d1d015-2027-01-05",
@@ -3518,6 +3489,14 @@
         "lieu": "Place communale",
         "ville": "Nassogne",
         "source": "Agenda communal de Nassogne",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-3ea822199a6d4be2babb61e64a9ed2c6-2027-01-05",
+        "titre": "\"Der Pelzerturm - die Austellung zur Graphic Novel von Henry Kreklow\"",
+        "lieu": "Schwarzer Weg 6",
+        "ville": "Saint-Vith",
+        "source": "Agenda communal de Saint-Vith",
         "raison": "aucune image"
       },
       {
@@ -3703,34 +3682,42 @@
         "ville": "Bastogne",
         "source": "Agenda communal de Bastogne",
         "raison": "aucune image"
+      },
+      {
+        "id": "lcp-genk-try-out-musical-mijn-genk-herneming-wegens-groot-su-2027-01-06-81e18f81",
+        "titre": "Try-out MUSICAL MIJN GENK! Herneming wegens groot succes",
+        "lieu": "C-mine Theater",
+        "ville": "Genk",
+        "source": "Commune de Genk (UiT)",
+        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 6031,
-    "photo": 4619,
-    "debut": 5371,
-    "fin": 2934,
-    "prix": 2691,
-    "reservation": 4625,
-    "adresse": 5891
+    "total": 6046,
+    "photo": 4636,
+    "debut": 5382,
+    "fin": 2950,
+    "prix": 2709,
+    "reservation": 4641,
+    "adresse": 5906
   },
-  "minutes": 16.2,
+  "minutes": 13.2,
   "durees": {
     "Spa-Francorchamps": 8,
     "Manuel": 0,
-    "Pages web (IA)": 275,
-    "Agendas WordPress": 127,
-    "Agendas communaux (iMio)": 52,
+    "Pages web (IA)": 215,
+    "Agendas WordPress": 112,
+    "Agendas communaux (iMio)": 55,
     "Agendas communaux flamands": 129,
     "Dépôt": 0,
-    "Propositions de l'app": 3,
+    "Propositions de l'app": 2,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 30,
-    "Doublons": 1,
-    "Pages des billetteries": 242,
-    "Lieux": 88,
-    "Photos des événements": 14,
+    "Ticketmaster": 25,
+    "Doublons": 2,
+    "Pages des billetteries": 110,
+    "Lieux": 117,
+    "Photos des événements": 11,
     "Photos des hôtels": 0
   }
 }
