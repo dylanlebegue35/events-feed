@@ -1,14 +1,12 @@
 {
-  "genere": "2027-01-02T15:59:59",
+  "genere": "2027-01-02T17:31:30",
   "sources": [
     {
       "source": "Reflektor (Liège)",
-      "ok": true,
-      "page_caracteres": 13342,
-      "ia_a_trouve": 31,
-      "gardes": 31,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://www.reflektor.be",
+      "gardes": 11,
+      "ecartes": 0
     },
     {
       "source": "Les Ardentes (Liège)",
@@ -51,7 +49,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41378,
+      "page_caracteres": 41376,
       "ia_a_trouve": 122,
       "gardes": 122,
       "ecartes": 0,
@@ -118,12 +116,10 @@
     },
     {
       "source": "Théâtre de Liège",
-      "ok": true,
-      "page_caracteres": 6482,
-      "ia_a_trouve": 3,
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : page presque vide (74 caractères)",
       "gardes": 3,
-      "ecartes": 0,
-      "extrait_reponse_ia": ""
+      "ecartes": 0
     },
     {
       "source": "Opéra Royal de Wallonie",
@@ -187,18 +183,10 @@
     },
     {
       "source": "Botanique (Bruxelles)",
-      "ok": true,
-      "page_caracteres": 0,
-      "ia_a_trouve": 0,
-      "gardes": 57,
-      "ecartes": 1,
-      "lecture": "page, sans IA",
-      "fiches_sur_la_page": 58,
-      "annulees_ou_reportees": 1,
-      "gardees_en_memoire": 2,
-      "pages_evenement_lues": 0,
-      "sans_heure_pour_l_instant": 3,
-      "extrait_reponse_ia": ""
+      "ok": false,
+      "erreur": "lecture indisponible, dernière lecture réutilisée : curl 28 pour https://botanique.be/fr/calendar",
+      "gardes": 33,
+      "ecartes": 1
     },
     {
       "source": "Trix (Anvers)",
@@ -273,11 +261,7 @@
       "source": "Kinky Star (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 5111,
-      "morceaux": 1,
-      "reponses_coupees": 0,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2027-01-02",
       "ia_a_trouve": 11,
       "gardes": 11,
       "ecartes": 0
@@ -286,7 +270,11 @@
       "source": "Amai Comedy Club (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2027-01-01",
+      "lu_aujourd_hui": true,
+      "page_caracteres": 8124,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
       "ia_a_trouve": 7,
       "gardes": 6,
       "ecartes": 1
@@ -322,7 +310,7 @@
       "source": "Chez Guillaume (Namur)",
       "ok": false,
       "agenda_ia": true,
-      "erreur": "page presque vide (133 caractères)",
+      "erreur": "curl 28 pour https://chezguillaume.be/events/",
       "reprise_de_la_lecture_du": "2026-12-30",
       "ia_a_trouve": 12,
       "gardes": 12,
@@ -343,8 +331,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 4,
-      "secondes": 32,
+      "appels_ia_du_jour": 5,
+      "secondes": 34,
       "sans_cle": false
     },
     {
@@ -377,10 +365,9 @@
     },
     {
       "source": "ISELP (Ixelles)",
-      "ok": true,
-      "recus": 20,
-      "gardes": 13,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://iselp.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02",
+      "gardes_du_passage_precedent": 5
     },
     {
       "source": "Le Hangar (Liège)",
@@ -391,16 +378,15 @@
     },
     {
       "source": "Le Comedy Ket (Bruxelles)",
-      "ok": true,
-      "recus": 50,
-      "gardes": 23,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 20
     },
     {
       "source": "Le King's Comedy Club (Bruxelles)",
       "ok": true,
       "recus": 50,
-      "gardes": 30,
+      "gardes": 29,
       "mal_formes": 0
     },
     {
@@ -412,17 +398,15 @@
     },
     {
       "source": "4AD (Dixmude)",
-      "ok": true,
-      "recus": 15,
-      "gardes": 15,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 92 pour https://www.4ad.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02",
+      "gardes_du_passage_precedent": 9
     },
     {
       "source": "'t Uilekot (Herzele)",
-      "ok": true,
-      "recus": 5,
-      "gardes": 5,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://www.uilekot.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02",
+      "gardes_du_passage_precedent": 4
     },
     {
       "source": "Centre culturel de Nivelles",
@@ -453,10 +437,9 @@
     },
     {
       "source": "Plaza Arthouse Cinema (Mons)",
-      "ok": true,
-      "recus": 50,
-      "gardes": 32,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 28
     },
     {
       "source": "Les Chiroux (Liège)",
@@ -488,10 +471,9 @@
     },
     {
       "source": "Bar Fino (La Panne)",
-      "ok": true,
-      "recus": 2,
-      "gardes": 2,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 92 pour https://barfino.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02",
+      "gardes_du_passage_precedent": 2
     },
     {
       "source": "Levels Comedy Club (Gand)",
@@ -509,10 +491,9 @@
     },
     {
       "source": "Radar Event Hall (Lokeren)",
-      "ok": true,
-      "recus": 2,
-      "gardes": 2,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 92 pour https://radareventhall.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02",
+      "gardes_du_passage_precedent": 1
     },
     {
       "source": "Centre culturel d'Ans",
@@ -649,10 +630,9 @@
     },
     {
       "source": "Filmhuis Klappei (Anvers)",
-      "ok": true,
-      "recus": 40,
-      "gardes": 30,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 1 column 1 (char 0)",
+      "gardes_du_passage_precedent": 26
     },
     {
       "source": "Ville de Seraing",
@@ -670,10 +650,9 @@
     },
     {
       "source": "Commune de Zandhoven",
-      "ok": true,
-      "recus": 50,
-      "gardes": 32,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 92 pour https://zandhoven.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02",
+      "gardes_du_passage_precedent": 30
     },
     {
       "source": "Commune de Brunehaut",
@@ -719,10 +698,9 @@
     },
     {
       "source": "Agenda communal de Grâce-Hollogne",
-      "ok": true,
-      "recus": 1,
-      "gardes": 1,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://www.grace-hollogne.be/@search?portal_type=Event&fullobjects=1&b_size=80&sort_on=start&end.query=2027-01-02&end.range=min",
+      "gardes_du_passage_precedent": 0
     },
     {
       "source": "Agenda communal de Sprimont",
@@ -733,10 +711,9 @@
     },
     {
       "source": "Agenda communal de Wanze",
-      "ok": true,
-      "recus": 27,
-      "gardes": 19,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://www.wanze.be/@search?portal_type=Event&fullobjects=1&b_size=80&sort_on=start&end.query=2027-01-02&end.range=min",
+      "gardes_du_passage_precedent": 11
     },
     {
       "source": "Agenda communal d'Aywaille",
@@ -796,10 +773,9 @@
     },
     {
       "source": "Agenda communal de Binche",
-      "ok": true,
-      "recus": 4,
-      "gardes": 4,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 2 column 7 (char 7)",
+      "gardes_du_passage_precedent": 2
     },
     {
       "source": "Agenda communal de Ciney",
@@ -894,10 +870,9 @@
     },
     {
       "source": "Agenda communal d'Assesse",
-      "ok": true,
-      "recus": 2,
-      "gardes": 0,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://www.assesse.be/@search?portal_type=Event&fullobjects=1&b_size=80&sort_on=start&end.query=2027-01-02&end.range=min",
+      "gardes_du_passage_precedent": 0
     },
     {
       "source": "Agenda communal de Viroinval",
@@ -908,10 +883,9 @@
     },
     {
       "source": "Agenda communal d'Anderlues",
-      "ok": true,
-      "recus": 9,
-      "gardes": 8,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://www.anderlues.be/@search?portal_type=Event&fullobjects=1&b_size=80&sort_on=start&end.query=2027-01-02&end.range=min",
+      "gardes_du_passage_precedent": 6
     },
     {
       "source": "Agenda communal de Frasnes-lez-Anvaing",
@@ -922,10 +896,9 @@
     },
     {
       "source": "Agenda communal de Rendeux",
-      "ok": true,
-      "recus": 23,
-      "gardes": 9,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://www.rendeux.be/@search?portal_type=Event&fullobjects=1&b_size=80&sort_on=start&end.query=2027-01-02&end.range=min",
+      "gardes_du_passage_precedent": 1
     },
     {
       "source": "Agenda communal d'Écaussinnes",
@@ -992,10 +965,9 @@
     },
     {
       "source": "Agenda communal de Chièvres",
-      "ok": true,
-      "recus": 1,
-      "gardes": 0,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "Expecting value: line 2 column 7 (char 7)",
+      "gardes_du_passage_precedent": 0
     },
     {
       "source": "Agenda communal de Pecq",
@@ -1020,10 +992,9 @@
     },
     {
       "source": "Agenda communal de Fléron",
-      "ok": true,
-      "recus": 7,
-      "gardes": 7,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://www.fleron.be/@search?portal_type=Event&fullobjects=1&b_size=80&sort_on=start&end.query=2027-01-02&end.range=min",
+      "gardes_du_passage_precedent": 2
     },
     {
       "source": "Agenda communal de Liège",
@@ -1035,7 +1006,7 @@
     {
       "source": "Agenda communal de Verviers",
       "ok": true,
-      "recus": 80,
+      "recus": 60,
       "gardes": 38,
       "mal_formes": 0
     },
@@ -1834,8 +1805,8 @@
       "source": "Agendas communaux flamands (LCP)",
       "ok": true,
       "communes": 162,
-      "fiches_lues": 132,
-      "publies": 737,
+      "fiches_lues": 135,
+      "publies": 738,
       "communes_avec_sorties": 129,
       "en_panne": 0,
       "pannes": {},
@@ -1856,7 +1827,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 77
+      "fusionnes": 76
     },
     {
       "source": "Fiches Facebook",
@@ -1873,7 +1844,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 67,
+      "pages_lues": 58,
       "pages_lues_par_ia": 25
     },
     {
@@ -1884,7 +1855,7 @@
     {
       "source": "Images choisies à la main",
       "ok": true,
-      "appliquees": 191
+      "appliquees": 168
     },
     {
       "source": "Google : photos servies dans l'app ?",
@@ -1897,16 +1868,21 @@
       ]
     },
     {
+      "source": "Restaurants OpenStreetMap",
+      "ok": false,
+      "erreur": "villes gardées du passage précédent : Liège, Gand, Mons, Louvain-la-Neuve, Verviers, Huy, Arlon, Tournai"
+    },
+    {
       "source": "Google : photos des lieux (gratuit)",
       "ok": false,
       "erreur": "HTTP 403",
-      "a_relire": 727,
+      "a_relire": 681,
       "jamais_cherches": 43,
       "a_rechercher": 0,
       "cherches": 0,
       "trouvees": 0,
       "appels_gratuits": 6,
-      "restent": 770
+      "restent": 724
     },
     {
       "source": "Google : notes des restos et bars",
@@ -1915,16 +1891,9 @@
       "lues": 0,
       "lectures_du_mois": 0,
       "plafond": 950,
-      "notes_publiees": 8458,
-      "retires": 671,
+      "notes_publiees": 8457,
+      "retires": 638,
       "exemples_retires": [
-        "Hang Chow (Arlon) : écarté, à relire",
-        "Lunch Garden (Tournai) : écarté, à relire",
-        "Pizzeria Adriatic (Tournai) : écarté, à relire",
-        "Le Boudoir (Tournai) : écarté, à relire",
-        "Chez Cheng (Tournai) : écarté, à relire",
-        "L'Original Pizza (Tournai) : écarté, à relire",
-        "Tiffany's (Tournai) : écarté, à relire",
         "Lombardia (Anvers) : écarté, à relire",
         "Brasserie 1920 (Anvers) : écarté, à relire",
         "Mandarin (Anvers) : écarté, à relire",
@@ -1932,9 +1901,16 @@
         "Muradim (Anvers) : écarté, à relire",
         "Ninja (Anvers) : écarté, à relire",
         "'t Hof van Eden (Anvers) : écarté, à relire",
-        "Sushi Palace (Takeaway) (Anvers) : écarté, à relire"
+        "Sushi Palace (Takeaway) (Anvers) : écarté, à relire",
+        "Kaiseki (Anvers) : écarté, à relire",
+        "Pizza Service (Anvers) : écarté, à relire",
+        "LA plazza (Anvers) : écarté, à relire",
+        "La Torre (Anvers) : écarté, à relire",
+        "De Chinese Muur (Anvers) : écarté, à relire",
+        "Grand Café Flamingo (Anvers) : écarté, à relire",
+        "Mama's Garden (Anvers) : écarté, à relire"
       ],
-      "a_lire": 3689
+      "a_lire": 3669
     },
     {
       "source": "Google : budget du mois",
@@ -1942,7 +1918,7 @@
       "mois": "2027-01",
       "listes": 2,
       "lectures": 0,
-      "recherches": 6,
+      "recherches": 7,
       "gratuit": {
         "listes": 980,
         "details": 950,
@@ -1952,20 +1928,20 @@
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 1011,
+      "publies": 945,
       "en_attente_de_note": 2881
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 0,
-      "cartes": 2415,
-      "reservations": 246
+      "sites_lus": 1,
+      "cartes": 2411,
+      "reservations": 245
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 50
+      "fusionnes": 44
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
@@ -1998,14 +1974,14 @@
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 4727,
-      "total": 6007,
-      "copiees_dans_posters": 8,
-      "grandes_versions": 87,
-      "photos_du_lieu": 170,
+      "avec_photo": 4657,
+      "total": 5970,
+      "copiees_dans_posters": 1,
+      "grandes_versions": 85,
+      "photos_du_lieu": 169,
       "copies_effacees": 0,
-      "pages_relues": 0,
-      "secondes": 14
+      "pages_relues": 2,
+      "secondes": 12
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -2016,26 +1992,26 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1733,
+      "proposables": 1744,
       "proposables_avec_photo": 0,
       "photos_mises": 0,
       "fichier_reecrit": false,
       "octets": 727336
     }
   ],
-  "avec_image": 4727,
-  "total": 6007,
+  "avec_image": 4657,
+  "total": 5970,
   "photos": {
-    "sans_photo": 1280,
+    "sans_photo": 1313,
     "raisons": {
-      "aucune image": 1161,
+      "aucune image": 1194,
       "trop petite (343×330)": 1,
       "trop petite (275×183)": 1,
       "trop petite (300×300)": 1,
       "trop petite (275×147)": 6,
       "trop petite (226×169)": 1,
       "trop petite (100×100)": 6,
-      "jamais vérifiable": 47,
+      "adresse cassée (202)": 46,
       "trop petite (188×268)": 2,
       "trop petite (350×350)": 1,
       "trop petite (365×181)": 1,
@@ -2062,13 +2038,13 @@
       "trop petite (318×269)": 2,
       "trop petite (358×475)": 1,
       "trop petite (439×388)": 1,
-      "trop petite (451×451)": 1,
+      "trop petite (30×30)": 2,
+      "jamais vérifiable": 1,
       "trop petite (225×150)": 1,
       "trop petite (432×240)": 1,
       "trop petite (360×480)": 1,
       "trop petite (474×379)": 1,
       "trop petite (375×375)": 1,
-      "trop petite (156×122)": 1,
       "trop petite (225×225)": 1,
       "trop petite (421×421)": 1,
       "trop petite (455×230)": 1,
@@ -2549,14 +2525,6 @@
         "raison": "aucune image"
       },
       {
-        "id": "imio-bc21db8984ae4a4cb0ca719cf0054f02-2027-01-02",
-        "titre": "Mini marché - Samedi matin - Ferrières",
-        "lieu": "Place de Chablis 14A",
-        "ville": "Ferrières",
-        "source": "Agenda communal de Ferrières",
-        "raison": "aucune image"
-      },
-      {
         "id": "imio-1ac65612e87848a993aec46afb21cce6-2027-01-02",
         "titre": "Tournoi Futsal Musson United",
         "lieu": "rue de France 31",
@@ -2586,14 +2554,6 @@
         "lieu": "Terhills Resort",
         "ville": "Dilsen-Stockem",
         "source": "Commune de Dilsen-Stockem (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-d5b265fc8d2f41f99a0f2f65a4af808f-2027-01-02",
-        "titre": "\"Der Pelzerturm - die Austellung zur Graphic Novel von Henry Kreklow\"",
-        "lieu": "Schwarzer Weg 6",
-        "ville": "Saint-Vith",
-        "source": "Agenda communal de Saint-Vith",
         "raison": "aucune image"
       },
       {
@@ -2765,6 +2725,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-2243111996302542",
+        "titre": "Championnat provincial de cyclo-cross Gedinne",
+        "lieu": "Rue de la Morie 10, 5575 Gedinne",
+        "ville": "Gedinne",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "imio-4625f5d4913040e5ac40f34047698986-2027-01-03",
         "titre": "Lys Nature Visite Guidée Réserve Naturelle Ornithologique Ploegsteert",
         "lieu": "Rue du Gheer",
@@ -2802,6 +2770,14 @@
         "lieu": "Blauwvoet Oevel",
         "ville": "Westerlo",
         "source": "Commune de Westerlo (UiT)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-2237458963471934",
+        "titre": "A vos baskets - Cap sur Bertrix !",
+        "lieu": "Rue du Culot 44, 6880 Bertrix, Belgium",
+        "ville": "Bertrix",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -2957,6 +2933,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-2445345836278091",
+        "titre": "Closing Party by Tintin & Romu",
+        "lieu": "Place aux foires, Durbuy, Belgique",
+        "ville": "Durbuy",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "rdv-milonga-du-dimanche-a-la-mi-lune-2027-01-03",
         "titre": "Milonga du dimanche à La Mi'Lune",
         "lieu": "La Mi'Lune",
@@ -2978,6 +2962,14 @@
         "lieu": "Place Pascal Taskin 1",
         "ville": "Theux",
         "source": "Agenda communal de Theux",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-40454662944180349",
+        "titre": "Exposition TOTEMS TIKIS",
+        "lieu": "Rue du Tilleul 94, 5350 Ohey, Belgium",
+        "ville": "Ohey",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -3066,6 +3058,14 @@
         "lieu": "9230 Wetteren, Eeminckstraat",
         "ville": "Wetteren",
         "source": "Commune de Wetteren (UiT)",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1945236113490678",
+        "titre": "Le Fabuleux Blind Test à La Manda • Première de 2027",
+        "lieu": "Place aux foires 18, 6900 Marche-en-Famenne, Belgium",
+        "ville": "Marche-en-Famenne",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -3266,6 +3266,14 @@
         "lieu": "rue des Combattants 5",
         "ville": "Vielsalm",
         "source": "Agenda communal de Vielsalm",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-3ea822199a6d4be2babb61e64a9ed2c6-2027-01-06",
+        "titre": "\"Der Pelzerturm - die Austellung zur Graphic Novel von Henry Kreklow\"",
+        "lieu": "Schwarzer Weg 6",
+        "ville": "Saint-Vith",
+        "source": "Agenda communal de Saint-Vith",
         "raison": "aucune image"
       },
       {
@@ -3530,7 +3538,7 @@
         "lieu": "Maison culturelle de Quaregnon",
         "ville": "Quaregnon",
         "source": "manuel",
-        "raison": "jamais vérifiable"
+        "raison": "adresse cassée (202)"
       },
       {
         "id": "fbx-1779269876663219",
@@ -3643,66 +3651,34 @@
         "ville": "Ellezelles",
         "source": "Agenda communal d'Ellezelles",
         "raison": "aucune image"
-      },
-      {
-        "id": "imio-43a61ba91c764d729252b1853304a5a2-2027-01-08",
-        "titre": "Repair Café",
-        "lieu": "Avenue du Castillon 71",
-        "ville": "Chastre",
-        "source": "Agenda communal de Chastre",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-b4423eb9960145f2b206ac417891a7d3-2027-01-08",
-        "titre": "Nocturne d'escalade : le hall sportif plongé dans l'obscurité !",
-        "lieu": "Rue Parfait 14",
-        "ville": "Celles",
-        "source": "Agenda communal de Celles",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-13ea0679236e42daab62bd64dd1c9c98-2027-01-08",
-        "titre": "La nuit des biblis",
-        "lieu": "Place du Marché 9",
-        "ville": "Verviers",
-        "source": "Agenda communal de Verviers",
-        "raison": "aucune image"
-      },
-      {
-        "id": "fbx-1075603562234687",
-        "titre": "Vernissage PAYS BLANCS de Pierre Debatty",
-        "lieu": "41 rue du président, Namur, Belgium",
-        "ville": "Namur",
-        "source": "Facebook (extension)",
-        "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 6007,
-    "photo": 4727,
-    "debut": 5340,
-    "fin": 2920,
-    "prix": 2651,
-    "reservation": 4620,
-    "adresse": 5872
+    "total": 5970,
+    "photo": 4657,
+    "debut": 5319,
+    "fin": 2904,
+    "prix": 2618,
+    "reservation": 4550,
+    "adresse": 5833
   },
-  "minutes": 14.3,
+  "minutes": 14.6,
   "durees": {
-    "Spa-Francorchamps": 11,
+    "Spa-Francorchamps": 10,
     "Manuel": 0,
-    "Pages web (IA)": 177,
-    "Agendas WordPress": 150,
-    "Agendas communaux (iMio)": 57,
+    "Pages web (IA)": 162,
+    "Agendas WordPress": 135,
+    "Agendas communaux (iMio)": 80,
     "Agendas communaux flamands": 122,
     "Dépôt": 0,
     "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 26,
-    "Doublons": 2,
-    "Pages des billetteries": 180,
-    "Lieux": 113,
-    "Photos des événements": 14,
+    "Ticketmaster": 24,
+    "Doublons": 1,
+    "Pages des billetteries": 129,
+    "Lieux": 192,
+    "Photos des événements": 12,
     "Photos des hôtels": 0
   }
 }
