@@ -1,5 +1,5 @@
 {
-  "genere": "2027-01-02T14:41:55",
+  "genere": "2027-01-02T15:59:59",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -40,7 +40,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 51649,
+      "page_caracteres": 49883,
       "ia_a_trouve": 29,
       "gardes": 29,
       "ecartes": 0,
@@ -51,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41373,
+      "page_caracteres": 41378,
       "ia_a_trouve": 122,
       "gardes": 122,
       "ecartes": 0,
@@ -132,8 +132,6 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -257,11 +255,7 @@
       "source": "The Music Village (Bruxelles)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 22502,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2027-01-02",
       "ia_a_trouve": 39,
       "gardes": 39,
       "ecartes": 0
@@ -279,9 +273,13 @@
       "source": "Kinky Star (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2027-01-01",
-      "ia_a_trouve": 10,
-      "gardes": 10,
+      "lu_aujourd_hui": true,
+      "page_caracteres": 5111,
+      "morceaux": 1,
+      "reponses_coupees": 0,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 11,
+      "gardes": 11,
       "ecartes": 0
     },
     {
@@ -332,8 +330,9 @@
     },
     {
       "source": "VK Vaartkapoen (Molenbeek)",
-      "ok": true,
+      "ok": false,
       "agenda_ia": true,
+      "erreur": "curl 28 pour https://www.vaartkapoen.be/en/VKconcerts",
       "reprise_de_la_lecture_du": "2026-12-31",
       "ia_a_trouve": 20,
       "gardes": 15,
@@ -344,8 +343,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 3,
-      "secondes": 52,
+      "appels_ia_du_jour": 4,
+      "secondes": 32,
       "sans_cle": false
     },
     {
@@ -427,10 +426,9 @@
     },
     {
       "source": "Centre culturel de Nivelles",
-      "ok": true,
-      "recus": 50,
-      "gardes": 40,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://ccnivelles.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02",
+      "gardes_du_passage_precedent": 20
     },
     {
       "source": "Centre culturel de Rochefort",
@@ -610,8 +608,8 @@
     {
       "source": "Centre culturel de Floreffe",
       "ok": true,
-      "recus": 15,
-      "gardes": 14,
+      "recus": 0,
+      "gardes": 0,
       "mal_formes": 0
     },
     {
@@ -1379,9 +1377,10 @@
     },
     {
       "source": "Agenda communal d'Ath",
-      "ok": false,
-      "erreur": "'items'",
-      "gardes_du_passage_precedent": 19
+      "ok": true,
+      "recus": 57,
+      "gardes": 32,
+      "mal_formes": 0
     },
     {
       "source": "Agenda communal de Couvin",
@@ -1835,9 +1834,9 @@
       "source": "Agendas communaux flamands (LCP)",
       "ok": true,
       "communes": 162,
-      "fiches_lues": 168,
-      "publies": 733,
-      "communes_avec_sorties": 128,
+      "fiches_lues": 132,
+      "publies": 737,
+      "communes_avec_sorties": 129,
       "en_panne": 0,
       "pannes": {},
       "secondes": 122
@@ -1857,7 +1856,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 80
+      "fusionnes": 77
     },
     {
       "source": "Fiches Facebook",
@@ -1874,7 +1873,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 59,
+      "pages_lues": 67,
       "pages_lues_par_ia": 25
     },
     {
@@ -1919,9 +1918,6 @@
       "notes_publiees": 8458,
       "retires": 671,
       "exemples_retires": [
-        "You Fu (Huy) : écarté, à relire",
-        "Yummy (Huy) : écarté, à relire",
-        "PizzaChef (Huy) : écarté, à relire",
         "Hang Chow (Arlon) : écarté, à relire",
         "Lunch Garden (Tournai) : écarté, à relire",
         "Pizzeria Adriatic (Tournai) : écarté, à relire",
@@ -1933,9 +1929,12 @@
         "Brasserie 1920 (Anvers) : écarté, à relire",
         "Mandarin (Anvers) : écarté, à relire",
         "Berlin (Anvers) : écarté, à relire",
-        "Muradim (Anvers) : écarté, à relire"
+        "Muradim (Anvers) : écarté, à relire",
+        "Ninja (Anvers) : écarté, à relire",
+        "'t Hof van Eden (Anvers) : écarté, à relire",
+        "Sushi Palace (Takeaway) (Anvers) : écarté, à relire"
       ],
-      "a_lire": 3690
+      "a_lire": 3689
     },
     {
       "source": "Google : budget du mois",
@@ -1943,7 +1942,7 @@
       "mois": "2027-01",
       "listes": 2,
       "lectures": 0,
-      "recherches": 5,
+      "recherches": 6,
       "gratuit": {
         "listes": 980,
         "details": 950,
@@ -1992,21 +1991,21 @@
     {
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
-      "references": 9633,
-      "fichiers_ecrits": 2,
+      "references": 9011,
+      "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 4753,
-      "total": 5983,
-      "copiees_dans_posters": 7,
-      "grandes_versions": 86,
-      "photos_du_lieu": 168,
+      "avec_photo": 4727,
+      "total": 6007,
+      "copiees_dans_posters": 8,
+      "grandes_versions": 87,
+      "photos_du_lieu": 170,
       "copies_effacees": 0,
-      "pages_relues": 2,
-      "secondes": 15
+      "pages_relues": 0,
+      "secondes": 14
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -2017,28 +2016,29 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1729,
+      "proposables": 1733,
       "proposables_avec_photo": 0,
       "photos_mises": 0,
       "fichier_reecrit": false,
       "octets": 727336
     }
   ],
-  "avec_image": 4753,
-  "total": 5983,
+  "avec_image": 4727,
+  "total": 6007,
   "photos": {
-    "sans_photo": 1230,
+    "sans_photo": 1280,
     "raisons": {
-      "aucune image": 1109,
+      "aucune image": 1161,
       "trop petite (343×330)": 1,
       "trop petite (275×183)": 1,
       "trop petite (300×300)": 1,
       "trop petite (275×147)": 6,
       "trop petite (226×169)": 1,
       "trop petite (100×100)": 6,
-      "jamais vérifiable": 49,
+      "jamais vérifiable": 47,
       "trop petite (188×268)": 2,
       "trop petite (350×350)": 1,
+      "trop petite (365×181)": 1,
       "trop petite (326×296)": 1,
       "image trop lourde": 1,
       "adresse Facebook qui expire": 6,
@@ -2047,7 +2047,6 @@
       "trop petite (427×427)": 2,
       "trop petite (477×357)": 1,
       "trop petite (200×200)": 1,
-      "trop petite (447×447)": 1,
       "trop petite (227×227)": 1,
       "trop petite (313×176)": 1,
       "trop petite (355×313)": 1,
@@ -2061,7 +2060,6 @@
       "trop petite (473×355)": 1,
       "trop petite (25×19)": 5,
       "trop petite (318×269)": 2,
-      "trop petite (234×229)": 1,
       "trop petite (358×475)": 1,
       "trop petite (439×388)": 1,
       "trop petite (451×451)": 1,
@@ -2069,6 +2067,7 @@
       "trop petite (432×240)": 1,
       "trop petite (360×480)": 1,
       "trop petite (474×379)": 1,
+      "trop petite (375×375)": 1,
       "trop petite (156×122)": 1,
       "trop petite (225×225)": 1,
       "trop petite (421×421)": 1,
@@ -2542,27 +2541,11 @@
         "raison": "aucune image"
       },
       {
-        "id": "imio-263095f262db403aabcc50c2589030f8-2027-01-02",
-        "titre": "Marché de Bastogne",
-        "lieu": "Rue des Récollets",
-        "ville": "Bastogne",
-        "source": "Agenda communal de Bastogne",
-        "raison": "aucune image"
-      },
-      {
         "id": "lcp-peer-nieuwjaarstocht-2027-01-02-86b66955",
         "titre": "Nieuwjaarstocht",
         "lieu": "De Wuft",
         "ville": "Peer",
         "source": "Commune de Peer (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-937c1a7eac5e4109b5fdc44822cd610e-2027-01-02",
-        "titre": "Marché du samedi matin, autour de l'Hôtel de Ville",
-        "lieu": "place du Marché",
-        "ville": "Verviers",
-        "source": "Agenda communal de Verviers",
         "raison": "aucune image"
       },
       {
@@ -3046,6 +3029,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-1430581556815253",
+        "titre": "11ème Bal des Fonctionnaires",
+        "lieu": "Rue du Collège 25, 5000 Namur, Belgique",
+        "ville": "Namur",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "imio-5a26b2325990409d83b9f3af1e05ef1d-2027-01-04",
         "titre": "Atelier céramique 1",
         "lieu": "Rue Auguste Goemans 20A",
@@ -3118,6 +3109,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-1538082624881167",
+        "titre": "INITIATION KINTSUGI ORIGINEL À NAMUR",
+        "lieu": "Rue Gravière, 6 Namur",
+        "ville": "Namur",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "imio-b318c30ac2ee482ea3a1fb6f3d7ef042-2027-01-05",
         "titre": "40 ans de Namur Capitale : une histoire en mouvement (au Parlement)",
         "lieu": "Parlement de Wallonie",
@@ -3126,19 +3125,19 @@
         "raison": "trop petite (300×300)"
       },
       {
-        "id": "imio-c14f6d1969fe41cca5c6fb9d84c02ad8-2027-01-05",
-        "titre": "Marches mensuelles des 3x20 de Nassogne",
-        "lieu": "Place communale",
-        "ville": "Nassogne",
-        "source": "Agenda communal de Nassogne",
-        "raison": "aucune image"
-      },
-      {
         "id": "imio-af815f36277a47ef933e8cf016d1d015-2027-01-05",
         "titre": "\"Instants photographiques, mémoires du futur\" par Geneviève Bruwier",
         "lieu": "Boulevard du Château",
         "ville": "Ath",
         "source": "Agenda communal d'Ath",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-c14f6d1969fe41cca5c6fb9d84c02ad8-2027-01-05",
+        "titre": "Marches mensuelles des 3x20 de Nassogne",
+        "lieu": "Place communale",
+        "ville": "Nassogne",
+        "source": "Agenda communal de Nassogne",
         "raison": "aucune image"
       },
       {
@@ -3542,11 +3541,27 @@
         "raison": "aucune image"
       },
       {
+        "id": "fbx-984269411216106",
+        "titre": "Gabin · Première",
+        "lieu": "49, rue des Carmes, 5000 Namur, Belgique",
+        "ville": "Namur",
+        "source": "Facebook (extension)",
+        "raison": "aucune image"
+      },
+      {
         "id": "imio-fdbc5223a7434d4a9beb39d59807ce8c-2027-01-07",
         "titre": "Thomas Angelvy",
         "lieu": "rue Gustave Delperdange 6",
         "ville": "Bastogne",
         "source": "Agenda communal de Bastogne",
+        "raison": "aucune image"
+      },
+      {
+        "id": "fbx-1797878927980554",
+        "titre": "Salsa Rueda",
+        "lieu": "Château d'Amée, Jambes",
+        "ville": "Namur",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       },
       {
@@ -3654,56 +3669,40 @@
         "raison": "aucune image"
       },
       {
-        "id": "imio-df241e3aa7d6446eadc9f9217c1da915-2027-01-08",
-        "titre": "Nocturne du Blanc Bleu Belge au CEVA",
-        "lieu": "Chemin des Primevères 20",
-        "ville": "Ath",
-        "source": "Agenda communal d'Ath",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-f8b1aeaf4e2f4c5fa6998c1025baaba7-2027-01-08",
-        "titre": "Le club de lecture",
-        "lieu": "Rue du Bailli",
-        "ville": "Tubize",
-        "source": "Agenda communal de Tubize",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-7fdde6030c2e4f29ac2c3ec42863f28a-2027-01-08",
-        "titre": "Soirée \"Apéro papote du roi\"",
-        "lieu": "Chemin du via 20",
-        "ville": "Braives",
-        "source": "Agenda communal de Braives",
+        "id": "fbx-1075603562234687",
+        "titre": "Vernissage PAYS BLANCS de Pierre Debatty",
+        "lieu": "41 rue du président, Namur, Belgium",
+        "ville": "Namur",
+        "source": "Facebook (extension)",
         "raison": "aucune image"
       }
     ]
   },
   "fiches": {
-    "total": 5983,
-    "photo": 4753,
-    "debut": 5320,
-    "fin": 2919,
-    "prix": 2661,
-    "reservation": 4638,
-    "adresse": 5848
+    "total": 6007,
+    "photo": 4727,
+    "debut": 5340,
+    "fin": 2920,
+    "prix": 2651,
+    "reservation": 4620,
+    "adresse": 5872
   },
-  "minutes": 12.9,
+  "minutes": 14.3,
   "durees": {
-    "Spa-Francorchamps": 8,
+    "Spa-Francorchamps": 11,
     "Manuel": 0,
-    "Pages web (IA)": 205,
-    "Agendas WordPress": 111,
-    "Agendas communaux (iMio)": 49,
+    "Pages web (IA)": 177,
+    "Agendas WordPress": 150,
+    "Agendas communaux (iMio)": 57,
     "Agendas communaux flamands": 122,
     "Dépôt": 0,
-    "Propositions de l'app": 2,
+    "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 24,
+    "Ticketmaster": 26,
     "Doublons": 2,
-    "Pages des billetteries": 145,
-    "Lieux": 88,
-    "Photos des événements": 15,
+    "Pages des billetteries": 180,
+    "Lieux": 113,
+    "Photos des événements": 14,
     "Photos des hôtels": 0
   }
 }
