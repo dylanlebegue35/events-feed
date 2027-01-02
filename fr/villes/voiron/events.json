@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:44:32",
+ "generated": "2027-01-02T10:09:54",
  "events": [
   {
    "id": "oa-12458280",
@@ -9,7 +9,7 @@
    "city": "Grenoble",
    "lat": 45.185323,
    "lon": 5.730869,
-   "start": "2027-01-01T10:00:00",
+   "start": "2027-01-02T10:00:00",
    "end": "2027-03-27T19:00:00",
    "image": "https://img.openagenda.com/main/34a2cb7b8f9e458ca82107cddfcfb899.base.image.jpg",
    "image_credit": "©ville de Grenoble",
@@ -80,14 +80,14 @@
    "image": null,
    "page_url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-maldito-latino",
    "url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-maldito-latino",
-   "summary": "DJ sets Reggaeton, Cumbia et Funk à La Face B",
+   "summary": "Apéromix avec DJ sets reggaeton, cumbia et funk",
    "price_from": null,
    "free": null,
    "audience": [
     "young"
    ],
    "tags": [
-    "afterwork"
+    "soirée"
    ],
    "source": "La Belle Électrique (Grenoble)",
    "end_known": null,
@@ -608,14 +608,14 @@
    "image": null,
    "page_url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-xtra-vision",
    "url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-xtra-vision",
-   "summary": "Apéromix DJ sets Afrobeat, Hip-hop et Électro à La Face B pour la launch party de XTRA VISION",
+   "summary": "Apéromix et launch party XTRA VISION avec DJ sets afrobeat, hip-hop et électro",
    "price_from": null,
    "free": null,
    "audience": [
     "young"
    ],
    "tags": [
-    "afterwork"
+    "soirée"
    ],
    "source": "La Belle Électrique (Grenoble)",
    "end_known": null,
@@ -992,6 +992,36 @@
    "source": "OpenAgenda (Fnac Spectacles)"
   },
   {
+   "id": "rdv-open-mix-du-vendredi-au-bar-404-grenoble-2027-01-22",
+   "title": "Open mix du vendredi au Bar 404",
+   "category": "party",
+   "venue": "Bar 404",
+   "city": "Grenoble",
+   "lat": 45.191427,
+   "lon": 5.731445,
+   "start": "2027-01-22T21:00:00",
+   "end": "2027-01-23T02:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://bar404.fr/",
+   "page_url": "https://bar404.fr/",
+   "summary": "Platines en libre accès : DJ débutants ou confirmés mixent devant le bar",
+   "price_from": null,
+   "free": true,
+   "price_note": "Entrée gratuite",
+   "hours": "Chaque vendredi de 21 h à 2 h",
+   "address": "2 Rue Auguste Gaché, 38000 Grenoble",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-42702031",
    "title": "Michaël Hirsch - Y'a de la Joie ! - Tournée",
    "category": "culture",
@@ -1167,7 +1197,7 @@
    "image_credit": null,
    "url": "https://www.ticketmaster.fr/fr/manifestation/motocultor-festival-across-europe-tour-billet/idmanif/659621/idtier/18864121",
    "page_url": null,
-   "summary": "MOTOCULTOR FESTIVAL ACROSS EUROPE TOUR à Grenoble, L'ILYADE",
+   "summary": "MOTOCULTOR FESTIVAL ACROSS EUROPE TOUR à Vif, L'ILYADE",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -1448,28 +1478,6 @@
    "source": "OpenAgenda (Shotgun)"
   },
   {
-   "id": "oa-82633973",
-   "title": "Stage de sensibilisation à la sécurité routière à Grenoble",
-   "category": "workshop",
-   "venue": "Hotel Mercure",
-   "city": "Grenoble",
-   "lat": 45.18313,
-   "lon": 5.72936,
-   "start": "2027-02-05T08:15:00",
-   "end": "2027-02-06T16:30:00",
-   "image": "https://img.openagenda.com/main/2df032b54bf34fb485954e198fae580d.base.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-grenoble-6884423",
-   "page_url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-grenoble-6884423",
-   "summary": "Stage des 5 et 6 février 2027, Hotel Mercure, 38000 Grenoble. Deux jours de formation agréée par la préfecture, qui permettent de récupérer jusqu'à 4 points sur le permis de conduire",
-   "price_from": null,
-   "free": null,
-   "hours": "2 dates : ven. 5 et sam. 6 févr.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
-  },
-  {
    "id": "oa-32317638",
    "title": "Visite guidée - L’art s’emporte, 50 ans de l’artothèque de Grenoble",
    "category": "expo",
@@ -1549,15 +1557,11 @@
    "image": null,
    "page_url": "https://www.la-belle-electrique.com/fr/agenda/cuvee-grenobloise-decouverte-environnement-musiques-actuelles-projet-artistique",
    "url": "https://www.la-belle-electrique.com/fr/agenda/cuvee-grenobloise-decouverte-environnement-musiques-actuelles-projet-artistique",
-   "summary": "Formation de découverte de l'environnement des musiques actuelles pour projets artistiques",
+   "summary": "Formation de découverte de l'environnement des musiques actuelles et du projet artistique",
    "price_from": null,
    "free": null,
-   "audience": [
-    "adult"
-   ],
-   "tags": [
-    "découverte"
-   ],
+   "audience": [],
+   "tags": [],
    "source": "La Belle Électrique (Grenoble)",
    "end_known": true,
    "image_credit": null,
@@ -1695,7 +1699,7 @@
    "image_credit": null,
    "url": "https://www.ticketmaster.fr/fr/manifestation/lenaig-billet/idmanif/676744/idseance/4445108",
    "page_url": null,
-   "summary": "LENAIG à Grenoble, L'AMPERAGE",
+   "summary": "LENAIG à Vif, L'AMPERAGE",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -1746,28 +1750,6 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Fnac Spectacles)"
-  },
-  {
-   "id": "oa-34465646",
-   "title": "Ninho",
-   "category": "culture",
-   "venue": "Palais des Sports de Grenoble",
-   "city": "GRENOBLE",
-   "lat": 45.185564,
-   "lon": 5.740951,
-   "start": "2027-02-12T20:00:00",
-   "end": "2027-11-06T22:00:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://openagenda.com/seeticket/events/ninho-7118520",
-   "page_url": "https://openagenda.com/seeticket/events/ninho-7118520",
-   "summary": "Ninho confirme encore cette année son statut d'artiste le plus récompensé de l'histoire avec plus de 430 singles certifiés et plusieurs albums multi-certifiés. Le rappeur N°1 nous réserve une",
-   "price_from": 45.0,
-   "free": null,
-   "hours": "2 dates : ven. 12 févr. et sam. 6 nov.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (Seeticket)"
   },
   {
    "id": "rdv-axel-bauer-a-la-belle-electrique-la-belle-electrique-grenoble-2027-02-12",
@@ -1958,7 +1940,7 @@
    "image": null,
    "page_url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-dynamite-shakers",
    "url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-dynamite-shakers",
-   "summary": "Concert rock à La Face B avec Dynamite Shakers",
+   "summary": "Concert rock des Dynamite Shakers à La Face B",
    "price_from": null,
    "free": null,
    "audience": [
@@ -1969,28 +1951,6 @@
    "end_known": null,
    "image_credit": null,
    "hours": null
-  },
-  {
-   "id": "oa-13933909",
-   "title": "Stage de sensibilisation à la sécurité routière à Grenoble",
-   "category": "workshop",
-   "venue": "Hotel Mercure",
-   "city": "Grenoble",
-   "lat": 45.18313,
-   "lon": 5.72936,
-   "start": "2027-02-22T08:15:00",
-   "end": "2027-02-23T16:30:00",
-   "image": "https://img.openagenda.com/main/3d1e1f242b57410f8ee38e7640f74da0.base.image.jpg",
-   "image_credit": null,
-   "url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-grenoble-7305538",
-   "page_url": "https://openagenda.com/france-stage-permis/events/stage-de-sensibilisation-a-la-securite-routiere-a-grenoble-7305538",
-   "summary": "Stage des 22 et 23 février 2027, Hotel Mercure, 38000 Grenoble. Deux jours de formation agréée par la préfecture, qui permettent de récupérer jusqu'à 4 points sur le permis de conduire",
-   "price_from": null,
-   "free": null,
-   "hours": "2 dates : lun. 22 et mar. 23 févr.",
-   "audience": [],
-   "tags": [],
-   "source": "OpenAgenda (France Stage Permis, stages de récupération de points et sécurité routière)"
   },
   {
    "id": "dt-3109debb-aac7-3b23-9914-38b5899eedaf",
@@ -2049,7 +2009,7 @@
    "image": null,
    "page_url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-ada-unn",
    "url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-ada-unn",
-   "summary": "Release party folk / pop à La Face B avec Ada Unn et Loren 6",
+   "summary": "Release party d'Ada Unn avec Loren 6, folk et pop, à La Face B",
    "price_from": null,
    "free": null,
    "audience": [],
@@ -2168,6 +2128,51 @@
    "audience": [],
    "tags": [],
    "source": "OpenAgenda (Seeticket)"
+  },
+  {
+   "id": "oa-90387856",
+   "title": "Les Chansonniers - Manu Tchao",
+   "category": "concert",
+   "venue": "Le Grand Angle",
+   "city": "VOIRON",
+   "lat": 45.364707,
+   "lon": 5.589677,
+   "start": "2027-03-02T20:00:00",
+   "end": "2027-03-02T22:00:00",
+   "image": "https://www.le-grand-angle.fr/wp-content/uploads/sites/3/2024/10/NB_08706-1600x900.jpg",
+   "image_credit": "Photo : Le Grand Angle · site officiel",
+   "url": "https://openagenda.com/fnac-spectacles/events/les-chansonniers-manu-tchao-6189613",
+   "page_url": "https://openagenda.com/fnac-spectacles/events/les-chansonniers-manu-tchao-6189613",
+   "summary": "C’est reparti comme en . Les chansonniers de l’emblématique Théâtre des Deux Ânes reprennent la route à l’occasion de la prochaine élection présidentielle",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "OpenAgenda (Fnac Spectacles)",
+   "image_lieu": true
+  },
+  {
+   "id": "tm-ZkyMmBwZ1A7ueoo",
+   "title": "Theatre des Deux Anes",
+   "category": "theatre",
+   "venue": "GRAND ANGLE",
+   "city": "Voiron",
+   "lat": 45.364426,
+   "lon": 5.590047,
+   "start": "2027-03-02T20:00:00",
+   "end": "2027-03-02T20:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://www.ticketmaster.fr/fr/manifestation/theatre-des-deux-anes-manu-tchao-billet/idmanif/660196/idtier/18864121",
+   "page_url": null,
+   "summary": "THEATRE DES DEUX ANES à Voiron, GRAND ANGLE",
+   "price_from": null,
+   "free": null,
+   "hours": null,
+   "audience": [],
+   "tags": [],
+   "source": "Ticketmaster"
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
 "_appels_ia_agendas": {
-"appels": 10,
-"jour": "2027-01-01"
+"appels": 9,
+"jour": "2027-01-02"
 },
 "https://aeronef.fr/agenda": {
-"day": "2026-12",
-"essai": "2026-12-31",
+"day": "2027-01",
+"essai": "2027-01-02",
 "hash": "77934bf75467a076f3e34b7f1f4f6320ff5e43a73e653ebafe6a4b80d0698287",
-"lu": "2026-12-31",
+"lu": "2027-01-02",
 "raw": [
 {
 "audience": "all",
@@ -15,6 +15,7 @@
 "city": "Lille",
 "free": true,
 "page_url": "https://aeronef.fr/agenda/aeroteenagetour2026",
+"price_from": 0,
 "start": "2027-01-08T20:00",
 "summary": "Concert de restitution de l'AERO TEENAGE TOUR 2026, en entrée gratuite.",
 "tags": [
@@ -29,7 +30,7 @@
 "city": "Lille",
 "page_url": "https://aeronef.fr/agenda/takfarinas",
 "start": "2027-01-16T20:00",
-"summary": "Concert de Takfarinas à L'Aéronef, avec billetterie disponible sur la page de l'événement.",
+"summary": "Concert de TAKFARINAS à L'Aéronef, organisé par un organisateur extérieur.",
 "tags": [],
 "title": "TAKFARINAS",
 "venue": "L'Aéronef"
@@ -40,7 +41,7 @@
 "city": "Lille",
 "page_url": "https://aeronef.fr/agenda/habiterlesnuits",
 "start": "2027-01-17T16:00",
-"summary": "Spectacle de Victoria Follonier, Elie Blanchard et Erwan Raguenes, proposé en famille.",
+"summary": "Spectacle de Victoria Follonier, Elie Blanchard et Erwan Raguenes, programmé dans la rubrique En Famille.",
 "tags": [],
 "title": "HABITER LES NUITS",
 "venue": "L'Aéronef"
@@ -52,7 +53,9 @@
 "page_url": "https://aeronef.fr/agenda/lesinouisduprintempsdebourges27",
 "start": "2027-01-20T20:00",
 "summary": "Soirée Les iNOUïS du Printemps de Bourges avec MOMA Elle, OJ Billz, Nûr et Downterra au Club de L'Aéronef.",
-"tags": [],
+"tags": [
+"soirée"
+],
 "title": "Les iNOUïS du Printemps de Bourges : MOMA Elle + OJ Billz + Nûr + Downterra",
 "venue": "L'Aéronef"
 },
@@ -62,8 +65,9 @@
 "city": "Lille",
 "free": true,
 "page_url": "https://aeronef.fr/agenda/forumhabibitch",
+"price_from": 0,
 "start": "2027-01-21T18:30",
-"summary": "Forum de rencontre avec Habibitch autour du thème « Décoloniser le dancefloor », en entrée gratuite (complet).",
+"summary": "Forum de rencontre avec Habibitch sur le thème « Décoloniser le dancefloor ». Événement complet.",
 "tags": [
 "gratuit"
 ],
@@ -76,10 +80,9 @@
 "city": "Lille",
 "page_url": "https://aeronef.fr/agenda/chillygonzales-larumeur",
 "start": "2027-01-21T20:00",
-"summary": "Concert de Chilly Gonzales et La Rumeur, programmé hors les murs.",
+"summary": "Concert de Chilly Gonzales et La Rumeur, programmé Hors les Murs par L'Aéronef.",
 "tags": [],
-"title": "CHILLY GONZALES / LA RUMEUR",
-"venue": "L'Aéronef"
+"title": "CHILLY GONZALES / LA RUMEUR"
 },
 {
 "audience": "young",
@@ -87,7 +90,7 @@
 "city": "Lille",
 "page_url": "https://aeronef.fr/agenda/samquealy",
 "start": "2027-01-21T20:00",
-"summary": "Soirée Club avec Sam Quealy, Jenys et Habibitch en DJ set, bientôt complet.",
+"summary": "Soirée au Club avec Sam Quealy, Jenys et Habibitch en DJ set. Bientôt complet.",
 "tags": [
 "soirée"
 ],
@@ -100,18 +103,18 @@
 "city": "Lille",
 "page_url": "https://aeronef.fr/agenda/skip-use-0",
 "start": "2027-01-22T20:00",
-"summary": "Concert de Skip the Use avec un invité, complet.",
+"summary": "Concert de Skip the Use avec un invité, organisé par un organisateur extérieur. Complet.",
 "tags": [],
 "title": "Skip the Use + Guest",
 "venue": "L'Aéronef"
 },
 {
-"audience": "young",
+"audience": "all",
 "category": "concert",
 "city": "Lille",
 "page_url": "https://aeronef.fr/agenda/johnnyjane",
 "start": "2027-01-23T20:00",
-"summary": "Concert de Johnny Jane avec un invité sur la scène de L'Aéronef.",
+"summary": "Concert de Johnny Jane avec un invité à L'Aéronef.",
 "tags": [],
 "title": "JOHNNY JANE + Guest",
 "venue": "L'Aéronef"
@@ -122,8 +125,9 @@
 "city": "Lille",
 "free": true,
 "page_url": "https://aeronef.fr/agenda/atelierdelespoir",
+"price_from": 0,
 "start": "2027-01-27T14:00",
-"summary": "Atelier gratuit pour comprendre comment le fascisme menace nos démocraties et réfléchir aux moyens d'agir.",
+"summary": "Atelier gratuit pour comprendre comment le fascisme menace nos démocraties et apprendre à agir.",
 "tags": [
 "gratuit"
 ],
@@ -143,12 +147,14 @@
 },
 {
 "audience": "young",
-"category": "concert",
+"category": "party",
 "city": "Lille",
 "page_url": "https://aeronef.fr/agenda/pamela-ziyadalsamman",
 "start": "2027-01-29T20:00",
-"summary": "Concert de Pamela et Ziyad Al-Samman au Club de L'Aéronef.",
-"tags": [],
+"summary": "Soirée au Club avec Pamela et Ziyad Al-Samman. Gratuit pour les abonné·e·s.",
+"tags": [
+"soirée"
+],
 "title": "PAMELA + ZIYAD AL-SAMMAN",
 "venue": "L'Aéronef"
 },
@@ -158,22 +164,22 @@
 "city": "Lille",
 "page_url": "https://aeronef.fr/agenda/jeanjass",
 "start": "2027-02-03T20:00",
-"summary": "Concert de JeanJass avec un invité à L'Aéronef.",
+"summary": "Concert de JeanJass avec un invité, organisé par un organisateur extérieur.",
 "tags": [],
 "title": "JeanJass + Guest",
 "venue": "L'Aéronef"
 },
 {
-"audience": "student",
+"audience": "all",
 "category": "concert",
 "city": "Lille",
 "free": true,
 "page_url": "https://aeronef.fr/agenda/aerocampustour2026",
+"price_from": 0,
 "start": "2027-02-04T20:00",
 "summary": "Concert de restitution de l'AÉRO CAMPUS TOUR 2026, en entrée gratuite.",
 "tags": [
-"gratuit",
-"étudiant"
+"gratuit"
 ],
 "title": "AÉRO CAMPUS TOUR 2026 - Concert de restitution",
 "venue": "L'Aéronef"
@@ -184,7 +190,7 @@
 "city": "Lille",
 "page_url": "https://aeronef.fr/agenda/inocasablanca",
 "start": "2027-02-05T20:00",
-"summary": "Concert de INO Casablanca avec un invité à L'Aéronef, complet.",
+"summary": "Concert de INO Casablanca avec un invité à L'Aéronef. Complet.",
 "tags": [],
 "title": "INO CASABLANCA + Guest",
 "venue": "L'Aéronef"
@@ -195,7 +201,7 @@
 "city": "Lille",
 "page_url": "https://aeronef.fr/agenda/inocasablanca06",
 "start": "2027-02-06T20:00",
-"summary": "Second concert de INO Casablanca avec un invité à L'Aéronef, complet.",
+"summary": "Deuxième date du concert de INO Casablanca avec un invité à L'Aéronef. Complet.",
 "tags": [],
 "title": "INO CASABLANCA + Guest",
 "venue": "L'Aéronef"
@@ -203,10 +209,10 @@
 ]
 },
 "https://antipode-rennes.fr/agenda": {
-"day": "2026-12",
-"essai": "2026-12-31",
-"hash": "4aff468819b7c358b3b237d1c296a91d5fbd95d418e0f9895a1a13681dd86a50",
-"lu": "2026-12-31",
+"day": "2027-01",
+"essai": "2027-01-02",
+"hash": "6386d21972737bc6598c8b7c4b9b97782feb41d7ffc9cc0443e3e4946ea4dee0",
+"lu": "2027-01-02",
 "raw": [
 {
 "audience": "all",
@@ -216,11 +222,12 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/antipode-beach",
 "start": "2026-12-15",
-"summary": "Rencontre de la série « Faire des vagues » à l'Antipode, en entrée libre.",
+"summary": "Rencontre dans le cadre de Faire des vagues, entrée libre, jusqu'au 15 janvier 2027.",
 "tags": [
 "gratuit"
 ],
-"title": "Antipode beach"
+"title": "Antipode beach",
+"venue": "Antipode beach"
 },
 {
 "audience": "all",
@@ -229,11 +236,12 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/les-mercredis-discu-1",
 "start": "2027-01-06",
-"summary": "Rendez-vous de discussion autour d'un thé, en entrée libre.",
+"summary": "Rencontre Les mercredis discu'thé dans le cadre de Faire des vagues, entrée libre.",
 "tags": [
 "gratuit"
 ],
-"title": "Les mercredis discu'thé"
+"title": "Les mercredis discu'thé",
+"venue": "Antipode beach"
 },
 {
 "audience": "all",
@@ -242,12 +250,12 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/dictee-decalee",
 "start": "2027-01-09",
-"summary": "Une dictée décalée proposée dans le cadre de « Faire des vagues », en entrée libre.",
+"summary": "Rencontre Dictée décalée dans le cadre de Faire des vagues, entrée libre.",
 "tags": [
-"gratuit",
-"créatif"
+"gratuit"
 ],
-"title": "Dictée décalée"
+"title": "Dictée décalée",
+"venue": "Antipode beach"
 },
 {
 "audience": "all",
@@ -256,10 +264,8 @@
 "end": "2027-01-10",
 "page_url": "https://antipode-rennes.fr/agenda/stage-de-danse-avec-carl-portal-2",
 "start": "2027-01-09",
-"summary": "Stage de danse animé par Carl Portal sur deux jours.",
-"tags": [
-"créatif"
-],
+"summary": "Stage de danse avec Carl Portal, sur deux jours.",
+"tags": [],
 "title": "Stage de danse avec Carl Portal"
 },
 {
@@ -269,11 +275,12 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/projection-et-echanges-les-petroleuses",
 "start": "2027-01-12",
-"summary": "Projection suivie d'échanges autour du film Les pétroleuses, en entrée libre.",
+"summary": "Projection suivie d'échanges autour des Pétroleuses, dans le cadre de Faire des vagues, entrée libre.",
 "tags": [
 "gratuit"
 ],
-"title": "Projection et échanges : Les pétroleuses"
+"title": "Projection et échanges : Les pétroleuses",
+"venue": "Antipode beach"
 },
 {
 "audience": "all",
@@ -282,11 +289,12 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/des-rencontres-pour-faire-des-vagues-1-les-stars-du-hip-hop-americain-savent-elles-encore-protester-par-emmanuel-parent",
 "start": "2027-01-15",
-"summary": "Rencontre animée par Emmanuel Parent sur la question de la contestation dans le hip hop américain.",
+"summary": "Les stars du hip hop américain savent-elles encore protester ? par Emmanuel Parent, entrée libre.",
 "tags": [
 "gratuit"
 ],
-"title": "Des rencontres pour faire des vagues #1 : Les stars du hip hop américain savent-elles encore protester ? par Emmanuel Parent"
+"title": "Des rencontres pour faire des vagues #1",
+"venue": "Antipode beach"
 },
 {
 "audience": "young",
@@ -295,7 +303,7 @@
 "end": "2027-01-16T06:00",
 "page_url": "https://antipode-rennes.fr/agenda/apotheose-2027",
 "start": "2027-01-16T00:00",
-"summary": "Soirée électro de 00h00 à 06h00 avec Munsinger, Meduza et Drags, performeur·euses et DJs.",
+"summary": "Avec Munsinger, Meduza, Drags, performeur·euses et DJs, de 00h00 à 06h00.",
 "tags": [
 "soirée"
 ],
@@ -308,9 +316,8 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/apero-concert-avec-la-prairie",
 "start": "2027-01-20",
-"summary": "Apéro-concert gratuit avec La Prairie, hors les murs.",
+"summary": "Apéro-concert avec La Prairie, gratuit, hors les murs (électro, rock).",
 "tags": [
-"afterwork",
 "gratuit"
 ],
 "title": "Apéro-concert avec La Prairie"
@@ -321,7 +328,7 @@
 "city": "Rennes",
 "page_url": "https://antipode-rennes.fr/agenda/madmadmad-2027",
 "start": "2027-01-20",
-"summary": "Concert électro de Madmadmad et Terrine, dans le cadre du festival Autres Mesures.",
+"summary": "Concert électro dans le cadre du festival Autres Mesures.",
 "tags": [],
 "title": "Madmadmad + Terrine"
 },
@@ -333,12 +340,11 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/exilience-une-exposition-du-collectif-3mm",
 "start": "2027-01-21",
-"summary": "Exposition du collectif 3mm, en entrée gratuite.",
+"summary": "Une exposition du collectif 3mm, gratuite, dans le cadre de Faire des vagues.",
 "tags": [
-"gratuit",
-"découverte"
+"gratuit"
 ],
-"title": "Exilience, une exposition du collectif 3mm"
+"title": "Exilience"
 },
 {
 "audience": "all",
@@ -347,7 +353,7 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/vernissage-de-l-exposition-exilience-du-collectif-3mm",
 "start": "2027-01-22",
-"summary": "Vernissage de l'exposition Exilience du collectif 3mm, en entrée gratuite.",
+"summary": "Vernissage de l'exposition Exilience du collectif 3mm, gratuit.",
 "tags": [
 "gratuit"
 ],
@@ -360,7 +366,7 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/joies-militantes-60-ans-de-mjc-rennaises",
 "start": "2027-01-23",
-"summary": "Rencontre autour des 60 ans des MJC rennaises, en entrée libre, hors les murs.",
+"summary": "Rencontre autour des 60 ans de MJC rennaises, entrée libre, hors les murs.",
 "tags": [
 "gratuit"
 ],
@@ -372,7 +378,7 @@
 "city": "Rennes",
 "page_url": "https://antipode-rennes.fr/agenda/altin-gun-2027",
 "start": "2027-01-27",
-"summary": "Concert folk rock du groupe Altın Gün, dernières places disponibles.",
+"summary": "Concert folk rock d'Altın Gün, complet.",
 "tags": [],
 "title": "Altın Gün"
 },
@@ -403,10 +409,9 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/auditions-inouis-2027",
 "start": "2027-01-30",
-"summary": "Auditions avec Bonne Journée Cachalot, Liouba Frydman, Odoneila, Parents in Denial, Shin et Tris & The Soap Horrifique, gratuit sur réservation.",
+"summary": "Auditions avec six groupes (pop, rap, rock, électro), gratuit sur réservation.",
 "tags": [
-"gratuit",
-"découverte"
+"gratuit"
 ],
 "title": "Auditions Bretagne des iNOUïS du Printemps de Bourges"
 },
@@ -430,11 +435,12 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/les-mercredis-discu-2",
 "start": "2027-02-03",
-"summary": "Rendez-vous de discussion autour d'un thé, en entrée libre.",
+"summary": "Rencontre Les mercredis discu'thé dans le cadre de Faire des vagues, entrée libre.",
 "tags": [
 "gratuit"
 ],
-"title": "Les mercredis discu'thé"
+"title": "Les mercredis discu'thé",
+"venue": "Antipode beach"
 },
 {
 "audience": "young",
@@ -452,7 +458,7 @@
 "city": "Rennes",
 "page_url": "https://antipode-rennes.fr/agenda/assemblee-generale-de-l-antipode-0",
 "start": "2027-02-05",
-"summary": "Assemblée générale de l'Antipode dans le cadre de « Faire des vagues ».",
+"summary": "Assemblée générale de l'Antipode, rencontre dans le cadre de Faire des vagues.",
 "tags": [],
 "title": "Assemblée générale de l'Antipode"
 },
@@ -463,9 +469,8 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/apero-concert-avec-totology",
 "start": "2027-02-05",
-"summary": "Apéro-concert pop rock gratuit avec Totology, hors les murs.",
+"summary": "Apéro-concert avec Totology, gratuit, hors les murs (pop, rock).",
 "tags": [
-"afterwork",
 "gratuit"
 ],
 "title": "Apéro-concert avec Totology"
@@ -500,11 +505,11 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/theatre-par-la-boussole-de-l-humanite-avec-l-alaph-et-la-cie-kalico",
 "start": "2027-02-12",
-"summary": "Représentation de théâtre par La boussole de l'humanité avec l'ALAPH et la cie Kali&Co, gratuite.",
+"summary": "Théâtre par La boussole de l'humanité avec l'ALAPH et la cie Kali&Co, gratuit.",
 "tags": [
 "gratuit"
 ],
-"title": "Théâtre par La boussole de l'humanité, avec l'ALAPH et la cie Kali&Co"
+"title": "Théâtre par La boussole de l'humanité"
 },
 {
 "audience": "all",
@@ -513,11 +518,11 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/des-rencontres-pour-faire-des-vagues-2-avec-caroline-hinault",
 "start": "2027-02-12",
-"summary": "Rencontre avec Caroline Hinault dans le cadre de « Faire des vagues », en entrée libre.",
+"summary": "Rencontre avec Caroline Hinault dans le cadre de Faire des vagues, entrée libre.",
 "tags": [
 "gratuit"
 ],
-"title": "Des rencontres pour faire des vagues #2 avec Caroline Hinault"
+"title": "Des rencontres pour faire des vagues #2"
 },
 {
 "audience": "all",
@@ -535,7 +540,7 @@
 "city": "Rennes",
 "page_url": "https://antipode-rennes.fr/agenda/aloise-sauvage-2027",
 "start": "2027-02-13",
-"summary": "Concert pop chanson d'Aloïse Sauvage.",
+"summary": "Concert chanson pop d'Aloïse Sauvage.",
 "tags": [],
 "title": "Aloïse Sauvage"
 },
@@ -568,38 +573,33 @@
 "start": "2027-02-25",
 "summary": "Visite de l'Antipode, gratuite sur inscription.",
 "tags": [
-"gratuit",
-"découverte"
+"gratuit"
 ],
 "title": "Les visites de l'Antipode"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Rennes",
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/apero-concert-avec-ange-kae",
 "start": "2027-02-25",
-"summary": "Apéro-concert rap gratuit avec Ange Kae, hors les murs.",
+"summary": "Apéro-concert rap avec Ange Kae, gratuit, hors les murs.",
 "tags": [
-"afterwork",
 "gratuit"
 ],
 "title": "Apéro-concert avec Ange Kae"
 },
 {
 "audience": "all",
-"category": "geek",
+"category": "culture",
 "city": "Rennes",
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/ce-soir-ca-buzz-quiz-musique-et-cinema-faire-des-vagues",
 "start": "2027-03-05",
-"summary": "Quiz musique et cinéma dans le cadre de « Faire des vagues », gratuit sur inscription, complet.",
-"tags": [
-"gratuit",
-"entre potes"
-],
-"title": "Ce soir, ça buzz ? Quiz musique et cinéma"
+"summary": "Quiz musique et cinéma dans le cadre de Faire des vagues, gratuit sur inscription, complet.",
+"tags": [],
+"title": "Ce soir, ça buzz ?"
 },
 {
 "audience": "all",
@@ -609,12 +609,11 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/edge-floor-une-exposition-de-benoit-rousseau",
 "start": "2027-03-06",
-"summary": "Exposition de Benoît Rousseau, en entrée gratuite.",
+"summary": "Une exposition de Benoît Rousseau, gratuite.",
 "tags": [
-"gratuit",
-"découverte"
+"gratuit"
 ],
-"title": "At The Edge Of The Floor, une exposition de Benoît Rousseau"
+"title": "At The Edge Of The Floor"
 },
 {
 "audience": "all",
@@ -623,7 +622,7 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/vernissage-de-l-exposition-edge-floor-de-benoit-rousseau",
 "start": "2027-03-06",
-"summary": "Vernissage de l'exposition de Benoît Rousseau, en entrée gratuite.",
+"summary": "Vernissage de l'exposition At The Edge Of The Floor de Benoît Rousseau, gratuit.",
 "tags": [
 "gratuit"
 ],
@@ -658,15 +657,16 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/les-mercredis-discu-3",
 "start": "2027-03-10",
-"summary": "Rendez-vous de discussion autour d'un thé, en entrée libre.",
+"summary": "Rencontre Les mercredis discu'thé dans le cadre de Faire des vagues, entrée libre.",
 "tags": [
 "gratuit"
 ],
-"title": "Les mercredis discu'thé"
+"title": "Les mercredis discu'thé",
+"venue": "Antipode beach"
 },
 {
 "audience": "young",
-"category": "festival",
+"category": "concert",
 "city": "Rennes",
 "page_url": "https://antipode-rennes.fr/agenda/la-route-du-rock-2027",
 "start": "2027-03-11",
@@ -681,11 +681,11 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/des-rencontres-pour-faire-des-vagues-3-avec-benjamin-dierstein",
 "start": "2027-03-12",
-"summary": "Rencontre avec Benjamin Dierstein dans le cadre de « Faire des vagues », en entrée libre.",
+"summary": "Rencontre avec Benjamin Dierstein dans le cadre de Faire des vagues, entrée libre.",
 "tags": [
 "gratuit"
 ],
-"title": "Des rencontres pour faire des vagues #3 avec Benjamin Dierstein"
+"title": "Des rencontres pour faire des vagues #3"
 },
 {
 "audience": "all",
@@ -693,7 +693,7 @@
 "city": "Rennes",
 "page_url": "https://antipode-rennes.fr/agenda/johan-papaconstantino-2027",
 "start": "2027-03-20",
-"summary": "Concert pop chanson de Johan Papaconstantino, gratuit pour les abonné·es La Carte Curieuse.",
+"summary": "Concert chanson pop, gratuit pour les abonné·es La Carte Curieuse.",
 "tags": [],
 "title": "Johan Papaconstantino"
 },
@@ -709,16 +709,16 @@
 },
 {
 "audience": "all",
-"category": "festival",
+"category": "concert",
 "city": "Rennes",
 "page_url": "https://antipode-rennes.fr/agenda/rage-sacree-2027",
 "start": "2027-04-02",
-"summary": "Concert folk et musique traditionnelle dans le cadre du festival Rage Sacrée.",
+"summary": "Concert folk et musique traditionnelle, dans le cadre du festival Rage Sacrée.",
 "tags": [],
 "title": "Sara Parkman + Bitoi + Brown Wimpenny"
 },
 {
-"audience": "young",
+"audience": "all",
 "category": "concert",
 "city": "Rennes",
 "page_url": "https://antipode-rennes.fr/agenda/gwendoline-atoem-championne-2027",
@@ -734,7 +734,7 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/l-info-en-echos-l-ia-danger-ou-innovation-pour-le-journalisme",
 "start": "2027-04-05",
-"summary": "Rencontre sur l'IA et le journalisme, gratuite.",
+"summary": "Rencontre sur l'IA dans le journalisme, gratuite.",
 "tags": [
 "gratuit"
 ],
@@ -746,7 +746,7 @@
 "city": "Rennes",
 "page_url": "https://antipode-rennes.fr/agenda/knives-2027",
 "start": "2027-04-08",
-"summary": "Concert rock avec Knives, Carnage Piknik et See You en DJ set.",
+"summary": "Concert rock avec Knives, Carnage Piknik et See You (DJ set).",
 "tags": [],
 "title": "Knives + Carnage Piknik + See You (DJ set)"
 },
@@ -757,15 +757,15 @@
 "free": true,
 "page_url": "https://antipode-rennes.fr/agenda/des-rencontres-pour-faire-des-vagues-4-avec-julie-lallouet-geffroy",
 "start": "2027-04-09",
-"summary": "Rencontre avec Julie Lallouët-Geffroy dans le cadre de « Faire des vagues », en entrée libre.",
+"summary": "Rencontre avec Julie Lallouët-Geffroy dans le cadre de Faire des vagues, entrée libre.",
 "tags": [
 "gratuit"
 ],
-"title": "Des rencontres pour faire des vagues #4 avec Julie Lallouët-Geffroy"
+"title": "Des rencontres pour faire des vagues #4"
 },
 {
 "audience": "all",
-"category": "concert",
+"category": "theatre",
 "city": "Rennes",
 "page_url": "https://antipode-rennes.fr/agenda/lou-sonata-3-2026",
 "start": "2027-04-22",
@@ -806,10 +806,10 @@
 ]
 },
 "https://bigbandcafe.com/concerts/": {
-"day": "2026-12",
-"essai": "2026-12-31",
+"day": "2027-01",
+"essai": "2027-01-02",
 "hash": "263af67f73017122e1a3f1901bbd1ca979538425d8409242f676630ebe8bceb8",
-"lu": "2026-12-31",
+"lu": "2027-01-02",
 "raw": [
 {
 "audience": "all",
@@ -818,7 +818,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/04/Sans-titre.jpg",
 "page_url": "https://bigbandcafe.com/rsko-2/",
 "start": "2027-01-15T20:00",
-"summary": "Concert de RSKO, complet. Production extérieure.",
+"summary": "Concert de RSKO au Big Band Café, production extérieure. Complet.",
 "tags": [],
 "title": "RSKO",
 "venue": "Big Band Café"
@@ -830,7 +830,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/04/Sans-titre.jpg",
 "page_url": "https://bigbandcafe.com/rsko-nouvelle-date/",
 "start": "2027-01-16T20:00",
-"summary": "Deuxième date du concert de RSKO. Production extérieure.",
+"summary": "Deuxième date du concert de RSKO au Big Band Café, production extérieure.",
 "tags": [],
 "title": "RSKO • Deuxième date",
 "venue": "Big Band Café"
@@ -842,7 +842,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/10/smh-site.png",
 "page_url": "https://bigbandcafe.com/take-it-easy-right-on-brass-band/",
 "start": "2027-01-22T20:00",
-"summary": "Concert de Take It Easy et Right On Brass Band. Production extérieure.",
+"summary": "Concert de Take It Easy et Right On Brass Band au Big Band Café, production extérieure.",
 "tags": [],
 "title": "Take It Easy + Right On Brass Band",
 "venue": "Big Band Café"
@@ -854,7 +854,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/09/teddybear-site.png",
 "page_url": "https://bigbandcafe.com/teddybear/",
 "start": "2027-01-23T20:00",
-"summary": "Concert de TeddyBear avec première partie, complet. Bourse aux billets disponible.",
+"summary": "Concert de TeddyBear avec première partie au Big Band Café. Complet, bourse aux billets disponible.",
 "tags": [],
 "title": "TeddyBear + première partie",
 "venue": "Big Band Café"
@@ -866,7 +866,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/09/cascadeur-site_.png",
 "page_url": "https://bigbandcafe.com/cascadeur-2/",
 "start": "2027-01-28T20:00",
-"summary": "Concert de Cascadeur avec première partie. Offre abonné.",
+"summary": "Concert de Cascadeur avec première partie au Big Band Café. Offre abonnement.",
 "tags": [],
 "title": "Cascadeur + première partie",
 "venue": "Big Band Café"
@@ -878,8 +878,9 @@
 "free": true,
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/04/js-site.png",
 "page_url": "https://bigbandcafe.com/johns-session-2027/",
+"price_from": 0,
 "start": "2027-01-30T20:00",
-"summary": "John's Session 2027, gratuit, entrée libre.",
+"summary": "John's Session 2027 au Big Band Café, gratuit, entrée libre.",
 "tags": [
 "gratuit"
 ],
@@ -893,31 +894,31 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/10/zyd-site.png",
 "page_url": "https://bigbandcafe.com/zed-yun-pavarotti/",
 "start": "2027-02-04T20:00",
-"summary": "Concert de Zed Yun Pavarotti avec première partie.",
+"summary": "Concert de Zed Yun Pavarotti avec première partie au Big Band Café.",
 "tags": [],
 "title": "Zed Yun Pavarotti + première partie",
 "venue": "Big Band Café"
 },
 {
-"audience": "young",
+"audience": "all",
 "category": "concert",
 "city": "Hérouville-Saint-Clair",
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/06/ugly-site.png",
 "page_url": "https://bigbandcafe.com/ugly-kid-joe/",
 "start": "2027-02-05T20:00",
-"summary": "Concert d'Ugly Kid Joe avec première partie, complet. Bourse aux billets disponible.",
+"summary": "Concert d'Ugly Kid Joe avec première partie au Big Band Café. Complet, bourse aux billets disponible.",
 "tags": [],
 "title": "Ugly Kid Joe + première partie",
 "venue": "Big Band Café"
 },
 {
-"audience": "young",
+"audience": "all",
 "category": "concert",
 "city": "Hérouville-Saint-Clair",
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/05/jeanjass-site.png",
 "page_url": "https://bigbandcafe.com/jeanjass/",
 "start": "2027-02-06T20:00",
-"summary": "Concert de JeanJass avec première partie, dernières places disponibles.",
+"summary": "Concert de JeanJass avec première partie au Big Band Café. Dernières places.",
 "tags": [],
 "title": "JeanJass + première partie",
 "venue": "Big Band Café"
@@ -929,7 +930,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/09/aloise-site.png",
 "page_url": "https://bigbandcafe.com/aloise-sauvage/",
 "start": "2027-02-11T20:00",
-"summary": "Concert d'Aloïse Sauvage avec première partie. Offre abonné.",
+"summary": "Concert d'Aloïse Sauvage avec première partie au Big Band Café. Offre abonnement.",
 "tags": [],
 "title": "Aloïse Sauvage + première partie",
 "venue": "Big Band Café"
@@ -941,19 +942,19 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/06/dominiqueasite.png",
 "page_url": "https://bigbandcafe.com/dominique-a-5/",
 "start": "2027-02-12T20:00",
-"summary": "Concert de Dominique A avec première partie, complet. Bourse aux billets disponible.",
+"summary": "Concert de Dominique A avec première partie au Big Band Café. Complet, bourse aux billets disponible.",
 "tags": [],
 "title": "Dominique A + première partie",
 "venue": "Big Band Café"
 },
 {
-"audience": "young",
+"audience": "all",
 "category": "concert",
 "city": "Hérouville-Saint-Clair",
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/04/assassin-site.png",
 "page_url": "https://bigbandcafe.com/assassin/",
 "start": "2027-02-18T20:00",
-"summary": "Concert d'Assassin et Triptik, dernières places disponibles.",
+"summary": "Concert d'Assassin et Triptik au Big Band Café. Dernières places.",
 "tags": [],
 "title": "Assassin + Triptik",
 "venue": "Big Band Café"
@@ -965,7 +966,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/09/nuitincoloresite.png",
 "page_url": "https://bigbandcafe.com/nuit-incolore/",
 "start": "2027-03-11T20:00",
-"summary": "Concert de Nuit Incolore avec première partie. Offre abonné.",
+"summary": "Concert de Nuit Incolore avec première partie au Big Band Café. Offre abonnement.",
 "tags": [],
 "title": "Nuit Incolore + première partie",
 "venue": "Big Band Café"
@@ -977,7 +978,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/06/zelie-site.png",
 "page_url": "https://bigbandcafe.com/zelie/",
 "start": "2027-03-18T20:00",
-"summary": "Concert de Zélie avec première partie, complet. Bourse aux billets disponible.",
+"summary": "Concert de Zélie avec première partie au Big Band Café. Complet, bourse aux billets disponible.",
 "tags": [],
 "title": "Zélie + première partie",
 "venue": "Big Band Café"
@@ -989,7 +990,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/09/rover-site.png",
 "page_url": "https://bigbandcafe.com/rover-3/",
 "start": "2027-03-20T20:00",
-"summary": "Concert de Rover avec première partie, dernières places disponibles.",
+"summary": "Concert de Rover avec première partie au Big Band Café. Dernières places.",
 "tags": [],
 "title": "Rover + première partie",
 "venue": "Big Band Café"
@@ -1001,21 +1002,21 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/09/ge-site.png",
 "page_url": "https://bigbandcafe.com/general-elektriks-2/",
 "start": "2027-03-25T20:00",
-"summary": "Concert de General Elektriks avec première partie.",
+"summary": "Concert de General Elektriks avec première partie au Big Band Café.",
 "tags": [],
 "title": "General Elektriks + première partie",
 "venue": "Big Band Café"
 },
 {
-"audience": "young",
+"audience": "all",
 "category": "concert",
 "city": "Hérouville-Saint-Clair",
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/09/hjc-site.png",
 "page_url": "https://bigbandcafe.com/h-jeunecrack/",
 "start": "2027-03-26T20:00",
-"summary": "Concert H JeuneCrack, Mouvement Final Tour, avec première partie.",
+"summary": "Concert de H JeuneCrack, Mouvement Final Tour, avec première partie au Big Band Café.",
 "tags": [],
-"title": "H JeuneCrack – Mouvement Final Tour + première partie",
+"title": "H JeuneCrack – MOUVEMENT FINAL TOUR + première partie",
 "venue": "Big Band Café"
 },
 {
@@ -1025,7 +1026,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/09/oria-site.png",
 "page_url": "https://bigbandcafe.com/oria/",
 "start": "2027-04-01T20:00",
-"summary": "Concert d'Oria avec première partie. Production extérieure.",
+"summary": "Concert d'Oria avec première partie au Big Band Café, production extérieure.",
 "tags": [],
 "title": "Oria + première partie",
 "venue": "Big Band Café"
@@ -1037,7 +1038,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/09/madam-site.png",
 "page_url": "https://bigbandcafe.com/madam/",
 "start": "2027-04-02T20:00",
-"summary": "Concert de MADAM avec première partie.",
+"summary": "Concert de MADAM avec première partie au Big Band Café.",
 "tags": [],
 "title": "MADAM + première partie",
 "venue": "Big Band Café"
@@ -1049,31 +1050,31 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/09/gih-site.png",
 "page_url": "https://bigbandcafe.com/girls-in-hawaii-3/",
 "start": "2027-04-03T20:00",
-"summary": "Concert de Girls In Hawaii avec première partie, dernières places disponibles.",
+"summary": "Concert de Girls In Hawaii avec première partie au Big Band Café. Dernières places.",
 "tags": [],
 "title": "Girls In Hawaii + première partie",
 "venue": "Big Band Café"
 },
 {
-"audience": "young",
+"audience": "all",
 "category": "concert",
 "city": "Hérouville-Saint-Clair",
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/11/patrice-site.png",
 "page_url": "https://bigbandcafe.com/patrice-the-experience-tour/",
 "start": "2027-04-08T20:00",
-"summary": "Concert Patrice – The Experience Tour avec première partie, dernières places disponibles.",
+"summary": "Concert de Patrice, THE EXPERIENCE TOUR, avec première partie au Big Band Café. Dernières places.",
 "tags": [],
-"title": "Patrice – The Experience Tour + première partie",
+"title": "Patrice – THE EXPERIENCE TOUR + première partie",
 "venue": "Big Band Café"
 },
 {
-"audience": "young",
+"audience": "all",
 "category": "party",
 "city": "Hérouville-Saint-Clair",
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/12/Big-Band-Party-Sans-tarif-1000x658-1.png",
 "page_url": "https://bigbandcafe.com/big-band-party/",
 "start": "2027-04-15T20:00",
-"summary": "Big Band Party avec Michel Hubert, Le Son Vert et DJ Set.",
+"summary": "Big Band Party avec Michel Hubert, Le Son Vert et un DJ Set au Big Band Café.",
 "tags": [
 "soirée"
 ],
@@ -1087,7 +1088,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/12/Sans-titre-9.jpg",
 "page_url": "https://bigbandcafe.com/hollysiz/",
 "start": "2027-04-16T20:00",
-"summary": "Concert de HollySiz avec première partie.",
+"summary": "Concert de HollySiz avec première partie au Big Band Café.",
 "tags": [],
 "title": "HollySiz + première partie",
 "venue": "Big Band Café"
@@ -1099,7 +1100,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/10/arthur-h-site.png",
 "page_url": "https://bigbandcafe.com/arthur-h-2/",
 "start": "2027-04-30T20:00",
-"summary": "Concert d'Arthur H avec première partie, dernières places disponibles.",
+"summary": "Concert d'Arthur H avec première partie au Big Band Café. Dernières places.",
 "tags": [],
 "title": "Arthur H + première partie",
 "venue": "Big Band Café"
@@ -1111,19 +1112,19 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/10/clinton-site.png",
 "page_url": "https://bigbandcafe.com/clinton-fearon-sings-the-gladiators/",
 "start": "2027-05-14T20:00",
-"summary": "Concert de Clinton Fearon sings The Gladiators avec première partie.",
+"summary": "Concert de Clinton Fearon sings The Gladiators avec première partie au Big Band Café.",
 "tags": [],
 "title": "Clinton Fearon sings The Gladiators + première partie",
 "venue": "Big Band Café"
 },
 {
-"audience": "young",
-"category": "party",
+"audience": "all",
+"category": "concert",
 "city": "Hérouville-Saint-Clair",
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/11/Sans-titre-7.jpg",
 "page_url": "https://bigbandcafe.com/obscure-soiree-8-les-batards-du-roi-darkenhold/",
 "start": "2027-05-22T18:30",
-"summary": "Obscure Soirée #8 avec Les Bâtards du Roi et Darkenhöld.",
+"summary": "Obscure Soirée #8 avec Les Bâtards du Roi et Darkenhöld au Big Band Café.",
 "tags": [
 "soirée"
 ],
@@ -1137,7 +1138,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/11/visuel-SFLS-13.jpeg",
 "page_url": "https://bigbandcafe.com/show-fait-le-son-1-3/",
 "start": "2027-06-18T20:00",
-"summary": "Show Fait le Son #1. Production extérieure.",
+"summary": "Show Fait le Son #1 au Big Band Café, production extérieure.",
 "tags": [],
 "title": "Show Fait le Son #1",
 "venue": "Big Band Café"
@@ -1149,7 +1150,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/11/visuel-SFLS-13.jpeg",
 "page_url": "https://bigbandcafe.com/show-fait-le-son-2-3/",
 "start": "2027-06-19T20:00",
-"summary": "Show Fait le Son #2. Production extérieure.",
+"summary": "Show Fait le Son #2 au Big Band Café, production extérieure.",
 "tags": [],
 "title": "Show Fait le Son #2",
 "venue": "Big Band Café"
@@ -1161,7 +1162,7 @@
 "image": "https://bigbandcafe.com/wp-content/uploads/2026/12/Sans-titre-3.jpg",
 "page_url": "https://bigbandcafe.com/fantastic-negrito/",
 "start": "2027-11-04T20:00",
-"summary": "Concert de Fantastic Negrito avec première partie.",
+"summary": "Concert de Fantastic Negrito avec première partie au Big Band Café.",
 "tags": [],
 "title": "Fantastic Negrito + première partie",
 "venue": "Big Band Café"
@@ -1470,9 +1471,9 @@
 },
 "https://lemolotov.com/agenda/": {
 "day": "2027-01",
-"essai": "2027-01-01",
+"essai": "2027-01-02",
 "hash": "1b0da24a2d4e9d83095677a878c34d1c2e6a4efcbe91a251abf68d677ec0d832",
-"lu": "2027-01-01",
+"lu": "2027-01-02",
 "raw": [
 {
 "audience": "young",
@@ -2120,9 +2121,9 @@
 },
 "https://petitbain.org/agenda/": {
 "day": "2027-01",
-"essai": "2027-01-01",
+"essai": "2027-01-02",
 "hash": "a9a590242d2c79eb9813c27997f04ab872d7d44a79a2f28cc90c940fb87cbd40",
-"lu": "2027-01-01",
+"lu": "2027-01-02",
 "raw": [
 {
 "audience": "all",
@@ -3255,10 +3256,10 @@
 ]
 },
 "https://www.cartonnerie.fr/agenda/": {
-"day": "2026-12",
-"essai": "2026-12-31",
+"day": "2027-01",
+"essai": "2027-01-02",
 "hash": "05ab80b49b5617933cf6bbd2291b76138056ebb7124c025dfb8fad36be5fc997",
-"lu": "2026-12-31",
+"lu": "2027-01-02",
 "raw": [
 {
 "audience": "all",
@@ -3267,7 +3268,7 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/04/adele-fond-blanc-retouche-3-1400x700.jpg",
 "page_url": "https://www.cartonnerie.fr/evenement/adele-castillon/",
 "start": "2027-01-09T20:00",
-"summary": "Concert pop d'Adèle Castillon, samedi 9 janvier à 20h.",
+"summary": "Concert pop d'Adèle Castillon à La Cartonnerie.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/agenda/60-Adele-Castillon",
 "title": "Adèle Castillon",
@@ -3282,7 +3283,7 @@
 "start": "2027-01-12T18:30",
 "summary": "Mardi du Floor avec Collapsing et Sunless Paradox, concert métal.",
 "tags": [],
-"title": "Mardi du Floor : Collapsing + Sunless Paradox",
+"title": "Mardi du Floor : Collapsing, Sunless Paradox",
 "venue": "La Cartonnerie"
 },
 {
@@ -3292,20 +3293,20 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/09/pomme-2-c-nicola-delorme-1400x700.jpg",
 "page_url": "https://www.cartonnerie.fr/evenement/pomme/",
 "start": "2027-01-14T20:00",
-"summary": "Concert chanson pop de Pomme, avec Nina Uzan.",
+"summary": "Concert chanson pop de Pomme, avec Nina Uzan en première partie.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/share/event/111-Pomme",
 "title": "Pomme",
 "venue": "La Cartonnerie"
 },
 {
-"audience": "young",
+"audience": "all",
 "category": "concert",
 "city": "Reims",
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/12/lancement-4-visuel-mish-mash-x-cartonnerie-1400x700.jpg",
 "page_url": "https://www.cartonnerie.fr/evenement/mardi-du-floor-mish-mash-x-marie-klock/",
 "start": "2027-01-19T18:30",
-"summary": "Mardi du Floor avec Marie Klock et DJ Poom, concert couplé à une expo.",
+"summary": "Mardi du Floor : concert et expo avec Marie Klock et DJ Poom.",
 "tags": [],
 "title": "Mardi du Floor : Marie Klock + DJ Poom",
 "venue": "La Cartonnerie"
@@ -3330,10 +3331,10 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/12/aff002-1400x700.png",
 "page_url": "https://www.cartonnerie.fr/evenement/zero-gravity/",
 "start": "2027-01-23T17:00",
-"summary": "Concert hip hop Zero Gravity avec Randy Tchik x Trankil Trankil et guests.",
+"summary": "Concert hip hop Zero Gravity avec Randy Tchik x Trankil Trankil et invités.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/share/event/171-ZERO-GRAVITY",
-"title": "Zero Gravity",
+"title": "Zero Gravity : Randy Tchik x Trankil Trankil + guests",
 "venue": "La Cartonnerie"
 },
 {
@@ -3343,7 +3344,7 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/12/photo-1-joa-1400x700.jpg",
 "page_url": "https://www.cartonnerie.fr/evenement/mardi-du-floor-mish-mash-x-marie-klock-2/",
 "start": "2027-01-26T18:30",
-"summary": "Mardi du Floor avec The Wooden Wolf, folk, avec vernissage.",
+"summary": "Mardi du Floor avec The Wooden Wolf, concert folk et vernissage.",
 "tags": [],
 "title": "Mardi du Floor : The Wooden Wolf",
 "venue": "La Cartonnerie"
@@ -3368,10 +3369,10 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2024/06/benplg-by-kela-redim-1400x700.jpg",
 "page_url": "https://www.cartonnerie.fr/evenement/ben-plg/",
 "start": "2027-01-28T20:00",
-"summary": "Concert rap de BEN plg, avec Mathilde.",
+"summary": "Concert rap de BEN PLG, avec Mathilde.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/agenda/56-Ben-PLG",
-"title": "BEN plg",
+"title": "BEN PLG",
 "venue": "La Cartonnerie"
 },
 {
@@ -3397,7 +3398,7 @@
 "summary": "Concert expérimental de Seb Brun.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/share/event/136-Seb-Brun",
-"title": "Murmurations : Eventually Everything, Seb Brun",
+"title": "Murmurations – Eventually Everything – Seb Brun",
 "venue": "La Cartonnerie"
 },
 {
@@ -3407,23 +3408,10 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/11/likorn-lab-1400x700.jpg",
 "page_url": "https://www.cartonnerie.fr/evenement/faraway-dj-likorn/",
 "start": "2027-02-03T15:00",
-"summary": "Spectacle jeune public avec DJ Likorn, DJ multi-esthétiques.",
+"summary": "Spectacle jeune public avec DJ Likorn, séances à 15h et 18h30.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/share/event/114-DJ-Likorn",
-"title": "Faraway – DJ Likorn (séance 15h)",
-"venue": "La Cartonnerie"
-},
-{
-"audience": "family",
-"category": "family",
-"city": "Reims",
-"image": "https://www.cartonnerie.fr/wp-content/uploads/2026/11/likorn-lab-1400x700.jpg",
-"page_url": "https://www.cartonnerie.fr/evenement/faraway-dj-likorn/",
-"start": "2027-02-03T18:30",
-"summary": "Spectacle jeune public avec DJ Likorn, DJ multi-esthétiques.",
-"tags": [],
-"ticket_url": "https://billetterie.cartonnerie.fr/share/event/114-DJ-Likorn",
-"title": "Faraway – DJ Likorn (séance 18h30)",
+"title": "Faraway : DJ Likorn",
 "venue": "La Cartonnerie"
 },
 {
@@ -3433,7 +3421,7 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/12/champagne-ardenne-1-champagne-ardenne-1400x700.jpg",
 "page_url": "https://www.cartonnerie.fr/evenement/les-inouis-du-printemps-de-bourges-audition-champagne-ardenne-2027/",
 "start": "2027-02-04T18:30",
-"summary": "Audition Champagne-Ardenne des Inouïs du Printemps de Bourges, multi-esthétiques.",
+"summary": "Audition Champagne-Ardenne des Inouïs du Printemps de Bourges, concert multi-esthétique.",
 "tags": [],
 "ticket_url": "https://billetterie.seetickets.fr/les-inouis-2027-du-printemps-de-bourges-credit-mutuel-concert-la-cartonnerie-reims-04-fevrier-2027-css5-lesinouisduprintempsdebourges-pg101-ri12031007.html",
 "title": "Les Inouïs du Printemps de Bourges : Audition Champagne-Ardenne",
@@ -3446,7 +3434,7 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/05/nicko-guihal-2-1400x700.jpg",
 "page_url": "https://www.cartonnerie.fr/evenement/skip-the-use/",
 "start": "2027-02-06T20:00",
-"summary": "Concert pop-rock de Skip The Use, avec Imparfait.",
+"summary": "Concert pop-rock de Skip The Use, avec IMPARFAIT.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/agenda/74-Skip-the-Use",
 "title": "Skip The Use",
@@ -3459,7 +3447,7 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2024/09/488256473-1092090686282722-591423257833609737-n-1400x700.jpg",
 "page_url": "https://www.cartonnerie.fr/evenement/les-ateliers-slam-com-8/",
 "start": "2027-02-09T20:00",
-"summary": "Atelier slam proposé par slam.com.",
+"summary": "Atelier slam à La Cartonnerie.",
 "tags": [],
 "title": "Les ateliers slam.com",
 "venue": "La Cartonnerie"
@@ -3474,7 +3462,7 @@
 "summary": "Concert rock de PAMELA, avec The Last Internationale.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/agenda/85-Pamela",
-"title": "PAMELA",
+"title": "PAMELA, The Last Internationale",
 "venue": "La Cartonnerie"
 },
 {
@@ -3497,7 +3485,7 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/12/carre-sr-1400x700.png",
 "page_url": "https://www.cartonnerie.fr/evenement/super-rush-2/",
 "start": "2027-02-13T21:00",
-"summary": "Concert techno / trance de Super Rush, avec OMAKS, MYU:SA B2B NØNAME, NEVERMIND, LYLY AND MABELL.",
+"summary": "Concert techno / trance avec OMAKS, MYU:SA B2B NØNAME, NEVERMIND, LYLY AND MABELL.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/share/event/162-Super-Rush-02",
 "title": "Super Rush",
@@ -3526,7 +3514,7 @@
 "summary": "Concert métal de Revnoir, avec Ice Sealed Eyes et BLYGHT.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/agenda/57-Revnoir",
-"title": "Revnoir",
+"title": "Revnoir, Ice Sealed Eyes, BLYGHT",
 "venue": "La Cartonnerie"
 },
 {
@@ -3549,10 +3537,10 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/12/hd-visu-portrait-textes-1400x700.jpg",
 "page_url": "https://www.cartonnerie.fr/evenement/combuzik/",
 "start": "2027-02-20T21:00",
-"summary": "Concert hard techno Combuzik, avec A5KM, Emma Ollivary, BR-ED et After VI b2b Mymyx.",
+"summary": "Concert hard techno Combuzik avec A5KM, Emma Ollivary, BR-ED et After VI b2b Mymyx.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/share/event/161-Combuzik-01",
-"title": "Combuzik",
+"title": "Combuzik : A5KM x Emma Ollivary x BR-ED x After VI b2b Mymyx",
 "venue": "La Cartonnerie"
 },
 {
@@ -3582,7 +3570,7 @@
 "venue": "La Cartonnerie"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Reims",
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/09/fabien-coste-3-redim-1400x700.jpg",
@@ -3601,7 +3589,7 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/09/cover-tour-1400x700.jpeg",
 "page_url": "https://www.cartonnerie.fr/evenement/aupinard/",
 "start": "2027-02-26T20:00",
-"summary": "Concert RnB / bossa nova d'Aupinard.",
+"summary": "Concert R&B / bossa nova d'Aupinard.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/share/event/98-Aupinard",
 "title": "Aupinard",
@@ -3627,14 +3615,14 @@
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/12/sans-titre-1-1400x700.png",
 "page_url": "https://www.cartonnerie.fr/evenement/pop-women-alma-rechtman-ofe-maddy-street/",
 "start": "2027-03-05T20:00",
-"summary": "Festival Pop Women avec Alma Rechtman, Ofé et Maddy Street, pop-rock.",
+"summary": "Pop Women Festival avec Alma Rechtman, Ofé et Maddy Street, concert pop-rock.",
 "tags": [],
 "ticket_url": "https://billetterie.cartonnerie.fr/share/event/155-Pop-Women-Alma-Rechtman",
 "title": "Pop Women Festival : Alma Rechtman, Ofé, Maddy Street",
 "venue": "La Cartonnerie"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Reims",
 "image": "https://www.cartonnerie.fr/wp-content/uploads/2026/09/ge-2-redim-1400x700.png",
@@ -3684,14 +3672,130 @@
 "ticket_url": "https://billetterie.cartonnerie.fr/agenda/68-Ayron-Jones",
 "title": "Ayron Jones",
 "venue": "La Cartonnerie"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Reims",
+"image": "https://www.cartonnerie.fr/wp-content/uploads/2026/05/hooverphonicfeatneomiecharliedekeersmaecker4770-1400x700.jpg",
+"page_url": "https://www.cartonnerie.fr/evenement/hooverphonic/",
+"start": "2027-03-21T19:00",
+"summary": "Concert rock de Hooverphonic.",
+"tags": [],
+"ticket_url": "https://billetterie.cartonnerie.fr/agenda/69-Hooverphonic",
+"title": "Hooverphonic",
+"venue": "La Cartonnerie"
+},
+{
+"audience": "all",
+"category": "concert",
+"city": "Reims",
+"image": "https://www.cartonnerie.fr/wp-content/uploads/2026/05/jahneration2027-credit-clarajanoyer-1400x700.png",
+"page_url": "https://www.cartonnerie.fr/evenement/jahneration/",
+"start": "2027-03-26T20:00",
+"summary": "Concert reggae de Jahneration.",
+"tags": [],
+"ticket_url": "https://billetterie.cartonnerie.fr/agenda/70-Jahneration",
+"title": "Jahneration",
+"venue": "La Cartonnerie"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Reims",
+"image": "https://www.cartonnerie.fr/wp-content/uploads/2026/04/2-assassin-photo-press-sans-logo-c-sixtine-raider-1400x700.jpeg",
+"page_url": "https://www.cartonnerie.fr/evenement/assassin/",
+"start": "2027-04-01T20:00",
+"summary": "Concert rap d'Assassin, avec Triptik.",
+"tags": [],
+"ticket_url": "https://billetterie.cartonnerie.fr/agenda/71-Assassin",
+"title": "Assassin, Triptik",
+"venue": "La Cartonnerie"
+},
+{
+"audience": "all",
+"category": "concert",
+"city": "Reims",
+"image": "https://www.cartonnerie.fr/wp-content/uploads/2026/06/single-3000x3000-dominique-a-spirales-1-redim-1400x700.jpg",
+"page_url": "https://www.cartonnerie.fr/evenement/dominique-a/",
+"start": "2027-04-02T20:00",
+"summary": "Concert chanson de Dominique A.",
+"tags": [],
+"ticket_url": "https://billetterie.cartonnerie.fr/agenda/80-Dominique-A",
+"title": "Dominique A",
+"venue": "La Cartonnerie"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Reims",
+"image": "https://www.cartonnerie.fr/wp-content/uploads/2026/10/igorrr-promo-2026-by-aurore-angelique-redim-1400x700.jpg",
+"page_url": "https://www.cartonnerie.fr/evenement/igorrr-secret-chiefs-3-fange/",
+"start": "2027-04-03T20:00",
+"summary": "Concert métal d'Igorrr, avec Secret Chiefs 3 et FANGE.",
+"tags": [],
+"ticket_url": "https://billetterie.cartonnerie.fr/share/event/123-IGORRR-SECRET-CHIEFS-3-FANGE",
+"title": "Igorrr, Secret Chiefs 3, FANGE",
+"venue": "La Cartonnerie"
+},
+{
+"audience": "all",
+"category": "workshop",
+"city": "Reims",
+"image": "https://www.cartonnerie.fr/wp-content/uploads/2024/09/488256473-1092090686282722-591423257833609737-n-1400x700.jpg",
+"page_url": "https://www.cartonnerie.fr/evenement/les-ateliers-slam-com-9/",
+"start": "2027-04-06T20:00",
+"summary": "Atelier slam à La Cartonnerie.",
+"tags": [],
+"title": "Les ateliers slam.com",
+"venue": "La Cartonnerie"
+},
+{
+"audience": "all",
+"category": "concert",
+"city": "Reims",
+"image": "https://www.cartonnerie.fr/wp-content/uploads/2026/11/260922-clara-yse-look-01-0400-1-1-1400x700.jpg",
+"page_url": "https://www.cartonnerie.fr/evenement/clara-yse/",
+"start": "2027-04-07T20:00",
+"summary": "Concert chanson de Clara Ysé.",
+"tags": [],
+"ticket_url": "https://billetterie.cartonnerie.fr/share/event/152-Clara-Yse",
+"title": "Clara Ysé",
+"venue": "La Cartonnerie"
+},
+{
+"audience": "all",
+"category": "concert",
+"city": "Reims",
+"image": "https://www.cartonnerie.fr/wp-content/uploads/2026/10/loic-libre-1400x700.png",
+"page_url": "https://www.cartonnerie.fr/evenement/loic-nottet/",
+"start": "2027-04-08T20:00",
+"summary": "Concert chanson de Loïc Nottet.",
+"tags": [],
+"ticket_url": "https://billetterie.cartonnerie.fr/share/event/124-Loic-Nottet",
+"title": "Loïc Nottet",
+"venue": "La Cartonnerie"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Reims",
+"image": "https://www.cartonnerie.fr/wp-content/uploads/2026/06/copy-of-announce-redim-1400x700.jpg",
+"page_url": "https://www.cartonnerie.fr/evenement/rodrigo-y-gabriela/",
+"start": "2027-04-09T20:00",
+"summary": "Concert rock de Rodrigo Y Gabriela, avec midori jaeger.",
+"tags": [],
+"ticket_url": "https://billetterie.cartonnerie.fr/agenda/88-Rodrigo-Y-Gabriela",
+"title": "Rodrigo Y Gabriela, midori jaeger",
+"venue": "La Cartonnerie"
 }
 ]
 },
 "https://www.jokerspubangers.com/jokers-pub-angers-programmation.php": {
-"day": "2026-12",
-"essai": "2026-12-31",
+"day": "2027-01",
+"essai": "2027-01-02",
 "hash": "f5cd97fa59f466517bf14db22897a3d0e5d80a8e3f7d2735abc06c52b13b1de4",
-"lu": "2026-12-31",
+"lu": "2027-01-02",
 "raw": [
 {
 "audience": "all",
@@ -3701,29 +3805,27 @@
 "free": true,
 "image": "https://www.jokerspubangers.com/uploads/v_retransmissionsport_angers.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-retransmissions-sportives-1590.html",
+"price_from": 0,
 "start": "2026-12-21",
-"summary": "Retransmissions sportives au Joker's Pub, entrée gratuite.",
+"summary": "Retransmissions sportives à l'entrée gratuite, du 21 décembre au 3 janvier.",
 "tags": [
 "gratuit",
 "sportif"
 ],
-"title": "RETRANSMISSIONS SPORTIVES",
-"venue": "Joker's Pub"
+"title": "Retransmissions sportives"
 },
 {
 "audience": "all",
-"category": "theatre",
+"category": "party",
 "city": "Angers",
+"free": false,
 "image": "https://www.jokerspubangers.com/uploads/v_drag_angers.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-premiers-strass-1761.html",
 "price_from": 6,
 "start": "2027-01-07T20:00",
-"summary": "Scène ouverte drag au Joker's Pub, tarif unique 6 €.",
-"tags": [
-"découverte"
-],
-"title": "PREMIERS STRASS",
-"venue": "Joker's Pub"
+"summary": "Scène ouverte drag, tarif unique 6 €.",
+"tags": [],
+"title": "Premiers Strass"
 },
 {
 "audience": "young",
@@ -3732,27 +3834,27 @@
 "free": true,
 "image": "https://www.jokerspubangers.com/uploads/v_dj_set_angers_(3)_12.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-creature-with-guests-1770.html",
+"price_from": 0,
 "start": "2027-01-07T23:00",
-"summary": "DJ set Boum Drag Techno Pop au Joker's Pub, entrée gratuite.",
+"summary": "DJ set Boum Drag Techno Pop, entrée gratuite.",
 "tags": [
-"soirée",
-"gratuit"
+"gratuit",
+"soirée"
 ],
-"title": "CREATURE WITH GUESTS",
-"venue": "Joker's Pub"
+"title": "Creature with guests"
 },
 {
 "audience": "young",
 "category": "concert",
 "city": "Angers",
+"free": false,
 "image": "https://www.jokerspubangers.com/uploads/v_concert_angers_22.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-rubin-steiner-1756.html",
 "price_from": 8.5,
 "start": "2027-01-08T20:30",
-"summary": "Concert Krautrock, Electronics et No Wave au Joker's Pub.",
+"summary": "Krautrock, electronics, no wave : réservation 8,5 €, au guichet 10 €.",
 "tags": [],
-"title": "RUBIN STEINER",
-"venue": "Joker's Pub"
+"title": "Rubin Steiner"
 },
 {
 "audience": "young",
@@ -3761,30 +3863,30 @@
 "free": true,
 "image": "https://www.jokerspubangers.com/uploads/v_bable_dj_set_0_0.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-qwerty-set-1760.html",
+"price_from": 0,
 "start": "2027-01-08T23:00",
-"summary": "DJ set rock, electro et techno au Joker's Pub, entrée gratuite.",
+"summary": "DJ set rock, electro et techno, entrée gratuite.",
 "tags": [
-"soirée",
-"gratuit"
+"gratuit",
+"soirée"
 ],
-"title": "QWERTY DJ SET",
-"venue": "Joker's Pub"
+"title": "Qwerty DJ Set"
 },
 {
 "audience": "all",
 "category": "concert",
 "city": "Angers",
+"free": false,
 "image": "https://www.jokerspubangers.com/uploads/v_open_mic_0.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-open-mic-tour-1766.html",
 "price_from": 3,
 "start": "2027-01-12T19:00",
-"summary": "Tremplin musical au Joker's Pub, tarif unique 3 €.",
+"summary": "Tremplin musical, tarif unique 3 €.",
 "tags": [
 "découverte"
 ],
 "ticket_url": "https://lechabada.com/evenement/open-mic-tour-au-jokers-pub/",
-"title": "OPEN MIC TOUR",
-"venue": "Joker's Pub"
+"title": "Open Mic Tour"
 },
 {
 "audience": "young",
@@ -3793,27 +3895,27 @@
 "free": true,
 "image": "https://www.jokerspubangers.com/uploads/v_dj_set_angers_(3)_11.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-jeune-walt-1767.html",
+"price_from": 0,
 "start": "2027-01-14T23:00",
-"summary": "DJ set Disco, House et Acid au Joker's Pub, entrée gratuite.",
+"summary": "DJ set disco, house et acid, entrée gratuite.",
 "tags": [
-"soirée",
-"gratuit"
+"gratuit",
+"soirée"
 ],
-"title": "JEUNE WALT",
-"venue": "Joker's Pub"
+"title": "Jeune Walt"
 },
 {
 "audience": "young",
 "category": "concert",
 "city": "Angers",
+"free": false,
 "image": "https://www.jokerspubangers.com/uploads/v_concert_angers_20.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-the-flying-bones-+-deer-acid-1745.html",
 "price_from": 9,
 "start": "2027-01-15T20:00",
-"summary": "Concert Psych Math Rock et Noise Rock au Joker's Pub.",
+"summary": "Psych math rock et noise rock : réservation 9 €, au guichet 10,5 €.",
 "tags": [],
-"title": "THE FLYING BONES + DEER ON ACID",
-"venue": "Joker's Pub"
+"title": "The Flying Bones + Deer on Acid"
 },
 {
 "audience": "young",
@@ -3822,14 +3924,14 @@
 "free": true,
 "image": "https://www.jokerspubangers.com/uploads/v_dj_set_angers_(3)_10.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-!-pop-pop-presente-ans-rock-1762.html",
+"price_from": 0,
 "start": "2027-01-15T23:00",
-"summary": "DJ set Oh ! Pop Pop présente 75 ans de rock au Joker's Pub, entrée gratuite.",
+"summary": "Dj set présenté par Oh! Pop Pop autour de 75 ans de rock, entrée gratuite.",
 "tags": [
-"soirée",
-"gratuit"
+"gratuit",
+"soirée"
 ],
-"title": "Oh ! Pop Pop présente 75 ans de rock",
-"venue": "Joker's Pub"
+"title": "Oh! Pop Pop présente 75 ans de rock"
 },
 {
 "audience": "young",
@@ -3838,27 +3940,27 @@
 "free": true,
 "image": "https://www.jokerspubangers.com/uploads/v_dj_set_angers_(3)_14.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-lossia-set-1776.html",
+"price_from": 0,
 "start": "2027-01-21T23:00",
-"summary": "DJ set Hard Bounce au Joker's Pub, entrée gratuite.",
+"summary": "DJ set hard bounce, entrée gratuite.",
 "tags": [
-"soirée",
-"gratuit"
+"gratuit",
+"soirée"
 ],
-"title": "LOSSIA DJ SET",
-"venue": "Joker's Pub"
+"title": "Lossia DJ Set"
 },
 {
 "audience": "young",
 "category": "concert",
 "city": "Angers",
+"free": false,
 "image": "https://www.jokerspubangers.com/uploads/v_concert_angers_23.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-flame-parade-+-lou-leon-1757.html",
 "price_from": 8.5,
 "start": "2027-01-22T20:00",
-"summary": "Concert Indie Rock Dreamgaze et Indie Folk Chanson au Joker's Pub.",
+"summary": "Indie rock dreamgaze et indie folk chanson : réservation 8,5 €, au guichet 10 €.",
 "tags": [],
-"title": "FLAME PARADE + LOU LEON",
-"venue": "Joker's Pub"
+"title": "Flame Parade + Lou Leon"
 },
 {
 "audience": "young",
@@ -3867,29 +3969,29 @@
 "free": true,
 "image": "https://www.jokerspubangers.com/uploads/v_dj_set_angers_(3)_6_0.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-eddy-sco-set-1772.html",
+"price_from": 0,
 "start": "2027-01-22T23:00",
-"summary": "DJ set Disco et Groove au Joker's Pub, entrée gratuite.",
+"summary": "DJ set disco et groove, entrée gratuite.",
 "tags": [
-"soirée",
-"gratuit"
+"gratuit",
+"soirée"
 ],
-"title": "EDDY SCO DJ SET",
-"venue": "Joker's Pub"
+"title": "Eddy Sco DJ Set"
 },
 {
 "audience": "all",
-"category": "culture",
+"category": "geek",
 "city": "Angers",
 "free": true,
 "image": "https://www.jokerspubangers.com/uploads/v_jeu_angers_(1)_1.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-deaf-test-premiers-plans-1774.html",
+"price_from": 0,
 "start": "2027-01-24T18:00",
-"summary": "Jeu musical au Joker's Pub, gratuit sur réservation.",
+"summary": "Jeu musical, gratuit sur réservation.",
 "tags": [
 "gratuit"
 ],
-"title": "DEAF TEST PREMIERS PLANS",
-"venue": "Joker's Pub"
+"title": "Deaf Test Premiers Plans"
 },
 {
 "audience": "all",
@@ -3898,28 +4000,28 @@
 "free": true,
 "image": "https://www.jokerspubangers.com/uploads/v_jam_session_angers_1_0.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-jam-session-angers-1775.html",
-"start": "2027-01-24T18:00",
-"summary": "Jam session d'improvisation musicale au Joker's Pub, entrée gratuite.",
+"price_from": 0,
+"start": "2027-01-26T19:30",
+"summary": "Improvisation musicale, entrée gratuite.",
 "tags": [
-"gratuit",
-"créatif"
+"gratuit"
 ],
-"title": "JAM SESSION ANGERS",
-"venue": "Joker's Pub"
+"title": "Jam Session Angers"
 },
 {
 "audience": "all",
-"category": "culture",
+"category": "geek",
 "city": "Angers",
 "free": true,
 "image": "https://www.jokerspubangers.com/uploads/v_jeu_angers_(1)_0.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-blind-test-premiers-plans-1773.html",
-"start": "2027-01-26T19:30",
-"summary": "Blind test musical au Joker's Café, entrée gratuite.",
+"price_from": 0,
+"start": "2027-01-28T18:30",
+"summary": "Jeu musical au Joker's Café, entrée gratuite.",
 "tags": [
 "gratuit"
 ],
-"title": "BLIND TEST PREMIERS PLANS",
+"title": "Blind Test Premiers Plans",
 "venue": "Joker's Café"
 },
 {
@@ -3929,27 +4031,27 @@
 "free": true,
 "image": "https://www.jokerspubangers.com/uploads/v_dj_set_angers_(3)_13.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-frag-1771.html",
+"price_from": 0,
 "start": "2027-01-28T23:00",
-"summary": "DJ set Bouncy, Hard Trance, Techno et Acid au Joker's Pub, entrée gratuite.",
+"summary": "DJ set bouncy, hard trance, techno et acid, entrée gratuite.",
 "tags": [
-"soirée",
-"gratuit"
+"gratuit",
+"soirée"
 ],
-"title": "FRAG",
-"venue": "Joker's Pub"
+"title": "Frag"
 },
 {
 "audience": "young",
 "category": "concert",
 "city": "Angers",
+"free": false,
 "image": "https://www.jokerspubangers.com/uploads/v_concert_angers_24.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-goodbye-karelle-1759.html",
 "price_from": 8.5,
 "start": "2027-01-29T20:30",
-"summary": "Concert Hip Hop Lofi et Alt Pop au Joker's Pub.",
+"summary": "Hip hop lofi et alt pop : réservation 8,5 €, au guichet 10 €.",
 "tags": [],
-"title": "GOODBYE KARELLE",
-"venue": "Joker's Pub"
+"title": "Goodbye Karelle"
 },
 {
 "audience": "young",
@@ -3958,102 +4060,100 @@
 "free": true,
 "image": "https://www.jokerspubangers.com/uploads/v_dj_set_angers_(1)_14.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-say-loud-set-+-projection-1777.html",
+"price_from": 0,
 "start": "2027-01-29T23:00",
-"summary": "DJ set avec projection Fête Music Only au Joker's Pub, entrée gratuite.",
+"summary": "DJ set et projection, fête Music Only, entrée gratuite.",
 "tags": [
-"soirée",
-"gratuit"
+"gratuit",
+"soirée"
 ],
-"title": "SAY LOUD DJ SET + PROJECTION PREMIERS PLANS",
-"venue": "Joker's Pub"
+"title": "Say Loud DJ Set + Projection Premiers Plans"
 },
 {
 "audience": "young",
-"category": "party",
+"category": "concert",
 "city": "Angers",
+"free": false,
 "image": "https://www.jokerspubangers.com/uploads/v_concert_angers_13.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-body-horror-1714.html",
 "price_from": 7.5,
 "start": "2027-01-31T18:00",
-"summary": "Soirée Rave Punk au Joker's Pub.",
-"tags": [
-"soirée"
-],
-"title": "BODY HORROR",
-"venue": "Joker's Pub"
+"summary": "Rave punk : réservation 7,5 €, au guichet 9 €.",
+"tags": [],
+"title": "Body Horror"
 },
 {
 "audience": "young",
 "category": "concert",
 "city": "Angers",
+"free": false,
 "image": "https://www.jokerspubangers.com/uploads/v_concertangers.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-the-love-buzz-1744.html",
 "price_from": 8,
 "start": "2027-02-19T20:30",
-"summary": "Concert Power Pop au Joker's Pub.",
+"summary": "Power pop : réservation 8 €, au guichet 9,5 €.",
 "tags": [],
-"title": "THE LOVE BUZZ",
-"venue": "Joker's Pub"
+"title": "The Love Buzz"
 },
 {
 "audience": "young",
 "category": "concert",
 "city": "Angers",
+"free": false,
 "image": "https://www.jokerspubangers.com/uploads/v_concert_angers_17.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-memorials-1737.html",
 "price_from": 7.5,
 "start": "2027-03-23T20:30",
-"summary": "Concert Krautrock et Psych folk au Joker's Pub.",
+"summary": "Krautrock et psych folk : réservation 7,5 €, au guichet 9 €.",
 "tags": [],
-"title": "MEMORIALS",
-"venue": "Joker's Pub"
+"title": "Memorials"
 },
 {
 "audience": "young",
 "category": "concert",
 "city": "Angers",
+"free": false,
 "image": "https://www.jokerspubangers.com/uploads/v_concert_angers_25.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-mnnqns-1765.html",
 "price_from": 14.5,
 "start": "2027-04-02T20:30",
-"summary": "Concert Rock, Post Punk et Space Rock au Joker's Pub.",
+"summary": "Rock, post punk et space rock : réservation 14,5 €, au guichet 16 €.",
 "tags": [],
-"title": "MNNQNS",
-"venue": "Joker's Pub"
+"title": "MNNQNS"
 },
 {
 "audience": "young",
 "category": "concert",
 "city": "Angers",
+"free": false,
 "image": "https://www.jokerspubangers.com/uploads/v_concert_angers_(1)_2.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-web-1768.html",
 "price_from": 20,
 "start": "2027-04-04T18:00",
-"summary": "Concert de rock français au Joker's Pub, tarif unique 20 €.",
+"summary": "Rock français, tarif unique 20 €.",
 "tags": [],
-"title": "WEB",
-"venue": "Joker's Pub"
+"title": "WEB"
 },
 {
-"audience": "young",
+"audience": "all",
 "category": "concert",
 "city": "Angers",
+"free": false,
 "image": "https://www.jokerspubangers.com/uploads/v_concert_angers_14_0.jpg",
 "page_url": "https://www.jokerspubangers.com/jokers-concert-programmation-oda.-1764.html",
 "price_from": 9.5,
 "start": "2027-04-23T20:30",
-"summary": "Concert indie folk au Joker's Pub.",
+"summary": "Indie folk : réservation 9,5 €, au guichet 11 €.",
 "tags": [],
-"title": "ODA.",
-"venue": "Joker's Pub"
+"title": "ODA."
 }
 ]
 },
 "https://www.la-belle-electrique.com/fr/programmation": {
-"day": "2026-12",
-"essai": "2026-12-31",
-"hash": "72d92c43970e99e676f41a653d3cef4f8aafcd39ccf53453df4e7cd9b59c0224",
-"lu": "2026-12-31",
+"day": "2027-01",
+"essai": "2027-01-02",
+"hash": "bfbc7b2ff6fef0d2d44c9ed687a4d3ca6f5b988ffe164911bf949b05e0b9d6db",
+"lu": "2027-01-02",
 "raw": [
 {
 "audience": "young",
@@ -4062,35 +4162,36 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x536_crop_center-center_100_none/template-ANNONCE-BAR4_2026-12-16-135852_ukfv.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-maldito-latino",
 "start": "2027-01-05T20:00",
-"summary": "DJ sets Reggaeton, Cumbia et Funk à La Face B.",
+"summary": "Apéromix avec DJ sets reggaeton, cumbia et funk.",
 "tags": [
-"afterwork"
+"soirée"
 ],
 "title": "Apéromix • Maldito Latino",
 "venue": "La Face B"
 },
 {
 "audience": "family",
-"category": "workshop",
+"category": "family",
 "city": "Grenoble",
 "end": "2027-01-06T16:30",
-"image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINIASITE-FAMILLE-BEYTI5.jpg",
+"image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-FAMILLE-BEYTI5.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/mercredi-famille-la-face-b-beyti",
 "start": "2027-01-06T15:00",
-"summary": "Atelier parents-enfants dans le cadre du Mercredi Famille à La Face B.",
+"summary": "Atelier parents-enfants proposé dans le cadre du Mercredi Famille.",
 "tags": [],
-"title": "Atelier Parents-enfants Tiggaz ⵜⵉⴳⴳⴰⵣ - Mercredi Famille • La Face B",
+"title": "Atelier Parents-enfants Tiggaz ⵜⵉⴳⴳⴰⵣ - Mercredi Famille",
 "venue": "La Face B"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Grenoble",
 "free": true,
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINIATURE-SITE_JOUR-1_2026-12-18-094447_itqt.png",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/inauguration-salle-de-concert-la-face-b-jour-1",
+"price_from": 0,
 "start": "2027-01-08T19:00",
-"summary": "Inauguration de La Face B avec Électro, Punk, Cumbia et Musiques du monde, entrée gratuite.",
+"summary": "Inauguration de La Face B, entrée gratuite : électro, punk, cumbia et musiques du monde.",
 "tags": [
 "gratuit"
 ],
@@ -4104,8 +4205,9 @@
 "free": true,
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINIATURE-SITE_JOUR-2_2026-12-18-094634_htgq.png",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/inauguration-salle-de-concert-la-face-b-jour-2",
+"price_from": 0,
 "start": "2027-01-09T19:00",
-"summary": "Deuxième jour d'inauguration de La Face B avec Électro et Rock, entrée gratuite.",
+"summary": "Deuxième jour d'inauguration de La Face B, entrée gratuite : électro et rock.",
 "tags": [
 "gratuit"
 ],
@@ -4120,12 +4222,12 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/belle-2260x1500-texte.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/grabuge-a-la-belle-2",
 "start": "2027-01-09T23:00",
-"summary": "Soirée électro Tekno / Hardcore en Grande salle, de 23h à 5h30.",
+"summary": "Soirée électro tekno et hardcore en Grande salle, de 23h à 5h30.",
 "tags": [
 "soirée"
 ],
 "title": "GRABUGE À LA BELLE #2",
-"venue": "Grande salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "young",
@@ -4134,9 +4236,9 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINIA-SITE_2026-12-17-162352_dtfu.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-xtra-vision",
 "start": "2027-01-12T20:30",
-"summary": "Apéromix DJ sets Afrobeat, Hip-hop et Électro à La Face B pour la launch party de XTRA VISION.",
+"summary": "Apéromix et launch party XTRA VISION avec DJ sets afrobeat, hip-hop et électro.",
 "tags": [
-"afterwork"
+"soirée"
 ],
 "title": "Apéromix • XTRA VISION LAUNCH PARTY",
 "venue": "La Face B"
@@ -4148,10 +4250,10 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-ADELE_CASTIL.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/adele-castillon",
 "start": "2027-01-15T20:00",
-"summary": "Concert chanson / pop, complet.",
+"summary": "Concert chanson et pop d'Adèle Castillon. Complet.",
 "tags": [],
-"title": "COMPLET • Adèle Castillon",
-"venue": "Grande Salle"
+"title": "Adèle Castillon",
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "all",
@@ -4160,7 +4262,7 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/v2_2026-11-06-111116_kbuw.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-edouard-bielle",
 "start": "2027-01-15T20:00",
-"summary": "Concert pop / chanson française à La Face B.",
+"summary": "Concert pop et chanson française d'Edouard Bielle à La Face B.",
 "tags": [],
 "title": "La Face B • Edouard Bielle",
 "venue": "La Face B"
@@ -4173,15 +4275,15 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/BANNIERE-TITRE-min.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/la-fievre-g-ville-tothe-world",
 "start": "2027-01-16T22:00",
-"summary": "Soirée Hip-Hop / Afro en Grande salle, de 22h à 4h.",
+"summary": "Soirée hip-hop et afro en Grande salle, de 22h à 4h.",
 "tags": [
 "soirée"
 ],
 "title": "La Fièvre d'Hiver",
-"venue": "Grande salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
-"audience": "adult",
+"audience": "all",
 "category": "workshop",
 "city": "Grenoble",
 "end": "2027-01-19T15:00",
@@ -4200,10 +4302,10 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-POMME.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/pomme",
 "start": "2027-01-21T20:00",
-"summary": "Concert pop, complet.",
+"summary": "Concert pop de Pomme. Complet.",
 "tags": [],
-"title": "COMPLET • Pomme",
-"venue": "Grande Salle"
+"title": "Pomme",
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "all",
@@ -4212,10 +4314,10 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-ZELIE.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/zelie",
 "start": "2027-01-22T20:00",
-"summary": "Concert pop / alternative avec Zélie et Marie Jay, complet.",
+"summary": "Concert pop et alternative de Zélie avec Marie Jay. Complet.",
 "tags": [],
-"title": "COMPLET • Zélie + Marie Jay",
-"venue": "Grande Salle"
+"title": "Zélie + Marie Jay",
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "young",
@@ -4225,37 +4327,37 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/COVER_SITE_NUITS_LBE2027-acidpach-enko-ind-gs.esk-kateu.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/acidpach-enko-vs-ind-gs-esk-kateu",
 "start": "2027-01-23T23:00",
-"summary": "Soirée Electro Tekno en Grande salle, de 23h à 5h30.",
+"summary": "Soirée tekno en Grande salle, de 23h à 5h30, avec Acidpach, Enko, Ind, GS.Esk et Kateu.",
 "tags": [
 "soirée"
 ],
 "title": "ACIDPACH + ENKO vs IND + GS.ESK + KATEU",
-"venue": "Grande salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
-"audience": "adult",
+"audience": "all",
 "category": "workshop",
 "city": "Grenoble",
 "end": "2027-01-26T22:00",
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/18.04.2025-BIFURK-086-1.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/cuvee-grenobloise-regime-intermittence",
 "start": "2027-01-26T19:00",
-"summary": "Formation sur le régime de l'intermittence à La correspondance.",
+"summary": "Formation sur le régime de l'intermittence.",
 "tags": [],
 "title": "Cuvée Grenobloise • Le régime de l'intermittence",
 "venue": "La correspondance"
 },
 {
 "audience": "family",
-"category": "family",
+"category": "theatre",
 "city": "Grenoble",
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-EKLA.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/ekla",
 "start": "2027-01-27T09:45",
-"summary": "Spectacle jeune public en Grande Salle.",
+"summary": "Spectacle jeune public EKLA! en Grande Salle.",
 "tags": [],
 "title": "EKLA!",
-"venue": "Grande Salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "young",
@@ -4264,10 +4366,10 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-born-bad.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/frustration-arthur-satan-jessica93",
 "start": "2027-01-30T20:00",
-"summary": "Concert rock pour les 20 ans de Born Bad Records, avec Frustration, Arthur Satàn et Jessica93.",
+"summary": "Concert rock pour les 20 ans de Born Bad Records.",
 "tags": [],
 "title": "20 ans Born Bad Records • Frustration + Arthur Satàn + Jessica93",
-"venue": "Grande Salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "all",
@@ -4276,10 +4378,10 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-LADANIVA.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/ladaniva",
 "start": "2027-02-04T20:00",
-"summary": "Concert musiques du monde / pop.",
+"summary": "Concert de Ladaniva, musiques du monde et pop.",
 "tags": [],
 "title": "Ladaniva",
-"venue": "Grande Salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "young",
@@ -4289,23 +4391,21 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-acid-arab.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/acid-arab-live",
 "start": "2027-02-05T20:00",
-"summary": "Concert électro avec Acid Arab, Kasbah et Kbira, complet.",
+"summary": "Concert électro d'Acid Arab avec Kasbah et Kbira. Complet.",
 "tags": [],
-"title": "COMPLET • Acid Arab live + Kasbah + Kbira",
-"venue": "Grande Salle"
+"title": "Acid Arab live + Kasbah + Kbira",
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
-"audience": "adult",
+"audience": "all",
 "category": "workshop",
 "city": "Grenoble",
 "end": "2027-02-06T17:00",
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/2025.-SPEED-MEETING-CUVEE-21.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/cuvee-grenobloise-decouverte-environnement-musiques-actuelles-projet-artistique",
 "start": "2027-02-06T10:00",
-"summary": "Formation de découverte de l'environnement des musiques actuelles pour projets artistiques.",
-"tags": [
-"découverte"
-],
+"summary": "Formation de découverte de l'environnement des musiques actuelles et du projet artistique.",
+"tags": [],
 "title": "Cuvée Grenobloise • Découverte de l'environnement des musiques actuelles",
 "venue": "La Face B"
 },
@@ -4316,10 +4416,10 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-ALOÏSE-SAUVAGE.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/aloise-sauvage",
 "start": "2027-02-06T20:00",
-"summary": "Concert pop / chanson.",
+"summary": "Concert pop et chanson d'Aloïse Sauvage.",
 "tags": [],
 "title": "Aloïse Sauvage",
-"venue": "Grande Salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "young",
@@ -4329,7 +4429,7 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINIA-SITE.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-mac-gyver-shp",
 "start": "2027-02-06T20:00",
-"summary": "Concert dub / électro à La Face B avec Mac Gyver SHP, Marius et Jolie Perspective.",
+"summary": "Concert dub et électro à La Face B avec Mac Gyver SHP, Marius et Jolie Perspective.",
 "tags": [],
 "title": "LA FACE B • MAC GYVER SHP + MARIUS + JOLIE PERSPECTIVE",
 "venue": "La Face B"
@@ -4341,13 +4441,13 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/EVENT-GILLA-BAND_2026-10-13-150202_kvov.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/face-b-gilla-band",
 "start": "2027-02-07T19:00",
-"summary": "Concert punk / rock à La Face B avec Gilla Band et Makeshift Art Bar.",
+"summary": "Concert punk et rock de Gilla Band avec Makeshift Art Bar à La Face B.",
 "tags": [],
 "title": "La Face B • Gilla Band + Makeshift Art Bar",
 "venue": "La Face B"
 },
 {
-"audience": "adult",
+"audience": "all",
 "category": "workshop",
 "city": "Grenoble",
 "end": "2027-02-09T15:00",
@@ -4366,19 +4466,19 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/Photo-A4.png",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/axel-bauer",
 "start": "2027-02-12T20:00",
-"summary": "Concert rock.",
+"summary": "Concert rock d'Axel Bauer.",
 "tags": [],
 "title": "Axel Bauer",
-"venue": "Grande Salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
-"audience": "young",
+"audience": "all",
 "category": "concert",
 "city": "Grenoble",
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-LOWLAND-BROTHERS6.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-lowland-brothers",
 "start": "2027-02-13T20:00",
-"summary": "Concert soul / rock à La Face B avec Lowland Brothers et Alice Russell.",
+"summary": "Concert soul et rock des Lowland Brothers avec Alice Russell à La Face B.",
 "tags": [],
 "title": "La Face B • Lowland Brothers + Alice Russell",
 "venue": "La Face B"
@@ -4396,7 +4496,7 @@
 "soirée"
 ],
 "title": "HADRA · VISION V",
-"venue": "Grande salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "all",
@@ -4405,10 +4505,10 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-LEE-FIELDS.png",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/lee-fields-and-the-expressions",
 "start": "2027-02-19T20:00",
-"summary": "Concert soul / blues / funk.",
+"summary": "Concert soul, blues et funk de Lee Fields and The Expressions.",
 "tags": [],
 "title": "Lee Fields and The Expressions",
-"venue": "Grande Salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "young",
@@ -4417,7 +4517,7 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/variante.png",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-dynamite-shakers",
 "start": "2027-02-20T20:00",
-"summary": "Concert rock à La Face B avec Dynamite Shakers.",
+"summary": "Concert rock des Dynamite Shakers à La Face B.",
 "tags": [],
 "title": "La Face B • Dynamite Shakers",
 "venue": "La Face B"
@@ -4430,12 +4530,12 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/COVER_SITE_NUITS_LBE2027-eczodia-nkn-rouge.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/eczodia-nkn-rouge",
 "start": "2027-02-20T23:55",
-"summary": "Soirée techno en Grande salle, de 23h55 à 5h30.",
+"summary": "Soirée techno en Grande salle, de 23h55 à 5h30, avec Eczodia, NKN et Roüge.",
 "tags": [
 "soirée"
 ],
 "title": "ECZODIA + NKN + ROÜGE",
-"venue": "Grande salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "all",
@@ -4447,7 +4547,7 @@
 "summary": "Concert reggae en hommage à Naâman.",
 "tags": [],
 "title": "Tribute to Naâman",
-"venue": "Grande Salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "all",
@@ -4456,7 +4556,7 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINIASITE-ANA-UNN.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-ada-unn",
 "start": "2027-02-25T20:00",
-"summary": "Release party folk / pop à La Face B avec Ada Unn et Loren 6.",
+"summary": "Release party d'Ada Unn avec Loren 6, folk et pop, à La Face B.",
 "tags": [],
 "title": "Release Party • Ada Unn + Loren 6 • La Face B",
 "venue": "La Face B"
@@ -4468,10 +4568,10 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-jeanjass.jpg",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/jeanjass",
 "start": "2027-02-26T20:00",
-"summary": "Concert rap avec JeanJass et Absolem.",
+"summary": "Concert rap de JeanJass avec Absolem.",
 "tags": [],
 "title": "JeanJass + Absolem",
-"venue": "Grande Salle"
+"venue": "Grande Salle (La Belle Électrique)"
 },
 {
 "audience": "young",
@@ -4480,18 +4580,42 @@
 "image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/SITE.png",
 "page_url": "https://www.la-belle-electrique.com/fr/agenda/tournee-du-coeur",
 "start": "2027-02-27T20:00",
-"summary": "Concert rock / punk de la Tournée du Cœur 3 avec Cachemire, La Phaze et Bob's NoT Dead.",
+"summary": "Concert rock et punk de la Tournée du Cœur 3 avec Cachemire, La Phaze et Bob's NoT Dead.",
 "tags": [],
 "title": "Tournée du Cœur 3 • Cachemire + La Phaze + Bob's NoT Dead",
-"venue": "Grande Salle"
+"venue": "Grande Salle (La Belle Électrique)"
+},
+{
+"audience": "all",
+"category": "concert",
+"city": "Grenoble",
+"image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-FLORA-FISHBA.jpg",
+"page_url": "https://www.la-belle-electrique.com/fr/agenda/flora-fishbach",
+"start": "2027-03-04T20:00",
+"summary": "Concert pop de Flora Fishbach.",
+"tags": [],
+"title": "Flora Fishbach",
+"venue": "Grande Salle (La Belle Électrique)"
+},
+{
+"audience": "all",
+"category": "concert",
+"city": "Grenoble",
+"image": "https://www.la-belle-electrique.com/media/images/events/_536x340_crop_center-center_100_none/MINISITE-zaoui_2026-09-29-083210_wpyk.jpg",
+"page_url": "https://www.la-belle-electrique.com/fr/agenda/zaoui",
+"start": "2027-03-05T20:00",
+"summary": "Concert chanson et pop de Zaoui avec Nava. Événement reporté.",
+"tags": [],
+"title": "Zaoui + Nava",
+"venue": "Grande Salle (La Belle Électrique)"
 }
 ]
 },
 "https://www.labellevilloise.com/agenda/": {
 "day": "2027-01",
-"essai": "2027-01-01",
-"hash": "facfcecbce71a16b80ace3400dccac739cad4269b5f9015661358f4aa09c99be",
-"lu": "2027-01-01",
+"essai": "2027-01-02",
+"hash": "27f254aed38aef6d0a1aa43762413ba4af5326b5739e80609864fa9372ebb8da",
+"lu": "2027-01-02",
 "raw": [
 {
 "audience": "all",
@@ -4499,7 +4623,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-piece-montee/",
 "start": "2027-01-02",
-"summary": "Événement « Halle aux Oliviers : Pièce Montée » annoncé à La Bellevilloise le samedi 2 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise (Halle aux Oliviers), le 2 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Pièce Montée",
 "venue": "Halle aux Oliviers"
@@ -4510,7 +4634,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/musicology-15/",
 "start": "2027-01-02",
-"summary": "Événement « Musicology » annoncé à La Bellevilloise le samedi 2 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise, le 2 janvier 2027.",
 "tags": [],
 "title": "Musicology"
 },
@@ -4520,7 +4644,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-piece-montee-2/",
 "start": "2027-01-03",
-"summary": "Événement « Halle aux Oliviers : Pièce Montée » annoncé à La Bellevilloise le dimanche 3 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise (Halle aux Oliviers), le 3 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Pièce Montée",
 "venue": "Halle aux Oliviers"
@@ -4531,7 +4655,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/cavalli-mongoli/",
 "start": "2027-01-03",
-"summary": "Événement « Cavalli Mongoli » annoncé à La Bellevilloise le dimanche 3 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise, le 3 janvier 2027.",
 "tags": [],
 "title": "Cavalli Mongoli"
 },
@@ -4541,7 +4665,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/cardio-rave-10/",
 "start": "2027-01-04",
-"summary": "Soirée « Cardio Rave » annoncée à La Bellevilloise le lundi 4 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise, le 4 janvier 2027.",
 "tags": [],
 "title": "Cardio Rave"
 },
@@ -4551,7 +4675,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-liyom/",
 "start": "2027-01-06",
-"summary": "Concert « Halle aux Oliviers : Liyom » annoncé à La Bellevilloise le mercredi 6 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise (Halle aux Oliviers), le 6 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Liyom",
 "venue": "Halle aux Oliviers"
@@ -4562,18 +4686,18 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-evergreen/",
 "start": "2027-01-07",
-"summary": "Concert « Halle aux Oliviers : Evergreen » annoncé à La Bellevilloise le jeudi 7 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise (Halle aux Oliviers), le 7 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Evergreen",
 "venue": "Halle aux Oliviers"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "party",
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/vendredixxl-11/",
 "start": "2027-01-08",
-"summary": "Événement « VENDREDIXXL » annoncé à La Bellevilloise le vendredi 8 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise, le 8 janvier 2027.",
 "tags": [],
 "title": "VENDREDIXXL"
 },
@@ -4583,18 +4707,18 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-marthe/",
 "start": "2027-01-09",
-"summary": "Concert « Halle aux Oliviers : Marthe » annoncé à La Bellevilloise le samedi 9 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise (Halle aux Oliviers), le 9 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Marthe",
 "venue": "Halle aux Oliviers"
 },
 {
-"audience": "all",
-"category": "concert",
+"audience": "young",
+"category": "party",
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/movimiento-09-01-27/",
 "start": "2027-01-09",
-"summary": "Événement « Movimiento » annoncé à La Bellevilloise le samedi 9 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise, le 9 janvier 2027.",
 "tags": [],
 "title": "Movimiento"
 },
@@ -4604,10 +4728,8 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-mathis-cordier/",
 "start": "2027-01-10",
-"summary": "Jazz brunch « Mathis Cordier » annoncé à La Bellevilloise le dimanche 10 janvier 2027.",
-"tags": [
-"gourmand"
-],
+"summary": "Jazz brunch programmé à La Bellevilloise (Halle aux Oliviers) le 10 janvier 2027.",
+"tags": [],
 "title": "Jazz Brunch : Mathis Cordier",
 "venue": "Halle aux Oliviers"
 },
@@ -4617,7 +4739,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/tenna/",
 "start": "2027-01-10",
-"summary": "Concert « TENNA » annoncé à La Bellevilloise le dimanche 10 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise, le 10 janvier 2027.",
 "tags": [],
 "title": "TENNA"
 },
@@ -4627,7 +4749,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/domingos-de-samba-dimanche-brazil-vibes-roda-pagode/",
 "start": "2027-01-10",
-"summary": "Événement « Domingos de Samba – Dimanche Brazil vibes Roda & Pagode ! » annoncé à La Bellevilloise le dimanche 10 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise, le 10 janvier 2027.",
 "tags": [],
 "title": "Domingos de Samba – Dimanche Brazil vibes Roda & Pagode !"
 },
@@ -4637,7 +4759,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/cafe-concert-marta-domingo/",
 "start": "2027-01-13",
-"summary": "Café-concert « Halle aux Oliviers : Marta Domingo » annoncé à La Bellevilloise le mercredi 13 janvier 2027.",
+"summary": "Café-concert programmé à La Bellevilloise (Halle aux Oliviers) le 13 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Marta Domingo",
 "venue": "Halle aux Oliviers"
@@ -4648,7 +4770,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-simon-chenet-duo-de-guitaristes-voyageuses/",
 "start": "2027-01-14",
-"summary": "Concert « Halle aux Oliviers : Duo de Guitaristes voyageurs » annoncé à La Bellevilloise le jeudi 14 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise (Halle aux Oliviers), le 14 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Duo de Guitaristes voyageurs",
 "venue": "Halle aux Oliviers"
@@ -4659,7 +4781,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-hypermetrope/",
 "start": "2027-01-15",
-"summary": "Concert « Halle aux Oliviers : Hypermétrope » annoncé à La Bellevilloise le vendredi 15 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise (Halle aux Oliviers), le 15 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Hypermétrope",
 "venue": "Halle aux Oliviers"
@@ -4670,7 +4792,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/grand-bal-swing-8/",
 "start": "2027-01-16",
-"summary": "Grand bal swing annoncé à La Bellevilloise le samedi 16 janvier 2027.",
+"summary": "Bal swing programmé à La Bellevilloise le 16 janvier 2027.",
 "tags": [],
 "title": "Grand Bal Swing"
 },
@@ -4680,7 +4802,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-simon-chenet-funk-world/",
 "start": "2027-01-16",
-"summary": "Concert « Halle aux Oliviers : Simon Chenet – funk world » annoncé à La Bellevilloise le samedi 16 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise (Halle aux Oliviers), le 16 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Simon Chenet – funk world",
 "venue": "Halle aux Oliviers"
@@ -4691,7 +4813,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/free-your-funk-francois-k-dimitri-from-paris-all-night-long/",
 "start": "2027-01-16",
-"summary": "Soirée « Free Your Funk » avec François K et Dimitri from Paris annoncée à La Bellevilloise le samedi 16 janvier 2027.",
+"summary": "Soirée Free Your Funk programmée à La Bellevilloise le 16 janvier 2027.",
 "tags": [],
 "title": "Free Your Funk | François K & Dimitri from Paris all night long"
 },
@@ -4701,18 +4823,18 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/cafe-concert-anastasia-konstantinidou-pierre-andrin/",
 "start": "2027-01-17",
-"summary": "Café-concert « Anastasia KONSTANTINIDOU & Pierre ANDRIN » annoncé à La Bellevilloise le dimanche 17 janvier 2027.",
+"summary": "Café-concert programmé à La Bellevilloise (Halle aux Oliviers) le 17 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Anastasia KONSTANTINIDOU & Pierre ANDRIN",
 "venue": "Halle aux Oliviers"
 },
 {
 "audience": "all",
-"category": "culture",
+"category": "party",
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/11eme-gala-menil-mon-temps/",
 "start": "2027-01-17",
-"summary": "11ème Gala Ménil Mon Temps annoncé à La Bellevilloise le dimanche 17 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise, le 17 janvier 2027.",
 "tags": [],
 "title": "11ème GALA MÉNIL MON TEMPS"
 },
@@ -4722,7 +4844,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/bo9al/",
 "start": "2027-01-17",
-"summary": "Concert « BO9AL » annoncé à La Bellevilloise le dimanche 17 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise, le 17 janvier 2027.",
 "tags": [],
 "title": "BO9AL"
 },
@@ -4732,18 +4854,18 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/cafe-concert-diez-cuerdas/",
 "start": "2027-01-21",
-"summary": "Café-concert « Halle aux Oliviers : Diez Cuerdas » annoncé à La Bellevilloise le jeudi 21 janvier 2027.",
+"summary": "Café-concert programmé à La Bellevilloise (Halle aux Oliviers) le 21 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Diez Cuerdas",
 "venue": "Halle aux Oliviers"
 },
 {
-"audience": "all",
-"category": "concert",
+"audience": "young",
+"category": "party",
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/hair-above-lips-la-bellevilloise-x-les-rencontres-de-la-photo-arles-2027/",
 "start": "2027-01-22",
-"summary": "Événement « Hair Above Lips » avec Soeurs Malsaines, Club Humide et Kings Factory annoncé à La Bellevilloise le vendredi 22 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise le 22 janvier 2027.",
 "tags": [],
 "title": "Hair Above Lips : SOEURS MALSAINES x CLUB HUMIDE x KINGS FACTORY"
 },
@@ -4753,19 +4875,19 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-deivys-rubalcaba/",
 "start": "2027-01-22",
-"summary": "Concert « Halle aux Oliviers : Deivys Rubalcaba » annoncé à La Bellevilloise le vendredi 22 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise (Halle aux Oliviers), le 22 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Deivys Rubalcaba",
 "venue": "Halle aux Oliviers"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "festival",
 "city": "Paris",
 "end": "2027-01-24",
 "page_url": "https://www.labellevilloise.com/evenement/park-slope-rock-school-winter-rockfest/",
 "start": "2027-01-23",
-"summary": "Festival « Park Slope Rock School Winter Rockfest » annoncé à La Bellevilloise du samedi 23 au dimanche 24 janvier 2027.",
+"summary": "Festival Park Slope Rock School Winter Rockfest à La Bellevilloise les 23 et 24 janvier 2027.",
 "tags": [],
 "title": "Park Slope Rock School Winter Rockfest"
 },
@@ -4775,7 +4897,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-sultana/",
 "start": "2027-01-23",
-"summary": "Concert « Halle aux Oliviers : Sultana » annoncé à La Bellevilloise le samedi 23 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise (Halle aux Oliviers), le 23 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Sultana",
 "venue": "Halle aux Oliviers"
@@ -4786,7 +4908,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/la-mona-horse-meat-disco-sofia-nick-v/",
 "start": "2027-01-23",
-"summary": "Soirée « La Mona » avec Horse Meat Disco, Sofia et Nick V annoncée à La Bellevilloise le samedi 23 janvier 2027.",
+"summary": "Soirée La Mona avec Horse Meat Disco, Sofia et Nick V à La Bellevilloise le 23 janvier 2027.",
 "tags": [],
 "title": "La Mona | Horse Meat Disco, Sofia, Nick V"
 },
@@ -4796,7 +4918,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/de-lamour-et-des-slows-3/",
 "start": "2027-01-27",
-"summary": "Soirée « De l'Amour et des Slows » annoncée à La Bellevilloise le mercredi 27 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise le 27 janvier 2027.",
 "tags": [],
 "title": "De l'Amour et des Slows"
 },
@@ -4806,7 +4928,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/balti/",
 "start": "2027-01-29",
-"summary": "Concert « BALTI » annoncé à La Bellevilloise le vendredi 29 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise le 29 janvier 2027.",
 "tags": [],
 "title": "BALTI"
 },
@@ -4816,7 +4938,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-amine-belayachi/",
 "start": "2027-01-30",
-"summary": "Concert « Halle aux Oliviers : Amine Belayachi » annoncé à La Bellevilloise le samedi 30 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise (Halle aux Oliviers) le 30 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Amine Belayachi",
 "venue": "Halle aux Oliviers"
@@ -4827,7 +4949,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/queens-of-chaabi/",
 "start": "2027-01-30",
-"summary": "Concert « Queens of Chaâbi » annoncé à La Bellevilloise le samedi 30 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise le 30 janvier 2027.",
 "tags": [],
 "title": "Queens of Chaâbi"
 },
@@ -4837,7 +4959,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-amaryllis-duo/",
 "start": "2027-01-31",
-"summary": "Concert « Halle aux Oliviers : Amaryllis Duo » annoncé à La Bellevilloise le dimanche 31 janvier 2027.",
+"summary": "Événement programmé à La Bellevilloise (Halle aux Oliviers) le 31 janvier 2027.",
 "tags": [],
 "title": "Halle aux Oliviers : Amaryllis Duo",
 "venue": "Halle aux Oliviers"
@@ -4848,7 +4970,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/frankie-stew-harvey-gunn-03-02-27/",
 "start": "2027-02-03",
-"summary": "Concert « FRANKIE STEW & HARVEY GUNN » annoncé à La Bellevilloise le mercredi 3 février 2027.",
+"summary": "Événement programmé à La Bellevilloise le 3 février 2027.",
 "tags": [],
 "title": "FRANKIE STEW & HARVEY GUNN"
 },
@@ -4858,27 +4980,27 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/free-your-funk-danilo-plessow-mcde-marcellus-pittman/",
 "start": "2027-02-05",
-"summary": "Soirée « Free Your Funk » avec Danilo Plessow (MCDE) et Marcellus Pittman annoncée à La Bellevilloise le vendredi 5 février 2027.",
+"summary": "Soirée Free Your Funk avec Danilo Plessow (MCDE) et Marcellus Pittman à La Bellevilloise le 5 février 2027.",
 "tags": [],
 "title": "Free Your Funk : Danilo Plessow (MCDE) & Marcellus Pittman"
 },
 {
-"audience": "all",
-"category": "party",
+"audience": "young",
+"category": "theatre",
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/bring-your-soul/",
 "start": "2027-02-06",
-"summary": "Battle de danse « Bring Your Soul » annoncée à La Bellevilloise le samedi 6 février 2027.",
+"summary": "Battle de danse Bring Your Soul à La Bellevilloise le 6 février 2027.",
 "tags": [],
 "title": "Bring Your Soul | Battle de danse"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/show-me-the-body/",
 "start": "2027-02-08",
-"summary": "Concert « Show Me The Body » annoncé à La Bellevilloise le lundi 8 février 2027.",
+"summary": "Événement programmé à La Bellevilloise le 8 février 2027.",
 "tags": [],
 "title": "Show Me The Body"
 },
@@ -4888,7 +5010,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/big-d/",
 "start": "2027-02-10",
-"summary": "Concert « BIG D » annoncé à La Bellevilloise le mercredi 10 février 2027.",
+"summary": "Événement programmé à La Bellevilloise le 10 février 2027.",
 "tags": [],
 "title": "BIG D"
 },
@@ -4898,7 +5020,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/grand-bal-swing-9/",
 "start": "2027-02-13",
-"summary": "Grand bal swing annoncé à La Bellevilloise le samedi 13 février 2027.",
+"summary": "Bal swing programmé à La Bellevilloise le 13 février 2027.",
 "tags": [],
 "title": "Grand Bal Swing"
 },
@@ -4908,7 +5030,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/chair-de-poule/",
 "start": "2027-02-13",
-"summary": "Concert « CHAIR DE POULE » annoncé à La Bellevilloise le samedi 13 février 2027.",
+"summary": "Événement programmé à La Bellevilloise le 13 février 2027.",
 "tags": [],
 "title": "CHAIR DE POULE"
 },
@@ -4918,7 +5040,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/neith-priere-cain/",
 "start": "2027-02-15",
-"summary": "Concert « Neth Priere Cain » annoncé à La Bellevilloise le lundi 15 février 2027.",
+"summary": "Événement programmé à La Bellevilloise le 15 février 2027.",
 "tags": [],
 "title": "Neth Priere Cain"
 },
@@ -4928,7 +5050,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/lovixx/",
 "start": "2027-02-17",
-"summary": "Concert « LOVIXX » annoncé à La Bellevilloise le mercredi 17 février 2027.",
+"summary": "Événement programmé à La Bellevilloise le 17 février 2027.",
 "tags": [],
 "title": "LOVIXX"
 },
@@ -4938,7 +5060,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/nil-moliner/",
 "start": "2027-02-18",
-"summary": "Concert « Nil Moliner » annoncé à La Bellevilloise le jeudi 18 février 2027.",
+"summary": "Événement programmé à La Bellevilloise le 18 février 2027.",
 "tags": [],
 "title": "Nil Moliner"
 },
@@ -4948,7 +5070,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/toomanystrikers-world-tour/",
 "start": "2027-02-22",
-"summary": "Concert « TOOMANYSTRIKERS WORLD TOUR » annoncé à La Bellevilloise le lundi 22 février 2027.",
+"summary": "Événement programmé à La Bellevilloise le 22 février 2027.",
 "tags": [],
 "title": "TOOMANYSTRIKERS WORLD TOUR"
 },
@@ -4958,7 +5080,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/sueco/",
 "start": "2027-02-26",
-"summary": "Concert « Sueco » annoncé à La Bellevilloise le vendredi 26 février 2027.",
+"summary": "Événement programmé à La Bellevilloise le 26 février 2027.",
 "tags": [],
 "title": "Sueco"
 },
@@ -4968,7 +5090,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/oscar-jerome/",
 "start": "2027-03-02",
-"summary": "Concert « Oscar Jerome » annoncé à La Bellevilloise le mardi 2 mars 2027.",
+"summary": "Événement programmé à La Bellevilloise le 2 mars 2027.",
 "tags": [],
 "title": "Oscar Jerome"
 },
@@ -4978,7 +5100,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/autogratis/",
 "start": "2027-03-07",
-"summary": "Concert « Chanpan » annoncé à La Bellevilloise le dimanche 7 mars 2027.",
+"summary": "Événement programmé à La Bellevilloise le 7 mars 2027.",
 "tags": [],
 "title": "Chanpan"
 },
@@ -4988,7 +5110,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/jonah-kagen/",
 "start": "2027-03-09",
-"summary": "Concert « Jonah Kagen » annoncé à La Bellevilloise le mardi 9 mars 2027.",
+"summary": "Événement programmé à La Bellevilloise le 9 mars 2027.",
 "tags": [],
 "title": "Jonah Kagen"
 },
@@ -4998,7 +5120,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/grand-bal-swing-10/",
 "start": "2027-03-13",
-"summary": "Grand bal swing annoncé à La Bellevilloise le samedi 13 mars 2027.",
+"summary": "Bal swing programmé à La Bellevilloise le 13 mars 2027.",
 "tags": [],
 "title": "Grand Bal Swing"
 },
@@ -5008,7 +5130,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/sanfara-rap-night/",
 "start": "2027-03-14",
-"summary": "Soirée rap « Sanfara Rap Night » annoncée à La Bellevilloise le dimanche 14 mars 2027.",
+"summary": "Soirée rap Sanfara programmée à La Bellevilloise le 14 mars 2027.",
 "tags": [],
 "title": "SANFARA RAP NIGHT"
 },
@@ -5018,7 +5140,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/fimiguerrero/",
 "start": "2027-03-24",
-"summary": "Concert « FIMIGUERRERO » annoncé à La Bellevilloise le mercredi 24 mars 2027.",
+"summary": "Événement programmé à La Bellevilloise le 24 mars 2027.",
 "tags": [],
 "title": "FIMIGUERRERO"
 },
@@ -5028,7 +5150,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/moses-boyd/",
 "start": "2027-03-25",
-"summary": "Concert « Moses Boyd » annoncé à La Bellevilloise le jeudi 25 mars 2027.",
+"summary": "Événement programmé à La Bellevilloise le 25 mars 2027.",
 "tags": [],
 "title": "Moses Boyd"
 },
@@ -5038,7 +5160,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/brooke-combe/",
 "start": "2027-03-27",
-"summary": "Concert « Brooke Combe » annoncé à La Bellevilloise le samedi 27 mars 2027.",
+"summary": "Événement programmé à La Bellevilloise le 27 mars 2027.",
 "tags": [],
 "title": "Brooke Combe"
 },
@@ -5048,37 +5170,37 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/grand-bal-swing-11/",
 "start": "2027-04-10",
-"summary": "Grand bal swing annoncé à La Bellevilloise le samedi 10 avril 2027.",
+"summary": "Bal swing programmé à La Bellevilloise le 10 avril 2027.",
 "tags": [],
 "title": "Grand Bal Swing"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/show-dem-camp/",
 "start": "2027-04-12",
-"summary": "Concert « Show Dem Camp » annoncé à La Bellevilloise le lundi 12 avril 2027.",
+"summary": "Événement programmé à La Bellevilloise le 12 avril 2027.",
 "tags": [],
 "title": "Show Dem Camp"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/dub-silence-faya-pyd-cozik-et-grezou/",
 "start": "2027-04-22",
-"summary": "Concert « Dub Silence, Faya Pyd & Cozik et Grezou » annoncé à La Bellevilloise le jeudi 22 avril 2027.",
+"summary": "Événement programmé à La Bellevilloise le 22 avril 2027.",
 "tags": [],
 "title": "Dub Silence, Faya Pyd & Cozik et Grezou"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/planet-funk-resist-tour/",
 "start": "2027-05-03",
-"summary": "Concert « PLANET FUNK RESIST! Tour » annoncé à La Bellevilloise le lundi 3 mai 2027.",
+"summary": "Événement programmé à La Bellevilloise le 3 mai 2027.",
 "tags": [],
 "title": "PLANET FUNK RESIST! Tour"
 },
@@ -5088,7 +5210,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/ax-and-the-hatchetmen/",
 "start": "2027-05-09",
-"summary": "Concert « Ax and the Hatchetmen » annoncé à La Bellevilloise le dimanche 9 mai 2027.",
+"summary": "Événement programmé à La Bellevilloise le 9 mai 2027.",
 "tags": [],
 "title": "Ax and the Hatchetmen"
 },
@@ -5098,7 +5220,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/girl-group/",
 "start": "2027-05-14",
-"summary": "Concert « Girl Group » annoncé à La Bellevilloise le vendredi 14 mai 2027.",
+"summary": "Événement programmé à La Bellevilloise le 14 mai 2027.",
 "tags": [],
 "title": "Girl Group"
 },
@@ -5108,7 +5230,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/antytila/",
 "start": "2027-05-20",
-"summary": "Concert « ANTYTILA » annoncé à La Bellevilloise le jeudi 20 mai 2027.",
+"summary": "Événement programmé à La Bellevilloise le 20 mai 2027.",
 "tags": [],
 "title": "ANTYTILA"
 },
@@ -5118,7 +5240,7 @@
 "city": "Paris",
 "page_url": "https://www.labellevilloise.com/evenement/grand-bal-swing-12/",
 "start": "2027-05-22",
-"summary": "Grand bal swing annoncé à La Bellevilloise le samedi 22 mai 2027.",
+"summary": "Bal swing programmé à La Bellevilloise le 22 mai 2027.",
 "tags": [],
 "title": "Grand Bal Swing"
 },
@@ -5129,7 +5251,7 @@
 "end": "2027-05-30",
 "page_url": "https://www.labellevilloise.com/evenement/impro-en-seine-28-05-27-au-30-05-27/",
 "start": "2027-05-28",
-"summary": "Événement « Impro en Seine » annoncé à La Bellevilloise du vendredi 28 au dimanche 30 mai 2027.",
+"summary": "Festival d'improvisation Impro en Seine à La Bellevilloise du 28 au 30 mai 2027.",
 "tags": [],
 "title": "Impro en Seine"
 }
@@ -5137,9 +5259,9 @@
 },
 "https://www.leferrailleur.fr/agenda": {
 "day": "2027-01",
-"essai": "2027-01-01",
-"hash": "c27e57e1c2936e8cd6974a72b5dcb7ddcb332fe857c66f2eee8acf79a3753733",
-"lu": "2027-01-01",
+"essai": "2027-01-02",
+"hash": "7305c7a7035c4353acec54733f265bfc693e98573786389fde2a717b6a38e2ec",
+"lu": "2027-01-02",
 "raw": [
 {
 "audience": "young",
@@ -5147,7 +5269,7 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/cosmic-company-after-nouvel-an-27/5417",
 "start": "2027-01-02T20:00",
-"summary": "After New Year 2027 avec Doki Doc et Catsaway, en techno et trance.",
+"summary": "After New Year 2027 avec Doki Doc et Catsaway, sur des sons techno et trance.",
 "tags": [
 "soirée"
 ],
@@ -5156,12 +5278,12 @@
 "venue": "Le Ferrailleur"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/mu-hamasaari/5380",
 "start": "2027-01-07T20:30",
-"summary": "Concert de MÜ Hamasaari, post prog.",
+"summary": "Concert de MÜ Hamasaari (Post Prog).",
 "tags": [],
 "ticket_url": "https://link.dice.fm/v178f5cb6d03?dice_id=v178f5cb6d03&sharer_id=648354d3033f320001a0ab03&sharer=fan",
 "title": "MÜ Hamasaari",
@@ -5173,7 +5295,7 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/transitions-sonores-rdh-hifi-bewonder-crew/5434",
 "start": "2027-01-08T20:30",
-"summary": "Soirée de soutien à Transitions Sonores avec RDH HIFI et Bewonder Crew, en trance et dub.",
+"summary": "Soirée de soutien à Transitions Sonores avec RDH HIFI et Bewonder Crew (Trance, Dub).",
 "tags": [
 "soirée"
 ],
@@ -5188,24 +5310,26 @@
 "page_url": "https://www.leferrailleur.fr/evenement/waack-fever-naajet-symraah-dani-alibee-nobi/5414",
 "start": "2027-01-09T21:00",
 "summary": "Soirée Waack Fever avec Naajet, Symraah, Dani, Alibee et Nobi.",
-"tags": [],
+"tags": [
+"soirée"
+],
 "title": "Waack Fever : Naajet / Symraah / Dani / Alibee / Nobi",
 "venue": "Le Ferrailleur"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Nantes",
 "end": "2027-01-14T23:30",
 "page_url": "https://www.leferrailleur.fr/evenement/the-ascending-flyingdeadman/5443",
 "start": "2027-01-14T20:30",
-"summary": "Concert de The Ascending et flyingdeadman, post rock.",
+"summary": "Concert de The Ascending et flyingdeadman (Post Rock).",
 "tags": [],
 "title": "The Ascending / flyingdeadman",
 "venue": "Le Ferrailleur"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/sortie-de-residence-unsafe-hilldale/5411",
@@ -5222,7 +5346,7 @@
 "end": "2027-01-16T23:30",
 "page_url": "https://www.leferrailleur.fr/evenement/no-pain-no-pain-hanry/5364",
 "start": "2027-01-16T20:30",
-"summary": "Soirée No Pain No Pain à la Hanry Room 140 avec Kalopsia, Slice b2b Quartz et Parallel b2b Hotline.",
+"summary": "Soirée No Pain No Pain avec Kalopsia, Slice b2b Quartz et Parallel b2b Hotline (Post Rock, Dubstep, Bass Music).",
 "tags": [
 "soirée"
 ],
@@ -5236,7 +5360,7 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/myra/5347",
 "start": "2027-01-21T20:30",
-"summary": "Concert de Myra, pop, soul et indie pop.",
+"summary": "Concert de Myra Garçon Printemps (Pop, Soul, Indie Pop).",
 "tags": [],
 "ticket_url": "https://shotgun.live/fr/events/myra-nantes",
 "title": "Myra Garçon Printemps",
@@ -5248,10 +5372,10 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/it-it-anita/5372",
 "start": "2027-01-22T20:30",
-"summary": "Concert de It It Anita, noise, punk et cold wave.",
+"summary": "Concert de It It Anita avec Mickle Muckle (Noise, Punk, Cold Wave).",
 "tags": [],
 "ticket_url": "https://link.dice.fm/V3f59d97736f",
-"title": "It It Anita Mickle Muckle",
+"title": "It It Anita / Mickle Muckle",
 "venue": "Le Ferrailleur"
 },
 {
@@ -5260,22 +5384,22 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/fallen-lillies-les-hommes-crabes/5392",
 "start": "2027-01-23T20:30",
-"summary": "Concert de Fallen Lillies et Les hommes crabes, garage et post grunge.",
+"summary": "Concert de Fallen Lillies avec Les hommes crabes (Garage, Post Grunge).",
 "tags": [],
 "ticket_url": "https://link.dice.fm/lc604bf7e2aa",
-"title": "Fallen Lillies Les hommes crabes",
+"title": "Fallen Lillies / Les hommes crabes",
 "venue": "Le Ferrailleur"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/electric-pyramid/5397",
 "start": "2027-01-27T20:30",
-"summary": "Concert d'Electric Pyramid avec Amantique, en rock.",
+"summary": "Concert d'Electric Pyramid avec Amantique (Rock).",
 "tags": [],
 "ticket_url": "https://www.seetickets.com/fr/tr/event/electric-pyramid/le-ferrailleur/11985427",
-"title": "Electric Pyramid Amantique",
+"title": "Electric Pyramid / Amantique",
 "venue": "Le Ferrailleur"
 },
 {
@@ -5284,22 +5408,22 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/les-louanges/5284",
 "start": "2027-01-28T20:30",
-"summary": "Concert des Louanges avec Mimosa, pop, funk et indie pop.",
+"summary": "Concert des Louanges avec Mimosa (Pop, Funk, Indie Pop).",
 "tags": [],
 "ticket_url": "https://shotgun.live/fr/events/les-louanges-nantes",
-"title": "Les Louanges Mimosa",
+"title": "Les Louanges / Mimosa",
 "venue": "Le Ferrailleur"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/requin-chagrin/5387",
 "start": "2027-01-29T20:30",
-"summary": "Concert de Requin Chagrin avec Simone d'Opale, pop et new wave.",
+"summary": "Concert de Requin Chagrin avec Simone d'Opale (Pop, New Wave).",
 "tags": [],
 "ticket_url": "https://shotgun.live/events/requin-chagrin-nantes",
-"title": "Requin Chagrin Simone d'Opale",
+"title": "Requin Chagrin / Simone d'Opale",
 "venue": "Le Ferrailleur"
 },
 {
@@ -5308,7 +5432,7 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/the-ocean/5391",
 "start": "2027-01-30T20:30",
-"summary": "Concert de The Ocean, post metal.",
+"summary": "Concert de The Ocean (Post Metal).",
 "tags": [],
 "ticket_url": "https://link.dice.fm/vc455b0e4233",
 "title": "The Ocean",
@@ -5320,10 +5444,10 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/archimede-manu-de-nars/5412",
 "start": "2027-02-04T20:30",
-"summary": "Concert d'Archimède avec Manu de Nars, pop et rock.",
+"summary": "Concert d'Archimède avec Manu de Nars (Pop, Rock).",
 "tags": [],
 "ticket_url": "https://link.dice.fm/g756568dd1fe",
-"title": "Archimède Manu de Nars",
+"title": "Archimède / Manu de Nars",
 "venue": "Le Ferrailleur"
 },
 {
@@ -5332,19 +5456,19 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/kervegans-booze-brothers/5402",
 "start": "2027-02-05T20:30",
-"summary": "Concert de Kervegans et Booze Brothers, rock celtique et celtic punk.",
+"summary": "Concert de Kervegans avec Booze Brothers (Rock celtique, Celtic Punk).",
 "tags": [],
 "ticket_url": "https://link.dice.fm/Ce02d154fe12",
-"title": "Kervegans Booze Brothers",
+"title": "Kervegans / Booze Brothers",
 "venue": "Le Ferrailleur"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/the-last-internationale-1/5299",
 "start": "2027-02-06T20:30",
-"summary": "Concert de The Last Internationale, en rock.",
+"summary": "Concert de The Last Internationale (Rock).",
 "tags": [],
 "ticket_url": "https://www.fnacspectacles.com/event/the-last-internationale-le-ferrailleur-nantes-21779897/",
 "title": "The Last Internationale",
@@ -5356,10 +5480,10 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/the-black-dahlia-murder-fuming-mouth-celestial-sanctuary/5319",
 "start": "2027-02-08T20:30",
-"summary": "Concert de The Black Dahlia Murder avec Fuming Mouth et Celestial Sanctuary, en death metal.",
+"summary": "Concert de The Black Dahlia Murder avec Fuming Mouth et Celestial Sanctuary (Death Metal).",
 "tags": [],
 "ticket_url": "https://link.dice.fm/N6d474a796ae",
-"title": "The Black Dahlia Murder Fuming Mouth Celestial Sanctuary",
+"title": "The Black Dahlia Murder / Fuming Mouth / Celestial Sanctuary",
 "venue": "Le Ferrailleur"
 },
 {
@@ -5368,7 +5492,7 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/noe-preszow/5363",
 "start": "2027-02-10T20:30",
-"summary": "Concert de Noé Preszow, chanson.",
+"summary": "Concert de Noé Preszow (Chanson).",
 "tags": [],
 "ticket_url": "https://ospectacles.trium.fr/fr/t/-/event/69789",
 "title": "Noé Preszow",
@@ -5380,19 +5504,19 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/revnoir-ice-sealed-eyes/5234",
 "start": "2027-02-11T20:30",
-"summary": "Concert de Revnoir, Ice et Sealed Eyes, en metalcore.",
+"summary": "Concert de Revnoir avec Ice Sealed Eyes (Metalcore).",
 "tags": [],
 "ticket_url": "https://link.dice.fm/Z1d78337b141",
-"title": "Revnoir Ice Sealed Eyes",
+"title": "Revnoir / Ice Sealed Eyes",
 "venue": "Le Ferrailleur"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/madam-sala/5389",
 "start": "2027-02-12T20:30",
-"summary": "Concert de Madam Sala$$, en rock.",
+"summary": "Concert de Madam Sala$$ (Rock).",
 "tags": [],
 "ticket_url": "https://link.dice.fm/s59285618f39",
 "title": "Madam Sala$$",
@@ -5404,7 +5528,7 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/johnny-mafia/5332",
 "start": "2027-02-13T20:30",
-"summary": "Concert de Johnny Mafia, punk et garage.",
+"summary": "Concert de Johnny Mafia (Punk, Garage).",
 "tags": [],
 "ticket_url": "https://link.dice.fm/g8bfdf3179a0",
 "title": "Johnny Mafia",
@@ -5416,7 +5540,7 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/typhee/5371",
 "start": "2027-02-14T19:00",
-"summary": "Concert de Typhee, rap.",
+"summary": "Concert de Typhee (Rap).",
 "tags": [],
 "ticket_url": "https://ospectacles.trium.fr/fr/t/-/event/69929",
 "title": "Typhee",
@@ -5428,7 +5552,7 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/nava/5385",
 "start": "2027-02-17T20:30",
-"summary": "Concert de Nava, pop.",
+"summary": "Concert de Nava Rallye (Pop).",
 "tags": [],
 "ticket_url": "https://shotgun.live/fr/events/nava-rallye-nantes",
 "title": "Nava Rallye",
@@ -5440,22 +5564,22 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/nach-l-ame-electronique/5369",
 "start": "2027-02-18T20:30",
-"summary": "Concert de Nach, l'âme électronique, en électro.",
+"summary": "Concert Nach, l'âme électronique (Electro).",
 "tags": [],
 "ticket_url": "https://dice.fm/event/6dym8q-nach-18th-feb-le-ferrailleur-nantes-tickets?lng=fr",
 "title": "Nach, l'âme électronique",
 "venue": "Le Ferrailleur"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/primitive-ring/5272",
 "start": "2027-02-19T20:30",
-"summary": "Concert de Primitive Ring et Animal ID, heavy psych et garage.",
+"summary": "Concert de Primitive Ring avec Animal ID (Heavy Psych, Garage).",
 "tags": [],
 "ticket_url": "https://link.dice.fm/G97c2798a5a9",
-"title": "Primitive Ring Animal ID",
+"title": "Primitive Ring / Animal ID",
 "venue": "Le Ferrailleur"
 },
 {
@@ -5464,10 +5588,10 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/hipskor-lifeboats-polybius/5375",
 "start": "2027-02-20T20:30",
-"summary": "Concert d'Hipskör, Lifeboats, Polybius et dj set de Macumba, en idols partycore, punk hardcore et metal.",
+"summary": "Concert avec Hipskör, Lifeboats, Polybius et Macumba en dj set (Idols Partycore, Punk Hardcore, Darkwave, Metal).",
 "tags": [],
 "ticket_url": "https://link.dice.fm/Z43034aea63d?dice_id=Z43034aea63d",
-"title": "Hipskör Lifeboats Polybius Macumba dj set",
+"title": "Hipskör / Lifeboats / Polybius / Macumba dj set",
 "venue": "Le Ferrailleur"
 },
 {
@@ -5476,43 +5600,224 @@
 "city": "Nantes",
 "page_url": "https://www.leferrailleur.fr/evenement/paolo/5396",
 "start": "2027-02-24T20:30",
-"summary": "Concert de Paolo, pop.",
+"summary": "Concert de Paolo. (Pop).",
 "tags": [],
 "ticket_url": "https://shotgun.live/events/paolo-nantes-2",
-"title": "Paolo",
+"title": "Paolo.",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/sidilarsen/5318",
+"start": "2027-02-26T20:30",
+"summary": "Concert de Sidilarsen avec Lafayette (Metal, Metalcore).",
+"tags": [],
+"ticket_url": "https://link.dice.fm/Xb0308f2bb3d?dice_id=Xb0308f2bb3d",
+"title": "Sidilarsen / Lafayette",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/felhur-x-andro/5335",
+"start": "2027-03-03T20:30",
+"summary": "Concert de Felhur x Andro (Rap).",
+"tags": [],
+"ticket_url": "https://link.dice.fm/Oef6aca97f31?dice_id=Oef6aca97f31",
+"title": "Felhur x Andro",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "all",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/mcanuff-family-the-ligerians-truth-right/5384",
+"start": "2027-03-04T20:30",
+"summary": "Concert de McAnuff Family & The Ligerians avec Truth and Right (Reggae).",
+"tags": [],
+"ticket_url": "https://link.dice.fm/e3954cb21507",
+"title": "McAnuff Family & The Ligerians / Truth and Right",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/mol/5333",
+"start": "2027-03-05T20:30",
+"summary": "Concert de MØL (Post Black).",
+"tags": [],
+"ticket_url": "https://link.dice.fm/U793fb5fb42b",
+"title": "MØL",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/high-fade/5362",
+"start": "2027-03-06T20:30",
+"summary": "Concert de High Fade (Rock, Funk).",
+"tags": [],
+"ticket_url": "https://shotgun.live/fr/events/high-fade-nantes-2",
+"title": "High Fade",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/arkona-seth-the-great-old-ones-1/5419",
+"start": "2027-03-07T19:00",
+"summary": "Concert d'Arkona avec Seth et The Great Old Ones (Folk, Black Metal, Pagan).",
+"tags": [],
+"ticket_url": "https://link.dice.fm/C6ceab422965",
+"title": "Arkona / Seth / The Great Old Ones",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/aymcee/5438",
+"start": "2027-03-09T20:30",
+"summary": "Concert d'Aymcee (Electro, Rap).",
+"tags": [],
+"ticket_url": "https://ospectacles.trium.fr/fr/t/-/event/71818",
+"title": "Aymcee",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/michel-hubert/5393",
+"start": "2027-03-10T20:30",
+"summary": "Concert de Michel Hubert (Electro).",
+"tags": [],
+"ticket_url": "https://shotgun.live/fr/events/michel-hubert-nantes",
+"title": "Michel Hubert",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/la-jungle/5410",
+"start": "2027-03-11T20:30",
+"summary": "Concert de La Jungle (Electro, Krautrock).",
+"tags": [],
+"ticket_url": "https://link.dice.fm/nef4be77a763",
+"title": "La Jungle",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "festival",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/raw-fest-j1/5420",
+"start": "2027-03-12T19:00",
+"summary": "Première journée du RAW Fest avec Headbussa, Kibosh, Escalator, Cold Decay, Srail et Merville (Hardcore, Metal).",
+"tags": [],
+"ticket_url": "https://dice.fm/bundles/rawfest6-lb5w",
+"title": "RAW Fest J1 : Headbussa / Kibosh / Escalator / Cold Decay / Srail / Merville",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "festival",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/raw-fest-j2/5421",
+"start": "2027-03-13T19:00",
+"summary": "Deuxième journée du RAW Fest avec Mary Bell, Videoflip, Cran, Bart & The Brats et Nuits Blanches (Punk, Grunge, Garage).",
+"tags": [],
+"ticket_url": "https://dice.fm/bundles/rawfest6-lb5w",
+"title": "RAW Fest J2 : Mary Bell / Videoflip / Cran / Bart & The Brats / Nuits Blanches",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/ak-chamel-pays-du-mat/5423",
+"start": "2027-03-14T19:00",
+"summary": "Concert d'Ak'Chamel avec Pays Du Mât (Ritual Folk, Ritual Crust).",
+"tags": [],
+"ticket_url": "https://link.dice.fm/Yabdf81c0d08",
+"title": "Ak'Chamel / Pays Du Mât",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/early-maggots-unikorn-1/5383",
+"start": "2027-03-18T20:30",
+"summary": "Concert d'Early Maggots avec Unikorn (Tribute Slipknot, Tribute Korn).",
+"tags": [],
+"ticket_url": "https://dice.fm/event/yoqyvp-early-maggots-unikorn-18th-mar-le-ferrailleur-nantes-tickets?lng=fr",
+"title": "Early Maggots / Unikorn",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/oceans-kassogtha/5330",
+"start": "2027-03-19T20:30",
+"summary": "Concert d'Oceans avec Kassogtha (Metalcore).",
+"tags": [],
+"ticket_url": "https://link.dice.fm/Wdfb8570a5a2",
+"title": "Oceans / Kassogtha",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"page_url": "https://www.leferrailleur.fr/evenement/houle-can-bardd-galibot/5378",
+"start": "2027-03-20T20:30",
+"summary": "Concert de Houle avec CÂN BARDD et Galibot (Black Melodique, Black Symphonique, Black Metal).",
+"tags": [],
+"ticket_url": "https://link.dice.fm/D40672b882a9",
+"title": "Houle / CÂN BARDD / Galibot",
+"venue": "Le Ferrailleur"
+},
+{
+"audience": "young",
+"category": "concert",
+"city": "Nantes",
+"end": "2027-03-21T23:30",
+"page_url": "https://www.leferrailleur.fr/evenement/violencia-kompost/5425",
+"start": "2027-03-21T19:00",
+"summary": "Concert de Violencia avec Kompost (Hardcore, Crust).",
+"tags": [],
+"ticket_url": "https://link.dice.fm/Ba504649c260?dice_id=Ba504649c260",
+"title": "Violencia / Kompost",
 "venue": "Le Ferrailleur"
 }
 ]
 },
 "https://www.lemem.fr/agenda/": {
-"day": "2026-12",
-"essai": "2026-12-31",
-"hash": "973960e4a0b352d952b6ec4f2ff49eb91572d5016b1b32eb77841ce8ea14d518",
-"lu": "2026-12-31",
+"day": "2027-01",
+"essai": "2027-01-02",
+"hash": "90da8414accba7b83f735bdd9134739b245102122d9965c115a0efba75164fcc",
+"lu": "2027-01-02",
 "raw": [
-{
-"audience": "young",
-"category": "party",
-"city": "Rennes",
-"page_url": "https://www.lemem.fr/programmation/day-one/",
-"start": "2026-12-31",
-"summary": "MOØD présente DAY ØNE, la soirée du nouvel an, le jeudi 31 décembre 2026.",
-"tags": [
-"soirée"
-],
-"ticket_url": "https://shotgun.live/events/day-one-2027",
-"title": "DAY ØNE – Soirée du nouvel an"
-},
 {
 "audience": "young",
 "category": "concert",
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/nto/",
 "start": "2027-01-15",
-"summary": "Krumpp Music présente NTO, en accord avec WART, le vendredi 15 janvier 2027.",
+"summary": "Krumpp Music présente, en accord avec WART : concert de NTO.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1234",
-"title": "NTO"
+"title": "NTO",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5520,10 +5825,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/la-rue-ketanou-2/",
 "start": "2027-01-20",
-"summary": "Mélodyn et Migal présentent La Rue Kétanou en accord avec le mem., le mercredi 20 janvier 2027.",
+"summary": "Mélodyn et Migal présentent, en accord avec le MeM : concert de La Rue Kétanou.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1230",
-"title": "La Rue Kétanou"
+"title": "La Rue Kétanou",
+"venue": "Le MeM"
 },
 {
 "audience": "young",
@@ -5531,10 +5837,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/thylacine/",
 "start": "2027-01-21",
-"summary": "Miet Corp en accord avec Uni-T présentent Thylacine + Cecile Lacharme, le jeudi 21 janvier 2027. Offre VIP disponible.",
+"summary": "Miet Corp en accord avec Uni-T présentent Thylacine + Cecile Lacharme. Offre VIP disponible.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1215",
-"title": "Thylacine + Cecile Lacharme"
+"title": "Thylacine + Cecile Lacharme",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5542,10 +5849,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/zaoui-2/",
 "start": "2027-01-28",
-"summary": "Concert de Zaoui le jeudi 28 janvier 2027.",
+"summary": "Concert de Zaoui au Le MeM.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1243",
-"title": "Zaoui"
+"title": "Zaoui",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5553,32 +5861,35 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/lee-fields/",
 "start": "2027-02-02",
-"summary": "Le mem. et Miet corp en accord avec Aeg Presents France présentent Lee Fields, le mardi 2 février 2027.",
+"summary": "Le mem. et Miet corp en accord avec Aeg Presents France présentent Lee Fields.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1261",
-"title": "Lee Fields"
+"title": "Lee Fields",
+"venue": "Le MeM"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/ino-casablanca-2/",
 "start": "2027-02-03",
-"summary": "Cartel BZH présente Ino Casablanca, en accord avec AEG Presents France, le mercredi 3 février 2027. Nouvelle date, complet.",
+"summary": "Cartel BZH présente, en accord avec AEG Presents France : nouvelle date d'Ino Casablanca.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1261",
-"title": "Ino Casablanca"
+"title": "Ino Casablanca",
+"venue": "Le MeM"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/ino-casablanca/",
 "start": "2027-02-04",
-"summary": "Cartel BZH présente Ino Casablanca, en accord avec AEG Presents France, le jeudi 4 février 2027.",
+"summary": "Cartel BZH présente, en accord avec AEG Presents France : concert d'Ino Casablanca.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1216",
-"title": "Ino Casablanca"
+"title": "Ino Casablanca",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5586,10 +5897,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/marguerite/",
 "start": "2027-02-05",
-"summary": "Arachnée Productions présente Marguerite, le vendredi 5 février 2027. Complet.",
+"summary": "Arachnée Productions présente Marguerite.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1289",
-"title": "Marguerite"
+"title": "Marguerite",
+"venue": "Le MeM"
 },
 {
 "audience": "young",
@@ -5597,10 +5909,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/bigaranx/",
 "start": "2027-02-06",
-"summary": "W Spectacle en accord avec 1988 présente Biga*Ranx, le samedi 6 février 2027.",
+"summary": "W Spectacle en accord avec 1988 présente Biga*Ranx.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1293",
-"title": "Biga*Ranx"
+"title": "Biga*Ranx",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5608,10 +5921,13 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/bal-de-cloture-avec-fleuves-et-la-cie-choari/",
 "start": "2027-02-07",
-"summary": "Bal de clôture avec Fleuves et la cie C’hoari, dans le cadre du Festival Waterproof, en partenariat avec le Festival Mythos, le dimanche 7 février 2027.",
-"tags": [],
+"summary": "Bal de clôture du Festival Waterproof, en partenariat avec le Festival Mythos, avec Fleuves et la cie C'hoari.",
+"tags": [
+"soirée"
+],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1301",
-"title": "Bal de clôture – avec Fleuves et la cie C’hoari"
+"title": "Bal de clôture – avec Fleuves et la cie C'hoari",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5619,10 +5935,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/ptite-soeur/",
 "start": "2027-02-12",
-"summary": "Cartel présente P'tite sœur, le vendredi 12 février 2027.",
+"summary": "Cartel présente P'tite sœur.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1220",
-"title": "P'tite sœur"
+"title": "P'tite sœur",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5630,10 +5947,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/orange-blossom/",
 "start": "2027-02-13",
-"summary": "213 Productions en accord avec FAR PROD présente Orange Blossom, le samedi 13 février 2027. Complet.",
+"summary": "213 Productions en accord avec FAR PROD présente Orange Blossom.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1259",
-"title": "Orange Blossom"
+"title": "Orange Blossom",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5641,21 +5959,23 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/a-tribute-to-naaman/",
 "start": "2027-02-19",
-"summary": "Présenté par Bleu Citron et Bigscoop, A tribute to Naâman, le vendredi 19 février 2027.",
+"summary": "Présenté par Bleu Citron et Bigscoop : A tribute to Naâman.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1242",
-"title": "A tribute to Naâman"
+"title": "A tribute to Naâman",
+"venue": "Le MeM"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/aupinard/",
 "start": "2027-02-27",
-"summary": "Cartel BZH présente Aupinard, le samedi 27 février 2027.",
+"summary": "Cartel BZH présente Aupinard.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1240",
-"title": "Aupinard"
+"title": "Aupinard",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5663,10 +5983,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/eva/",
 "start": "2027-03-05",
-"summary": "Miet Corp présente Eva, en accord avec Vertigo, le vendredi 5 mars 2027. Complet.",
+"summary": "Miet Corp présente, en accord avec Vertigo : concert d'Eva.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1222",
-"title": "Eva"
+"title": "Eva",
+"venue": "Le MeM"
 },
 {
 "audience": "young",
@@ -5674,10 +5995,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/skip-the-use/",
 "start": "2027-03-06",
-"summary": "Cartel [BZH] présente Skip the use, en accord avec Live Nation, le samedi 6 mars 2027. Offre VIP disponible.",
+"summary": "Cartel [BZH] présente, en accord avec Live Nation : concert de Skip the use. Offre VIP disponible.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1210",
-"title": "Skip the use"
+"title": "Skip the use",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5685,10 +6007,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/sam-sauvage/",
 "start": "2027-03-11",
-"summary": "Uni-T Production présente Sam Sauvage, le jeudi 11 mars 2027.",
+"summary": "Uni-T Production présente Sam Sauvage.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1229",
-"title": "Sam Sauvage"
+"title": "Sam Sauvage",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5696,10 +6019,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/jahneration/",
 "start": "2027-03-12",
-"summary": "Cartel [BZH] présente Jahneration, en accord avec Ovastand, le vendredi 12 mars 2027.",
+"summary": "Cartel [BZH] présente, en accord avec Ovastand : concert de Jahneration.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1212",
-"title": "Jahneration"
+"title": "Jahneration",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5707,10 +6031,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/stevenseagulls/",
 "start": "2027-03-14",
-"summary": "Miet Corp présente Steve 'N' seagulls + Sixpenny Millionnaire, en accord avec Veryshow, le dimanche 14 mars 2027. Complet.",
+"summary": "Miet Corp présente, en accord avec Veryshow : Steve 'N' seagulls + Sixpenny Millionnaire.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1258",
-"title": "Steve 'N' seagulls + Sixpenny Millionnaire"
+"title": "Steve 'N' seagulls + Sixpenny Millionnaire",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5718,10 +6043,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/loic-nottet/",
 "start": "2027-03-18",
-"summary": "Miet en accord avec Caramba présente Loïc Nottet, le jeudi 18 mars 2027.",
+"summary": "Miet en accord avec Caramba présente Loïc Nottet.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1223",
-"title": "Loïc Nottet"
+"title": "Loïc Nottet",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5729,10 +6055,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/bertrand-belin/",
 "start": "2027-03-19",
-"summary": "W Spectacle présente Bertrand Belin, le vendredi 19 mars 2027. Offre VIP disponible.",
+"summary": "W Spectacle présente Bertrand Belin. Offre VIP disponible.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1278",
-"title": "Bertrand Belin"
+"title": "Bertrand Belin",
+"venue": "Le MeM"
 },
 {
 "audience": "young",
@@ -5740,10 +6067,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/die-arzte/",
 "start": "2027-03-25",
-"summary": "Miet Corp et AEG Presents France présentent Die Ärzte, le jeudi 25 mars 2027.",
+"summary": "MIET CORP et AEG Presents France présentent Die Ärzte.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1280",
-"title": "Die Ärzte"
+"title": "Die Ärzte",
+"venue": "Le MeM"
 },
 {
 "audience": "young",
@@ -5751,10 +6079,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/neg-marrons/",
 "start": "2027-03-26",
-"summary": "Krumpp Music et Mobb présentent Neg Marrons, en accord avec Talowa Productions, le vendredi 26 mars 2027.",
+"summary": "Krumpp Music et Mobb présentent, en accord avec Talowa Productions : concert de Neg Marrons.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1241",
-"title": "Neg Marrons"
+"title": "Neg Marrons",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5762,10 +6091,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/jeanne/",
 "start": "2027-03-27",
-"summary": "Arachnée Productions et BC11 présentent JEANNE, le samedi 27 mars 2027.",
+"summary": "Arachnée Productions et BC11 présentent JEANNE.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1231&lng=1",
-"title": "JEANNE"
+"title": "JEANNE",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5773,10 +6103,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/rodrigo-y-gabriela/",
 "start": "2027-03-29",
-"summary": "Miet Corp en accord avec Uni-T présentent Rodrigo y Gabriela + Midori Jeager, le lundi 29 mars 2027. Offre VIP disponible.",
+"summary": "Miet Corp en accord avec Uni-T présente Rodrigo y Gabriela + Midori Jeager. Offre VIP disponible.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1224",
-"title": "Rodrigo y Gabriela + Midori Jeager"
+"title": "Rodrigo y Gabriela + Midori Jeager",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5784,10 +6115,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/thea/",
 "start": "2027-04-01",
-"summary": "W Live présente Théa, le jeudi 1 avril 2027.",
+"summary": "W Live présente Théa.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1167",
-"title": "Théa"
+"title": "Théa",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5795,9 +6127,10 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/les-fatals-picards/",
 "start": "2027-04-03",
-"summary": "Miet en accord avec Adone présente Les Fatals Picards, le samedi 3 avril 2027.",
+"summary": "Miet en accord avec Adone présente Les Fatals Picards.",
 "tags": [],
-"title": "Les Fatals Picards"
+"title": "Les Fatals Picards",
+"venue": "Le MeM"
 },
 {
 "audience": "young",
@@ -5805,10 +6138,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/danyl-stanislasromsii-darlingchouchou/",
 "start": "2027-04-09",
-"summary": "Dans le cadre du BOOMIN FEST, en partenariat avec le Festival Mythos, le vendredi 9 avril 2027.",
+"summary": "Dans le cadre du BOOMIN FEST en partenariat avec le Festival Mythos : Danyl, Stanislas, Romsii et Darlingchouchou.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1281",
-"title": "Danyl + Stanislas + Romsii + Darlingchouchou"
+"title": "Danyl + Stanislas + Romsii + Darlingchouchou",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5816,10 +6150,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/dali/",
 "start": "2027-04-15",
-"summary": "Cartel BZH & le Festival Mythos présentent Dalí, en accord avec Vertigo, le jeudi 15 avril 2027. Dernières places.",
+"summary": "Cartel BZH & le Festival Mythos présentent, en accord avec Vertigo : Dalí. Dernières places !",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1253",
-"title": "Dalí"
+"title": "Dalí",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5827,10 +6162,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/jain/",
 "start": "2027-04-16",
-"summary": "Dans le cadre du Festival Mythos, Jain se produit le vendredi 16 avril 2027. Offre VIP disponible.",
+"summary": "Dans le cadre du Festival Mythos : concert de Jain. Offre VIP disponible.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1279",
-"title": "Jain"
+"title": "Jain",
+"venue": "Le MeM"
 },
 {
 "audience": "young",
@@ -5838,10 +6174,13 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/hilight-tribe-roots-zombie-spoink-luneris/",
 "start": "2027-04-24",
-"summary": "Dans le cadre de la soirée Instrumentale, Hilight Tribe, Roots Zombie, Spoink et Luneris, le samedi 24 avril 2027.",
-"tags": [],
+"summary": "Dans le cadre de la soirée Instrumentale : Hilight Tribe, Roots Zombie, Spoink et Luneris.",
+"tags": [
+"soirée"
+],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1260",
-"title": "Instrumental : Hilight Tribe + Roots Zombie + Spoink + Luneris"
+"title": "Instrumental : Hilight Tribe + Roots Zombie + Spoink + Luneris",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5849,10 +6188,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/steel-pulse/",
 "start": "2027-05-20",
-"summary": "Miet Corp en accord avec Very Show présente Steel Pulse, le jeudi 20 mai 2027.",
+"summary": "Miet Corp en accord avec Very Show présente Steel Pulse.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1255",
-"title": "Steel Pulse"
+"title": "Steel Pulse",
+"venue": "Le MeM"
 },
 {
 "audience": "young",
@@ -5860,10 +6200,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/47ter/",
 "start": "2027-05-21",
-"summary": "Krumpp Music présente 47Ter, en accord avec Nonstop Productions, le vendredi 21 mai 2027.",
+"summary": "Krumpp Music présente, en accord avec Nonstop Productions : concert de 47Ter.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1244",
-"title": "47Ter"
+"title": "47Ter",
+"venue": "Le MeM"
 },
 {
 "audience": "young",
@@ -5871,21 +6212,23 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/ycare/",
 "start": "2027-10-23",
-"summary": "Cartel BZH présente Ycare, le samedi 23 octobre 2027.",
+"summary": "Cartel BZH présente Ycare.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1300",
-"title": "Ycare"
+"title": "Ycare",
+"venue": "Le MeM"
 },
 {
-"audience": "young",
+"audience": "all",
 "category": "concert",
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/bon-entendeur/",
 "start": "2027-10-29",
-"summary": "Concert de Bon entendeur le vendredi 29 octobre 2027. Offre VIP disponible.",
+"summary": "Concert de Bon entendeur au Le MeM. Offre VIP disponible.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1299",
-"title": "Bon entendeur"
+"title": "Bon entendeur",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5893,10 +6236,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/ronisia-2/",
 "start": "2027-11-06",
-"summary": "New Replay Spectacles & Sold Out Services présentent Ronisia, le samedi 6 novembre 2027.",
+"summary": "New Replay Spectacles & Sold Out Services présentent Ronisia.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1298",
-"title": "Ronisia"
+"title": "Ronisia",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5904,10 +6248,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/sheila/",
 "start": "2027-11-24",
-"summary": "Veryshow présente Sheila, le mercredi 24 novembre 2027.",
+"summary": "Veryshow présente Sheila.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1283",
-"title": "Sheila"
+"title": "Sheila",
+"venue": "Le MeM"
 },
 {
 "audience": "young",
@@ -5915,21 +6260,23 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/vitalic/",
 "start": "2027-11-26",
-"summary": "Concert de Vitalic le vendredi 26 novembre 2027. Offre VIP disponible.",
+"summary": "Concert de Vitalic au Le MeM. Offre VIP disponible.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1292",
-"title": "Vitalic"
+"title": "Vitalic",
+"venue": "Le MeM"
 },
 {
-"audience": "all",
+"audience": "young",
 "category": "concert",
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/pleymo/",
 "start": "2027-11-28",
-"summary": "Diogène Productions en accord avec Very Show présente Pleymo, le dimanche 28 novembre 2027.",
+"summary": "Diogène Productions en accord avec Very Show présente Pleymo.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1235",
-"title": "Pleymo"
+"title": "Pleymo",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5937,10 +6284,11 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/izia/",
 "start": "2027-12-03",
-"summary": "Miet Corp en accord avec Uni-T présente Izïa + Nina Uzan, le vendredi 3 décembre 2027. Offre VIP disponible.",
+"summary": "Miet Corp en accord avec Uni-T présente Izïa + Nina Uzan. Offre VIP disponible.",
 "tags": [],
 "ticket_url": "https://billet.laticketterie.fr/spectacle?id_spectacle=1297",
-"title": "Izïa + Nina Uzan"
+"title": "Izïa + Nina Uzan",
+"venue": "Le MeM"
 },
 {
 "audience": "all",
@@ -5948,9 +6296,10 @@
 "city": "Rennes",
 "page_url": "https://www.lemem.fr/programmation/ensemble-2/",
 "start": "2028-02-05",
-"summary": "Cartel [BZH] présente Ensemble!!!, en accord avec Echo Live, le samedi 5 février 2028.",
+"summary": "Cartel [BZH] présente, en accord avec Echo Live : Ensemble!!!",
 "tags": [],
-"title": "Ensemble!!!"
+"title": "Ensemble!!!",
+"venue": "Le MeM"
 }
 ]
 },

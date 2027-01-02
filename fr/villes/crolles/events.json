@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:46:59",
+ "generated": "2027-01-02T10:11:50",
  "events": [
   {
    "id": "oa-12458280",
@@ -9,7 +9,7 @@
    "city": "Grenoble",
    "lat": 45.185323,
    "lon": 5.730869,
-   "start": "2027-01-01T10:00:00",
+   "start": "2027-01-02T10:00:00",
    "end": "2027-03-27T19:00:00",
    "image": "https://img.openagenda.com/main/34a2cb7b8f9e458ca82107cddfcfb899.base.image.jpg",
    "image_credit": "©ville de Grenoble",
@@ -154,14 +154,14 @@
    "image": null,
    "page_url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-maldito-latino",
    "url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-maldito-latino",
-   "summary": "DJ sets Reggaeton, Cumbia et Funk à La Face B",
+   "summary": "Apéromix avec DJ sets reggaeton, cumbia et funk",
    "price_from": null,
    "free": null,
    "audience": [
     "young"
    ],
    "tags": [
-    "afterwork"
+    "soirée"
    ],
    "source": "La Belle Électrique (Grenoble)",
    "end_known": null,
@@ -640,7 +640,7 @@
    "image_credit": null,
    "url": "https://www.ticketmaster.fr/fr/manifestation/les-quatre-saisons-ballet-billet/idmanif/646406/idtier/18864121",
    "page_url": null,
-   "summary": "LES QUATRE SAISONS à Grenoble, SUMMUM",
+   "summary": "LES QUATRE SAISONS à Chamrousse, SUMMUM",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -733,14 +733,14 @@
    "image": null,
    "page_url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-xtra-vision",
    "url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-xtra-vision",
-   "summary": "Apéromix DJ sets Afrobeat, Hip-hop et Électro à La Face B pour la launch party de XTRA VISION",
+   "summary": "Apéromix et launch party XTRA VISION avec DJ sets afrobeat, hip-hop et électro",
    "price_from": null,
    "free": null,
    "audience": [
     "young"
    ],
    "tags": [
-    "afterwork"
+    "soirée"
    ],
    "source": "La Belle Électrique (Grenoble)",
    "end_known": null,
@@ -1121,6 +1121,36 @@
    "source": "OpenAgenda (Cie Coryphée)"
   },
   {
+   "id": "rdv-open-mix-du-vendredi-au-bar-404-grenoble-2027-01-22",
+   "title": "Open mix du vendredi au Bar 404",
+   "category": "party",
+   "venue": "Bar 404",
+   "city": "Grenoble",
+   "lat": 45.191427,
+   "lon": 5.731445,
+   "start": "2027-01-22T21:00:00",
+   "end": "2027-01-23T02:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": "https://bar404.fr/",
+   "page_url": "https://bar404.fr/",
+   "summary": "Platines en libre accès : DJ débutants ou confirmés mixent devant le bar",
+   "price_from": null,
+   "free": true,
+   "price_note": "Entrée gratuite",
+   "hours": "Chaque vendredi de 21 h à 2 h",
+   "address": "2 Rue Auguste Gaché, 38000 Grenoble",
+   "audience": [
+    "young"
+   ],
+   "tags": [
+    "soirée",
+    "entre potes",
+    "gratuit"
+   ],
+   "source": "Site officiel du lieu"
+  },
+  {
    "id": "oa-5824378",
    "title": "De Michel Berger a France Gall - Tribute",
    "category": "concert",
@@ -1185,7 +1215,7 @@
    "image_credit": null,
    "url": "https://openagenda.com/seeticket/events/les-etoiles-du-cirque-de-pekin-odyssee-698439",
    "page_url": "https://openagenda.com/seeticket/events/les-etoiles-du-cirque-de-pekin-odyssee-698439",
-   "summary": "LES ETOILES DU CIRQUE DE PEKIN à Grenoble, SUMMUM",
+   "summary": "LES ETOILES DU CIRQUE DE PEKIN à Chamrousse, SUMMUM",
    "price_from": 35.0,
    "free": null,
    "hours": null,
@@ -1383,7 +1413,7 @@
    "image_credit": null,
    "url": "https://www.ticketmaster.fr/fr/manifestation/aldebert-billet/idmanif/647706/idseance/4256548",
    "page_url": null,
-   "summary": "ALDEBERT à Grenoble, SUMMUM",
+   "summary": "ALDEBERT à Chamrousse, SUMMUM",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -1463,28 +1493,6 @@
     "entre potes"
    ],
    "source": "Site officiel du lieu"
-  },
-  {
-   "id": "tm-ZkyMmBwZ1A7FKqA",
-   "title": "Festival Mondial de la Magie",
-   "category": "theatre",
-   "venue": "SUMMUM",
-   "city": "Grenoble",
-   "lat": 45.15689,
-   "lon": 5.735161,
-   "start": "2027-01-31T17:30:00",
-   "end": "2027-01-31T17:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/festival-mondial-de-la-magie-billet/idmanif/642530/idtier/18864121",
-   "page_url": null,
-   "summary": "FESTIVAL MONDIAL DE LA MAGIE à Grenoble, SUMMUM",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster"
   },
   {
    "id": "oa-94233830",
@@ -1631,15 +1639,11 @@
    "image": null,
    "page_url": "https://www.la-belle-electrique.com/fr/agenda/cuvee-grenobloise-decouverte-environnement-musiques-actuelles-projet-artistique",
    "url": "https://www.la-belle-electrique.com/fr/agenda/cuvee-grenobloise-decouverte-environnement-musiques-actuelles-projet-artistique",
-   "summary": "Formation de découverte de l'environnement des musiques actuelles pour projets artistiques",
+   "summary": "Formation de découverte de l'environnement des musiques actuelles et du projet artistique",
    "price_from": null,
    "free": null,
-   "audience": [
-    "adult"
-   ],
-   "tags": [
-    "découverte"
-   ],
+   "audience": [],
+   "tags": [],
    "source": "La Belle Électrique (Grenoble)",
    "end_known": true,
    "image_credit": null,
@@ -1805,7 +1809,7 @@
    "image_credit": null,
    "url": "https://www.ticketmaster.fr/fr/manifestation/lenaig-billet/idmanif/676744/idseance/4445108",
    "page_url": null,
-   "summary": "LENAIG à Grenoble, L'AMPERAGE",
+   "summary": "LENAIG à Vif, L'AMPERAGE",
    "price_from": null,
    "free": null,
    "hours": null,
@@ -2134,7 +2138,7 @@
    "image": null,
    "page_url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-dynamite-shakers",
    "url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-dynamite-shakers",
-   "summary": "Concert rock à La Face B avec Dynamite Shakers",
+   "summary": "Concert rock des Dynamite Shakers à La Face B",
    "price_from": null,
    "free": null,
    "audience": [
@@ -2203,7 +2207,7 @@
    "image": null,
    "page_url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-ada-unn",
    "url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-ada-unn",
-   "summary": "Release party folk / pop à La Face B avec Ada Unn et Loren 6",
+   "summary": "Release party d'Ada Unn avec Loren 6, folk et pop, à La Face B",
    "price_from": null,
    "free": null,
    "audience": [],

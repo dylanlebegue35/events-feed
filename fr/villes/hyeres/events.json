@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:43:08",
+ "generated": "2027-01-02T10:08:49",
  "events": [
   {
    "id": "dt-9be857ad-acb2-3f3c-993f-c8b61cf6a523",
@@ -649,8 +649,8 @@
    "city": "Toulon",
    "lat": 43.118479,
    "lon": 5.936195,
-   "start": "2027-01-23T10:00:00",
-   "end": "2027-01-24T23:00:00",
+   "start": "2027-01-23T16:35:00",
+   "end": "2027-01-23T23:00:00",
    "image": null,
    "image_credit": null,
    "url": null,
@@ -658,7 +658,7 @@
    "summary": "À Toulon, le rugby, c’est plus qu’un sport, c’est carrément une institution ! Le Rugby Club Toulonnais, équipe phare du TOP 14, vous garantit des matchs de folie dans une ambiance survoltée",
    "price_from": null,
    "free": null,
-   "hours": "Heure non précisée (voir l'office de tourisme)",
+   "hours": null,
    "audience": [],
    "tags": [],
    "source": "DATAtourisme (offices de tourisme)"
@@ -1648,28 +1648,6 @@
    "source": "DATAtourisme (offices de tourisme)"
   },
   {
-   "id": "tm-ZkyMmBwZ1A78eGO",
-   "title": "Melha Bedia",
-   "category": "theatre",
-   "venue": "THEATRE LE COLBERT",
-   "city": "Toulon",
-   "lat": 43.125849,
-   "lon": 5.933327,
-   "start": "2027-02-16T20:30:00",
-   "end": "2027-02-17T20:30:00",
-   "image": null,
-   "image_credit": null,
-   "url": "https://www.ticketmaster.fr/fr/manifestation/melha-bedia-billet/idmanif/671137/idseance/4402320",
-   "page_url": null,
-   "summary": "MELHA BEDIA à Toulon, THEATRE LE COLBERT",
-   "price_from": null,
-   "free": null,
-   "hours": null,
-   "audience": [],
-   "tags": [],
-   "source": "Ticketmaster"
-  },
-  {
    "id": "tm-ZkyMmBwZ1A7FP--",
    "title": "Veronic Dicaire",
    "category": "theatre",
@@ -1971,6 +1949,28 @@
     "entre potes"
    ],
    "source": "Site officiel du lieu"
+  },
+  {
+   "id": "dt-870e2e38-940c-3626-b99b-354e3290e6d5",
+   "title": "Visite guidée : Le Tympan du salin des Pesquiers",
+   "category": "culture",
+   "venue": "D 42",
+   "city": "Hyères",
+   "lat": 43.080449,
+   "lon": 6.148944,
+   "start": "2027-03-03T08:30:00",
+   "end": "2027-10-27T23:00:00",
+   "image": null,
+   "image_credit": null,
+   "url": null,
+   "page_url": null,
+   "summary": "Partez à la découverte du Tympan, une machine hydraulique unique en France, restaurée et inaugurée en 2024",
+   "price_from": null,
+   "free": null,
+   "hours": "5 dates : mer. 3 mars, mer. 28 avr., mer. 28 juil., jeu. 26 août et mer. 27 oct.",
+   "audience": [],
+   "tags": [],
+   "source": "DATAtourisme (offices de tourisme)"
   }
  ]
 }
