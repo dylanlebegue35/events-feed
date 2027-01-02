@@ -1,5 +1,5 @@
 {
-  "genere": "2027-01-02T03:14:33",
+  "genere": "2027-01-02T11:58:04",
   "sources": [
     {
       "source": "Reflektor (Liège)",
@@ -40,7 +40,7 @@
     {
       "source": "Les Grignoux – cinéma (Liège)",
       "ok": true,
-      "page_caracteres": 52200,
+      "page_caracteres": 52186,
       "ia_a_trouve": 29,
       "gardes": 29,
       "ecartes": 0,
@@ -51,7 +51,7 @@
     {
       "source": "Le Forum (Liège)",
       "ok": true,
-      "page_caracteres": 41383,
+      "page_caracteres": 41378,
       "ia_a_trouve": 122,
       "gardes": 122,
       "ecartes": 0,
@@ -83,9 +83,9 @@
     {
       "source": "Pays de Herve",
       "ok": true,
-      "page_caracteres": 13455,
-      "ia_a_trouve": 2,
-      "gardes": 2,
+      "page_caracteres": 13456,
+      "ia_a_trouve": 1,
+      "gardes": 1,
       "ecartes": 0,
       "morceaux": 1,
       "reponses_coupees": 0,
@@ -103,7 +103,7 @@
     {
       "source": "Grand Curtius (Liège)",
       "ok": true,
-      "page_caracteres": 10788,
+      "page_caracteres": 10274,
       "ia_a_trouve": 9,
       "gardes": 7,
       "ecartes": 2,
@@ -118,8 +118,6 @@
       "ia_a_trouve": 1,
       "gardes": 1,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -147,8 +145,6 @@
       "ia_a_trouve": 12,
       "gardes": 12,
       "ecartes": 0,
-      "morceaux": 1,
-      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
@@ -239,17 +235,15 @@
       "ia_a_trouve": 7,
       "gardes": 7,
       "ecartes": 0,
+      "morceaux": 1,
+      "reponses_coupees": 0,
       "extrait_reponse_ia": ""
     },
     {
       "source": "Café Cabron (Anvers)",
       "ok": true,
       "agenda_ia": true,
-      "lu_aujourd_hui": true,
-      "page_caracteres": 44513,
-      "morceaux": 1,
-      "reponses_coupees": 1,
-      "extrait_reponse_ia": "",
+      "reprise_de_la_lecture_du": "2027-01-02",
       "ia_a_trouve": 65,
       "gardes": 50,
       "ecartes": 15
@@ -258,10 +252,14 @@
       "source": "Trefpunt (Gand)",
       "ok": true,
       "agenda_ia": true,
-      "reprise_de_la_lecture_du": "2026-12-31",
-      "ia_a_trouve": 39,
-      "gardes": 13,
-      "ecartes": 26
+      "lu_aujourd_hui": true,
+      "page_caracteres": 39499,
+      "morceaux": 1,
+      "reponses_coupees": 1,
+      "extrait_reponse_ia": "",
+      "ia_a_trouve": 22,
+      "gardes": 10,
+      "ecartes": 12
     },
     {
       "source": "The Music Village (Bruxelles)",
@@ -328,8 +326,9 @@
     },
     {
       "source": "Chez Guillaume (Namur)",
-      "ok": true,
+      "ok": false,
       "agenda_ia": true,
+      "erreur": "page presque vide (133 caractères)",
       "reprise_de_la_lecture_du": "2026-12-30",
       "ia_a_trouve": 12,
       "gardes": 12,
@@ -349,8 +348,8 @@
       "ok": true,
       "agendas": 11,
       "plafond_du_jour": 12,
-      "appels_ia_du_jour": 1,
-      "secondes": 53,
+      "appels_ia_du_jour": 2,
+      "secondes": 57,
       "sans_cle": false
     },
     {
@@ -502,9 +501,10 @@
     },
     {
       "source": "Levels Comedy Club (Gand)",
-      "ok": false,
-      "erreur": "curl 28 pour https://levelscomedyclub.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02",
-      "gardes_du_passage_precedent": 8
+      "ok": true,
+      "recus": 8,
+      "gardes": 8,
+      "mal_formes": 0
     },
     {
       "source": "Office du tourisme d'Ath",
@@ -599,9 +599,10 @@
     },
     {
       "source": "Centre culturel Haute Sambre (Thuin)",
-      "ok": false,
-      "erreur": "curl 28 pour https://www.centreculturelhautesambre.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02",
-      "gardes_du_passage_precedent": 12
+      "ok": true,
+      "recus": 21,
+      "gardes": 19,
+      "mal_formes": 0
     },
     {
       "source": "Centre culturel de Beloeil",
@@ -612,9 +613,10 @@
     },
     {
       "source": "Centre culturel de Floreffe",
-      "ok": false,
-      "erreur": "curl 28 pour https://centreculturelfloreffe.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02",
-      "gardes_du_passage_precedent": 4
+      "ok": true,
+      "recus": 0,
+      "gardes": 0,
+      "mal_formes": 0
     },
     {
       "source": "La Ferme Rose (Uccle)",
@@ -646,9 +648,10 @@
     },
     {
       "source": "Le Harby (Quevaucamps)",
-      "ok": false,
-      "erreur": "curl 28 pour https://pasdlayau.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02",
-      "gardes_du_passage_precedent": 1
+      "ok": true,
+      "recus": 2,
+      "gardes": 1,
+      "mal_formes": 0
     },
     {
       "source": "Filmhuis Klappei (Anvers)",
@@ -701,15 +704,16 @@
     },
     {
       "source": "Commune de Houyet",
-      "ok": false,
-      "erreur": "curl 28 pour https://houyet.be/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02",
-      "gardes_du_passage_precedent": 10
+      "ok": true,
+      "recus": 50,
+      "gardes": 16,
+      "mal_formes": 0
     },
     {
       "source": "Flordi",
       "ok": true,
-      "recus": 26,
-      "gardes": 22,
+      "recus": 27,
+      "gardes": 23,
       "mal_formes": 0
     },
     {
@@ -953,8 +957,8 @@
     {
       "source": "Agenda communal de Jurbise",
       "ok": true,
-      "recus": 12,
-      "gardes": 11,
+      "recus": 11,
+      "gardes": 10,
       "mal_formes": 0
     },
     {
@@ -1379,10 +1383,9 @@
     },
     {
       "source": "Agenda communal d'Ath",
-      "ok": true,
-      "recus": 57,
-      "gardes": 32,
-      "mal_formes": 0
+      "ok": false,
+      "erreur": "curl 28 pour https://www.ath.be/agenda/@results?b_start=40",
+      "gardes_du_passage_precedent": 19
     },
     {
       "source": "Agenda communal de Couvin",
@@ -1836,8 +1839,8 @@
       "source": "Agendas communaux flamands (LCP)",
       "ok": true,
       "communes": 162,
-      "fiches_lues": 173,
-      "publies": 724,
+      "fiches_lues": 146,
+      "publies": 731,
       "communes_avec_sorties": 129,
       "en_panne": 0,
       "pannes": {},
@@ -1858,7 +1861,7 @@
     {
       "source": "Doublons fusionnés",
       "ok": true,
-      "fusionnes": 81
+      "fusionnes": 80
     },
     {
       "source": "Fiches Facebook",
@@ -1875,7 +1878,7 @@
     {
       "source": "Pages des billetteries",
       "ok": true,
-      "pages_lues": 237,
+      "pages_lues": 58,
       "pages_lues_par_ia": 25
     },
     {
@@ -1899,12 +1902,9 @@
       ]
     },
     {
-      "source": "Google : restos et bars des communes",
+      "source": "Restaurants OpenStreetMap",
       "ok": false,
-      "erreur": "The caller does not have permission",
-      "communes_lues": 0,
-      "communes_connues": 556,
-      "lieux": 6344
+      "erreur": "villes gardées du passage précédent : Hasselt, Mons"
     },
     {
       "source": "Google : photos des lieux (gratuit)",
@@ -1926,25 +1926,25 @@
       "lectures_du_mois": 0,
       "plafond": 950,
       "notes_publiees": 8458,
-      "retires": 671,
+      "retires": 660,
       "exemples_retires": [
+        "Pizza Hut (Verviers) : 3.8",
+        "You Fu (Huy) : écarté, à relire",
+        "Yummy (Huy) : écarté, à relire",
+        "PizzaChef (Huy) : écarté, à relire",
+        "Hang Chow (Arlon) : écarté, à relire",
+        "Lunch Garden (Tournai) : écarté, à relire",
+        "Pizzeria Adriatic (Tournai) : écarté, à relire",
+        "Le Boudoir (Tournai) : écarté, à relire",
+        "Chez Cheng (Tournai) : écarté, à relire",
+        "L'Original Pizza (Tournai) : écarté, à relire",
+        "Tiffany's (Tournai) : écarté, à relire",
         "Lombardia (Anvers) : écarté, à relire",
         "Brasserie 1920 (Anvers) : écarté, à relire",
         "Mandarin (Anvers) : écarté, à relire",
-        "Berlin (Anvers) : écarté, à relire",
-        "Muradim (Anvers) : écarté, à relire",
-        "Ninja (Anvers) : écarté, à relire",
-        "'t Hof van Eden (Anvers) : écarté, à relire",
-        "Sushi Palace (Takeaway) (Anvers) : écarté, à relire",
-        "Kaiseki (Anvers) : écarté, à relire",
-        "Pizza Service (Anvers) : écarté, à relire",
-        "LA plazza (Anvers) : écarté, à relire",
-        "La Torre (Anvers) : écarté, à relire",
-        "De Chinese Muur (Anvers) : écarté, à relire",
-        "Grand Café Flamingo (Anvers) : écarté, à relire",
-        "Mama's Garden (Anvers) : écarté, à relire"
+        "Berlin (Anvers) : écarté, à relire"
       ],
-      "a_lire": 3692
+      "a_lire": 3682
     },
     {
       "source": "Google : budget du mois",
@@ -1952,7 +1952,7 @@
       "mois": "2027-01",
       "listes": 2,
       "lectures": 0,
-      "recherches": 3,
+      "recherches": 4,
       "gratuit": {
         "listes": 980,
         "details": 950,
@@ -1962,20 +1962,20 @@
     {
       "source": "Friteries et fast-food",
       "ok": true,
-      "publies": 1011,
-      "en_attente_de_note": 2839
+      "publies": 993,
+      "en_attente_de_note": 2881
     },
     {
       "source": "Restos : cartes et réservations",
       "ok": true,
-      "sites_lus": 150,
-      "cartes": 2413,
+      "sites_lus": 79,
+      "cartes": 2415,
       "reservations": 246
     },
     {
       "source": "Lieux en double (même site, moins de 150 m)",
       "ok": true,
-      "fusionnes": 50
+      "fusionnes": 49
     },
     {
       "source": "Adresses des lieux (vivyo.app/lieu/…)",
@@ -2002,20 +2002,20 @@
       "source": "Liens photo courts (photo_refs)",
       "ok": true,
       "references": 10064,
-      "fichiers_ecrits": 254,
+      "fichiers_ecrits": 0,
       "oubliees_30_jours": 0
     },
     {
       "source": "Photos des événements",
       "ok": true,
-      "avec_photo": 4569,
-      "total": 5964,
-      "copiees_dans_posters": 23,
+      "avec_photo": 4585,
+      "total": 5968,
+      "copiees_dans_posters": 10,
       "grandes_versions": 95,
       "photos_du_lieu": 138,
-      "copies_effacees": 30,
-      "pages_relues": 5,
-      "secondes": 31
+      "copies_effacees": 0,
+      "pages_relues": 0,
+      "secondes": 11
     },
     {
       "source": "Google : photos des hôtels (gratuit)",
@@ -2026,19 +2026,19 @@
       "a_chercher": 0,
       "restent": 0,
       "appels_gratuits": 0,
-      "proposables": 1715,
+      "proposables": 1721,
       "proposables_avec_photo": 0,
       "photos_mises": 0,
       "fichier_reecrit": false,
       "octets": 727336
     }
   ],
-  "avec_image": 4569,
-  "total": 5964,
+  "avec_image": 4585,
+  "total": 5968,
   "photos": {
-    "sans_photo": 1395,
+    "sans_photo": 1383,
     "raisons": {
-      "aucune image": 1266,
+      "aucune image": 1255,
       "trop petite (400×400)": 1,
       "trop petite (300×300)": 2,
       "trop petite (343×330)": 1,
@@ -2072,7 +2072,6 @@
       "trop petite (473×355)": 1,
       "trop petite (25×19)": 5,
       "trop petite (318×269)": 2,
-      "trop petite (375×170)": 1,
       "trop petite (234×229)": 1,
       "trop petite (256×256)": 1,
       "trop petite (358×475)": 1,
@@ -2667,6 +2666,14 @@
         "raison": "aucune image"
       },
       {
+        "id": "lcp-peer-nieuwjaarstocht-2027-01-02-86b66955",
+        "titre": "Nieuwjaarstocht",
+        "lieu": "De Wuft",
+        "ville": "Peer",
+        "source": "Commune de Peer (UiT)",
+        "raison": "aucune image"
+      },
+      {
         "id": "imio-937c1a7eac5e4109b5fdc44822cd610e-2027-01-02",
         "titre": "Marché du samedi matin, autour de l'Hôtel de Ville",
         "lieu": "place du Marché",
@@ -2704,14 +2711,6 @@
         "lieu": "Prive + Praktijk De Paardenbloem",
         "ville": "Lebbeke",
         "source": "Commune de Lebbeke (UiT)",
-        "raison": "aucune image"
-      },
-      {
-        "id": "imio-58c567a758d04d2b9b692e5ef0a89fa8-2027-01-02",
-        "titre": "Stadtführung \"Streifzug durch die Geschichte St. Vith's\"",
-        "lieu": "Rathausplatz 1",
-        "ville": "Saint-Vith",
-        "source": "Agenda communal de Saint-Vith",
         "raison": "aucune image"
       },
       {
@@ -3331,19 +3330,19 @@
         "raison": "trop petite (300×300)"
       },
       {
-        "id": "imio-af815f36277a47ef933e8cf016d1d015-2027-01-05",
-        "titre": "\"Instants photographiques, mémoires du futur\" par Geneviève Bruwier",
-        "lieu": "Boulevard du Château",
-        "ville": "Ath",
-        "source": "Agenda communal d'Ath",
-        "raison": "aucune image"
-      },
-      {
         "id": "imio-c14f6d1969fe41cca5c6fb9d84c02ad8-2027-01-05",
         "titre": "Marches mensuelles des 3x20 de Nassogne",
         "lieu": "Place communale",
         "ville": "Nassogne",
         "source": "Agenda communal de Nassogne",
+        "raison": "aucune image"
+      },
+      {
+        "id": "imio-af815f36277a47ef933e8cf016d1d015-2027-01-05",
+        "titre": "\"Instants photographiques, mémoires du futur\" par Geneviève Bruwier",
+        "lieu": "Boulevard du Château",
+        "ville": "Ath",
+        "source": "Agenda communal d'Ath",
         "raison": "aucune image"
       },
       {
@@ -3693,30 +3692,30 @@
     ]
   },
   "fiches": {
-    "total": 5964,
-    "photo": 4569,
-    "debut": 5310,
-    "fin": 2899,
-    "prix": 2656,
-    "reservation": 4623,
-    "adresse": 5829
+    "total": 5968,
+    "photo": 4585,
+    "debut": 5309,
+    "fin": 2903,
+    "prix": 2659,
+    "reservation": 4625,
+    "adresse": 5833
   },
-  "minutes": 21.4,
+  "minutes": 14.7,
   "durees": {
-    "Spa-Francorchamps": 7,
+    "Spa-Francorchamps": 9,
     "Manuel": 0,
-    "Pages web (IA)": 228,
-    "Agendas WordPress": 157,
-    "Agendas communaux (iMio)": 63,
+    "Pages web (IA)": 244,
+    "Agendas WordPress": 120,
+    "Agendas communaux (iMio)": 59,
     "Agendas communaux flamands": 122,
     "Dépôt": 0,
-    "Propositions de l'app": 2,
+    "Propositions de l'app": 3,
     "Facebook (service tiers)": 0,
-    "Ticketmaster": 23,
+    "Ticketmaster": 27,
     "Doublons": 2,
-    "Pages des billetteries": 347,
-    "Lieux": 297,
-    "Photos des événements": 31,
+    "Pages des billetteries": 106,
+    "Lieux": 176,
+    "Photos des événements": 11,
     "Photos des hôtels": 0
   }
 }

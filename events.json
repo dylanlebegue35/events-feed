@@ -1,9 +1,9 @@
 {
-  "generated": "2027-01-02T03:14:33",
+  "generated": "2027-01-02T11:58:04",
   "events": [
     {
-      "id": "web-grand-curtius-li-ge-l-espace-c-sar-franck-2022-01-12",
-      "title": "L'Espace César Franck",
+      "id": "web-grand-curtius-li-ge-espace-c-sar-franck-2022-01-12",
+      "title": "Espace César Franck",
       "category": "expo",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -14,7 +14,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-25b6819a3ceb63183c98.jpg",
       "page_url": "https://www.grandcurtius.be/fr/actualites/exposition/un-espace-cesar-franck-au-grand-curtius",
       "url": "https://www.grandcurtius.be/fr/actualites/exposition/un-espace-cesar-franck-au-grand-curtius",
-      "summary": "L'Espace César Franck, au Grand Curtius de Liège, présente la console d'orgue Cavaillé-Coll de César Franck, le manuscrit des Variations symphoniques et le piano Serrurier-Bovy. Il accueille aussi depuis 2023 un piano Erard ayant appartenu au compositeur.",
+      "summary": "Dans le parcours du Grand Curtius, on découvre la console de l'orgue Cavaillé-Coll de César Franck, le manuscrit des Variations symphoniques et le piano Serrurier-Bovy. Un piano Erard ayant appartenu au compositeur et des documents anciens complètent l'exposition.",
       "price_from": null,
       "free": null,
       "audience": [],
@@ -330,7 +330,9 @@
       "price_from": 1.25,
       "free": false,
       "audience": [],
-      "tags": [],
+      "tags": [
+        "découverte"
+      ],
       "source": "Grand Curtius (Liège)",
       "image_credit": "Grand Curtius – Ville de Liège"
     },
@@ -3336,6 +3338,31 @@
       "time_known": true
     },
     {
+      "id": "lcp-peer-nieuwjaarstocht-2027-01-02-86b66955",
+      "title": "Nieuwjaarstocht",
+      "category": "sport",
+      "venue": "De Wuft",
+      "city": "Peer",
+      "lat": 51.136929,
+      "lon": 5.418804,
+      "start": "2027-01-02T07:00:00",
+      "end": "2027-01-02T14:00:00",
+      "image": null,
+      "page_url": "https://www.peer.be/activiteiten/detail/2427/nieuwjaarstocht",
+      "url": "https://www.peer.be/activiteiten/detail/2427/nieuwjaarstocht",
+      "summary": "Wandelen door de bossen en langs rustige veldwegen van Peer.",
+      "price_from": 4.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Fiets- of wandelroute"
+      ],
+      "address": "Hoogveld 26, 3990 Peer",
+      "source": "Commune de Peer (UiT)",
+      "time_known": true,
+      "end_known": true
+    },
+    {
       "id": "fbx-1115877821046842",
       "title": "BROCANTE & ARTISANAT • DJ SET • KARAOKÉ",
       "category": "flea",
@@ -3712,27 +3739,6 @@
       "source": "Facebook (extension)",
       "interested": 100,
       "interested_at": "2026-12-20"
-    },
-    {
-      "id": "imio-58c567a758d04d2b9b692e5ef0a89fa8-2027-01-02",
-      "title": "Stadtführung \"Streifzug durch die Geschichte St. Vith's\"",
-      "category": "culture",
-      "venue": "Rathausplatz 1",
-      "city": "Saint-Vith",
-      "lat": 50.2805017,
-      "lon": 6.1257458,
-      "start": "2027-01-02T10:30:00",
-      "end": "2027-01-02T13:30:00",
-      "image": null,
-      "page_url": "https://www.st.vith.be/de/veranstaltungen/stadtfuhrung-streifzug-durch-die-geschichte-st-vith-s?u=58c567a758d04d2b9b692e5ef0a89fa8",
-      "url": "https://www.st.vith.be/de/veranstaltungen/stadtfuhrung-streifzug-durch-die-geschichte-st-vith-s?u=58c567a758d04d2b9b692e5ef0a89fa8",
-      "summary": "Stadtführungen jeden Samstag und Sonntag um 10:30 Uhr Anmeldungen für die Stadtführung * SAMSTAGS: bis spätestens freitags um 17:00 Uhr * SONNTAGS: bis spätestens samstags um 14:00 Uhr Treffpunkt: Rathausplatz um 10:30 Uhr Preis: 8 €/P. (Kinder unter 12 Jahre: 0 €) Dauer: ca. 1,5 Stunde Diese Stadtf",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal de Saint-Vith",
-      "address": "Rathausplatz 1, 4780 Sankt Vith"
     },
     {
       "id": "local-essen-capoeira-spiegeltent-2027-01-02",
@@ -6658,8 +6664,8 @@
       "end_known": true
     },
     {
-      "id": "web-pays-de-herve-escape-game-du-pays-de-herve-s-ance-de-10h30-2027-01-03",
-      "title": "Escape Game du Pays de Herve (séance de 10h30)",
+      "id": "web-pays-de-herve-escape-game-du-pays-de-herve-2027-01-03",
+      "title": "Escape Game du Pays de Herve",
       "category": "family",
       "venue": "Maison du Tourisme du Pays de Herve",
       "city": "Herve",
@@ -6670,7 +6676,7 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d8662b1a62f4fdd58b23.jpg",
       "page_url": "https://www.paysdeherve.be/agenda/EVT-A1-000E-0C6E&type=9",
       "url": "https://www.paysdeherve.be/agenda/EVT-A1-000E-0C6E&type=9",
-      "summary": "Escape game immersif de 90 minutes : énigmes, pièges et esprit d'équipe. Dès 10 ans, 4 à 6 personnes par équipe, inscription obligatoire.",
+      "summary": "Escape game de 90 minutes à la Maison du Tourisme : énigmes et esprit d'équipe, dès 10 ans, 4 à 6 personnes par équipe. Deuxième séance à 14h.",
       "price_from": 6,
       "free": false,
       "audience": [
@@ -7124,9 +7130,9 @@
       "end_known": true
     },
     {
-      "id": "web-grand-curtius-li-ge-creamus-e-fabrique-ton-violon-fantastique-2027-01-03",
-      "title": "CREAMusée : Fabrique ton violon fantastique",
-      "category": "family",
+      "id": "web-grand-curtius-li-ge-cr-amus-e-fabrique-ton-violon-fantastique-2027-01-03",
+      "title": "Créamusée : fabrique ton violon fantastique",
+      "category": "workshop",
       "venue": "Grand Curtius",
       "city": "Liège",
       "lat": 50.6471353,
@@ -7136,14 +7142,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a1353719b0b3b42aacf5.jpg",
       "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
       "url": "https://www.grandcurtius.be/fr/actualites/agenda/creamusee-fabrique-ton-violon-fantastique",
-      "summary": "Les enfants de 6 à 12 ans, accompagnés, fabriquent un violon imaginaire à partir de carton, papier et matériaux de récupération, inspiré de l'exposition « Quand Paganini rencontre Ysaÿe ». L'atelier est gratuit au Grand Curtius à Liège, le dimanche 3 janvier 2027.",
+      "summary": "Les enfants de 6 à 12 ans, accompagnés, fabriquent un violon imaginaire avec carton, papier et matériaux de récupération, inspiré de l'exposition « Quand Paganini rencontre Ysaÿe ». Atelier gratuit le premier dimanche du mois, jour de gratuité des musées.",
       "price_from": null,
       "free": true,
       "audience": [
         "family"
       ],
       "tags": [
-        "gratuit",
         "créatif"
       ],
       "source": "Grand Curtius (Liège)",
@@ -9639,6 +9644,27 @@
       "address": "Rue Notre-Dame 1, 5000 Namur"
     },
     {
+      "id": "imio-c14f6d1969fe41cca5c6fb9d84c02ad8-2027-01-05",
+      "title": "Marches mensuelles des 3x20 de Nassogne",
+      "category": "outdoor",
+      "venue": "Place communale",
+      "city": "Nassogne",
+      "lat": 50.128747,
+      "lon": 5.3421272,
+      "start": "2027-01-05T10:00:00",
+      "end": "2027-01-05T23:00:00",
+      "image": null,
+      "page_url": "https://www.nassogne.be/fr/agenda/marches-mensuelles-des-3x20-de-nassogne?u=c14f6d1969fe41cca5c6fb9d84c02ad8",
+      "url": "https://www.nassogne.be/fr/agenda/marches-mensuelles-des-3x20-de-nassogne?u=c14f6d1969fe41cca5c6fb9d84c02ad8",
+      "summary": "Chaque 1 er mardi du mois, les 3x20 de Nassogne-Village proposent une marche de 7 à 9 km et une marche plus courte et plus douce de 5 km maximum. Rendez-vous à Nassogne, devant le magasin \"Graines de Quartier\", à 9h30 pour la marche courte et à 13h30 pour la marche longue, pour un départ en covoitur",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [],
+      "source": "Agenda communal de Nassogne",
+      "address": "Place communale, 6950 Nassogne"
+    },
+    {
       "id": "imio-af815f36277a47ef933e8cf016d1d015-2027-01-05",
       "title": "\"Instants photographiques, mémoires du futur\" par Geneviève Bruwier",
       "category": "expo",
@@ -9660,27 +9686,6 @@
       "address": "Boulevard du Château, 7800 Ath",
       "end_known": true,
       "time_known": true
-    },
-    {
-      "id": "imio-c14f6d1969fe41cca5c6fb9d84c02ad8-2027-01-05",
-      "title": "Marches mensuelles des 3x20 de Nassogne",
-      "category": "outdoor",
-      "venue": "Place communale",
-      "city": "Nassogne",
-      "lat": 50.128747,
-      "lon": 5.3421272,
-      "start": "2027-01-05T10:00:00",
-      "end": "2027-01-05T23:00:00",
-      "image": null,
-      "page_url": "https://www.nassogne.be/fr/agenda/marches-mensuelles-des-3x20-de-nassogne?u=c14f6d1969fe41cca5c6fb9d84c02ad8",
-      "url": "https://www.nassogne.be/fr/agenda/marches-mensuelles-des-3x20-de-nassogne?u=c14f6d1969fe41cca5c6fb9d84c02ad8",
-      "summary": "Chaque 1 er mardi du mois, les 3x20 de Nassogne-Village proposent une marche de 7 à 9 km et une marche plus courte et plus douce de 5 km maximum. Rendez-vous à Nassogne, devant le magasin \"Graines de Quartier\", à 9h30 pour la marche courte et à 13h30 pour la marche longue, pour un départ en covoitur",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal de Nassogne",
-      "address": "Place communale, 6950 Nassogne"
     },
     {
       "id": "lcp-overijse-wandeluurtje-te-jezus-eik-5-km-2027-01-05-5221fecb",
@@ -10961,9 +10966,9 @@
       "title": "Exploration du monde : Mexique",
       "category": "culture",
       "venue": "Caméo",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
+      "city": "Namur",
+      "lat": 50.4667124,
+      "lon": 4.8637516,
       "start": "2027-01-06T14:00:00",
       "end": "2027-01-06T14:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-2bd67e66f99258538ee8.jpg",
@@ -11759,6 +11764,27 @@
       "end_known": true
     },
     {
+      "id": "web-les-grignoux-cin-ma-li-ge-sneak-preview-2027-01-06",
+      "title": "Sneak Preview",
+      "category": "cinema",
+      "venue": "Caméo",
+      "city": "Namur",
+      "lat": 50.4667124,
+      "lon": 4.8637516,
+      "start": "2027-01-06T20:00:00",
+      "end": "2027-01-06T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c0290dbf6d6c798ed975.jpg",
+      "page_url": "https://www.grignoux.be/fr/evenement/3258/sneak-preview",
+      "url": "https://www.grignoux.be/fr/evenement/3258/sneak-preview",
+      "summary": "Une avant-première mystère d'un film coup de cœur de la nouvelle programmation des Grignoux, dont le titre n'est pas annoncé. La séance est précédée d'une présentation du nouveau journal par un membre de l'équipe.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Les Grignoux – cinéma (Liège)",
+      "time_known": true
+    },
+    {
       "id": "web-les-grignoux-cin-ma-li-ge-pirate-movie-club-la-petite-boutique-des-horreurs-vf-2",
       "title": "Pirate Movie Club : La Petite Boutique des horreurs VF",
       "category": "cinema",
@@ -11778,27 +11804,6 @@
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "price_max": 7.0,
-      "time_known": true
-    },
-    {
-      "id": "web-les-grignoux-cin-ma-li-ge-sneak-preview-2027-01-06",
-      "title": "Sneak Preview",
-      "category": "cinema",
-      "venue": "Caméo",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
-      "start": "2027-01-06T20:00:00",
-      "end": "2027-01-06T20:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c0290dbf6d6c798ed975.jpg",
-      "page_url": "https://www.grignoux.be/fr/evenement/3258/sneak-preview",
-      "url": "https://www.grignoux.be/fr/evenement/3258/sneak-preview",
-      "summary": "Une avant-première mystère d'un film coup de cœur de la nouvelle programmation des Grignoux, dont le titre n'est pas annoncé. La séance est précédée d'une présentation du nouveau journal par un membre de l'équipe.",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Les Grignoux – cinéma (Liège)",
       "time_known": true
     },
     {
@@ -12910,6 +12915,32 @@
       "time_known": true
     },
     {
+      "id": "lcp-riemst-start-met-aikido-in-januari-gratis-kennismaking-i-2027-01-07-86414329",
+      "title": "Start met aikido in januari – gratis kennismaking in Riemst-Herderen",
+      "category": "theatre",
+      "venue": "Dojo Herderen",
+      "city": "Riemst",
+      "lat": 50.803874,
+      "lon": 5.574617,
+      "start": "2027-01-07T18:00:00",
+      "end": "2027-01-07T20:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-04a2e35199279cabf64e.jpg",
+      "page_url": "https://www.riemst.be/activiteiten/detail/1553/start-met-aikido-in-januari-gratis-kennismaking-in-riemst-herderen",
+      "url": "https://www.riemst.be/activiteiten/detail/1553/start-met-aikido-in-januari-gratis-kennismaking-in-riemst-herderen",
+      "summary": "Begin 2027 met iets nieuws. Ontdek aikido tijdens onze kennismakingsweek in Riemst-Herderen. Voor wie? Kinderen vanaf 6 jaar, jongeren en volwassenen. Geen ervaring, kracht of lenigheid nodig. Ontspannen bewegen op je eigen tempo, zonder competitie. Praktisch Donderdag 7 januari: kinderen 18.00–19.0",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Sportactiviteit",
+        "Fitness, gymnastiek, dans en vechtsport"
+      ],
+      "address": "Valmeerstraat 3, 3770 Herderen",
+      "source": "Commune de Riemst (UiT)",
+      "time_known": true,
+      "end_known": true
+    },
+    {
       "id": "web-chez-guillaume-namur-kostia-2027-01-07-33d078fa",
       "title": "Kostia",
       "category": "theatre",
@@ -13366,9 +13397,9 @@
       "title": "Gabin",
       "category": "cinema",
       "venue": "Caméo",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
+      "city": "Namur",
+      "lat": 50.4667124,
+      "lon": 4.8637516,
       "start": "2027-01-07T20:00:00",
       "end": "2027-01-07T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-070bad57d04cf6869870.jpg",
@@ -13663,7 +13694,7 @@
       "lon": 4.863046,
       "start": "2027-01-07T20:00:00",
       "end": "2027-01-07T23:59:59",
-      "image": null,
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-3b021318312e326f9bd6.jpg",
       "page_url": "https://www.namur.be/fr/agenda/elle-est-super-ta-soeur",
       "url": "https://www.namur.be/fr/agenda/elle-est-super-ta-soeur",
       "summary": "Une déclaration d’amour à la différence \"Elle est super ta soeur\". C’est la phrase qu’on a le plus souvent dite à Magali. Sa soeur, c’est Céline. Céline a deux ans de plus qu’elle, elle aime la tarte aux fraises, Johnny Hallyday, faire de la balançoire et les frites du vendredi soir. Céline est auss",
@@ -15523,29 +15554,6 @@
       "classified": true
     },
     {
-      "id": "imio-38044d5ea47c4f6d831bcb4f4400f160-2027-01-08",
-      "title": "Concert de prestige « Féeries de Vienne »",
-      "category": "concert",
-      "venue": "Rue de Brantignies 4",
-      "city": "Ath",
-      "lat": 50.63161005144009,
-      "lon": 3.777086734771729,
-      "start": "2027-01-08T19:30:00",
-      "end": "2027-01-08T23:59:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/concert-de-prestige-feeries-de-vienne?u=38044d5ea47c4f6d831bcb4f4400f160",
-      "url": "https://www.ath.be/agenda/concert-de-prestige-feeries-de-vienne?u=38044d5ea47c4f6d831bcb4f4400f160",
-      "summary": "Le vendredi 8 janvier 2027 à partir de 18h30, le Rotary Club d’Ath, en collaboration avec la Musique Royale de la Force Aérienne belge, vous invite à passer une soirée féérique à Vienne. Depuis des décennies les Philharmoniques de Vienne proposent à l’occasion du Nouvel-An un programme à la fois joy",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Rue de Brantignies 4, 7800 Ath",
-      "end_known": true,
-      "time_known": true
-    },
-    {
       "id": "imio-9b38beb288234a6aafed264e46120fa1-2027-01-08",
       "title": "Soirée littéraire : Armel job",
       "category": "expo",
@@ -15565,6 +15573,29 @@
       "tags": [],
       "source": "Agenda communal de Boussu",
       "address": "Rue Léon Figue 19, 7300 Boussu",
+      "end_known": true,
+      "time_known": true
+    },
+    {
+      "id": "imio-38044d5ea47c4f6d831bcb4f4400f160-2027-01-08",
+      "title": "Concert de prestige « Féeries de Vienne »",
+      "category": "concert",
+      "venue": "Rue de Brantignies 4",
+      "city": "Ath",
+      "lat": 50.63161005144009,
+      "lon": 3.777086734771729,
+      "start": "2027-01-08T19:30:00",
+      "end": "2027-01-08T23:59:00",
+      "image": null,
+      "page_url": "https://www.ath.be/agenda/concert-de-prestige-feeries-de-vienne?u=38044d5ea47c4f6d831bcb4f4400f160",
+      "url": "https://www.ath.be/agenda/concert-de-prestige-feeries-de-vienne?u=38044d5ea47c4f6d831bcb4f4400f160",
+      "summary": "Le vendredi 8 janvier 2027 à partir de 18h30, le Rotary Club d’Ath, en collaboration avec la Musique Royale de la Force Aérienne belge, vous invite à passer une soirée féérique à Vienne. Depuis des décennies les Philharmoniques de Vienne proposent à l’occasion du Nouvel-An un programme à la fois joy",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Agenda communal d'Ath",
+      "address": "Rue de Brantignies 4, 7800 Ath",
       "end_known": true,
       "time_known": true
     },
@@ -17404,31 +17435,26 @@
       "source": "Facebook (extension)"
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-intellige-2027-01-09-a96c095c",
-      "title": "Ateliers du Savoir : INTELLIGENCE ARTIFICIELLE",
+      "id": "fbx-2094902221164622",
+      "title": "INTELLIGENCE ARTIFICIELLE - Ateliers du Savoir",
       "category": "workshop",
-      "venue": "Studio",
+      "venue": "Studio - Rue du Séminaire 4 5150 Floreffe",
       "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
+      "lat": 50.4316818,
+      "lon": 4.7594482,
       "start": "2027-01-09T10:00:00",
-      "end": "2027-01-09T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-695c24c5e1fa733eda4c.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/intelligence-artificielle-2/",
-      "url": "https://www.centreculturelfloreffe.be/event/intelligence-artificielle-2/",
-      "summary": "Quelles sont les richesses apportées par l\\'intelligence artificielle ? Quels en sont les limites ? Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point de vue. Les Ateliers du Savoir est un espace ouvert à la réflexion, à l\\'échange et au partage des",
+      "end": "2027-01-09T13:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/fbx-2094902221164622.jpg",
+      "page_url": "https://www.facebook.com/events/2094902221164622/",
+      "url": "https://www.facebook.com/events/2094902221164622/",
+      "summary": "",
       "price_from": null,
       "free": null,
       "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
+      "tags": [],
+      "source": "Facebook (extension)",
       "interested": 28,
-      "interested_at": "2026-12-17",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
+      "interested_at": "2026-12-17"
     },
     {
       "id": "fbx-1137093428921848",
@@ -21457,6 +21483,27 @@
       "source": "Facebook (extension)",
       "interested": 7,
       "interested_at": "2026-12-28"
+    },
+    {
+      "id": "imio-58c567a758d04d2b9b692e5ef0a89fa8-2027-01-10",
+      "title": "Stadtführung \"Streifzug durch die Geschichte St. Vith's\"",
+      "category": "culture",
+      "venue": "Rathausplatz 1",
+      "city": "Saint-Vith",
+      "lat": 50.2805017,
+      "lon": 6.1257458,
+      "start": "2027-01-10T10:30:00",
+      "end": "2027-01-10T13:30:00",
+      "image": null,
+      "page_url": "https://www.st.vith.be/de/veranstaltungen/stadtfuhrung-streifzug-durch-die-geschichte-st-vith-s?u=58c567a758d04d2b9b692e5ef0a89fa8",
+      "url": "https://www.st.vith.be/de/veranstaltungen/stadtfuhrung-streifzug-durch-die-geschichte-st-vith-s?u=58c567a758d04d2b9b692e5ef0a89fa8",
+      "summary": "Stadtführungen jeden Samstag und Sonntag um 10:30 Uhr Anmeldungen für die Stadtführung * SAMSTAGS: bis spätestens freitags um 17:00 Uhr * SONNTAGS: bis spätestens samstags um 14:00 Uhr Treffpunkt: Rathausplatz um 10:30 Uhr Preis: 8 €/P. (Kinder unter 12 Jahre: 0 €) Dauer: ca. 1,5 Stunde Diese Stadtf",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Agenda communal de Saint-Vith",
+      "address": "Rathausplatz 1, 4780 Sankt Vith"
     },
     {
       "id": "nuit2-ld-f2dfbd907e1425",
@@ -27185,9 +27232,9 @@
       "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
       "category": "cinema",
       "venue": "Caméo",
-      "city": "Liège",
-      "lat": 50.6450944,
-      "lon": 5.5736112,
+      "city": "Namur",
+      "lat": 50.4667124,
+      "lon": 4.8637516,
       "start": "2027-01-13T20:00:00",
       "end": "2027-01-13T20:00:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c64321bf3170364c0af1.jpg",
@@ -38102,7 +38149,7 @@
     {
       "id": "web-les-grignoux-cin-ma-li-ge-cin-p-tit-dej-2027-01-17",
       "title": "Ciné P'tit Dej",
-      "category": "family",
+      "category": "cinema",
       "venue": "Liège",
       "city": "Liège",
       "lat": 50.6450944,
@@ -38115,9 +38162,7 @@
       "summary": "Rendez-vous familial au Caféo : petit déjeuner buffet dès 9h, suivi à 11h d'une séance de cinéma au choix parmi cinq films pour tous les âges. Films proposés : Fatherland, En haut de la pile, Carmen l'oiseau rebelle, L'Âge de glace : Le Réveil du volcan, Angry Birds 3.",
       "price_from": 10.0,
       "free": false,
-      "audience": [
-        "family"
-      ],
+      "audience": [],
       "tags": [],
       "source": "Les Grignoux – cinéma (Liège)",
       "price_max": 25.0,
@@ -38303,31 +38348,6 @@
       "price_max": 10.0,
       "end_known": true,
       "tickets": "https://reservaties.zandhoven.be/Tickets/Ticketdetail/tabid/118/Default.aspx?ActivityID=f1E3c8ZZU5c%3d"
-    },
-    {
-      "id": "lcp-riemst-meer-kermes-st-antoniusfeest-2027-01-17-d5c9dde4",
-      "title": "Mèèr kermes - St-Antoniusfeest",
-      "category": "food",
-      "venue": "\"De Vrije Burgers\"",
-      "city": "Riemst",
-      "lat": 50.790548,
-      "lon": 5.589676,
-      "start": "2027-01-17T11:00:00",
-      "end": "2027-01-17T16:00:00",
-      "image": null,
-      "page_url": "https://www.riemst.be/activiteiten/detail/1497/meer-kermes-st-antoniusfeest",
-      "url": "https://www.riemst.be/activiteiten/detail/1497/meer-kermes-st-antoniusfeest",
-      "summary": "Heerlijk lunchbuffet in een gezellige sfeer in onze zaal KFVB, Bergstraat 36a, Val-Meer.",
-      "price_from": 28.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Eet- of drankfestijn"
-      ],
-      "address": "Bergstraat 36a, 3770 Val-Meer",
-      "source": "Commune de Riemst (UiT)",
-      "time_known": true,
-      "end_known": true
     },
     {
       "id": "lcp-wingene-sarah-de-meester-sopraan-daniele-rodo-aranda-pia-2027-01-17-158b085e",
@@ -41663,31 +41683,6 @@
       "time_known": true
     },
     {
-      "id": "lcp-duffel-film-pressure-2027-01-19-208f7a37",
-      "title": "Film: PRESSURE",
-      "category": "cinema",
-      "venue": "Cinema Plaza",
-      "city": "Duffel",
-      "lat": 51.095448,
-      "lon": 4.508896,
-      "start": "2027-01-19T20:15:00",
-      "end": "2027-01-19T22:15:00",
-      "image": null,
-      "page_url": "https://www.duffel.be/activiteiten/detail/8112/film-pressure",
-      "url": "https://www.duffel.be/activiteiten/detail/8112/film-pressure",
-      "summary": "Pressure is het meeslepende, waargebeurde verhaal van de uitermate stressvolle 72 uur voorafgaand aan D-Day. Van de producenten van Oscar-winnaar Darkest Hour. Terwijl het lot van de vrije wereld op het spel staat, probeert de Britse meteoroloog Kapitein James Stagg (Andrew Scott) de geallieerden, o",
-      "price_from": 7.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Film"
-      ],
-      "address": "Handelsstraat 8, 2570 Duffel",
-      "source": "Commune de Duffel (UiT)",
-      "time_known": true,
-      "end_known": true
-    },
-    {
       "title": "Jam jazz du mardi au Music Village",
       "category": "concert",
       "venue": "The Music Village",
@@ -44698,29 +44693,6 @@
       "address": "489, Chaussée de Boondael, Ixelles"
     },
     {
-      "id": "imio-b9a42761d2594d51976d2bdceed813b9-2027-01-21",
-      "title": "Conférence « Nutrition et pédiatrie »",
-      "category": "talks",
-      "venue": "Rue des Hauts Degrés 18",
-      "city": "Ath",
-      "lat": 50.631702,
-      "lon": 3.7793103,
-      "start": "2027-01-21T19:00:00",
-      "end": "2027-01-21T21:00:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/conference-nutrition-et-pediatrie?u=b9a42761d2594d51976d2bdceed813b9",
-      "url": "https://www.ath.be/agenda/conference-nutrition-et-pediatrie?u=b9a42761d2594d51976d2bdceed813b9",
-      "summary": "Le centre Equilibre organise une conférence « Nutrition et pédiatrie » de 19h à 21h. Comment accompagner la croissance et soutenir la santé des enfants grâce à l’alimentation ? Prix 15 € par personne Infos et réservations",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Rue des Hauts Degrés 18, 7800 Ath",
-      "end_known": true,
-      "time_known": true
-    },
-    {
       "id": "imio-e272901b6ecb4536b39919090882d7b4-2027-01-21",
       "title": "Tauveléye dë walon",
       "category": "culture",
@@ -44740,6 +44712,29 @@
       "tags": [],
       "source": "Agenda communal de Walhain",
       "address": "Rue des Six Heures 9, 1457 Walhain",
+      "end_known": true,
+      "time_known": true
+    },
+    {
+      "id": "imio-b9a42761d2594d51976d2bdceed813b9-2027-01-21",
+      "title": "Conférence « Nutrition et pédiatrie »",
+      "category": "talks",
+      "venue": "Rue des Hauts Degrés 18",
+      "city": "Ath",
+      "lat": 50.631702,
+      "lon": 3.7793103,
+      "start": "2027-01-21T19:00:00",
+      "end": "2027-01-21T21:00:00",
+      "image": null,
+      "page_url": "https://www.ath.be/agenda/conference-nutrition-et-pediatrie?u=b9a42761d2594d51976d2bdceed813b9",
+      "url": "https://www.ath.be/agenda/conference-nutrition-et-pediatrie?u=b9a42761d2594d51976d2bdceed813b9",
+      "summary": "Le centre Equilibre organise une conférence « Nutrition et pédiatrie » de 19h à 21h. Comment accompagner la croissance et soutenir la santé des enfants grâce à l’alimentation ? Prix 15 € par personne Infos et réservations",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Agenda communal d'Ath",
+      "address": "Rue des Hauts Degrés 18, 7800 Ath",
       "end_known": true,
       "time_known": true
     },
@@ -52182,29 +52177,6 @@
       "time_known": true
     },
     {
-      "id": "imio-ed66564477f44881b9befcd1fbe0c9c3-2027-01-23",
-      "title": "Concert du Nouvel An de l’Académie au Palace",
-      "category": "concert",
-      "venue": "Rue de Brantignies 4",
-      "city": "Ath",
-      "lat": 50.631586232727614,
-      "lon": 3.777046491208447,
-      "start": "2027-01-23T20:00:00",
-      "end": "2027-01-23T22:30:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/concert-du-nouvel-an-de-lacademie-au-palace?u=ed66564477f44881b9befcd1fbe0c9c3",
-      "url": "https://www.ath.be/agenda/concert-du-nouvel-an-de-lacademie-au-palace?u=ed66564477f44881b9befcd1fbe0c9c3",
-      "summary": "L’Académie de Musique, de Danse et des Arts de la Parole d’Ath vous convie chaleureusement à la 12 è édition de son traditionnel concert de Nouvel An. Pour ouvrir cette soirée festive, les ensembles de cordes et de musique de chambre de l’Académie vous proposeront un programme mettant en lumière le",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Rue de Brantignies 4, 7800 Ath",
-      "end_known": true,
-      "time_known": true
-    },
-    {
       "id": "imio-df4d25e4ad114cf4a850b24bda2f4b27-2027-01-23",
       "title": "Blind test | Bande",
       "category": "party",
@@ -52268,6 +52240,29 @@
       "tags": [],
       "source": "Agenda communal de Tintigny",
       "address": "rue Camille Joset 1, 6730 Rossignol"
+    },
+    {
+      "id": "imio-ed66564477f44881b9befcd1fbe0c9c3-2027-01-23",
+      "title": "Concert du Nouvel An de l’Académie au Palace",
+      "category": "concert",
+      "venue": "Rue de Brantignies 4",
+      "city": "Ath",
+      "lat": 50.631586232727614,
+      "lon": 3.777046491208447,
+      "start": "2027-01-23T20:00:00",
+      "end": "2027-01-23T22:30:00",
+      "image": null,
+      "page_url": "https://www.ath.be/agenda/concert-du-nouvel-an-de-lacademie-au-palace?u=ed66564477f44881b9befcd1fbe0c9c3",
+      "url": "https://www.ath.be/agenda/concert-du-nouvel-an-de-lacademie-au-palace?u=ed66564477f44881b9befcd1fbe0c9c3",
+      "summary": "L’Académie de Musique, de Danse et des Arts de la Parole d’Ath vous convie chaleureusement à la 12 è édition de son traditionnel concert de Nouvel An. Pour ouvrir cette soirée festive, les ensembles de cordes et de musique de chambre de l’Académie vous proposeront un programme mettant en lumière le",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Agenda communal d'Ath",
+      "address": "Rue de Brantignies 4, 7800 Ath",
+      "end_known": true,
+      "time_known": true
     },
     {
       "id": "lcp-genk-koncerto-ripetante-2027-2027-01-23-94d3875e",
@@ -56118,9 +56113,7 @@
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [
-        "gratuit"
-      ],
+      "tags": [],
       "source": "Trefpunt (Gand)"
     },
     {
@@ -58490,29 +58483,6 @@
       "address": "Place communale 1, 1332 Genval",
       "end_known": true,
       "time_known": true
-    },
-    {
-      "id": "lcp-haecht-poezieweek-in-habobib-haacht-2027-01-28-cb14fd54",
-      "title": "Poëzieweek in HaBoBIB Haacht",
-      "category": "culture",
-      "venue": "HaBoBIB Haacht",
-      "city": "Haecht",
-      "lat": 50.973377,
-      "lon": 4.63414,
-      "start": "2027-01-28T10:00:00",
-      "end": "2027-02-03T18:00:00",
-      "image": null,
-      "page_url": "https://www.haacht.be/activiteiten/detail/1425/poezieweek-in-habobib-haacht",
-      "url": "https://www.haacht.be/activiteiten/detail/1425/poezieweek-in-habobib-haacht",
-      "summary": "Van 28 januari t.e.m. 3 februari 2027 vieren we Poëzieweek 2027 in het thema ‘zwaartekracht’. Alle info: Wat is er te doen in HaBoBIB? • Draai aan de poëzie-automaat voor een gedicht. • Maak je eigen gedicht met koelkastpoëzie. • Vul de gaten in de gaatjesgedichten.",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Spel of quiz"
-      ],
-      "address": "Verhaegenlaan 5, 3150 Haacht",
-      "source": "Commune de Haecht (UiT)"
     },
     {
       "id": "web-cactus-bruges-black-box-revelation-petite-noir-x-youniss-2027-01-28-3a3840fd",
@@ -61927,6 +61897,32 @@
       "end_known": true
     },
     {
+      "id": "lcp-merchtem-benefietconcert-met-b-s-buskers-ten-voordele-va-2027-01-29-1aac44e5",
+      "title": "Benefietconcert met B's Buskers ten voordele van CHILD FOCUS",
+      "category": "concert",
+      "venue": "Zaal 't Vijverdal",
+      "city": "Merchtem",
+      "lat": 50.958925,
+      "lon": 4.233517,
+      "start": "2027-01-29T20:00:00",
+      "end": "2027-01-29T22:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-364f25dd5faf3d326ffe.jpg",
+      "page_url": "https://www.merchtem.be/activiteiten/detail/1060/benefietconcert-met-bs-buskers-ten-voordele-van-child-focus",
+      "url": "https://www.merchtem.be/activiteiten/detail/1060/benefietconcert-met-bs-buskers-ten-voordele-van-child-focus",
+      "summary": "BENEFIETCONCERT ten voordele van CHILD FOCUS dat we - MUZICO, de Koninklijke Muziekvereniging Concordia, Merchtem - samen organiseren met B’s Buskers op 29 januari 2027 in Ontmoetingscentrum ’t Vijverdal. De inkom is gratis, de Buskers gaan met de hoed rond voor een vrije gift die integraal naar Chi",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Concert",
+        "Jazz en blues"
+      ],
+      "address": "Kerkstraat 12, 1785 Merchtem",
+      "source": "Commune de Merchtem (UiT)",
+      "time_known": true,
+      "end_known": true
+    },
+    {
       "id": "lcp-buggenhout-de-volksjury-de-millenium-case-try-out-2027-01-29-00c22bcd",
       "title": "DE VOLKSJURY, De millenium case (try-out)",
       "category": "theatre",
@@ -63700,6 +63696,31 @@
       "end_known": true
     },
     {
+      "id": "lcp-merchtem-eetfestijn-veteranen-wolvertem-merchtem-2027-01-30-ed46f28c",
+      "title": "Eetfestijn Veteranen Wolvertem-Merchtem",
+      "category": "food",
+      "venue": "Zaal Harmonie",
+      "city": "Merchtem",
+      "lat": 50.956548,
+      "lon": 4.234614,
+      "start": "2027-01-30T17:00:00",
+      "end": "2027-01-30T21:00:00",
+      "image": null,
+      "page_url": "https://www.merchtem.be/activiteiten/detail/1064/eetfestijn-veteranen-wolvertem-merchtem",
+      "url": "https://www.merchtem.be/activiteiten/detail/1064/eetfestijn-veteranen-wolvertem-merchtem",
+      "summary": "De veteranen van Wolvertem-Merchtem organiseren voor de 43ste maal hun eetfestijn met bijhorende cocktailbar. Keuze uit voorgerecht, hoofdgerecht en dessert en dit aan zeer democratische prijzen. Ook vegetarische schotel beschikbaar.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Eet- of drankfestijn"
+      ],
+      "address": "Stoofstraat 25-27, 1785 Merchtem",
+      "source": "Commune de Merchtem (UiT)",
+      "time_known": true,
+      "end_known": true
+    },
+    {
       "id": "lcp-hooglede-kerstboomverhakseling-2027-01-30-007ba256",
       "title": "Kerstboomverhakseling",
       "category": "fair",
@@ -64698,7 +64719,7 @@
     },
     {
       "id": "web-grand-curtius-li-ge-concert-paganini-inspiration-2027-01-30",
-      "title": "Concert « Paganini, inspiration »",
+      "title": "Concert « Paganini inspiration »",
       "category": "concert",
       "venue": "Grand Curtius",
       "city": "Liège",
@@ -64709,12 +64730,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ff624ac16097b4430570.jpg",
       "page_url": "https://www.grandcurtius.be/fr/actualites/agenda/concert-paganini-inspiration",
       "url": "https://www.grandcurtius.be/fr/actualites/agenda/concert-paganini-inspiration",
-      "summary": "Concert de flûte et guitare (Amélie Debecq, Magali Rischette) présentant des œuvres inédites dédiées à Paganini ou inspirées par son univers, avec le compositeur Andrea Talmelli. Il a lieu à l'Auditorium du Grand Curtius, à Liège.",
+      "summary": "Concert de flûte (Amélie Debecq) et de guitare (Magali Rischette) proposant des œuvres inédites dédiées à Paganini ou inspirées par son univers, avec la participation du compositeur invité Andrea Talmelli. Il se tient à l'Auditorium du Grand Curtius, dans le cadre de l'exposition « Quand Paganini re",
       "price_from": 15.0,
       "free": false,
       "audience": [],
       "tags": [],
       "source": "Grand Curtius (Liège)",
+      "price_max": 15.0,
       "time_known": true
     },
     {
@@ -66234,6 +66256,31 @@
       ],
       "address": "Brugsesteenweg 183, 9900 Eeklo",
       "source": "Commune de Eeklo (UiT)",
+      "time_known": true,
+      "end_known": true
+    },
+    {
+      "id": "lcp-malle-winterwandelzoektocht-2027-01-31-97853faf",
+      "title": "Winterwandelzoektocht",
+      "category": "sport",
+      "venue": "Feestzaal de Notelaar",
+      "city": "Malle",
+      "lat": 51.300263,
+      "lon": 4.734116,
+      "start": "2027-01-31T10:00:00",
+      "end": "2027-01-31T15:00:00",
+      "image": null,
+      "page_url": "https://www.malle.be/activiteiten/detail/6218/winterwandelzoektocht",
+      "url": "https://www.malle.be/activiteiten/detail/6218/winterwandelzoektocht",
+      "summary": "De winterwandelzoektocht start dit jaar vanuit De Notelaar Oostmalle. Er zijn 2 fotozoektochten : een buggy- en rolstoelvriendelijke wandeling van 3 à 4 km en eentje van 6 à 7 km. Winnaars krijgen een mooie prijs. Opwarmen kan in de wintercafetaria tussen 10u- 18u met snacks en drankjes..Vertrek wan",
+      "price_from": 4.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Fiets- of wandelroute"
+      ],
+      "address": "Lierselei 15, 2390 Malle",
+      "source": "Commune de Malle (UiT)",
       "time_known": true,
       "end_known": true
     },
@@ -68474,9 +68521,7 @@
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [
-        "gratuit"
-      ],
+      "tags": [],
       "source": "Trefpunt (Gand)"
     },
     {
@@ -69657,7 +69702,7 @@
       "price_from": 26.0,
       "url": "https://www.trixonline.be/nl/event/ijsland-2",
       "page_url": "https://www.trixonline.be/nl/event/ijsland-2",
-      "summary": "Le groupe néerlandais IJSLAND, supergroupe formé par Sef et Abel Van Gijlswijk (Hang Youth), mêle les genres avec une énergie brute, chaotique et pleine de surprises. Le concert, dans la grande salle du Trix à Anvers, fait découvrir des titres de l'album IJSLAND 2.",
+      "summary": "Le supergroupe néerlandais IJSLAND, formé par Sef et Abel Van Gijlswijk (Hang Youth), donne un concert hip-hop intense et chaotique dans la grande salle de Trix à Anvers. Le set mêle les genres et s'appuie notamment sur l'album IJSLAND 2.",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-ab1d7b95cfd794f90b90.jpg",
       "audience": [],
       "tags": [],
@@ -70733,6 +70778,27 @@
       "time_known": true
     },
     {
+      "id": "nuit2-ld-b15a962f378761",
+      "title": "Milolaathetlukken",
+      "category": "culture",
+      "venue": "Zaal",
+      "city": "Anvers",
+      "lat": 51.218639,
+      "lon": 4.414205,
+      "start": "2027-02-04T00:00:00",
+      "end": "2027-02-04T23:59:00",
+      "free": false,
+      "price_from": 23.5,
+      "url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
+      "page_url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
+      "summary": "Le rappeur amstellodamois Milolaathetlukken, surnommé le « Jezus van de Fashion Rap », présente son hip-hop drill stylé, avec son EP de débuts Mattarealist annoncé. Le R&B néerlandais de Carel figure également à l'affiche.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b83bd1b988c4c482b3c5.jpg",
+      "audience": [],
+      "tags": [],
+      "source": "manuel",
+      "price_max": 27.0
+    },
+    {
       "id": "wp-syndicat-d-initiative-de-theux-exposition-les-visages-du-2027-02-04-b2fbce91",
       "title": "Exposition les visages du temps – Marc Bailly",
       "category": "expo",
@@ -71231,26 +71297,6 @@
       "source": "Botanique (Bruxelles)"
     },
     {
-      "id": "web-botanique-bruxelles-les-louanges-2027-02-04",
-      "title": "Les Louanges",
-      "category": "concert",
-      "venue": "Botanique",
-      "city": "Bruxelles",
-      "lat": 50.8535292,
-      "lon": 4.3659372,
-      "start": "2027-02-04T18:30:00",
-      "end": "2027-02-04T18:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a2d85eaed0a42eb0bc29.jpg",
-      "page_url": "https://botanique.be/fr/concert/les-louanges-2027",
-      "url": "https://botanique.be/fr/concert/les-louanges-2027",
-      "summary": "Pop moderne québécoise avec des grooves entre funk, R&B et chanson francophone portés par une écriture inventive",
-      "price_from": 21.5,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Botanique (Bruxelles)"
-    },
-    {
       "id": "web-botanique-bruxelles-judy-vendredi-calamity-2027-02-04",
       "title": "Judy Vendredi - Calamity",
       "category": "concert",
@@ -71265,6 +71311,26 @@
       "url": "https://botanique.be/fr/concert/judy-vendredi-calamity-2027",
       "summary": "🌟 Release | Pop alternative bruxelloise entre downtempo et trip-hop",
       "price_from": 14.5,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Botanique (Bruxelles)"
+    },
+    {
+      "id": "web-botanique-bruxelles-les-louanges-2027-02-04",
+      "title": "Les Louanges",
+      "category": "concert",
+      "venue": "Botanique",
+      "city": "Bruxelles",
+      "lat": 50.8535292,
+      "lon": 4.3659372,
+      "start": "2027-02-04T18:30:00",
+      "end": "2027-02-04T18:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a2d85eaed0a42eb0bc29.jpg",
+      "page_url": "https://botanique.be/fr/concert/les-louanges-2027",
+      "url": "https://botanique.be/fr/concert/les-louanges-2027",
+      "summary": "Pop moderne québécoise avec des grooves entre funk, R&B et chanson francophone portés par une écriture inventive",
+      "price_from": 21.5,
       "free": null,
       "audience": [],
       "tags": [],
@@ -71649,28 +71715,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "nuit2-ld-b15a962f378761",
-      "title": "Milolaathetlukken",
-      "category": "culture",
-      "venue": "Zaal",
-      "city": "Anvers",
-      "lat": 51.218639,
-      "lon": 4.414205,
-      "start": "2027-02-04T19:30:00",
-      "end": "2027-02-04T23:59:00",
-      "free": false,
-      "price_from": 23.5,
-      "url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
-      "page_url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
-      "summary": "Le rappeur amstellodamois Milolaathetlukken, surnommé le « Jésus du fashion rap », présente son hip-hop drill au style soigné et ses morceaux issus de sa carrière solo. L'artiste R&B néerlandais Carel figure également à l'affiche de cette soirée.",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b83bd1b988c4c482b3c5.jpg",
-      "audience": [],
-      "tags": [],
-      "source": "manuel",
-      "price_max": 27.0,
-      "time_known": true
     },
     {
       "id": "nuit2-ld-2669ed0fa38760",
@@ -72834,6 +72878,27 @@
       "image_lieu": true
     },
     {
+      "id": "nuit2-ld-c8f38cebc3f1f6",
+      "title": "Milolaathetlukken",
+      "category": "culture",
+      "venue": "Zaal",
+      "city": "Anvers",
+      "lat": 51.218639,
+      "lon": 4.414205,
+      "start": "2027-02-05T00:00:00",
+      "end": "2027-02-05T23:59:00",
+      "free": false,
+      "price_from": 23.5,
+      "url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
+      "page_url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
+      "summary": "Le rappeur amstellodamois Milolaathetlukken, surnommé « Jezus van de Fashion Rap », présente son style hip-hop drill et ses singles. La soirée accueille aussi Carel, artiste R&B néerlandais en pleine ascension.",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b83bd1b988c4c482b3c5.jpg",
+      "audience": [],
+      "tags": [],
+      "source": "manuel",
+      "price_max": 27.0
+    },
+    {
       "id": "nuit2-ld-43b47d5bde640c",
       "title": "Dagny",
       "category": "culture",
@@ -72843,15 +72908,16 @@
       "lon": 4.399708,
       "start": "2027-02-05T00:00:00",
       "end": "2027-02-05T23:59:00",
-      "free": null,
-      "price_from": null,
+      "free": false,
+      "price_from": 22.5,
       "url": "https://www.trixonline.be/nl/event/dagny-1",
       "page_url": "https://www.trixonline.be/nl/event/dagny-1",
-      "summary": "Noors popicoon Dagny ruilt gepolijste perfectie in voor rauwe synths en een ongefilterde live-energie in haar nieuwste werk.",
+      "summary": "La Norvégienne Dagny, popicône venue de Tromsø, présente son nouveau répertoire fait de synthés bruts et d'une énergie live non filtrée. Elle y délaisse la perfection léchée au profit d'une pop plus introspective et directe.",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-19f200178a842d16d878.jpg",
       "audience": [],
       "tags": [],
-      "source": "manuel"
+      "source": "manuel",
+      "price_max": 26.0
     },
     {
       "id": "fbx-1743143500572437",
@@ -73778,28 +73844,6 @@
       "interested_at": "2026-12-17"
     },
     {
-      "id": "nuit2-ld-c8f38cebc3f1f6",
-      "title": "Milolaathetlukken",
-      "category": "culture",
-      "venue": "Zaal",
-      "city": "Anvers",
-      "lat": 51.218639,
-      "lon": 4.414205,
-      "start": "2027-02-05T19:30:00",
-      "end": "2027-02-05T23:59:00",
-      "free": false,
-      "price_from": 23.5,
-      "url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
-      "page_url": "https://www.trixonline.be/nl/event/milolaathetlukken-2",
-      "summary": "Concert de hip-hop du rappeur amstellodamois Milolaathetlukken, connu pour son drill aux beats soignés et ses singles viraux, autour de son EP Mattarealist. L'artiste R&B néerlandais Carel est également annoncé sur la page.",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b83bd1b988c4c482b3c5.jpg",
-      "audience": [],
-      "tags": [],
-      "source": "manuel",
-      "price_max": 27.0,
-      "time_known": true
-    },
-    {
       "id": "nuit2-zik-zak-ittre-giac-taylor-release-party-jagwar-2027-02-05-73978cea",
       "title": "Giac Taylor « release party » + Jagwar",
       "category": "party",
@@ -74586,6 +74630,31 @@
       "end_known": true
     },
     {
+      "id": "lcp-peer-puzzelkampioenschap-2027-02-05-ded6f8a2",
+      "title": "Puzzelkampioenschap",
+      "category": "culture",
+      "venue": "Parking Brueghelheem Grote Brogel",
+      "city": "Peer",
+      "lat": 51.154829,
+      "lon": 5.506171,
+      "start": "2027-02-05T20:00:00",
+      "end": "2027-02-05T22:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-83a5ac96885b28862c72.jpg",
+      "page_url": "https://www.peer.be/activiteiten/detail/2699/puzzelkampioenschap",
+      "url": "https://www.peer.be/activiteiten/detail/2699/puzzelkampioenschap",
+      "summary": "Stel jouw eigen team samen en ga voor de titel Puzzelkampioen! In teams van 3 à 4 personen maak je zo snel mogelijk een puzzel van 500 stuks. (Max. tijd 1,5u) We zoeken gezinnen, families en vriendenteams van 3 of 4 personen. Die teams kunnen alle mogelijke vormen aannemen: ouders met kinderen (mini",
+      "price_from": 20.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Spel of quiz"
+      ],
+      "address": "Bocholterweg, 3990 Peer",
+      "source": "Commune de Peer (UiT)",
+      "time_known": true,
+      "end_known": true
+    },
+    {
       "id": "lcp-nieuport-sofie-lemaire-sofie-verzint-het-niet-2027-02-05-48e2eda7",
       "title": "Sofie Lemaire | Sofie verzint het niet",
       "category": "theatre",
@@ -75314,6 +75383,29 @@
       "address": "Rue de Warneton 55, 7784 Warneton",
       "end_known": true,
       "time_known": true
+    },
+    {
+      "id": "lcp-ternat-midwinter-lombeek-2027-2027-02-06-5912d4d7",
+      "title": "MidWinter Lombeek 2027",
+      "category": "festival",
+      "venue": "MidWinter",
+      "city": "Ternat",
+      "lat": 50.872949,
+      "lon": 4.155412,
+      "start": "2027-02-06T10:00:00",
+      "end": "2027-02-07T18:00:00",
+      "image": null,
+      "page_url": "https://www.ternat.be/activiteiten/detail/6069/midwinter-lombeek-2027",
+      "url": "https://www.ternat.be/activiteiten/detail/6069/midwinter-lombeek-2027",
+      "summary": "MidWinter Lombeek is een gratis, jaarlijks winters dorpsfeest in Lombeek, georganiseerd om de winter te vieren met een warme, dorpsgerichte sfeer. Het evenement is cashloos, moedigt het gebruik van een app aan voor betalingen aan drank- en eetstanden, en focust op een inclusieve ervaring voor alle b",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Festivals"
+      ],
+      "address": "Kerkstraat 4, 1742 Ternat",
+      "source": "Commune de Ternat (UiT)"
     },
     {
       "id": "lcp-vieux-turnhout-tentoonstelling-onder-de-maas-2027-02-06-55b6a403",
@@ -76413,31 +76505,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "lcp-peer-fakkeltocht-2026-blijf-vurig-blijf-bezield-2027-02-06-deb21267",
-      "title": "Fakkeltocht 2026: Blijf vurig - Blijf bezield",
-      "category": "sport",
-      "venue": "Sint- Trudokerk",
-      "city": "Peer",
-      "lat": 51.132926,
-      "lon": 5.45171,
-      "start": "2027-02-06T19:15:00",
-      "end": "2027-02-06T21:45:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-0926fa03e94a01d64e4d.jpg",
-      "page_url": "https://www.peer.be/activiteiten/detail/2637/fakkeltocht-2026-blijf-vurig-blijf-bezield",
-      "url": "https://www.peer.be/activiteiten/detail/2637/fakkeltocht-2026-blijf-vurig-blijf-bezield",
-      "summary": "Stap mee: Moedig Onderweg met Maria die ons het licht brengt. Stap mee met honderden vormelingen en jongeren. Welkom: alleen, met je catechesegroep, je jongerenwerking of je gezin! Welkom op onze jaarlijkse Fakkeltocht in Limburg! 19.15u: welkom 19.30u: Zending door bisschop en vertrek fakkeltocht 2",
-      "price_from": 8.0,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Festiviteit"
-      ],
-      "address": "Kerkstraat, 3990 Peer",
-      "source": "Commune de Peer (UiT)",
-      "time_known": true,
-      "end_known": true
     },
     {
       "id": "web-magasin-4-bruxelles-body-shop-us-2027-02-06-7ed5bb0d",
@@ -77561,29 +77628,6 @@
       "price_max": 9.0
     },
     {
-      "id": "imio-b7e80f681c164cac9ab2cab194cee82f-2027-02-07",
-      "title": "Marche Adeps des Tortues Meslinoises",
-      "category": "outdoor",
-      "venue": "Rue Centrale 13",
-      "city": "Ath",
-      "lat": 50.6495117,
-      "lon": 3.8491338,
-      "start": "2027-02-07T07:30:00",
-      "end": "2027-02-07T14:00:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/marche-adeps-des-tortues-meslinoises?u=b7e80f681c164cac9ab2cab194cee82f",
-      "url": "https://www.ath.be/agenda/marche-adeps-des-tortues-meslinoises?u=b7e80f681c164cac9ab2cab194cee82f",
-      "summary": "Le dimanche 7 février 2027, les Tortues Meslinoises organise une marche Adeps. Le rendez-vous est fixé dès 7h30 à l’École Communale Les Pensées, rue Centrale 13 à Meslin-l'Evêque. Participez sur des distances de 5 - 10 - 15 ou 20 km qui vous feront découvrir ou redécouvrir notre beau Pays Vert. Aprè",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Rue Centrale 13, 7822 Meslin l'Evêque",
-      "end_known": true,
-      "time_known": true
-    },
-    {
       "id": "imio-24a5fa9aa3a7409caabdbfd492978ab4-2027-02-07",
       "title": "Marche ADEPS",
       "category": "outdoor",
@@ -77603,6 +77647,29 @@
       "tags": [],
       "source": "Agenda communal de Musson",
       "address": "place Abbé Alexandre, 6750 Mussy-la-Ville",
+      "end_known": true,
+      "time_known": true
+    },
+    {
+      "id": "imio-b7e80f681c164cac9ab2cab194cee82f-2027-02-07",
+      "title": "Marche Adeps des Tortues Meslinoises",
+      "category": "outdoor",
+      "venue": "Rue Centrale 13",
+      "city": "Ath",
+      "lat": 50.6495117,
+      "lon": 3.8491338,
+      "start": "2027-02-07T07:30:00",
+      "end": "2027-02-07T14:00:00",
+      "image": null,
+      "page_url": "https://www.ath.be/agenda/marche-adeps-des-tortues-meslinoises?u=b7e80f681c164cac9ab2cab194cee82f",
+      "url": "https://www.ath.be/agenda/marche-adeps-des-tortues-meslinoises?u=b7e80f681c164cac9ab2cab194cee82f",
+      "summary": "Le dimanche 7 février 2027, les Tortues Meslinoises organise une marche Adeps. Le rendez-vous est fixé dès 7h30 à l’École Communale Les Pensées, rue Centrale 13 à Meslin-l'Evêque. Participez sur des distances de 5 - 10 - 15 ou 20 km qui vous feront découvrir ou redécouvrir notre beau Pays Vert. Aprè",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Agenda communal d'Ath",
+      "address": "Rue Centrale 13, 7822 Meslin l'Evêque",
       "end_known": true,
       "time_known": true
     },
@@ -84963,6 +85030,32 @@
       "end_known": true
     },
     {
+      "id": "lcp-haecht-de-groene-lust-2027-02-12-90f689f8",
+      "title": "'De Groene Lust!'",
+      "category": "theatre",
+      "venue": "Zaal onder De Toren",
+      "city": "Haecht",
+      "lat": 50.976723,
+      "lon": 4.63842,
+      "start": "2027-02-12T20:00:00",
+      "end": "2027-02-12T23:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-27808099a3bdab6afd39.jpg",
+      "page_url": "https://www.haacht.be/activiteiten/detail/1451/de-groene-lust",
+      "url": "https://www.haacht.be/activiteiten/detail/1451/de-groene-lust",
+      "summary": "Een Vlaamse komedie waarin de roddels harder groeien dan de courgettes! Het begint als een gewone zaterdagochtend in de volkstuintjes. Tot een anonieme klacht een inspecteur van de gemeente op bezoek brengt. Plots zijn een paar dozen in het tuinhuis verdacht, weet iedereen van wie die mysterieuze br",
+      "price_from": 11.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Theatervoorstelling",
+        "Humor en comedy"
+      ],
+      "address": "Markt 4 Haacht, 3150 Haacht",
+      "source": "Commune de Haecht (UiT)",
+      "time_known": true,
+      "end_known": true
+    },
+    {
       "id": "lcp-moorslede-niels-destadsbader-komt-thuis-2027-02-12-167550e8",
       "title": "'Niels Destadsbader komt thuis'",
       "category": "concert",
@@ -85472,31 +85565,6 @@
       "price_max": 7.0,
       "time_known": true,
       "end_known": true
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-ateliers-du-savoir-pollution-2027-02-13-c421ad79",
-      "title": "Ateliers du Savoir : POLLUTION",
-      "category": "workshop",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-02-13T10:00:00",
-      "end": "2027-02-13T12:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c69f3f29c452c3b99521.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/pollution/",
-      "url": "https://www.centreculturelfloreffe.be/event/pollution/",
-      "summary": "Observons à la loupe ce qui se trouve dans notre eau. À la recherche de polluants invisibles... Venez en apprendre davantage sur ce sujet et participez au débat en donnant votre avis et votre point de vue. Les Ateliers du Savoir est un espace ouvert à la réflexion, à l\\'échange et au partage des idé",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [
-        "Conférence - Débat"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
     },
     {
       "id": "imio-bf7012e5578f4d73932e388d55be8d5a-2027-02-13",
@@ -87870,7 +87938,7 @@
       "price_from": null,
       "url": "https://carnavalninove.be/",
       "page_url": "https://carnavalninove.be/",
-      "summary": "La 67e édition du cortège de carnaval de Ninove. L'heure de départ n'est pas encore annoncée.",
+      "summary": "Le dimanche 14 février 2027, Carnaval Ninove organise la 67e édition de son cortège carnavalesque « DE ROZE ZONDAGSTREIN ». La page annonce une grande foule venue des environs, sans précision sur l'horaire ni sur les tarifs.",
       "image": null,
       "source": "manuel"
     },
@@ -88041,6 +88109,31 @@
       ],
       "address": "Molenstraat 56 3, 2460 Lichtaart",
       "source": "Commune de Kasterlee (UiT)"
+    },
+    {
+      "id": "lcp-malle-ruilbeurs-modelspoor-materialen-2027-02-14-3bfe15d7",
+      "title": "Ruilbeurs modelspoor materialen",
+      "category": "fair",
+      "venue": "De Notelaar",
+      "city": "Malle",
+      "lat": 51.300263,
+      "lon": 4.734116,
+      "start": "2027-02-14T10:00:00",
+      "end": "2027-02-14T14:00:00",
+      "image": null,
+      "page_url": "https://www.malle.be/activiteiten/detail/5928/ruilbeurs-modelspoor-materialen",
+      "url": "https://www.malle.be/activiteiten/detail/5928/ruilbeurs-modelspoor-materialen",
+      "summary": "Ruilbeurs voor modelspoormaterialen, 2 zalen met veel particuliere deelnemers en handelaars.",
+      "price_from": 5.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Beurs"
+      ],
+      "address": "Lierselei 15, 2390 Malle",
+      "source": "Commune de Malle (UiT)",
+      "time_known": true,
+      "end_known": true
     },
     {
       "id": "imio-ddaa26aa53b3473bb20e554551b41e17-2027-02-14",
@@ -89484,9 +89577,7 @@
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [
-        "gratuit"
-      ],
+      "tags": [],
       "source": "Trefpunt (Gand)"
     },
     {
@@ -90120,6 +90211,31 @@
       "price_max": 10.0
     },
     {
+      "id": "lcp-haecht-zondag-de-negenste-2027-02-16-93e425e3",
+      "title": "Zondag de Negenste",
+      "category": "cinema",
+      "venue": "GC Den Breughel",
+      "city": "Haecht",
+      "lat": 50.970332,
+      "lon": 4.635943,
+      "start": "2027-02-16T20:00:00",
+      "end": "2027-02-16T22:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-18a396acc0971f6f2da0.jpg",
+      "page_url": "https://www.haacht.be/activiteiten/detail/1458/zondag-de-negenste",
+      "url": "https://www.haacht.be/activiteiten/detail/1458/zondag-de-negenste",
+      "summary": "Zondag de Negenste brengt het verhaal van de broers Horst (Josse De Pauw) en Franz (Peter Van den Begin) die elkaar na een leven vol gemiste kansen terugzien. Horst lijdt aan een gebrek aan levensvreugde en Alzheimer. Franz heeft geld nodig en hoopt op zijn broers erfenis. Ook Andrea, de grote liefd",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Film"
+      ],
+      "address": "Wespelaarsesteenweg 85, 3150 Haacht",
+      "source": "Commune de Haecht (UiT)",
+      "time_known": true,
+      "end_known": true
+    },
+    {
       "id": "web-the-music-village-bruxelles-leandro-zurzolo-quartet-2027-02-16-90f128b0",
       "title": "Leandro Zurzolo Quartet",
       "category": "concert",
@@ -90471,31 +90587,6 @@
         "Centre culturel Haute Sambre"
       ],
       "source": "Centre culturel Haute Sambre (Thuin)"
-    },
-    {
-      "id": "wp-centre-culturel-de-floreffe-sc-nes-ouvertes-vous-le-stud-2027-02-17-f0017322",
-      "title": "SCÈNES OUVERTES – À vous le Studio !",
-      "category": "theatre",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-02-17T19:00:00",
-      "end": "2027-02-17T21:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-f349e09417cc4b6e3106.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/scenes-ouvertes-2027/",
-      "url": "https://www.centreculturelfloreffe.be/event/scenes-ouvertes-2027/",
-      "summary": "Musicien·ne, humoriste, comédien·ne, slameur·euse, conteur·euse… quel que soit votre univers, cette scène est la vôtre. Venez tester de nouvelles créations, répéter dans des conditions semi-professionnelles, partager votre passion ou simplement vivre l\\'expérience de la scène devant un public bienve",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "Spectacle"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "time_known": true,
-      "end_known": true,
-      "address": "Rue du Séminaire 4, 5150 Floreffe"
     },
     {
       "id": "wp-commune-de-zandhoven-opleiding-reanimatie-en-aed-gebruik-2027-02-17-e3d36b55",
@@ -91056,8 +91147,7 @@
       "free": true,
       "audience": [],
       "tags": [
-        "découverte",
-        "gratuit"
+        "découverte"
       ],
       "source": "Trefpunt (Gand)"
     },
@@ -96561,7 +96651,7 @@
       "lon": 5.7086121,
       "start": "2027-02-22T20:15:00",
       "end": "2027-02-22T22:15:00",
-      "image": null,
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6b5ac3942b888c6f51c8.jpg",
       "page_url": "https://www.aywaille.be/fr/loisirs/culture/evenements/explo-du-monde-les-naxi-22-02",
       "url": "https://www.aywaille.be/fr/loisirs/culture/evenements/explo-du-monde-les-naxi-22-02",
       "summary": "Plonger au cœur des traditions millénaires, dans la région du \"pays des femmes\", le pays des Naxi, à la recherche de la splendeur passée, confrontée à la modernisation rapide du pays. Partir sur les pas de Joseph Rock, un explorateur qui vécut en Chine entre 1920 et 1949, dont les photos et écrits e",
@@ -96591,9 +96681,7 @@
       "price_from": null,
       "free": true,
       "audience": [],
-      "tags": [
-        "gratuit"
-      ],
+      "tags": [],
       "source": "Trefpunt (Gand)"
     },
     {
@@ -99004,31 +99092,6 @@
       "image_lieu": true
     },
     {
-      "id": "wp-centre-culturel-de-floreffe-documentaire-le-cin-ma-peut--2027-02-26-9745262e",
-      "title": "DOCUMENTAIRE : Le Cinéma peut-il encore Sauver le Monde ?",
-      "category": "culture",
-      "venue": "Studio",
-      "city": "Floreffe",
-      "lat": 50.4329128,
-      "lon": 4.7598447,
-      "start": "2027-02-26T20:00:00",
-      "end": "2027-02-26T21:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-976d1d8d07c9fcbc5040.jpg",
-      "page_url": "https://www.centreculturelfloreffe.be/event/cinema-sauver-le-monde/",
-      "url": "https://www.centreculturelfloreffe.be/event/cinema-sauver-le-monde/",
-      "summary": "DOCUMENTAIRE : Le Cinéma peut-il encore Sauver le Monde ? Documentaire suivi d’une rencontre avec les auteurs Serge Nagels et Philippe Reynaert Le 26 février 1969 sortait sur les écrans un film de Costa Gravas qui allait bouleverser les rapports du cinéma et de la politique ! L’immense succès de “Z”",
-      "price_from": 5.0,
-      "free": false,
-      "audience": [],
-      "tags": [
-        "Cinéma"
-      ],
-      "source": "Centre culturel de Floreffe",
-      "price_max": 5.0,
-      "time_known": true,
-      "end_known": true
-    },
-    {
       "id": "imio-9801f08d97eb4b75b3badd962c18a558-2027-02-26",
       "title": "MOZART LORENZO GATTO # 2",
       "category": "culture",
@@ -100349,8 +100412,7 @@
       "free": true,
       "audience": [],
       "tags": [
-        "découverte",
-        "gratuit"
+        "découverte"
       ],
       "source": "Trefpunt (Gand)"
     },
@@ -102675,6 +102737,28 @@
       "source": "Ancienne Belgique (Bruxelles)"
     },
     {
+      "id": "wp-centre-culturel-haute-sambre-thuin-expo-32-mon-seul-d-si-2027-03-05-ff560c6b",
+      "title": "Expo#32 « À mon seul désir » par É l é n o i r e D o r é & créations de l’espace femmes de « Vie Féminine Charleroi Thuin »",
+      "category": "expo",
+      "venue": "Salles polyvalentes du Centre culturel Haute Sambre",
+      "city": "Thuin",
+      "lat": 50.3397445,
+      "lon": 4.2870475,
+      "start": "2027-03-05T19:00:00",
+      "end": "2027-03-27T17:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7d28eeaa779ed0855e92.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/expo32-a-mon-seul-desir-par-e-l-e-n-o-i-r-e-d-o-r-e-creations-de-lespace-femmes-de-vie-feminine-charleroi-thuin/",
+      "url": "https://www.facebook.com/profile.php?id=100064623104481",
+      "summary": "En collaboration avec l’espace femmes de Vie Féminine , cycle Femmes en Sambre. Double exposition mêlant des créations réalisées par l’espace femmes de Thuin, lié à Vie Féminine, et des œuvres d’ É l é n o i r e D o r é, dans le cadre du cycle « Femmes en Sambre » autour de la journée des Droits des",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Centre culturel Haute Sambre"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
+    },
+    {
       "id": "imio-d975a0fce27a4facbf82a75fcd3a117d-2027-03-05",
       "title": "Last Post Mémorial Ploegsteerrt",
       "category": "culture",
@@ -103178,27 +103262,6 @@
       "source": "Agenda communal de Vaux-sur-Sûre",
       "end_known": true,
       "time_known": true
-    },
-    {
-      "id": "imio-b4101745707e42dba7e9f1a23372947c-2027-03-06",
-      "title": "Week-end festif à Isières au profit du Télévie",
-      "category": "outdoor",
-      "venue": "Place d'Isières 13",
-      "city": "Ath",
-      "lat": 50.6625323,
-      "lon": 3.8202494,
-      "start": "2027-03-06T10:00:00",
-      "end": "2027-03-07T23:00:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/week-end-festif-a-isieres-au-profit-du-televie?u=b4101745707e42dba7e9f1a23372947c",
-      "url": "https://www.ath.be/agenda/week-end-festif-a-isieres-au-profit-du-televie?u=b4101745707e42dba7e9f1a23372947c",
-      "summary": "Isières en Fête organise un week-end festif au profit du Télévie et du FNRS, le 6 et 7 mars 2027, à l’École communale d’Isières. Au programme Samedi 6 mars Marche du Cœur (6 et 12 km) ; Rallye voitures anciennes ; Sortie du Grand Mitan ; Repas et blind test. Dimanche 7 mars Marche du cœur ; Repas de",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Place d'Isières 13, 7822 Isières"
     },
     {
       "id": "imio-960aea6548e249e4a99f292e82cb2943-2027-03-06",
@@ -105148,29 +105211,6 @@
       "source": "Centre culturel de Soignies"
     },
     {
-      "id": "imio-72d2a40d8d9a4cc8a86d8b7f1e70a3e5-2027-03-10",
-      "title": "Les mercredis des tout-petits",
-      "category": "culture",
-      "venue": "Boulevard du Château 16",
-      "city": "Ath",
-      "lat": 50.6292934,
-      "lon": 3.7732734,
-      "start": "2027-03-10T14:30:00",
-      "end": "2027-03-10T15:30:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/les-mercredis-des-tout-petits?u=72d2a40d8d9a4cc8a86d8b7f1e70a3e5",
-      "url": "https://www.ath.be/agenda/les-mercredis-des-tout-petits?u=72d2a40d8d9a4cc8a86d8b7f1e70a3e5",
-      "summary": "Les mercredis des tout-petits",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Boulevard du Château 16, 7800 Ath",
-      "end_known": true,
-      "time_known": true
-    },
-    {
       "id": "imio-10228f502d644c4aa27518d2fb57f889-2027-03-10",
       "title": "Les gros plein d’soupe",
       "category": "theatre",
@@ -105366,6 +105406,28 @@
       "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)"
+    },
+    {
+      "id": "wp-centre-culturel-haute-sambre-thuin-exploration-du-monde--2027-03-10-fe6b323a",
+      "title": "Exploration du Monde « Les Naxi aux confins de la Chine »",
+      "category": "culture",
+      "venue": "Salle « L’Arcadia »",
+      "city": "Thuillies",
+      "lat": 50.3055495,
+      "lon": 4.339145,
+      "start": "2027-03-10T19:00:00",
+      "end": "2027-03-10T21:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6dc8aab62fca844c005d.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/exploration-du-monde-les-naxi-aux-confins-de-la-chine/",
+      "url": "https://www.centreculturelhautesambre.be/event/exploration-du-monde-les-naxi-aux-confins-de-la-chine/",
+      "summary": "Film présenté par Patrick Mathé. Plonger au cœur des traditions millénaires, dans la région du « pays des femmes », le pays des Naxi, à la recherche de la splendeur passée, confrontée à la modernisation rapide du pays. Partir sur les pas de Joseph Rock, un explorateur qui vécut en Chine entre 1920 e",
+      "price_from": 12.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Centre culturel Haute Sambre"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
     },
     {
       "id": "web-trix-anvers-cleopatrick-2027-03-10",
@@ -106091,7 +106153,7 @@
       "lon": 3.8370159,
       "start": "2027-03-11T19:30:00",
       "end": "2027-03-11T22:00:00",
-      "image": null,
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-73e75806ed8d0fe4ef81.jpg",
       "page_url": "https://www.lessines.be/evenements/soiree-jazz-yannick-peeters-trio",
       "url": "https://www.lessines.be/evenements/soiree-jazz-yannick-peeters-trio",
       "summary": "Aventure, traditions et courants modernes se fondent en une forme pure et authentique d’expression musicale.",
@@ -107308,27 +107370,6 @@
       "address": "Rue de la Chapelle au Foya 22, 7090 Hennuyères"
     },
     {
-      "id": "imio-23c1d3539c38416bae35e0c687a3265f-2027-03-13",
-      "title": "Week-end gastronomique des Géants d’Isières",
-      "category": "party",
-      "venue": "Place d'Isières 13",
-      "city": "Ath",
-      "lat": 50.6625323,
-      "lon": 3.8202494,
-      "start": "2027-03-13T10:00:00",
-      "end": "2027-03-14T23:00:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/week-end-gastronomique-des-geants-disieres?u=23c1d3539c38416bae35e0c687a3265f",
-      "url": "https://www.ath.be/agenda/week-end-gastronomique-des-geants-disieres?u=23c1d3539c38416bae35e0c687a3265f",
-      "summary": "Isières en Fête organise le week-end gastronomique des Géants d’Isières à l’Ecole communale d’Isières. Le samedi à partir de 18h30. Le dimanche à partir de 12h. Au menu Apéro des Géants ; Rôti de porc sauce grand-mère ou cuisse de canard sauce poivre vert ; Croquettes et salade isièroise ; Dessert ;",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Place d'Isières 13, 7822 Isières"
-    },
-    {
       "id": "imio-a8e6aa8364094d10bc81ef37e9d91dad-2027-03-13",
       "title": "Atelier vannerie à la Maison Vivante",
       "category": "workshop",
@@ -107420,6 +107461,28 @@
       "time_known": true,
       "price_max": 15.0,
       "end_known": true
+    },
+    {
+      "id": "wp-centre-culturel-haute-sambre-thuin-workshop-vaisselle-et-2027-03-13-f6bd588b",
+      "title": "Workshop : Vaisselle et empreinte",
+      "category": "workshop",
+      "venue": "Salles polyvalentes du Centre culturel Haute Sambre",
+      "city": "Thuin",
+      "lat": 50.3397445,
+      "lon": 4.2870475,
+      "start": "2027-03-13T13:00:00",
+      "end": "2027-03-13T16:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-908e00c2d65c5902ef1b.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/workshop-vaisselle-et-empreinte/",
+      "url": "https://www.centreculturelhautesambre.be/events/",
+      "summary": "Modeler la terre et y inscrire de la nature pour façonner utilitaire (Pour tous à partir de 12 ans) Le samedi 13 mars de 13h à 16h au Centre culturel Haute Sambre, Rue des Nobles, 32 – 6530 Thuin. P.A.F. : 30€ Infos et réservations : – 071/59.71.04 –",
+      "price_from": 30.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "C.E.C. LaSouris QuiCrée"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
     },
     {
       "id": "nuit2-maison-culturelle-de-quaregnon-atelier-d-criture-autour--2027-03-13-0f5f06a6",
@@ -108543,6 +108606,30 @@
       "source": "manuel"
     },
     {
+      "id": "wp-commune-de-houyet-marche-adeps-de-houyet-2027-03-14-506df3e4",
+      "title": "Marche Adeps de Houyet",
+      "category": "flea",
+      "venue": "Ecole de Houyet",
+      "city": "Houyet",
+      "lat": 50.2280787,
+      "lon": 5.0089023,
+      "start": "2027-03-14T00:00:00",
+      "end": "2027-03-14T23:59:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d4fe29e5ba4f774433e1.jpg",
+      "page_url": "https://houyet.be/event/marche-adeps-de-houyet/",
+      "url": "https://houyet.be/event/marche-adeps-de-houyet/",
+      "summary": "Marche adeps à Houyet, au départ de l'École de Houyet (rue de l'Hileau 17), avec des parcours de 5, 10, 15 et 20 km. L'événement est classé dans la catégorie Sports & randonnées.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Sports & randonnées"
+      ],
+      "source": "Commune de Houyet",
+      "end_known": true,
+      "address": "Rue de l'Hileau 17, 5560 Houyet"
+    },
+    {
       "id": "imio-c4296de6fc5b481589698396e3cc55b9-2027-03-14",
       "title": "Marche ADEPS",
       "category": "outdoor",
@@ -108561,29 +108648,6 @@
       "audience": [],
       "tags": [],
       "source": "Agenda communal de Tubize",
-      "end_known": true,
-      "time_known": true
-    },
-    {
-      "id": "imio-3062020354c54379b6e014c2e6a8b57e-2027-03-14",
-      "title": "Brocante sur le parking du Spar d’Ath",
-      "category": "flea",
-      "venue": "Chaussée de Bruxelles 62",
-      "city": "Ath",
-      "lat": 50.6316204,
-      "lon": 3.7873392,
-      "start": "2027-03-14T08:00:00",
-      "end": "2027-03-14T15:00:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/brocante-sur-le-parking-du-spar-dath?u=3062020354c54379b6e014c2e6a8b57e",
-      "url": "https://www.ath.be/agenda/brocante-sur-le-parking-du-spar-dath?u=3062020354c54379b6e014c2e6a8b57e",
-      "summary": "Une brocante est organisée sur le parking du Spar d’Ath, Tous les deuxièmes dimanches du mois, de mars à octobre : 14 mars, 11 avril, 9 mai, 13 juin, 11 juillet, 8 août, 12 septembre, 10 octobre, de 8h à 15h. Prix 5 € pour 4 mètres sans voiture. 8 € pour 6 mètres avec voiture. Payement sur place. Pa",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Chaussée de Bruxelles 62, 7800 Ath",
       "end_known": true,
       "time_known": true
     },
@@ -108608,29 +108672,6 @@
         "Divers & Autres"
       ],
       "source": "Commune de Brunehaut"
-    },
-    {
-      "id": "imio-78d55944fdc3482e808e8671e0207f28-2027-03-14",
-      "title": "Brocante au profit de END POLIO NOW",
-      "category": "flea",
-      "venue": "Chemin des Primevères",
-      "city": "Ath",
-      "lat": 50.637608580043114,
-      "lon": 3.779467528696215,
-      "start": "2027-03-14T09:00:00",
-      "end": "2027-03-14T17:00:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/brocante-au-profit-de-end-polio-now?u=78d55944fdc3482e808e8671e0207f28",
-      "url": "https://www.ath.be/agenda/brocante-au-profit-de-end-polio-now?u=78d55944fdc3482e808e8671e0207f28",
-      "summary": "Le dimanche 14 mars 2027 de 9h à 17h au hall du CEVA, un partenariat associatif regroupant les membres de la JCI d'Ath, les rotariens du Rotary club et les scouts de Lessines organisera la grande brocante vide greniers traditionnelle du deuxième dimanche de mars. Au profit d'un objectif proche de ce",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Chemin des Primevères, 7800 Ath",
-      "end_known": true,
-      "time_known": true
     },
     {
       "id": "spa-947-2027-03-14",
@@ -108717,6 +108758,32 @@
       "time_known": true,
       "end_known": true,
       "address": "Avenue des Thermes 78B, 4050 Chaudfontaine"
+    },
+    {
+      "id": "wp-centre-culturel-haute-sambre-thuin-cin-familles-lobbes-s-2027-03-14-c37c9242",
+      "title": "Ciné-Familles à Lobbes : Sirocco et le Royaume des Courants",
+      "category": "culture",
+      "venue": "Salles polyvalentes du Centre culturel Haute Sambre",
+      "city": "Thuin",
+      "lat": 50.3397445,
+      "lon": 4.2870475,
+      "start": "2027-03-14T10:00:00",
+      "end": "2027-03-14T12:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b95dbd6f80365ed57a1c.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/cine-familles-sirocco/",
+      "url": "https://www.centreculturelhautesambre.be/events/",
+      "summary": "De Benoît Chieux, aventure, 2023, 1h15. Alors qu’elles sont gardées chez Agnès, Juliette et Carmen sont transportées dans le monde fantastique d’un livre écrit par elle. Transformées en chat, elles sont faites prisonnières par un roi batracien, qui offre l’une en mariage à son fils, et l’autre à une",
+      "price_from": 5.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Centre culturel Haute Sambre"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)",
+      "price_max": 5.0,
+      "time_known": true,
+      "end_known": true,
+      "address": "Rue des Nobles, 32, 6530 Thuin"
     },
     {
       "id": "web-kavka-anvers-kate-voegele-then-now-tour-2027-03-14-318542b6",
@@ -109375,6 +109442,29 @@
       "source": "Ancienne Belgique (Bruxelles)"
     },
     {
+      "id": "wp-flordi-boekvoorstelling-schandalig-rijk-of-ongelijk-jona-2027-03-15-5cf7a8fc",
+      "title": "Boekvoorstelling: Schandalig rijk of ongelijk – Jonas Van Der Slycken",
+      "category": "culture",
+      "venue": "Flordi",
+      "city": "Gent",
+      "lat": 51.0642696,
+      "lon": 3.7289401,
+      "start": "2027-03-15T19:30:00",
+      "end": "2027-03-15T21:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-e13af356f2da03ea8776.png",
+      "page_url": "https://flordi.be/event/boekvoorstelling-schandalig-rijk-of-ongelijk-jonas-van-der-slycken/",
+      "url": "https://flordi.be/event/boekvoorstelling-schandalig-rijk-of-ongelijk-jonas-van-der-slycken/",
+      "summary": "Welkom op deze boekvoorstelling! Schandalig rijk of ongelijk gaat over ongelijkheid, democratie, maatschappij, en over hoe megaloterijen mensen stimuleren om oneindige dromen na te jagen. The sky is the limit. Streven we werkelijk naar extreme weelde of zijn we eerder op zoek naar een streepje zeker",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Flordi",
+      "time_known": true,
+      "end_known": true,
+      "address": "Sint-Salvatorstraat 5, 9000 Gent"
+    },
+    {
       "id": "tm-Z698xZG2Z16eek0VkZ",
       "title": "Blanco White",
       "category": "concert",
@@ -110005,7 +110095,7 @@
       "lon": 5.9698594,
       "start": "2027-03-17T15:00:00",
       "end": "2027-03-17T16:00:00",
-      "image": null,
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-7d2d5d4a80fde798a286.jpg",
       "page_url": "https://www.welkenraedt.be/evenements/theatre-jeune-public-claudettes",
       "url": "https://www.welkenraedt.be/evenements/theatre-jeune-public-claudettes",
       "summary": "Cie Balance-toi Dès 6 ans | Théâtre, marionnettes et jonglage | Jauge 150 | 40 min Prix du Kiwanis lors des Rencontres de Théâtre Jeune Public de Huy 2025",
@@ -110540,29 +110630,6 @@
       "time_known": true
     },
     {
-      "id": "web-trefpunt-gand-drink-draw-2027-03-18-09e10853",
-      "title": "Drink & Draw",
-      "category": "workshop",
-      "venue": "Trefpunt Café",
-      "city": "Gand",
-      "lat": 51.0561,
-      "lon": 3.7271,
-      "start": "2027-03-18T19:00:00",
-      "end": "2027-03-18T19:00:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-881e6b9a75291d3a929e.jpg",
-      "page_url": "https://trefpuntfestival.be/programma/drink-draw-3",
-      "url": "https://trefpuntfestival.be/programma/drink-draw-3",
-      "summary": "Drink & Draw. Drinken en tekenen. Gezellig op café. Spelletjes spelen met potlood en papier. Een beetje analoge bezigheid, we raden het iedereen aan.",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "créatif",
-        "gratuit"
-      ],
-      "source": "Trefpunt (Gand)"
-    },
-    {
       "id": "web-magasin-4-bruxelles-kuistax-presents-la-jungle-be-comfor-2027-03-18-e51e2cd8",
       "title": "Kuistax presents: La Jungle (BE) + Comfort (UK)",
       "category": "concert",
@@ -110942,27 +111009,6 @@
       "price_max": 25.0
     },
     {
-      "id": "imio-8ce449e326ed4067a606eea93a967bd8-2027-03-19",
-      "title": "Foire commerciale",
-      "category": "fair",
-      "venue": "Chemin des Primevères 20",
-      "city": "Ath",
-      "lat": 50.637368,
-      "lon": 3.7793803,
-      "start": "2027-03-19T10:00:00",
-      "end": "2027-03-29T23:00:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/foire-commerciale?u=8ce449e326ed4067a606eea93a967bd8",
-      "url": "https://www.ath.be/agenda/foire-commerciale?u=8ce449e326ed4067a606eea93a967bd8",
-      "summary": "L’Association des Commerçants d’Ath organise sa traditionnelle foire commerciale, au Ceva, Chemin des Primevères à Ath. Contact Joëlle Manfroid",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Chemin des Primevères 20, 7800 Ath"
-    },
-    {
       "id": "wp-whalll-woluwe-saint-pierre-biblio-th-r-happy-2027-03-19-e9a28490",
       "title": "Biblio-thé-R-happy",
       "category": "party",
@@ -110985,6 +111031,28 @@
       "source": "Whalll (Woluwe-Saint-Pierre)",
       "time_known": true,
       "address": "Avenue du Chant d'Oiseau 40, 1150 Bruxelles"
+    },
+    {
+      "id": "wp-centre-culturel-haute-sambre-thuin-ap-ro-graines-2027-03-19-2dc588f0",
+      "title": "Apéro-Graines",
+      "category": "culture",
+      "venue": "Salles polyvalentes du Centre culturel Haute Sambre",
+      "city": "Thuin",
+      "lat": 50.3397445,
+      "lon": 4.2870475,
+      "start": "2027-03-19T17:00:00",
+      "end": "2027-03-19T20:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d2b60bf4782c64e8a9a4.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/apero-graines-4/",
+      "url": "https://www.centreculturelhautesambre.be/events/",
+      "summary": "Vous connaissez les grainothèques … ? Nous vous proposons le même principe mais autour d’un petit verre, discussions et échanges. Un moment convivial de partages, de conseils, de plantes et de graines en bonne compagnie. (Pour tous). Vendredi 19 mars 2027 à partir de 17h au Centre culturel Haute Sam",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "C.E.C. LaSouris QuiCrée"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
     },
     {
       "id": "wp-iselp-ixelles-h-ritages-radioactifs-2027-03-19-b2ff7cb9",
@@ -111771,29 +111839,6 @@
       "audience": [],
       "tags": [],
       "source": "Agenda communal de Tubize",
-      "end_known": true,
-      "time_known": true
-    },
-    {
-      "id": "imio-0707cb7f1c794cf98916555ab00785b1-2027-03-20",
-      "title": "25e crossage d’Isières",
-      "category": "party",
-      "venue": "Place d'Isières",
-      "city": "Ath",
-      "lat": 50.6629974,
-      "lon": 3.8170513,
-      "start": "2027-03-20T10:30:00",
-      "end": "2027-03-20T19:00:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/25e-crossage-disieres?u=0707cb7f1c794cf98916555ab00785b1",
-      "url": "https://www.ath.be/agenda/25e-crossage-disieres?u=0707cb7f1c794cf98916555ab00785b1",
-      "summary": "Isières en Fête organise son 25 e crossage. Pour l’occasion, le centre du village d’Isières sera fermé à la circulation et sera investi par les crosseurs. Inscriptions à la buvette de la J.S. Isières de 10h30 à 14h30. 5 € par joueur. Buvettes et restaurations sur le parcours. Infos",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Place d'Isières, 7822 Isières",
       "end_known": true,
       "time_known": true
     },
@@ -113445,28 +113490,6 @@
       "time_known": true
     },
     {
-      "id": "web-trefpunt-gand-maandagconcert-le-cirque-constance-2027-03-22-45218f2d",
-      "title": "Maandagconcert // Le Cirque Constance",
-      "category": "concert",
-      "venue": "Trefpunt Café",
-      "city": "Gand",
-      "lat": 51.0561,
-      "lon": 3.7271,
-      "start": "2027-03-22T20:30:00",
-      "end": "2027-03-22T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-714413f9d02d1c6fcb0e.jpg",
-      "page_url": "https://trefpuntfestival.be/programma/maandagconcert-la-cirque-constance",
-      "url": "https://trefpuntfestival.be/programma/maandagconcert-la-cirque-constance",
-      "summary": "Le Cirque Constance neemt je mee in het universum van een rondreizende accordeoniste en haar circus.",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "gratuit"
-      ],
-      "source": "Trefpunt (Gand)"
-    },
-    {
       "id": "web-reflektor-li-ge-other-lives-2027-03-23",
       "title": "Other Lives",
       "category": "concert",
@@ -114962,6 +114985,28 @@
       "source": "Ancienne Belgique (Bruxelles)"
     },
     {
+      "id": "wp-centre-culturel-haute-sambre-thuin-cin-club-thuin-emilia-2027-03-26-aac9294a",
+      "title": "Ciné-club à Thuin : Emilia Pérez",
+      "category": "culture",
+      "venue": "Salles polyvalentes du Centre culturel Haute Sambre",
+      "city": "Thuin",
+      "lat": 50.3397445,
+      "lon": 4.2870475,
+      "start": "2027-03-26T19:00:00",
+      "end": "2027-03-26T21:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-6e8d2fef9045ff693182.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/cine-club-a-thuin-emilia-perez/",
+      "url": "https://www.centreculturelhautesambre.be/events/",
+      "summary": "De Jacques Audiard avec Karla Sofia Gascon, Selena Gomez, Zoe Saldaña et Adriana Paz, drame musical, 2024, 2h12. Surqualifiée et surexploitée, Rita use de ses talents d’avocate au service d’un gros cabinet plus enclin à blanchir des criminels qu’à servir la justice. Mais une porte de sortie inespéré",
+      "price_from": null,
+      "free": true,
+      "audience": [],
+      "tags": [
+        "Centre culturel Haute Sambre"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
+    },
+    {
       "id": "imio-150d2b5d35a34246954bda32da44c0ee-2027-03-26",
       "title": "Instants contés - Contes pour adultes - Bibliothèque",
       "category": "family",
@@ -115702,6 +115747,28 @@
       "tickets": "https://www.ticketmaster.be/event/redouanne-harjane-je-me-souviens-du-futur-tickets/774439509?language=fr-be"
     },
     {
+      "id": "wp-centre-culturel-haute-sambre-thuin-spectacle-humour-il-t-2027-03-27-38540977",
+      "title": "Spectacle humour « Il était une joie » par Laetitia Mampaka",
+      "category": "theatre",
+      "venue": "Salle « L’Arcadia »",
+      "city": "Thuillies",
+      "lat": 50.3055495,
+      "lon": 4.339145,
+      "start": "2027-03-27T20:00:00",
+      "end": "2027-03-27T22:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-59aa365dd7c382692c12.jpg",
+      "page_url": "https://www.centreculturelhautesambre.be/event/spectacle-humour-il-etait-une-joie-par-laetitia-mampaka/",
+      "url": "https://www.centreculturelhautesambre.be/events/",
+      "summary": "Une soirée sous le signe de la joie et de l’humour ! Un conte parodique moderne : « Une histoire royale pas comme les autres » Couronnée par les médias comme la reine de l’éloquence et passée par les scènes prestigieuses du Montreux Comedy Festival, Laetitia Mampaka propose ici un univers singulier.",
+      "price_from": 15.0,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Centre culturel Haute Sambre"
+      ],
+      "source": "Centre culturel Haute Sambre (Thuin)"
+    },
+    {
       "id": "wp-t-uilekot-herzele-remko-van-damme-robert-johnson-de-ziel-2027-03-27-297b8b93",
       "title": "Remko Van Damme ~ Robert Johnson, de ziel van de Deltablues",
       "category": "concert",
@@ -115727,6 +115794,29 @@
       "end_known": true,
       "address": "Groenlaan 41, 9550 Herzele",
       "price_max": 10.0
+    },
+    {
+      "id": "wp-commune-de-houyet-marche-adeps-innerwhell-hulsonniaux-2027-03-28-c959bb97",
+      "title": "Marche adeps InnerWhell à Hulsonniaux",
+      "category": "flea",
+      "venue": "Houyet",
+      "city": "Houyet",
+      "lat": 50.1901302,
+      "lon": 5.0060602,
+      "start": "2027-03-28T00:00:00",
+      "end": "2027-03-28T23:59:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d4fe29e5ba4f774433e1.jpg",
+      "page_url": "https://houyet.be/event/marche-adeps-a-finnevaux/",
+      "url": "https://houyet.be/event/marche-adeps-a-finnevaux/",
+      "summary": "Marche Adeps organisée par InnerWheel à Hulsonniaux (commune de Houyet), le dimanche 28 mars 2027. Des parcours de 5, 10, 15 et 20 km sont proposés.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Sports & randonnées"
+      ],
+      "source": "Commune de Houyet",
+      "end_known": true
     },
     {
       "id": "nuit2-ld-a1cc680855a210",
@@ -116151,28 +116241,6 @@
       "end_known": true,
       "price_max": 24.0,
       "time_known": true
-    },
-    {
-      "id": "web-trefpunt-gand-maandagconcert-paloma-del-rey-2027-03-29-0a3fd4a0",
-      "title": "Maandagconcert // Paloma del Rey",
-      "category": "concert",
-      "venue": "Trefpunt Café",
-      "city": "Gand",
-      "lat": 51.0561,
-      "lon": 3.7271,
-      "start": "2027-03-29T20:30:00",
-      "end": "2027-03-29T20:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-89409598f3395453cff3.jpg",
-      "page_url": "https://trefpuntfestival.be/programma/maandagconcert-paloma-del-rey",
-      "url": "https://trefpuntfestival.be/programma/maandagconcert-paloma-del-rey",
-      "summary": "Op het kruispunt van intieme Latijns-Amerikaanse pop en dansbare folktronica, tussen het kleurrijke Zuid-Amerika en het multiculturele Brussel, bouwt Paloma del Rey haar muziek rond de charango, een kleine tiensnarige gitaar uit de Andes.",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [
-        "gratuit"
-      ],
-      "source": "Trefpunt (Gand)"
     },
     {
       "id": "fbx-2181198593273156",
@@ -117559,7 +117627,7 @@
       "lat": 51.2195776,
       "lon": 4.4483726,
       "start": "2027-04-03T13:00:00",
-      "end": "2027-04-03T13:00:00",
+      "end": "2027-04-04T23:59:00",
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-c0e25a86a6775e681be0.jpg",
       "page_url": "https://www.trixonline.be/nl/event/samhain-2027-1",
       "url": "https://www.trixonline.be/nl/event/samhain-2027-1",
@@ -117568,7 +117636,8 @@
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Trix (Anvers)"
+      "source": "Trix (Anvers)",
+      "end_known": true
     },
     {
       "id": "fb-1806645983651300",
@@ -118132,29 +118201,6 @@
       "source": "Ticketmaster",
       "tickets": "https://www.ticketmaster.be/event/k-pop-superstars-tickets/365308271",
       "address": "Grand Place, 7000 Mons",
-      "time_known": true
-    },
-    {
-      "id": "imio-5a907590140b4d0e8f441610e89b2880-2027-04-04",
-      "title": "Il était une fois la rose à la Berlière",
-      "category": "outdoor",
-      "venue": "Route de Frasnes 243",
-      "city": "Ath",
-      "lat": 50.6418118,
-      "lon": 3.6929165,
-      "start": "2027-04-04T14:00:00",
-      "end": "2027-04-04T18:00:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/il-etait-une-fois-la-rose-a-la-berliere?u=5a907590140b4d0e8f441610e89b2880",
-      "url": "https://www.ath.be/agenda/il-etait-une-fois-la-rose-a-la-berliere?u=5a907590140b4d0e8f441610e89b2880",
-      "summary": "Le dimanche 4 avril 2026 de 14h à 18h au château de La Berlière à Houtaing, l’association de fait Sium Berula organise une après-midi festive \"Il était une fois la rose à la Berlière\" avec le soutien de l’Association familiale d’Outremont et du Collège Internat Visitation La Berlière. Au programme C",
-      "price_from": null,
-      "free": true,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Route de Frasnes 243, 7812 Houtaing",
-      "end_known": true,
       "time_known": true
     },
     {
@@ -120134,12 +120180,13 @@
       "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-4be1c88198dd870effa8.jpg",
       "page_url": "https://www.entrepotarlon.be/concert.php?id=2429",
       "url": "https://www.entrepotarlon.be/concert.php?id=2429",
-      "summary": "",
+      "summary": "Deuxième édition de Day of Pink, organisée à L'Entrepôt à Arlon le vendredi 9 avril 2027 à 20h30, en partenariat avec la Maison de la Laïcité Victor Tedesco. La page ne détaille ni la programmation ni les artistes.",
       "price_from": null,
       "free": null,
       "audience": [],
       "tags": [],
-      "source": "Site officiel"
+      "source": "Site officiel",
+      "time_known": true
     },
     {
       "id": "nuit2-ld-9e8c19fb802719",
@@ -120667,29 +120714,6 @@
       "audience": [],
       "tags": [],
       "source": "Facebook (extension)"
-    },
-    {
-      "id": "imio-3062020354c54379b6e014c2e6a8b57e-2027-04-11",
-      "title": "Brocante sur le parking du Spar d’Ath",
-      "category": "flea",
-      "venue": "Chaussée de Bruxelles 62",
-      "city": "Ath",
-      "lat": 50.6316204,
-      "lon": 3.7873392,
-      "start": "2027-04-11T08:00:00",
-      "end": "2027-04-11T15:00:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/brocante-sur-le-parking-du-spar-dath?u=3062020354c54379b6e014c2e6a8b57e",
-      "url": "https://www.ath.be/agenda/brocante-sur-le-parking-du-spar-dath?u=3062020354c54379b6e014c2e6a8b57e",
-      "summary": "Une brocante est organisée sur le parking du Spar d’Ath, Tous les deuxièmes dimanches du mois, de mars à octobre : 14 mars, 11 avril, 9 mai, 13 juin, 11 juillet, 8 août, 12 septembre, 10 octobre, de 8h à 15h. Prix 5 € pour 4 mètres sans voiture. 8 € pour 6 mètres avec voiture. Payement sur place. Pa",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Chaussée de Bruxelles 62, 7800 Ath",
-      "end_known": true,
-      "time_known": true
     },
     {
       "id": "fbx-1023219054185204",
@@ -122924,26 +122948,6 @@
       "source": "Ancienne Belgique (Bruxelles)"
     },
     {
-      "id": "web-trix-anvers-frans-kalf-2027-04-17",
-      "title": "Frans Kalf",
-      "category": "concert",
-      "venue": "Trix",
-      "city": "Anvers",
-      "lat": 51.2195776,
-      "lon": 4.4483726,
-      "start": "2027-04-17T19:30:00",
-      "end": "2027-04-17T19:30:00",
-      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b1a4cf4e48d47e17d1b5.jpg",
-      "page_url": "https://www.trixonline.be/nl/event/frans-kalf",
-      "url": "https://www.trixonline.be/nl/event/frans-kalf",
-      "summary": "De woorden zijn de wereld nog niet uit, maar wel bijna opgebruikt. Hoe vind je nog woorden om te zeggen wat er toe doet? Maak kennis met Frans Kalf, cynisch-vrolijke levenskunstenaar.",
-      "price_from": 21.5,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Trix (Anvers)"
-    },
-    {
       "id": "web-trix-anvers-aaron-blommaert-2027-04-17",
       "title": "Aaron Blommaert",
       "category": "concert",
@@ -122958,6 +122962,26 @@
       "url": "https://www.trixonline.be/nl/event/aaron-blommaert-2",
       "summary": "Op zaterdag 17 april 2027 keert Aaron Blommaert terug naar Trix. De zaal waar hij in oktober 2024 zijn allereerste clubtour aftrapte. Toen met een paar singles, een flinke dosis zenuwen (vermoeden we) en nog geen debuutalbum om op terug te vallen. Fastforward naar 2027. Dat album is er intussen, het",
       "price_from": 35.5,
+      "free": null,
+      "audience": [],
+      "tags": [],
+      "source": "Trix (Anvers)"
+    },
+    {
+      "id": "web-trix-anvers-frans-kalf-2027-04-17",
+      "title": "Frans Kalf",
+      "category": "concert",
+      "venue": "Trix",
+      "city": "Anvers",
+      "lat": 51.2195776,
+      "lon": 4.4483726,
+      "start": "2027-04-17T19:30:00",
+      "end": "2027-04-17T19:30:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-b1a4cf4e48d47e17d1b5.jpg",
+      "page_url": "https://www.trixonline.be/nl/event/frans-kalf",
+      "url": "https://www.trixonline.be/nl/event/frans-kalf",
+      "summary": "De woorden zijn de wereld nog niet uit, maar wel bijna opgebruikt. Hoe vind je nog woorden om te zeggen wat er toe doet? Maak kennis met Frans Kalf, cynisch-vrolijke levenskunstenaar.",
+      "price_from": 21.5,
       "free": null,
       "audience": [],
       "tags": [],
@@ -123185,6 +123209,29 @@
       "end_known": true,
       "address": "Kleine Dijk 57, 8600 Diksmuide",
       "tickets": "https://muziekclub4ad.stager.co/shop/default/events/111726840"
+    },
+    {
+      "id": "wp-commune-de-houyet-la-balade-du-coeur-2027-04-18-9f25c436",
+      "title": "La balade du coeur",
+      "category": "culture",
+      "venue": "Houyet",
+      "city": "Houyet",
+      "lat": 50.1901302,
+      "lon": 5.0060602,
+      "start": "2027-04-18T00:00:00",
+      "end": "2027-04-18T23:59:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-a122059dd7e3735e3c74.jpg",
+      "page_url": "https://houyet.be/event/la-balade-du-coeur/",
+      "url": "https://houyet.be/event/la-balade-du-coeur/",
+      "summary": "Dimanche 18 avril à Haut-bois (Gesves) L’asbl un coeur poru la vie invite à sa 10ème balade du coeur Pour cette édition anniversaire, nous retrouverons les passionnés de belles mécaniques mais surtout celles et ceux qui souhaitent partager une belle journée au profit des enfants. L’apéritif sera pri",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Festivités & vie locale"
+      ],
+      "source": "Commune de Houyet",
+      "end_known": true
     },
     {
       "id": "local-woluwe-saint-lambert-bourse-aux-collectionneurs-2027-04-18",
@@ -124182,29 +124229,6 @@
       "audience": [],
       "tags": [],
       "source": "Ancienne Belgique (Bruxelles)"
-    },
-    {
-      "id": "imio-84787f98d3334f8bb1a9a6da0b45b728-2027-04-22",
-      "title": "Conférence nutrition et adolescence",
-      "category": "talks",
-      "venue": "Rue des Hauts Degrés 18",
-      "city": "Ath",
-      "lat": 50.631702,
-      "lon": 3.7793103,
-      "start": "2027-04-22T19:00:00",
-      "end": "2027-04-22T21:00:00",
-      "image": null,
-      "page_url": "https://www.ath.be/agenda/conference-nutrition-et-adolescence?u=84787f98d3334f8bb1a9a6da0b45b728",
-      "url": "https://www.ath.be/agenda/conference-nutrition-et-adolescence?u=84787f98d3334f8bb1a9a6da0b45b728",
-      "summary": "Le Centre Equilibre organise une conférence \"Comprendre les besoins spécifiques des ados et leur offrir des repères simples pour une alimentation équilibrée\" de 19h à 21h. Tarif 15 € par personne Infos et réservation",
-      "price_from": null,
-      "free": null,
-      "audience": [],
-      "tags": [],
-      "source": "Agenda communal d'Ath",
-      "address": "Rue des Hauts Degrés 18, 7800 Ath",
-      "end_known": true,
-      "time_known": true
     },
     {
       "id": "fbx-2275634946549708",
@@ -126351,6 +126375,30 @@
       "end_known": true
     },
     {
+      "id": "wp-commune-de-houyet-marche-adeps-de-celles-2027-05-01-994acbaa",
+      "title": "Marche Adeps de Celles",
+      "category": "flea",
+      "venue": "Salle la Mirande – Celles",
+      "city": "Houyet",
+      "lat": 50.2284403,
+      "lon": 5.0077205,
+      "start": "2027-05-01T08:00:00",
+      "end": "2027-05-01T23:59:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d4fe29e5ba4f774433e1.jpg",
+      "page_url": "https://houyet.be/event/marche-adeps-de-celles/",
+      "url": "https://houyet.be/event/marche-adeps-de-celles/",
+      "summary": "Marche Adeps organisée au départ de la salle La Mirande à Celles, dans la commune de Houyet, classée dans les sports et randonnées. Les départs ont lieu de 8h à 18h, le samedi 1er mai 2027.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Sports & randonnées"
+      ],
+      "source": "Commune de Houyet",
+      "end_known": true,
+      "time_known": true
+    },
+    {
       "id": "fbx-1376493407783520",
       "title": "VGT in de kijker",
       "category": "talks",
@@ -127457,6 +127505,29 @@
       "tickets": "https://www.ticketmaster.be/event/william-boeva-drift-tickets/769426759",
       "address": "Trichterheideweg, 3500 Hasselt",
       "time_known": true
+    },
+    {
+      "id": "wp-commune-de-houyet-marche-adeps-de-ciergnon-2027-05-09-72f8161b",
+      "title": "Marche Adeps de Ciergnon",
+      "category": "flea",
+      "venue": "Houyet",
+      "city": "Houyet",
+      "lat": 50.1901302,
+      "lon": 5.0060602,
+      "start": "2027-05-09T00:00:00",
+      "end": "2027-05-09T23:59:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d4fe29e5ba4f774433e1.jpg",
+      "page_url": "https://houyet.be/event/marche-adeps-de-ciergnon/",
+      "url": "https://houyet.be/event/marche-adeps-de-ciergnon/",
+      "summary": "Marche Adeps organisée par les Marmozets de la Lesse à Ciergnon (commune de Houyet), le dimanche 9 mai 2027. Il s'agit d'une randonnée pédestre classée dans la catégorie Sports & randonnées.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Sports & randonnées"
+      ],
+      "source": "Commune de Houyet",
+      "end_known": true
     },
     {
       "id": "nuit2-ld-0e18c585b875d5",
@@ -131874,6 +131945,30 @@
       "audience": [],
       "tags": [],
       "source": "manuel"
+    },
+    {
+      "id": "wp-commune-de-houyet-marche-adeps-de-hulsonniaux-2027-06-20-2d175004",
+      "title": "Marche Adeps de Hulsonniaux",
+      "category": "flea",
+      "venue": "Houyet",
+      "city": "Houyet",
+      "lat": 50.1901302,
+      "lon": 5.0060602,
+      "start": "2027-06-20T08:00:00",
+      "end": "2027-06-20T18:00:00",
+      "image": "https://raw.githubusercontent.com/dylanlebegue35/events-feed/main/posters/ext-d4fe29e5ba4f774433e1.jpg",
+      "page_url": "https://houyet.be/event/marche-adeps-de-hulsonniaux/",
+      "url": "https://houyet.be/event/marche-adeps-de-hulsonniaux/",
+      "summary": "Marche Adeps de Hulsonniaux, organisée par la commune de Houyet, proposant des parcours de 5, 10, 15 ou 20 km. Il s'agit d'une randonnée pédestre classée dans la catégorie Sports & randonnées.",
+      "price_from": null,
+      "free": null,
+      "audience": [],
+      "tags": [
+        "Sports & randonnées"
+      ],
+      "source": "Commune de Houyet",
+      "time_known": true,
+      "end_known": true
     },
     {
       "id": "web-ancienne-belgique-bruxelles-twisted-teens-2027-06-23",
